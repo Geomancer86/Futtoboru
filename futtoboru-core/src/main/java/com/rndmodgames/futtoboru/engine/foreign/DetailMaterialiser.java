@@ -7,6 +7,7 @@ import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
@@ -29,12 +30,14 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.Profession;
+import com.rndmodgames.futtoboru.data.RegenProfile;
 import com.rndmodgames.futtoboru.data.StaffJudgement;
 import com.rndmodgames.futtoboru.data.Stadium;
 import com.rndmodgames.futtoboru.engine.finances.BookMoney;
 import com.rndmodgames.futtoboru.engine.jobs.StaffPosts;
 import com.rndmodgames.futtoboru.engine.jobs.TrainerHiring;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.regen.Regens;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -146,12 +149,25 @@ public final class DetailMaterialiser {
                 sourced.add(m.getPersonId());
             }
         }
-        for (AiSquadMan m : AiSquads.generate(root, league, season, clubId, stars, names).getMen()) {
-            if (squad.getMen().size() >= AiSquads.SQUAD_SIZE) {
-                break;
+        // RG-6: the refill's regens as a fresh squad's; a template whose regen is not taken keeps its cooldown as it was
+        Regens.Door door = Regens.Door.of(game);
+        Map<String, Integer> lastRegen = new HashMap<>();
+        if (door != null) {
+            for (RegenProfile r : game.getRegenProfiles()) {
+                lastRegen.put(r.getId(), r.getLastRegenSeason());
             }
-            if ((m.getPersonId() == null || !sourced.contains(m.getPersonId())) && open.remove(m.getPosition())) {
+        }
+        for (AiSquadMan m : AiSquads.generate(root, league, season, clubId, stars, names, door,
+                door == null ? null : AiSquads.countryOf(clubId)).getMen()) {
+            boolean taken = squad.getMen().size() < AiSquads.SQUAD_SIZE
+                    && (m.getPersonId() == null || !sourced.contains(m.getPersonId())) && open.remove(m.getPosition());
+            if (taken) {
                 squad.getMen().add(m);
+            } else if (m.getRegenOf() != null) {
+                RegenProfile t = Regens.profile(game, m.getRegenOf());
+                if (t != null) {
+                    t.setLastRegenSeason(lastRegen.get(t.getId()));
+                }
             }
         }
         squad.setCompacted(false);
@@ -159,6 +175,30 @@ public final class DetailMaterialiser {
             game.getAiSquads().add(squad);
         }
         return squad;
+    }
+
+    /**
+     * RG-6: a squad's regen raised to a live record keeps his label and his ceiling, and his body takes the template's
+     * shape (his slot's position kept), on his own {@code "regen"} fork ({@code manRng} itself is not drawn). A man who
+     * is not a regen, or whose template has left the pool, is unchanged.
+     */
+    public static void raiseRegen(SaveGame game, AiSquadMan m, Person person, Player player, RandomSource manRng) {
+        if (m.getRegenOf() == null) {
+            return;
+        }
+        person.setRegenOf(m.getRegenOf());
+        RegenProfile t = Regens.profile(game, m.getRegenOf());
+        if (t != null) {
+            RandomSource fork = manRng.fork("regen");
+            Regens.body(player, t, fork.fork("body"));
+            player.setPosition(m.getPosition());
+            Regens.rederive(player);
+            Regens.traits(player, t, fork);
+        }
+        if (m.getCeiling() != null) {
+            player.setCeiling(Math.max(m.getCeiling(),
+                    com.rndmodgames.futtoboru.engine.season.Ceiling.currentR(player)));
+        }
     }
 
     /** the club's men in the dormant pool, in pool order, at most {@code room}; taken out of the pool */
@@ -334,6 +374,10 @@ public final class DetailMaterialiser {
                         p.getBirthDate() == null ? null : p.getBirthDate().toLocalDate().toString(), pl.getPosition(),
                         AiSquads.LEVEL, p.getDataId() == null);
                 joined.setLiveId(id);
+                joined.setRegenOf(p.getRegenOf()); // RG-6: a regen stays one in the squad
+                if (p.getRegenOf() != null) {
+                    joined.setCeiling(pl.getCeiling());
+                }
                 stay.add(joined);
                 keptLive++;
             }
@@ -531,6 +575,7 @@ public final class DetailMaterialiser {
             // RG-3a: a generated man's ceiling from his own "ceiling" fork (manRng itself is not drawn)
             com.rndmodgames.futtoboru.engine.season.Ceiling.assignGenerated(player,
                     com.rndmodgames.futtoboru.engine.contracts.ContractTerms.age(player, day), day.getYear(), manRng);
+            raiseRegen(game, m, person, player, manRng);
             club.getPlayers().add(player);
             game.getAllPlayers().add(player);
             row.getGeneratedMen().add(person.getId());

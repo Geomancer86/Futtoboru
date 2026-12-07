@@ -72,10 +72,13 @@
           "source": "https://www.rsssf.org/tablesa/arg65.html",
           "notes": "Last match printed within 1965: 1965-12-19. Weekday is the calendar day of that date, not a printed rule."
         },
+        "breakFrom": "07-19",
+        "breakTo": "09-04",
         "sources": [
-          "https://www.rsssf.org/tablesa/arg65.html"
+          "https://www.rsssf.org/tablesa/arg65.html",
+          "docs/data/staging/proposed/calendar_anchors_RP-37.json"
         ],
-        "notes": "Matches mostly on Sundays; no no-match day is printed."
+        "notes": "Matches mostly on Sundays; no no-match day is printed. ARG65-06 (RP-37, primera_winter_break, medium): no Primera match is printed from 19 July to 4 September 1965 (last 18 July, next 5 September); the generator takes that observed gap as the winter break (`breakFrom`/`breakTo`, placeholder: no cause or rule is printed). 18 clubs play 34, B 23 clubs 44, C 18 clubs 34, D 21 clubs 40 (placeholder dates, Sundays then midweek days; the staged results are never read to schedule, D17)."
       },
       "notes": "Calendar-year season: label 1965, every month in the start year (inverted). W65-11 shell: calendar CY (placeholder, docs/design/WORLD_1965.md 3; dates and the exact season turn to be sourced).",
       "rollover": "01-01"
@@ -747,6 +750,166 @@
         "https://www.rsssf.org/sacups/copa65.html"
       ],
       "notes": "RP-26a: 10 clubs, 27 match rows in copalibertadores_1965.csv (group matches G1-G3, semi-finals SF-A/SF-B with play-offs -PO, final F and play-off F-PO). Independiente winners (4-1 in the play-off after 1-0, 1-3). The edition id follows the season-folder rule (<competition>-<season>); the competition itself was played February to April 1965, a calendar-year edition. Peñarol = curcc (same club, name from 1913). PM at fold: calendar-year competition, moved from season 1965-66 (copa-libertadores-1965-66)."
+    },
+    {
+      "id": "swedish-allsvenskan-1965",
+      "competition": "swedish-allsvenskan",
+      "name": "1965 Allsvenskan",
+      "participants": [
+        "malmo-ff",
+        "if-elfsborg",
+        "aik",
+        "ifk-norrkoping",
+        "ifk-goteborg",
+        "orebro-sk",
+        "orgryte-is",
+        "djurgardens-if",
+        "degerfors-if",
+        "helsingborgs-if",
+        "hammarby-if",
+        "gif-sundsvall"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_Allsvenskan"
+      ],
+      "notes": "RP-24a: 12 clubs, final table only (league_table_1965_sweden.csv), no results."
+    },
+    {
+      "id": "norwegian-first-division-1965",
+      "competition": "norwegian-first-division",
+      "name": "1965 Norwegian First Division",
+      "participants": [
+        "valerenga-fotball",
+        "lyn-fotball",
+        "sarpsborg-fk",
+        "steinkjer-fk-1965",
+        "fredrikstad-fk",
+        "skeid-fotball",
+        "odds-ballklubb",
+        "frigg-oslo-fk",
+        "viking-fk",
+        "sandefjord-bk-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_Norwegian_First_Division"
+      ],
+      "notes": "RP-24a: 10 clubs, final table only (league_table_1965_norway.csv), no results."
+    },
+    {
+      "id": "danish-first-division-1965",
+      "competition": "danish-first-division",
+      "name": "1965 Danish 1st Division",
+      "participants": [
+        "esbjerg-fb",
+        "vejle-boldklub",
+        "b1903-1965",
+        "boldklubben-frem",
+        "hvidovre-if",
+        "kjobenhavns-boldklub",
+        "aalborg-bk",
+        "aarhus-gymnastikforening",
+        "boldklubben-1909-1965",
+        "b1913-1965",
+        "boldklubben-af-1893",
+        "b1901-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_Danish_1st_Division"
+      ],
+      "notes": "RP-24a: 12 clubs, final table only (league_table_1965_denmark.csv), no results."
+    },
+    {
+      "id": "finnish-mestaruussarja-1965",
+      "competition": "finnish-mestaruussarja",
+      "name": "1965 Mestaruussarja",
+      "participants": [
+        "fc-haka",
+        "hjk-helsinki",
+        "reipas-lahti-1965",
+        "gbk-kokkola-1965",
+        "hifk-helsinki",
+        "kuopion-palloseura",
+        "ikissat-tampere-1965",
+        "ktp-kotka",
+        "vaasan-palloseura",
+        "upon-pallo-1965",
+        "aifk-turku-1965",
+        "tapa-tampere-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+      ],
+      "notes": "RP-24a: 12 clubs, final table only (league_table_1965_finland.csv), no results."
+    },
+    {
+      "id": "soviet-class-a-1965",
+      "competition": "soviet-class-a",
+      "name": "1965 Soviet Class A",
+      "participants": [
+        "torpedo-moscow",
+        "dynamo-kyiv",
+        "cska-moscow",
+        "dinamo-minsk",
+        "dynamo-moscow",
+        "dinamo-tbilisi",
+        "fc-ska-rostov-on-don",
+        "spartak-moscow",
+        "fc-zenit-saint-petersburg",
+        "fc-pakhtakor-tashkent",
+        "neftchi-baku",
+        "fc-shakhtar-donetsk",
+        "pfc-krylia-sovetov-samara",
+        "fc-chornomorets-odesa",
+        "lokomotiv-moscow",
+        "fc-torpedo-kutaisi",
+        "ska-odessa-1965"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_Soviet_Top_League"
+      ],
+      "notes": "RP-24a: 17 clubs, final table only (league_table_1965_soviet-union.csv), no results."
+    },
+    {
+      "id": "hungarian-nb-i-1965",
+      "competition": "hungarian-nb-i",
+      "name": "1965 Hungarian NB I",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_Nemzeti_Bajnoks%C3%A1g_I"
+      ],
+      "notes": "RP-24b: 14 clubs, final table only (league_table_1965_hungary.csv), no results.",
+      "participants": [
+        "vasas-sc",
+        "ferencvarosi-tc",
+        "ujpest-fc",
+        "budapest-honved",
+        "gyori-eto-fc",
+        "tatabanyai-sc",
+        "pecsi-dozsa-1965",
+        "mtk-budapest",
+        "salgotarjani-btc",
+        "csepel-sc",
+        "ozdi-kohasz-se-1965",
+        "dorogi-fc",
+        "komloi-banyasz-sk-1965",
+        "szegedi-eac"
+      ]
+    },
+    {
+      "id": "icelandic-first-division-1965",
+      "competition": "icelandic-first-division",
+      "name": "1965 Icelandic First Division",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_%C3%9Arvalsdeild"
+      ],
+      "notes": "RP-24b: 6 clubs, final table only (league_table_1965_iceland.csv), no results.",
+      "participants": [
+        "kr-reykjavik",
+        "ia-akranes",
+        "knattspyrnudeild-keflavik",
+        "iba-akureyri-1965",
+        "valur-reykjavik",
+        "fram-reykjavik"
+      ]
     }
   ],
   "countryTiers": {

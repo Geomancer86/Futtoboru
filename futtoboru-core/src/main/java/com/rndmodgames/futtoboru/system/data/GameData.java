@@ -570,7 +570,7 @@ public class GameData {
         spec("calendar_cup", "competition", "ref:competition!", "opens", "obj:day_rule!", "firstDraw", "obj:day_rule!",
                 "laterDraws", "enum:later_draws!", "drawDaysAfterRound", "int", "final", "obj:day_rule!",
                 "properFrom", "monthday!", "daysBetweenRounds", "int!", "earlyRoundsOn", "enum:weekday",
-                "maxEarlyRounds", "int", "roundDays", "monthdays", "groupDays", "monthdays", "legPairs", "monthdays", "sources", "strs!", "notes", "str");
+                "maxEarlyRounds", "int", "roundDays", "monthdays", "groupDays", "monthdays", "legPairs", "monthdays", "tieDays", "monthdays", "sources", "strs!", "notes", "str");
         spec("day_rule", "onOrAfter", "monthday", "onOrBefore", "monthday", "weekday", "enum:weekday!",
                 "confidence", "enum:confidence!", "source", "str", "notes", "str");
         spec("neutral_venues", "rounds", "list:neutral_round!", "gate", "enum:neutral_gate!", "gateConfidence",
@@ -784,7 +784,7 @@ public class GameData {
                 "str");
         // ECO-12: a country's League gate rule from a day: the visitors' share and the league's levy (AdmissionTables)
         spec("gate_share", "id", "str!", "country", "ref:country!", "date", "date!", "visitorsShare", "num!", "levy",
-                "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "num!", "cupVisitorsShare", "num", "cupLevy", "num", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ECO-02 (D73, ECONOMY_1965 §2.3): a dated exchange rate against a pivot (FxRates); one of perPivot/inPivot
         spec("exchange_rate", "id", "str!", "currency", "ref:currency!", "date", "date!", "pivot", "enum:fx_pivot!",
                 "perPivot", "num", "inPivot", "num", "regime", "enum:fx_regime!", "market", "enum:fx_market",
@@ -998,6 +998,9 @@ public class GameData {
 
     /** MOD-01b: the data packs folder under the game folder (next to {@code savegames/} and {@code mods/language}) */
     public static final String MODS_FOLDER = "mods/data";
+
+    /** RG-11: a regen archive in a mod folder (REGENS.md source C); never read as data records */
+    public static final String ARCHIVE_FILE = "archive.json";
 
     /** MOD-01b: the folder {@link #loadDefault} reads mod packs from; null = none (tests, before the game starts) */
     private static volatile File modsFolder;
@@ -1678,6 +1681,9 @@ public class GameData {
         for (File dir : dirs) {
             String pack = dir.getName();
             if (!new File(dir, "pack.json").isFile()) {
+                if (new File(dir, ARCHIVE_FILE).isFile()) {
+                    continue; // RG-11: a folder holding a regen archive only (engine.regen.RegenArchives)
+                }
                 report.warn(MODS_FOLDER + "/" + pack, "no pack.json: not a data pack, ignored");
                 continue;
             }
@@ -1783,6 +1789,7 @@ public class GameData {
         if (present != null) {
             Set<String> extra = new TreeSet<>(present);
             extra.remove("pack.json");
+            extra.remove(ARCHIVE_FILE); // RG-11: a regen archive is read by RegenArchives, not as data
             extra.removeAll(listed);
             for (String f : extra) {
                 report.error(manifestWhere, "`" + f + "` exists but is not listed in `files` (it would never load)");
@@ -1802,6 +1809,9 @@ public class GameData {
             if (f.equals("ids.json")) {
                 readRegistry(data, where, pack);
                 continue;
+            }
+            if (f.equals(ARCHIVE_FILE)) {
+                continue; // RG-11: a regen archive (engine.regen.RegenArchives reads it from the mod folder)
             }
             if (f.startsWith("era/")) {
                 readEra(source, f, where); // era events (H-06, G-11): built into EraProfile after all packs
@@ -3094,7 +3104,7 @@ public class GameData {
             return;
         case "gate_share":
             checkSourced(v, where);
-            for (String k : new String[] { "visitorsShare", "levy" }) {
+            for (String k : new String[] { "visitorsShare", "levy", "cupVisitorsShare", "cupLevy" }) {
                 if (v.has(k) && (v.getDouble(k, 0) < 0 || v.getDouble(k, 0) > 0.5)) {
                     report.error(where, "`" + k + "` is a share from 0 to 0.5");
                 }

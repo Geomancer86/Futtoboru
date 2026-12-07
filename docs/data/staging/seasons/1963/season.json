@@ -503,6 +503,27 @@
         "https://www.rsssf.org/tablesp/para63.html"
       ],
       "notes": "R-897: 11 clubs, 22 rounds with a bye each (110 rows, RSSSF; dates printed as bracketed lists not assigned; the Sol de America v River Plate match abandoned at 0-0 in round 3 is staged once, as the replay of 28 Aug). Cerro Porteno champions. The playoff against 11th place Sportivo Luqueno v Tembetary (4-4, 2-2, 3-1; Tembetary relegated) is in the playoff file; the promotion/relegation playoff Rubio Nu v Sportivo Luqueno (2-1, 1-1; Rubio Nu promoted) is not staged (Rubio Nu is not a participant). Table equals the rows for all 11 clubs."
+    },
+    {
+      "id": "copa-libertadores-1963",
+      "competition": "copa-libertadores",
+      "name": "1963 Copa Libertadores",
+      "participants": [
+        "alianza-lima",
+        "boca-juniors",
+        "botafogo-football-club",
+        "curcc",
+        "everest-guayaquil",
+        "millonarios",
+        "olimpia-asuncion",
+        "santos-futebol-clube",
+        "universidad-de-chile"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa63.html"
+      ],
+      "notes": "RP-14in-c: 9 clubs, 20 match rows in copalibertadores_1963.csv (groups G1-G3 of two or three clubs, semi-final ties SF-A/SF-B, final F two legs). Santos (holders, bye to the semi-finals) winners 5-3 on aggregate over Boca Juniors. Group 1, Botafogo v Millonarios (31 July, Rio de Janeiro) was not played: Millonarios, already eliminated, paid a USD 4,500 fine instead of travelling and Botafogo got the points, no goals; the row is staged with blank goals. Wikipedia and RSSSF agree on every date and score. Final first leg attendance: RSSSF 55,000, Wikipedia 100,000, so the cell is blank; second leg 50,000 agrees (RSSSF La Bombonera, Wikipedia Estadio Camilo Cichero, same ground, staged as Buenos Aires). Semi-final first leg Santos v Botafogo: Wikipedia names Sao Paulo, RSSSF no venue. RSSSF prints no venues for groups or semi-finals, so those are Wikipedia's. Clubs: Penarol = curcc; Botafogo = botafogo-football-club (the 1904 football club, merged with the rowing club in 1942 into Botafogo de Futebol e Regatas, treated as continuous); Everest = everest-guayaquil (Guayaquil club staged by R-881, same city and name)."
     }
   ]
 }

@@ -6,7 +6,18 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for albion-rovers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+    "notes": "Generated ground for albion-rovers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "alloa-athletic-ground-1965",
@@ -15,7 +26,18 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for alloa-athletic 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+    "notes": "Generated ground for alloa-athletic 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "altrincham-ground",
@@ -33,7 +55,18 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for arbroath 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+    "notes": "Generated ground for arbroath 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "ayr-united-ground-1965",
@@ -42,7 +75,18 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for ayr-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+    "notes": "Generated ground for ayr-united 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 16000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "barnet-1965-ground",
@@ -89,7 +133,6 @@
     ],
     "notes": "R-329: no capacity printed; no coordinates read. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1932,
-    "capacity": 10000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -100,7 +143,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 10000
   },
   {
     "id": "brechin-city-ground-1965",
@@ -123,12 +167,12 @@
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 8000,
+        "capacity": 17500,
         "confidence": "placeholder",
         "sources": [
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
     ]
   },
@@ -142,7 +186,6 @@
       "https://en.wikipedia.org/wiki/Carlisle_United_F.C."
     ],
     "notes": "R-111: certified capacity 17,949 now (once 27,500); record 27,603 (Middlesbrough, FA Cup fifth round, 7 February 1970); the original wooden grandstand burned down in 1953. The 1920s capacity, rent and landlord are not on the pages. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -153,7 +196,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 10000
   },
   {
     "id": "burton-albion-1965-ground",
@@ -173,7 +217,6 @@
       "https://en.wikipedia.org/wiki/Carrow_Road"
     ],
     "notes": "R-786: infobox Opened 1935, tenant Norwich City (1935-present); capacity not read. Unverified. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -184,7 +227,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 10000
   },
   {
     "id": "celtic-park-1892",
@@ -264,7 +308,6 @@
       "https://en.wikipedia.org/wiki/Dundee_F.C."
     ],
     "notes": "R-77: no exact opening date, first match or early capacity on the pages. Dundee's first League game was 12 Aug 1893 at West Craigie Park (3-3 v Rangers); the early home was Carolina Port (not staged). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -275,7 +318,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 3000
   },
   {
     "id": "east-end-park",
@@ -285,7 +329,6 @@
       "https://en.wikipedia.org/wiki/Dunfermline_Athletic_F.C."
     ],
     "notes": "R-66: opening date and capacity not given on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -296,7 +339,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 3000
   },
   {
     "id": "east-fife-ground-1965",
@@ -305,7 +349,18 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for east-fife 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+    "notes": "Generated ground for east-fife 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "easter-road",
@@ -316,7 +371,6 @@
       "https://en.wikipedia.org/wiki/Easter_Road"
     ],
     "notes": "R-77: in 1902 Hibs considered moving to Aberdeen; in 1909 work began on a Piershill ground but a North British Railway court order let a railway be built over it. A 25-year lease came only in 1922; the 1924 rebuild raised capacity to 45,000. The page does not mention Powderhall as a former Hibs ground. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -327,7 +381,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 3000
   },
   {
     "id": "elgin-city-fc-ground",
@@ -346,18 +401,18 @@
       "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
     ],
     "notes": "R-116: opening date and the 1930s capacity are not on the page read; no rent or coordinates read. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000,
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 8000,
+        "capacity": 16500,
         "confidence": "placeholder",
         "sources": [
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 10000
   },
   {
     "id": "fir-park",
@@ -369,7 +424,6 @@
       "https://en.wikipedia.org/wiki/Motherwell_F.C."
     ],
     "notes": "R-77: opened 1895 on the stadium page, but the page also says the move was in 1896 and the club page says 'up until 1895'; 1895 used. Capacity about 35,000 before 1977 (record 35,632, a 1951-52 Scottish Cup replay v Rangers). Lord Hamilton's racing colours, claret and amber, became the club's in 1913 (replacing blue). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -380,7 +434,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 3000
   },
   {
     "id": "fleetwood-1965-ground",
@@ -491,6 +546,29 @@
     "notes": "Generated ground for hamilton-academical 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 4. Replace when RP-30 finds it."
   },
   {
+    "id": "hampden-park-1903",
+    "name": "Hampden Park (third)",
+    "opened": 1903,
+    "ownedByClub": true,
+    "description": "Queen's Park's third Hampden, bought in November 1899 (12 acres off Somerville Drive, from Henry Erskine Gordon) and opened 31 October 1903 with a League game, Queen's Park 1-0 Celtic. James Miller designed the twin stands, Archibald Leitch the terracing shaped from the natural slopes. Over 100,000 at opening.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hampden_Park"
+    ],
+    "notes": "R-77: capacity given only as 'over 100,000' at opening (peak about 150,000 by 1937, so no figure staged). Records: 1904 Scottish Cup final 64,672; Scotland v England 1906 102,741, 1908 121,452, 1912 127,307; the two 1909 Old Firm final matches about 131,000 combined; a fire destroyed the pavilion in 1914. The second Hampden (hampden-park-1884) became Third Lanark's Cathkin Park. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ],
+    "capacity": 3000
+  },
+  {
     "id": "hendon-1965-ground",
     "name": "Hendon ground",
     "capacity": 3000,
@@ -574,18 +652,18 @@
       "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
     ],
     "notes": "R-66: opening date and capacity not given on the page. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000,
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 18500,
+        "capacity": 9000,
         "confidence": "placeholder",
         "sources": [
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 3000
   },
   {
     "id": "oxford-united-ground-1965",
@@ -633,7 +711,6 @@
       "https://en.wikipedia.org/wiki/Torquay_United_F.C."
     ],
     "notes": "R-111: capacity 6,200 at present (about 3,000 seated); record 21,908 (Huddersfield Town, FA Cup fourth round, 29 January 1955). The 1920s capacity and rent are not on the pages; the land is owned by the local council (undated). START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -644,7 +721,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 10000
   },
   {
     "id": "portman-road",
@@ -656,7 +734,6 @@
     ],
     "notes": "Capacity then not given. R-23: Ipswich moved there in 1884 from Broomhill Park. The land belongs to the borough council; no 1880s-90s landlord, capacity or rent given. START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1884,
-    "capacity": 10000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -667,7 +744,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 10000
   },
   {
     "id": "queen-of-the-south-ground-1965",
@@ -676,7 +754,18 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for queen-of-the-south 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+    "notes": "Generated ground for queen-of-the-south 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "raith-rovers-ground-1965",
@@ -685,7 +774,18 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for raith-rovers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+    "notes": "Generated ground for raith-rovers 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "recreation-ground-aldershot",
@@ -695,7 +795,6 @@
       "https://en.wikipedia.org/wiki/Aldershot_F.C."
     ],
     "notes": "R-119: the page gives no opening date or coordinates for the ground (the 7,100 capacity printed on the Aldershot Town page applies to the present club), so none is recorded. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -706,7 +805,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 10000
   },
   {
     "id": "romford-1965-ground",
@@ -725,6 +825,27 @@
       "https://en.wikipedia.org/wiki/Ross_County_F.C."
     ],
     "notes": "START-89: generated ground for ross-county 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "rugby-park",
+    "name": "Rugby Park",
+    "description": "Ground of kilmarnock in 1965-66. Record attendance: 35995 on 10 March 1962 (v Rangers) Floodlights: Floodlights began operating at Rugby Park on 28 October 1953.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rugby_Park"
+    ],
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s; new grandstand 1961 'to accommodate 4,000 spectators' (stand figure). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "capacity": 3000
   },
   {
     "id": "scarborough-1965-ground",
@@ -752,7 +873,6 @@
       "https://en.wikipedia.org/wiki/Chester_City_F.C."
     ],
     "notes": "R-116: the page gives no opening date, capacity or rent for Sealand Road (the 6,500 capacity on the page is the later Deva Stadium); no coordinates read. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -763,7 +883,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 10000
   },
   {
     "id": "selkirk-1965-ground",
@@ -801,18 +922,18 @@
       "https://en.wikipedia.org/wiki/Southend_Stadium"
     ],
     "notes": "R-786: infobox Opened 15 April 1933, Closed 26 December 1985; capacity not read. Unverified. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000,
     "capacityHistory": [
       {
         "from": 1965,
-        "capacity": 7000,
+        "capacity": 15500,
         "confidence": "placeholder",
         "sources": [
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 10000
   },
   {
     "id": "st-johnstone-ground-1965",
@@ -821,7 +942,18 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for st-johnstone 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+    "notes": "Generated ground for st-johnstone 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 30000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "stenhousemuir-ground-1965",
@@ -839,7 +971,18 @@
     "sources": [
       "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
     ],
-    "notes": "Generated ground for stirling-albion-fc 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+    "notes": "Generated ground for stirling-albion-fc 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 28500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "stranraer-fc-ground-1965",
@@ -871,6 +1014,27 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
     ]
+  },
+  {
+    "id": "victoria-ground-stoke",
+    "name": "Victoria Ground (Stoke)",
+    "description": "Ground of stoke in 1965-66. Record attendance: 51380 on 29 March 1937 (v Arsenal) Floodlights: Floodlights installed 1956; official switch-on friendly 10 October 1956.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground"
+    ],
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s (undated infobox figure only). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 39500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "capacity": 10000
   },
   {
     "id": "wealdstone-1965-ground",

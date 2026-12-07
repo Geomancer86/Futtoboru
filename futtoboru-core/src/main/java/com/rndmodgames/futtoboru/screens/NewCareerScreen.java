@@ -56,6 +56,7 @@ import com.rndmodgames.futtoboru.system.newgame.RpgPicks;
 import com.rndmodgames.futtoboru.system.newgame.Detail;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetailPlan;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
+import com.rndmodgames.futtoboru.system.newgame.RegenShare;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
@@ -140,6 +141,14 @@ public class NewCareerScreen implements Screen {
     // W-01: the world setting dial and its why line
     private ShellChoice worldModeChoice;
     private Label worldModeWhy;
+    // RG-7: the regen controls
+    private ShellChoice regensChoice;
+    private ShellChoice regenShareChoice;
+    private Label regenWhy;
+    /** RG-11: the archive boxes of the World step, by archive id */
+    private final java.util.Map<String, VisCheckBox> regenArchiveBoxes = new java.util.LinkedHashMap<>();
+    private ShellChoice hypeChoice; // RG-7b
+    private Label hypeWhy;
     /** W-11: the Sandbox rule book panel, filled only while the world setting is Sandbox */
     private VisTable ruleBook;
     // DIFF-01: the difficulty dial, its why line and the live table of modifier rows
@@ -767,6 +776,64 @@ public class NewCareerScreen implements Screen {
         anachronismHint.setName("anachronism-hint");
         anachronismHint.setWrap(true);
         shareWidth(content.add(anachronismHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // RG-7 (REGENS section 7): regens on or off, how many of the newcomers they are, and how far back templates reach
+        content.add(caption("regen_title")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+        regensChoice = skin.segmented(new String[] { text("regen_on"), text("regen_off") }, choices.regens() ? 0 : 1,
+                index -> pickRegens(index == 0));
+        regensChoice.setName("regens-choice");
+        content.add(regensChoice).left().row();
+        RegenShare[] shares = RegenShare.values();
+        String[] shareLabels = new String[shares.length];
+        for (int i = 0; i < shares.length; i++) {
+            shareLabels[i] = text(shares[i].labelKey());
+        }
+        content.add(caption("regen_share")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
+        regenShareChoice = skin.segmented(shareLabels, choices.regenShare().ordinal(),
+                index -> pickRegenShare(RegenShare.values()[index]));
+        regenShareChoice.setName("regen-share-dial");
+        content.add(regenShareChoice).left().row();
+        regenWhy = new WrapLabel(regenWhyText(), skin.smallDimStyle);
+        regenWhy.setName("regen-why");
+        regenWhy.setWrap(true);
+        shareWidth(content.add(regenWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
+        // RG-11 (REGENS Q3): the archives of the mod folder, each opt-in for this career (shown only when installed)
+        regenArchiveBoxes.clear();
+        java.util.List<com.rndmodgames.futtoboru.engine.regen.RegenArchives.Archive> archives =
+                com.rndmodgames.futtoboru.engine.regen.RegenArchives.installed();
+        if (!archives.isEmpty()) {
+            content.add(caption("regen_archives")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"))
+                    .row();
+            for (com.rndmodgames.futtoboru.engine.regen.RegenArchives.Archive a : archives) {
+                final String id = a.id();
+                final VisCheckBox box = new VisCheckBox(com.rndmodgames.localization.LanguageModLoader
+                        .format("regen_archive_item", a.title(), a.profiles().size()));
+                box.setName("regen-archive-" + id);
+                box.setProgrammaticChangeEvents(false);
+                box.setChecked(choices.regenArchives().contains(id));
+                box.setUserObject(a.profiles().isEmpty()); // an archive that loaded no profile stays greyed
+                box.setDisabled(!choices.regens() || a.profiles().isEmpty());
+                box.addListener(changed(() -> pickRegenArchive(id, box.isChecked())));
+                regenArchiveBoxes.put(id, box);
+                box.getLabel().setWrap(true); // a long modder's title wraps inside the column
+                box.getLabelCell().growX();
+                shareWidth(content.add(box), UiTheme.size("newcareer.content.w")).left().row();
+            }
+            Label archivesHint = new WrapLabel(text("regen_archives_hint"), skin.smallDimStyle);
+            archivesHint.setName("regen-archives-hint");
+            archivesHint.setWrap(true);
+            shareWidth(content.add(archivesHint), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))
+                    .row();
+        }
+        // RG-7b (REGENS section 7): press hype, On by default
+        content.add(caption("hype_title")).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs")).row();
+        hypeChoice = skin.segmented(new String[] { text("regen_on"), text("regen_off") }, choices.hype() ? 0 : 1,
+                index -> pickHype(index == 0));
+        hypeChoice.setName("hype-choice");
+        content.add(hypeChoice).left().row();
+        hypeWhy = new WrapLabel(text("hype_why"), skin.smallDimStyle);
+        hypeWhy.setName("hype-why");
+        hypeWhy.setWrap(true);
+        shareWidth(content.add(hypeWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs")).row();
         // NG-WORLD (DIV-02): the world seed, drawn by default, rolled by the dice or typed to replay a world
         content.add(caption("newcareer_seed")).left().padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
         VisTable seedRow = new VisTable();
@@ -1203,6 +1270,9 @@ public class NewCareerScreen implements Screen {
         if (worldModeChoice != null) {
             worldModeChoice.select(choices.worldMode().ordinal());
         }
+        if (regenWhy != null) {
+            regenWhy.setText(regenWhyText()); // RG-7: the window follows the world setting
+        }
         fillRuleBook();
         if (worldModeWhy != null) {
             worldModeWhy.setText(worldModeWhyText());
@@ -1228,23 +1298,6 @@ public class NewCareerScreen implements Screen {
         return option.description();
     }
 
-    /** START65-13: the "laws of the day" line of a season card, or null when the era lists none. */
-    Label lawsLine(SeasonOption option) {
-        if (option.startDate() == null) {
-            return null;
-        }
-        java.util.List<String> rules = com.rndmodgames.futtoboru.engine.era.SeasonLaws.lines(
-                option.startDate().toLocalDate());
-        if (rules.isEmpty()) {
-            return null;
-        }
-        Label laws = new WrapLabel(LanguageModLoader.format("newcareer_season_laws", String.join(" ", rules)),
-                skin.smallDimStyle);
-        laws.setName("season-laws");
-        laws.setWrap(true);
-        return laws;
-    }
-
     /** ARG65-08: a start whose books are kept in its own money says so on its card (the second line, when the language has it) */
     private static String books(String seasonId) {
         String key = SEASON_BOOKS_KEY + seasonId;
@@ -1254,6 +1307,29 @@ public class NewCareerScreen implements Screen {
 
     /** the bundle key of a start season's books line ({@code newcareer_season_books_1965}) */
     static final String SEASON_BOOKS_KEY = "newcareer_season_books_";
+
+    /** START65-13: the "laws of the day" line of a season card, or null when the era lists none. */
+    Label lawsLine(SeasonOption option) {
+        if (option.startDate() == null) {
+            return null;
+        }
+        // ARG65-09: the laws of the card's own country (Argentina 1965 plays the AFA's rules, not England's)
+        String country = "england";
+        if (option.season() != null && option.season().getCountries() != null
+                && !option.season().getCountries().isEmpty() && option.season().getCountries().get(0) != null) {
+            country = option.season().getCountries().get(0).getDataId();
+        }
+        java.util.List<String> rules = com.rndmodgames.futtoboru.engine.era.SeasonLaws.lines(
+                option.startDate().toLocalDate(), country);
+        if (rules.isEmpty()) {
+            return null;
+        }
+        Label laws = new WrapLabel(LanguageModLoader.format("newcareer_season_laws", String.join(" ", rules)),
+                skin.smallDimStyle);
+        laws.setName("season-laws");
+        laws.setWrap(true);
+        return laws;
+    }
 
     /** START-89: the season cards in order (what the season step shows) */
     List<SeasonOption> seasonOptions() {
@@ -1371,6 +1447,75 @@ public class NewCareerScreen implements Screen {
     }
 
     /** TAC-13: the anachronism option ticked or cleared (tactic steps outside their era; fixed once the career begins) */
+    /** RG-7: regens on or off for the new world; the share dial and the why line follow */
+    void pickRegens(boolean on) {
+        choices.regens(on);
+        showRegens();
+    }
+
+    /** RG-7: the regen share picked (a share is kept even while regens are off) */
+    void pickRegenShare(RegenShare share) {
+        choices.regenShare(share);
+        showRegens();
+    }
+
+    /** RG-7b: press hype on or off for the new world */
+    void pickHype(boolean on) {
+        choices.hype(on);
+        if (hypeChoice != null) {
+            hypeChoice.select(on ? 0 : 1);
+        }
+        if (hypeWhy != null) {
+            if (on) {
+                hypeWhy.setText(text("hype_why"));
+            } else {
+                hypeWhy.setText(text("hype_why_off"));
+            }
+        }
+        if (summary != null) {
+            refresh();
+        }
+    }
+
+    /** RG-11: an archive of the mod folder opted into (or out of) for the new career */
+    void pickRegenArchive(String id, boolean on) {
+        choices.regenArchive(id, on);
+        showRegens();
+    }
+
+    private void showRegens() {
+        if (regensChoice != null) {
+            regensChoice.select(choices.regens() ? 0 : 1);
+        }
+        java.util.List<String> chosen = choices.regenArchives();
+        for (java.util.Map.Entry<String, VisCheckBox> e : regenArchiveBoxes.entrySet()) {
+            e.getValue().setChecked(chosen.contains(e.getKey()));
+            e.getValue().setDisabled(!choices.regens() || Boolean.TRUE.equals(e.getValue().getUserObject()));
+        }
+        if (regenShareChoice != null) {
+            regenShareChoice.select(choices.regenShare().ordinal());
+        }
+        if (regenWhy != null) {
+            regenWhy.setText(regenWhyText());
+        }
+        if (summary != null) {
+            refresh();
+        }
+    }
+
+    /** RG-7: the one-line help, and the template window the world setting gives ("up to 40 years back, same country") */
+    private String regenWhyText() {
+        if (!choices.regens()) {
+            return text("regen_why_off");
+        }
+        WorldMode mode = choices.worldMode();
+        int years = com.rndmodgames.futtoboru.engine.regen.Regens.windowYears(mode);
+        String window = years == 0 ? ""
+                : " " + com.rndmodgames.localization.LanguageModLoader.format("regen_window_years", years);
+        return text("regen_why") + " " + text(mode == WorldMode.SANDBOX ? "regen_window_sandbox"
+                : mode == WorldMode.LIVING_HISTORY ? "regen_window_living" : "regen_window_historical") + window;
+    }
+
     void pickAnachronism(boolean on) {
         choices.anachronism(on);
         if (summary != null) {

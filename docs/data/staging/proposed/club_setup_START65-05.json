@@ -6,8 +6,8 @@
     "ground": "anfield",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1964-65",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 43500,
     "capacitySource": {
@@ -20,11 +20,9 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Anfield"
       ]
     }
   },
@@ -35,8 +33,8 @@
     "ground": "elland-road",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1964-65",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 39000,
     "capacitySource": {
@@ -49,11 +47,9 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Elland_Road"
       ]
     }
   },
@@ -64,8 +60,8 @@
     "ground": "turf-moor",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1961-62",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 39500,
     "capacitySource": {
@@ -78,11 +74,9 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Turf_Moor"
       ]
     }
   },
@@ -93,8 +87,8 @@
     "ground": "old-trafford",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1962-63",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 39500,
     "capacitySource": {
@@ -107,11 +101,9 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Old_Trafford"
       ]
     }
   },
@@ -122,8 +114,8 @@
     "ground": "stamford-bridge",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 34500,
     "capacitySource": {
@@ -151,25 +143,21 @@
     "ground": "the-hawthorns",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1953-54",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
-    "capacity": 40500,
+    "capacity": 50000,
     "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/The_Hawthorns"
       ]
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/The_Hawthorns"
       ]
     }
   },
@@ -180,8 +168,8 @@
     "ground": "celtic-park-1892",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1918-19",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 45500,
     "capacitySource": {
@@ -194,11 +182,9 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Celtic_Park"
       ]
     }
   },
@@ -209,8 +195,8 @@
     "ground": "ibrox-park-1899",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1918-19",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 44000,
     "capacitySource": {
@@ -223,11 +209,9 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Ibrox_Stadium"
       ]
     }
   },
@@ -238,8 +222,8 @@
     "ground": "filbert-street",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1962-63",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 36500,
     "capacitySource": {
@@ -252,18 +236,43 @@
     },
     "floodlights": true,
     "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Filbert_Street"
+      ]
+    }
+  },
+  {
+    "club": "stoke",
+    "band": 1,
+    "percentileWorld": 93.0,
+    "ground": "victoria-ground-stoke",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
+    },
+    "capacity": 39500,
+    "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
       "band": 1,
       "sources": [
         "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
       ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Victoria_Ground"
+      ]
     }
   },
   {
     "club": "ardwick",
     "band": 1,
-    "percentileWorld": 93.0,
+    "percentileWorld": 92.2,
     "ground": "maine-road",
     "groundSource": {
       "kind": "reused",
@@ -290,43 +299,14 @@
     }
   },
   {
-    "club": "stoke",
-    "band": 1,
-    "percentileWorld": 92.2,
-    "ground": "victoria-ground",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 39500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "tottenham-hotspur",
     "band": 1,
     "percentileWorld": 91.4,
     "ground": "white-hart-lane",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1962-63",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 42500,
     "capacitySource": {
@@ -339,11 +319,9 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/White_Hart_Lane"
       ]
     }
   },
@@ -354,8 +332,8 @@
     "ground": "bramall-lane",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 45500,
     "capacitySource": {
@@ -368,11 +346,9 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Bramall_Lane"
       ]
     }
   },
@@ -383,8 +359,8 @@
     "ground": "boleyn-ground-upton-park",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1964-65",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 44500,
     "capacitySource": {
@@ -412,8 +388,8 @@
     "ground": "goodison-park",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 35500,
     "capacitySource": {
@@ -426,25 +402,23 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Goodison_Park"
       ]
     }
   },
   {
-    "club": "southampton",
+    "club": "kilmarnock",
     "band": 1,
     "percentileWorld": 88.3,
-    "ground": "the-dell-southampton",
+    "ground": "rugby-park",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
-    "capacity": 41000,
+    "capacity": 44500,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -455,23 +429,21 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Rugby_Park"
       ]
     }
   },
   {
-    "club": "bristol-city",
+    "club": "sheffield-wednesday",
     "band": 1,
     "percentileWorld": 87.5,
-    "ground": "ashton-gate",
+    "ground": "owlerton-hillsborough",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 42000,
     "capacitySource": {
@@ -522,16 +494,95 @@
     }
   },
   {
-    "club": "kilmarnock",
+    "club": "newcastle-united",
     "band": 1,
     "percentileWorld": 85.9,
-    "ground": "rugby-park-1877",
+    "ground": "st-james-park-newcastle",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1913-14",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
-    "capacity": 44500,
+    "capacity": 42500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 1,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_James%27_Park"
+      ]
+    }
+  },
+  {
+    "club": "sunderland",
+    "band": 1,
+    "percentileWorld": 85.2,
+    "ground": "roker-park",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
+    },
+    "capacity": 40310,
+    "capacitySource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Roker_Park"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Roker_Park"
+      ]
+    }
+  },
+  {
+    "club": "southampton",
+    "band": 1,
+    "percentileWorld": 84.4,
+    "ground": "the-dell-southampton",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
+    },
+    "capacity": 41000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 1,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+      ]
+    }
+  },
+  {
+    "club": "blackpool",
+    "band": 1,
+    "percentileWorld": 83.6,
+    "ground": "bloomfield-road",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
+    },
+    "capacity": 35500,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -551,10 +602,10 @@
     }
   },
   {
-    "club": "sheffield-wednesday",
+    "club": "bristol-city",
     "band": 1,
-    "percentileWorld": 85.2,
-    "ground": "owlerton-hillsborough",
+    "percentileWorld": 82.8,
+    "ground": "ashton-gate",
     "groundSource": {
       "kind": "reused",
       "fromSeason": "1938-39",
@@ -580,130 +631,14 @@
     }
   },
   {
-    "club": "newcastle-united",
-    "band": 1,
-    "percentileWorld": 84.4,
-    "ground": "st-james-park-newcastle",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1954-55",
-      "confidence": "unverified"
-    },
-    "capacity": 42500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "sunderland",
-    "band": 1,
-    "percentileWorld": 83.6,
-    "ground": "roker-park",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 34000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "coventry-city",
-    "band": 1,
-    "percentileWorld": 82.8,
-    "ground": "highfield-road-coventry",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 43500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "blackpool",
-    "band": 1,
-    "percentileWorld": 82.0,
-    "ground": "bloomfield-road",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1952-53",
-      "confidence": "unverified"
-    },
-    "capacity": 35500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "fulham",
     "band": 1,
-    "percentileWorld": 81.2,
+    "percentileWorld": 82.0,
     "ground": "craven-cottage",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 43000,
     "capacitySource": {
@@ -716,23 +651,21 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Craven_Cottage"
       ]
     }
   },
   {
     "club": "dunfermline-athletic",
     "band": 1,
-    "percentileWorld": 80.5,
+    "percentileWorld": 81.2,
     "ground": "east-end-park",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1991-92",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 43000,
     "capacitySource": {
@@ -756,12 +689,12 @@
   {
     "club": "nottingham-forest",
     "band": 1,
-    "percentileWorld": 79.7,
+    "percentileWorld": 80.5,
     "ground": "city-ground-nottingham",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1958-59",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 45500,
     "capacitySource": {
@@ -774,52 +707,21 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/City_Ground"
       ]
     }
   },
   {
     "club": "dundee-united",
     "band": 1,
-    "percentileWorld": 78.9,
+    "percentileWorld": 79.7,
     "ground": "tannadice-park",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1990-91",
-      "confidence": "unverified"
-    },
-    "capacity": 42000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "wolverhampton-wanderers",
-    "band": 1,
-    "percentileWorld": 78.1,
-    "ground": "molineux",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1959-60",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 42000,
     "capacitySource": {
@@ -843,12 +745,12 @@
   {
     "club": "royal-arsenal",
     "band": 1,
-    "percentileWorld": 77.3,
+    "percentileWorld": 78.9,
     "ground": "highbury",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1951-52",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 37500,
     "capacitySource": {
@@ -861,23 +763,21 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Arsenal_Stadium"
       ]
     }
   },
   {
     "club": "aston-villa",
     "band": 1,
-    "percentileWorld": 76.6,
+    "percentileWorld": 78.1,
     "ground": "villa-park",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1956-57",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 44500,
     "capacitySource": {
@@ -890,25 +790,23 @@
     },
     "floodlights": true,
     "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 1,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Villa_Park"
       ]
     }
   },
   {
-    "club": "huddersfield-town",
+    "club": "coventry-city",
     "band": 1,
-    "percentileWorld": 75.8,
-    "ground": "leeds-road",
+    "percentileWorld": 77.3,
+    "ground": "highfield-road-coventry",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
-    "capacity": 36000,
+    "capacity": 43500,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -930,12 +828,12 @@
   {
     "club": "northampton-town",
     "band": 1,
-    "percentileWorld": 75.0,
+    "percentileWorld": 76.6,
     "ground": "county-ground-northampton",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 44500,
     "capacitySource": {
@@ -958,15 +856,71 @@
   },
   {
     "club": "millwall-athletic",
-    "band": 2,
-    "percentileWorld": 74.2,
+    "band": 1,
+    "percentileWorld": 75.8,
     "ground": "the-den-1910",
     "groundSource": {
       "kind": "reused",
       "fromSeason": "1938-39",
       "confidence": "unverified"
     },
-    "capacity": 28500,
+    "capacity": 40500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 1,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 1,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "band": 1,
+    "percentileWorld": 75.0,
+    "ground": "molineux",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
+    },
+    "capacity": 42000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 1,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Molineux_Stadium"
+      ]
+    }
+  },
+  {
+    "club": "huddersfield-town",
+    "band": 2,
+    "percentileWorld": 74.2,
+    "ground": "leeds-road",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 25500,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -986,9 +940,90 @@
     }
   },
   {
-    "club": "rotherham-united",
+    "club": "heart-of-midlothian",
     "band": 2,
     "percentileWorld": 73.4,
+    "ground": "tynecastle-park",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
+    },
+    "capacity": 31000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tynecastle_Park"
+      ]
+    }
+  },
+  {
+    "club": "hibernian",
+    "band": 2,
+    "percentileWorld": 72.7,
+    "ground": "easter-road",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
+    },
+    "capacity": 29500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Easter_Road"
+      ]
+    }
+  },
+  {
+    "club": "aberdeen",
+    "band": 2,
+    "percentileWorld": 71.9,
+    "ground": "pittodrie",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
+    },
+    "capacity": 24000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+      ]
+    }
+  },
+  {
+    "club": "rotherham-united",
+    "band": 2,
+    "percentileWorld": 71.1,
     "ground": "millmoor",
     "groundSource": {
       "kind": "reused",
@@ -1015,38 +1050,9 @@
     }
   },
   {
-    "club": "heart-of-midlothian",
-    "band": 2,
-    "percentileWorld": 72.7,
-    "ground": "tynecastle-park",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1918-19",
-      "confidence": "unverified"
-    },
-    "capacity": 31000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "derby-county",
     "band": 2,
-    "percentileWorld": 71.9,
+    "percentileWorld": 70.3,
     "ground": "baseball-ground-derby",
     "groundSource": {
       "kind": "reused",
@@ -1073,98 +1079,9 @@
     }
   },
   {
-    "club": "ayr-united",
-    "band": 2,
-    "percentileWorld": 71.1,
-    "ground": "ayr-united-ground-1965",
-    "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "capacity": 26000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "hibernian",
-    "band": 2,
-    "percentileWorld": 70.3,
-    "ground": "easter-road",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1991-92",
-      "confidence": "unverified"
-    },
-    "capacity": 29500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "aberdeen",
-    "band": 2,
-    "percentileWorld": 69.5,
-    "ground": "pittodrie",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1913-14",
-      "confidence": "unverified"
-    },
-    "capacity": 24000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "crystal-palace",
     "band": 2,
-    "percentileWorld": 68.8,
+    "percentileWorld": 69.5,
     "ground": "selhurst-park",
     "groundSource": {
       "kind": "reused",
@@ -1193,7 +1110,7 @@
   {
     "club": "small-heath",
     "band": 2,
-    "percentileWorld": 68.0,
+    "percentileWorld": 68.8,
     "ground": "st-andrews-birmingham",
     "groundSource": {
       "kind": "reused",
@@ -1201,6 +1118,35 @@
       "confidence": "unverified"
     },
     "capacity": 27500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "falkirk",
+    "band": 2,
+    "percentileWorld": 68.0,
+    "ground": "brockville-park",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1913-14",
+      "confidence": "unverified"
+    },
+    "capacity": 30500,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1249,9 +1195,38 @@
     }
   },
   {
-    "club": "portsmouth",
+    "club": "dundee",
     "band": 2,
     "percentileWorld": 66.4,
+    "ground": "dens-park",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
+    },
+    "capacity": 26500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "portsmouth",
+    "band": 2,
+    "percentileWorld": 65.6,
     "ground": "fratton-park",
     "groundSource": {
       "kind": "reused",
@@ -1278,241 +1253,9 @@
     }
   },
   {
-    "club": "airdrieonians",
-    "band": 2,
-    "percentileWorld": 65.6,
-    "ground": "broomfield-park",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1913-14",
-      "confidence": "unverified"
-    },
-    "capacity": 28500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "carlisle-united",
-    "band": 2,
-    "percentileWorld": 64.8,
-    "ground": "brunton-park",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 28500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "falkirk",
-    "band": 2,
-    "percentileWorld": 64.1,
-    "ground": "brockville-park",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1913-14",
-      "confidence": "unverified"
-    },
-    "capacity": 30500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "preston-north-end",
-    "band": 2,
-    "percentileWorld": 63.3,
-    "ground": "deepdale",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1963-64",
-      "confidence": "unverified"
-    },
-    "capacity": 25000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "charlton-athletic",
-    "band": 2,
-    "percentileWorld": 62.5,
-    "ground": "the-valley-charlton",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1946-47",
-      "confidence": "unverified"
-    },
-    "capacity": 31500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "plymouth-argyle",
-    "band": 2,
-    "percentileWorld": 61.7,
-    "ground": "home-park-plymouth",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 31000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "ipswich-town",
-    "band": 2,
-    "percentileWorld": 60.9,
-    "ground": "portman-road",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 25500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "dundee",
-    "band": 2,
-    "percentileWorld": 60.2,
-    "ground": "dens-park",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "2002-03",
-      "confidence": "unverified"
-    },
-    "capacity": 26500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "partick-thistle",
     "band": 2,
-    "percentileWorld": 59.4,
+    "percentileWorld": 64.8,
     "ground": "partick-thistle-ground-1965",
     "groundSource": {
       "kind": "generated",
@@ -1541,67 +1284,9 @@
     }
   },
   {
-    "club": "bolton-wanderers",
-    "band": 2,
-    "percentileWorld": 58.6,
-    "ground": "burnden-park",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1957-58",
-      "confidence": "unverified"
-    },
-    "capacity": 29500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "queens-park-rangers",
-    "band": 2,
-    "percentileWorld": 57.8,
-    "ground": "loftus-road",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 27500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "clyde",
     "band": 2,
-    "percentileWorld": 57.0,
+    "percentileWorld": 64.1,
     "ground": "barrowfield-park",
     "groundSource": {
       "kind": "reused",
@@ -1630,14 +1315,41 @@
   {
     "club": "motherwell",
     "band": 2,
-    "percentileWorld": 56.2,
+    "percentileWorld": 63.3,
     "ground": "fir-park",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1990-91",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 32000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fir_Park"
+      ]
+    }
+  },
+  {
+    "club": "queens-park-rangers",
+    "band": 2,
+    "percentileWorld": 62.5,
+    "ground": "loftus-road",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 27500,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1657,18 +1369,16 @@
     }
   },
   {
-    "club": "east-fife",
+    "club": "carlisle-united",
     "band": 2,
-    "percentileWorld": 55.5,
-    "ground": "east-fife-ground-1965",
+    "percentileWorld": 61.7,
+    "ground": "brunton-park",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
     },
-    "capacity": 31500,
+    "capacity": 28500,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1690,14 +1400,128 @@
   {
     "club": "blackburn-rovers",
     "band": 2,
-    "percentileWorld": 54.7,
+    "percentileWorld": 60.9,
     "ground": "ewood-park",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1959-60",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 29000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ewood_Park"
+      ]
+    }
+  },
+  {
+    "club": "preston-north-end",
+    "band": 2,
+    "percentileWorld": 60.2,
+    "ground": "deepdale",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1963-64",
+      "confidence": "unverified"
+    },
+    "capacity": 25000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "charlton-athletic",
+    "band": 2,
+    "percentileWorld": 59.4,
+    "ground": "the-valley-charlton",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1946-47",
+      "confidence": "unverified"
+    },
+    "capacity": 31500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "plymouth-argyle",
+    "band": 2,
+    "percentileWorld": 58.6,
+    "ground": "home-park-plymouth",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 31000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "ipswich-town",
+    "band": 2,
+    "percentileWorld": 57.8,
+    "ground": "portman-road",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 25500,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1719,7 +1543,7 @@
   {
     "club": "scunthorpe-united",
     "band": 2,
-    "percentileWorld": 53.9,
+    "percentileWorld": 57.0,
     "ground": "scunthorpe-united-ground-1965",
     "groundSource": {
       "kind": "generated",
@@ -1748,18 +1572,16 @@
     }
   },
   {
-    "club": "queen-of-the-south",
+    "club": "bolton-wanderers",
     "band": 2,
-    "percentileWorld": 53.1,
-    "ground": "queen-of-the-south-ground-1965",
+    "percentileWorld": 56.2,
+    "ground": "burnden-park",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "1957-58",
+      "confidence": "unverified"
     },
-    "capacity": 32000,
+    "capacity": 29500,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1781,7 +1603,7 @@
   {
     "club": "workington",
     "band": 2,
-    "percentileWorld": 52.3,
+    "percentileWorld": 55.5,
     "ground": "workington-ground-1965",
     "groundSource": {
       "kind": "generated",
@@ -1810,38 +1632,9 @@
     }
   },
   {
-    "club": "bury",
-    "band": 2,
-    "percentileWorld": 51.6,
-    "ground": "gigg-lane",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 27000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "new-brompton",
     "band": 2,
-    "percentileWorld": 50.8,
+    "percentileWorld": 54.7,
     "ground": "priestfield-new-brompton",
     "groundSource": {
       "kind": "reused",
@@ -1870,7 +1663,7 @@
   {
     "club": "reading",
     "band": 2,
-    "percentileWorld": 50.0,
+    "percentileWorld": 53.9,
     "ground": "elm-park-reading",
     "groundSource": {
       "kind": "reused",
@@ -1878,6 +1671,155 @@
       "confidence": "unverified"
     },
     "capacity": 25500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "stirling-albion-fc",
+    "band": 2,
+    "percentileWorld": 53.1,
+    "ground": "stirling-albion-fc-ground-1965",
+    "groundSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "capacity": 28500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "bury",
+    "band": 2,
+    "percentileWorld": 52.3,
+    "ground": "gigg-lane",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 27000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "swindon-town",
+    "band": 2,
+    "percentileWorld": 51.6,
+    "ground": "county-ground-swindon",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 32000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "walsall",
+    "band": 2,
+    "percentileWorld": 50.8,
+    "ground": "fellows-park-walsall",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 32000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 2,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "st-johnstone",
+    "band": 2,
+    "percentileWorld": 50.0,
+    "ground": "st-johnstone-ground-1965",
+    "groundSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "capacity": 30000,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1926,10 +1868,10 @@
     }
   },
   {
-    "club": "stirling-albion-fc",
+    "club": "oxford-united",
     "band": 3,
     "percentileWorld": 48.4,
-    "ground": "stirling-albion-fc-ground-1965",
+    "ground": "oxford-united-ground-1965",
     "groundSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1937,7 +1879,7 @@
         "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
       ]
     },
-    "capacity": 17500,
+    "capacity": 18000,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1946,7 +1888,7 @@
         "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
       ]
     },
-    "floodlights": false,
+    "floodlights": true,
     "floodlightsSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1986,249 +1928,9 @@
     }
   },
   {
-    "club": "swindon-town",
-    "band": 3,
-    "percentileWorld": 46.9,
-    "ground": "county-ground-swindon",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 19500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "walsall",
-    "band": 3,
-    "percentileWorld": 46.1,
-    "ground": "fellows-park-walsall",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 19500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "doncaster-rovers",
-    "band": 3,
-    "percentileWorld": 45.3,
-    "ground": "belle-vue-doncaster",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 16500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "darlington",
-    "band": 3,
-    "percentileWorld": 44.5,
-    "ground": "feethams",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 18000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "albion-rovers",
-    "band": 3,
-    "percentileWorld": 43.4,
-    "ground": "albion-rovers-ground-1965",
-    "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "capacity": 18500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "raith-rovers",
-    "band": 3,
-    "percentileWorld": 43.4,
-    "ground": "raith-rovers-ground-1965",
-    "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "capacity": 17500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "st-johnstone",
-    "band": 3,
-    "percentileWorld": 42.2,
-    "ground": "st-johnstone-ground-1965",
-    "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "capacity": 18500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "oxford-united",
-    "band": 3,
-    "percentileWorld": 41.4,
-    "ground": "oxford-united-ground-1965",
-    "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "capacity": 18000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "shrewsbury-town",
     "band": 3,
-    "percentileWorld": 40.6,
+    "percentileWorld": 46.9,
     "ground": "amblers-field-shrewsbury",
     "groundSource": {
       "kind": "reused",
@@ -2257,7 +1959,7 @@
   {
     "club": "grimsby-town",
     "band": 3,
-    "percentileWorld": 39.8,
+    "percentileWorld": 46.1,
     "ground": "blundell-park",
     "groundSource": {
       "kind": "reused",
@@ -2286,7 +1988,7 @@
   {
     "club": "peterborough-united",
     "band": 3,
-    "percentileWorld": 39.1,
+    "percentileWorld": 45.3,
     "ground": "peterborough-united-ground-1965",
     "groundSource": {
       "kind": "generated",
@@ -2315,9 +2017,214 @@
     }
   },
   {
+    "club": "doncaster-rovers",
+    "band": 3,
+    "percentileWorld": 44.5,
+    "ground": "belle-vue-doncaster",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 16500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "st-mirren",
+    "band": 3,
+    "percentileWorld": 43.8,
+    "ground": "west-march",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1912-13",
+      "confidence": "unverified"
+    },
+    "capacity": 18500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "darlington",
+    "band": 3,
+    "percentileWorld": 43.0,
+    "ground": "feethams",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 18000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "brighton-and-hove-albion",
+    "band": 3,
+    "percentileWorld": 42.2,
+    "ground": "goldstone-ground",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 19000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "bristol-rovers",
+    "band": 3,
+    "percentileWorld": 41.4,
+    "ground": "eastville-stadium-bristol",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 16000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "greenock-morton",
+    "band": 3,
+    "percentileWorld": 40.6,
+    "ground": "greenock-morton-ground-1965",
+    "groundSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "capacity": 16500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "swansea-town",
+    "band": 3,
+    "percentileWorld": 39.8,
+    "ground": "vetch-field",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 17500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
     "club": "colchester-united",
     "band": 3,
-    "percentileWorld": 38.3,
+    "percentileWorld": 39.1,
     "ground": "colchester-united-ground-1965",
     "groundSource": {
       "kind": "generated",
@@ -2348,7 +2255,7 @@
   {
     "club": "luton-town",
     "band": 3,
-    "percentileWorld": 37.5,
+    "percentileWorld": 38.3,
     "ground": "kenilworth-road",
     "groundSource": {
       "kind": "reused",
@@ -2375,47 +2282,16 @@
     }
   },
   {
-    "club": "brighton-and-hove-albion",
+    "club": "afc-bournemouth",
     "band": 3,
-    "percentileWorld": 36.7,
-    "ground": "goldstone-ground",
+    "percentileWorld": 37.5,
+    "ground": "dean-court-bournemouth",
     "groundSource": {
       "kind": "reused",
       "fromSeason": "1938-39",
       "confidence": "unverified"
     },
-    "capacity": 19000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "alloa-athletic",
-    "band": 3,
-    "percentileWorld": 35.9,
-    "ground": "alloa-athletic-ground-1965",
-    "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "capacity": 16500,
+    "capacity": 15000,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2435,76 +2311,16 @@
     }
   },
   {
-    "club": "arbroath",
+    "club": "watford",
     "band": 3,
-    "percentileWorld": 35.2,
-    "ground": "arbroath-ground-1965",
-    "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "capacity": 15500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "st-mirren",
-    "band": 3,
-    "percentileWorld": 34.4,
-    "ground": "west-march",
+    "percentileWorld": 36.7,
+    "ground": "vicarage-road",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1912-13",
+      "fromSeason": "1938-39",
       "confidence": "unverified"
     },
-    "capacity": 18500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "cowdenbeath",
-    "band": 3,
-    "percentileWorld": 33.2,
-    "ground": "north-end-park-cowdenbeath",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1901-02",
-      "confidence": "unverified"
-    },
-    "capacity": 18500,
+    "capacity": 19000,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2526,7 +2342,7 @@
   {
     "club": "tranmere-rovers",
     "band": 3,
-    "percentileWorld": 33.2,
+    "percentileWorld": 35.9,
     "ground": "prenton-park",
     "groundSource": {
       "kind": "reused",
@@ -2555,7 +2371,7 @@
   {
     "club": "torquay-united",
     "band": 3,
-    "percentileWorld": 32.0,
+    "percentileWorld": 35.2,
     "ground": "plainmoor",
     "groundSource": {
       "kind": "reused",
@@ -2582,103 +2398,14 @@
     }
   },
   {
-    "club": "bristol-rovers",
+    "club": "mansfield-town",
     "band": 3,
-    "percentileWorld": 31.2,
-    "ground": "eastville-stadium-bristol",
+    "percentileWorld": 34.4,
+    "ground": "field-mill-mansfield",
     "groundSource": {
       "kind": "reused",
       "fromSeason": "1938-39",
       "confidence": "unverified"
-    },
-    "capacity": 16000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "swansea-town",
-    "band": 3,
-    "percentileWorld": 30.5,
-    "ground": "vetch-field",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 17500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "montrose",
-    "band": 3,
-    "percentileWorld": 29.7,
-    "ground": "links-park-1887",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1891-92",
-      "confidence": "unverified"
-    },
-    "capacity": 19000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 3,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "greenock-morton",
-    "band": 3,
-    "percentileWorld": 28.9,
-    "ground": "greenock-morton-ground-1965",
-    "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
     },
     "capacity": 16500,
     "capacitySource": {
@@ -2700,16 +2427,16 @@
     }
   },
   {
-    "club": "afc-bournemouth",
+    "club": "oldham-athletic",
     "band": 3,
-    "percentileWorld": 28.1,
-    "ground": "dean-court-bournemouth",
+    "percentileWorld": 33.6,
+    "ground": "boundary-park",
     "groundSource": {
       "kind": "reused",
       "fromSeason": "1938-39",
       "confidence": "unverified"
     },
-    "capacity": 15000,
+    "capacity": 14500,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2718,7 +2445,7 @@
         "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
       ]
     },
-    "floodlights": true,
+    "floodlights": false,
     "floodlightsSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2731,7 +2458,7 @@
   {
     "club": "chester",
     "band": 3,
-    "percentileWorld": 27.3,
+    "percentileWorld": 32.8,
     "ground": "sealand-road",
     "groundSource": {
       "kind": "reused",
@@ -2758,16 +2485,76 @@
     }
   },
   {
-    "club": "watford",
+    "club": "southend-united",
     "band": 3,
-    "percentileWorld": 26.6,
-    "ground": "vicarage-road",
+    "percentileWorld": 32.0,
+    "ground": "southend-stadium",
     "groundSource": {
       "kind": "reused",
       "fromSeason": "1938-39",
       "confidence": "unverified"
     },
-    "capacity": 19000,
+    "capacity": 15500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "clapton-orient",
+    "band": 3,
+    "percentileWorld": 31.2,
+    "ground": "brisbane-road",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 17500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "ayr-united",
+    "band": 3,
+    "percentileWorld": 30.5,
+    "ground": "ayr-united-ground-1965",
+    "groundSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "capacity": 16000,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2789,7 +2576,7 @@
   {
     "club": "notts-county",
     "band": 3,
-    "percentileWorld": 25.8,
+    "percentileWorld": 29.7,
     "ground": "meadow-lane-1910",
     "groundSource": {
       "kind": "reused",
@@ -2816,10 +2603,68 @@
     }
   },
   {
-    "club": "queens-park",
+    "club": "exeter-city",
     "band": 3,
-    "percentileWorld": 25.0,
-    "ground": "hampden-park-1884",
+    "percentileWorld": 28.9,
+    "ground": "st-james-park-exeter",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 17500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "brentford",
+    "band": 3,
+    "percentileWorld": 28.1,
+    "ground": "griffin-park",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 16500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "airdrieonians",
+    "band": 3,
+    "percentileWorld": 27.3,
+    "ground": "broomfield-park",
     "groundSource": {
       "kind": "reused",
       "fromSeason": "1913-14",
@@ -2845,16 +2690,163 @@
     }
   },
   {
-    "club": "mansfield-town",
-    "band": 4,
-    "percentileWorld": 24.2,
-    "ground": "field-mill-mansfield",
+    "club": "barrow",
+    "band": 3,
+    "percentileWorld": 26.6,
+    "ground": "holker-street",
     "groundSource": {
       "kind": "reused",
       "fromSeason": "1938-39",
       "confidence": "unverified"
     },
-    "capacity": 8000,
+    "capacity": 15500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "southport-central",
+    "band": 3,
+    "percentileWorld": 25.8,
+    "ground": "haig-avenue",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 16000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "bradford-park-avenue",
+    "band": 3,
+    "percentileWorld": 25.0,
+    "ground": "park-avenue-bradford",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 17000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 3,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "hamilton-academical",
+    "band": 4,
+    "percentileWorld": 24.2,
+    "ground": "hamilton-academical-ground-1965",
+    "groundSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "capacity": 7500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "newport-county",
+    "band": 4,
+    "percentileWorld": 23.4,
+    "ground": "somerton-park",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 7500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "stockport-county",
+    "band": 4,
+    "percentileWorld": 22.7,
+    "ground": "edgeley-park",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 7000,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2874,14 +2866,370 @@
     }
   },
   {
-    "club": "clapton-orient",
+    "club": "east-fife",
     "band": 4,
-    "percentileWorld": 23.4,
-    "ground": "brisbane-road",
+    "percentileWorld": 21.9,
+    "ground": "east-fife-ground-1965",
+    "groundSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "capacity": 9000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "queen-of-the-south",
+    "band": 4,
+    "percentileWorld": 21.1,
+    "ground": "queen-of-the-south-ground-1965",
+    "groundSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "capacity": 9000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "halifax-town",
+    "band": 4,
+    "percentileWorld": 20.3,
+    "ground": "the-shay",
     "groundSource": {
       "kind": "reused",
       "fromSeason": "1938-39",
       "confidence": "unverified"
+    },
+    "capacity": 9000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "chesterfield-fc",
+    "band": 4,
+    "percentileWorld": 19.5,
+    "ground": "saltergate",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 9000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "burslem-port-vale",
+    "band": 4,
+    "percentileWorld": 18.8,
+    "ground": "old-recreation-ground-hanley",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 8500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "hartlepools-united",
+    "band": 4,
+    "percentileWorld": 18.0,
+    "ground": "victoria-ground-hartlepool",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 9000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "rochdale",
+    "band": 4,
+    "percentileWorld": 17.2,
+    "ground": "spotland",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 9000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "crewe-alexandra",
+    "band": 4,
+    "percentileWorld": 16.4,
+    "ground": "gresty-road",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 7500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "aldershot",
+    "band": 4,
+    "percentileWorld": 15.6,
+    "ground": "recreation-ground-aldershot",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 7500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "york-city",
+    "band": 4,
+    "percentileWorld": 14.8,
+    "ground": "bootham-crescent-york",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 9000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "barnsley",
+    "band": 4,
+    "percentileWorld": 14.1,
+    "ground": "oakwell",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 7500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "albion-rovers",
+    "band": 4,
+    "percentileWorld": 12.9,
+    "ground": "albion-rovers-ground-1965",
+    "groundSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "capacity": 9000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "raith-rovers",
+    "band": 4,
+    "percentileWorld": 12.9,
+    "ground": "raith-rovers-ground-1965",
+    "groundSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
     },
     "capacity": 8000,
     "capacitySource": {
@@ -2903,10 +3251,10 @@
     }
   },
   {
-    "club": "oldham-athletic",
+    "club": "bradford-city",
     "band": 4,
-    "percentileWorld": 22.7,
-    "ground": "boundary-park",
+    "percentileWorld": 11.7,
+    "ground": "valley-parade-bradford",
     "groundSource": {
       "kind": "reused",
       "fromSeason": "1938-39",
@@ -2932,9 +3280,214 @@
     }
   },
   {
+    "club": "alloa-athletic",
+    "band": 4,
+    "percentileWorld": 10.9,
+    "ground": "alloa-athletic-ground-1965",
+    "groundSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "capacity": 7500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "arbroath",
+    "band": 4,
+    "percentileWorld": 10.2,
+    "ground": "arbroath-ground-1965",
+    "groundSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "capacity": 7000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "cowdenbeath",
+    "band": 4,
+    "percentileWorld": 9.4,
+    "ground": "north-end-park-cowdenbeath",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1901-02",
+      "confidence": "unverified"
+    },
+    "capacity": 9000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "wrexham",
+    "band": 4,
+    "percentileWorld": 8.6,
+    "ground": "racecourse-ground-wrexham",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 7500,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "lincoln-city",
+    "band": 4,
+    "percentileWorld": 7.8,
+    "ground": "sincil-bank",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1938-39",
+      "confidence": "unverified"
+    },
+    "capacity": 7000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "montrose",
+    "band": 4,
+    "percentileWorld": 7.0,
+    "ground": "links-park-1887",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "1891-92",
+      "confidence": "unverified"
+    },
+    "capacity": 9000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": false,
+    "floodlightsSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    }
+  },
+  {
+    "club": "queens-park",
+    "band": 4,
+    "percentileWorld": 6.2,
+    "ground": "hampden-park-1903",
+    "groundSource": {
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
+    },
+    "capacity": 8000,
+    "capacitySource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "band": 4,
+      "sources": [
+        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      ]
+    },
+    "floodlights": true,
+    "floodlightsSource": {
+      "kind": "sourced",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hampden_Park"
+      ]
+    }
+  },
+  {
     "club": "berwick-rangers",
     "band": 4,
-    "percentileWorld": 21.9,
+    "percentileWorld": 5.5,
     "ground": "berwick-rangers-ground-1965",
     "groundSource": {
       "kind": "generated",
@@ -2965,7 +3518,7 @@
   {
     "club": "dumbarton",
     "band": 4,
-    "percentileWorld": 21.1,
+    "percentileWorld": 4.7,
     "ground": "boghead-park",
     "groundSource": {
       "kind": "reused",
@@ -2992,154 +3545,9 @@
     }
   },
   {
-    "club": "southend-united",
-    "band": 4,
-    "percentileWorld": 20.3,
-    "ground": "southend-stadium",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "barrow",
-    "band": 4,
-    "percentileWorld": 19.5,
-    "ground": "holker-street",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "southport-central",
-    "band": 4,
-    "percentileWorld": 18.8,
-    "ground": "haig-avenue",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "bradford-park-avenue",
-    "band": 4,
-    "percentileWorld": 18.0,
-    "ground": "park-avenue-bradford",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 8000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "exeter-city",
-    "band": 4,
-    "percentileWorld": 17.2,
-    "ground": "st-james-park-exeter",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 8500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "third-lanark",
     "band": 4,
-    "percentileWorld": 16.4,
+    "percentileWorld": 3.9,
     "ground": "cathkin-park-old",
     "groundSource": {
       "kind": "reused",
@@ -3166,96 +3574,9 @@
     }
   },
   {
-    "club": "brentford",
-    "band": 4,
-    "percentileWorld": 15.6,
-    "ground": "griffin-park",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "newport-county",
-    "band": 4,
-    "percentileWorld": 14.8,
-    "ground": "somerton-park",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "stockport-county",
-    "band": 4,
-    "percentileWorld": 14.1,
-    "ground": "edgeley-park",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": true,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "brechin-city",
     "band": 4,
-    "percentileWorld": 13.3,
+    "percentileWorld": 3.1,
     "ground": "brechin-city-ground-1965",
     "groundSource": {
       "kind": "generated",
@@ -3286,7 +3607,7 @@
   {
     "club": "stranraer-fc",
     "band": 4,
-    "percentileWorld": 12.5,
+    "percentileWorld": 2.3,
     "ground": "stranraer-fc-ground-1965",
     "groundSource": {
       "kind": "generated",
@@ -3315,214 +3636,9 @@
     }
   },
   {
-    "club": "hamilton-academical",
-    "band": 4,
-    "percentileWorld": 11.7,
-    "ground": "hamilton-academical-ground-1965",
-    "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "capacity": 7500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "halifax-town",
-    "band": 4,
-    "percentileWorld": 10.9,
-    "ground": "the-shay",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 9000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "chesterfield-fc",
-    "band": 4,
-    "percentileWorld": 10.2,
-    "ground": "saltergate",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 9000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "burslem-port-vale",
-    "band": 4,
-    "percentileWorld": 9.4,
-    "ground": "old-recreation-ground-hanley",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 8500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "hartlepools-united",
-    "band": 4,
-    "percentileWorld": 8.6,
-    "ground": "victoria-ground-hartlepool",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 9000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "rochdale",
-    "band": 4,
-    "percentileWorld": 7.8,
-    "ground": "spotland",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 9000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "crewe-alexandra",
-    "band": 4,
-    "percentileWorld": 7.0,
-    "ground": "gresty-road",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "east-stirlingshire",
     "band": 4,
-    "percentileWorld": 6.2,
+    "percentileWorld": 1.6,
     "ground": "merchiston-park",
     "groundSource": {
       "kind": "reused",
@@ -3549,125 +3665,9 @@
     }
   },
   {
-    "club": "aldershot",
-    "band": 4,
-    "percentileWorld": 5.5,
-    "ground": "recreation-ground-aldershot",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "barnsley",
-    "band": 4,
-    "percentileWorld": 4.7,
-    "ground": "oakwell",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "bradford-city",
-    "band": 4,
-    "percentileWorld": 3.9,
-    "ground": "valley-parade-bradford",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "york-city",
-    "band": 4,
-    "percentileWorld": 3.1,
-    "ground": "bootham-crescent-york",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 9000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "stenhousemuir",
     "band": 4,
-    "percentileWorld": 2.3,
+    "percentileWorld": 0.8,
     "ground": "stenhousemuir-ground-1965",
     "groundSource": {
       "kind": "generated",
@@ -3696,38 +3696,9 @@
     }
   },
   {
-    "club": "wrexham",
-    "band": 4,
-    "percentileWorld": 1.6,
-    "ground": "racecourse-ground-wrexham",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7500,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
     "club": "forfar-athletic",
     "band": 4,
-    "percentileWorld": 0.8,
+    "percentileWorld": 0.0,
     "ground": "forfar-athletic-ground-1965",
     "groundSource": {
       "kind": "generated",
@@ -3737,35 +3708,6 @@
       ]
     },
     "capacity": 8000,
-    "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    },
-    "floodlights": false,
-    "floodlightsSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 4,
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
-    }
-  },
-  {
-    "club": "lincoln-city",
-    "band": 4,
-    "percentileWorld": 0.0,
-    "ground": "sincil-bank",
-    "groundSource": {
-      "kind": "reused",
-      "fromSeason": "1938-39",
-      "confidence": "unverified"
-    },
-    "capacity": 7000,
     "capacitySource": {
       "kind": "generated",
       "confidence": "placeholder",

@@ -1,0 +1,263 @@
+package com.rndmodgames.futtoboru.autotest;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.TreeMap;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.data.Profession;
+import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.engine.cup.CupOptIn;
+import com.rndmodgames.futtoboru.engine.era.SeasonLaws;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
+
+/**
+ * PLAY65-01: a 1965-66 career (Liverpool's manager, England and Scotland) driven day by day from its 1 April 1965
+ * start, the way the Continue button goes: mandatory letters read, the day's own match played from its preview. Each
+ * day it checks that the day moved, every match before it was played once ({@link GameInvariants#matchesPlayedOnce})
+ * and every balance is a finite, plausible number; each Monday the live tables ({@link GameInvariants#tables}). What it
+ * saw (matches by competition and round, letters, AI contract moves) is kept for the tests to assert.
+ * {@link Play1965SliceTest} runs it to 30 September 1965, {@link Season1965BotTest} to the 1 June 1966 rollover.
+ */
+final class Career1965 {
+
+    static final long SEED = 1965L;
+    static final String SEASON = "1965-66";
+    /** a balance beyond this (in the club's own money) is a broken sum, not a 1965 club */
+    static final BigDecimal BALANCE_LIMIT = new BigDecimal("100000000");
+
+    final Futtoboru app;
+    final SaveGame game;
+    final FuttoboruGameEngine engine;
+    /** the problems met, in order (an empty list is a clean run) */
+    final List<String> problems = new ArrayList<>();
+    /** played matches by competition data id, then round ("?" when it has none): how many */
+    final Map<String, Map<String, Integer>> playedByCompetition = new TreeMap<>();
+    /** played matches by competition data id: the first day one was played */
+    final Map<String, LocalDate> firstPlayed = new TreeMap<>();
+    /** the AI clubs' engagements on the first day, by club id */
+    private final Map<Long, Set<Long>> startContracts = new HashMap<>();
+    private final Set<Long> countedMatches = new HashSet<>();
+    private final Map<Long, String> competitionDataIds = new HashMap<>();
+    int days;
+
+    private Career1965(Futtoboru app, SaveGame game) {
+        this.app = app;
+        this.game = game;
+        this.engine = app.getGameEngine();
+        for (Club c : game.getAllClubs()) {
+            if (c != game.getCurrentClub()) {
+                startContracts.put(c.getId(), contractIds(c));
+            }
+        }
+    }
+
+    /** New Game's 1965-66 start, as Liverpool's manager on the instant result (the slice tests the club's systems) */
+    static Career1965 start() {
+        DatabaseLoader.chooseStartSeason(null);
+        DatabaseLoader.resetDatabaseLoaderInstance();
+        Futtoboru app = new Futtoboru(SEED);
+        app.prepareNewGame(SEED, SEASON);
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        Season season = db.getSeasonByDataId(SEASON);
+        Country england = db.getCountryByDataId("england");
+        Person owner = new Person();
+        owner.setName("Bot");
+        owner.setLastname("Manager");
+        owner.setBirthDate(LocalDateTime.of(1925, 7, 14, 0, 0));
+        owner.setCountry(england);
+        List<Country> selected = new ArrayList<>(List.of(england, db.getCountryByDataId("scotland")));
+        SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(season).manager(owner)
+                .countries(selected).startingCountry(england)
+                .profession(db.getProfessionByDataId(Profession.MANAGER)).club(db.getClubByDataId("liverpool"))
+                .ecsEngine(PlayerBot.onEcs()).seed(SEED));
+        return new Career1965(app, game);
+    }
+
+    static void finish() {
+        DatabaseLoader.chooseStartSeason(null);
+        DatabaseLoader.resetDatabaseLoaderInstance();
+    }
+
+    LocalDate today() {
+        return game.getGameDate().toLocalDate();
+    }
+
+    /** advances day by day until {@code last} has been played (the date is then the day after), or a problem stops it */
+    void playTo(LocalDate last) {
+        while (problems.isEmpty() && !today().isAfter(last)) {
+            LocalDate day = today();
+            try {
+                playDay();
+                if (problems.isEmpty()) {
+                    check(day);
+                }
+            } catch (RuntimeException | AssertionError e) {
+                problems.add(day + ": " + e);
+                e.printStackTrace();
+            }
+        }
+    }
+
+    /** presses the main button until the date moves on */
+    private void playDay() {
+        LocalDateTime before = game.getGameDate();
+        for (int press = 0; press < 8; press++) {
+            for (Message m : game.getAllMessages()) {
+                if (m != null && Boolean.TRUE.equals(m.getIsMandatory()) && !Boolean.TRUE.equals(m.getIsRead())) {
+                    m.setIsRead(true);
+                    m.setIsMandatory(false);
+                }
+            }
+            if (engine.getNextGameAction() == FuttoboruGameEngine.MATCH_PREVIEW_ACTION) {
+                engine.playMatchAndContinue();
+            } else {
+                engine.continueGame();
+            }
+            if (game.getGameDate().isAfter(before)) {
+                days++;
+                return;
+            }
+        }
+        problems.add(before.toLocalDate() + ": the day did not move (action " + engine.getNextGameAction() + ")");
+    }
+
+    private void check(LocalDate played) {
+        String where = "seed " + SEED + ", " + today();
+        GameInvariants.matchesPlayedOnce(where, game, today());
+        for (Club c : game.getAllClubs()) {
+            BigDecimal b = c.getClubBalance();
+            GameInvariants.check(b != null && b.abs().compareTo(BALANCE_LIMIT) < 0, where + " " + c.getName(),
+                    "balance " + b);
+        }
+        if (played.getDayOfWeek() == java.time.DayOfWeek.MONDAY) {
+            GameInvariants.tables(where, game);
+        }
+        countPlayed();
+    }
+
+    private void countPlayed() {
+        if (competitionDataIds.isEmpty()) {
+            List<Competition> all = new ArrayList<>(game.getAllLeagues());
+            all.addAll(game.getAllCups());
+            for (Competition c : all) {
+                competitionDataIds.put(c.getId(), c.getDataId());
+                for (CompetitionEdition e : c.getEditions()) {
+                    competitionDataIds.put(e.getId(), c.getDataId());
+                }
+            }
+        }
+        for (Club c : game.getAllClubs()) {
+            for (Match m : c.getPlayedMatches()) {
+                if (!countedMatches.add(m.getId())) {
+                    continue;
+                }
+                String comp = m.getCompetitionEditionId() != null ? competitionDataIds.get(m.getCompetitionEditionId())
+                        : null;
+                if (comp == null && m.getCompetitionId() != null) {
+                    comp = competitionDataIds.get(m.getCompetitionId());
+                }
+                if (comp == null) {
+                    comp = m.getMatchType() != null && m.getMatchType() == Match.FRIENDLY_MATCH ? "friendly"
+                            : "type-" + m.getMatchType() + "-" + m.getCompetitionId();
+                }
+                String round = m.getRound() == null ? "?" : String.valueOf(m.getRound());
+                playedByCompetition.computeIfAbsent(comp, k -> new TreeMap<>()).merge(round, 1, Integer::sum);
+                LocalDate d = m.getMatchDateTime() == null ? null : m.getMatchDateTime().toLocalDate();
+                if (d != null) {
+                    firstPlayed.merge(comp, d, (a, b) -> a.isBefore(b) ? a : b);
+                }
+            }
+        }
+    }
+
+    int played(String competitionDataId) {
+        return playedByCompetition.getOrDefault(competitionDataId, Map.of()).values().stream().mapToInt(i -> i).sum();
+    }
+
+    boolean letter(String type) {
+        for (Message m : game.getAllMessages()) {
+            if (m != null && type.equals(m.getMessageType())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    boolean lawsLetter() {
+        return letter(SeasonLaws.MESSAGE_TYPE);
+    }
+
+    boolean optInLetter() {
+        return letter(CupOptIn.MSG_LETTER);
+    }
+
+    /** the AI clubs with an engagement that was not on their books on the first day (a signing or a new contract) */
+    List<String> aiContractMoves() {
+        List<String> moved = new ArrayList<>();
+        for (Club c : game.getAllClubs()) {
+            Set<Long> before = startContracts.get(c.getId());
+            if (before == null) {
+                continue;
+            }
+            for (Long id : contractIds(c)) {
+                if (!before.contains(id)) {
+                    moved.add(c.getName());
+                    break;
+                }
+            }
+        }
+        return moved;
+    }
+
+    private static Set<Long> contractIds(Club c) {
+        Set<Long> ids = new HashSet<>();
+        if (c.getPlayerContracts() != null) {
+            for (PlayerContract pc : c.getPlayerContracts()) {
+                if (pc != null && pc.getId() != null) {
+                    ids.add(pc.getId());
+                }
+            }
+        }
+        return ids;
+    }
+
+    /** the League matches dated on or before {@code day} that are not played, by club (should be none) */
+    List<String> unplayedLeagueFixtures(LocalDate day) {
+        List<String> out = new ArrayList<>();
+        for (Club c : game.getAllClubs()) {
+            for (Match m : c.getScheduledMatches()) {
+                if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH && m.getMatchDateTime() != null
+                        && !m.getMatchDateTime().toLocalDate().isAfter(day) && !Boolean.TRUE.equals(m.getIsPlayed())) {
+                    out.add(GameInvariants.describe(game, m));
+                }
+            }
+        }
+        return out;
+    }
+
+    String report() {
+        return "PLAY65-01 to " + today() + " (" + days + " days): played " + playedByCompetition + ", first days "
+                + firstPlayed + ", laws " + lawsLetter() + ", opt-in " + optInLetter() + ", AI contract moves "
+                + aiContractMoves().size() + ", problems " + problems;
+    }
+}

@@ -876,6 +876,9 @@ public final class NewCareerBuilder {
         WorldOptions.recordPreset(currentGame, choices.preset());
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
         WorldOptions.recordWorldMode(currentGame, choices.worldMode());
+        WorldOptions.recordRegens(currentGame, choices.regens(), choices.regenShare()); // RG-7
+        WorldOptions.recordRegenArchives(currentGame, choices.regens() ? choices.regenArchives() : null); // RG-11
+        WorldOptions.recordHype(currentGame, choices.hype()); // RG-7b
         WorldOptions.recordLeagueDetail(currentGame, choices.leagueDetail(), choices.leagueDetailOverrides(),
                 choices.leagueDetailPlayable()); // LD-02, LD-06
         WorldOptions.recordStartCountry(currentGame, startingCountry.getDataId()); // LD-05: the resolver's start country
@@ -1035,6 +1038,15 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.finances.PackBooks.apply(currentGame, packDb.getPackBooks(),
                 packDb::getPersonByDataId);
 
+        // RG-4 (D75): the regen profile pool starts with the record, one profile of every sourced man (source A)
+        com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(currentGame, packDb.getGameData());
+        // RG-11: then the archives the career opted into (source C), read from the mod folder once, saved with the pool
+        if (!WorldOptions.regenArchives(currentGame).isEmpty()) {
+            com.rndmodgames.futtoboru.engine.regen.RegenArchives.addTo(currentGame,
+                    com.rndmodgames.futtoboru.engine.regen.RegenArchives.chosen(currentGame,
+                            com.rndmodgames.futtoboru.engine.regen.RegenArchives.installed()));
+        }
+
         Log.info(Log.UI_MENU, TAG, "=== NEW CAREER STARTED ===");
         return currentGame;
     }
@@ -1157,7 +1169,9 @@ public final class NewCareerBuilder {
         }
         Map<String, String> world = new java.util.TreeMap<>(played.getWorld());
 
-        // the save's season is played out first, on the database it was built from
+        // the save's season is played out first, on the database it was built from (FIX-CARRYOVER: the men the
+        // committee engages on the way, a squad left short at the rollover, are told apart in the result)
+        java.util.Set<Person> savedMen = CareerCarryOver.menOf(club);
         if (CareerCarryOver.needsSeasonEnd(played, targetStart)) {
             try {
                 CareerCarryOver.finishSeason(app, played);
@@ -1224,6 +1238,7 @@ public final class NewCareerBuilder {
         } catch (IllegalArgumentException e) {
             throw new CarryOnException(CARRY_ERROR_CLUB_MISSING, clubName, e.getMessage());
         }
+        result = result.withSeasonEndSignings(CareerCarryOver.joinedSince(savedMen, result.club()));
         // the secretary's background and countries are this world's objects
         owner.setPrimaryProfession(profession);
         owner.setCurrentCountry(starting);

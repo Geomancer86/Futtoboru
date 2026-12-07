@@ -298,9 +298,52 @@ public final class SeasonCalendar {
         return cupSecondLegs().get(firstLeg);
     }
 
+    /**
+     * LC65-SF: the first-leg days of the ties of the round whose own day is {@code roundDay}, in bracket order: the
+     * round's day, then the extra days of {@code tieDays} that follow it (the second semi-final's 20 Dec). Just the
+     * round's day when the calendar names none.
+     */
+    public List<LocalDate> tieDaysOf(LocalDate roundDay) {
+        List<LocalDate> rounds = cupSaturdays();
+        List<LocalDate> out = new ArrayList<>();
+        out.add(roundDay);
+        for (MonthDay md : cup.tieDays) {
+            LocalDate d = md.atYear(rules.yearIn(md.getMonth(), startYear));
+            if (rounds.contains(d)) {
+                continue;
+            }
+            LocalDate owner = null;
+            for (LocalDate r : rounds) {
+                if (r.isBefore(d)) {
+                    owner = r;
+                }
+            }
+            if (roundDay.equals(owner)) {
+                out.add(d);
+            }
+        }
+        return out;
+    }
+
+    /** LC65-SF: the first-leg day of tie number {@code position} (1-based) of the round on {@code roundDay} */
+    public LocalDate tieDay(LocalDate roundDay, int position) {
+        List<LocalDate> days = tieDaysOf(roundDay);
+        return days.get(Math.floorMod(position - 1, days.size()));
+    }
+
+    /** LC65-SF: every extra tie day of the cup (days of a round's ties other than the round's own day) */
+    public List<LocalDate> extraTieDays() {
+        List<LocalDate> out = new ArrayList<>();
+        for (LocalDate r : cupSaturdays()) {
+            List<LocalDate> days = tieDaysOf(r);
+            out.addAll(days.subList(1, days.size()));
+        }
+        return out;
+    }
+
     /** START65-11: true when the cup's rounds are dated on days of its own, a round played on a weekday other than Saturday */
     public boolean midweekRound(LocalDate day) {
-        return cupSaturdays().contains(day) && day.getDayOfWeek() != DayOfWeek.SATURDAY;
+        return (cupSaturdays().contains(day) || extraTieDays().contains(day)) && day.getDayOfWeek() != DayOfWeek.SATURDAY;
     }
 
     /** Midweek dates of the rounds before the proper window, earliest first (Wednesdays, two weeks apart) */
@@ -414,6 +457,7 @@ public final class SeasonCalendar {
             }
             blocked.addAll(c.cupGroupDays());
             blocked.addAll(c.cupSecondLegs().values());
+            blocked.addAll(c.extraTieDays()); // LC65-SF
         }
         for (MonthDay day : rules.noLeagueOn) {
             blocked.add(day.atYear(rules.yearIn(day.getMonth(), startYear)));

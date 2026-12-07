@@ -1,7 +1,7 @@
 {
   "id": "mitropa-cup",
   "name": "Mitropa Cup",
-  "organiser": "fifa",
+  "organiser": "mitropa-cup-committee",
   "scope": {"countries": ["austria", "hungary", "czechoslovakia", "yugoslavia", "italy"]},
   "kind": "ai",
   "from": "1927",
@@ -10,7 +10,7 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Mitropa_Cup"
   ],
-  "notes": "CONT-06 (CONTINENTAL_CUPS 3.1, 5): history and the regional entry rule only (qualification.json, REGIONAL slots); no T1 country is a member, so no British club ever enters. The organiser is a stand-in: the cup was run by the Mitropa committee of its member associations (Hugo Meisl's initiative, R-122); the committee and the Austrian, Hungarian and Czechoslovak association bodies come with the CONT-03 committee follow-up. Finals 1927-1939 promoted from the staged R-122/R-590 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-mitropa-cup-*): aggregate score and second-leg date. The post-war editions (from 1955) are not staged yet. Club names as printed.",
+  "notes": "CONT-06 (CONTINENTAL_CUPS 3.1, 5): history and the regional entry rule only (qualification.json, REGIONAL slots); no T1 country is a member, so no British club ever enters. CONT-SRC: the organiser is the Mitropa Cup committee (era/bodies.json), not FIFA; Wikipedia prints four national associations (Austria, Czechoslovakia, Hungary, Yugoslavia) as the organisers (Hugo Meisl's initiative, R-122); those association bodies are not stored yet. Finals 1927-1939 promoted from the staged R-122/R-590 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-mitropa-cup-*): aggregate score and second-leg date. The post-war editions (from 1955) are not staged yet. Club names as printed.",
   "editions": [
     {
       "season": "1927",

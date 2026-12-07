@@ -74,7 +74,9 @@ public final class SeasonLaws {
     static LocalDate lawsDay(LocalDate date, String country) {
         LocalDate opening = null;
         try {
-            int year = SeasonCalendar.defaultStartYearOf(date);
+            // ARG65-09: the country's own season (Argentina's 1965 is the calendar year, opening 18 April)
+            int year = country != null ? SeasonCalendar.startYearOf(date, country)
+                    : SeasonCalendar.defaultStartYearOf(date);
             SeasonCalendar calendar = country != null ? SeasonCalendar.forSeason(year, country)
                     : SeasonCalendar.forSeason(year);
             opening = calendar != null ? calendar.leagueOpening() : null;
@@ -100,6 +102,18 @@ public final class SeasonLaws {
         return Season.label(SeasonCalendar.defaultStartYearOf(date));
     }
 
+    /** ARG65-09: the season label in the country's own calendar ("1965" for Argentina's calendar-year season). */
+    public static String seasonLabel(LocalDate date, String country) {
+        if (country == null) {
+            return seasonLabel(date);
+        }
+        try {
+            return SeasonCalendar.forDate(date, country).label();
+        } catch (RuntimeException e) {
+            return seasonLabel(date); // no calendar for the country: England's reading
+        }
+    }
+
     /** The day-1 letter, or null when the era has no laws to list (1888). */
     public static Message letter(LocalDateTime start, String country) {
         if (start == null) {
@@ -117,7 +131,7 @@ public final class SeasonLaws {
         m.setCategory(MessageCategory.LEAGUE);
         m.setMessageType(MESSAGE_TYPE);
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(LanguageModLoader.format("msg_laws_title", seasonLabel(start.toLocalDate())));
+        m.setTitle(LanguageModLoader.format("msg_laws_title", seasonLabel(start.toLocalDate(), country)));
         m.setPlainTextMessage(text.toString());
         m.setIsRead(false);
         m.setIsDeleted(false);

@@ -1,7 +1,7 @@
 {
   "id": "fairs-cup",
   "name": "Inter-Cities Fairs Cup",
-  "organiser": "uefa",
+  "organiser": "fairs-cup-committee",
   "scope": {"continents": ["europe"]},
   "kind": "playable",
   "from": "1955-56",
@@ -10,7 +10,7 @@
   "sources": [
     "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup"
   ],
-  "notes": "CONT-06 (CONTINENTAL_CUPS 3.1): history only, like european-cup.json; the finals before a 1965-66 start, promoted from the staged R-165/R-172/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-*fairs-cup-final-*). The organiser is a stand-in: the cup was run by its own organising committee, not UEFA; the committee becomes a body with the CONT-03 committee follow-up. An edition is keyed by the season its final was played in: the first edition ran 1955-58 (city XIs, keyed 1957-58), the second 1958-60 (keyed 1959-60). 1960-61: the final was played in the autumn of 1961, at the start of the next season (date kept). 1961-62 (Valencia beat Barcelona, final September 1962) is not staged yet (R-172 stops at the semi-finals) and is left out. Entry is by city, one club per city, from the leagues (qualification.json, INVITATION with `cities`). Club names as printed.",
+  "notes": "CONT-06 (CONTINENTAL_CUPS 3.1): history only, like european-cup.json; the finals before a 1965-66 start, promoted from the staged R-165/R-172/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-*fairs-cup-final-*). CONT-SRC: the organiser is the Fairs Cup Committee (era/bodies.json), not UEFA; Wikipedia prints \"The competition was organised by the Fairs Cup Committee which was led by some FIFA executives until 1971.\" An edition is keyed by the season its final was played in: the first edition ran 1955-58 (city XIs, keyed 1957-58), the second 1958-60 (keyed 1959-60). 1960-61: the final was played in the autumn of 1961, at the start of the next season (date kept). 1961-62 (Valencia beat Barcelona, final September 1962) is not staged yet (R-172 stops at the semi-finals) and is left out. Entry is by city, one club per city, from the leagues (qualification.json, INVITATION with `cities`). Club names as printed.",
   "editions": [
     {
       "season": "1957-58",

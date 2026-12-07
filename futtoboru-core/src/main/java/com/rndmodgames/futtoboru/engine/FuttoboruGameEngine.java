@@ -1136,6 +1136,14 @@ public class FuttoboruGameEngine {
                 messageManager));
         step("words.ai", () -> com.rndmodgames.futtoboru.engine.morale.Words.aiWeekly(gameInstance.getCurrentGame(),
                 newDate));
+        // RG-8: Mondays, hype claims ("the next X") re-read, grown, faded or settled; every club's voices may raise new ones
+        // RG-9: the club's own staff write when they raise "the next X" about one of its young men (same step)
+        step("regen.hype", () -> {
+            com.rndmodgames.futtoboru.engine.regen.Hype.weekly(gameInstance.getCurrentGame(), newDate,
+                    gameInstance.random());
+            com.rndmodgames.futtoboru.engine.regen.HypeLetters.weekly(gameInstance.getCurrentGame(), newDate,
+                    messageManager);
+        });
         // COM-01: on the 8th the AI secretaries may put a motion to their committee
         step("motions.ai", () -> com.rndmodgames.futtoboru.engine.committee.Motions.aiMonthly(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));

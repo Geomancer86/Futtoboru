@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.engine.regen.HypeLines;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
 import com.rndmodgames.futtoboru.engine.season.MeetingReport;
@@ -215,6 +216,7 @@ public final class WeeklyPaper {
                 "paper_reliability_5", "stars_text_exact", "stars_text_range", "stars_in_words",
                 "scotpro2_paper_signed", "scotpro2_paper_kept", "marron_paper_hint", "marron_paper_verdict_fine",
                 "marron_paper_verdict_points", "marron_paper_verdict_ban"));
+        keys.addAll(HypeLines.keys());
         for (String key : TONED) {
             for (String tone : TONES) {
                 keys.add(key + "_" + tone);
@@ -826,6 +828,7 @@ public final class WeeklyPaper {
         lines.addAll(scotchLines(from)); // SCOT-PRO2: a Scot lured south by an AI club, or kept by his AI club
         lines.addAll(marronLines(from)); // ARG-PLAY-3: talk of men paid under the table, and the body's verdicts
         lines.addAll(electionLines(from)); // MGR-12: the socios' votes of the week
+        lines.addAll(hypeLines(from)); // RG-9: "the next X" raised, grown, faded or settled in public talk
         if (lines.isEmpty()) {
             return;
         }
@@ -931,6 +934,24 @@ public final class WeeklyPaper {
     }
 
     static final int ELECTION_LINES = 2;
+
+    /**
+     * RG-9: the public talk of a young man as "the next X" (a paper's, the town's), one line per claim that was raised,
+     * grew loud, faded or was settled in the week, at most {@link HypeLines#PAPER_LINES}; the words and stars are the
+     * voice's own (never a number). Nothing when the World's press hype is off.
+     */
+    public static List<String> hypeLines(SaveGame game, LocalDate monday, Function<String, String> text) {
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK, Press.none()).hypeLines(monday.minusDays(7));
+    }
+
+    private List<String> hypeLines(LocalDate from) {
+        List<String> out = new ArrayList<>();
+        for (HypeLines.Line l : HypeLines.paperLines(game, from, monday, text, c -> HypeLines.paperName(press, c),
+                GameOptions.showStars())) {
+            out.add(l.text());
+        }
+        return out;
+    }
 
     private List<String> electionLines(LocalDate from) {
         record Line(LocalDateTime when, long id, String text) {

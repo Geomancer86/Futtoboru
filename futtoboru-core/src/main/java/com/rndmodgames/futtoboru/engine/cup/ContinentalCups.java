@@ -710,6 +710,9 @@ public final class ContinentalCups {
         ground.setName(club.getName());
         ground.setCapacity(FOREIGN_CAPACITY);
         club.setStadium(ground);
+        // PLAY65-01 (D31): the world keeps no books for a foreign club; it starts at nothing, so a gate share or a
+        // travel bill lands on a number, never on null
+        club.setClubBalance(java.math.BigDecimal.ZERO);
         game.addClub(club);
         Log.info(Log.ENGINE_CUP, "ContinentalCups", club.getName() + " (" + dataId + ") joins for a continental cup");
         return club;

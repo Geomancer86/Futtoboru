@@ -89,6 +89,7 @@ public final class ViewFrame implements FrameContext {
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private final ViewJuice juice = new ViewJuice();
     private final VfxEvents vfx = new VfxEvents();
+    private final SoundCues soundCues = new SoundCues();
     private long vfxSeed = DEFAULT_COSMETIC_SEED;
     private ActorLabels.Names names;
     private LabelPass.Mode labelMode = LabelPass.Mode.BALL;
@@ -506,6 +507,11 @@ public final class ViewFrame implements FrameContext {
         return vfx;
     }
 
+    /** SND-04a: the sound cues waiting for the match screen's player (pure data; nothing plays here). */
+    public SoundCues soundCues() {
+        return soundCues;
+    }
+
     /**
      * VFX-01: seed of the match's particles, fixed per match (the watch screen sets it from the match key) so the same
      * match always throws up the same mud and breath; separate from {@link #cosmetic()} and {@link #crowdSeed()}.
@@ -591,6 +597,18 @@ public final class ViewFrame implements FrameContext {
     public void setBallView(double x, double y) {
         this.ballViewX = x;
         this.ballViewY = y;
+    }
+
+    /** SND-07: the sign of x the home side attacks now (+1 or -1; 0 until a pass has read it). View only. */
+    private int homeAttackSign;
+
+    public int homeAttackSign() {
+        return homeAttackSign;
+    }
+
+    /** SND-07: set by {@link SoundCuePass} each frame from the home side's tactics (the crowd's danger reads it). */
+    public void setHomeAttackSign(int sign) {
+        this.homeAttackSign = Integer.signum(sign);
     }
 
     /** MD-02b: which surname labels show (the ball carrier by default). */

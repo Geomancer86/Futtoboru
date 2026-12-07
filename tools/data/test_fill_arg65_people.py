@@ -17,16 +17,17 @@ def _read(p):
 
 
 def _state():
-    clubs = fill_arg65.argentine_clubs(_read(STG / "seasons" / "1965" / "season.json"))
+    sdoc = _read(STG / "seasons" / "1965" / "season.json")
+    clubs = fill_arg65.argentine_clubs(sdoc) + fill_arg65.entrants(STG, sdoc)  # ARG65-07b: + the 2 Primera D 1966 entrants
     setup = {r["club"]: r for r in _read(STG / "proposed" / fp.SETUP)}
     people = {p["id"]: p for p in _read(STG / "people.json")}
     grounds = {g["id"]: g for g in _read(STG / "grounds.json")}
     return clubs, setup, people, grounds
 
 
-def test_all_80_clubs_covered():
+def test_all_82_clubs_covered():
     clubs, setup, people, grounds = _state()
-    assert len(clubs) == 80 and set(setup) == set(clubs)
+    assert len(clubs) == 82 and set(setup) == set(clubs)
     for c in clubs:
         r = setup[c]
         assert r["manager"] in people and r["president"] in people
@@ -56,7 +57,7 @@ def test_sourced_dts_kept_and_1966_only_men_not_used():
         assert "generated" not in m
     for c in ("san-lorenzo-de-almagro", "rosario-central", "newells-old-boys"):  # rows start in 1966
         assert setup[c]["managerSource"]["kind"] == "generated"
-    assert sum(1 for r in setup.values() if r["managerSource"]["kind"] == "generated") == 73
+    assert sum(1 for r in setup.values() if r["managerSource"]["kind"] == "generated") == 75
 
 
 def test_covers_1965():

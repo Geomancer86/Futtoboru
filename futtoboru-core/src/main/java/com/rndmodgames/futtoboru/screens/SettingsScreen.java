@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.screens;
 import com.rndmodgames.futtoboru.ui.UiStage;
 import java.io.BufferedReader;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
+import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -28,13 +29,18 @@ import com.kotcrab.vis.ui.widget.VisCheckBox;
 import com.kotcrab.vis.ui.widget.VisDialog;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisSelectBox;
+import com.kotcrab.vis.ui.widget.VisSlider;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.kotcrab.vis.ui.widget.Tooltip;
 import com.rndmodgames.PreferencesManager;
+import com.rndmodgames.futtoboru.audio.GameAudio;
+import com.rndmodgames.futtoboru.audio.SoundLevels;
 import com.rndmodgames.futtoboru.data.DetailChange;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.engine.foreign.DetailChanges;
+import com.rndmodgames.futtoboru.engine.regen.RegenArchiveExport;
+import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.newgame.Detail;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
@@ -138,6 +144,15 @@ public class SettingsScreen implements Screen {
     /** PT1-06: the hover text of a stop rule ({@code settings_stop_fixtures_tip}) */
     static final String TIP_SUFFIX = "_tip";
     static final String LANGUAGE = "language";
+    /** SND-10: the Look &amp; sound rows (sliders 0..100, previewed on the mixer while dragged, saved on Apply) */
+    static final String SOUND_MUTE = "sound_mute";
+    static final String SOUND_MASTER = "sound_master";
+    static final String SOUND_CROWD = "sound_crowd";
+    static final String SOUND_EFFECTS = "sound_effects";
+    static final String SOUND_INTERFACE = "sound_interface";
+    static final String SOUND_MUTE_UNFOCUSED = "sound_mute_unfocused";
+    static final List<String> SOUND_KEYS = List.of(SOUND_MUTE, SOUND_MASTER, SOUND_CROWD, SOUND_EFFECTS,
+            SOUND_INTERFACE, SOUND_MUTE_UNFOCUSED);
     static final String TABLE_OUTLINES = "table_outlines";
 
     static final String WINDOWED = "windowed";
@@ -281,6 +296,16 @@ public class SettingsScreen implements Screen {
         model.add(TAB_DISPLAY, FRAME_LIMIT, DisplayOptions.DEFAULT_FRAME_LIMIT,
                 hasPrefs ? prefs.getFrameLimit() : DisplayOptions.DEFAULT_FRAME_LIMIT);
         model.add(TAB_LOOK, THEME, ShellTheme.DEFAULT_ID, prefs != null ? prefs.getUiTheme() : ShellOptions.themeId());
+        SoundLevels sound = hasPrefs ? prefs.getSoundLevels() : SoundLevels.defaults();
+        SoundLevels soundDefaults = SoundLevels.defaults();
+        model.add(TAB_LOOK, SOUND_MUTE, Boolean.toString(soundDefaults.muted()), Boolean.toString(sound.muted()));
+        model.add(TAB_LOOK, SOUND_MASTER, Integer.toString(soundDefaults.master()), Integer.toString(sound.master()));
+        model.add(TAB_LOOK, SOUND_CROWD, Integer.toString(soundDefaults.crowd()), Integer.toString(sound.crowd()));
+        model.add(TAB_LOOK, SOUND_EFFECTS, Integer.toString(soundDefaults.effects()),
+                Integer.toString(sound.effects()));
+        model.add(TAB_LOOK, SOUND_INTERFACE, Integer.toString(soundDefaults.ui()), Integer.toString(sound.ui()));
+        model.add(TAB_LOOK, SOUND_MUTE_UNFOCUSED, Boolean.toString(soundDefaults.muteUnfocused()),
+                Boolean.toString(sound.muteUnfocused()));
         model.add(TAB_MATCH, MATCH_ENGINE, MatchEngine.INSTANT, MatchEngines.selectedId());
         model.add(TAB_MATCH, MatchGraphics.QUALITY, MatchGraphics.AUTO,
                 MatchGraphics.quality(savedMatch(MatchGraphics.QUALITY)));
@@ -483,6 +508,54 @@ public class SettingsScreen implements Screen {
         ShellChoice theme = skin.segmented(themes, Math.max(0, ShellTheme.IDS.indexOf(model.get(THEME))),
                 i -> change(THEME, ShellTheme.IDS.get(i)));
         row(pane, THEME, text("ui_theme"), theme, text("ui_theme_help"));
+
+        // SND-10: sound (the sliders keep their values while muted; the mixer follows them as they are dragged)
+        row(pane, SOUND_MUTE, text("settings_sound_mute"), toggle(SOUND_MUTE), text("settings_sound_mute_help"));
+        row(pane, SOUND_MASTER, text("settings_sound_master"), levelSlider(SOUND_MASTER),
+                text("settings_sound_master_help"));
+        row(pane, SOUND_CROWD, text("settings_sound_crowd"), levelSlider(SOUND_CROWD),
+                text("settings_sound_crowd_help"));
+        row(pane, SOUND_EFFECTS, text("settings_sound_effects"), levelSlider(SOUND_EFFECTS),
+                text("settings_sound_effects_help"));
+        row(pane, SOUND_INTERFACE, text("settings_sound_interface"), levelSlider(SOUND_INTERFACE),
+                text("settings_sound_interface_help"));
+        row(pane, SOUND_MUTE_UNFOCUSED, text("settings_sound_mute_unfocused"), toggle(SOUND_MUTE_UNFOCUSED),
+                text("settings_sound_mute_unfocused_help"));
+    }
+
+    /** SND-10: a 0..100 slider with its value ("70%") beside it; each step is pending and previewed on the mixer */
+    private Table levelSlider(final String key) {
+        final VisSlider slider = new VisSlider(0, 100, 1, false);
+        slider.setProgrammaticChangeEvents(false);
+        slider.setValue(SoundLevels.level(model.get(key), 0));
+        final Label value = new WrapLabel(LanguageModLoader.format("settings_sound_level_value",
+                SoundLevels.level(model.get(key), 0)), skin.textStyle);
+        slider.addListener(changed(() -> {
+            int level = Math.round(slider.getValue());
+            value.setText(LanguageModLoader.format("settings_sound_level_value", level));
+            change(key, Integer.toString(level));
+        }));
+        slider.setName("sound-slider-" + key);
+        Table cell = new Table();
+        cell.add(slider).width(UiTheme.size("settings.select.w")).padRight(UiTheme.space("sm"));
+        cell.add(value).width(UiTheme.size("settings.level.w")).left();
+        return cell;
+    }
+
+    /** SND-10: the sound settings as the model holds them (pending ones included) */
+    SoundLevels pendingSound() {
+        return new SoundLevels(SoundLevels.level(model.get(SOUND_MASTER), 0),
+                SoundLevels.level(model.get(SOUND_CROWD), 0), SoundLevels.level(model.get(SOUND_EFFECTS), 0),
+                SoundLevels.level(model.get(SOUND_INTERFACE), 0), Boolean.parseBoolean(model.get(SOUND_MUTE)),
+                Boolean.parseBoolean(model.get(SOUND_MUTE_UNFOCUSED)));
+    }
+
+    /** SND-10: the sound settings in use (what Apply saved last) */
+    private SoundLevels savedSound() {
+        return new SoundLevels(SoundLevels.level(model.saved(SOUND_MASTER), 0),
+                SoundLevels.level(model.saved(SOUND_CROWD), 0), SoundLevels.level(model.saved(SOUND_EFFECTS), 0),
+                SoundLevels.level(model.saved(SOUND_INTERFACE), 0), Boolean.parseBoolean(model.saved(SOUND_MUTE)),
+                Boolean.parseBoolean(model.saved(SOUND_MUTE_UNFOCUSED)));
     }
 
     /** CRAM-ACC: text size, high contrast, colour-blind-safe ratings, reduce motion (moved here from Look & sound) */
@@ -644,7 +717,57 @@ public class SettingsScreen implements Screen {
             worldRow(pane, text("newcareer_anachronism"), text("newcareer_anachronism_on"), help);
         }
         buildDifficulty(pane, current, help);
+        // RG-7: the regen options, shown only when they differ from the default (on, Some)
+        if (!WorldOptions.regens(current)) {
+            worldRow(pane, text("regen_title"), text("regen_off"), help);
+        } else if (WorldOptions.regenShare(current).nonDefault()) {
+            worldRow(pane, text("regen_share"), text(WorldOptions.regenShare(current).labelKey()), help);
+        }
+        if (WorldOptions.regens(current) && !WorldOptions.regenArchives(current).isEmpty()) { // RG-11
+            worldRow(pane, text("regen_archives"), String.join(", ", WorldOptions.regenArchives(current)), help);
+        }
+        if (!WorldOptions.hype(current)) { // RG-7b
+            worldRow(pane, text("hype_title"), text("regen_off"), help);
+        }
+        regenExportRow(pane, current);
         // TODO(post-1.0): divergence, world source, institution backing (one worldRow each)
+    }
+
+    /**
+     * RG-12 (D75, REGENS.md P4): "Export this world's archive": the men who retired in this career, with their fame, go
+     * to an {@code archive.json} in the mod folder ({@link RegenArchiveExport}) that a later career can tick at New
+     * Game. The line under the button says how many men it holds, then where it went (or that it failed).
+     */
+    private void regenExportRow(Table pane, SaveGame current) {
+        int men = RegenArchiveExport.retirees(current).size();
+        File mods = GameData.getModsFolder();
+        VisTable control = new VisTable();
+        VisTextButton export = new VisTextButton(text("rg12_export"));
+        export.setName("rg12-export");
+        export.setDisabled(men == 0 || mods == null);
+        Label line = new WrapLabel(men == 0 ? text("rg12_none")
+                : mods == null ? text("rg12_no_mods") : LanguageModLoader.format("rg12_count", Integer.toString(men)),
+                skin.smallDimStyle);
+        line.setName("rg12-export-line");
+        line.setWrap(true);
+        control.add(export).left().row();
+        control.add(line).left().width(UiTheme.size("settings.help.w")).padTop(UiTheme.space("xs"));
+        export.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (export.isDisabled()) {
+                    return;
+                }
+                String began = current.getGameStartDate() != null ? GameFormat.longDate(current.getGameStartDate()) : "-";
+                String club = current.getCurrentClub() != null ? current.getCurrentClub().getName() : "-";
+                RegenArchiveExport.Result r = RegenArchiveExport.export(current, GameData.getModsFolder(),
+                        LanguageModLoader.format("rg12_title", club, began),
+                        LanguageModLoader.format("rg12_source", club, began));
+                line.setText(r == null ? text("rg12_failed")
+                        : LanguageModLoader.format("rg12_done", r.id(), Integer.toString(r.men())));
+            }
+        });
+        row(pane, null, text("rg12_label"), control, text("rg12_help"));
     }
 
     /**
@@ -1038,6 +1161,9 @@ public class SettingsScreen implements Screen {
     /** a control changed: pending until Apply (the theme is shown at once) */
     private void change(String key, String value) {
         model.set(key, value);
+        if (SOUND_KEYS.contains(key)) {
+            pendingSound().applyTo(GameAudio.mixer()); // SND-10: heard at once, saved only on Apply
+        }
         if (MatchGraphics.QUALITY.equals(key) || MatchGraphics.SWITCHES.contains(key)) {
             refreshReduced();
         }
@@ -1139,6 +1265,7 @@ public class SettingsScreen implements Screen {
     private void restoreTab() {
         model.restoreTab(tabs.get(tab));
         ShellOptions.setThemeId(model.get(THEME));
+        pendingSound().applyTo(GameAudio.mixer()); // SND-10
         // the controls show the defaults: the window is built again (in the default theme, if that changed)
         Gdx.app.postRunnable(() -> {
             if (!leaving) {
@@ -1219,6 +1346,19 @@ public class SettingsScreen implements Screen {
             break;
         case TABLE_OUTLINES:
             Futtoboru.DEBUG_TABLES = Boolean.parseBoolean(value);
+            break;
+        case SOUND_MUTE:
+        case SOUND_MASTER:
+        case SOUND_CROWD:
+        case SOUND_EFFECTS:
+        case SOUND_INTERFACE:
+        case SOUND_MUTE_UNFOCUSED:
+            // all six saved together, whichever changed (one settings path: SoundLevels)
+            SoundLevels sound = pendingSound();
+            if (game.preferences != null && game.preferences.prefs != null) {
+                game.preferences.updateSoundLevels(sound);
+            }
+            sound.applyTo(GameAudio.mixer());
             break;
         case SHOW_FIGURES:
             game.preferences.updateFiguresMode(GameOptions.FiguresMode.parse(value));
@@ -1371,6 +1511,7 @@ public class SettingsScreen implements Screen {
         }
         leaving = true;
         ShellOptions.setThemeId(model.saved(THEME));
+        savedSound().applyTo(GameAudio.mixer()); // SND-10: an unapplied preview is not kept
         Gdx.app.postRunnable(() -> game.changeScreen(screen));
     }
 

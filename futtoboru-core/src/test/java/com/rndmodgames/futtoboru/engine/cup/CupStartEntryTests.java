@@ -125,4 +125,18 @@ class CupStartEntryTests {
         assertEquals(a.exempt(), b.exempt());
         assertFalse(a.exempt().contains(clubs.get(10).getId()));
     }
+
+    @Test
+    void anotherCountrysCupNeverTakesTheLeaguesClubs() {
+        world(40);
+        com.rndmodgames.futtoboru.data.Country england = new com.rndmodgames.futtoboru.data.Country();
+        england.setId(1L);
+        league.setCountry(england);
+        com.rndmodgames.futtoboru.data.Competition slc = new com.rndmodgames.futtoboru.data.Competition();
+        slc.setDataId("scottish-league-cup");
+        slc.setCountryId(2L);
+        assertFalse(CupEntry.leagueClubsPlayIn(game, slc, 1965), "PLAY65-01: the Scottish League Cup is the Scots'");
+        assertTrue(CupEntry.leagueClubsPlayIn(game, new com.rndmodgames.futtoboru.data.Competition(), 1888),
+                "a cup with no data id is the FA Cup's case");
+    }
 }

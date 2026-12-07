@@ -196,6 +196,20 @@ public class Player implements Serializable {
      */
     private Double ceiling;
 
+    /**
+     * RG-10 (D75): what the public talk about him adds to his wage ask (0.12 = +12 %), set each Monday by
+     * {@code engine.regen.HypeEffects} from the live paper and town claims; null = nothing. Optional in saves.
+     */
+    private Double hypeAsk;
+
+    public Double getHypeAsk() {
+        return hypeAsk;
+    }
+
+    public void setHypeAsk(Double hypeAsk) {
+        this.hypeAsk = hypeAsk;
+    }
+
     public Double getCeiling() {
         return ceiling;
     }

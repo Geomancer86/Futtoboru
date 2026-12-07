@@ -37,8 +37,8 @@ class Argentina1965PackLoadTests {
         GameData data = GameData.loadDefault();
         assertFalse(data.getReport().hasErrors(), data.getReport().errorsText());
         assertTrue(data.getStartSeasons().contains(SEASON), "declared as a start season");
-        assertFalse(data.startableSeasons().contains(SEASON), "Q4 A: New Game does not offer 1965 (Argentina) yet");
-        assertTrue(m.getBoolean("hiddenStart", false), "the manifest hides the start");
+        assertTrue(data.startableSeasons().contains(SEASON), "ARG65-09: New Game lists 1965 (Argentina)");
+        assertFalse(m.getBoolean("hiddenStart", false), "ARG65-09: the start is listed");
         assertEquals("1888-89", data.startSeason(), "the default start stays 1888-89");
         DataRecord season = data.get("season", SEASON);
         assertEquals("1965 (Argentina)", season.str("name"));
@@ -52,7 +52,7 @@ class Argentina1965PackLoadTests {
     void eightyClubsTwentyMenADtAndAPresidentWithMoneyInPesos() {
         GameData data = GameData.loadDefault();
         List<DataRecord> squads = data.records("squad", SEASON);
-        assertEquals(80, squads.size(), "Primera A + B + C + D");
+        assertEquals(82, squads.size(), "Primera A + B + C + D, and the two 1966 Primera D entrants (ARG65-07b)");
         Set<String> clubs = new HashSet<>();
         Set<String> managers = new HashSet<>();
         for (DataRecord sq : squads) {
@@ -70,7 +70,8 @@ class Argentina1965PackLoadTests {
             assertTrue(sq.decimal("wageBill").signum() > 0 && sq.integer("socios") > 0, sq.str("club"));
             assertNotNull(sq.ref("ground"), sq.str("club") + " has a ground");
         }
-        assertEquals(80, clubs.size());
+        assertEquals(82, clubs.size());
+        assertTrue(clubs.containsAll(List.of("club-atletico-defensores-unidos", "pilar-1965")), "the 1966 entrants are in the world from the start");
         int[] sizes = { 18, 23, 18, 21 };
         String[] editions = { "argentine-primera-division-1965", "argentine-primera-b-1965", "argentine-primera-c-1965",
                 "argentine-primera-d-1965" };
@@ -80,6 +81,19 @@ class Argentina1965PackLoadTests {
             assertEquals(sizes[i], ed.refs("participants").size(), editions[i]);
             assertTrue(clubs.containsAll(ed.refs("participants")), editions[i] + " clubs have a 1965 squad");
         }
+    }
+
+    @Test
+    void the1966SeasonCarriesItsCalendarAndEditions() {
+        GameData data = GameData.loadDefault();
+        DataRecord s66 = data.get("season", "1966");
+        assertNotNull(s66, "ARG65-07b: the pack carries the second season's rules");
+        assertEquals("03-06", s66.raw("countryCalendars").get(0).get("league").get("opens").getString("onOrAfter"));
+        DataRecord d = data.get("edition", "argentine-primera-d-1966");
+        assertNotNull(d);
+        assertEquals(22, d.refs("participants").size());
+        assertTrue(d.refs("participants").containsAll(List.of("club-atletico-defensores-unidos", "pilar-1965")));
+        assertTrue(data.records("squad", "1966").isEmpty(), "no 1966 squads: a later start state is never read");
     }
 
     @Test

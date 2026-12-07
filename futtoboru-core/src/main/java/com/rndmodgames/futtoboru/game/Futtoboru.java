@@ -285,6 +285,8 @@ public class Futtoboru extends Game {
 
         // U-13: the saved match engine (the -Dfuttoboru.match.engine flag still wins)
         com.rndmodgames.futtoboru.engine.simulation.MatchEngines.applyPreference(preferences.getMatchEngine());
+        // SND-10: the game's mixer starts at the saved sound settings (mute, master, buses, mute when unfocused)
+        com.rndmodgames.futtoboru.audio.GameAudio.start(preferences.getSoundLevels());
         // PT-C02c: words by default, figures beside them when "Show figures" is on (R-FUT-D19)
 
         // The desktop launcher already opened the window from the same preferences; this only changes the mode
@@ -638,6 +640,7 @@ public class Futtoboru extends Game {
 
         // window close and Quit to desktop (Gdx.app.exit) both end here: never exit mid-autosave (U-06)
         awaitAutosave();
+        com.rndmodgames.futtoboru.audio.GameAudio.stop(); // SND-10
         groundArt.dispose();
         if (fadeShape != null) {
             fadeShape.dispose();

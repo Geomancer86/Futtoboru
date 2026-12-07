@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,cska-sofia,30,17,8,5,53,30,42,champions (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,2,levski-sofia,30,15,11,4,59,31,41,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,3,slavia-sofia,30,16,7,7,38,25,39,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,4,spartak-sofia-1965,30,14,8,8,45,30,36,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,5,pfc-lokomotiv-plovdiv,30,12,7,11,36,33,31,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,6,pfc-beroe-stara-zagora,30,10,10,10,41,41,30,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,7,fc-dunav-ruse,30,12,6,12,29,40,30,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,8,lokomotiv-sofia,30,10,9,11,46,35,29,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,9,spartak-plovdiv-1965,30,9,10,11,28,42,28,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,10,botev-plovdiv,30,9,9,12,41,39,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,11,pfc-cherno-more-varna,30,8,11,11,30,35,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,12,pfc-marek-dupnitsa,30,9,9,12,39,51,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,13,fc-botev-vratsa,30,9,7,14,30,41,25,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,14,fc-chernomorets-burgas,30,8,9,13,34,48,25,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,15,fc-spartak-varna,30,6,10,14,32,48,22,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group
+1965-66,16,spartak-pleven,30,6,9,15,30,42,21,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group

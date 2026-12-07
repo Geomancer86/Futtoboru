@@ -81,7 +81,7 @@ WORKSTATION's lane: design in [design/MATCH_ENGINE_ECS.md](design/MATCH_ENGINE_E
   Dates and numbers through `GameFormat`.
 
 ## Saves
-`system/save/SaveCodec.encode/decode` (JSON, `SAVE_VERSION = 5`; v5 = SAVE-RED: only a v4-or-older save gets the E06-FLIP engine switch on load). Format change: raise `SAVE_VERSION`, add the step in
+`system/save/SaveCodec.encode/decode` (JSON, `SAVE_VERSION = 12`, each version listed on the constant; v12 = RG-4 regen profile pool). Format change: raise `SAVE_VERSION`, add the step in
 `SaveMigrations.migrate`, keep old saves in `src/test/resources/saves/` loading. A new optional field needs no bump.
 `Autosave` (1st of the month, season rollover), `SaveSlots`. v0.4 saves (no version) are not loaded (D15).
 

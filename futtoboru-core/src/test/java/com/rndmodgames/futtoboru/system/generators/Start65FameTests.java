@@ -59,6 +59,41 @@ class Start65FameTests {
                 "the named stars sit above every rated filler (top filler " + top + ")");
     }
 
+    /** ARG65-02b: the sourced 1965 stars are in their clubs' squads and outrank every generated man of the club. */
+    @Test
+    void argentina1965StarsAreInTheirSquadsAndOutrankTheirClubsFillers() {
+        GameData data = GameData.loadDefault();
+        Map<String, List<String>> stars = Map.of(
+                "boca-juniors", List.of("antonio-rattin-1937", "antonio-roma-1932", "silvio-marzolini-1940"),
+                "river-plate-buenos-aires", List.of("ermindo-onega-1940", "amadeo-carrizo-1926", "jose-ramos-delgado-1935"),
+                "racing-club-avellaneda", List.of("roberto-perfumo-1942"),
+                "velez-sarsfield", List.of("rogelio-dominguez-1931"));
+        int seen = 0;
+        for (DataRecord sq : data.records("squad", "1965")) {
+            List<String> men = sq.refs("players");
+            assertTrue(men.size() >= 20, sq.str("club") + " has " + men.size());
+            Map<String, GameData.SquadRating> ratings = data.squadRatings(sq);
+            Map<String, GameData.Evidence> famed = data.squadFame(sq);
+            int topFiller = 0;
+            Map<String, Integer> rep = new LinkedHashMap<>();
+            for (String id : men) {
+                Person p = new Person();
+                GameData.SquadRating r = ratings.get(id);
+                DatabaseLoader.applyFame(p, ContractBand.LEAGUE, r, famed.get(id));
+                rep.put(id, p.getReputation());
+                if (r != null && r.evidence() == null && !famed.containsKey(id)) {
+                    topFiller = Math.max(topFiller, p.getReputation());
+                }
+            }
+            for (String star : stars.getOrDefault(sq.str("club"), List.of())) {
+                assertTrue(men.contains(star), star + " is in " + sq.str("club"));
+                assertTrue(rep.get(star) > topFiller, star + " " + rep.get(star) + " above the top filler " + topFiller);
+                seen++;
+            }
+        }
+        assertTrue(seen == 8, "all named stars checked: " + seen);
+    }
+
     @Test
     void argentina1965FerreiroOutranksHalfTheGeneratedMen() {
         GameData data = GameData.loadDefault();

@@ -154,7 +154,10 @@ public final class Poaching {
             if (men.isEmpty()) {
                 continue;
             }
-            men.sort(Comparator.comparingDouble((Player p) -> -judges.ability(p)).thenComparing(Player::getId));
+            // RG-10 (D31): the talk it has heard about a man, read through its own judges, lifts its interest in him
+            java.util.function.ToDoubleFunction<Player> interest =
+                    com.rndmodgames.futtoboru.engine.regen.HypeEffects.withTalk(game, rival, judges::ability, root);
+            men.sort(Comparator.comparingDouble((Player p) -> -interest.applyAsDouble(p)).thenComparing(Player::getId));
             Player p = men.get(rng.nextInt(Math.min(LOOKS_AT, men.size())));
             if (full) {
                 // SQD-03b: a full club replaces a man it lists, and only by one its judges rate better

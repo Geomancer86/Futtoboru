@@ -162,7 +162,12 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
     proposed = staging / "proposed"
     clubs = clubs_of(_read(staging / "seasons" / SEASON / "season.json"))
     cinfo = {c["id"]: c for f in (fill_squad.CORE / "clubs.json", staging / "clubs.json") if f.exists() for c in _read(f)}
-    people = [p for p in _read(staging / "people.json") if TAG not in str(p.get("notes", ""))]
+    staged = _read(staging / "people.json")
+    people = [p for p in staged if TAG not in str(p.get("notes", ""))]
+    # stable ids: a generated man already standing in a post keeps it on a rerun, even when the name pools have moved
+    # since (new sourced names re-weight the draw); only a post with no earlier generated man draws a new one
+    prev_people = {p["id"]: p for p in staged if TAG in str(p.get("notes", "")) and p.get("generated") is True}
+    prev_setup = {r["club"]: r for r in _read(proposed / SETUP)} if (proposed / SETUP).exists() else {}
     taken = {p["id"] for p in people}
     core_people = fill_squad.CORE / "people.json"
     existing = list(people)
@@ -203,8 +208,14 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
             else:
                 secretary = post == "manager" and club in NO_MANAGER_UNTIL_1966
                 what = "secretary (the club had no manager until 1966; run by secretary and committee)" if secretary else title.lower()
-                p = _gen(rng, taken, pool, country, f"Generated {what} of {club} {SEASON} ({TAG}, D30): not a real man; "
-                         f"no sourced row covers the 1965 start. Name from the {country} pool; birth year estimated.", rng.randint(*ages))
+                prev = prev_setup.get(club, {})
+                kept = prev_people.get(prev.get(post)) if prev.get(f"{post}Source", {}).get("kind") == "generated" else None
+                if kept is not None and kept["id"] not in taken:
+                    taken.add(kept["id"])
+                    p = kept
+                else:
+                    p = _gen(rng, taken, pool, country, f"Generated {what} of {club} {SEASON} ({TAG}, D30): not a real man; "
+                             f"no sourced row covers the 1965 start. Name from the {country} pool; birth year estimated.", rng.randint(*ages))
                 people.append(p)
                 pid = p["id"]
                 src = {"kind": "generated", "confidence": "placeholder", "sources": [SOURCE]}

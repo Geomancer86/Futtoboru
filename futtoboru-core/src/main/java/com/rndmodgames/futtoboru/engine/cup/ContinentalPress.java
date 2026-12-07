@@ -158,8 +158,13 @@ public final class ContinentalPress {
         return null;
     }
 
-    private static String organiser(ContinentalCompetitions.Competition c) {
-        return c.organiser() != null ? c.organiser().toUpperCase(Locale.ROOT) : c.name();
+    static String organiser(ContinentalCompetitions.Competition c) {
+        if (c.organiser() == null) {
+            return c.name();
+        }
+        // CONT-SRC: a committee organiser (Fairs Cup, Mitropa Cup) is named in words, a confederation by its initials
+        String key = "cont_src_organiser_" + c.organiser().replace('-', '_');
+        return LanguageModLoader.hasValue(key) ? LanguageModLoader.getValue(key) : c.organiser().toUpperCase(Locale.ROOT);
     }
 
     // ------------------------------------------------------------------------------------------ the draw letter

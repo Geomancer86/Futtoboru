@@ -48,7 +48,8 @@ def test_sourced_kept_and_generated_marked_with_v2_positions():
             assert row["positions"][m]["position"] in f.V2_SLOTS
             assert row["positions"][m]["position"] in validate.POSITIONS
             assert row["ratings"][m]["tier"] == gen_fill.rating_for(m, f.SEASON, pct[c])["tier"]
-    assert sourced >= 700 and generated >= 1800
+    # batch 13 re-pin: the RP-05/05b/05c fold put real Division 3-4 men where fillers stood (was generated >= 1800)
+    assert sourced >= 1000 and generated >= 1500
 
 
 def test_no_other_season_men_added():

@@ -189,6 +189,22 @@ public class CupBracketGenerator {
     }
     
     /**
+     * LC65-SF: moves the ties of a round the calendar splits over days ({@code tieDays}: the League Cup's second
+     * semi-final first leg on 20 Dec, not the round's 1 Dec) to their own day, by bracket position.
+     */
+    public static void applyTieDays(List<Match> matches, com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar calendar) {
+        for (Match m : matches) {
+            if (m != null && m.getMatchDateTime() != null && m.getBracketPosition() != null) {
+                java.time.LocalDate day = m.getMatchDateTime().toLocalDate();
+                java.time.LocalDate tieDay = calendar.tieDay(day, m.getBracketPosition());
+                if (!tieDay.equals(day)) {
+                    m.setMatchDateTime(tieDay.atTime(m.getMatchDateTime().toLocalTime()));
+                }
+            }
+        }
+    }
+
+    /**
      * CUP-02: the bracket of an edition entered by rule ({@link CupEntry}). Without qualifying rounds it is
      * {@link #generateCompleteBracket(List, Long, Long, java.util.function.IntFunction)} with the byes given to the
      * exempt clubs first. With them, the clubs that are not exempt play {@code qualifyingRounds} rounds (byes into the

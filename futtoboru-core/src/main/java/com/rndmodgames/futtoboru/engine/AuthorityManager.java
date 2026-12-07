@@ -1113,7 +1113,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         
         return clubIds;
     }
-    
+
     /**
      * SLC-65 (C2-12b): the groups stage of a cup that has one this season ({@code CupGroupStage}): the sections are
      * drawn on the calendar's first draw day, their matches on its group days; once every section match is played the
@@ -1666,14 +1666,14 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             Log.error(Log.ENGINE_AUTHORITY, "AuthorityManager", "Cannot generate cup draw: no participants");
             return;
         }
-        
+
         // Generate COMPLETE bracket (all rounds) using CupBracketGenerator
         LocalDateTime currentDate = currentGame.getGameDate();
-        
-        com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator bracketGenerator = 
+
+        com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator bracketGenerator =
             new com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator(ids(),
                 Futtoboru.randomOf(game).fork("cup-draw:" + cup.getId() + ":" + edition.getId()));
-        
+
         // C2-11: an edition entered by its cup's structure: each club in at its round, the first round on its draw
         com.rndmodgames.futtoboru.engine.cup.CupStructure structure = knockoutClubs != null ? null
                 : com.rndmodgames.futtoboru.engine.cup.CupStructure.of(currentGame, cup, edition);
@@ -1747,6 +1747,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager: Matches by round BEFORE adding to clubs: " + matchesByRound);
         
+        com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator.applyTieDays(allMatches,
+                cupCalendar(cup, edition, currentDate)); // LC65-SF
         com.rndmodgames.futtoboru.engine.cup.CupClashes.resolve(currentGame, allMatches); // START65-11: a League day gives way
 
         MessageManager messageManager = game.getGameEngine().getMessageManager();

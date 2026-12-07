@@ -162,11 +162,65 @@ public final class UiScale {
      * the pane gives it at least its own size, so the content still fills and aligns as before when it fits.
      */
     public static VisScrollPane newOverflowScrollPane(Actor content) {
-        VisScrollPane scroll = new VisScrollPane(content);
+        VisScrollPane scroll = new OverflowScrollPane(content);
         scroll.setFadeScrollBars(false);
         scroll.setOverscroll(false, false);
         scroll.setFlickScroll(false);
         return scroll;
+    }
+
+    /**
+     * FIX-SETTINGS-960: the overflow pane's vertical bar takes its width from the viewport, so content that is exactly
+     * as wide as the pane (a fixed-width window, {@code add(x).width(960)} in a 960 stage) became 8 px wider than the
+     * viewport the moment the bar appeared and the whole screen scrolled sideways. The pane now lets a fixed top-level
+     * cell shrink ({@link UiFit#relax}) and, when the content's minimum width fits beside the bar, lays it out at the
+     * viewport width instead of scrolling sideways. Content that really is wider still scrolls.
+     */
+    static final class OverflowScrollPane extends VisScrollPane {
+        private boolean userDisabledX;
+        private boolean userDisabledY;
+        private boolean autoDisabledX;
+
+        OverflowScrollPane(Actor content) {
+            super(content);
+        }
+
+        @Override
+        public void setScrollingDisabled(boolean x, boolean y) {
+            userDisabledX = x;
+            userDisabledY = y;
+            super.setScrollingDisabled(x || autoDisabledX, y);
+        }
+
+        @Override
+        public void layout() {
+            Actor content = getActor();
+            if (!userDisabledX && content instanceof com.badlogic.gdx.scenes.scene2d.ui.Table table) {
+                float bg = getStyle() != null && getStyle().background != null
+                        ? getStyle().background.getLeftWidth() + getStyle().background.getRightWidth() : 0f;
+                float bar = getScrollBarWidth();
+                float usable = getWidth() - bg - bar;
+                // a fixed-width cell that fits the pane but not the pane less its bar gives up just the bar's width
+                for (com.badlogic.gdx.scenes.scene2d.ui.Cell<?> cell : table.getCells()) {
+                    com.badlogic.gdx.scenes.scene2d.ui.Value min = cell.getMinWidthValue();
+                    com.badlogic.gdx.scenes.scene2d.ui.Value pref = cell.getPrefWidthValue();
+                    if (min instanceof com.badlogic.gdx.scenes.scene2d.ui.Value.Fixed
+                            && pref instanceof com.badlogic.gdx.scenes.scene2d.ui.Value.Fixed) {
+                        float w = pref.get(null) + cell.getPadLeft() + cell.getPadRight();
+                        if (w > usable && w <= getWidth() - bg + 0.01f && min.get(null) >= pref.get(null)) {
+                            cell.minWidth(Math.max(0f, pref.get(null) - (w - usable)));
+                            table.invalidate();
+                        }
+                    }
+                }
+                boolean fits = table.getMinWidth() <= usable + 0.01f;
+                if (fits != autoDisabledX) {
+                    autoDisabledX = fits;
+                    super.setScrollingDisabled(userDisabledX || autoDisabledX, userDisabledY);
+                }
+            }
+            super.layout();
+        }
     }
 
     /**
