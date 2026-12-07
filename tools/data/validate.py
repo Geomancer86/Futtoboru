@@ -719,6 +719,7 @@ SPECS = {
     # ECO-12: a country's League gate rule from a day: the visitors' share (after the levy) and the league's levy
     "gate_share": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
                    "visitorsShare": ("num", True), "levy": ("num", True),
+                   "cupVisitorsShare": ("num", False), "cupLevy": ("num", False),
                    "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # TRF-02 (D73, TRANSFERS_ABROAD 2.1): a country's transfer market from a day (TransferMarkets); the *Param fields
     # point at era parameters read for `eraCompetition`
@@ -2528,7 +2529,7 @@ def check_gate_shares(data, where: str, rep: Report):
             rep.error(w, f"gate share `{r.get('id')}` is listed twice")
         seen.add(r.get("id"))
         _dated_by_country(r, w, rep, last, "gate share")
-        for k in ("visitorsShare", "levy"):
+        for k in ("visitorsShare", "levy", "cupVisitorsShare", "cupLevy"):
             if is_num(r.get(k)) and not 0 <= r[k] <= 0.5:
                 rep.error(f"{w}.{k}", "must be a share from 0 to 0.5")
 

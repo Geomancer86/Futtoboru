@@ -162,6 +162,15 @@ public class FinancesScreenTable extends VisTable {
         VisLabel awayNote = Cards.prose(LanguageModLoader.getValue("finances_away_note"), "text.secondary");
         awayNote.setName("finance-away-note");
         this.add(awayNote).left().padLeft(gap).padRight(gap).row();
+        // GATE65-01: what the gate rules took and gave this season (levy, visitors' shares), when any rule ran
+        com.rndmodgames.futtoboru.engine.finances.GateRuleTotals rules =
+                com.rndmodgames.futtoboru.engine.finances.GateRuleTotals.of(club, getCurrentSeasonStart(), null);
+        if (!rules.isEmpty()) {
+            VisLabel gateRules = Cards.prose(LanguageModLoader.format("finances_gate_rules", books(rules.levy()),
+                    books(rules.shareGiven()), books(rules.shareTaken())), "text.secondary");
+            gateRules.setName("finance-gate-rules-line");
+            this.add(gateRules).left().padLeft(gap).padRight(gap).row();
+        }
 
         // G-13: friendly guarantees, season and month; then the season's whole income
         LocalDateTime monthStart = currentGame.getGameDate().toLocalDate().withDayOfMonth(1).atStartOfDay();
