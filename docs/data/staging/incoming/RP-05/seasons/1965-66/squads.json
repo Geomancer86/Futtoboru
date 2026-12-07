@@ -1,0 +1,130 @@
+[
+  {
+    "club": "hull-city",
+    "players": [
+      "dennis-butler-1943",
+      "ian-butler-1944",
+      "chris-chilton-1943",
+      "les-collinson-1935",
+      "andy-davidson-1932",
+      "ken-houghton-1939",
+      "ken-wagstaff-1942"
+    ],
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "queens-park-rangers",
+    "players": [
+      "les-allen-1937",
+      "dave-clement-1948",
+      "tony-hazell-1947",
+      "ron-hunt-1945",
+      "mike-keen-1940",
+      "jim-langley-1929",
+      "mick-leach-1947",
+      "stuart-leary-1933",
+      "roger-morgan-1946",
+      "keith-sanderson-1940",
+      "frank-sibley-1947",
+      "peter-springett-1946"
+    ],
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "new-brompton",
+    "players": [
+      "john-simpson-1933",
+      "brian-yeo-1944",
+      "dennis-hunt-1937",
+      "brian-gibbs-1936",
+      "john-meredith-1940",
+      "john-arnott-1932",
+      "tony-weston-1946",
+      "bill-brown-1943",
+      "ralph-miller-1941",
+      "charlie-rackstraw-1938",
+      "ron-newman-1934"
+    ],
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "swindon-town",
+    "players": [
+      "dennis-brown-1944",
+      "joe-butler-1943",
+      "peter-downsborough-1943",
+      "mel-nurse-1937",
+      "don-rogers-1945",
+      "roger-smart-1943",
+      "rod-thomas-1947",
+      "john-trollope-1943"
+    ],
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "reading",
+    "players": [
+      "maurice-evans-1936",
+      "dennis-allen-1939",
+      "colin-meldrum-1941"
+    ],
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Reading_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "shrewsbury-town",
+    "players": [
+      "eric-brodie-1940"
+    ],
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Shrewsbury_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "grimsby-town",
+    "players": [
+      "ron-cockerill-1935",
+      "doug-collins-1945",
+      "keith-jobling-1934",
+      "bobby-ross-1941",
+      "graham-taylor-1944",
+      "matt-tees-1939"
+    ],
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "watford",
+    "players": [
+      "dennis-bond-1947",
+      "brian-garvey-1937",
+      "george-harris-1940",
+      "cliff-holton-1929",
+      "billy-houghton-1939",
+      "bryn-jones-1931",
+      "jimmy-mcanearney-1935",
+      "brian-owen-1944"
+    ],
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Watford_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "peterborough-united",
+    "players": [
+      "peter-mcnamee-1935",
+      "ollie-conmy-1939"
+    ],
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Peterborough_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "oxford-united",
+    "players": [
+      "graham-atkinson-1943",
+      "ron-atkinson-1939",
+      "cyril-beavon-1937",
+      "colin-harrington-1943",
+      "tony-jones-1937",
+      "maurice-kyle-1937",
+      "pat-quartermain-1937",
+      "john-shuker-1942",
+      "rodney-smithson-1943",
+      "alan-willey-1941"
+    ],
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Oxford_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  }
+]
