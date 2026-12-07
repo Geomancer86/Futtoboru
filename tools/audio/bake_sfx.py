@@ -1,4 +1,4 @@
-"""Ball / body / wood / net SFX bake (SND-08), numpy, seeded. Usage: python tools/audio/bake_sfx.py [outdir]
+"""Ball / body / wood / net SFX bake (SND-08), numpy, seeded. Usage: python tools/audio/bake_sfx.py [recordings_dir]
 
 Built from damped sweeps, band-limited noise and modal resonators; nothing is sampled.
 """
@@ -8,6 +8,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).parent))
+import recordings  # noqa: E402
 from synth_common import SR, env_exp, fft_filter, normalise, rng, t_axis, to_ogg  # noqa: E402
 
 SEED = 1888
@@ -93,20 +94,49 @@ CUES = {
 }
 
 
-def samples(name, seed=SEED):
+# Recorded takes (Wikimedia Commons, public domain, author "stephan"): output name -> (file, hit start s, length s, kind).
+# Download them into an empty folder outside the repo and pass it as argv[1] / rec_dir (see tools/audio/README in the
+# manifest edits). Anything without a take stays synthetic.
+RECORDED = {
+    "woodwork": ("Hitting_wooden_pole.ogg", 1.30, 0.55, "wood"),
+    "woodwork_2": ("Hitting_wooden_pole.ogg", 1.90, 0.55, "wood"),
+    "woodwork_3": ("Knocking_on_wood_or_door.ogg", 2.47, 0.55, "wood"),
+    "net": ("Hitting_a_wire_cage.ogg", 0.83, 1.00, "net"),
+}
+
+
+def from_recording(name, rec_dir, seed=SEED):
+    """Trim the take, then layer the seeded synthetic tail UNDER it."""
+    fname, start, dur, kind = RECORDED[name]
+    take = recordings.cut(recordings.load(Path(rec_dir) / fname), start, dur)
+    take = take / (np.abs(take).max() or 1.0)
+    if kind == "wood":  # a low post body thud under the recorded knock
+        return mix(take, thud(0.35, 130, 70, 0.07) * 0.25, slap(0.2, 80, 700, 0.03, name + "tail", seed) * 0.2)
+    take = fft_filter(take, lo=300, hi=6000) * 0.7  # cage rattle, softened, under a seeded cloth swish
+    return mix(take, net(seed) * 0.6)
+
+
+def samples(name, seed=SEED, rec_dir=None):
+    if rec_dir and name in RECORDED:
+        return normalise(from_recording(name, rec_dir, seed), -1.0)
     return normalise(CUES[name](seed), -1.0)
 
 
-def bake(outdir: Path, seed=SEED):
+def names(rec_dir=None):
+    return list(CUES) + ([n for n in RECORDED if n not in CUES] if rec_dir else [])
+
+
+def bake(outdir: Path, seed=SEED, rec_dir=None):
     files = {}
-    for n in CUES:
+    for n in names(rec_dir):
         p = outdir / f"{n}.ogg"
-        to_ogg(samples(n, seed), p, quality=2)
+        to_ogg(samples(n, seed, rec_dir), p, quality=3 if n in RECORDED else 2)
         files[n] = p
     return files
 
 
 if __name__ == "__main__":
-    out = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("futtoboru-core/src/main/resources/audio/sfx")
-    for n, p in bake(out).items():
+    rec = sys.argv[1] if len(sys.argv) > 1 else None
+    out = Path("futtoboru-core/src/main/resources/audio/sfx")
+    for n, p in bake(out, SEED, rec).items():
         print(p)

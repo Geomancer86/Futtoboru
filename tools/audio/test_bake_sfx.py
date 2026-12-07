@@ -52,3 +52,13 @@ def test_manifest_covers_every_sfx_file():
         for c in entries:
             for f in c["files"] + c.get("wetFiles", []):
                 assert (RES / f).exists(), f
+
+
+def test_recorded_bake_deterministic_when_takes_present():
+    import os
+    import pytest
+    rec = os.environ.get("SND08_REC")
+    if not rec:
+        pytest.skip("set SND08_REC to the folder holding the downloaded takes")
+    for n in ("woodwork", "woodwork_3", "net"):
+        assert pcm_sha(bake_sfx.samples(n, 7, rec)) == pcm_sha(bake_sfx.samples(n, 7, rec)), n

@@ -16,11 +16,22 @@ FILES = {
     **{f"sfx/{n}.ogg": ("tools/audio/bake_sfx.py", f"seed 1888; {n} built from damped sweeps + band-limited noise, "
                          "normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz")
        for n in ["kick_soft", "kick_firm", "kick_hard", "header", "keeper_catch", "keeper_parry", "keeper_punch",
-                 "bounce_dry", "bounce_wet", "woodwork", "charge", "net"]},
+                 "bounce_dry", "bounce_wet", "charge"]},
     **{f"sfx/whistle_{n}.ogg": ("tools/audio/bake_whistle.py", f"seed 1888; pea whistle '{n}': FM tone + pea trill "
                                 "+ breath noise, normalised -3 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz")
        for n in ["short", "long", "goal", "full", "touchline"]},
 }
+
+
+PAGE = "https://commons.wikimedia.org/wiki/File:"
+RECORDED = {  # file -> (take file name, edits)
+    "sfx/woodwork.ogg": ("Hitting_wooden_pole.ogg", "hit at 1.30 s, 0.55 s cut, 40 ms fade"),
+    "sfx/woodwork_2.ogg": ("Hitting_wooden_pole.ogg", "hit at 1.90 s, 0.55 s cut, 40 ms fade"),
+    "sfx/woodwork_3.ogg": ("Knocking_on_wood_or_door.ogg", "knock at 2.47 s, 0.55 s cut, 40 ms fade"),
+    "sfx/net.ogg": ("Hitting_a_wire_cage.ogg", "cage rattle at 0.83 s, 1.0 s cut, band 300-6000 Hz, x0.7"),
+}
+TAIL = {"sfx/net.ogg": "layered over the seeded synthetic cloth swish (net())",
+        "default": "seeded synthetic thud/slap tail layered under it"}
 
 
 def cue(files, bus, gain, pitch, voices, cooldown, prio, **extra):
@@ -42,7 +53,7 @@ CUES = {
     "keeper_punch": [cue(["keeper_punch"], "effects", 1.0, [0.95, 1.05], 2, 100, 6)],
     "bounce": [cue(["bounce_dry"], "effects", 0.7, [0.92, 1.08], 3, 70, 3, wetFiles=["sfx/bounce_wet.ogg"],
                    wetPitchFactor=0.92)],
-    "woodwork": [cue(["woodwork"], "effects", 1.0, [0.96, 1.04], 2, 120, 8)],
+    "woodwork": [cue(["woodwork", "woodwork_2", "woodwork_3"], "effects", 1.0, [0.96, 1.04], 2, 120, 8)],
     "net": [cue(["net"], "effects", 0.8, [0.97, 1.03], 1, 400, 6, **{"from": 1891})],
     "charge": [cue(["charge"], "effects", 0.9, [0.93, 1.05], 2, 120, 5)],
     "whistle_short": [
@@ -74,8 +85,15 @@ def load(p, default):
 
 def main():
     src_p, snd_p = ROOT / "sources.json", ROOT / "sounds.json"
-    sources = [s for s in load(src_p, []) if s["file"] not in FILES]
+    sources = [s for s in load(src_p, []) if s["file"] not in FILES and s["file"] not in RECORDED]
+    for f, (take, edit) in RECORDED.items():
+        sources.append({"file": f, "sha256": sha256_file(ROOT / f), "author": "stephan",
+                        "url": PAGE + take, "licence": "PD", "fetched": FETCHED,
+                        "edits": f"{edit}; {TAIL.get(f, TAIL['default'])}; normalised -1 dBFS, ffmpeg libvorbis q3 mono "
+                                 "44.1 kHz; script tools/audio/bake_sfx.py seed 1888"})
     for f, (script, note) in sorted(FILES.items()):
+        if f in RECORDED:
+            continue
         sources.append({"file": f, "sha256": sha256_file(ROOT / f), "author": "futtoboru contributors",
                         "url": "", "licence": "generated", "fetched": FETCHED, "edits": f"{note}; script {script}"})
     sources.sort(key=lambda s: s["file"])

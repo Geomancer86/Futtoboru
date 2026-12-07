@@ -347,7 +347,9 @@
   "woodwork": [
     {
       "files": [
-        "sfx/woodwork.ogg"
+        "sfx/woodwork.ogg",
+        "sfx/woodwork_2.ogg",
+        "sfx/woodwork_3.ogg"
       ],
       "bus": "effects",
       "gain": 1.0,

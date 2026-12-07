@@ -91,12 +91,12 @@
   },
   {
     "file": "sfx/net.ogg",
-    "sha256": "559212914417bbdacedcfbe9ab60ee622cd94f850b27d99f855e463f7178f17d",
-    "author": "futtoboru contributors",
-    "url": "",
-    "licence": "generated",
+    "sha256": "bf5ed9266f63fc2a3ebba2b91355895e5a72f731c2457164e58cb815bb50f41a",
+    "author": "stephan",
+    "url": "https://commons.wikimedia.org/wiki/File:Hitting_a_wire_cage.ogg",
+    "licence": "PD",
     "fetched": "2026-12-07",
-    "edits": "seed 1888; net built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+    "edits": "cage rattle at 0.83 s, 1.0 s cut, band 300-6000 Hz, x0.7; layered over the seeded synthetic cloth swish (net()); normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_sfx.py seed 1888"
   },
   {
     "file": "sfx/whistle_full.ogg",
@@ -145,11 +145,29 @@
   },
   {
     "file": "sfx/woodwork.ogg",
-    "sha256": "a7e26c5e1e0eaa91a17e79982800ceaa1968dad88b2bf476ed184b236efca06f",
-    "author": "futtoboru contributors",
-    "url": "",
-    "licence": "generated",
+    "sha256": "afdf0be74f127e6dc31e143d92080810ec5cefa649a376313e9e3606e6a1b55d",
+    "author": "stephan",
+    "url": "https://commons.wikimedia.org/wiki/File:Hitting_wooden_pole.ogg",
+    "licence": "PD",
     "fetched": "2026-12-07",
-    "edits": "seed 1888; woodwork built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+    "edits": "hit at 1.30 s, 0.55 s cut, 40 ms fade; seeded synthetic thud/slap tail layered under it; normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_sfx.py seed 1888"
+  },
+  {
+    "file": "sfx/woodwork_2.ogg",
+    "sha256": "07dc74fa3b4b0239d4c863b4da1babcf3630e58bbd1bbc2672e136c47e3bec59",
+    "author": "stephan",
+    "url": "https://commons.wikimedia.org/wiki/File:Hitting_wooden_pole.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "hit at 1.90 s, 0.55 s cut, 40 ms fade; seeded synthetic thud/slap tail layered under it; normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_sfx.py seed 1888"
+  },
+  {
+    "file": "sfx/woodwork_3.ogg",
+    "sha256": "b3639da340cd3ae47d7835f8b7bed25cc923f9c83bb1aeab267848c540e49255",
+    "author": "stephan",
+    "url": "https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "knock at 2.47 s, 0.55 s cut, 40 ms fade; seeded synthetic thud/slap tail layered under it; normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_sfx.py seed 1888"
   }
 ]
