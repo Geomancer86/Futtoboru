@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| RG-18 (P5: hype lines for boys) (research PM slot); CAL65-FIXb (ECS 1965 scoring) (WS lane) | WORKSTATION | `ws/RG-18`, `ws/CAL65-FIXb` | 2026-12-07 |
 | RG-15 / FIX-PACK96-BLOCK (research PM slots); FIX-GATE65 (1965 gate under the League minimum, D31, WS lane) | WORKSTATION | `ws/RG-15`, `ws/FIX-PACK96-BLOCK`, `ws/FIX-GATE65` | 2026-12-07 |
 | CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |
 | REVIEW65 (1965 review pass: done/bugs/QoL/UI/missing → review.html, read-only, WS PM) | WORKSTATION | (no branch) | 2026-12-07 |
