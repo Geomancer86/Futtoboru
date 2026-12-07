@@ -1,0 +1,47 @@
+[
+  {
+    "id": "anfield",
+    "name": "Anfield",
+    "description": "Ground of liverpool in 1965-66. Record attendance: 61905 on 2 February 1952 (FA Cup 5th round v Wolverhampton Wanderers) Floodlights: Floodlights installed 1957 at a cost of 12,000 pounds; first switched on 30 October 1957 (year inferred from the preceding sentence on the page).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anfield"
+    ],
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No 1965 capacity printed; page gives only 'In 1963 the old Kemlyn Road stand was replaced by a cantilevered stand ... accommodating 6,700 spectators' (stand figure, 1963)."
+  },
+  {
+    "id": "turf-moor",
+    "name": "Turf Moor",
+    "description": "Ground of burnley in 1965-66. Record attendance: 54775 on 23 February 1924 (FA Cup 3rd round v Huddersfield Town) Floodlights: Permanent floodlights installed 1957 (first used in a friendly v Blackburn Rovers); a first floodlit match is also printed for March 1891.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s; 52,850 official attendance, FA Cup 5th round replay v Bradford City 1960 (attendance, not capacity)."
+  },
+  {
+    "id": "bramall-lane",
+    "name": "Bramall Lane",
+    "description": "Ground of sheffield united in 1965-66. Record attendance: 68287 on 15 February 1936 (FA Cup 5th round v Leeds United) Floodlights: Timeline entry '1953: Floodlights installed.'",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s (32,050 current, 2023)."
+  },
+  {
+    "id": "victoria-ground-stoke",
+    "name": "Victoria Ground (Stoke)",
+    "description": "Ground of stoke in 1965-66. Record attendance: 51380 on 29 March 1937 (v Arsenal) Floodlights: Floodlights installed 1956; official switch-on friendly 10 October 1956.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground"
+    ],
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s (undated infobox figure only)."
+  },
+  {
+    "id": "ewood-park",
+    "name": "Ewood Park",
+    "description": "Ground of blackburn rovers in 1965-66. Record attendance: 62522 v Bolton Wanderers in 1929 (the page also gives 61,783 on 2 March 1929, FA Cup 6th round) Floodlights: Floodlights installed 1958, first used in a friendly v Werder Bremen.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s; Blackburn End cantilever roof added 1960."
+  }
+]
