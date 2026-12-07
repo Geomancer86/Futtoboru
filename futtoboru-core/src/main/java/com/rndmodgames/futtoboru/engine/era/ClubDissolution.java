@@ -245,6 +245,7 @@ public final class ClubDissolution {
             ContractManager.leave(game, club, p, c);
         }
         dropFixtures(game, club, now);
+        vacateStaff(game, club);
         if (messages != null) {
             Message m = new Message();
             m.setCategory(MessageCategory.AUTHORITY);
@@ -257,6 +258,34 @@ public final class ClubDissolution {
             m.setIsRead(false);
             m.setIsDeleted(false);
             messages.deliverMessage(m);
+        }
+    }
+
+    /**
+     * The dead club's secretary/manager and staff leave their posts (the way a departure does: post vacant, man out
+     * of work and free for other clubs) and its open adverts lapse. The player is never touched here (a dismissal
+     * already ended his tenure).
+     */
+    private static void vacateStaff(SaveGame game, Club club) {
+        com.rndmodgames.futtoboru.data.Person owner = game.getOwner();
+        for (Long professionId : new ArrayList<>(club.getStaff().keySet())) {
+            Long holderId = club.getStaffId(professionId);
+            if (holderId == null || owner != null && holderId.equals(owner.getId())) {
+                continue;
+            }
+            club.setStaffId(professionId, null);
+            for (com.rndmodgames.futtoboru.data.Person p : game.getAllPersons()) {
+                if (p != null && holderId.equals(p.getId()) && club.getId() != null
+                        && club.getId().equals(p.getCurrentClubId())) {
+                    p.setCurrentClubId(null);
+                }
+            }
+        }
+        for (com.rndmodgames.futtoboru.data.jobs.JobOpening job : game.getActiveJobOpenings()) {
+            if (job != null && club.getId() != null && club.getId().equals(job.getClubId())
+                    && job.getStatus() == com.rndmodgames.futtoboru.data.jobs.JobStatus.OPEN) {
+                job.setStatus(com.rndmodgames.futtoboru.data.jobs.JobStatus.EXPIRED);
+            }
         }
     }
 

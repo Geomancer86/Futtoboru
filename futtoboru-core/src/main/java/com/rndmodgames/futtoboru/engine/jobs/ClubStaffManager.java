@@ -170,6 +170,9 @@ public class ClubStaffManager {
         if (isPlayersClub(club)) {
             return vacant;
         }
+        if (com.rndmodgames.futtoboru.engine.era.ClubDissolution.dissolved(currentGame, club)) {
+            return vacant; // a folded club advertises and appoints no one
+        }
         for (Profession profession : getBoardPositions()) {
             if (isPositionVacant(club, profession)) {
                 vacant.add(profession);
