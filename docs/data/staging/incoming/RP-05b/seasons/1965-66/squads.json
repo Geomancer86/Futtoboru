@@ -1,0 +1,147 @@
+[
+  {
+    "club": "brighton-and-hove-albion",
+    "players": [
+      "norman-gall-1942",
+      "brian-powney-1944",
+      "dave-turner-1943",
+      "steve-burtenshaw-1935",
+      "jimmy-collins-1937",
+      "bobby-baxter-1937",
+      "wally-gould-1938",
+      "johnny-goodchild-1939",
+      "charlie-livesey-1938",
+      "bill-cassidy-1940",
+      "brian-tawse-1945"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Brighton_%26_Hove_Albion_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "doncaster-rovers",
+    "players": [
+      "alick-jeffrey-1939",
+      "albert-broadbent-1934",
+      "phil-robinson-1942",
+      "fred-potter-1940",
+      "keith-ripley-1935",
+      "graham-ricketts-1939",
+      "jim-watton-1936",
+      "john-wylie-1936",
+      "brian-kelly-1943"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "bristol-rovers",
+    "players": [
+      "alfie-biggs-1936",
+      "ray-graydon-1947",
+      "bernard-hall-1942",
+      "ian-hamilton-1940",
+      "doug-hillard-1935",
+      "harold-jarman-1939",
+      "bobby-jones-1938",
+      "ray-mabbutt-1936",
+      "alex-munro-1944",
+      "terry-oldfield-1939",
+      "lindsay-parsons-1946",
+      "david-stone-1942",
+      "stuart-taylor-1947"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Bristol_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "swansea-town",
+    "players": [
+      "herbie-williams-1940",
+      "ivor-allchurch-1929",
+      "brian-evans-1942",
+      "geoff-thomas-1948",
+      "brian-hughes-1937",
+      "dave-gwyther-1948",
+      "roy-evans-1943",
+      "mike-johnson-1941",
+      "brian-purcell-1938",
+      "jim-mclaughlin-1940",
+      "billy-humphries-1936"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "afc-bournemouth",
+    "players": [
+      "john-archer-1941",
+      "david-best-1943",
+      "charlie-crickmore-1942",
+      "roy-gater-1940",
+      "roger-jones-1946"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "mansfield-town",
+    "players": [
+      "johnny-gill-1941",
+      "wilf-humble-1936",
+      "brian-macready-1942",
+      "bill-curry-1935",
+      "john-gregson-1939",
+      "harry-middleton-1937",
+      "peter-morris-1943",
+      "bill-richardson-1943",
+      "albert-scanlon-1935",
+      "colin-toon-1940",
+      "colin-treharne-1937",
+      "bill-williams-1942"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Mansfield_Town_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "oldham-athletic",
+    "players": [
+      "jimmy-frizzell-1937",
+      "bob-ledger-1937",
+      "john-bollands-1935"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Oldham_Athletic_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "southend-united",
+    "players": [
+      "tony-bentley-1939",
+      "john-mckinven-1941"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Southend_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "brentford",
+    "players": [
+      "tommy-higginson-1937",
+      "peter-gelson-1941",
+      "micky-block-1940",
+      "alan-hawley-1946",
+      "chic-brodie-1937",
+      "allan-jones-1940",
+      "gordon-phillips-1946",
+      "mel-scott-1939",
+      "george-thomson-1936",
+      "ian-lawther-1939"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_Brentford_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "york-city",
+    "players": [
+      "barry-jackson-1938",
+      "norman-wilkinson-1931",
+      "alan-woods-1937",
+      "paul-aimson-1943",
+      "tommy-heron-1936",
+      "billy-rudd-1941",
+      "dennis-walker-1944",
+      "andy-provan-1944",
+      "dave-dunmore-1934"
+    ],
+    "notes": "RP-05b: membership from https://en.wikipedia.org/wiki/List_of_York_City_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  }
+]
