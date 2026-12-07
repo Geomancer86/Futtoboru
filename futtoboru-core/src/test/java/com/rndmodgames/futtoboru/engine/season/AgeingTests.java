@@ -69,6 +69,9 @@ class AgeingTests extends BaseTest {
         for (String a : Ageing.ATTRIBUTES) {
             TrainingDrift.set(p, a, 12f);
         }
+        // RG-3b re-pin: the attributes were just overwritten, so his ceiling is re-derived from them (present R plus his
+        // age's headroom: growth exactly on the curve), else the generator's ceiling would scale these curve tests
+        Ceiling.assignDerived(p, DAY);
         return p;
     }
 
@@ -146,6 +149,10 @@ class AgeingTests extends BaseTest {
         Player p = man(com.rndmodgames.futtoboru.engine.contracts.ContractTerms.age(of, DAY));
         p.getPerson().setId(of.getPerson().getId());
         p.setId(of.getId());
+        // RG-3b re-pin: the same keys and ceiling too, so the same distance to the ceiling (same growth scale)
+        p.setTeamwork(of.getTeamwork());
+        p.setPositioning(of.getPositioning());
+        p.setCeiling(of.getCeiling());
         return p;
     }
 

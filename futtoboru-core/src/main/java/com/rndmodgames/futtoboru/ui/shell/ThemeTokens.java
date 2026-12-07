@@ -121,6 +121,7 @@ public final class ThemeTokens {
         put("category.job", hue("d58ac8", "7a2a6a"));
         put("category.system", text);
         put("category.recruitment", hue("a9a9ec", "3a3a8a"));
+        put("category.continental", hue("7fccff", "1f4f8a")); // CONT-07: a continental tie
 
         // the player's club row in a table: a wash of the accent on the panel (the text stays readable on it)
         put(ROW_OWN, mix(panel, accent, light ? 0.14f : 0.18f));

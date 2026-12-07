@@ -10,6 +10,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.tactics.TacticEra;
 
 /**
  * G-01: picking the eleven. The best man per place from his attributes and position ({@link TeamRatings#inSlot}),
@@ -112,29 +113,45 @@ public final class TeamSelector {
     static final double USUAL_SHAPE_MARGIN = 0.03;
 
     /**
-     * What an AI committee picks (and the first sheet of the player's club): for each era shape the best eleven and
-     * the style that suits them, then the 2-3-5 (the usual shape of 1888) unless another shape's side is at least
-     * {@link #USUAL_SHAPE_MARGIN} stronger overall ({@link TeamStrength#overall()}; ties to the earlier shape).
-     * <b>Placeholder</b> (D30 A3): no sourced club shapes or styles yet, so the committee plays to its men; club
-     * data, once researched, would fix them instead.
+     * What an AI committee picks (and the first sheet of the player's club) under the 1888 rule: {@link
+     * #bestSheet(Long, List, Map, int, String)} in 1888-89 (no 1958-70 shape offered).
      */
     public static TeamSheet bestSheet(Long clubId, List<Player> available, Map<Long, Double> form) {
+        return bestSheet(clubId, available, form, OLD_ERA, null);
+    }
+
+    /** The season of the dateless {@link #bestSheet(Long, List, Map)}: the old committee shapes. */
+    static final int OLD_ERA = 1888;
+
+    /**
+     * What an AI committee picks (and the first sheet of the player's club): for each shape the committee picks in
+     * the season ({@link TacticEra#committeeShapes}, TAC65-04: 2-3-5 / 2-2-6 / 1-2-7 until the 1958-70 shapes are
+     * offered, then only those) the best eleven and the style that suits them, then the usual shape (the 2-3-5 of
+     * 1888; the 4-2-4 of the modern sheet) unless another shape's side is at least {@link #USUAL_SHAPE_MARGIN} stronger
+     * overall ({@link TeamStrength#overall()}; ties to the earlier shape).
+     * <b>Placeholder</b> (D30 A3): no sourced club shapes or styles yet, so the committee plays to its men; club
+     * data, once researched, would fix them instead.
+     *
+     * @param season  the season's start year (era gates)
+     * @param country the club's country data id (null: the general gates)
+     */
+    public static TeamSheet bestSheet(Long clubId, List<Player> available, Map<Long, Double> form, int season,
+            String country) {
         Map<Long, Player> squad = new HashMap<>();
         for (Player p : available) {
             if (p != null && p.getId() != null) {
                 squad.put(p.getId(), p);
             }
         }
+        List<TeamShape> shapes = TacticEra.committeeShapes(season, country);
+        TeamShape usual = shapes.get(0);
         TeamSheet best = null;
         double bestOverall = -1;
-        for (TeamShape shape : TeamShape.values()) {
-            if (!shape.usualPick()) {
-                continue; // TAC-03: the one-back shape is the secretary's gamble, never a committee's pick
-            }
+        for (TeamShape shape : shapes) {
             TeamSheet sheet = pick(clubId, shape, ClubStyle.COMBINATION, available, form);
             sheet.setStyle(TeamStrength.bestStyle(sheet, squad));
             double overall = TeamStrength.of(sheet, squad).overall();
-            if (shape == TeamShape.TWO_THREE_FIVE) {
+            if (shape == usual) {
                 overall *= 1 + USUAL_SHAPE_MARGIN;
             }
             if (overall > bestOverall + 1e-9) {

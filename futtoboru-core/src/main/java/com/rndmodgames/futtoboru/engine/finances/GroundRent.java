@@ -70,7 +70,7 @@ public final class GroundRent {
             crowd = LeagueGate.crowdFactor(game, league);
         } else if (!Leagues.formed(game, Leagues.ENGLAND_FL)) { // the League not formed yet: the data season's clubs
             java.util.Collection<String> clubs = DatabaseLoader.getInstance()
-                    .getSeasonLeagueClubs(ContractCalendar.seasonOf(day));
+                    .getSeasonLeagueClubs(ContractCalendar.seasonOf(club, day));
             homeGames = club.getDataId() != null && clubs.contains(club.getDataId()) ? clubs.size() - 1 : 0;
         }
         double friendlyCrowd = capacity * economy.getFriendlyCrowd();

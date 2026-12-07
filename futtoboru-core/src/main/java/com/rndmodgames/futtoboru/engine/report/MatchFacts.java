@@ -34,18 +34,28 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * @param play what the match's stored events add (E-17): weather, shots, saves, incidents; null when it has none
  * @param motm surname of the man of the match (F-06), null when unrated or unknown
  * @param competitionId ER65-01b: data id of the competition for scoped era reads, null for a friendly or unknown
+ * @param homeCountry POL-01: data id of the home club's country, the era scope of a friendly; null when unknown
  */
 public record MatchFacts(String matchKey, long seed, String home, String away, int homeGoals, int awayGoals,
         List<Goal> goals, boolean minutesKnown, int matchType, String competition, int round, int roundTies,
         boolean replay, boolean cupFinal, String ground, int attendance, LocalDate date, Play play, String motm,
-        String competitionId) {
+        String competitionId, String homeCountry) {
+
+    /** The facts without the home club's country (POL-01: a friendly then reads no country-scoped rule). */
+    public MatchFacts(String matchKey, long seed, String home, String away, int homeGoals, int awayGoals,
+            List<Goal> goals, boolean minutesKnown, int matchType, String competition, int round, int roundTies,
+            boolean replay, boolean cupFinal, String ground, int attendance, LocalDate date, Play play, String motm,
+            String competitionId) {
+        this(matchKey, seed, home, away, homeGoals, awayGoals, goals, minutesKnown, matchType, competition, round,
+                roundTies, replay, cupFinal, ground, attendance, date, play, motm, competitionId, null);
+    }
 
     /** The facts without a competition data id (ER65-01b: era reads then take no competition scope). */
     public MatchFacts(String matchKey, long seed, String home, String away, int homeGoals, int awayGoals,
             List<Goal> goals, boolean minutesKnown, int matchType, String competition, int round, int roundTies,
             boolean replay, boolean cupFinal, String ground, int attendance, LocalDate date, Play play, String motm) {
         this(matchKey, seed, home, away, homeGoals, awayGoals, goals, minutesKnown, matchType, competition, round,
-                roundTies, replay, cupFinal, ground, attendance, date, play, motm, null);
+                roundTies, replay, cupFinal, ground, attendance, date, play, motm, null, null);
     }
 
     /** One goal: its minute (0 when unknown), its side and its scorer (null when not recorded). */
@@ -170,7 +180,8 @@ public record MatchFacts(String matchKey, long seed, String home, String away, i
         return new MatchFacts(key(match), seed, home, away, hg, ag, Collections.unmodifiableList(goals), known, type,
                 competition, round, roundTies, replay, cupFinal, ground, attendance, date,
                 events != null ? play(events, game, match) : null, motm(game, match),
-                com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(game, match));
+                com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(game, match),
+                com.rndmodgames.futtoboru.engine.era.EraRules.homeCountryOf(game, match));
     }
 
     /** F-06: the surname of the man of the match, null when the match has no ratings or he is unknown. */

@@ -1,0 +1,194 @@
+[
+  {
+    "country": "haiti",
+    "generatedBy": "tools/data/build_name_pools.py",
+    "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
+    "decades": [
+      {
+        "decade": 1940,
+        "origin": "staging",
+        "people": 17,
+        "firstNames": {
+          "Fritz": 2,
+          "Guy": 2,
+          "Claude": 1,
+          "Eddy": 1,
+          "Ernst": 1,
+          "Gérard": 1,
+          "Henri": 1,
+          "Jean-Claude": 1,
+          "Joseph-Marion": 1,
+          "Philippe": 1,
+          "Pierre": 1,
+          "Roger": 1,
+          "Serge": 1,
+          "Wilfried": 1,
+          "Wilner": 1
+        },
+        "lastNames": {
+          "Leandré": 2,
+          "Saint-Vil": 2,
+          "André": 1,
+          "Antoine": 1,
+          "Barthélemy": 1,
+          "Bayonne": 1,
+          "Ducosté": 1,
+          "Désir": 1,
+          "Françillon": 1,
+          "François": 1,
+          "Jean-Joseph": 1,
+          "Joseph": 1,
+          "Louis": 1,
+          "Piquant": 1,
+          "Vorbe": 1
+        }
+      },
+      {
+        "decade": 1950,
+        "origin": "staging",
+        "people": 5,
+        "firstNames": {
+          "Arsène": 1,
+          "Emmanuel": 1,
+          "Jean-Herbert": 1,
+          "Serge": 1,
+          "Wilner": 1
+        },
+        "lastNames": {
+          "Auguste": 1,
+          "Austin": 1,
+          "Nazaire": 1,
+          "Racine": 1,
+          "Sanon": 1
+        }
+      },
+      {
+        "decade": 1980,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Johny": 1
+        },
+        "lastNames": {
+          "Placide": 1
+        }
+      },
+      {
+        "decade": 1990,
+        "origin": "staging",
+        "people": 11,
+        "firstNames": {
+          "Carlens": 1,
+          "Duckens": 1,
+          "Duke": 1,
+          "Frantzdy": 1,
+          "Garven": 1,
+          "Hannes": 1,
+          "Jean-Kévin": 1,
+          "Jean-Ricner": 1,
+          "Martin": 1,
+          "Ricardo": 1,
+          "Yassin": 1
+        },
+        "lastNames": {
+          "Adé": 1,
+          "Arcus": 1,
+          "Bellegarde": 1,
+          "Delcroix": 1,
+          "Duverne": 1,
+          "Expérience": 1,
+          "Fortuné": 1,
+          "Lacroix": 1,
+          "Metusala": 1,
+          "Nazon": 1,
+          "Pierrot": 1
+        }
+      },
+      {
+        "decade": 2000,
+        "origin": "staging",
+        "people": 14,
+        "firstNames": {
+          "Josué": 2,
+          "Alexandre": 1,
+          "Carl": 1,
+          "Danley": 1,
+          "Dany": 1,
+          "Dominique": 1,
+          "Keeto": 1,
+          "Lenny": 1,
+          "Louicius": 1,
+          "Ruben": 1,
+          "Wilguens": 1,
+          "Wilson": 1,
+          "Woodensky": 1
+        },
+        "lastNames": {
+          "Pierre": 2,
+          "Casimir": 1,
+          "Deedson": 1,
+          "Duverger": 1,
+          "Isidor": 1,
+          "Jean": 1,
+          "Jean Jacques": 1,
+          "Joseph": 1,
+          "Paugain": 1,
+          "Providence": 1,
+          "Sainté": 1,
+          "Simon": 1,
+          "Thermoncy": 1
+        }
+      }
+    ],
+    "barred": [
+      "Alexandre Pierre",
+      "Arsène Auguste",
+      "Carl Sainté",
+      "Carlens Arcus",
+      "Claude Barthélemy",
+      "Danley Jean Jacques",
+      "Dany Jean",
+      "Dominique Simon",
+      "Duckens Nazon",
+      "Duke Lacroix",
+      "Eddy Antoine",
+      "Emmanuel Sanon",
+      "Ernst Jean-Joseph",
+      "Frantzdy Pierrot",
+      "Fritz André",
+      "Fritz Leandré",
+      "Garven Metusala",
+      "Guy François",
+      "Guy Saint-Vil",
+      "Gérard Joseph",
+      "Hannes Delcroix",
+      "Henri Françillon",
+      "Jean-Claude Désir",
+      "Jean-Herbert Austin",
+      "Jean-Kévin Duverne",
+      "Jean-Ricner Bellegarde",
+      "Johny Placide",
+      "Joseph-Marion Leandré",
+      "Josué Casimir",
+      "Josué Duverger",
+      "Keeto Thermoncy",
+      "Lenny Joseph",
+      "Louicius Deedson",
+      "Martin Expérience",
+      "Philippe Vorbe",
+      "Pierre Bayonne",
+      "Ricardo Adé",
+      "Roger Saint-Vil",
+      "Ruben Providence",
+      "Serge Ducosté",
+      "Serge Racine",
+      "Wilfried Louis",
+      "Wilguens Paugain",
+      "Wilner Nazaire",
+      "Wilner Piquant",
+      "Wilson Isidor",
+      "Woodensky Pierre",
+      "Yassin Fortuné"
+    ]
+  }
+]

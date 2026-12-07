@@ -290,7 +290,8 @@ public class MatchSimulator {
         // RULE-EFF1: dangerous play a foul from 1892, a little fewer knocks (1 before: the same draws as ever)
         double lawKnocks = MatchInjuries.lawKnockFactor(
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null,
-                competitionDataId(currentGame, match)); // ER65-01: the scoped read
+                competitionDataId(currentGame, match),
+                com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(homeClub)); // ER65-01 / POL-01: the scoped read
         match.setHomeInjuries(MatchInjuries.roll(InstantMatchEngine.onField(homeSheet, homeClub), injuryRules,
                 injuries.fork("home"), lawKnocks));
         match.setAwayInjuries(MatchInjuries.roll(InstantMatchEngine.onField(awaySheet, awayClub), injuryRules,

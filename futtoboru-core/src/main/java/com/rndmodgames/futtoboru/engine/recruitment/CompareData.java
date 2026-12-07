@@ -5,7 +5,6 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
-import com.rndmodgames.futtoboru.engine.team.TeamSelector;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import java.util.Map;
 
@@ -28,7 +27,7 @@ public final class CompareData {
         }
         TeamSheet sheet = club.getTeamSheet();
         if (sheet == null) {
-            sheet = TeamSelector.bestSheet(club.getId(), TeamSheets.available(club), null);
+            sheet = TeamSheets.committeeSheet(club, TeamSheets.available(club), null, null); // TAC65-04
         }
         Map<Long, Player> squad = TeamSheets.squadById(club);
         Player sameLine = null;

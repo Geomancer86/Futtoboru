@@ -133,6 +133,19 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
      */
     static com.rndmodgames.futtoboru.system.data.EraProfile.Resolved scopedEra(java.time.LocalDate date,
             String competition) {
+        return scopedEra(date, competition, null);
+    }
+
+    /**
+     * POL-01: as {@link #scopedEra(java.time.LocalDate, String)}; a friendly (null competition) reads the era default
+     * of {@code homeCountry} (the home club's), never a competition-only rule: the same scope as the instant result's
+     * {@code EraRules.matchAt}.
+     */
+    static com.rndmodgames.futtoboru.system.data.EraProfile.Resolved scopedEra(java.time.LocalDate date,
+            String competition, String homeCountry) {
+        if (competition == null) {
+            return era().friendly(date, homeCountry);
+        }
         String[] scope = com.rndmodgames.futtoboru.engine.era.EraRules.competitionScope(competition);
         return era().scoped(date, scope[0], competition, scope[1]);
     }
@@ -164,7 +177,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         }
         int year = Math.max(1888, seasonStartYear(fixture.kickOff()));
         // ER65-01: the Laws, ball and kit for the fixture's country and competition (scoped read)
-        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = scopedEra(date, fixture.competition());
+        com.rndmodgames.futtoboru.system.data.EraProfile.Resolved resolved = scopedEra(date, fixture.competition(),
+                com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home()));
         com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams pitch = pitchParams(fixture); // PITCH-01b: the ground's size
         com.rndmodgames.futtoboru.match.ecs.PhysicsParams params = engine.params().withEra(resolved, year);
         return new EcsMatchEngine(ticks.apply(params, profile), pitch,
@@ -392,7 +406,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         if (date.isBefore(java.time.LocalDate.of(1888, 7, 1))) {
             date = java.time.LocalDate.of(1888, 7, 1);
         }
-        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forEra(scopedEra(date, fixture.competition()), p.lengthYd(),
+        return com.rndmodgames.futtoboru.match.ecs.pitch.PitchParams.forEra(scopedEra(date, fixture.competition(),
+                com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home())), p.lengthYd(),
                 p.widthYd());
     }
 
@@ -506,8 +521,21 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
 
     /** TAC-03: the frozen sheet's tactic compiled for the fixture's season (TAC-13 era gates, the anachronism option). */
     static TacticEffect compiled(com.rndmodgames.futtoboru.data.TeamSheet sheet, MatchFixture fixture) {
-        return TacticCompiler.compile(sheet.getTactic(),
-                TacticContext.of(fixture.kickOff()).withAnachronism(fixture.anachronism())); // TAC-13 gates via TacticEra
+        return TacticCompiler.compile(sheet.getTactic(), TacticContext.of(fixture.kickOff())
+                .withAnachronism(fixture.anachronism()) // TAC-13 gates via TacticEra
+                .withCountryOf(clubOf(sheet, fixture))); // TAC65-04: the country gates (catenaccio in Italy 1960)
+    }
+
+    /** TAC65-04: the fixture's club whose sheet this is (by club id), or null. */
+    static Club clubOf(com.rndmodgames.futtoboru.data.TeamSheet sheet, MatchFixture fixture) {
+        Long id = sheet == null ? null : sheet.getClubId();
+        if (id == null || fixture == null) {
+            return null;
+        }
+        if (fixture.home() != null && id.equals(fixture.home().getId())) {
+            return fixture.home();
+        }
+        return fixture.away() != null && id.equals(fixture.away().getId()) ? fixture.away() : null;
     }
 
     /** The passing games the club styles already are (no brain profile of their own needed). */
@@ -784,7 +812,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             return null;
         }
         TacticEffect effect = TacticCompiler.compile(t, TacticContext.of(fixture != null ? fixture.kickOff() : null)
-                .withAnachronism(fixture != null && fixture.anachronism()));
+                .withAnachronism(fixture != null && fixture.anachronism()).withCountryOf(club)); // TAC65-04
         return new CaptainBook.Plan(shapeOf(playedShape(t.getShape(), effect)), styleOf(t.legacyStyle()),
                 tacticsOf(t, effect, TacticCatalogue.loadDefault()));
     }

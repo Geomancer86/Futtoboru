@@ -123,6 +123,14 @@ public final class BrainProfiles {
         return markingThirdBack;
     }
 
+    /** TAC65-05: the marking duties of a side in a 1958-70 shape ({@code markingModern} block), NONE without one. */
+    private MarkingDuties markingModern = MarkingDuties.NONE;
+
+    /** TAC65-05: the marking duties of a side playing a shape with anchors ({@link MarkingDuties#NONE} without). */
+    public MarkingDuties markingModern() {
+        return markingModern;
+    }
+
     /** B-08: the marking duties of the file ({@link MarkingDuties#NONE} when it has none). */
     public MarkingDuties marking() {
         return marking;
@@ -194,6 +202,7 @@ public final class BrainProfiles {
         }
         BrainProfiles b = new BrainProfiles(phases, list, MarkingDuties.parse(root.get("marking")));
         b.markingThirdBack = MarkingDuties.parse(root.get("markingThirdBack")); // ERA-25
+        b.markingModern = MarkingDuties.parse(root.get("markingModern")); // TAC65-05
         if (!list.isEmpty()) {
             for (int l = 0; l < LINES.length; l++) {
                 for (int s = 0; s < BASE_STYLES.size(); s++) {

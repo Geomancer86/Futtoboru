@@ -1,6 +1,8 @@
 package com.rndmodgames.futtoboru.system.data;
 
+import java.time.DayOfWeek;
 import java.time.LocalDate;
+import java.time.MonthDay;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.LinkedHashMap;
@@ -28,6 +30,18 @@ public final class ContinentalCompetitions {
     public record Edition(String season, Final fin, String confidence, List<String> sources) {
     }
 
+    /** CONT-08: one round's reserved weeks: each month-day names the week of one leg (or match day) of the round. */
+    public record RoundWeeks(String round, List<MonthDay> weeks) {
+    }
+
+    /**
+     * CONT-08 (CONTINENTAL_CUPS 4): the competition's round windows, placeholder dates (D30) until the record lands.
+     * Each leg's week is the one holding the first {@code weekday} on or after its month-day in the edition's season
+     * ({@link com.rndmodgames.futtoboru.engine.temporal.ContinentalCalendar}).
+     */
+    public record Calendar(DayOfWeek weekday, List<RoundWeeks> rounds, String confidence) {
+    }
+
     /**
      * One competition. Scope is one of {@code continents}, {@code countries} (ids) or {@code holdersOf} (competition
      * ids); the other two are empty. {@code kind}: playable, ai or news. CONT-04: {@code seasonKey} says how its
@@ -35,7 +49,7 @@ public final class ContinentalCompetitions {
      */
     public record Competition(String id, String name, String organiser, List<String> continents,
             List<String> countries, List<String> holdersOf, String kind, String from,
-            ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence) {
+            ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence, Calendar calendar) {
 
         /** The edition of {@code season}, or null. */
         public Edition edition(String season) {
@@ -104,7 +118,25 @@ public final class ContinentalCompetitions {
                 strings(scope == null ? null : scope.get("countries")),
                 strings(scope == null ? null : scope.get("holdersOf")), v.getString("kind"), v.getString("from"),
                 ContinentalSeasonKeys.Kind.parse(v.getString("seasonKey", null), v.getString("from")),
-                Collections.unmodifiableList(editions), v.getString("confidence", null));
+                Collections.unmodifiableList(editions), v.getString("confidence", null), calendar(v.get("calendar")));
+    }
+
+    /** CONT-08: the {@code calendar} block, or null when the file has none. */
+    private static Calendar calendar(JsonValue c) {
+        if (c == null) {
+            return null;
+        }
+        List<RoundWeeks> rounds = new ArrayList<>();
+        JsonValue rs = c.get("rounds");
+        for (JsonValue r = rs == null ? null : rs.child; r != null; r = r.next) {
+            List<MonthDay> weeks = new ArrayList<>();
+            for (String w : strings(r.get("weeks"))) {
+                weeks.add(MonthDay.parse("--" + w));
+            }
+            rounds.add(new RoundWeeks(r.getString("round"), Collections.unmodifiableList(weeks)));
+        }
+        return new Calendar(DayOfWeek.valueOf(c.getString("weekday", "wednesday").toUpperCase(java.util.Locale.ROOT)),
+                Collections.unmodifiableList(rounds), c.getString("confidence", null));
     }
 
     private static List<String> strings(JsonValue list) {

@@ -574,6 +574,9 @@ public final class SaveCodec {
                 }
                 // TRF-03: an old save's single SFA flag becomes one SFA bar on the man (optional field, no version bump)
                 com.rndmodgames.futtoboru.engine.recruitment.Bars.migrate(loaded);
+                // RG-3a: a man an older save gives no ceiling gets one from his ability and age (optional field, no
+                // dice, no version bump; a current save has them all, so the load stays idempotent)
+                com.rndmodgames.futtoboru.engine.season.Ceiling.backfill(loaded);
                 // CAREER-02: a career from before the fame log is not stuck at 50
                 if (parsed.fileVersion < FAME_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.jobs.SecretaryFame.backfill(loaded);

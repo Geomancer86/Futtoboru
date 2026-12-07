@@ -1,0 +1,58 @@
+{
+  "id": "cup-winners-cup",
+  "name": "European Cup Winners' Cup",
+  "organiser": "uefa",
+  "scope": {"continents": ["europe"]},
+  "kind": "playable",
+  "from": "1960-61",
+  "seasonKey": "split",
+  "confidence": "unverified",
+  "sources": [
+    "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup"
+  ],
+  "notes": "CONT-05 (CONTINENTAL_CUPS 3.1): history only, like european-cup.json; the finals before a 1965-66 start, promoted from the staged R-171/R-172/R-175/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-cup-winners-cup-final-*). The 1964-65 winner is the `HOLDER` edge of the 1965-66 entry (qualification.json). 1960-61 was run by the Mitropa Cup committee and recognised by UEFA later (organiser kept as uefa, verify). Two-legged 1961 final: aggregate score, second-leg date, no single venue. 1962 and 1964: the replay's date, score and ground. Club names as printed.",
+  "calendar": {
+    "weekday": "wednesday",
+    "confidence": "placeholder",
+    "notes": "CONT-08 (CONTINENTAL_CUPS 4, D30): placeholder round windows, as european-cup.json, a week off the European Cup's. Replace with the edition's record (CONT-R).",
+    "rounds": [
+      {"round": "first", "weeks": ["09-15", "09-29"]},
+      {"round": "second", "weeks": ["11-10", "11-24"]},
+      {"round": "quarter-final", "weeks": ["02-16", "03-09"]},
+      {"round": "semi-final", "weeks": ["04-06", "04-20"]},
+      {"round": "final", "weeks": ["05-04"]}
+    ]
+  },
+  "editions": [
+    {
+      "season": "1960-61",
+      "final": {"date": "1961-05-27", "winner": "Fiorentina", "runnerUp": "Rangers", "score": "4-1"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1960%E2%80%9361_European_Cup_Winners%27_Cup"]
+    },
+    {
+      "season": "1961-62",
+      "final": {"date": "1962-09-05", "winner": "Atletico Madrid", "runnerUp": "Fiorentina", "score": "3-0", "venue": "Neckarstadion", "city": "Stuttgart"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1962_European_Cup_Winners%27_Cup_final", "https://en.wikipedia.org/wiki/1961%E2%80%9362_European_Cup_Winners%27_Cup"]
+    },
+    {
+      "season": "1962-63",
+      "final": {"date": "1963-05-15", "winner": "Tottenham Hotspur", "runnerUp": "Atletico Madrid", "score": "5-1", "venue": "Feijenoord Stadion", "city": "Rotterdam"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1963_European_Cup_Winners%27_Cup_final", "https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup_Winners%27_Cup"]
+    },
+    {
+      "season": "1963-64",
+      "final": {"date": "1964-05-15", "winner": "Sporting CP", "runnerUp": "MTK Budapest", "score": "1-0", "venue": "Bosuil Stadium", "city": "Antwerp"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1964_European_Cup_Winners%27_Cup_final"]
+    },
+    {
+      "season": "1964-65",
+      "final": {"date": "1965-05-19", "winner": "West Ham United", "runnerUp": "TSV 1860 Munich", "score": "2-0", "venue": "Wembley Stadium", "city": "London"},
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1965_European_Cup_Winners%27_Cup_final", "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup_Winners%27_Cup"]
+    }
+  ]
+}

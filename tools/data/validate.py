@@ -346,6 +346,12 @@ SPECS = {
     "occupation": {"id": ("str", True), "name": ("str", True),
                    "category": ("enum:occupation_category", True), "bonuses": ("attrs", True), "notes": ("str", False)},
     "names": {"country": ("ref:country", True), "firstNames": ("strs", True), "lastNames": ("strs", True)},
+    # RG-1a (D75, REGENS.md §6.1): names/<country>.json, built by tools/data/build_name_pools.py; first/last name counts
+    # per birth decade (`origin` packs | staging | packs+staging) and the sourced full names a generator must re-draw
+    "name_pool": {"country": ("ref:country", True), "generatedBy": ("str", True), "barRule": ("str", True),
+                  "decades": ("list:name_decade", True), "barred": ("strs", True), "notes": ("str", False)},
+    "name_decade": {"decade": ("int", True), "origin": ("enum:name_origin", True), "people": ("int", True),
+                    "firstNames": ("weights", True), "lastNames": ("weights", True)},
     "competition": {"id": ("str", True), "name": ("str", True), "longName": ("str", False),
                     "type": ("enum:competition_type", True), "sources": ("strs", True), "notes": ("str", False),
                     # G-08: the bottom clubs seek re-election at the annual meeting (seasons starting in From..Until)
@@ -876,7 +882,9 @@ PLAYOFF_FORMATS = {"bracket", "mini-league"}
 ASSIGN_BY = {"latitude", "area", "data"}
 EXEMPT_WHO = {"holder", "level", "previous-run", "data"}
 QUALIFICATION_SOURCES = {"LEAGUE_PLACE", "CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE", "HOLDER", "INVITATION", "NOMINEE",
-                         "PYRAMID", "STAGE"}
+                         "PYRAMID", "STAGE",
+                         # CONT-05 (CONTINENTAL_CUPS 3.1): the continental entry edges
+                         "CHAMPION", "RUNNER_UP", "WINNER_OF", "WITHDRAWAL"}
 QUALIFICATION_CONSTRAINTS = {"oneClubPerCity", "notAlreadyIn"}
 QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
 LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
@@ -971,7 +979,9 @@ SPECS.update({
                            # C2-13: down the table to the cap, the round its clubs enter, its own fallback and day
                            "fill": ("bool", False), "round": ("str", False),
                            "fallback": ("enum:qualification_fallback", False),
-                           "qualificationDay": ("monthday", False)},
+                           "qualificationDay": ("monthday", False),
+                           # CONT-05: the day a WITHDRAWAL row was announced (the news line)
+                           "date": ("date", False)},
 })
 
 # MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder (roles/ladder.json, no id table); same lists and checks in
@@ -982,6 +992,8 @@ LADDER_POWERS = {"select", "tactics", "train", "sign", "fee", "staff", "retained
 POWER_HOLDERS = {"committee", "chairman", "top-post", "captain", "trainer", "coach"}
 ENUMS.update({"ladder_rung": set(LADDER_RUNGS), "ladder_post": LADDER_POSTS, "ladder_power": LADDER_POWERS,
               "power_holder": POWER_HOLDERS})
+# RG-1a: where a name pool's decade comes from (tools/data/build_name_pools.py)
+ENUMS.update({"name_origin": {"packs", "staging", "packs+staging"}})
 LADDER_SPECS = {"role_ladder", "ladder_rung", "ladder_country"}
 # MGR-04 (MANAGER_CAREER §2.2): the kinds of a club's governing body, dated per country in `bodies`
 LADDER_BODIES = {"members-committee", "board", "comision-directiva"}
@@ -1542,6 +1554,15 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
                 rep.error(where, "a `LEAGUE_PLACE` edge on a pyramid needs `level`")
         elif src in ("CUP_WINNER", "CUP_RUNNER_UP_IF_DOUBLE") and rec.get("competition") is None:
             rep.error(where, f"a `{src}` edge needs `competition`")
+        elif src in ("CHAMPION", "RUNNER_UP"):  # CONT-05: a league's place 1 / 2
+            if (rec.get("competition") is None) == (rec.get("pyramid") is None):
+                rep.error(where, f"a `{src}` edge names exactly one of `competition` / `pyramid`")
+            if rec.get("pyramid") is not None and rec.get("level") is None:
+                rep.error(where, f"a `{src}` edge on a pyramid needs `level`")
+        elif src == "WINNER_OF" and rec.get("competition") is None:
+            rep.error(where, "a `WINNER_OF` edge needs `competition`")
+        elif src == "WITHDRAWAL" and not rec.get("clubs") and rec.get("competition") is None:
+            rep.error(where, "a `WITHDRAWAL` edge names `clubs` or a `competition`")
         elif src == "PYRAMID" and rec.get("pyramid") is None:
             rep.error(where, "a `PYRAMID` edge needs `pyramid`")
         elif src == "STAGE" and rec.get("stage") is None:
@@ -1819,6 +1840,15 @@ def check_value(v, typ: str, where: str, rep: Report, refs: list):
         season_start(v) is not None or bad("a season key like 1888-89, 1899-1900 or 1891")
     elif typ == "monthdays":
         (isinstance(v, list) and all(is_monthday(x) for x in v)) or bad("a list of month-days MM-DD")
+    elif typ == "weights":
+        # RG-1a: an object name -> whole-number weight >= 1
+        if not isinstance(v, dict) or not v:
+            return bad("a non-empty object of name -> weight")
+        for k, x in v.items():
+            if not k.strip():
+                rep.error(where, "empty name")
+            elif not isinstance(x, int) or isinstance(x, bool) or x < 1:
+                rep.error(f"{where}.{k}", "expected a whole number >= 1")
     elif typ == "attrs":
         if not isinstance(v, dict):
             return bad("an object of attribute numbers")
@@ -3302,7 +3332,9 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes"}
+                      "notes", "calendar"}
+# CONT-08 (CONTINENTAL_CUPS 4): the round windows, `weeks` = one month-day per leg (or match day) of a round
+CONTINENTAL_CALENDAR_FIELDS = {"weekday", "rounds", "confidence", "notes", "sources"}
 # CONT-04 (CONTINENTAL_CUPS 3.2): how an edition is keyed: `split` (1965-66, UEFA) or `calendar` (1966, CONMEBOL)
 CONTINENTAL_SEASON_KEYS = {"split", "calendar"}
 CONTINENTAL_KINDS = {"playable", "ai", "news"}
@@ -3362,6 +3394,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         rep.error(f"{where}.seasonKey", f"expected one of {sorted(CONTINENTAL_SEASON_KEYS)}")
     elif first_start is not None and split != (sk == "split"):
         rep.error(f"{where}.seasonKey", f"`{sk}` does not match `from` `{first}`")
+    if "calendar" in data:
+        check_continental_calendar(data["calendar"], f"{where}.calendar", rep)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")
@@ -3421,6 +3455,48 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         elif not start <= d.year <= start + (1 if "-" in s else 0):
             rep.error(f"{w}.final.date", f"{d} is outside the season `{s}`")
     return cid
+
+
+def check_continental_calendar(cal, where: str, rep: Report):
+    """CONT-08: a continental competition's round windows: a tie weekday, a confidence, and rounds each with a unique
+    id and at least one `MM-DD` week anchor."""
+    if not isinstance(cal, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in cal:
+        if k not in CONTINENTAL_CALENDAR_FIELDS:
+            rep.error(f"{where}.{k}", "unknown field")
+    if cal.get("weekday") not in WEEKDAYS:
+        rep.error(f"{where}.weekday", f"expected one of {sorted(WEEKDAYS)}")
+    if cal.get("confidence") not in ERA_CONFIDENCE:
+        rep.error(f"{where}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+    rounds = cal.get("rounds")
+    if not isinstance(rounds, list) or not rounds:
+        rep.error(f"{where}.rounds", "expected a non-empty list")
+        return
+    seen = set()
+    for i, r in enumerate(rounds):
+        w = f"{where}.rounds[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in r:
+            if k not in ("round", "weeks"):
+                rep.error(f"{w}.{k}", "unknown field")
+        rid = r.get("round")
+        if not isinstance(rid, str) or not ID_RE.match(rid):
+            rep.error(f"{w}.round", "expected a lower-case id")
+        elif rid in seen:
+            rep.error(f"{w}.round", f"`{rid}` listed twice")
+        else:
+            seen.add(rid)
+        weeks = r.get("weeks")
+        if not isinstance(weeks, list) or not weeks:
+            rep.error(f"{w}.weeks", "expected a non-empty list of MM-DD")
+            continue
+        for j, x in enumerate(weeks):
+            if not isinstance(x, str) or not ERA_MONTH_DAY_RE.fullmatch(x):
+                rep.error(f"{w}.weeks[{j}]", "expected MM-DD")
 
 
 def check_continental_organisers(files, era_bodies, rep: Report):
@@ -3903,7 +3979,7 @@ TACTIC_SOURCE_TAGS = ("H", "M", "L")
 
 def check_tactics_identities(data, where: str, rep: Report, refs: list, options: dict | None):
     """TAC-11 (Tactics Core 5.6): tactics/identities.json, each club's starting way of playing. One entry per club
-    (a club ref); `basis` sourced (a shape, steps of the catalogue that exist, a source H/M/L + ref) or derived (no
+    (a club ref; TAC65-07: one per dated `from`); `basis` sourced (a shape, steps of the catalogue that exist, a source H/M/L + ref) or derived (no
     shape, steps or source: the game takes them from the club's eleven; an optional `note`). Same reading as
     ClubIdentities.java."""
     if not isinstance(data, dict):
@@ -3931,12 +4007,19 @@ def check_tactics_identities(data, where: str, rep: Report, refs: list, options:
             rep.error(w, "an entry needs a `club` id")
             continue
         w = f"{w} `{c['club']}`"
-        refs.append(("club", c["club"], w))
-        if c["club"] in seen:
-            rep.error(w, "club listed twice")
-        seen.add(c["club"])
+        # TAC65-07: a dated `from` (YYYY-MM-DD) lets a club have one entry per day it changes (none: from the start)
+        frm = c.get("from")
+        if frm is None:
+            refs.append(("club", c["club"], w))
+        # a dated entry names a club of a later season pack (1965 clubs are not in core): a soft ref, read only when
+        # the club exists (ClubIdentities.of(club, day)); core-only and mod-only checks must not see it as unknown
+        if frm is not None and (not isinstance(frm, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", frm)):
+            rep.error(w, "`from` must be a day YYYY-MM-DD")
+        if (c["club"], frm) in seen:
+            rep.error(w, "club listed twice" + (f" from {frm}" if frm else ""))
+        seen.add((c["club"], frm))
         for k in c:
-            if k not in ("club", "basis", "name", "shape", "settings", "source", "note"):
+            if k not in ("club", "from", "basis", "name", "shape", "settings", "source", "note"):
                 rep.error(w, f"unknown field `{k}`")
         basis = c.get("basis")
         if basis == "derived":
@@ -4413,10 +4496,11 @@ def check_engine_brains(data, where: str, rep: Report):
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     for k in data:
-        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "confidence", "sources", "notes"):
+        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "markingModern", "confidence",
+                     "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
     # ERA-25: markingThirdBack has the same form as marking (the duties of a side playing a third back)
-    for block in ("marking", "markingThirdBack"):
+    for block in ("marking", "markingThirdBack", "markingModern"):  # TAC65-05: markingModern, same form
         marking = data.get(block)
         if marking is not None:
             w = f"{where} {block}"
@@ -4886,6 +4970,11 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     continue
             else:
                 spec = PACK_FILES.get(f)
+                if spec is None and len(parts) == 2 and parts[0] == "names" and parts[1].endswith(".json"):
+                    spec = ("name_pool", None)  # RG-1a: one record, its country = the file name
+                    if not (isinstance(data, list) and len(data) == 1 and isinstance(data[0], dict)
+                            and data[0].get("country") == parts[1][:-5]):
+                        rep.error(where, f"expected one record whose country is `{parts[1][:-5]}`")
                 if spec is None and f in RETIRED_FILES:
                     rep.error(where, f"retired data file: {RETIRED_FILES[f]}")
                     continue
@@ -4956,9 +5045,13 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 rep.error("aliases.json", f"{kind} alias `{old}` is still a live id")
             if resolve(kind, new, aliases, ids) is None:
                 rep.error("aliases.json", f"{kind} alias `{old}` -> `{new}`: target does not exist")
+    # CONT-05: a qualification record's competition may be a continental one (continental/<id>.json)
+    continental_ids = {d.get("id") for d, _ in continental}
     for kind, rid, where in refs:
         soft = kind.endswith("?")  # FOUND-DIV3: refs?: a founder only a later pack holds (core-only tree)
         kind = kind.rstrip("?")
+        if kind == "competition" and rid in continental_ids:
+            continue
         if resolve(kind, rid, aliases, ids) is None:
             (rep.warn if soft else rep.error)(where, f"unknown {kind} `{rid}`" + (" (in no loaded pack)" if soft else ""))
     check_rivals(s)

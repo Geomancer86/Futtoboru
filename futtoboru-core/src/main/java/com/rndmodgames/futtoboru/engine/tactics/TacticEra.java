@@ -146,6 +146,43 @@ public final class TacticEra {
     }
 
     /**
+     * TAC65-04 (producer Q3): the shapes an AI committee picks by itself in {@code season} in {@code country}, era
+     * gates in force. Before any 1958-70 shape is offered there (every career before 1958): the old committee shapes
+     * ({@link com.rndmodgames.futtoboru.data.TeamShape#usualPick()}: 2-3-5, 2-2-6, 1-2-7), so old careers pick exactly
+     * as before. Once one is offered: only the 1958-70 shapes the gates offer (1965 England: 4-2-4 and 4-3-3; the
+     * 4-4-2 from 1966-67), never a 2-3-5; the W-M stays a holdover by identity ({@code AiTactics}), not a pick of its
+     * own. Enum order; the first is the committee's usual shape ({@link #usualShape}).
+     */
+    public static List<com.rndmodgames.futtoboru.data.TeamShape> committeeShapes(int season, String country) {
+        List<com.rndmodgames.futtoboru.data.TeamShape> modern = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.TeamShape shape : shapesOffered(season, country, false, null)) {
+            if (shape.modern()) {
+                modern.add(shape);
+            }
+        }
+        if (!modern.isEmpty()) {
+            return modern;
+        }
+        List<com.rndmodgames.futtoboru.data.TeamShape> old = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.TeamShape shape : com.rndmodgames.futtoboru.data.TeamShape.values()) {
+            if (shape.usualPick()) {
+                old.add(shape);
+            }
+        }
+        return old;
+    }
+
+    /** TAC65-04: true once the gates offer a 1958-70 shape in {@code season} in {@code country} (the modern sheet). */
+    public static boolean modernSheet(int season, String country) {
+        return committeeShapes(season, country).get(0).modern();
+    }
+
+    /** TAC65-04: the committee's usual shape (the 2-3-5 of 1888; the 4-2-4 once the modern shapes are offered). */
+    public static com.rndmodgames.futtoboru.data.TeamShape usualShape(int season, String country) {
+        return committeeShapes(season, country).get(0);
+    }
+
+    /**
      * ERA-25: the shape a sheet's {@code shape} plays in {@code season}: itself when its step is allowed, else the shape
      * of the setting's default step (the 2-3-5), as {@link TacticCompiler} plays its knobs.
      */

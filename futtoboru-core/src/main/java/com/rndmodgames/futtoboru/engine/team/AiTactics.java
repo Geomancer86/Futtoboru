@@ -99,7 +99,14 @@ public final class AiTactics {
             return have;
         }
         TacticLibrary.ensure(club, today);
-        ClubIdentities.Identity entry = ids != null ? ids.of(club.getDataId()) : null;
+        int season = today != null ? TacticContext.seasonOf(today) : 1888;
+        String country = countryOf(club);
+        // TAC65-07: the entry in force on the day; a sourced shape the era no longer plays (an 1888 2-3-5 on a 1965
+        // sheet) is left to the committee, as a club with no entry
+        ClubIdentities.Identity entry = ids != null ? ids.of(club.getDataId(), today) : null;
+        if (entry != null && entry.sourced() && !baseKept(entry.shape(), season, country)) {
+            entry = null;
+        }
         Tactic identity;
         if (entry != null && entry.sourced()) {
             identity = new Tactic(IDENTITY_ID, entry.name(), entry.shape(), today);
@@ -112,25 +119,77 @@ public final class AiTactics {
                 }
             }
             club.setIdentityBasis(ClubIdentities.SOURCED);
+        } else if (com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, country)) {
+            // TAC65-07: an unknown club on the modern sheet takes one of the era's committee shapes (seeded by club
+            // and season), with the passing game that suits its men in it
+            List<Player> fit = TeamSheets.available(club);
+            TeamShape shape = eraShape(club, season, country);
+            TeamSheet sheet = TeamSelector.pick(club.getId(), shape,
+                    com.rndmodgames.futtoboru.data.ClubStyle.COMBINATION, fit, null);
+            identity = Tactic.fromLegacy(IDENTITY_ID, shape, TeamStrength.bestStyle(sheet, byId(fit)), today);
+            club.setIdentityBasis(ClubIdentities.DERIVED);
         } else {
-            TeamSheet best = TeamSelector.bestSheet(club.getId(), TeamSheets.available(club), null);
+            TeamSheet best = TeamSheets.committeeSheet(club, TeamSheets.available(club), null, today); // TAC65-04
             identity = Tactic.fromLegacy(IDENTITY_ID, best.getShape(), best.getStyle(), today);
             club.setIdentityBasis(ClubIdentities.DERIVED);
         }
         club.getTactics().removeIf(t -> t.getId() != null && t.getId().startsWith(IDENTITY_ID));
         club.getTactics().add(identity);
-        int season = today != null ? TacticContext.seasonOf(today) : 1888;
         for (TeamShape shape : TeamShape.values()) {
             // ERA-25: no variant in a shape the laws of the day do not allow yet (the W-M before 1926-27)
-            // TAC65-03: no committee variant in a 1958-70 shape yet (TAC65-04/07 teach the committees to pick them)
-            if (shape != identity.getShape() && !shape.modern()
-                    && com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapePlayed(shape, season, false) == shape) {
+            // TAC65-04: the reshape candidates of the era (no 2-3-5 variant on a modern sheet)
+            if (shape != identity.getShape() && reshapeCandidate(shape, season, country)) {
                 club.getTactics().add(variant(identity, shape));
             }
         }
         club.setIdentityTacticId(IDENTITY_ID);
         TacticLibrary.setActive(club, IDENTITY_ID);
         return identity;
+    }
+
+    /** TAC65-07: the root seed of the era-shape pick (a fixed number: the pick depends on club and season only). */
+    static final long ERA_SHAPE_SEED = 0x7AC6507L;
+
+    /**
+     * TAC65-07 (placeholder, D30, until RP-40): the shape an unknown club takes on the modern sheet, one of
+     * {@link com.rndmodgames.futtoboru.engine.tactics.TacticEra#committeeShapes} drawn by club and season (the usual
+     * shape, the 4-2-4 of 1965, counts twice). Deterministic: the same club in the same season always draws the same.
+     */
+    static TeamShape eraShape(Club club, int season, String country) {
+        List<TeamShape> shapes = com.rndmodgames.futtoboru.engine.tactics.TacticEra.committeeShapes(season, country);
+        String key = club.getDataId() != null ? club.getDataId() : String.valueOf(club.getId());
+        int r = RandomSource.seeded(ERA_SHAPE_SEED).fork("identity:" + key + ":" + season).nextInt(shapes.size() + 1);
+        return r == 0 ? shapes.get(0) : shapes.get(r - 1);
+    }
+
+    /** TAC65-04: the club's country data id (null: unknown, the general era gates). */
+    static String countryOf(Club club) {
+        return club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
+    }
+
+    /**
+     * TAC65-04: true when an AI committee may reshape into {@code shape} in {@code season}: before the 1958-70 shapes
+     * are offered, every shape the laws of the day allow (ERA-25, as before); once they are, only the committee's
+     * era shapes ({@link com.rndmodgames.futtoboru.engine.tactics.TacticEra#committeeShapes}).
+     */
+    static boolean reshapeCandidate(TeamShape shape, int season, String country) {
+        if (com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, country)) {
+            return com.rndmodgames.futtoboru.engine.tactics.TacticEra.committeeShapes(season, country).contains(shape);
+        }
+        return !shape.modern()
+                && com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapePlayed(shape, season, country, false) == shape;
+    }
+
+    /**
+     * TAC65-04: true when the identity's {@code shape} is still played in {@code season}: always before the modern
+     * sheet (the old rule); on it, a 1958-70 shape the gates allow or a W-M holdover (producer Q3), never a 2-3-5.
+     */
+    static boolean baseKept(TeamShape shape, int season, String country) {
+        if (!com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(season, country)) {
+            return true;
+        }
+        return (shape.modern() || shape == TeamShape.W_M)
+                && com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapePlayed(shape, season, country, false) == shape;
     }
 
     /** @return the club's identity tactic, or null when it has none */
@@ -185,20 +244,21 @@ public final class AiTactics {
         // the shape for the men available
         boolean shortSide = fit.size() < TeamShape.SLOTS;
         double margin = shortSide ? TeamSelector.USUAL_SHAPE_MARGIN : RESHAPE_MARGIN;
+        String country = countryOf(club);
+        // TAC65-04: the identity's shape is kept only while the era plays it (a 2-3-5 identity on a 1965 sheet
+        // reshapes into the era's shapes; a W-M identity is a holdover and stays)
+        boolean keepBase = baseKept(base.getShape(), season, country);
         TeamSheet best = null;
-        TeamShape bestShape = base.getShape();
+        TeamShape bestShape = keepBase ? base.getShape()
+                : com.rndmodgames.futtoboru.engine.tactics.TacticEra.usualShape(season, country);
         double bestOverall = -1;
         for (TeamShape shape : TeamShape.values()) {
-            if (shape != base.getShape()
-                    && com.rndmodgames.futtoboru.engine.tactics.TacticEra.shapePlayed(shape, season, false) != shape) {
-                continue; // ERA-25: not a shape of the day (the W-M before 1926-27)
-            }
-            if (shape != base.getShape() && shape.modern()) {
-                continue; // TAC65-03: a committee does not reshape into a 1958-70 shape yet (TAC65-04/07)
+            if (!(keepBase && shape == base.getShape()) && !reshapeCandidate(shape, season, country)) {
+                continue; // ERA-25 / TAC65-04: not a shape of the day for a committee
             }
             TeamSheet sheet = TeamSelector.pick(club.getId(), shape, base.legacyStyle(), fit, form);
             double overall = TeamStrength.of(sheet, squad).overall();
-            if (shape == base.getShape()) {
+            if (keepBase && shape == base.getShape()) {
                 overall *= 1 + margin;
             }
             if (overall > bestOverall + 1e-9) {
