@@ -16,11 +16,32 @@
       "jose-paflik-1865",
       "miguel-mori-1943",
       "vicente-de-la-mata-1944",
-      "jose-pastoriza-1942",
-      "luis-artime-1938",
-      "anibal-tarabini-1941"
+      "osvaldo-bianchi-1938",
+      "bartolome-castro-1940"
     ],
-    "notes": "R-177: men printed in the XIs of the Copa Libertadores 1965 final, play-off; Copa Libertadores 1965 final, second leg (substitutes included) (not a full club squad). Calendar-year season 1965. R-257: Vicente de la Mata in the Independiente XI/scorer of the 1965 Copa Libertadores final. Sourced men of the club's 1966 squad row kept in the 1965 squad (ARG65-02; calendar-year seasons are consecutive)."
+    "notes": "R-177: men printed in the XIs of the Copa Libertadores 1965 final, play-off; Copa Libertadores 1965 final, second leg (substitutes included) (not a full club squad). Calendar-year season 1965. R-257: Vicente de la Mata in the Independiente XI/scorer of the 1965 Copa Libertadores final.",
+    "positions": {
+      "osvaldo-bianchi-1938": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "bartolome-castro-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "osvaldo-bianchi-1938": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "bartolome-castro-1940": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    }
   },
   {
     "club": "curcc",
@@ -254,7 +275,6 @@
   {
     "club": "banfield-athletic-club",
     "players": [
-      "nelson-lopez-1941",
       "orlando-bazan-1942",
       "dante-ernesto-castro-1937",
       "genaro-ortiz-1944",
@@ -269,67 +289,72 @@
       "vicente-aguirre-1940",
       "ramon-maldonado-1945",
       "miguel-gonzalez-1940",
-      "antonio-olmos-1938"
+      "antonio-olmos-1938",
+      "jacinto-giordano-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. Sourced men of the club's 1966 squad row kept in the 1965 squad (ARG65-02; calendar-year seasons are consecutive).",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
     "positions": {
       "orlando-bazan-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "dante-ernesto-castro-1937": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "genaro-ortiz-1944": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "mauricio-guerrero-1938": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "cayetano-kovacevich-1945": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "rodolfo-ayala-1945": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "ramon-eduardo-gimenez-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "lorenzo-escobar-1939": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "isidro-cattaneo-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "antonio-rafael-ortiz-1938": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "ramon-kaufmann-1938": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "vicente-aguirre-1940": {
+      "dante-ernesto-castro-1937": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "ramon-maldonado-1945": {
+      "genaro-ortiz-1944": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "miguel-gonzalez-1940": {
+      "mauricio-guerrero-1938": {
         "position": "right-wing",
         "source": "placeholder"
       },
+      "cayetano-kovacevich-1945": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "rodolfo-ayala-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ramon-eduardo-gimenez-1939": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "lorenzo-escobar-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "isidro-cattaneo-1944": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "antonio-rafael-ortiz-1938": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ramon-kaufmann-1938": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "vicente-aguirre-1940": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ramon-maldonado-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "miguel-gonzalez-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
       "antonio-olmos-1938": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jacinto-giordano-1938": {
         "position": "inside-right",
         "source": "placeholder"
       }
@@ -409,36 +434,183 @@
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jacinto-giordano-1938": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     }
   },
   {
     "club": "boca-juniors",
     "players": [
-      "antonio-roma-1932",
-      "silvio-marzolini-1940",
-      "carmelo-simeone-1934",
-      "antonio-rattin-1937",
-      "alberto-gonzalez-1941",
-      "alfredo-rojas-1937",
-      "alcides-silveira-1938",
-      "oscar-pianetti-1942",
-      "ruben-alfredo-magdalena-1942",
-      "angel-clemente-rojas-1944",
-      "norberto-menendez-1936",
-      "jose-luis-luna-1940",
-      "cesar-luis-menotti-1938",
-      "jose-maria-silvero-1931",
-      "marcos-hugo-zarich-1940",
-      "victor-hugo-romero-1949",
-      "federico-jorge-sacchi-1936",
-      "reynaldo-aimonetti-1943",
-      "luis-maria-mas-1944",
-      "osvaldo-perez-1942",
-      "norberto-madurga-1944",
-      "ramon-ponce-1948"
+      "eduardo-miguel-cabrera-1937",
+      "bartolome-echeverria-1945",
+      "oscar-escobar-1941",
+      "ernesto-herrera-1940",
+      "gabriel-avila-1938",
+      "salvador-carrizo-1938",
+      "francisco-ruiz-1942",
+      "enrique-lucero-1942",
+      "delfor-valdez-1943",
+      "edgardo-morales-1943",
+      "alfredo-rios-1940",
+      "domingo-ramon-sosa-1944",
+      "horacio-dufour-1945",
+      "ovidio-alvarez-1945",
+      "armando-jose-rossi-1941",
+      "luis-franco-1944"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. Sourced men of the club's 1966 squad row kept in the 1965 squad (ARG65-02; calendar-year seasons are consecutive)."
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "positions": {
+      "eduardo-miguel-cabrera-1937": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "bartolome-echeverria-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "oscar-escobar-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ernesto-herrera-1940": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "gabriel-avila-1938": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "salvador-carrizo-1938": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "francisco-ruiz-1942": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "enrique-lucero-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "delfor-valdez-1943": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "edgardo-morales-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alfredo-rios-1940": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "domingo-ramon-sosa-1944": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "horacio-dufour-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ovidio-alvarez-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "armando-jose-rossi-1941": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "luis-franco-1944": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "eduardo-miguel-cabrera-1937": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "bartolome-echeverria-1945": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-escobar-1941": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ernesto-herrera-1940": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "gabriel-avila-1938": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "salvador-carrizo-1938": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "francisco-ruiz-1942": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "enrique-lucero-1942": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "delfor-valdez-1943": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "edgardo-morales-1943": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "alfredo-rios-1940": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "domingo-ramon-sosa-1944": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "horacio-dufour-1945": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ovidio-alvarez-1945": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "armando-jose-rossi-1941": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "luis-franco-1944": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    }
   },
   {
     "club": "chacarita-juniors",
@@ -953,7 +1125,6 @@
   {
     "club": "club-atletico-lanus",
     "players": [
-      "rolando-irusta-1938",
       "dante-ernesto-toledo-1945",
       "sergio-bianchi-1941",
       "atilio-avila-1937",
@@ -968,67 +1139,72 @@
       "horacio-montenegro-1937",
       "pascual-sandoval-1940",
       "aldo-mendizabal-1942",
-      "hilario-dominguez-1938"
+      "hilario-dominguez-1938",
+      "jacinto-dominguez-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. Sourced men of the club's 1966 squad row kept in the 1965 squad (ARG65-02; calendar-year seasons are consecutive).",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
     "positions": {
       "dante-ernesto-toledo-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "sergio-bianchi-1941": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "atilio-avila-1937": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "anibal-ernesto-mendizabal-1945": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "elias-mariani-1940": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "ramiro-fontana-1939": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "walter-cattaneo-1941": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "hector-hugo-oyarzun-1939": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "ubaldo-olmos-1938": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "juan-carlos-ferrero-1938": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "osvaldo-ariel-greco-1945": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "horacio-montenegro-1937": {
+      "sergio-bianchi-1941": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "pascual-sandoval-1940": {
+      "atilio-avila-1937": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "aldo-mendizabal-1942": {
+      "anibal-ernesto-mendizabal-1945": {
         "position": "right-wing",
         "source": "placeholder"
       },
+      "elias-mariani-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ramiro-fontana-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "walter-cattaneo-1941": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "hector-hugo-oyarzun-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ubaldo-olmos-1938": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "juan-carlos-ferrero-1938": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "osvaldo-ariel-greco-1945": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "horacio-montenegro-1937": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "pascual-sandoval-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "aldo-mendizabal-1942": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
       "hilario-dominguez-1938": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jacinto-dominguez-1942": {
         "position": "inside-right",
         "source": "placeholder"
       }
@@ -1105,6 +1281,11 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "hilario-dominguez-1938": {
+        "tier": 4,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jacinto-dominguez-1942": {
         "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -1964,7 +2145,6 @@
   {
     "club": "racing-club-avellaneda",
     "players": [
-      "roberto-perfumo-1942",
       "horacio-luis-ruiz-1937",
       "juan-carlos-molina-1938",
       "roque-schmidt-1941",
@@ -1979,67 +2159,72 @@
       "eduardo-miguel-alvarez-1944",
       "ricardo-zarate-1945",
       "juan-carlos-cabrera-1939",
-      "horacio-luis-caceres-1942"
+      "horacio-luis-caceres-1942",
+      "jose-ibanez-1939"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. Sourced men of the club's 1966 squad row kept in the 1965 squad (ARG65-02; calendar-year seasons are consecutive).",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
     "positions": {
       "horacio-luis-ruiz-1937": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "juan-carlos-molina-1938": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "roque-schmidt-1941": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "genaro-paz-1938": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "domingo-ramon-caceres-1937": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "jose-luis-costa-1937": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "mario-marino-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "domingo-ramon-videla-1942": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "raul-alberto-greco-1943": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "enrique-daniel-leiva-1943": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "norberto-bustos-1944": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "eduardo-miguel-alvarez-1944": {
+      "juan-carlos-molina-1938": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "ricardo-zarate-1945": {
+      "roque-schmidt-1941": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "juan-carlos-cabrera-1939": {
+      "genaro-paz-1938": {
         "position": "right-wing",
         "source": "placeholder"
       },
+      "domingo-ramon-caceres-1937": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jose-luis-costa-1937": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "mario-marino-1945": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "domingo-ramon-videla-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "raul-alberto-greco-1943": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "enrique-daniel-leiva-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "norberto-bustos-1944": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "eduardo-miguel-alvarez-1944": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ricardo-zarate-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "juan-carlos-cabrera-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
       "horacio-luis-caceres-1942": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jose-ibanez-1939": {
         "position": "inside-right",
         "source": "placeholder"
       }
@@ -2119,30 +2304,183 @@
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "jose-ibanez-1939": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     }
   },
   {
     "club": "river-plate-buenos-aires",
     "players": [
-      "amadeo-carrizo-1926",
-      "alberto-sainz-1937",
-      "j-carlos-guzman-1865",
-      "roberto-matosas-1940",
-      "abel-vieytez-1865",
-      "juan-carlos-sarnari-1942",
-      "daniel-bayo-1865",
-      "miguel-loayza-1865",
-      "luis-cubilla-1940",
-      "daniel-onega-1945",
-      "jorge-solari-1941",
-      "ermindo-onega-1940",
-      "juan-lallana-1865",
-      "grispo-1865",
-      "oscar-mas-1946",
-      "hugo-gatti-1944"
+      "silvio-sosa-1944",
+      "armando-ledesma-1945",
+      "ramiro-pizarro-1944",
+      "emilio-zarate-1939",
+      "fermin-reynoso-1939",
+      "mario-alfredo-soler-1937",
+      "armando-jose-bruno-1940",
+      "orlando-colombo-1937",
+      "hilario-gutierrez-1944",
+      "emilio-reynoso-1941",
+      "carlos-alberto-campos-1939",
+      "pascual-benitez-1941",
+      "anibal-ernesto-bravo-1937",
+      "armando-roldan-1942",
+      "victor-prieto-1939",
+      "gabriel-sandoval-1940"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. Sourced men of the club's 1966 squad row kept in the 1965 squad (ARG65-02; calendar-year seasons are consecutive)."
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
+    "positions": {
+      "silvio-sosa-1944": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "armando-ledesma-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ramiro-pizarro-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "emilio-zarate-1939": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "fermin-reynoso-1939": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "mario-alfredo-soler-1937": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "armando-jose-bruno-1940": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "orlando-colombo-1937": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hilario-gutierrez-1944": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "emilio-reynoso-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "carlos-alberto-campos-1939": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "pascual-benitez-1941": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "anibal-ernesto-bravo-1937": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "armando-roldan-1942": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "victor-prieto-1939": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "gabriel-sandoval-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "silvio-sosa-1944": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "armando-ledesma-1945": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ramiro-pizarro-1944": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "emilio-zarate-1939": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "fermin-reynoso-1939": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "mario-alfredo-soler-1937": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "armando-jose-bruno-1940": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "orlando-colombo-1937": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "hilario-gutierrez-1944": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "emilio-reynoso-1941": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "carlos-alberto-campos-1939": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pascual-benitez-1941": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "anibal-ernesto-bravo-1937": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "armando-roldan-1942": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "victor-prieto-1939": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "gabriel-sandoval-1940": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      }
+    }
   },
   {
     "club": "rosario-central",
@@ -2317,10 +2655,6 @@
   {
     "club": "san-lorenzo-de-almagro",
     "players": [
-      "jose-varacka-1932",
-      "oscar-calics-1939",
-      "rafael-albrecht-1941",
-      "mario-chaldu-1942",
       "norberto-luis-fernandez-1937",
       "jose-peralta-1939",
       "mauricio-muller-1939",
@@ -2332,28 +2666,32 @@
       "alfredo-marcelo-oyarzun-1938",
       "antonio-rafael-leiva-1939",
       "gregorio-novak-1944",
-      "ignacio-mariani-1939"
+      "ignacio-mariani-1939",
+      "ricardo-fernandez-1941",
+      "lorenzo-pereyra-1944",
+      "genaro-valdez-1941",
+      "victor-sequeira-1938"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. Sourced men of the club's 1966 squad row kept in the 1965 squad (ARG65-02; calendar-year seasons are consecutive).",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged.",
     "positions": {
       "norberto-luis-fernandez-1937": {
-        "position": "inside-right",
+        "position": "goalkeeper",
         "source": "placeholder"
       },
       "jose-peralta-1939": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "mauricio-muller-1939": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "anibal-torres-1939": {
         "position": "full-back",
         "source": "placeholder"
       },
+      "mauricio-muller-1939": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "anibal-torres-1939": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
       "roberto-ojeda-1945": {
-        "position": "inside-left",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "vicente-silva-1944": {
@@ -2361,15 +2699,15 @@
         "source": "placeholder"
       },
       "alfredo-marcelo-kovacevich-1937": {
-        "position": "left-wing",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "hugo-armando-costa-1941": {
-        "position": "goalkeeper",
+        "position": "full-back",
         "source": "placeholder"
       },
       "alfredo-marcelo-oyarzun-1938": {
-        "position": "full-back",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "antonio-rafael-leiva-1939": {
@@ -2377,10 +2715,26 @@
         "source": "placeholder"
       },
       "gregorio-novak-1944": {
-        "position": "right-wing",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "ignacio-mariani-1939": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ricardo-fernandez-1941": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "lorenzo-pereyra-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "genaro-valdez-1941": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "victor-sequeira-1938": {
         "position": "inside-right",
         "source": "placeholder"
       }
@@ -2442,6 +2796,26 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ignacio-mariani-1939": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "ricardo-fernandez-1941": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "lorenzo-pereyra-1944": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "genaro-valdez-1941": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "victor-sequeira-1938": {
         "tier": 5,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"

@@ -3,8 +3,8 @@
     python tools/data/fill_arg65.py [--to 16] [--dry-run]
 
 Reads `proposed/club_strength_1965.json` (the club's world percentile bands each generated man, gen_fill.rating_for) and the
-1965 editions of `seasons/1965/season.json`. A club's sourced men come first: its row of `seasons/1965/squads.json` plus its
-sourced men of `seasons/1966/squads.json` (Boca 1966 etc.; the calendar-year seasons are consecutive). Generated men are
+1965 editions of `seasons/1965/season.json`. A club's sourced men come first: its row of `seasons/1965/squads.json` only
+(a man sourced for 1966 is no evidence for 1965, so 1966 rows are never read). Generated men are
 `generated: true`, `confidence: placeholder`, with a position (`placeholder` source, the 2-3-5 rule of fill_squad) and a
 banded rating (`generated START65-02 ...`). Names come from `name_pools/argentina_1960s.json`. Deterministic; existing
 men are never touched or replaced; a second run adds nothing. Writes seasons/1965/squads.json and people.json (staging).
@@ -30,7 +30,6 @@ SEED = 1965
 POOL = HERE / "name_pools" / "argentina_1960s.json"
 STRENGTH = fill_squad.STAGING / "proposed" / "club_strength_1965.json"
 SOURCE = "https://www.rsssf.org/tablesa/arg65.html"
-NOTE_1966 = "Sourced men of the club's 1966 squad row kept in the 1965 squad (ARG65-02; calendar-year seasons are consecutive)."
 
 
 def _read(p: Path):
@@ -65,8 +64,6 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
     sq_path = staging / "seasons" / SEASON / "squads.json"
     squads = _read(sq_path)
     rows = {r["club"]: r for r in squads}
-    p66 = staging / "seasons" / "1966" / "squads.json"
-    rows66 = {r["club"]: r for r in _read(p66)} if p66.exists() else {}
     out = {}
     for club in clubs:
         row = rows.get(club)
@@ -74,12 +71,6 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
             row = {"club": club, "players": [], "notes": f"ARG65-02: Calendar-year season {SEASON}; no sourced 1965 squad staged."}
             squads.append(row)
             rows[club] = row
-        r66 = rows66.get(club)
-        if r66:
-            added66 = [m for m in r66.get("players", []) if m not in row["players"]]
-            if added66:
-                row["players"] += added66
-                row["notes"] = (row.get("notes", "") + " " + NOTE_1966).strip()
         kept = len(row["players"])
         need = max(0, to - kept)
         if not need:

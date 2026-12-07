@@ -64,12 +64,16 @@ def test_band_follows_club_strength():
     assert mean_tier(ranked[:15]) > mean_tier(ranked[-15:]) + 1
 
 
-def test_sourced_men_never_replaced_and_second_run_adds_nothing():
+def test_sourced_1965_men_kept_no_1966_only_men_and_second_run_adds_nothing():
     clubs, squads, people, _s = _state()
     res = fill_arg65.fill(write=False)
     assert all(added == 0 for _k, added in res.values())
+    assert "antonio-roma-1932" not in squads["boca-juniors"]["players"]  # sourced for 1966 only
+    ind = squads["club-atletico-independiente"]["players"]
+    assert "miguel-angel-santoro-1942" in ind and not gen_fill.is_generated(people["miguel-angel-santoro-1942"])
     boca = squads["boca-juniors"]["players"]
-    assert "antonio-roma-1932" in boca and not gen_fill.is_generated(people["antonio-roma-1932"])
+    assert len(boca) == 16 and all(gen_fill.is_generated(people[m]) for m in boca)  # no 1965-sourced Boca man staged
+    assert "1966" not in squads["boca-juniors"].get("notes", "")
 
 
 def test_names_are_spanish_pool_and_ids_ascii():
