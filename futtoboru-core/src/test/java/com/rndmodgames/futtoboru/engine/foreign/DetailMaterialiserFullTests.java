@@ -109,6 +109,13 @@ class DetailMaterialiserFullTests {
             for (PlayerContract k : c.getPlayerContracts()) {
                 assertTrue(k.getWeeklyWage().signum() > 0);
                 assertTrue(k.getEndDate().getYear() > DAY.getYear());
+                // FIX-REDDEV: it ends on the last moment of a season of the club's country, 1 to 3 seasons on
+                int last = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(c,
+                        k.getEndDate().toLocalDate());
+                assertEquals(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(c, last),
+                        k.getEndDate(), "a season's end");
+                int first = com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(c, DAY);
+                assertTrue(last >= first && last < first + DetailMaterialiser.CONTRACT_YEARS, "season " + last);
                 assertTrue(row.isGenerated(k.getPlayerId()), "every man labelled generated (D65)");
             }
             assertEquals(4, row.getGeneratedStaff().size(), "four posts open, the youth coach's not yet");

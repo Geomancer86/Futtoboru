@@ -434,7 +434,9 @@ public final class Qualification {
             return null;
         }
         try {
-            return MonthDay.of(Integer.parseInt(day.substring(0, 2)), Integer.parseInt(day.substring(3)));
+            int month = Integer.parseInt(day.substring(0, 2));
+            int dom = Integer.parseInt(day.substring(3));
+            return MonthDay.of(month, dom); // SEASON-WINDOW-OK: the data's own MM-DD day, not a season window
         } catch (java.time.DateTimeException ex) {
             return null;
         }
