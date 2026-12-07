@@ -599,6 +599,18 @@ public final class ViewFrame implements FrameContext {
         this.ballViewY = y;
     }
 
+    /** SND-07: the sign of x the home side attacks now (+1 or -1; 0 until a pass has read it). View only. */
+    private int homeAttackSign;
+
+    public int homeAttackSign() {
+        return homeAttackSign;
+    }
+
+    /** SND-07: set by {@link SoundCuePass} each frame from the home side's tactics (the crowd's danger reads it). */
+    public void setHomeAttackSign(int sign) {
+        this.homeAttackSign = Integer.signum(sign);
+    }
+
     /** MD-02b: which surname labels show (the ball carrier by default). */
     public LabelPass.Mode labelMode() {
         return labelMode;

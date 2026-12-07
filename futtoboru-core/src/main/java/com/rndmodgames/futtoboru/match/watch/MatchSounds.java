@@ -14,8 +14,10 @@ import com.rndmodgames.futtoboru.audio.CrowdEras;
 import com.rndmodgames.futtoboru.audio.GameAudio;
 import com.rndmodgames.futtoboru.audio.Mixer;
 import com.rndmodgames.futtoboru.audio.crowd.CrowdSoundModel;
+import com.rndmodgames.futtoboru.match.ecs.view.CrowdLayout;
 import com.rndmodgames.futtoboru.match.ecs.view.SoundCue;
 import com.rndmodgames.futtoboru.match.ecs.view.SoundCues;
+import com.rndmodgames.futtoboru.match.ecs.view.ViewCamera;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
 import com.rndmodgames.futtoboru.system.Log;
 
@@ -24,13 +26,19 @@ import com.rndmodgames.futtoboru.system.Log;
  * {@link SoundCues}, resolves each cue to its {@code audio/sounds.json} entry for the match's season (era variant,
  * by-strength layer or a variant from the cue's own seed, pitch from that seed, pan, strength to gain, the cue's delay)
  * and plays it through the game's {@link Mixer}; crowd-trigger cues go to the {@link CrowdSoundModel}, whose one-shot
- * requests are played the same way (the looping beds are SND-07's).
+ * requests are played the same way.
+ * <p>SND-07 (MATCH_SOUND §2.2-§2.3): the crowd beds ({@code bed_murmur}, {@code bed_excite}, {@code bed_jeer}, and
+ * from 1965 the wordless {@code chant}) loop from the first frame, each at its {@link CrowdSoundModel#layers() layer
+ * gain}, eased frame to frame ({@link #BED_SLEW_PER_S}) so the layers crossfade rather than step. The ball's zone and
+ * speed toward goal feed the model's danger. Crowd one-shots sound from the end their supporters stand at
+ * ({@link CrowdLayout#supportersEndX}, panned against the camera); a home crowd all round the ground is centred. An
+ * injury hushes the murmur; half and full time get their reactions, and full time fades the beds (the model's 6 s).
  * <ul>
- * <li><b>Pause</b> stops every one-shot and holds the delayed ones until play goes on (loops, when SND-07 adds them,
- * are held).</li>
+ * <li><b>Pause</b> stops every one-shot and holds the delayed ones until play goes on; the beds hold at
+ * {@link #PAUSE_BED_GAIN} of their level.</li>
  * <li><b>Speed</b> thinning is already in the cues ({@code SoundCue.heardAt}).</li>
  * <li><b>Skip to the end</b>: what is sounding stops and exactly one full-time whistle plays (none if full time has
- * already been whistled); every cue after that is dropped.</li>
+ * already been whistled); every cue after that is dropped; the beds fade out over {@link #SKIP_FADE_MS} ms.</li>
  * <li><b>Replay</b> cues play at {@link #REPLAY_GAIN}; the crowd does not react to a replay again.</li>
  * <li><b>Dispose</b> stops every voice ({@link Mixer#stopAll}).</li>
  * </ul>
@@ -44,8 +52,16 @@ public final class MatchSounds {
     public static final float FAR_DB = -4f;
     /** Pan limit (MATCH_SOUND §1). */
     public static final float PAN_LIMIT = 0.8f;
-    /** Crowd one-shots from the away end sound this far right; the home crowd is all round (placeholder, D30). */
-    public static final float AWAY_END_PAN = 0.5f;
+    /** SND-07: the crowd beds, in {@link CrowdSoundModel.Layers} order. */
+    static final String[] BEDS = { AudioCues.BED_MURMUR, AudioCues.BED_EXCITE, AudioCues.BED_JEER, AudioCues.CHANT };
+    /** SND-07: paused, the beds hold at this share of their level (MATCH_SOUND §3: 20 %). */
+    public static final float PAUSE_BED_GAIN = 0.2f;
+    /** SND-07: skip to the end fades the beds out over this long (MATCH_SOUND §3). */
+    public static final long SKIP_FADE_MS = 500;
+    /** SND-07: a bed's gain moves at most this much per second (the crossfade between layers; placeholder, D30). */
+    static final float BED_SLEW_PER_S = 4f;
+    /** SND-07: half the view width (m) before the camera knows its size. */
+    static final double DEFAULT_HALF_VIEW_M = 30.0;
     /** Strength 0 still plays at this share of the entry's gain (placeholder, D30). */
     static final float STRENGTH_FLOOR = 0.4f;
     /** Played sounds kept for the log (tests, the sound panel). */
@@ -78,6 +94,23 @@ public final class MatchSounds {
     private boolean halfTimeHeard;
     private boolean disposed;
 
+    // SND-07: the beds
+    private final long[] bedVoice = { -1, -1, -1, -1 };
+    private final float[] bedEntryGain = new float[BEDS.length];
+    private final float[] bedGain = new float[BEDS.length];
+    private boolean bedsStarted;
+    private long lastBedMs = Long.MIN_VALUE;
+    private CrowdSoundModel.Layers lastLayers = new CrowdSoundModel.Layers(0f, 0f, 0f, 0f);
+    private long skippedAtMs;
+    private final long viewSeed;
+    // SND-07: where the camera and the ends are this frame (one-shot pan), the ball last frame (speed to goal)
+    private double camX;
+    private double halfView = DEFAULT_HALF_VIEW_M;
+    private double halfLength;
+    private boolean neutral;
+    private double lastBallX = Double.NaN;
+    private long lastBallMs;
+
     /**
      * @param season start year of the match's season (picks the era entries: 1888 the touchline whistle, 1965 the
      *               referee's)
@@ -90,6 +123,7 @@ public final class MatchSounds {
         this.season = season;
         this.cupTie = cupTie;
         this.clock = clock;
+        this.viewSeed = viewSeed;
         this.crowd = new CrowdSoundModel(eras.forSeason(season), viewSeed);
     }
 
@@ -116,11 +150,24 @@ public final class MatchSounds {
         if (paused != this.paused) {
             setPaused(paused, now);
         }
-        if (paused || skipped) {
-            cues.clear(); // nothing is heard while paused or after the skip
+        if (skipped) {
+            cues.clear(); // nothing is heard after the skip; the beds fade out
+            float fade = 1f - Math.max(0, now - skippedAtMs) / (float) SKIP_FADE_MS;
+            if (fade <= 0f) {
+                stopBeds();
+            } else {
+                applyBeds(lastLayers, fade, now, false);
+            }
             mixer.tick();
             return;
         }
+        if (paused) {
+            cues.clear(); // nothing is heard while paused; the beds hold, lowered
+            applyBeds(lastLayers, PAUSE_BED_GAIN, now, true);
+            mixer.tick();
+            return;
+        }
+        readView(view, now);
         crowd.setGround(view.crowdSize(), view.crowdCapacity(), view.crowdNeutral(), cupTie);
         crowd.setMood((float) view.crowdMood());
         crowd.setMatchState(minuteOf(view), view.homeGoals(), view.awayGoals());
@@ -130,7 +177,89 @@ public final class MatchSounds {
         }
         cues.clear();
         playDue(now);
+        if (!bedsStarted) {
+            startBeds();
+        }
+        lastLayers = crowd.layers();
+        applyBeds(lastLayers, 1f, now, true);
         mixer.tick();
+    }
+
+    /** SND-07: camera and ends for the one-shot pan; the ball's zone and speed toward goal for the danger. */
+    private void readView(ViewFrame view, long now) {
+        ViewCamera cam = view.viewCamera();
+        camX = cam.x();
+        double half = cam.worldX(cam.orthoWidth(), 0) - camX;
+        halfView = half > 1 ? half : DEFAULT_HALF_VIEW_M;
+        halfLength = view.pitch().halfLength();
+        neutral = view.crowdNeutral();
+        double bx = view.ballViewX();
+        if (Double.isNaN(bx)) {
+            return;
+        }
+        int end = bx >= 0 ? 1 : -1;
+        int homeSign = view.homeAttackSign() == 0 ? 1 : view.homeAttackSign();
+        CrowdSoundModel.Side attacking = end == homeSign ? CrowdSoundModel.Side.HOME : CrowdSoundModel.Side.AWAY;
+        double speed = 0;
+        if (!Double.isNaN(lastBallX) && now > lastBallMs) {
+            speed = (bx - lastBallX) / ((now - lastBallMs) / 1000.0) * end;
+        }
+        lastBallX = bx;
+        lastBallMs = now;
+        crowd.setBall((float) Math.max(0, halfLength - Math.abs(bx)), (float) speed, attacking);
+    }
+
+    /** SND-07: starts each bed the era and the manifest have, silent; {@link #applyBeds} raises it. */
+    private void startBeds() {
+        bedsStarted = true;
+        for (int i = 0; i < BEDS.length; i++) {
+            if (!crowd.era().hasLayer(BEDS[i])) {
+                continue; // no chant before the 1960s
+            }
+            AudioManifest.Entry entry = entryOf(BEDS[i]);
+            if (entry == null || !entry.loop() || entry.files().isEmpty()) {
+                continue;
+            }
+            List<AudioManifest.Variant> files = entry.files();
+            AudioManifest.Variant file = files.get((int) Long.remainderUnsigned(mix(viewSeed + i), files.size()));
+            int handle = mixer.openStream(AudioManifest.ROOT + file.file());
+            long voice = mixer.loop(entry.spec(), handle, 0f, 1f, 0f);
+            if (voice >= 0) {
+                bedVoice[i] = voice;
+                bedEntryGain[i] = entry.gain();
+                bedGain[i] = 0f;
+            }
+        }
+    }
+
+    /** SND-07: each bed toward its layer gain x {@code factor}, eased ({@code slew}) or set at once. */
+    private void applyBeds(CrowdSoundModel.Layers layers, float factor, long now, boolean slew) {
+        float dt = lastBedMs == Long.MIN_VALUE ? 0f : Math.max(0, now - lastBedMs) / 1000f;
+        lastBedMs = now;
+        float[] target = { layers.murmur(), layers.excite(), layers.jeer(), layers.chant() };
+        for (int i = 0; i < BEDS.length; i++) {
+            if (bedVoice[i] < 0) {
+                continue;
+            }
+            float want = target[i] * bedEntryGain[i] * factor;
+            float g = want;
+            if (slew) {
+                float step = BED_SLEW_PER_S * dt;
+                g = want > bedGain[i] ? Math.min(want, bedGain[i] + step) : Math.max(want, bedGain[i] - step);
+            }
+            bedGain[i] = g;
+            mixer.setVolume(bedVoice[i], g);
+        }
+    }
+
+    private void stopBeds() {
+        for (int i = 0; i < BEDS.length; i++) {
+            if (bedVoice[i] >= 0) {
+                mixer.stop(bedVoice[i]);
+                bedVoice[i] = -1;
+                bedGain[i] = 0f;
+            }
+        }
     }
 
     private void setPaused(boolean on, long now) {
@@ -197,6 +326,8 @@ public final class MatchSounds {
             case CROWD_GOAL_AWAY -> crowdPlay(crowd.onEvent(CrowdSoundModel.Trigger.GOAL, CrowdSoundModel.Side.AWAY, now));
             case CROWD_NEAR_MISS -> crowdPlay(crowd.onEvent(CrowdSoundModel.Trigger.NEAR_MISS, side, now));
             case CROWD_FOUL_HOME -> crowdPlay(crowd.onEvent(CrowdSoundModel.Trigger.FOUL, CrowdSoundModel.Side.HOME, now));
+            case CROWD_INJURY -> crowdPlay(crowd.onEvent(strength >= 1.0 ? CrowdSoundModel.Trigger.CARRIED_OFF
+                    : CrowdSoundModel.Trigger.INJURY, side, now));
             case CROWD_SAVE -> {
                 if (strength >= 1.0) { // a big save: the attackers' "ooh", the keeper's end applauds
                     crowdPlay(crowd.onEvent(CrowdSoundModel.Trigger.BIG_SAVE, side.other(), now));
@@ -215,7 +346,7 @@ public final class MatchSounds {
             }
             long seed = mix(r.atMs() * 31 + r.cueId().hashCode());
             AudioManifest.Variant file = entry.files().get((int) Long.remainderUnsigned(seed, entry.files().size()));
-            float pan = r.end() == CrowdSoundModel.Side.AWAY ? AWAY_END_PAN : 0f;
+            float pan = endPan(r.end() == CrowdSoundModel.Side.HOME, halfLength, neutral, camX, halfView);
             pending.add(new Pending(entry, file, entry.gain() * r.gain(), pitchOf(entry, seed), pan, r.atMs(), false));
         }
     }
@@ -254,6 +385,7 @@ public final class MatchSounds {
             return;
         }
         skipped = true;
+        skippedAtMs = clock.getAsLong();
         stopOneShots();
         pending.clear();
         if (fullTimeHeard) {
@@ -274,6 +406,7 @@ public final class MatchSounds {
         disposed = true;
         pending.clear();
         oneShots.clear();
+        java.util.Arrays.fill(bedVoice, -1);
         mixer.stopAll();
     }
 
@@ -321,6 +454,27 @@ public final class MatchSounds {
         return pending.size();
     }
 
+    /** SND-07: the gain a bed was last set to (0 when it is not playing). */
+    public float bedGain(String bedCue) {
+        int i = bedIndex(bedCue);
+        return i < 0 || bedVoice[i] < 0 ? 0f : bedGain[i];
+    }
+
+    /** SND-07: the voice of a bed, -1 when it is not playing. */
+    public long bedVoice(String bedCue) {
+        int i = bedIndex(bedCue);
+        return i < 0 ? -1 : bedVoice[i];
+    }
+
+    private static int bedIndex(String bedCue) {
+        for (int i = 0; i < BEDS.length; i++) {
+            if (BEDS[i].equals(bedCue)) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
     public CrowdSoundModel crowd() {
         return crowd;
     }
@@ -330,6 +484,18 @@ public final class MatchSounds {
     }
 
     // ---- helpers ----
+
+    /**
+     * SND-07: the pan of a crowd one-shot from the end its supporters stand at ({@link CrowdLayout#supportersEndX})
+     * against the camera centre; a home crowd all round the ground is centred.
+     */
+    static float endPan(boolean home, double halfLength, boolean neutral, double camX, double halfView) {
+        double x = CrowdLayout.supportersEndX(home, halfLength, neutral);
+        if (Double.isNaN(x) || !(halfView > 0)) {
+            return 0f;
+        }
+        return clamp((float) ((x - camX) / halfView), -PAN_LIMIT, PAN_LIMIT);
+    }
 
     static int minuteOf(ViewFrame view) {
         return (int) Math.round(view.matchProgress() * 90.0);

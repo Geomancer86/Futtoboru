@@ -188,6 +188,23 @@ class SoundCueEventsTests {
         }
     }
 
+    @Test
+    void anInjuryIsACrowdTriggerAndCarriedOffIsFullStrength() {
+        ViewFrame f = frame();
+        SoundCuePass p = pass(f, true);
+        p.beginTick(10);
+        p.event(event(10, MatchEventType.INJURY, Team.HOME, 0, MatchEvent.KNOCK));
+        p.event(event(11, MatchEventType.INJURY, Team.AWAY, 0, MatchEvent.CARRIED_OFF));
+        SoundCues c = f.soundCues();
+        assertEquals(2, c.count(SoundCue.CROWD_INJURY));
+        int knock = indexOf(c, SoundCue.CROWD_INJURY);
+        assertTrue(c.home(knock));
+        assertEquals(SoundCuePass.INJURY_STRENGTH, c.strength(knock), 1e-6);
+        assertFalse(c.home(knock + 1));
+        assertEquals(1.0, c.strength(knock + 1), 1e-6);
+        assertEquals(SoundCue.Bus.CROWD, c.cue(knock).bus());
+    }
+
     // ---- replay -----------------------------------------------------------------------------------------------------
 
     @Test
