@@ -155,6 +155,16 @@ public final class EcsMatchEngine {
         private final java.util.Set<Team> autoCaptains = java.util.EnumSet.noneOf(Team.class);
         /** B-17: sides whose manager has given an instruction: their captain leaves the orders to him. */
         private final java.util.Set<Team> managed = java.util.EnumSet.noneOf(Team.class);
+        /** TAC65-10: these sides' AI takes off a man whose name was taken (under ANY, after 60'), logged as an order. */
+        private final java.util.Set<Team> autoSubs = java.util.EnumSet.noneOf(Team.class);
+        /** TAC65-10: sides whose manager has given his own substitute order: the AI leaves the bench to him. */
+        private final java.util.Set<Team> subsManaged = java.util.EnumSet.noneOf(Team.class);
+        private boolean aiSubOrdering;
+        /** TAC65-10: per side, the AI has ordered its booked man off (once a match). */
+        private final boolean[] bookedOrdered = new boolean[2];
+        /** TAC65-10: fouls given against each player ref so far, read from the log up to entry {@code foulsRead}. */
+        private final int[] foulsGiven = new int[32];
+        private int foulsRead;
         /** B-17: the captains' leadership (the best on each sheet at kick-off), by team ordinal. */
         private final double[] captainLead = new double[2];
         private boolean captainOrdering;
@@ -285,6 +295,9 @@ public final class EcsMatchEngine {
             if (c.kind() == MatchCommand.Kind.INSTRUCTION && !captainOrdering) {
                 managed.add(c.side()); // B-17: the manager has taken the orders over from his captain
             }
+            if (c.kind() == MatchCommand.Kind.SUBSTITUTE && !aiSubOrdering) {
+                subsManaged.add(c.side()); // TAC65-10: the manager's own change: the AI leaves his bench alone
+            }
         }
 
         /** An order given now, at the next tick to play. */
@@ -306,6 +319,85 @@ public final class EcsMatchEngine {
          */
         public void autoCaptains(Team... sides) {
             autoCaptains.addAll(java.util.Arrays.asList(sides));
+        }
+
+        /**
+         * TAC65-10 (START_1965.md TAC65-10, ERA_RULES 6.4 ANY): these sides' AI takes off a man whose name the referee
+         * took ({@link com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes#NAME_TAKEN_FOULS} fouls given
+         * against him) at a dead ball from the 60th minute, where the day's rule allows any change. Each change is
+         * ordered now (a logged {@code SUBSTITUTE} command, checked by the referee as the manager's), so it replays.
+         * Before the any-reason rule (1965-66: injury only) nothing is read and nothing ordered.
+         */
+        public void autoSubs(Team... sides) {
+            autoSubs.addAll(java.util.Arrays.asList(sides));
+        }
+
+        /** TAC65-10: the AI's booked-man change at the start of a dead ball (reads the log, orders through it). */
+        private void bookedCall() {
+            if (subs == null || s.world().params().rules.substituteReason()
+                    != com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason.ANY) {
+                return;
+            }
+            readFouls();
+            double minute = com.rndmodgames.futtoboru.match.ecs.ai.Captain.minute(done, halfTicks);
+            if (minute < com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.BOOKED_FROM) {
+                return;
+            }
+            for (Team side : autoSubs) {
+                int t = side.ordinal();
+                if (subsManaged.contains(side) || bookedOrdered[t]) {
+                    continue;
+                }
+                for (int slot = 1; slot < 16; slot++) {
+                    if (foulsGiven[MatchEvent.ref(t, slot)]
+                            < com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.NAME_TAKEN_FOULS) {
+                        continue;
+                    }
+                    int place = subs.benchFor(side, slot);
+                    if (place < 0 || subs.checkOrder(side, slot, place) != null) {
+                        continue;
+                    }
+                    bookedOrdered[t] = true;
+                    aiSubOrdering = true;
+                    try {
+                        command(MatchCommand.substitute(done, side, slot, place));
+                    } finally {
+                        aiSubOrdering = false;
+                    }
+                    break;
+                }
+            }
+        }
+
+        /**
+         * TAC65-10: counts the fouls given since the last read by player ref; a substitute who takes over a slot starts
+         * with a clean name. Reads the log only: no draw, nothing hashed.
+         */
+        private void readFouls() {
+            MatchEventLog log = s.events().log();
+            for (; foulsRead < log.size(); foulsRead++) {
+                MatchEventType type = log.type(foulsRead);
+                if (type != MatchEventType.FOUL && type != MatchEventType.SUBSTITUTION) {
+                    continue;
+                }
+                MatchEvent e = log.get(foulsRead);
+                int ref = e.actor();
+                if (ref < 0 || ref >= foulsGiven.length) {
+                    continue;
+                }
+                if (type == MatchEventType.SUBSTITUTION) {
+                    foulsGiven[ref] = 0;
+                } else if (e.given()) {
+                    foulsGiven[ref]++;
+                }
+            }
+        }
+
+        /** TAC65-10, read only: fouls given against {@code side}'s man of original slot {@code slot} so far. */
+        public int foulsGiven(Team side, int slot) {
+            readFouls();
+            int ref = MatchEvent.ref(side.ordinal(), slot);
+            return ref < 0 ? 0 : foulsGiven[ref];
         }
 
         /** B-17: the captains' calls at the start of a dead ball (reads the state, orders through the log). */
@@ -660,6 +752,9 @@ public final class EcsMatchEngine {
             boolean dead = play.phase == PlayStateComponent.STOPPED;
             if (dead && !wasDead && !autoCaptains.isEmpty()) {
                 captainsCall();
+            }
+            if (dead && !wasDead && !autoSubs.isEmpty()) {
+                bookedCall(); // TAC65-10
             }
             if (dead) {
                 deadBallTicks++;

@@ -474,6 +474,28 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
         return out;
     }
 
+    /**
+     * TAC65-10, read only (nothing drawn): the bench place the AI sends on for {@code team}'s man of original slot
+     * {@code slot}: the first unused bench man of his line, else the first outfield man (a keeper for the keeper); -1
+     * when there is nobody or he is not on the field.
+     */
+    public int benchFor(Team team, int slot) {
+        if (players == null || bench == null) {
+            return -1;
+        }
+        int i = member(team, slot);
+        if (i < 0) {
+            return -1;
+        }
+        Position at = players.athlete[i] != null ? players.athlete[i].position : null;
+        List<Position> positions = benchPositions(team);
+        int k = slot == 0 || at == null || at == Position.GOALKEEPER
+                ? InstantSubstitutes.pickIndex(positions, slot == 0, false)
+                : InstantSubstitutes.pickLineIndex(positions, at.getLine());
+        Entity e = k >= 0 ? unusedEntity(team, k) : null;
+        return e != null ? e.getComponent(BenchComponent.class).benchIndex : -1;
+    }
+
     /** TAC65-09, read only: the original slots of {@code team}'s men on the field now (not replaced, not sent off). */
     public List<Integer> onField(Team team) {
         List<Integer> out = new ArrayList<>();
