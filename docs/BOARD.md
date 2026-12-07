@@ -9,6 +9,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-ET-WATCH (D31: extra-time scoreboard, rewatch after extra time, sent-off men as shoot-out takers) (WS lane) | WORKSTATION | `ws/FIX-ET-WATCH` | 2026-12-07 |
+| ER66-04 (UEFA Cup from 1971-72, fairs-cup alias) / ECO65-PH2 (1965 money placeholder holes, D79) / FIX-POOLS65 (stale scotland pool) (research PM slots) | WORKSTATION | `ws/ER66-04`, `ws/ECO65-PH2`, `ws/FIX-POOLS65` | 2026-12-07 |
 | ARG-LONG (producer: long Argentina automated playtest; 3 slow bots in Jenkinsfile.long, D79 gate) (WS lane) | WORKSTATION | `ws/ARG-LONG` | 2026-12-07 |
 | ER66-09b (shoot-out phase on the ECS pitch: viewer + watch screen) (WS lane) | WORKSTATION | `ws/ER66-09b` | 2026-12-07 |
 | ER66-07 (re-election vote, shown) / ER66-08 (Third Lanark folds 1967; AI folds, player rescues) / ER66-09 (penalty shoot-out 1970-71, instant + ECS) (WS lanes) | WORKSTATION | `ws/ER66-07`, `ws/ER66-08`, `ws/ER66-09` | 2026-12-07 |
