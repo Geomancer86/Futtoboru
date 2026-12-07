@@ -28,7 +28,18 @@
       "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
     ],
     "notes": "R-80: first used a week before the 1898 FA Cup final; officially opened at the first match of 1898-99, a Division One game v Blackburn Rovers on 3 September 1898 (15,000). Wooden main stand on the west side with a barrel roof, a narrow shelter over the Trent End, a shorter roof over part of the east side. Rent not given. 32,070 for an FA Cup first-round tie v Aston Villa 'in 1898' (no date; the page does not call it a record). Coordinates 52.9400, -1.1328. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 45500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "first-vienna-fc-ground",
@@ -77,7 +88,18 @@
       "https://en.wikipedia.org/wiki/Barnsley_F.C."
     ],
     "notes": "R-65: the Barnsley page says the club moved to Oakwell the year after its 1887 founding. No 1898 capacity, rent or opening match on any page read (23,287 is the modern figure; record 40,225 v Stoke, 15 Feb 1936). The club owned the stadium until 2003. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
   },
   {
     "id": "roker-park",
@@ -91,7 +113,17 @@
       "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: first event an Olympic Games and band contest 12 August 1898; formally opened 10 September 1898 by the Marquess of Londonderry; first match a friendly v Liverpool (1-0, Jim Leslie scored the first goal). Club-owned (bought; rent was payable only until the house was built, no amount given). Wooden stands built in three months; Clock Stand 32 steps, no seats. Designed for 60,000; the page says capacity had risen to 50,000 by 1913 (the figure staged, as the page's own wording). Roker End concreted 1912. No pre-1914 record given (75,118 in 1933 is later). Coordinates 54.9213, -1.3755. R-179: venue of 4 matches of the 1966 World Cup: Italy 2-0 Chile (13 July, 27,199); Soviet Union 1-0 Italy (16 July, 27,793); Soviet Union 2-1 Chile (20 July, 16,027); Soviet Union 2-1 Hungary (23 July, 26,844). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages."
+    "notes": "R-80: first event an Olympic Games and band contest 12 August 1898; formally opened 10 September 1898 by the Marquess of Londonderry; first match a friendly v Liverpool (1-0, Jim Leslie scored the first goal). Club-owned (bought; rent was payable only until the house was built, no amount given). Wooden stands built in three months; Clock Stand 32 steps, no seats. Designed for 60,000; the page says capacity had risen to 50,000 by 1913 (the figure staged, as the page's own wording). Roker End concreted 1912. No pre-1914 record given (75,118 in 1933 is later). Coordinates 54.9213, -1.3755. R-179: venue of 4 matches of the 1966 World Cup: Italy 2-0 Chile (13 July, 27,199); Soviet Union 1-0 Italy (16 July, 27,793); Soviet Union 2-1 Chile (20 July, 16,027); Soviet Union 2-1 Hungary (23 July, 26,844). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 40310,
+        "confidence": "estimate",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Roker_Park"
+        ]
+      }
+    ]
   },
   {
     "id": "tower-athletic-ground",
