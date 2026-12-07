@@ -899,6 +899,9 @@ public final class ActionSystem extends EntitySystem implements SimSystem {
             redirect(ball, ts, factor, 0);
             endRecord(ActionRecord.THROWN, ball, 0, lastImpulse, mine, steps);
         }
+        if (cmd.through && intent == ActionIntent.PASS) {
+            poss.throughBalls[b.team.ordinal()]++; // TAC65-06: a stat only, not hashed
+        }
         poss.touch(index[i], b.team.ordinal(), intent, tick);
     }
 

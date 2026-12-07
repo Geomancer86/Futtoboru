@@ -603,6 +603,7 @@ final class OnBallRole {
         bestU = -1;
         bestIntent = ActionIntent.NONE;
         bestMate = -1;
+        bestThrough = false;
         // B-06H S1-06/S1-07: his brain profile (utility multipliers, stick) and current choice
         BrainTuning t = c.tuning(i);
         BrainComponent brain = c.brain[i];
@@ -726,7 +727,9 @@ final class OnBallRole {
                     if (pb > 0 && ut > stepU) {
                         stepU = ut;
                     }
+                    throughOption = true; // TAC65-06: the stat of the through ball (no effect on the choice)
                     consider(ut + wGround + stickJ + pb, ActionIntent.PASS, j, lx, ly, 0, passPower);
+                    throughOption = false;
                 }
             }
         }
@@ -873,6 +876,7 @@ final class OnBallRole {
                 pressure, p.dribbleBreakPressure, shotU, p.shotBreakU, lostControl)) {
             bestIntent = ActionIntent.DRIBBLE_TOUCH;
             bestMate = -1;
+            bestThrough = false;
             bestX = tx;
             bestY = ty;
             bestZ = 0;
@@ -882,6 +886,7 @@ final class OnBallRole {
         plans.played(i, bestIntent, bestMate, stepU, tick); // S3-04: a step that came off, the shot, the review
 
         ac.set(bestIntent, bestX, bestY, bestZ, bestPower, c.armTicks);
+        ac.through = bestThrough && bestIntent == ActionIntent.PASS; // TAC65-06: a stat only
         if (bestIntent == ActionIntent.DRIBBLE_TOUCH) {
             c.go(i, goX, goY, dribbleSpeed);
         } else {
@@ -1176,8 +1181,13 @@ final class OnBallRole {
         return brain.isChoice(intent, mate, 0, 0) ? stick : 0;
     }
 
+    /** TAC65-06: the option being considered is a through ball; the best one so far was one (a stat only). */
+    private boolean throughOption;
+    private boolean bestThrough;
+
     private void consider(double u, ActionIntent intent, int mate, double x, double y, double z, double power) {
         if (u > bestU) {
+            bestThrough = throughOption;
             bestU = u;
             bestIntent = intent;
             bestMate = mate;

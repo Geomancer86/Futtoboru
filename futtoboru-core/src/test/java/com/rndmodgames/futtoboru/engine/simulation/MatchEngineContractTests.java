@@ -264,6 +264,18 @@ class MatchEngineContractTests {
             }
         }
 
+        // TAC65-06: from its era gate (1967-68 outside Italy) catenaccio plays as itself: the libero behind the line,
+        // the shape anchored (sweeper, stoppers) and an in-match order
+        MatchFixture late = new MatchFixture("contract-1967", f.home(), f.away(), LocalDateTime.of(1967, 9, 9, 15, 0),
+                MatchWeather.DRY, false, sheet(f.home()), sheet(f.away()));
+        TeamSheet bolt = sheet(late.home());
+        bolt.reshape(TeamShape.CATENACCIO);
+        EcsMatchEngineAdapter.Eleven boltXi = EcsMatchEngineAdapter.Eleven.of(bolt, late.home(), late);
+        assertEquals(TeamShape.CATENACCIO.label(), boltXi.sheet.shape().label());
+        assertEquals(com.rndmodgames.futtoboru.data.Position.SWEEPER, boltXi.sheet.players().get(1).position());
+        assertTrue(boltXi.sheet.shape().anchors() != null && boltXi.sheet.shape().anchors().hasSweeper());
+        assertTrue(boltXi.sheet.shape().inMatchOrder());
+
         // E-20: home advantage on the home ground only, none at a neutral one
         EcsMatchEngineAdapter.Eleven h = EcsMatchEngineAdapter.Eleven.of(f.homeSheet(), f.home(), f);
         EcsMatchEngineAdapter.Eleven a = EcsMatchEngineAdapter.Eleven.of(f.awaySheet(), f.away(), f);

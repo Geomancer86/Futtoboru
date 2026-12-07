@@ -4497,19 +4497,26 @@ def check_engine_brains(data, where: str, rep: Report):
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     for k in data:
-        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "markingModern", "confidence",
-                     "sources", "notes"):
+        if k not in ("version", "phases", "profiles", "marking", "markingThirdBack", "markingModern",
+                     "markingSweeper", "confidence", "sources", "notes"):
             rep.error(where, f"unknown field `{k}`")
     # ERA-25: markingThirdBack has the same form as marking (the duties of a side playing a third back)
-    for block in ("marking", "markingThirdBack", "markingModern"):  # TAC65-05: markingModern, same form
+    # TAC65-05: markingModern, same form; TAC65-06: markingSweeper, same form plus the libero/stopper knobs
+    sweeper_knobs = {"sweeperBehindM": (0, 30), "sweeperBallPull": (0, 1), "sweeperGoalSideM": (0, 20),
+                     "stopperRadiusGain": (0.5, 4), "stopperWeight": (0, 1), "blockDropM": (0, 20),
+                     "stopperGoalSideM": (0, 10), "stopperLeadShare": (0, 2)}
+    for block in ("marking", "markingThirdBack", "markingModern", "markingSweeper"):
         marking = data.get(block)
         if marking is not None:
             w = f"{where} {block}"
             if not isinstance(marking, dict):
                 rep.error(w, "expected an object")
             else:
+                extra = sweeper_knobs if block == "markingSweeper" else {}
                 for k in marking:
-                    if k not in ("lateralShare", "duties", "confidence", "sources", "notes"):
+                    if k in extra:
+                        num(marking[k], *extra[k], w, k)
+                    elif k not in ("lateralShare", "duties", "confidence", "sources", "notes"):
                         rep.error(w, f"unknown field `{k}`")
                 if "lateralShare" in marking:
                     num(marking["lateralShare"], 0.01, 2, w, "lateralShare")

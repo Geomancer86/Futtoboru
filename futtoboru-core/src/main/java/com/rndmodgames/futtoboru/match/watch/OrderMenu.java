@@ -72,9 +72,16 @@ public final class OrderMenu {
      * without the 1958-70 shapes before the season the tactic's era gate offers them ({@link #shapeOffered}).
      */
     public static List<Choice> open(boolean intervalOnly, boolean atBreak, int season, boolean anachronism) {
+        return open(intervalOnly, atBreak, season, null, anachronism);
+    }
+
+    /** TAC65-06: {@link #open(boolean, boolean, int, boolean)} in {@code country} (a country data id, null unknown). */
+    public static List<Choice> open(boolean intervalOnly, boolean atBreak, int season, String country,
+            boolean anachronism) {
         List<Choice> out = new ArrayList<>();
         for (Choice c : open(intervalOnly, atBreak)) {
-            if (c.kind() != MatchCommand.Kind.SHAPE || shapeOffered(Shape.values()[c.arg()], season, anachronism)) {
+            if (c.kind() != MatchCommand.Kind.SHAPE
+                    || shapeOffered(Shape.values()[c.arg()], season, country, anachronism)) {
                 out.add(c);
             }
         }
@@ -87,6 +94,14 @@ public final class OrderMenu {
      * from 1966-67; placeholder dates until RP-40), or with the anachronism option.
      */
     public static boolean shapeOffered(Shape shape, int season, boolean anachronism) {
+        return shapeOffered(shape, season, null, anachronism);
+    }
+
+    /**
+     * TAC65-06: {@link #shapeOffered(Shape, int, boolean)} in {@code country} (a country data id, null: unknown, the
+     * general date): catenaccio from 1960 in Italy, 1967 elsewhere (placeholder until RP-40).
+     */
+    public static boolean shapeOffered(Shape shape, int season, String country, boolean anachronism) {
         if (!shape.inMatchOrder()) {
             return false;
         }
@@ -95,7 +110,7 @@ public final class OrderMenu {
         }
         com.rndmodgames.futtoboru.data.TeamShape own = com.rndmodgames.futtoboru.data.TeamShape.valueOf(shape.name());
         for (com.rndmodgames.futtoboru.data.TeamShape s : com.rndmodgames.futtoboru.engine.tactics.TacticEra
-                .shapesOffered(season, anachronism, com.rndmodgames.futtoboru.data.TeamShape.TWO_THREE_FIVE)) {
+                .shapesOffered(season, country, anachronism, com.rndmodgames.futtoboru.data.TeamShape.TWO_THREE_FIVE)) {
             if (s == own) {
                 return true;
             }
