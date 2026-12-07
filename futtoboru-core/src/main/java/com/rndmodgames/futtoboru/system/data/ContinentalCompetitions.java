@@ -82,7 +82,53 @@ public final class ContinentalCompetitions {
     public record Competition(String id, String name, String organiser, List<String> continents,
             List<String> countries, List<String> holdersOf, String kind, String from,
             ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence, Calendar calendar,
-            JsonValue ties, List<Field> fields, List<RuleBlock> rules, JsonValue gate, JsonValue stages) {
+            JsonValue ties, List<Field> fields, List<RuleBlock> rules, JsonValue gate, JsonValue stages,
+            List<NameBlock> names) {
+
+        /** A competition with no dated names (one name and organiser throughout). */
+        public Competition(String id, String name, String organiser, List<String> continents,
+                List<String> countries, List<String> holdersOf, String kind, String from,
+                ContinentalSeasonKeys.Kind seasonKey, List<Edition> editions, String confidence, Calendar calendar,
+                JsonValue ties, List<Field> fields, List<RuleBlock> rules, JsonValue gate, JsonValue stages) {
+            this(id, name, organiser, continents, countries, holdersOf, kind, from, seasonKey, editions, confidence,
+                    calendar, ties, fields, rules, gate, stages, List.of());
+        }
+
+        /**
+         * ER66-04: this competition as it is called and run in edition {@code key}: the latest {@code names} block
+         * from before it puts its name (and organiser, when it has one) over the record's. {@code this} when none.
+         */
+        public Competition at(String key) {
+            NameBlock b = key == null ? null : block(ContinentalSeasonKeys.startYear(key));
+            if (b == null) {
+                return this;
+            }
+            return new Competition(id, b.name(), b.organiser() != null ? b.organiser() : organiser, continents,
+                    countries, holdersOf, kind, from, seasonKey, editions, confidence, calendar, ties, fields, rules,
+                    gate, stages, names);
+        }
+
+        /** ER66-04: the name the competition had before the block that starts in edition {@code key}, or null. */
+        public String renamedFrom(String key) {
+            int start = key == null ? Integer.MIN_VALUE : ContinentalSeasonKeys.startYear(key);
+            for (NameBlock b : names) {
+                if (b.fromStart() == start) {
+                    NameBlock before = block(start - 1);
+                    return before != null ? before.name() : name;
+                }
+            }
+            return null;
+        }
+
+        private NameBlock block(int startYear) {
+            NameBlock out = null;
+            for (NameBlock b : names) {
+                if (b.fromStart() <= startYear) {
+                    out = b;
+                }
+            }
+            return out;
+        }
 
         /** CONT-11: the field block of the edition starting in {@code startYear} (the latest one from before), or null. */
         public Field field(int startYear) {
@@ -113,6 +159,14 @@ public final class ContinentalCompetitions {
     public record RuleBlock(String from, int fromStart, Map<String, Object> set, String confidence) {
     }
 
+    /**
+     * ER66-04: one dated name block: from season {@code from} (the competition's own key) the competition is called
+     * {@code name} and, when {@code organiser} is set, run by that body (the Fairs Cup became the UEFA Cup in 1971-72
+     * under UEFA). The record's own name and organiser hold before the first block.
+     */
+    public record NameBlock(String from, int fromStart, String name, String organiser, String confidence) {
+    }
+
     public static final ContinentalCompetitions EMPTY = new ContinentalCompetitions(Map.of());
 
     private final Map<String, Competition> byId;
@@ -138,6 +192,12 @@ public final class ContinentalCompetitions {
     public LivingHistoryData.Body organiser(String id, LivingHistoryData bodies) {
         Competition c = get(id);
         return c == null || bodies == null ? null : bodies.body(c.organiser());
+    }
+
+    /** ER66-04: {@link #organiser(String, LivingHistoryData)} in edition {@code key} (a dated organiser change). */
+    public LivingHistoryData.Body organiser(String id, LivingHistoryData bodies, String key) {
+        Competition c = get(id);
+        return c == null || bodies == null ? null : bodies.body(c.at(key).organiser());
     }
 
     /** Parses the continental files in load order; throws on a malformed file (GameData reports it). */
@@ -170,7 +230,19 @@ public final class ContinentalCompetitions {
                 strings(scope == null ? null : scope.get("holdersOf")), v.getString("kind"), v.getString("from"),
                 ContinentalSeasonKeys.Kind.parse(v.getString("seasonKey", null), v.getString("from")),
                 Collections.unmodifiableList(editions), v.getString("confidence", null), calendar(v.get("calendar")),
-                v.get("ties"), fields(v.get("field")), rules(v.get("rules")), v.get("gate"), v.get("stages"));
+                v.get("ties"), fields(v.get("field")), rules(v.get("rules")), v.get("gate"), v.get("stages"),
+                names(v.get("names")));
+    }
+
+    /** ER66-04: the {@code names} blocks in file order (empty when the file has none). */
+    private static List<NameBlock> names(JsonValue list) {
+        List<NameBlock> out = new ArrayList<>();
+        for (JsonValue b = list == null ? null : list.child; b != null; b = b.next) {
+            String from = b.getString("from");
+            out.add(new NameBlock(from, ContinentalSeasonKeys.startYear(from), b.getString("name"),
+                    b.getString("organiser", null), b.getString("confidence", null)));
+        }
+        return Collections.unmodifiableList(out);
     }
 
     /** CONT-11: an edition's staged entrants: each a club name (string) or {@code {club, country, rating}}. */

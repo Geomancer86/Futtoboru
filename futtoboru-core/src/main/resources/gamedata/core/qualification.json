@@ -376,6 +376,41 @@
     "notes": "ER66-03: the 1965-66 record plus the League Cup winner's place from the 1967-68 edition (the first winner, 1966-67, feeds it). The city lists and the three places per association stay the placeholders of the 1965-66 record (D30)."
   },
   {
+    "to": "fairs-cup",
+    "from": "1971-72",
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "football-league",
+        "places": [1, 2, 3, 4],
+        "fallback": "NEXT_PLACE",
+        "notes": "ER66-04: England had four places by league position (1971-72: Leeds United 2nd, Tottenham Hotspur 3rd, Wolverhampton Wanderers 4th, Southampton 7th). Arsenal (champions, European Cup), Liverpool and Chelsea (Cup Winners' Cup) were in an earlier cup, so each taken place passes to the next club down the table (excludeIfIn, EC > CWC > UEFA Cup). No League Cup place: the winner (Tottenham) was already in on league place."
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "scottish-league",
+        "places": [1, 2, 3],
+        "fallback": "NEXT_PLACE",
+        "notes": "ER66-04: Scotland had three places by league position (1971-72: Aberdeen 2nd, St Johnstone 3rd, Dundee 5th); Celtic (champions, European Cup) and Rangers (Cup Winners' Cup) were taken, so their places pass down the table."
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "excludeIfIn": [
+      "european-cup",
+      "cup-winners-cup"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_UEFA_Cup",
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup"
+    ],
+    "confidence": "medium",
+    "notes": "ER66-04 (docs/design/ERA_RULES_1966_1972.md `uefa-1971-uefa-cup`): the competition is the Fairs Cup record (`fairs-cup`) under its dated name `UEFA Cup`; from 1971-72 entry is by league place, not city invitation (the INVITATION edges and the League Cup place of the 1967-68 record end here). Wikipedia (1971-72 UEFA Cup): England four places, Scotland three, qualified by league position; no association entered through a League Cup. Place counts per association are as printed for 1971-72 only; other associations' places are not in the game's graph yet. 1971-72 Cup Winners' Cup holders (Chelsea) and the EC/CWC overlap rule are read from the graph's excludeIfIn."
+  },
+  {
     "to": "mitropa-cup",
     "from": "1955",
     "closed": true,

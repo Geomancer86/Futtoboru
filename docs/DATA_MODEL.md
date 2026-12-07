@@ -587,6 +587,11 @@ on the League divisions; `football-league-second` moved into core (number kept v
   `L16`/`QF`/`SF`/`F`, `fill` (a table edge walks down to the cap), `round` (the round its clubs enter), `fallback` and
   `qualificationDay` of its own. Edges in order, one entry per club; a taken club passes its place on by the fallback.
 
+- ER66-04: a `continental/<id>.json` competition may carry `names` (`from` season key, `name`, optional `organiser` body,
+  `confidence`, `sources`): the same id under a dated name and organiser (`fairs-cup` is the "UEFA Cup" run by `uefa`
+  from 1971-72; read by `ContinentalCompetitions.Competition.at(key)`), and `trophyPlayoffs` (one-off history matches
+  outside any edition). A rename keeps the id, so no `aliases.json` row.
+
 ## Currencies (ECO-01, D73)
 `core/currencies.json`, kind `currency` (read by `engine/finances/Currencies`; the engine still counts in pounds until
 ECO-04/05): `id`, `name`, `symbol`, `code`, `minorUnits` (minor units per main unit: 240 for £sd, 100, 1 for whole
