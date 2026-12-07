@@ -697,7 +697,7 @@ public final class WeeklyPaper {
                     sentOff.add(t("paper_tp_sent_off", inc.name(), club, inc.minute()));
                 } else if (inc.type() == MatchEventType.DISPUTED_GOAL) {
                     // ERA-1891-VIEW: from 1891-92 the referee rules on the field, not the umpires
-                    String lm = com.rndmodgames.futtoboru.engine.era.EraRules.refereeOnField(f.date(), f.competitionId())
+                    String lm = com.rndmodgames.futtoboru.engine.era.EraRules.refereeOnField(f.date(), f.competitionId(), f.homeCountry())
                             ? "_lm" : "";
                     disputed.add(t((inc.detail() == 1 ? "paper_tp_disputed_stood" : "paper_tp_disputed_off") + lm,
                             club, other, inc.minute()));
