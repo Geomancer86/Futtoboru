@@ -1,0 +1,143 @@
+[
+  {
+    "country": "jamaica",
+    "generatedBy": "tools/data/build_name_pools.py",
+    "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
+    "decades": [
+      {
+        "decade": 1960,
+        "origin": "staging",
+        "people": 3,
+        "firstNames": {
+          "Durrant": 1,
+          "Peter": 1,
+          "Robbie": 1
+        },
+        "lastNames": {
+          "Brown": 1,
+          "Cargill": 1,
+          "Earle": 1
+        }
+      },
+      {
+        "decade": 1970,
+        "origin": "staging",
+        "people": 18,
+        "firstNames": {
+          "Aaron": 1,
+          "Andy": 1,
+          "Chris": 1,
+          "Darryl": 1,
+          "Dean": 1,
+          "Deon": 1,
+          "Donovan": 1,
+          "Fitzroy": 1,
+          "Ian": 1,
+          "Linval": 1,
+          "Marcus": 1,
+          "Onandi": 1,
+          "Paul": 1,
+          "Ricardo": 1,
+          "Stephen": 1,
+          "Theodore": 1,
+          "Walter": 1,
+          "Warren": 1
+        },
+        "lastNames": {
+          "Barrett": 1,
+          "Boyd": 1,
+          "Burton": 1,
+          "Dawes": 1,
+          "Dixon": 1,
+          "Gardner": 1,
+          "Gayle": 1,
+          "Goodison": 1,
+          "Hall": 1,
+          "Lawrence": 1,
+          "Lowe": 1,
+          "Malcolm": 1,
+          "Powell": 1,
+          "Ricketts": 1,
+          "Sewell": 1,
+          "Simpson": 1,
+          "Whitmore": 1,
+          "Williams": 1
+        }
+      },
+      {
+        "decade": 1990,
+        "origin": "staging",
+        "people": 3,
+        "firstNames": {
+          "Cory": 1,
+          "Ethan": 1,
+          "Leon": 1
+        },
+        "lastNames": {
+          "Bailey": 1,
+          "Burke": 1,
+          "Pinnock": 1
+        }
+      },
+      {
+        "decade": 2000,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Richard": 1
+        },
+        "lastNames": {
+          "King": 1
+        }
+      }
+    ],
+    "barred": [
+      "Aaron Lawrence",
+      "Andy Burton",
+      "Andy Gardner",
+      "Andy King",
+      "Andy Williams",
+      "Chris Brown",
+      "Chris Burke",
+      "Chris Dawes",
+      "Chris Powell",
+      "Cory Burke",
+      "Darryl Powell",
+      "Dean Sewell",
+      "Deon Burton",
+      "Donovan Ricketts",
+      "Durrant Brown",
+      "Ethan Pinnock",
+      "Fitzroy Simpson",
+      "Ian Dawes",
+      "Ian Goodison",
+      "Ian King",
+      "Leon Bailey",
+      "Leon King",
+      "Linval Dixon",
+      "Marcus Gayle",
+      "Onandi Lowe",
+      "Paul Dixon",
+      "Paul Hall",
+      "Paul Williams",
+      "Peter Barrett",
+      "Peter Burke",
+      "Peter Cargill",
+      "Peter King",
+      "Peter Lowe",
+      "Peter Simpson",
+      "Ricardo Gardner",
+      "Richard King",
+      "Richard Williams",
+      "Robbie Earle",
+      "Stephen Malcolm",
+      "Theodore Whitmore",
+      "Walter Boyd",
+      "Walter Brown",
+      "Walter Lawrence",
+      "Walter Lowe",
+      "Walter Williams",
+      "Warren Barrett"
+    ]
+  }
+]
