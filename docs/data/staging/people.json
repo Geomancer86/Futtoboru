@@ -3621,19 +3621,6 @@
     "notes": "R-146: country is the country of his club career (nationality not read on the pages). In the XI printed for the Coupe de France final of 1949-50 (fr Wikipedia season pages). No Wikidata footballer with this exact English label was found; birth year is the 1865 placeholder."
   },
   {
-    "id": "abraham-bowden-1912",
-    "firstName": "Abraham",
-    "lastName": "Bowden",
-    "born": "1912",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of newton-heath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "abraham-carter-1893",
     "firstName": "Abraham",
     "lastName": "Carter",
@@ -15405,19 +15392,6 @@
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at wrexham in 1928-29 and 1929-30; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "albert-mcdowall-1912",
-    "firstName": "Albert",
-    "lastName": "McDowall",
-    "born": "1912",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of charlton-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "albert-mcguinness-1935",
     "firstName": "Albert",
     "lastName": "McGuinness",
@@ -15906,19 +15880,6 @@
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at sheffield-united in 1928-29; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "albert-paul-1903",
-    "firstName": "Albert",
-    "lastName": "Paul",
-    "born": "1903",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of bolton-wanderers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "albert-pearson-1865",
     "firstName": "Albert",
     "lastName": "Pearson",
@@ -16034,6 +15995,19 @@
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Stoke_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
+    "id": "albert-porter-1904",
+    "firstName": "Albert",
+    "lastName": "Porter",
+    "born": "1904",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of liverpool 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "albert-potter-1897",
     "firstName": "Albert",
     "lastName": "Potter",
@@ -16044,19 +16018,6 @@
       "https://en.wikipedia.org/wiki/Albert_Potter"
     ],
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at exeter-city in 1925-26; birth 1897-09-23 from the cited Wikipedia article infobox; nationality unsourced: England used as the staged default. Wikipedia infobox club row: 1922-1927 Exeter City."
-  },
-  {
-    "id": "albert-preedy-1904",
-    "firstName": "Albert",
-    "lastName": "Preedy",
-    "born": "1904",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of liverpool 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "albert-prince-1893",
@@ -19655,6 +19616,19 @@
     "notes": "R-599: full name as printed on a fetched page placing him at newcastle-united in 1932-33; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
+    "id": "alec-binning-1927",
+    "firstName": "Alec",
+    "lastName": "Binning",
+    "born": "1927",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of forfar-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "alec-boden-1925",
     "firstName": "Alec",
     "lastName": "Boden",
@@ -19792,19 +19766,6 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-598: birth 1907-04-28 from Wikidata (SPARQL, full p:P54/ps:P54 statement for chelsea 1930-1932, exact name + club in his club list). Nationality defaults to England unless a page prints one."
-  },
-  {
-    "id": "alec-combe-1927",
-    "firstName": "Alec",
-    "lastName": "Combe",
-    "born": "1927",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of forfar-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "alec-creighton-1865",
@@ -20252,19 +20213,6 @@
     "notes": "R-111: birth 1903-02-23 from Wikidata (https://www.wikidata.org/wiki/Q4714203, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1929_FA_Cup_final. Nationality: printed on the season page."
   },
   {
-    "id": "alec-mahon-1913",
-    "firstName": "Alec",
-    "lastName": "Mahon",
-    "born": "1913",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of halifax-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "alec-mcclure-1892",
     "firstName": "Alec",
     "lastName": "McClure",
@@ -20293,19 +20241,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for bradford-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 3.9 (START65-02)."
-  },
-  {
-    "id": "alec-mclean-1909",
-    "firstName": "Alec",
-    "lastName": "McLean",
-    "born": "1909",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of albion-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "alec-mcnair-1865",
@@ -20377,6 +20312,19 @@
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5564"
     ],
     "notes": "R-596: full name as printed on the fetched page(s) in sources, placing him at doncaster-rovers in 1926-27; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "alec-mudie-1921",
+    "firstName": "Alec",
+    "lastName": "Mudie",
+    "born": "1921",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of scunthorpe-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "alec-ormiston-1884",
@@ -20677,19 +20625,6 @@
       "https://en.wikipedia.org/wiki/1897%E2%80%9398_Small_Heath_F.C._season"
     ],
     "notes": "R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Not staged alex-wallace-1865 (Abercorn, Scottish). Merged duplicate alec-wallace-1865-2. R-65: name as printed on the 1897-98 page for this club; birth not given, placeholder 1865; nationality not given on the page, club country used. Unsure: same name staged at other clubs, not merged (alex-wallace-1865, alec-wallace-1865)."
-  },
-  {
-    "id": "alec-wilson-1909",
-    "firstName": "Alec",
-    "lastName": "Wilson",
-    "born": "1909",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of airdrieonians 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "alec-young-1925",
@@ -23422,19 +23357,6 @@
     "notes": "Generated filler for hartlepools-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.6 (START65-02)."
   },
   {
-    "id": "alex-cunningham-1929",
-    "firstName": "Alex",
-    "lastName": "Cunningham",
-    "born": "1929",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of stranraer-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "alex-czerniatynski-1865",
     "firstName": "Alex",
     "lastName": "Czerniatynski",
@@ -23509,19 +23431,6 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-255: in the XI or bench printed for copa-libertadores-2006-final-second-leg-internacional-v-sao-paulo (2006-08-16) (São Paulo). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
-  },
-  {
-    "id": "alex-dodds-1917",
-    "firstName": "Alex",
-    "lastName": "Dodds",
-    "born": "1917",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of falkirk 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "alex-dominguez-toulouse-fc-1865",
@@ -23641,16 +23550,16 @@
     "notes": "Generated filler for aberdeen 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 69.5 (START65-02)."
   },
   {
-    "id": "alex-dunn-1927",
+    "id": "alex-easson-1906",
     "firstName": "Alex",
-    "lastName": "Dunn",
-    "born": "1927",
+    "lastName": "Easson",
+    "born": "1906",
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
       "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
     ],
-    "notes": "Generated secretary (the club had no manager until 1966; run by secretary and committee) of east-stirlingshire 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "notes": "Generated chairman of partick-thistle 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
     "generated": true
   },
   {
@@ -23864,19 +23773,6 @@
       "https://www.wikidata.org/wiki/Q2832942"
     ],
     "notes": "R-104: named on https://en.wikipedia.org/wiki/1923_FA_Cup_final; no Wikidata birth found by exact name + club. 1865 placeholder birth; nationality defaults to England unless the page prints one."
-  },
-  {
-    "id": "alex-fitton-1904",
-    "firstName": "Alex",
-    "lastName": "Fitton",
-    "born": "1904",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of hull-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "alex-forbes-1925",
@@ -26847,6 +26743,19 @@
     "notes": "R-178: birth 1940-08-08 from Wikidata Q4717847 (exact English label, footballer, club in his Wikidata club list matching: Dundee). Wikidata gives two birth values for Q4717847 (1940-08-08 and 1941-01-01): the first is staged; the club in his list is Dundee. Named in: press-1964-0425-scottish-cup-final-rangers-dundee. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
+    "id": "alex-sullivan-1902",
+    "firstName": "Alex",
+    "lastName": "Sullivan",
+    "born": "1902",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of rotherham-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "alex-tachie-mensah-1977",
     "firstName": "Alex",
     "lastName": "Tachie-Mensah",
@@ -28838,6 +28747,19 @@
       "https://londonhearts.com/scores/games/190302141.html"
     ],
     "notes": "R-59: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; single-letter initials dropped). No birth year found, 1865 is a placeholder (Burnley precedent). Seen in: partick-thistle 1902-03."
+  },
+  {
+    "id": "alexander-munro-1919",
+    "firstName": "Alexander",
+    "lastName": "Munro",
+    "born": "1919",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of montrose 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "alexander-nisbet-1865",
@@ -48068,6 +47990,19 @@
     "notes": "R-171: birth 1934-03-07 from Wikidata Q4760453 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
+    "id": "andy-boyd-1929",
+    "firstName": "Andy",
+    "lastName": "Boyd",
+    "born": "1929",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of stranraer-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "andy-browell-1865",
     "firstName": "Andy",
     "lastName": "Browell",
@@ -48133,6 +48068,19 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-231: Wikidata birth date (SPARQL, exact English label, footballer, with Manchester United F.C. in his Wikidata club list as the page places him there); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the nation of his club (nationality not read). Seen at: England 1995; England 1997; newton-heath 1995-96."
+  },
+  {
+    "id": "andy-combe-1927",
+    "firstName": "Andy",
+    "lastName": "Combe",
+    "born": "1927",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated secretary (the club had no manager until 1966; run by secretary and committee) of east-stirlingshire 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "andy-crawford-1945",
@@ -58976,6 +58924,19 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dundee."
   },
   {
+    "id": "archie-harris-1915",
+    "firstName": "Archie",
+    "lastName": "Harris",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of huddersfield-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "archie-harvey-1942",
     "firstName": "Archie",
     "lastName": "Harvey",
@@ -63284,9 +63245,9 @@
     "notes": "R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for doncaster-rovers in 1904-05; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "arthur-biswell-1903",
+    "id": "arthur-bishop-1903",
     "firstName": "Arthur",
-    "lastName": "Biswell",
+    "lastName": "Bishop",
     "born": "1903",
     "country": "england",
     "confidence": "placeholder",
@@ -64488,6 +64449,19 @@
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). R-98: named in the 1920 FA Cup final XI; outside-left, Aston Villa; not the winger billy-dorrell-1865."
   },
   {
+    "id": "arthur-drinnan-1908",
+    "firstName": "Arthur",
+    "lastName": "Drinnan",
+    "born": "1908",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of wolverhampton-wanderers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "arthur-duncan-1947",
     "firstName": "Arthur",
     "lastName": "Duncan",
@@ -64520,19 +64494,6 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=41"
     ],
     "notes": "Full name as sourced: Arthur T.B. Dunn. Clubs named in the cap sources: Old Etonians, Corinthians. England caps in the 1888-92 Home Championship (2): 5 Mar 1892 v Wales (2-0, Wrexham); 2 Apr 1892 v Scotland (4-1, Glasgow). Cap 3 for England by 5 Mar 1892 (first cap before the 1888-92 window). Birth date from englandfootballonline."
-  },
-  {
-    "id": "arthur-dyer-1908",
-    "firstName": "Arthur",
-    "lastName": "Dyer",
-    "born": "1908",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of wolverhampton-wanderers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "arthur-edge-1865",
@@ -68503,19 +68464,6 @@
       "https://footballfacts.co.uk/clubs/england/burton-swifts/burton-swifts.php"
     ],
     "notes": "R-503: Wikidata P54 span (full statement, club list holds barnsley) covering 1898-99; birth from Wikidata, article cited. Nationality unsourced: England used as the staged default. Merged duplicate arthur-worrall-1865-2. No birth year found, 1865 is a placeholder (Burnley precedent). Woolwich Arsenal 1893-94 (all-competition apps/goals on the season page). Merged duplicate arthur-worrall-1865. No birth year found, 1865 is a placeholder (Burnley precedent). Burton Swifts top scorer 1892-93 (23 apps, 16 goals; footballfacts.co.uk). Nationality guessed."
-  },
-  {
-    "id": "arthur-wright-1928",
-    "firstName": "Arthur",
-    "lastName": "Wright",
-    "born": "1928",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of clapton-orient 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "arthur-young-1865",
@@ -81105,19 +81053,6 @@
     "notes": "R-573: Wikidata P54 statement at watford covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1896-04-07 from Wikidata (Q16008329); nationality unsourced: England used as the staged default. R-575: Wikidata P54 statement at swansea-town covering 1923-24; birth 1896-04-07 from Wikidata; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "bert-birkett-1913",
-    "firstName": "Bert",
-    "lastName": "Birkett",
-    "born": "1913",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of sheffield-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "bert-blackshaw-oldham-athletic-1865",
     "firstName": "Bert",
     "lastName": "Blackshaw",
@@ -81243,6 +81178,19 @@
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5677"
     ],
     "notes": "R-596: full name as printed on the fetched page(s) in sources, placing him at tranmere-rovers in 1926-27; birth not given, placeholder 1865; nationality unsourced: England used as the staged default. R-597: full name as printed on the fetched page(s) in sources, placing him at tranmere-rovers in 1929-30; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "bert-cavanagh-1922",
+    "firstName": "Bert",
+    "lastName": "Cavanagh",
+    "born": "1922",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of darlington 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "bert-chandler-1865",
@@ -83783,19 +83731,6 @@
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for royal-arsenal in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "bertie-gray-1909",
-    "firstName": "Bertie",
-    "lastName": "Gray",
-    "born": "1909",
-    "country": "wales",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of cardiff-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the wales pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "bertie-hall-hartlepools-united-1865",
     "firstName": "Bertie",
     "lastName": "Hall",
@@ -84524,6 +84459,19 @@
     "notes": "R-598: birth 1902-11-03 from Wikidata (SPARQL, full p:P54/ps:P54 statement for southampton 1926-1936, exact name + club in his club list). Nationality defaults to England unless a page prints one."
   },
   {
+    "id": "bill-ainsley-1919",
+    "firstName": "Bill",
+    "lastName": "Ainsley",
+    "born": "1919",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of hartlepools-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "bill-allan-1865",
     "firstName": "Bill",
     "lastName": "Allan",
@@ -84980,19 +84928,6 @@
     "notes": "R-94: named on 1914%E2%80%9315_Sheffield_United_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality default England, not checked unless printed."
   },
   {
-    "id": "bill-briggs-1912",
-    "firstName": "Bill",
-    "lastName": "Briggs",
-    "born": "1912",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of afc-bournemouth 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "bill-broadhead-1865",
     "firstName": "Bill",
     "lastName": "Broadhead",
@@ -85345,19 +85280,6 @@
       "https://en.wikipedia.org/wiki/1895%E2%80%9396_Dundee_F.C._season"
     ],
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the printed player table of https://en.wikipedia.org/wiki/1895%E2%80%9396_Dundee_F.C._season (name as printed, nickname forms kept). Seen in: dundee 1895-96."
-  },
-  {
-    "id": "bill-cowan-1917",
-    "firstName": "Bill",
-    "lastName": "Cowan",
-    "born": "1917",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of colchester-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "bill-cox-1865",
@@ -86606,19 +86528,6 @@
       "https://www.wikidata.org/wiki/Q4909440"
     ],
     "notes": "R-575: full name as printed on a fetched page placing him at tottenham-hotspur in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "bill-hogg-1910",
-    "firstName": "Bill",
-    "lastName": "Hogg",
-    "born": "1910",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of berwick-rangers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "bill-hooper-1865",
@@ -88208,19 +88117,6 @@
     "notes": "R-60: name as printed on the 1895-96 Small Heath season page; first name and birth not given there; placeholder 1865. Nationality not shown on the page; the club's country is used."
   },
   {
-    "id": "bill-rae-1910",
-    "firstName": "Bill",
-    "lastName": "Rae",
-    "born": "1910",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of grimsby-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "bill-raisbeck-1876",
     "firstName": "Bill",
     "lastName": "Raisbeck",
@@ -89039,6 +88935,19 @@
       "https://www.bounder.friardale.co.uk/Results/1906.htm"
     ],
     "notes": "R-539: full name as printed on the page for glossop-north-end in 1906-07; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+  },
+  {
+    "id": "bill-waddington-1911",
+    "firstName": "Bill",
+    "lastName": "Waddington",
+    "born": "1911",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of watford 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "bill-wade-preston-north-end-1865",
@@ -95581,19 +95490,6 @@
     "notes": "R-598: full name as printed on a fetched page placing him at stockport-county in 1930-31; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-596: full name as printed on the fetched page(s) in sources, placing him at stockport-county in 1927-28; birth not given, placeholder 1865; nationality unsourced: England used as the staged default. R-597: full name as printed on the fetched page(s) in sources, placing him at stockport-county in 1928-29 and 1929-30; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "billy-nicholson-1915",
-    "firstName": "Billy",
-    "lastName": "Nicholson",
-    "born": "1915",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of bury 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "billy-oakes-1904",
     "firstName": "Billy",
     "lastName": "Oakes",
@@ -96601,6 +96497,19 @@
     "notes": "Generated filler for grimsby-town 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 39.8 (START65-02)."
   },
   {
+    "id": "billy-sillito-1902",
+    "firstName": "Billy",
+    "lastName": "Sillito",
+    "born": "1902",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of portsmouth 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "billy-silto-1883",
     "firstName": "Billy",
     "lastName": "Silto",
@@ -96687,19 +96596,6 @@
       "https://bounder.friardale.co.uk/Results/1933.htm"
     ],
     "notes": "R-599: full name as printed on a fetched page placing him at nottingham-forest in 1933-34; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "billy-sissons-1902",
-    "firstName": "Billy",
-    "lastName": "Sissons",
-    "born": "1902",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of portsmouth 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "billy-smith-1865",
@@ -99547,19 +99443,6 @@
     "notes": "Bury centre-forward who scored the first goal (63 min) of the 1892 Lancashire Cup final. No birth year found; 1865 placeholder."
   },
   {
-    "id": "bob-cranfield-1915",
-    "firstName": "Bob",
-    "lastName": "Cranfield",
-    "born": "1915",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of huddersfield-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "bob-crawford-1865",
     "firstName": "Bob",
     "lastName": "Crawford",
@@ -99926,6 +99809,19 @@
       "https://en.wikipedia.org/wiki/1914%E2%80%9315_Liverpool_F.C._season"
     ],
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1912%E2%80%9313_Liverpool_F.C._season. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one. R-94: named on 1913%E2%80%9314_Liverpool_F.C._season (Wikipedia); name as printed (first name may be a short form). 1865 placeholder birth; nationality as printed (flag/code) on the page."
+  },
+  {
+    "id": "bob-ferrari-1904",
+    "firstName": "Bob",
+    "lastName": "Ferrari",
+    "born": "1904",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of hull-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "bob-ferrier-1874",
@@ -103144,19 +103040,6 @@
     "notes": "R-171: birth 1934-08-20 from Wikidata Q4934778 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark; press-1961-1218-scottish-league-cup-final-replay-rangers-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
-    "id": "bobby-blair-1918",
-    "firstName": "Bobby",
-    "lastName": "Blair",
-    "born": "1918",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of stenhousemuir 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "bobby-blood-1865",
     "firstName": "Bobby",
     "lastName": "Blood",
@@ -103272,19 +103155,6 @@
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
     ],
     "notes": "R-178: birth 1937-02-24 from Wikidata Q21127244 (exact English label, footballer, club in his Wikidata club list matching: Middlesbrough). Named in: press-1964-1125-scotland-v-northern-ireland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
-  },
-  {
-    "id": "bobby-bremner-1915",
-    "firstName": "Bobby",
-    "lastName": "Bremner",
-    "born": "1915",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of st-johnstone 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "bobby-brennan-1925",
@@ -103998,6 +103868,19 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season"
     ],
     "notes": "R-809: name as printed in the squad list of the source page (playing for liverpool, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+  },
+  {
+    "id": "bobby-gray-1909",
+    "firstName": "Bobby",
+    "lastName": "Gray",
+    "born": "1909",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of cardiff-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the wales pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "bobby-gray-1934",
@@ -104803,6 +104686,19 @@
     ],
     "notes": "R-79: England caps in the Home Championship 1906-07 to 1913-14 (2): 16 Mar 1914 v Wales (Ninian Park, Cardiff) for West Bromwich Albion; 4 Apr 1914 v Scotland (Hampden Park, Glasgow) for West Bromwich Albion. Clubs named in the cap sources: West Bromwich Albion. Birth from his Wikipedia page; identification by name, club and era.",
     "knownAs": "Bobby McNeal"
+  },
+  {
+    "id": "bobby-mcpherson-1910",
+    "firstName": "Bobby",
+    "lastName": "McPherson",
+    "born": "1910",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of stenhousemuir 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "bobby-mcroberts-small-heath-1865",
@@ -111541,19 +111437,6 @@
       "https://en.wikipedia.org/wiki/1936_FA_Cup_final"
     ],
     "notes": "R-117: birth 1913-01-15 from Wikidata (https://www.wikidata.org/wiki/Q16012473, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1932_Scottish_Cup_final. R-121: centre-forward; Preston North End; born Kilmarnock. Birth date, place and nationality from Wikidata Q16012473 (exact label, club in his club list; country for sport where given, otherwise by birthplace)."
-  },
-  {
-    "id": "bud-napier-1919",
-    "firstName": "Bud",
-    "lastName": "Napier",
-    "born": "1919",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of montrose 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "budu-zivzivadze-1-fc-heidenheim-1865",
@@ -125237,6 +125120,19 @@
     "notes": "R-93: named on https://en.wikipedia.org/wiki/1913_FA_Cup_final. Birth not found (1865 placeholder, Burnley precedent); nationality defaults to England unless the page prints one."
   },
   {
+    "id": "charlie-glover-1919",
+    "firstName": "Charlie",
+    "lastName": "Glover",
+    "born": "1919",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of wrexham 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the wales pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "charlie-gould-1865",
     "firstName": "Charlie",
     "lastName": "Gould",
@@ -126991,6 +126887,19 @@
       "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
     ],
     "notes": "R-573: Wikidata P54 statement at stoke covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1900-01-01 from Wikidata (Q5085622); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "charlie-walker-1917",
+    "firstName": "Charlie",
+    "lastName": "Walker",
+    "born": "1917",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of falkirk 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "charlie-wallace-1865",
@@ -133713,6 +133622,19 @@
     "notes": "R-599: Wikidata P54 span at hull-city covering the season, read as rows from a SPARQL result (copied through the fetch tool; check before promotion). Nationality unsourced: England used as the staged default. R-600: full name as printed on the fetched page(s) in sources, placing him at hull-city in 1934-35; birth 1911-01-01 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default. R-601: birth 1911-01-01 from Wikidata (SPARQL, full p:P54/ps:P54 statement for hull-city with start and end years covering 1936-37, exact name + club label, one birth value). Nationality defaults to England unless a page prints one."
   },
   {
+    "id": "cliff-hurst-1916",
+    "firstName": "Cliff",
+    "lastName": "Hurst",
+    "born": "1916",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of stoke 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "cliff-huxford-1937",
     "firstName": "Cliff",
     "lastName": "Huxford",
@@ -139073,19 +138995,6 @@
     "notes": "R-104: birth 1898-02-18 from Wikidata (SPARQL, exact name + club in his club list), article Cyril_Gilhespy; named on https://en.wikipedia.org/wiki/1921%E2%80%9322_Liverpool_F.C._season."
   },
   {
-    "id": "cyril-glover-1919",
-    "firstName": "Cyril",
-    "lastName": "Glover",
-    "born": "1919",
-    "country": "wales",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of wrexham 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the wales pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "cyril-hemingway-rotherham-united-1865",
     "firstName": "Cyril",
     "lastName": "Hemingway",
@@ -139109,6 +139018,19 @@
       "https://townenders.com/profile.php?person_code=DANIELCY"
     ],
     "notes": "R-724: TownEnders profile \"Cyril DANIEL\", full name Cyril Henry Daniel, born 16 Oct 1899; Swindon 1922-30. Career row covers 1925-26. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "cyril-houghton-1908",
+    "firstName": "Cyril",
+    "lastName": "Houghton",
+    "born": "1908",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of darlington 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "cyril-hunter-1898",
@@ -148003,6 +147925,19 @@
     "notes": "Generated filler for dundee-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 78.9 (START65-02)."
   },
   {
+    "id": "dave-mcmenemy-1909",
+    "firstName": "Dave",
+    "lastName": "McMenemy",
+    "born": "1909",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of albion-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "dave-mcphee-1936",
     "firstName": "Dave",
     "lastName": "McPhee",
@@ -149505,6 +149440,19 @@
       "https://en.wikipedia.org/wiki/David_Bruno"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20260524-portugal-taca-de-portugal-final-2025-26-sporting-cp-torreense. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding the club the event places him at (or the label matched two men, or none). Country = the nation of the club (nationality not read)."
+  },
+  {
+    "id": "david-buchanan-1924",
+    "firstName": "David",
+    "lastName": "Buchanan",
+    "born": "1924",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of queens-park 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "david-bueso-1955",
@@ -155835,19 +155783,6 @@
     "notes": "R-598: birth 1906-01-09 from Wikidata (SPARQL, full p:P54/ps:P54 statement for tottenham-hotspur 1931-1934, exact name + club in his club list). Nationality defaults to England unless a page prints one."
   },
   {
-    "id": "davie-connolly-1908",
-    "firstName": "Davie",
-    "lastName": "Connolly",
-    "born": "1908",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of third-lanark 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "davie-cooke-1944",
     "firstName": "Davie",
     "lastName": "Cooke",
@@ -156323,6 +156258,19 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for east-fife 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 55.5 (START65-02)."
+  },
+  {
+    "id": "davie-stewart-1923",
+    "firstName": "Davie",
+    "lastName": "Stewart",
+    "born": "1923",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of stirling-albion-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "davie-walker-1865",
@@ -159727,19 +159675,6 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-377: named in the 2025-26 squad table of aek-athens (https://en.wikipedia.org/wiki/2025%E2%80%9326_AEK_Athens_F.C._season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this article title or exact English label had a club list holding the club (or two different births, or none). Country = the nation of the club (nationality not read)."
-  },
-  {
-    "id": "derek-attwell-1922",
-    "firstName": "Derek",
-    "lastName": "Attwell",
-    "born": "1922",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of southport-central 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "derek-boateng-1983",
@@ -168660,6 +168595,19 @@
     "notes": "R-601: full name as printed on a fetched page placing him at bolton-wanderers in 1936-37; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
+    "id": "don-hurst-1916",
+    "firstName": "Don",
+    "lastName": "Hurst",
+    "born": "1916",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of millwall-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "don-hutchison-1971",
     "firstName": "Don",
     "lastName": "Hutchison",
@@ -168864,6 +168812,19 @@
     "notes": "R-154: birth 1927-07-10, birthplace Middlesbrough from Wikidata Q350795 (exact English label, footballer). England international, first staged in the XI v Northern Ireland, 1954-10-02."
   },
   {
+    "id": "don-ridding-1910",
+    "firstName": "Don",
+    "lastName": "Ridding",
+    "born": "1910",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of luton-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "don-rogers-1945",
     "firstName": "Don",
     "lastName": "Rogers",
@@ -168888,6 +168849,19 @@
     "notes": "R-154: birth 1922-12-14, birthplace Hampshire from Wikidata Q352330 (exact English label, footballer). Arsenal XI, 1952 FA Cup final."
   },
   {
+    "id": "don-rowley-1915",
+    "firstName": "Don",
+    "lastName": "Rowley",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of bury 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "don-sloan-1865",
     "firstName": "Don",
     "lastName": "Sloan",
@@ -168899,6 +168873,32 @@
       "https://en.wikipedia.org/wiki/Don_Sloan"
     ],
     "notes": "R-89: name as printed on the 1908-09 page for this club (liverpool); birth not given, placeholder 1865; nationality not checked (England by default)."
+  },
+  {
+    "id": "don-smith-1913",
+    "firstName": "Don",
+    "lastName": "Smith",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of ardwick 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "don-smith-1918",
+    "firstName": "Don",
+    "lastName": "Smith",
+    "born": "1918",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of chelsea 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "don-smith-1944",
@@ -170456,9 +170456,9 @@
     "notes": "R-114: birth 1905-04-04 from Wikidata (https://www.wikidata.org/wiki/Q5301126, exact name + club in his club list); named in https://en.wikipedia.org/wiki/1928_Scottish_Cup_final, https://en.wikipedia.org/wiki/1929_Scottish_Cup_final, https://en.wikipedia.org/wiki/1930_Scottish_Cup_final. Scotland by his club and career, not printed on the final page."
   },
   {
-    "id": "dougie-mcauley-1902",
+    "id": "dougie-mccrae-1902",
     "firstName": "Dougie",
-    "lastName": "McAuley",
+    "lastName": "McCrae",
     "born": "1902",
     "country": "scotland",
     "confidence": "placeholder",
@@ -175057,19 +175057,6 @@
       "https://www.londonhearts.com/scotland/games/19521105.html"
     ],
     "notes": "R-158: birth 1923-09-02, birthplace Larne from Wikidata Q5336305 (exact English label, footballer, club in his Wikidata club list or flagged); named in: northern-ireland-v-scotland 1951-10-06; scotland-v-northern-ireland 1950-11-01; scotland-v-northern-ireland 1952-11-05."
-  },
-  {
-    "id": "eddie-metcalfe-1921",
-    "firstName": "Eddie",
-    "lastName": "Metcalfe",
-    "born": "1921",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of scunthorpe-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "eddie-miller-south-shields-1865",
@@ -181692,6 +181679,19 @@
     "notes": "Generated filler for crystal-palace 1916-17 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
   },
   {
+    "id": "edwin-alcock-1902",
+    "firstName": "Edwin",
+    "lastName": "Alcock",
+    "born": "1902",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of barnsley 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "edwin-allen-1889",
     "firstName": "Edwin",
     "lastName": "Allen",
@@ -186185,19 +186185,6 @@
     "notes": "Generated filler for chelsea 1916-17 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
   },
   {
-    "id": "ellis-oxley-1901",
-    "firstName": "Ellis",
-    "lastName": "Oxley",
-    "born": "1901",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of southampton 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "ellis-parker-1860",
     "firstName": "Ellis",
     "lastName": "Parker",
@@ -186568,19 +186555,6 @@
       "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup_squads"
     ],
     "notes": "R-271: 2010 FIFA World Cup squad of Slovenia (shirt 3, DF; club Maribor (SVN) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
-  },
-  {
-    "id": "elvet-alcock-1902",
-    "firstName": "Elvet",
-    "lastName": "Alcock",
-    "born": "1902",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of barnsley 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "elvet-collins-1865",
@@ -193553,19 +193527,6 @@
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at leeds-united in 1929-30; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "eric-marks-1915",
-    "firstName": "Eric",
-    "lastName": "Marks",
-    "born": "1915",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of mansfield-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "eric-martel-1-fc-koeln-1865",
     "firstName": "Eric",
     "lastName": "Martel",
@@ -196142,6 +196103,19 @@
     "notes": "R-545: printed in the line-up(s) at bristol-city in 1910-11 (https://www.lfchistory.net/games/3851). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
+    "id": "ernest-oxley-1901",
+    "firstName": "Ernest",
+    "lastName": "Oxley",
+    "born": "1901",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of southampton 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "ernest-patfoort-1865",
     "firstName": "Ernest",
     "lastName": "Patfoort",
@@ -197139,6 +197113,19 @@
       "https://rsssf.org/tableso/oost-habs-challenge.html"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named by surname only in the RSSSF line-up of the 1901-02 Challenge Cup final (Cricketer); first name unknown."
+  },
+  {
+    "id": "ernie-ainsley-1916",
+    "firstName": "Ernie",
+    "lastName": "Ainsley",
+    "born": "1916",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of oxford-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "ernie-anderson-1896",
@@ -198368,6 +198355,19 @@
       "https://bounder.friardale.co.uk/Results/1926.htm"
     ],
     "notes": "R-596: full name as printed on the fetched page(s) in sources, placing him at reading in 1926-27; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ernie-potts-1915",
+    "firstName": "Ernie",
+    "lastName": "Potts",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of mansfield-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "ernie-pugh-1943",
@@ -218976,6 +218976,19 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named in the printed player table of https://en.wikipedia.org/wiki/1895%E2%80%9396_Dundee_F.C._season (name as printed, nickname forms kept). Seen in: dundee 1895-96."
   },
   {
+    "id": "frank-finan-1910",
+    "firstName": "Frank",
+    "lastName": "Finan",
+    "born": "1910",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of berwick-rangers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "frank-foggo-1946",
     "firstName": "Frank",
     "lastName": "Foggo",
@@ -221454,9 +221467,9 @@
     "notes": "R-598: birth 1910-02-26 from Wikidata (SPARQL, full p:P54/ps:P54 statement for charlton-athletic 1930-1931, exact name + club in his club list). Nationality defaults to England unless a page prints one."
   },
   {
-    "id": "frank-phoenix-1909",
+    "id": "frank-phillips-1909",
     "firstName": "Frank",
-    "lastName": "Phoenix",
+    "lastName": "Phillips",
     "born": "1909",
     "country": "england",
     "confidence": "placeholder",
@@ -225696,19 +225709,6 @@
       "https://www.wikidata.org/wiki/Q20730869"
     ],
     "notes": "R-598: birth 1911-05-02 from Wikidata (SPARQL, full p:P54/ps:P54 statement for northampton-town 1929-1936, exact name + club in his club list). Nationality defaults to England unless a page prints one. R-597: full name as printed on the fetched page(s) in sources, placing him at northampton-town in 1929-30; birth from the Wikidata statement cited in sources; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "fred-deacon-1911",
-    "firstName": "Fred",
-    "lastName": "Deacon",
-    "born": "1911",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of crewe-alexandra 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "fred-dell-1915",
@@ -229986,6 +229986,19 @@
       "https://en.wikipedia.org/wiki/Freddie_Brown_(footballer)"
     ],
     "notes": "R-86: name as printed on the 1906-07 page for this club (stoke); birth not given, placeholder 1865; nationality from the page flag."
+  },
+  {
+    "id": "freddie-carter-1911",
+    "firstName": "Freddie",
+    "lastName": "Carter",
+    "born": "1911",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of ipswich-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "freddie-cope-1935",
@@ -240303,19 +240316,6 @@
     "notes": "R-769: name as printed in the line-up on the source page (playing for crewe-alexandra, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "george-bean-1913",
-    "firstName": "George",
-    "lastName": "Bean",
-    "born": "1913",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of ardwick 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "george-beare-1885",
     "firstName": "George",
     "lastName": "Beare",
@@ -243695,6 +243695,19 @@
     "notes": "R-549: Wikidata P54 full statement (club list holds royal-arsenal) with a span covering 1912-13, 1913-14; birth from Wikidata. Name as the label prints it. Nationality unsourced: England used as the staged default. Also printed in the page line-ups cited."
   },
   {
+    "id": "george-forster-1909",
+    "firstName": "George",
+    "lastName": "Forster",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of everton 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "george-forsyth-1933",
     "firstName": "George",
     "lastName": "Forsyth",
@@ -243706,19 +243719,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for east-fife 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 55.5 (START65-02)."
-  },
-  {
-    "id": "george-foster-1909",
-    "firstName": "George",
-    "lastName": "Foster",
-    "born": "1909",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of everton 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "george-fox-queens-park-rangers-1865",
@@ -244094,19 +244094,6 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-598: birth 1907-03-28 from Wikidata (SPARQL, full p:P54/ps:P54 statement for doncaster-rovers 1930-1937, exact name + club in his club list). Nationality defaults to England unless a page prints one."
-  },
-  {
-    "id": "george-glover-1914",
-    "firstName": "George",
-    "lastName": "Glover",
-    "born": "1914",
-    "country": "wales",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of swansea-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the wales pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "george-glover-1947",
@@ -244563,6 +244550,19 @@
       "https://www.londonhearts.com/scores/sea/1908-09.html"
     ],
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (heart-of-midlothian; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth."
+  },
+  {
+    "id": "george-hagan-1917",
+    "firstName": "George",
+    "lastName": "Hagan",
+    "born": "1917",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of colchester-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "george-hall-1865",
@@ -245769,6 +245769,19 @@
     "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1962–1966). Country is the nation of his club (nationality not read)."
   },
   {
+    "id": "george-hughes-1901",
+    "firstName": "George",
+    "lastName": "Hughes",
+    "born": "1901",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of sunderland 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "george-hulme-1865",
     "firstName": "George",
     "lastName": "Hulme",
@@ -246398,19 +246411,6 @@
       "https://www.londonhearts.com/scores/games/191101141.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club partick-thistle."
-  },
-  {
-    "id": "george-keetley-1905",
-    "firstName": "George",
-    "lastName": "Keetley",
-    "born": "1905",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of stockport-county 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "george-kell-1896",
@@ -247202,6 +247202,19 @@
       "https://www.lfchistory.net/games/4098"
     ],
     "notes": "R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sunderland in 1900-01; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+  },
+  {
+    "id": "george-lloyd-1905",
+    "firstName": "George",
+    "lastName": "Lloyd",
+    "born": "1905",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of stockport-county 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "george-lockhart-1877",
@@ -249557,6 +249570,19 @@
     "notes": "Generated filler for clapton-orient 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 23.4 (START65-02)."
   },
   {
+    "id": "george-potts-1912",
+    "firstName": "George",
+    "lastName": "Potts",
+    "born": "1912",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of charlton-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "george-power-rochdale-1865",
     "firstName": "George",
     "lastName": "Power",
@@ -249596,6 +249622,19 @@
     "notes": "R-601: full name as printed on a fetched page placing him at brentford in 1936-37; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
+    "id": "george-preston-1909",
+    "firstName": "George",
+    "lastName": "Preston",
+    "born": "1909",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of aberdeen 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "george-price-1865",
     "firstName": "George",
     "lastName": "Price",
@@ -249607,6 +249646,19 @@
       "https://en.wikipedia.org/wiki/George_Price_(footballer)"
     ],
     "notes": "R-60: name as printed on the 1895-96 Port Vale season page; first name and birth not given there; placeholder 1865."
+  },
+  {
+    "id": "george-pringle-1907",
+    "firstName": "George",
+    "lastName": "Pringle",
+    "born": "1907",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of derby-county 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "george-prior-1865",
@@ -250804,6 +250856,19 @@
       "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season"
     ],
     "notes": "R-408: name as printed on the season page; birth from Wikidata (full club statements, club in his list), cited via his Wikipedia article; year-only where Wikidata gives January 1."
+  },
+  {
+    "id": "george-shankly-1910",
+    "firstName": "George",
+    "lastName": "Shankly",
+    "born": "1910",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of grimsby-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "george-sharpe-1912",
@@ -272968,9 +273033,9 @@
     "notes": "Generated filler for greenock-morton 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 28.9 (START65-02)."
   },
   {
-    "id": "harold-barrett-1909",
+    "id": "harold-barrington-1909",
     "firstName": "Harold",
-    "lastName": "Barrett",
+    "lastName": "Barrington",
     "born": "1909",
     "country": "england",
     "confidence": "placeholder",
@@ -275189,19 +275254,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for st-mirren 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 34.4 (START65-02)."
-  },
-  {
-    "id": "harry-bosomworth-1907",
-    "firstName": "Harry",
-    "lastName": "Bosomworth",
-    "born": "1907",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of derby-county 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "harry-bowl-1914",
@@ -277903,19 +277955,6 @@
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at queens-park-rangers in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "harry-hodgson-1908",
-    "firstName": "Harry",
-    "lastName": "Hodgson",
-    "born": "1908",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of york-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "harry-holdcroft-burslem-port-vale-1865",
     "firstName": "Harry",
     "lastName": "Holdcroft",
@@ -278524,6 +278563,19 @@
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5874"
     ],
     "notes": "R-599: full name as printed on a fetched page placing him at mansfield-town in 1933-34; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "harry-keetley-1908",
+    "firstName": "Harry",
+    "lastName": "Keetley",
+    "born": "1908",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of york-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "harry-kelson-1865",
@@ -298963,6 +299015,19 @@
     "notes": "Generated filler for aberdeen 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 69.5 (START65-02)."
   },
   {
+    "id": "hugh-shankly-1919",
+    "firstName": "Hugh",
+    "lastName": "Shankly",
+    "born": "1919",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of brechin-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "hugh-shaw-1865-rangers",
     "firstName": "Hugh",
     "lastName": "Shaw",
@@ -299101,19 +299166,6 @@
       "https://www.londonhearts.com/scotland/games/19670613.html"
     ],
     "notes": "R-183: birth 1944-05-14 from Wikidata Q10470459 (exact English label, footballer, club in his Wikidata club list: Bury). Named in: press-1967-0603-australia-v-scotland-3; press-1967-0613-canada-olympic-team-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
-  },
-  {
-    "id": "hugh-turnbull-1923",
-    "firstName": "Hugh",
-    "lastName": "Turnbull",
-    "born": "1923",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of stirling-albion-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "hugh-turner-1887",
@@ -303073,6 +303125,19 @@
       "https://query.wikidata.org/"
     ],
     "notes": "R-224: Wikidata birth date (SPARQL, exact English label, footballer, with Arsenal in his club list as the match page places him there); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the nation of his club (nationality not read). Played in the final(s) staged for FA Cup 1993 + League Cup 1993."
+  },
+  {
+    "id": "ian-shankly-1912",
+    "firstName": "Ian",
+    "lastName": "Shankly",
+    "born": "1912",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of lincoln-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "ian-shaw-1939",
@@ -315715,6 +315780,19 @@
     "notes": "R-601: full name as printed on a fetched page placing him at stoke in 1937-38; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
+    "id": "jack-chambers-1909",
+    "firstName": "Jack",
+    "lastName": "Chambers",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of carlisle-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jack-chaplin-1865",
     "firstName": "Jack",
     "lastName": "Chaplin",
@@ -315749,19 +315827,6 @@
       "https://www.wikidata.org/wiki/Q313674"
     ],
     "notes": "R-175: birth 1935-05-08, birthplace Ashington from Wikidata Q313674 (exact English label unless noted, footballer, club in his Wikidata club list)."
-  },
-  {
-    "id": "jack-chester-1909",
-    "firstName": "Jack",
-    "lastName": "Chester",
-    "born": "1909",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of carlisle-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "jack-clough-1902",
@@ -322401,6 +322466,19 @@
     "notes": "R-65: name as printed on the 1897-98 page for this club; birth not given, placeholder 1865; nationality from the page flag."
   },
   {
+    "id": "jack-shankly-1913",
+    "firstName": "Jack",
+    "lastName": "Shankly",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of oldham-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jack-sharp-1865",
     "firstName": "Jack",
     "lastName": "Sharp",
@@ -322643,6 +322721,19 @@
     "notes": "R-596: full name as printed on the fetched page(s) in sources, placing him at burslem-port-vale in 1927-28; birth not given, placeholder 1865; nationality unsourced: England used as the staged default. R-597: full name as printed on the fetched page(s) in sources, placing him at burslem-port-vale in 1928-29; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
+    "id": "jack-sloan-1903",
+    "firstName": "Jack",
+    "lastName": "Sloan",
+    "born": "1903",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of bradford-park-avenue 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jack-smith-1865-2",
     "firstName": "Jack",
     "lastName": "Smith",
@@ -322815,19 +322906,6 @@
       "https://wrexhamafcarchive.co.uk/matchdetails.php?id=5697"
     ],
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at wrexham in 1929-30; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "jack-spargo-1903",
-    "firstName": "Jack",
-    "lastName": "Spargo",
-    "born": "1903",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of bradford-park-avenue 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "jack-spaven-nottingham-forest-1865",
@@ -347961,19 +348039,6 @@
     "notes": "Generated filler for nottingham-forest 1938-39 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
   },
   {
-    "id": "jesse-jones-1912",
-    "firstName": "Jesse",
-    "lastName": "Jones",
-    "born": "1912",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of tranmere-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "jesse-king-1911",
     "firstName": "Jesse",
     "lastName": "King",
@@ -353491,19 +353556,6 @@
     "notes": "R-573: full name as printed on a fetched page placing him at preston-north-end in 1922-23; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-575: full name as printed on a fetched page placing him at preston-north-end in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "jimmy-bremner-1910",
-    "firstName": "Jimmy",
-    "lastName": "Bremner",
-    "born": "1910",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of stenhousemuir 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "jimmy-broad-1891",
     "firstName": "Jimmy",
     "lastName": "Broad",
@@ -353643,6 +353695,19 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-253: birth 1978-10-23 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds wigan-athletic, the club a page places him at); Wikipedia article title assumed from the name. Country = the nation of his club (or England for England internationals) as in R-231. Seen at: 2005-06 2006-0226-league-cup-final-manchester-un."
+  },
+  {
+    "id": "jimmy-bullions-1923",
+    "firstName": "Jimmy",
+    "lastName": "Bullions",
+    "born": "1923",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of airdrieonians 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "jimmy-bullock-1902",
@@ -355485,19 +355550,6 @@
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at clapton-orient in 1928-29; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "jimmy-geatons-1906",
-    "firstName": "Jimmy",
-    "lastName": "Geatons",
-    "born": "1906",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of partick-thistle 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "jimmy-gee-accrington-stanley-1865",
     "firstName": "Jimmy",
     "lastName": "Gee",
@@ -355619,6 +355671,19 @@
       "https://www.lfchistory.net/games/3815"
     ],
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at bolton-wanderers in 1929-30; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "jimmy-gillies-1912",
+    "firstName": "Jimmy",
+    "lastName": "Gillies",
+    "born": "1912",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of dundee 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "jimmy-goodfellow-1938",
@@ -357045,19 +357110,6 @@
     "notes": "R-599: full name and a career span printed on a fetched Wikipedia list covering the season at grimsby-town; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-600: full name as printed on the fetched page(s) in sources, placing him at grimsby-town in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default. R-601: full name as printed on a fetched page placing him at grimsby-town in 1936-37; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "jimmy-kelso-1912",
-    "firstName": "Jimmy",
-    "lastName": "Kelso",
-    "born": "1912",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of dundee 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "jimmy-kennedy-1883",
     "firstName": "Jimmy",
     "lastName": "Kennedy",
@@ -357588,19 +357640,6 @@
     "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
   },
   {
-    "id": "jimmy-macfadyen-1907",
-    "firstName": "Jimmy",
-    "lastName": "MacFadyen",
-    "born": "1907",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of queen-of-the-south 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "jimmy-mackay-1943",
     "firstName": "Jimmy",
     "lastName": "Mackay",
@@ -357611,6 +357650,19 @@
       "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
     "notes": "R-195: 1974 FIFA World Cup squad of Australia (shirt 8), club as printed 'Sydney Hakoah'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
+  },
+  {
+    "id": "jimmy-mackenzie-1907",
+    "firstName": "Jimmy",
+    "lastName": "MacKenzie",
+    "born": "1907",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of queen-of-the-south 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "jimmy-magill-1865",
@@ -358510,6 +358562,32 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for raith-rovers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 43.4 (START65-02)."
+  },
+  {
+    "id": "jimmy-mcpherson-1915",
+    "firstName": "Jimmy",
+    "lastName": "McPherson",
+    "born": "1915",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of st-johnstone 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jimmy-mcpherson-1918",
+    "firstName": "Jimmy",
+    "lastName": "McPherson",
+    "born": "1918",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of stenhousemuir 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "jimmy-mcstay-1865",
@@ -359997,6 +360075,19 @@
     "notes": "R-575: Wikidata P54 statement at tottenham-hotspur covering 1923-24; birth 1895-12-08 from Wikidata; nationality unsourced: England used as the staged default."
   },
   {
+    "id": "jimmy-rowley-1913",
+    "firstName": "Jimmy",
+    "lastName": "Rowley",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of sheffield-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jimmy-royle-1946",
     "firstName": "Jimmy",
     "lastName": "Royle",
@@ -360640,19 +360731,6 @@
       "https://www.lfchistory.net/games/4424"
     ],
     "notes": "R-542: printed in the line-up(s) at sheffield-wednesday in 1909-10 and 1908-09 (https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4376). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "jimmy-sproston-1910",
-    "firstName": "Jimmy",
-    "lastName": "Sproston",
-    "born": "1910",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of luton-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "jimmy-stein-1904",
@@ -367287,6 +367365,19 @@
     "notes": "R-142: United States 1950 World Cup squad (club printed 'Brookhattan'); birth as printed on the squads page (en.wikipedia). Staged united-states."
   },
   {
+    "id": "joe-gallacher-1902",
+    "firstName": "Joe",
+    "lastName": "Gallacher",
+    "born": "1902",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of hamilton-academical 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "joe-gardiner-1916",
     "firstName": "Joe",
     "lastName": "Gardiner",
@@ -369794,19 +369885,6 @@
     "notes": "R-420: printed with his full name in the walsall line-up of the Liverpool 1893-94 Second Division match(es) of 11 Nov 1893 (lfchistory.net, free). No birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: club country used. Not merged with joseph-obrien-1865 (Aberdeen) or joe-obrien-1875."
   },
   {
-    "id": "joe-odonnell-1912",
-    "firstName": "Joe",
-    "lastName": "O'Donnell",
-    "born": "1912",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of motherwell 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "joe-parkinson-1971",
     "firstName": "Joe",
     "lastName": "Parkinson",
@@ -370532,19 +370610,6 @@
     "notes": "R-310: 2022 FIFA World Cup squad of United States (shirt 26, DF; club Borussia Mönchengladbach (GER) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
   },
   {
-    "id": "joe-scarff-1904",
-    "firstName": "Joe",
-    "lastName": "Scarff",
-    "born": "1904",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of cowdenbeath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "joe-schofield-1865",
     "firstName": "Joe",
     "lastName": "Schofield",
@@ -370704,6 +370769,19 @@
       "https://www.wikidata.org/wiki/Q1380443"
     ],
     "notes": "R-542: printed in the line-up(s) at royal-arsenal in 1909-10 and 1908-09 (https://bounder.friardale.co.uk/Results/1908.htm, https://www.lfchistory.net/games/4369). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "joe-shearer-1904",
+    "firstName": "Joe",
+    "lastName": "Shearer",
+    "born": "1904",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of cowdenbeath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "joe-shonakan-rochdale-1865",
@@ -377357,19 +377435,6 @@
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at hartlepools-united in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "john-crapnell-1902",
-    "firstName": "John",
-    "lastName": "Crapnell",
-    "born": "1902",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of alloa-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "john-craven-1947",
     "firstName": "John",
     "lastName": "Craven",
@@ -377405,6 +377470,19 @@
       "https://www.bounder.friardale.co.uk/Results/1906.htm"
     ],
     "notes": "R-539: full name as printed on the page for burnley in 1906-07; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+  },
+  {
+    "id": "john-cringan-1902",
+    "firstName": "John",
+    "lastName": "Cringan",
+    "born": "1902",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of alloa-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "john-crosbie-1865",
@@ -377688,19 +377766,6 @@
       "https://www.londonhearts.com/scores/games/191302151.html"
     ],
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club queens-park."
-  },
-  {
-    "id": "john-davidson-1902",
-    "firstName": "John",
-    "lastName": "Davidson",
-    "born": "1902",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of ayr-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "john-davidson-1904",
@@ -380338,19 +380403,6 @@
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at newton-heath in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "john-halliday-1907",
-    "firstName": "John",
-    "lastName": "Halliday",
-    "born": "1907",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of arbroath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "john-hallows-1907",
     "firstName": "John",
     "lastName": "Hallows",
@@ -380617,6 +380669,19 @@
       "https://bounder.friardale.co.uk/Results/1911.htm"
     ],
     "notes": "R-545: printed in the line-up(s) at leeds-city in 1910-11, leeds-city in 1911-12 (https://bounder.friardale.co.uk/Results/1910.htm, https://bounder.friardale.co.uk/Results/1911.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "john-harkness-1907",
+    "firstName": "John",
+    "lastName": "Harkness",
+    "born": "1907",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of arbroath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "john-harley-1886",
@@ -383352,19 +383417,6 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at darlington in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "john-logie-1914",
-    "firstName": "John",
-    "lastName": "Logie",
-    "born": "1914",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of montrose 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "john-louis-berry-1880",
     "firstName": "John Louis",
     "lastName": "Berry",
@@ -384138,6 +384190,19 @@
       "https://www.londonhearts.com/scores/games/190812051.html"
     ],
     "notes": "R-88: named in a printed line-up of londonhearts.com match pages (heart-of-midlothian; 1908-09); full name as printed (single-letter initials dropped). 1865 placeholder birth."
+  },
+  {
+    "id": "john-mcauley-1909",
+    "firstName": "John",
+    "lastName": "McAuley",
+    "born": "1909",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of airdrieonians 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "john-mcavoy-1878",
@@ -386157,6 +386222,19 @@
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (celtic; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
   {
+    "id": "john-munro-1902",
+    "firstName": "John",
+    "lastName": "Munro",
+    "born": "1902",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of ayr-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "john-murdoch-1901",
     "firstName": "John",
     "lastName": "Murdoch",
@@ -386809,19 +386887,6 @@
       "https://www.londonhearts.com/scotland/games/19820428.html"
     ],
     "notes": "R-205: birth not staged (placeholder 1865): no Wikidata record by the printed name with a club list holding a club the pages place him at. Named in: press-1981-0519-scotland-v-northern-ireland-home-championship-1981; press-1982-0428-northern-ireland-v-scotland-home-championship-1982. Country is the nation of his club or national side in the matches printed."
-  },
-  {
-    "id": "john-ormston-1902",
-    "firstName": "John",
-    "lastName": "Ormston",
-    "born": "1902",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of rotherham-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "john-osborne-1940",
@@ -388850,19 +388915,6 @@
       "https://www.lfchistory.net/games/4269"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for sunderland in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
-  },
-  {
-    "id": "john-shears-1905",
-    "firstName": "John",
-    "lastName": "Shears",
-    "born": "1905",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of chester 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "john-shepherd-1865",
@@ -393600,6 +393652,19 @@
     "notes": "R-154: birth 1931-04-03, birthplace Wolverhampton from Wikidata Q6267389 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final."
   },
   {
+    "id": "johnny-nicholson-1913",
+    "firstName": "Johnny",
+    "lastName": "Nicholson",
+    "born": "1913",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of halifax-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "johnny-o-driscoll-1865",
     "firstName": "Johnny",
     "lastName": "O'Driscoll",
@@ -393922,19 +393987,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for bradford-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 3.9 (START65-02)."
-  },
-  {
-    "id": "johnny-stewart-1923",
-    "firstName": "Johnny",
-    "lastName": "Stewart",
-    "born": "1923",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of airdrieonians 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "johnny-stobart-1936",
@@ -407119,19 +407171,6 @@
     "notes": "Generated filler for crystal-palace 1916-17 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
   },
   {
-    "id": "joseph-buckley-1901",
-    "firstName": "Joseph",
-    "lastName": "Buckley",
-    "born": "1901",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of sheffield-wednesday 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "joseph-cambier-1865",
     "firstName": "Joseph",
     "lastName": "Cambier",
@@ -409243,19 +409282,6 @@
       "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
     ],
     "notes": "Generated filler for newcastle-united 1938-39 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
-  },
-  {
-    "id": "joseph-wilson-1914",
-    "firstName": "Joseph",
-    "lastName": "Wilson",
-    "born": "1914",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of walsall 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "joseph-wood-1893",
@@ -441379,6 +441405,19 @@
     "notes": "Generated filler for tottenham-hotspur 1938-39 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
   },
   {
+    "id": "leonard-walsh-1908",
+    "firstName": "Leonard",
+    "lastName": "Walsh",
+    "born": "1908",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of burnley 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "leonard-ward-1893",
     "firstName": "Leonard",
     "lastName": "Ward",
@@ -443181,19 +443220,6 @@
     "notes": "R-601: full name as printed on a fetched page placing him at bradford-city in 1937-38; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "les-griffiths-1911",
-    "firstName": "Les",
-    "lastName": "Griffiths",
-    "born": "1911",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of ipswich-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "les-hart-1917",
     "firstName": "Les",
     "lastName": "Hart",
@@ -444605,19 +444631,6 @@
       "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at blackburn-rovers in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "lew-ainsley-1911",
-    "firstName": "Lew",
-    "lastName": "Ainsley",
-    "born": "1911",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of watford 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "lew-bedford-nelson-1865",
@@ -448377,6 +448390,19 @@
       "https://en.wikipedia.org/wiki/Wrexham_A.F.C."
     ],
     "notes": "Generated filler for wrexham 1938-39 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one. Name drawn from the England pool (no wales pool)."
+  },
+  {
+    "id": "louis-ballsom-1914",
+    "firstName": "Louis",
+    "lastName": "Ballsom",
+    "born": "1914",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of swansea-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the wales pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "louis-bessems-1892",
@@ -459376,19 +459402,6 @@
       "https://en.wikipedia.org/wiki/Malcolm_Beard"
     ],
     "notes": "R-810: full name as printed in the squad statistics table of the 1965-66 Birmingham City season page, placing him at small-heath in 1965-66; birth not given, placeholder 1865. Nationality printed England on the page."
-  },
-  {
-    "id": "malcolm-bowater-1916",
-    "firstName": "Malcolm",
-    "lastName": "Bowater",
-    "born": "1916",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of leicester-fosse 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "malcolm-brown-1932",
@@ -472215,9 +472228,9 @@
     "notes": "Generated filler for barrow 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 19.5 (START65-02)."
   },
   {
-    "id": "martin-cochrane-1902",
+    "id": "martin-clough-1902",
     "firstName": "Martin",
-    "lastName": "Cochrane",
+    "lastName": "Clough",
     "born": "1902",
     "country": "england",
     "confidence": "placeholder",
@@ -499811,19 +499824,6 @@
     "notes": "R-70: 1899-1900 Small Heath squad table (Second Division, 3rd, 46 points; chairman Walter W. Hart, secretary Alf Jones; no nationality column, club country used). Name as printed; birth not given, placeholder 1865; nationality from the page flag where shown, otherwise club country."
   },
   {
-    "id": "nat-williams-1928",
-    "firstName": "Nat",
-    "lastName": "Williams",
-    "born": "1928",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of aldershot 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "natalio-perinetti-1900",
     "firstName": "Natalio",
     "lastName": "Perinetti",
@@ -502081,19 +502081,6 @@
       "https://www.statscrew.com/worldfootball/roster/t-TOTHO276/y-1965"
     ],
     "notes": "RP-02: birth 1946-12-03 as printed by the StatsCrew 1965-66 Tottenham Hotspur roster page (birthplace Grimsby, England); name as printed there. Country is the birthplace country (nationality not read)."
-  },
-  {
-    "id": "neil-kennedy-1923",
-    "firstName": "Neil",
-    "lastName": "Kennedy",
-    "born": "1923",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of grimsby-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "neil-kilkenny-1865",
@@ -510645,6 +510632,19 @@
       "https://www.bounder.friardale.co.uk/Results/1937.htm"
     ],
     "notes": "R-601: full name as printed on a fetched page placing him at small-heath in 1936-37; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "norman-buckley-1901",
+    "firstName": "Norman",
+    "lastName": "Buckley",
+    "born": "1901",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of sheffield-wednesday 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "norman-bullock-1900",
@@ -525089,19 +525089,6 @@
     "notes": "R-200: born 1953-08-26 per Wikidata Q10377564 (exact English label, footballer, club list holds a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1976-0508-scotland-v-northern-ireland-1976."
   },
   {
-    "id": "pat-smith-1916",
-    "firstName": "Pat",
-    "lastName": "Smith",
-    "born": "1916",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of stoke 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "pat-stanton-1944",
     "firstName": "Pat",
     "lastName": "Stanton",
@@ -534542,19 +534529,6 @@
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at bristol-city in 1928-29 and 1929-30; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "percy-walker-1908",
-    "firstName": "Percy",
-    "lastName": "Walker",
-    "born": "1908",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of burnley 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "percy-wallace-1865",
     "firstName": "Percy",
     "lastName": "Wallace",
@@ -535131,19 +535105,6 @@
       "https://www.rsssf.org/tablese/eng-intres70.html"
     ],
     "notes": "R-198: birth 1957-06-10 from Wikidata Q671172 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester City 1975-76). Country is the nation of his club or national side (nationality not read). Seen at: Manchester City 1975-76; England 1978-02-22; England 1978-04-19; England 1978-05-13; England 1978-05-20; England 1978-05-24."
-  },
-  {
-    "id": "peter-barrass-1922",
-    "firstName": "Peter",
-    "lastName": "Barrass",
-    "born": "1922",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of darlington 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "peter-barrett-1865",
@@ -537118,19 +537079,6 @@
     "notes": "R-200: born 1952-09-27 per Wikidata Q7175362 (exact English label, footballer, club list holds a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1975-0503-scottish-cup-final-celtic-airdrieonians; press-1977-0507-scottish-cup-final-celtic-rangers; press-1975-1025-scottish-league-cup-final-rangers-celtic; press-1976-1106-scottish-league-cup-final-aberdeen-celtic; press-1978-0318-scottish-league-cup-final-rangers-celtic."
   },
   {
-    "id": "peter-law-1907",
-    "firstName": "Peter",
-    "lastName": "Law",
-    "born": "1907",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of queens-park 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "peter-lay-1910",
     "firstName": "Peter",
     "lastName": "Lay",
@@ -537167,6 +537115,19 @@
       "https://en.wikipedia.org/wiki/New_Brighton_A.F.C._(1921)"
     ],
     "notes": "Generated filler for new-brighton 1938-39 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
+  },
+  {
+    "id": "peter-leslie-1907",
+    "firstName": "Peter",
+    "lastName": "Leslie",
+    "born": "1907",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of queens-park 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "peter-leven-1983",
@@ -537933,6 +537894,19 @@
       "https://en.wikipedia.org/wiki/1975_Football_League_Cup_final"
     ],
     "notes": "R-198: birth 1943-11-08 from Wikidata Q7175952 (exact English label, footballer, a club of the match in his Wikidata club list: Norwich City 1974-75). Country is the nation of his club or national side (nationality not read). Seen at: Norwich City 1974-75."
+  },
+  {
+    "id": "peter-munro-1912",
+    "firstName": "Peter",
+    "lastName": "Munro",
+    "born": "1912",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of motherwell 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "peter-murphy-1922",
@@ -539006,6 +538980,19 @@
       "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
     ],
     "notes": "Generated filler for hull-city 1938-39 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
+  },
+  {
+    "id": "peter-smith-1915",
+    "firstName": "Peter",
+    "lastName": "Smith",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of bristol-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "peter-smith-1933",
@@ -547741,6 +547728,32 @@
     "notes": "Manager of middlesbrough at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Middlesbrough_F.C._managers ('Raich Carter', January 1963 to February 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1929: placeholder (D30)."
   },
   {
+    "id": "raich-potts-1911",
+    "firstName": "Raich",
+    "lastName": "Potts",
+    "born": "1911",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of crewe-alexandra 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "raich-rowley-1912",
+    "firstName": "Raich",
+    "lastName": "Rowley",
+    "born": "1912",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of tranmere-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "raimond-aumann-1963",
     "firstName": "Raimond",
     "lastName": "Aumann",
@@ -553068,6 +553081,19 @@
     "notes": "Generated filler for southend-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 20.3 (START65-02)."
   },
   {
+    "id": "ray-buckingham-1922",
+    "firstName": "Ray",
+    "lastName": "Buckingham",
+    "born": "1922",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of southport-central 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "ray-byrne-1937",
     "firstName": "Ray",
     "lastName": "Byrne",
@@ -554347,19 +554373,6 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-279: In the 1921-22 XI/Rosa of red-star-fc printed on the page. Birth 1901-11-22 from Wikidata Q3421143 (SPARQL, exact label, footballer, birth 1860-1915 window, full club statements p:P54/ps:P54; his club list holds Red Star F.C., a club the page places him at). Country as the club's country, nationality not read."
-  },
-  {
-    "id": "raymond-sibley-1915",
-    "firstName": "Raymond",
-    "lastName": "Sibley",
-    "born": "1915",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of bristol-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "raymond-westwood-1912",
@@ -555798,19 +555811,6 @@
     "notes": "R-154: birth 1925-10-30, birthplace Dublin from Wikidata Q7307852 (exact English label, footballer). West Bromwich Albion XI, 1954 FA Cup final. Born in Dublin; Republic of Ireland international; country ireland."
   },
   {
-    "id": "reg-sales-1905",
-    "firstName": "Reg",
-    "lastName": "Sales",
-    "born": "1905",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of middlesbrough 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "reg-savage-leeds-united-1865",
     "firstName": "Reg",
     "lastName": "Savage",
@@ -556006,19 +556006,6 @@
       "https://www.bounder.friardale.co.uk/Results/1930.htm"
     ],
     "notes": "R-598: full name as printed on a fetched page placing him at west-ham-united in 1930-31; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "reg-ward-1916",
-    "firstName": "Reg",
-    "lastName": "Ward",
-    "born": "1916",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of oxford-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "reg-watson-1900",
@@ -562062,6 +562049,19 @@
       "https://en.wikipedia.org/wiki/1981_European_Cup_final"
     ],
     "notes": "R-204: birth 1955-10-13 from Wikidata Q1384016 (exact English label, footballer, a club of the match in his Wikidata club list: Liverpool F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Liverpool 1980-81."
+  },
+  {
+    "id": "richard-mooney-1906",
+    "firstName": "Richard",
+    "lastName": "Mooney",
+    "born": "1906",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of chesterfield-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "richard-moore-1867",
@@ -573305,19 +573305,6 @@
     "notes": "R-330: 2026 FIFA World Cup squad of Panama (shirt 25, DF; club Turan Tovuz (AZE) as printed on the squads page; birth date as printed there)."
   },
   {
-    "id": "roderick-moran-1906",
-    "firstName": "Roderick",
-    "lastName": "Moran",
-    "born": "1906",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of chesterfield-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "roderick-walker-1865",
     "firstName": "Roderick",
     "lastName": "Walker",
@@ -573340,6 +573327,19 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at burslem-port-vale in 1935-36; birth 1912-01-01 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default. R-601: birth 1912-01-01 from Wikidata (SPARQL, full p:P54/ps:P54 statement for burslem-port-vale with start and end years covering 1936-37, exact name + club label, one birth value). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "roderick-whatmore-1900",
+    "firstName": "Roderick",
+    "lastName": "Whatmore",
+    "born": "1900",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of peterborough-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "rodinei-1992",
@@ -577386,19 +577386,6 @@
       "https://www.lfchistory.net/games/3634"
     ],
     "notes": "R-573: Wikidata P54 statement at plymouth-argyle covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1902-04-04 from Wikidata (Q7361289); nationality unsourced: England used as the staged default. Merged duplicate rollo-jack-bolton-wanderers-1865. R-580: full name as printed on a fetched page placing him at bolton-wanderers in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "rollo-whatmore-1900",
-    "firstName": "Rollo",
-    "lastName": "Whatmore",
-    "born": "1900",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of peterborough-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "roly-harper-1865",
@@ -581928,6 +581915,19 @@
     "notes": "R-139: birth 1925-06-01 from Wikidata Q561168 (exact English label, footballer, plausible club in his club list); named in: Wales 1949-11-09; Wales 1949-11-23; Wales 1950-03-08; Wales 1948-11-10."
   },
   {
+    "id": "roy-cowen-1900",
+    "firstName": "Roy",
+    "lastName": "Cowen",
+    "born": "1900",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of aldershot 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "roy-davies-1924",
     "firstName": "Roy",
     "lastName": "Davies",
@@ -582047,6 +582047,19 @@
     "notes": "Generated filler for york-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 3.1 (START65-02)."
   },
   {
+    "id": "roy-gillies-1912",
+    "firstName": "Roy",
+    "lastName": "Gillies",
+    "born": "1912",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of newton-heath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "roy-goodall-1902",
     "firstName": "Roy",
     "lastName": "Goodall",
@@ -582136,6 +582149,19 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for halifax-town 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 10.9 (START65-02)."
+  },
+  {
+    "id": "roy-jarvis-1905",
+    "firstName": "Roy",
+    "lastName": "Jarvis",
+    "born": "1905",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of chester 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "roy-john-1911",
@@ -588638,19 +588664,6 @@
     "notes": "R-554: placed at fulham in 1914-15 by a fetched page (https://footballandthefirstworldwar.org/fulham-squad-191415/). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "sam-francis-pritchard-1907",
-    "firstName": "Sam",
-    "lastName": "Francis Pritchard",
-    "born": "1907",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of ardwick 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "sam-gallacher-1904",
     "firstName": "Sam",
     "lastName": "Gallacher",
@@ -589357,9 +589370,9 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at new-brighton in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "sam-mcphail-1902",
+    "id": "sam-mcpherson-1902",
     "firstName": "Sam",
-    "lastName": "McPhail",
+    "lastName": "McPherson",
     "born": "1902",
     "country": "scotland",
     "confidence": "placeholder",
@@ -589540,19 +589553,6 @@
     "notes": "R-297: 2018 FIFA World Cup squad of Egypt (shirt 5, MF; club Wigan Athletic (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
   },
   {
-    "id": "sam-murray-1900",
-    "firstName": "Sam",
-    "lastName": "Murray",
-    "born": "1900",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of dundee-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "sam-napier-1865",
     "firstName": "Sam",
     "lastName": "Napier",
@@ -589563,6 +589563,19 @@
       "https://www.bounder.friardale.co.uk/Results/1906.htm"
     ],
     "notes": "R-539: full name as printed on the page for glossop-north-end in 1906-07; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+  },
+  {
+    "id": "sam-nibloe-1900",
+    "firstName": "Sam",
+    "lastName": "Nibloe",
+    "born": "1900",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of dundee-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "sam-parker-1890",
@@ -589628,19 +589641,6 @@
       "https://en.wikipedia.org/wiki/Hibernian_F.C."
     ],
     "notes": "Generated filler for hibernian 1917-18 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one. Name drawn from the England pool (no scotland pool)."
-  },
-  {
-    "id": "sam-pye-1913",
-    "firstName": "Sam",
-    "lastName": "Pye",
-    "born": "1913",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of oldham-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "sam-ranby-1897",
@@ -589761,6 +589761,19 @@
       "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=5960"
     ],
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at darlington in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "sam-ruffell-1905",
+    "firstName": "Sam",
+    "lastName": "Ruffell",
+    "born": "1905",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of middlesbrough 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "sam-russell-bradford-city-1865",
@@ -589905,19 +589918,6 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-598: birth 1909-09-07 from Wikidata (SPARQL, full p:P54/ps:P54 statement for small-heath 1930-1934, exact name + club in his club list). Nationality defaults to England unless a page prints one."
-  },
-  {
-    "id": "sam-sneddon-1916",
-    "firstName": "Sam",
-    "lastName": "Sneddon",
-    "born": "1916",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of millwall-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "sam-speakman-1865",
@@ -590746,19 +590746,6 @@
       "https://www.wikidata.org/wiki/Q7409722"
     ],
     "notes": "R-139: birth 1924-04-13 from Wikidata Q7409722 (exact English label, footballer, plausible club in his club list); named in: Scotland 1948-05-23; Scotland 1949-04-27; Scotland 1949-10-01; Scotland 1949-11-09; Scotland 1950-04-26; Scotland 1950-05-21; ...."
-  },
-  {
-    "id": "sammy-coxford-1900",
-    "firstName": "Sammy",
-    "lastName": "Coxford",
-    "born": "1900",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of aldershot 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "sammy-crooks-1908",
@@ -608394,19 +608381,6 @@
     "notes": "RP-02: birth 1941-09-15 as printed by the StatsCrew 1965-66 Fulham roster page (birthplace Lewes, England); name as printed there. Country is the birthplace country (nationality not read)."
   },
   {
-    "id": "stan-browning-1919",
-    "firstName": "Stan",
-    "lastName": "Browning",
-    "born": "1919",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of hartlepools-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "stan-burton-1912",
     "firstName": "Stan",
     "lastName": "Burton",
@@ -618380,19 +618354,6 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at chester in 1935-36; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "ted-bain-1900",
-    "firstName": "Ted",
-    "lastName": "Bain",
-    "born": "1900",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of bristol-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "ted-ballantyne-charlton-athletic-1865",
     "firstName": "Ted",
     "lastName": "Ballantyne",
@@ -618403,6 +618364,19 @@
       "https://en.wikipedia.org/wiki/List_of_Charlton_Athletic_F.C._players"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at charlton-athletic in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "ted-barkas-1900",
+    "firstName": "Ted",
+    "lastName": "Barkas",
+    "born": "1900",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of bristol-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "ted-bassett-1889",
@@ -619542,9 +619516,9 @@
     "notes": "R-409: Wikidata P54 span wolverhampton-wanderers 1895-1904 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Ted_Pheasant). Merged duplicate ted-pheasant-west-bromwich-albion-1865. R-517: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for west-bromwich-albion in 1904-05; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "ted-pickering-1904",
+    "id": "ted-picken-1904",
     "firstName": "Ted",
-    "lastName": "Pickering",
+    "lastName": "Picken",
     "born": "1904",
     "country": "england",
     "confidence": "placeholder",
@@ -620268,6 +620242,19 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-598: birth 1907-11-12 from Wikidata (SPARQL, full p:P54/ps:P54 statement for carlisle-united 1931-1933, exact name + club in his club list). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "teddy-foxall-1907",
+    "firstName": "Teddy",
+    "lastName": "Foxall",
+    "born": "1907",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of ardwick 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "teddy-glover-1902",
@@ -624982,6 +624969,19 @@
     "notes": "R-310: 2022 FIFA World Cup squad of Australia (shirt 20, DF; club Albirex Niigata (JPN) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
   },
   {
+    "id": "thomas-dexter-1909",
+    "firstName": "Thomas",
+    "lastName": "Dexter",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of clapton-orient 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "thomas-dodds-1865",
     "firstName": "Thomas",
     "lastName": "Dodds",
@@ -625487,19 +625487,6 @@
       "https://en.wikipedia.org/wiki/Tom_Garnish"
     ],
     "notes": "R-708: full name as printed in the lead of the Wikipedia article; infobox career row 1925–1926 at fulham covers 1925-26 (span not extended); birth 1900-05-03 as printed. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "thomas-french-1908",
-    "firstName": "Thomas",
-    "lastName": "French",
-    "born": "1908",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of darlington 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "thomas-frew-1865",
@@ -637065,19 +637052,6 @@
     "notes": "Generated filler for oldham-athletic 1917-18 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
   },
   {
-    "id": "tom-telfer-1909",
-    "firstName": "Tom",
-    "lastName": "Telfer",
-    "born": "1909",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of aberdeen 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "tom-thirlwell-ashington-1865",
     "firstName": "Tom",
     "lastName": "Thirlwell",
@@ -639781,6 +639755,19 @@
     "notes": "R-409: Wikidata P54 span blackburn-rovers 1897-1900 with an English Wikipedia article (year resolution, not an appearance record). Nationality unsourced: club country used. Birth from Wikidata (article Tommy_Briercliffe)."
   },
   {
+    "id": "tommy-britton-1914",
+    "firstName": "Tommy",
+    "lastName": "Britton",
+    "born": "1914",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of walsall 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "tommy-broad-1887",
     "firstName": "Tommy",
     "lastName": "Broad",
@@ -640157,6 +640144,19 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for st-johnstone 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 42.2 (START65-02)."
+  },
+  {
+    "id": "tommy-carey-1912",
+    "firstName": "Tommy",
+    "lastName": "Carey",
+    "born": "1912",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of afc-bournemouth 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "tommy-carr-hartlepools-united-1865",
@@ -640766,19 +640766,6 @@
     "notes": "R-575: full name as printed on a fetched page placing him at stoke in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "tommy-dickinson-1909",
-    "firstName": "Tommy",
-    "lastName": "Dickinson",
-    "born": "1909",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of clapton-orient 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "tommy-dickson-1929",
     "firstName": "Tommy",
     "lastName": "Dickson",
@@ -640876,6 +640863,19 @@
       "https://bounder.friardale.co.uk/Results/1911.htm"
     ],
     "notes": "R-545: printed in the line-up(s) at barnsley in 1911-12 (https://bounder.friardale.co.uk/Results/1911.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-donoghue-1906",
+    "firstName": "Tommy",
+    "lastName": "Donoghue",
+    "born": "1906",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of stranraer-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "tommy-duckworth-bolton-wanderers-1865",
@@ -641318,6 +641318,19 @@
       "https://www.lfchistory.net/games/4341"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at notts-county in 1919-20; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. Merged duplicate tommy-gibson-1865. R-539: full name as printed on the page for nottingham-forest in 1907-08; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+  },
+  {
+    "id": "tommy-gillies-1916",
+    "firstName": "Tommy",
+    "lastName": "Gillies",
+    "born": "1916",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of leicester-fosse 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "tommy-gipps-1865",
@@ -642721,6 +642734,19 @@
     "notes": "R-542: printed in the line-up(s) at chelsea in 1909-10 and 1908-09 (https://bounder.friardale.co.uk/Results/1908.htm). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
+    "id": "tommy-mallett-1923",
+    "firstName": "Tommy",
+    "lastName": "Mallett",
+    "born": "1923",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of grimsby-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "tommy-maskill-1903",
     "firstName": "Tommy",
     "lastName": "Maskill",
@@ -643092,19 +643118,6 @@
     "notes": "R-183: birth 1944-06-26 from Wikidata Q7819692 (exact English label, footballer, club in his Wikidata club list: Aberdeen). Named in: press-1967-0429-scottish-cup-final-celtic-aberdeen; press-1970-0411-scottish-cup-final-aberdeen-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
-    "id": "tommy-mcpherson-1902",
-    "firstName": "Tommy",
-    "lastName": "McPherson",
-    "born": "1902",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of hamilton-academical 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "tommy-mcqueen-1963",
     "firstName": "Tommy",
     "lastName": "McQueen",
@@ -643184,9 +643197,9 @@
     "notes": "R-571: full name as printed on a fetched page placing him at chelsea in 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "tommy-messer-1905",
+    "id": "tommy-merrie-1905",
     "firstName": "Tommy",
-    "lastName": "Messer",
+    "lastName": "Merrie",
     "born": "1905",
     "country": "england",
     "confidence": "placeholder",
@@ -643485,19 +643498,6 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dundee."
   },
   {
-    "id": "tommy-nelson-1902",
-    "firstName": "Tommy",
-    "lastName": "Nelson",
-    "born": "1902",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of east-fife 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "tommy-nevins-1865",
     "firstName": "Tommy",
     "lastName": "Nevins",
@@ -643551,6 +643551,19 @@
       "https://www.lfchistory.net/games/4254"
     ],
     "notes": "R-534: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for nottingham-forest in 1905-06; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
+  },
+  {
+    "id": "tommy-nibloe-1902",
+    "firstName": "Tommy",
+    "lastName": "Nibloe",
+    "born": "1902",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of east-fife 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "tommy-nuttall-1865",
@@ -644899,6 +644912,19 @@
       "https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569)"
     ],
     "notes": "R-573: Wikidata P54 statement at watford covering the season(s) listed in the squad entries (years only; a span a-b covers a..b-1); birth 1884-10-24 from Wikidata (Q7819987); nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "tommy-watson-1928",
+    "firstName": "Tommy",
+    "lastName": "Watson",
+    "born": "1928",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of aldershot 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "tommy-weale-1910",
@@ -647013,6 +647039,19 @@
       "https://www.rsssf.org/tablese/eng-intres70.html"
     ],
     "notes": "R-198: birth 1955-12-06 from Wikidata Q167133 (exact English label, footballer, a club of the match in his Wikidata club list: Nottingham Forest 1977-78). Country is the nation of his club or national side (nationality not read). Seen at: Nottingham Forest 1977-78; England 1978-05-16."
+  },
+  {
+    "id": "tony-wright-1928",
+    "firstName": "Tony",
+    "lastName": "Wright",
+    "born": "1928",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of clapton-orient 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "tony-yeboah-1966",
@@ -663926,19 +663965,6 @@
     "notes": "Generated filler for clapton-orient 1917-18 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
   },
   {
-    "id": "walter-taylor-1901",
-    "firstName": "Walter",
-    "lastName": "Taylor",
-    "born": "1901",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of sunderland 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "walter-thomas-1888",
     "firstName": "Walter",
     "lastName": "Thomas",
@@ -666066,19 +666092,6 @@
       "https://www.wrexhamafcarchive.co.uk/matchdetails.php?id=6116"
     ],
     "notes": "R-601: full name as printed on a fetched page placing him at carlisle-united in 1936-37; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "wilf-banner-1918",
-    "firstName": "Wilf",
-    "lastName": "Banner",
-    "born": "1918",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of chelsea 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "wilf-bennett-barrow-1865",
@@ -668477,19 +668490,6 @@
     "notes": "R-575: full name as printed on a fetched page placing him at west-bromwich-albion in 1923-24; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "william-adey-1909",
-    "firstName": "William",
-    "lastName": "Adey",
-    "born": "1909",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of burslem-port-vale 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "william-agnew-1865",
     "firstName": "William",
     "lastName": "Agnew",
@@ -668585,6 +668585,19 @@
       "https://en.wikipedia.org/wiki/Recreativo_de_Huelva"
     ],
     "notes": "Dr Mackay, main driving force of Huelva Recreation Club, president 1896-1924 apart from a break in 1903; built the Velódromo (1892). Nationality and birth not on the page: 1865 placeholder."
+  },
+  {
+    "id": "william-alford-1909",
+    "firstName": "William",
+    "lastName": "Alford",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of burslem-port-vale 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "william-allan-1865",
@@ -670985,6 +670998,19 @@
       "https://www.bounder.friardale.co.uk/Results/1920.htm"
     ],
     "notes": "R-571: full name as printed on a fetched page placing him at chelsea in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "william-dixon-1903",
+    "firstName": "William",
+    "lastName": "Dixon",
+    "born": "1903",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of bolton-wanderers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "william-dodds-1865",
@@ -676127,19 +676153,6 @@
     "notes": "R-580: full name as printed on a fetched page placing him at queens-park-rangers in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "william-pinder-1912",
-    "firstName": "William",
-    "lastName": "Pinder",
-    "born": "1912",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of lincoln-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "william-piriz-1934",
     "firstName": "William",
     "lastName": "Píriz",
@@ -680057,19 +680070,6 @@
     "notes": "R-192: born 1951-10-05 per Wikidata Q2634624 (exact name; club list includes Manchester City, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1972-0426-scotland-v-peru; press-1972-0520-scotland-v-northern-ireland-1972; press-1972-0629-yugoslavia-v-scotland; press-1972-0702-czechoslovakia-v-scotland; press-1972-0705-brazil-v-scotland; press-1972-1115-scotland-v-denmark-1972. R-191: birth 1951-10-05 from Wikidata Q2634624 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester City). Country is the nation of his club or national side (nationality not read). Seen at: Manchester City 1973-74."
   },
   {
-    "id": "willie-donoghue-1906",
-    "firstName": "Willie",
-    "lastName": "Donoghue",
-    "born": "1906",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of stranraer-fc 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "willie-duff-1935",
     "firstName": "Willie",
     "lastName": "Duff",
@@ -680856,6 +680856,19 @@
       "https://www.lfchistory.net/games/3885"
     ],
     "notes": "R-545: printed in the line-up(s) at everton in 1911-12 (https://www.lfchistory.net/games/3885). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "willie-kerr-1914",
+    "firstName": "Willie",
+    "lastName": "Kerr",
+    "born": "1914",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of montrose 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "willie-kilmarnock-1922",
@@ -681676,6 +681689,19 @@
     "notes": "R-408: name as printed on the season page; no unambiguous birth found (no Wikidata P54 row for the club, or two conflicting birth values), placeholder 1865."
   },
   {
+    "id": "willie-nibloe-1908",
+    "firstName": "Willie",
+    "lastName": "Nibloe",
+    "born": "1908",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated chairman of third-lanark 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "willie-nicholson-1865",
     "firstName": "Willie",
     "lastName": "Nicholson",
@@ -681686,19 +681712,6 @@
       "https://en.wikipedia.org/wiki/1930_Scottish_Cup_final"
     ],
     "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1930_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
-  },
-  {
-    "id": "willie-odonnell-1919",
-    "firstName": "Willie",
-    "lastName": "O'Donnell",
-    "born": "1919",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of brechin-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "willie-okane-1865",
@@ -682059,19 +682072,6 @@
       "https://en.wikipedia.org/wiki/Willie_Russell"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at preston-north-end in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "willie-rutherford-1924",
-    "firstName": "Willie",
-    "lastName": "Rutherford",
-    "born": "1924",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of queens-park 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "willie-scott-1945",

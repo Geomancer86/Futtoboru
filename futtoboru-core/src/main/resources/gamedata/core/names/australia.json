@@ -119,7 +119,7 @@
       },
       {
         "decade": 1940,
-        "origin": "staging",
+        "origin": "packs+staging",
         "people": 18,
         "firstNames": {
           "Jimmy": 2,
