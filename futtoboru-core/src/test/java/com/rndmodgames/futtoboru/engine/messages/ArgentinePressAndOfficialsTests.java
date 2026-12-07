@@ -37,7 +37,12 @@ class ArgentinePressAndOfficialsTests {
 
     private static final String ARGENTINA = "argentina";
     private static final List<String> ENGLISH_PAPERS = List.of("northern-football-gazette", "mill-towns-pioneer",
-            "mersey-sporting-herald", "midland-football-argus", "metropolitan-football-review");
+            "mersey-sporting-herald", "midland-football-argus", "metropolitan-football-review",
+            // ENG65-AGENTS: the 1960s papers of the 1965-66 pack (the default load reads every pack; a game of an
+            // era prints only its own, see WeeklyPaper.inEra)
+            "northern-saturday-sports", "red-rose-football-final", "midland-saturday-football-mail",
+            "metropolitan-saturday-final", "western-football-herald", "scottish-saturday-sports-post",
+            "ulster-football-sun");
 
     static Press press;
 
