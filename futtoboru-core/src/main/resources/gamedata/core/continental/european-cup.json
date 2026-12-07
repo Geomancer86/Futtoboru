@@ -11,6 +11,22 @@
     "https://en.wikipedia.org/wiki/European_Cup_and_UEFA_Champions_League_records_and_statistics"
   ],
   "notes": "CONT-01 (CONTINENTAL_CUPS 2.1, D75): history only, no entries, no fixtures; nothing plays it yet (`kind` is the design's target). Editions 1955-56 to 1964-65 = the finals before a 1965-66 start, promoted from the staged R-165/R-172/R-176 final events (docs/data/staging/era/events.json, press-YYYY-MMDD-european-cup-final-*); 1965-66 is the edition a 1965 career plays. Club names as printed (history rows, no club ids yet: CONT-02). The tie rules sit in the staged competitions.json `european-cup` (C2-11).",
+  "ties": [
+    {"from": "1955-56", "legs": 2, "tie": ["AGGREGATE", "PLAYOFF_NEUTRAL", "COIN_TOSS"], "confidence": "medium", "sources": ["https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"], "notes": "CONT-09, from the staged competitions.json european-cup (C2-11): two legs on aggregate; level, a play-off on a neutral ground; a drawn play-off to the toss of a coin (Liverpool v 1. FC Koln, 1964-65). Away goals from 1967-68 (later block, a later card)."},
+    {"from": "1955-56", "rounds": "F", "tie": ["EXTRA_TIME", "REPLAY:NEUTRAL"], "confidence": "medium", "sources": ["https://en.wikipedia.org/wiki/1974_European_Cup_final"], "notes": "CONT-09: one final on a neutral ground; level after extra time, replayed."}
+  ],
+  "calendar": {
+    "weekday": "wednesday",
+    "confidence": "placeholder",
+    "notes": "CONT-08 (CONTINENTAL_CUPS 4, D30): placeholder round windows for a split edition (July-December in the first year, January-June in the second); each month-day names the week of one leg (the first Wednesday on or after it). The domestic generator keeps an entrant's midweeks in these weeks clear; Saturdays are never moved. Replace with the edition's record (CONT-R).",
+    "rounds": [
+      {"round": "preliminary", "weeks": ["09-08", "09-22"]},
+      {"round": "first", "weeks": ["10-20", "11-03"]},
+      {"round": "quarter-final", "weeks": ["02-09", "03-02"]},
+      {"round": "semi-final", "weeks": ["04-13", "04-27"]},
+      {"round": "final", "weeks": ["05-11"]}
+    ]
+  },
   "editions": [
     {
       "season": "1955-56",

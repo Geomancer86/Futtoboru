@@ -170,6 +170,12 @@ public class Match implements Serializable {
     private String stats;
 
     /**
+     * CONT-07: {@code CONTINENTAL} for a tie of a cross-border club competition (European Cup, Libertadores), so the
+     * screens tell it from a domestic cup tie; null for every domestic match and in older saves (read as domestic).
+     */
+    private String competitionKind;
+
+    /**
      * ECS-SAVE: every man's event counts of an ECS match, compact ({@code engine.report.MatchManCounts}), stored when
      * the save cuts an old match's event log down to its report; null while the whole log is kept, for the instant
      * engine and in older saves.
@@ -850,6 +856,21 @@ public class Match implements Serializable {
 
     public void setRatings(String ratings) {
         this.ratings = ratings;
+    }
+
+    /** CONT-07: the match's competition kind; {@link CompetitionKind#DOMESTIC} when unset (older saves). */
+    public CompetitionKind getCompetitionKind() {
+        return CompetitionKind.of(competitionKind);
+    }
+
+    /** CONT-07: sets the competition kind (domestic is stored as null, so a domestic match saves as before). */
+    public void setCompetitionKind(CompetitionKind kind) {
+        this.competitionKind = kind == null ? null : kind.saved();
+    }
+
+    /** CONT-07: true for a tie of a continental club competition. */
+    public boolean isContinental() {
+        return getCompetitionKind() == CompetitionKind.CONTINENTAL;
     }
 
     public String getStats() {
