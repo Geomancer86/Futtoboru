@@ -418,6 +418,13 @@ public final class SeasonCalendar {
         for (MonthDay day : rules.noLeagueOn) {
             blocked.add(day.atYear(rules.yearIn(day.getMonth(), startYear)));
         }
+        if (rules.breakFrom != null) { // ARG65-06: the winter break
+            LocalDate from = rules.breakFrom.atYear(rules.yearIn(rules.breakFrom.getMonth(), startYear));
+            LocalDate to = rules.breakTo.atYear(rules.yearIn(rules.breakTo.getMonth(), startYear));
+            for (LocalDate d = from; !d.isAfter(to); d = d.plusDays(1)) {
+                blocked.add(d);
+            }
+        }
         return blocked;
     }
 
