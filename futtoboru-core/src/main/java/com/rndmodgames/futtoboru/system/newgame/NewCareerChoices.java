@@ -102,6 +102,18 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** RG-7b: press hype on (the default) or off */
+    private boolean hype = true;
+
+    public boolean hype() {
+        return hype;
+    }
+
+    public NewCareerChoices hype(boolean on) {
+        this.hype = on;
+        return this;
+    }
+
     public RegenShare regenShare() {
         return regenShare;
     }

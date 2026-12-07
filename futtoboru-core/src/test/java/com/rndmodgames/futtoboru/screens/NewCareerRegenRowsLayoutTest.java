@@ -43,7 +43,8 @@ class NewCareerRegenRowsLayoutTest extends ScreenHarness {
             for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
                 screen.buildStepNow(NewCareerScreen.WORLD, false);
                 layout(screen, size[0], size[1]);
-                for (String name : new String[] { "regens-choice", "regen-share-dial", "regen-why" }) {
+                for (String name : new String[] { "regens-choice", "regen-share-dial", "regen-why", "hype-choice",
+                        "hype-why" }) {
                     Actor row = screen.stage().getRoot().findActor(name);
                     assertNotNull(row, size[0] + ": " + name);
                     assertTrue(right(row) <= size[0] + 0.5f, size[0] + ": " + name + " ends at " + right(row));
@@ -51,7 +52,7 @@ class NewCareerRegenRowsLayoutTest extends ScreenHarness {
             }
             for (String key : new String[] { "regen_title", "regen_on", "regen_off", "regen_share", "regen_share_few",
                     "regen_share_some", "regen_share_most", "regen_why", "regen_why_off", "regen_window_historical",
-                    "regen_window_living", "regen_window_sandbox", "regen_window_years" }) {
+                    "regen_window_living", "regen_window_sandbox", "regen_window_years", "hype_title", "hype_why", "hype_why_off" }) {
                 assertFalse(LanguageModLoader.getValue(key).isBlank(), key);
                 assertFalse(LanguageModLoader.getValue(key).equals(key), "key exists: " + key);
             }
@@ -69,6 +70,14 @@ class NewCareerRegenRowsLayoutTest extends ScreenHarness {
             assertTrue(why.getText().toString().contains("80"), "the window follows the world setting");
             screen.pickWorldMode(WorldMode.SANDBOX.ordinal());
             assertFalse(why.getText().toString().contains("80"), why.getText().toString());
+            assertTrue(screen.choices().hype(), "press hype defaults On");
+            ShellChoice hype = screen.stage().getRoot().findActor("hype-choice");
+            assertEquals(0, hype.selected());
+            screen.pickHype(false);
+            assertFalse(screen.choices().hype());
+            assertEquals(1, hype.selected());
+            Label hypeWhy = screen.stage().getRoot().findActor("hype-why");
+            assertEquals(LanguageModLoader.getValue("hype_why_off"), hypeWhy.getText().toString());
             screen.pickRegens(false);
             assertFalse(screen.choices().regens());
             assertEquals(LanguageModLoader.getValue("regen_why_off"), why.getText().toString());

@@ -877,6 +877,7 @@ public final class NewCareerBuilder {
         WorldOptions.recordAnachronism(currentGame, choices.anachronism());
         WorldOptions.recordWorldMode(currentGame, choices.worldMode());
         WorldOptions.recordRegens(currentGame, choices.regens(), choices.regenShare()); // RG-7
+        WorldOptions.recordHype(currentGame, choices.hype()); // RG-7b
         WorldOptions.recordLeagueDetail(currentGame, choices.leagueDetail(), choices.leagueDetailOverrides(),
                 choices.leagueDetailPlayable()); // LD-02, LD-06
         WorldOptions.recordStartCountry(currentGame, startingCountry.getDataId()); // LD-05: the resolver's start country
