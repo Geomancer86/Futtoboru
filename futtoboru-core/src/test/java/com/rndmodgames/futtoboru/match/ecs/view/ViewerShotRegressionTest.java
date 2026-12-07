@@ -70,9 +70,17 @@ class ViewerShotRegressionTest {
         SCENES.put("fog", new double[] { Surface.WET.ordinal(), 0.20 });
         SCENES.put("snow", new double[] { Surface.FROZEN.ordinal(), 0.30 });
         SCENES.put("december-dusk", new double[] { Surface.WET.ordinal(), 0.20 });
+        // VIEW-65: the same pitch in 1955 and 1965 (white ball, numbers, V-necks, concrete and cantilever stands)
+        SCENES.put("era-1955-dusk", new double[] { Surface.WET.ordinal(), 0.20 });
+        SCENES.put("era-1965-noon", new double[] { Surface.DRY.ordinal(), 0.0 });
     }
+    /** VIEW-65: scenes with a dated look; the others keep the 1888 one. */
+    static final Map<String, EraLook> LOOKS = Map.of("era-1955-dusk",
+            EraLook.at(java.time.LocalDate.of(1955, 12, 3), true, true), "era-1965-noon",
+            EraLook.at(java.time.LocalDate.of(1965, 4, 10), true, true));
     /** E-21i: scenes with a kick-off get the daylight grade; the others have no date and full light. */
-    static final Map<String, LocalDateTime> KICK_OFFS = Map.of("december-dusk", LocalDateTime.of(1888, 12, 22, 16, 0));
+    static final Map<String, LocalDateTime> KICK_OFFS = Map.of("december-dusk", LocalDateTime.of(1888, 12, 22, 16, 0),
+            "era-1955-dusk", LocalDateTime.of(1955, 12, 3, 15, 0));
 
     @Test
     void scenesAreDeterministicAndMatchTheBaseline() throws IOException {
@@ -152,7 +160,7 @@ class ViewerShotRegressionTest {
                     for (Map.Entry<String, double[]> e : SCENES.entrySet()) {
                         File f = new File(out, run + "/" + e.getKey() + ".png");
                         f.getParentFile().mkdirs();
-                        render(Surface.values()[(int) e.getValue()[0]], e.getValue()[1], KICK_OFFS.get(e.getKey()), f);
+                        render(Surface.values()[(int) e.getValue()[0]], e.getValue()[1], KICK_OFFS.get(e.getKey()), LOOKS.getOrDefault(e.getKey(), EraLook.VICTORIAN), f);
                     }
                 }
             } catch (Throwable t) {
@@ -162,7 +170,7 @@ class ViewerShotRegressionTest {
             }
         }
 
-        private void render(Surface surface, double wetness, LocalDateTime kickOff, File file) {
+        private void render(Surface surface, double wetness, LocalDateTime kickOff, EraLook look, File file) {
             long seed = 1888L;
             PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
             MatchWorld world = new MatchWorld(new PhysicsParams(), new UniformPitch(surface, wetness),
@@ -183,6 +191,7 @@ class ViewerShotRegressionTest {
             frame.setPitch(pitch, PitchArt.Style.of1888(), seed);
             frame.setSprites(new IndexActorSprites(IndexActorSprites.DEFAULT_SEASON, "preston-north-end", "accrington"));
             frame.setCrowdSize(4000);
+            frame.setEraLook(look);
             frame.setDaylight(kickOff, Double.NaN, Double.NaN);
             SpriteBatch batch = new SpriteBatch(4000);
             frame.setBatch(batch);

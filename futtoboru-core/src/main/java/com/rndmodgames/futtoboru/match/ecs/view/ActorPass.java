@@ -585,6 +585,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
                 sy = cam.screenY(t.y, Math.max(0, t.z) + frames[e].lift); // ANIM-08: the hop; the shadow stays
             }
             drawFrame(batch, frames[e], sx, sy, cam.magnification());
+            eraMarks(batch, art, frames[e], id, kit, sx, sy, cam.magnification());
             return;
         }
         int direction = directions[e];
@@ -593,6 +594,66 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         boolean keeper = body != null ? keeper(body) : kit == 0; // VIEW-NOKEEPER: no body (stand-ins): slot 0
         placeholder(batch, art.white(), id.role, keeper, Math.round(sx), Math.round(sy), scale, direction, step);
     }
+
+    /**
+     * VIEW-65: the era's marks on a player's shirt, drawn over the kit sheet: the collar cut ({@link EraLook.Kit}) and,
+     * where the era rule {@code kit.numbers} holds, the number on his back (slot + 1: the keeper 1; placeholder, D30,
+     * until the team sheet gives the real numbers). Players only; skipped when the figure is too small to hold them.
+     */
+    private void eraMarks(Batch batch, ViewArt art, ActorSprites.Frame f, IdentityComponent id, int slot, double sx,
+            double sy, int magnification) {
+        if (id.role != SpawnRole.HOME_PLAYER && id.role != SpawnRole.AWAY_PLAYER || f.sprite == null) {
+            return;
+        }
+        EraLook look = view.eraLook();
+        float k = f.texel / Math.max(1, magnification);
+        double bodyH = (f.sprite.height - f.sprite.footY) * (double) k;
+        if (bodyH < ERA_MARK_MIN_H) {
+            return;
+        }
+        int shirt = view.sideColour(id.role == SpawnRole.HOME_PLAYER ? 0 : 1);
+        boolean darkShirt = ArtMath.luma(shirt) < 120;
+        int ink = darkShirt ? ArtMath.WHITE : ArtMath.INK;
+        TextureRegion white = art.white();
+        float cx = (float) Math.round(sx);
+        float neck = (float) Math.round(sy + bodyH * 0.80);
+        int dir = f.direction;
+        boolean back = dir >= 3 && dir <= 5;
+        // the collar: laced at the throat in cream, a turned-down collar in white, a V-neck trimmed in contrast
+        switch (look.kit()) {
+            case LACED -> {
+                if (!back) {
+                    ViewColors.set(batch, ArtMath.CREAM, 1f);
+                    batch.draw(white, cx, neck - 2, 1, 3);
+                }
+            }
+            case BUTTON_COLLAR -> {
+                ViewColors.set(batch, ArtMath.WHITE, 1f);
+                batch.draw(white, cx - 2, neck, 4, 1);
+            }
+            case VNECK -> {
+                ViewColors.set(batch, darkShirt ? ArtMath.WHITE : ArtMath.NAVY, 1f);
+                batch.draw(white, cx - 1, neck, 2, 1);
+                if (!back) {
+                    batch.draw(white, cx, neck - 1, 1, 1);
+                }
+            }
+            default -> {
+            }
+        }
+        if (look.shirtNumbers() && back) {
+            String n = Integer.toString(slot + 1);
+            int w = PixelFont.width(n);
+            if (w * 4 <= bodyH) { // the shirt is about a third of the figure wide: a two-digit number needs a big man
+                ViewColors.set(batch, ink, 1f);
+                PixelFont.draw(batch, white, n, cx - w / 2f, (float) Math.round(sy + bodyH * 0.52));
+            }
+        }
+        ViewColors.white(batch);
+    }
+
+    /** VIEW-65: figures shorter than this (art pixels) carry no collar or number. */
+    static final double ERA_MARK_MIN_H = 14;
 
     /** ANIM-03: the man a trainer helps off walks (the walk frames, slowly) instead of lying where the sim left him. */
     private static void helped(ActorSprites.Pose p, double vx, double vy) {
@@ -845,11 +906,12 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         if (aids || large) {
             rim(batch, art, sx, sy, drawn, squash, large);
         }
-        if (sprite != null) {
+        boolean white = view.eraLook().whiteBall(); // VIEW-65: the era rule allows a white ball; the baked one is leather
+        if (sprite != null && !white) {
             drawFrame(batch, sprite, sx, sy, p.magnification);
             return;
         }
-        TextureRegion ball = art.ball(drawn);
+        TextureRegion ball = white ? art.whiteBall(drawn) : art.ball(drawn);
         int size = ball.getRegionWidth();
         float w = (float) (size * (1 + squash));
         float h = (float) (size * (1 - squash * 0.6));
