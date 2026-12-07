@@ -238,8 +238,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Vetch_Field"
       ],
-      "note": "No 1960s capacity. First floodlit match: friendly v Hibernian in 1960-61 (year inferred as 1961 from the season).",
-      "floodlightsFrom": 1961
+      "note": "No 1960s capacity. First floodlit match: friendly v Hibernian in 1960-61 (year inferred as 1961 from the season). PM at fold: floodlightsFrom blanked; the page prints only the 1960-61 season for the first floodlit match.",
+      "floodlightsFrom": null
     },
     {
       "club": "luton-town",
@@ -325,13 +325,13 @@
     },
     {
       "club": "clyde",
-      "ground": "shawfield-stadium",
+      "ground": null,
       "capacity": null,
       "capacityYear": null,
       "sources": [
         "https://en.wikipedia.org/wiki/Shawfield_Stadium"
       ],
-      "note": "No 1960s capacity, floodlight date or official record printed.",
+      "note": "No 1960s capacity, floodlight date or official record printed. PM at fold: ground id dropped (no staged ground record with this id; the club keeps its existing ground).",
       "floodlightsFrom": null
     },
     {
@@ -443,13 +443,13 @@
     },
     {
       "club": "partick-thistle",
-      "ground": "firhill-stadium",
+      "ground": null,
       "capacity": null,
       "capacityYear": null,
       "sources": [
         "https://en.wikipedia.org/wiki/Firhill_Stadium"
       ],
-      "note": "No 1960s capacity. Floodlights first used in a friendly v Tottenham Hotspur in November 1955. Printed record attendances date from 1922 and 1928.",
+      "note": "No 1960s capacity. Floodlights first used in a friendly v Tottenham Hotspur in November 1955. Printed record attendances date from 1922 and 1928. PM at fold: ground id dropped (no staged ground record with this id; the club keeps its existing ground).",
       "floodlightsFrom": 1955
     }
   ]
