@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| SND-09 (crowd SFX, research PM slot, on SND-08) / SND-06 (crowd sound model, WS lane, on SND-03) | WORKSTATION | `ws/SND-09`, `ws/SND-06` | 2026-12-07 |
 | GATE65-01 (1965 gate income: receipts, away share, levy, m$n; AI too) (research PM slot) | WORKSTATION | `ws/GATE65-01` | 2026-12-07 |
 | SND-03 (audio manifests + checks) / SND-04a (ECS ball cue tap, Opus) / SND-10 (volume settings) (WS lanes); SND-08 (ball + whistle SFX, research PM slot) | WORKSTATION | `ws/SND-03`, `ws/SND-04a`, `ws/SND-10`, `ws/SND-08` | 2026-12-07 |
 | ARG65-02b (RP-09b/09c Argentine stars into the 1965 squads) / ARG65-07b (2 new Primera D affiliates + 1966 calendar) (research PM lanes) | WORKSTATION | `ws/ARG65-02b`, `ws/ARG65-07b` | 2026-12-07 |
