@@ -1828,6 +1828,9 @@ public class GameData {
                     || f.equals("tactics/identities.json")) {
                 continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities); validate.py
             }
+            if (f.equals("youth/intake.json")) {
+                continue; // RG-15 intake dates (YouthIntake reads the resource); validate.py checks the file
+            }
             if (parts.length == 3 && parts[0].equals("text")) {
                 readText(data, where, parts[1], parts[2]);
                 continue;
