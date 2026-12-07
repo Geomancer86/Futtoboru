@@ -188,6 +188,25 @@ def minimum_squad(contracts: list, club: str, league: bool) -> int:
     return 0
 
 
+def merge_capacity_history(rec: dict, *others) -> dict:
+    """FIX-POOLS65 (D31): a ground record a pack writes keeps every dated capacity step (`capacityHistory`) any other
+    copy of it holds (its staging twin, the pack's last build): steps merge by `from` year, never drop. On the same year
+    the record's own step wins, unless it is a placeholder and another copy's is not. A stale copy (a branch built
+    before FIX-CAP65, merged with its side kept) lost the 1965 steps of roker-park, oakwell and city-ground-nottingham;
+    a rebuild now restores them from staging. Returns `rec` (changed in place)."""
+    steps = {}
+    for src in (rec, *others):
+        for h in (src or {}).get("capacityHistory") or []:
+            if not isinstance(h, dict) or not isinstance(h.get("from"), int):
+                continue
+            have = steps.get(h["from"])
+            if have is None or (have.get("confidence") == "placeholder" and h.get("confidence") != "placeholder"):
+                steps[h["from"]] = h
+    if steps:
+        rec["capacityHistory"] = [steps[y] for y in sorted(steps)]
+    return rec
+
+
 def in_pool(person: dict, pool_of=None) -> bool:
     """FIX-REUSE-POOL: both names of a generated man are still names of his country's pool (core/names, England's when
     the country has none; any decade, since the free men draw from a decade cut of the pool, not their birth decade).
@@ -833,6 +852,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     prev_squads = _read(out / "seasons" / season / "squads.json") or []
     # FIX-BUILD-CHURN: the last build's people and free men, read before the pack folder is rebuilt
     prev_people = {r["id"].lower(): r for r in _read(out / "people.json") or [] if isinstance(r, dict) and r.get("id")}
+    prev_grounds = {r["id"]: r for r in _read(out / "grounds.json") or [] if isinstance(r, dict) and r.get("id")}
     prev_free_ids = (_read(out / "seasons" / season / "season.json") or {}).get("freeAgents") or []
     prev_season = _read(out / "seasons" / season / "season.json") if keep_prev else None
     carried = carried_files(out) if out.exists() else {}
@@ -1169,6 +1189,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if clubs:
         put("clubs.json", clubs)
     if added["ground"]:
+        staged_grounds = {r["id"]: r for r in _read(staging / "grounds.json") or [] if isinstance(r, dict) and r.get("id")}
+        for g in added["ground"]:  # FIX-POOLS65: no copy's dated capacity step is lost on a rebuild
+            merge_capacity_history(g, staged_grounds.get(g["id"]), prev_grounds.get(g["id"]))
         put("grounds.json", sorted(added["ground"], key=lambda r: r["id"]))
     people = sorted(added["person"], key=lambda r: r["id"]) + generated
     renames = placeholder_people(people, season, prev_alias_doc.get("person") or {},
