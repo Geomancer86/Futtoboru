@@ -342,11 +342,20 @@ public final class LeagueFoundingDay {
         return out;
     }
 
-    /** true when {@code other} is a league of the same country above {@code level} (a smaller number). */
+    /**
+     * true when {@code other} is a league of the same country above {@code level} (a smaller number).
+     * FIX-DIV3-SOUTHERN (D31): when the founded league stands in a pyramid, only a league of that pyramid outranks it:
+     * a league outside it (the 1894 Southern League a 1919-20 start builds from its founders, level 1 of its own) never
+     * holds a founder back, as the Southern League's clubs left it en bloc for the Third Division in 1920.
+     */
     private static boolean higher(SaveGame save, League other, League league, int level) {
         String a = other.getCountryDataId();
         String b = league.getCountryDataId();
         boolean sameCountry = a == null || b == null || a.equals(b);
+        String pyramid = Leagues.pyramidOf(save, league);
+        if (pyramid != null && !pyramid.equals(Leagues.pyramidOf(save, other))) {
+            return false;
+        }
         return sameCountry && Leagues.levelOf(save, other) < level;
     }
 
