@@ -1,6 +1,6 @@
-"""ARG65-02 (START_1965, D73 Q6): top up every Argentine 1965 club (Primera A, B, C, D) to 16 men with banded generated men.
+"""ARG65-02 (START_1965, D73 Q6): top up every Argentine 1965 club (Primera A, B, C, D) to 20 men with banded generated men.
 
-    python tools/data/fill_arg65.py [--to 16] [--dry-run]
+    python tools/data/fill_arg65.py [--to 20] [--dry-run]
 
 Reads `proposed/club_strength_1965.json` (the club's world percentile bands each generated man, gen_fill.rating_for) and the
 1965 editions of `seasons/1965/season.json`. A club's sourced men come first: its row of `seasons/1965/squads.json` only
@@ -25,7 +25,7 @@ import gen_fill  # noqa: E402
 import staging as st  # noqa: E402
 
 SEASON = "1965"
-TO = 16
+TO = 20
 SEED = 1965
 POOL = HERE / "name_pools" / "argentina_1960s.json"
 STRENGTH = fill_squad.STAGING / "proposed" / "club_strength_1965.json"

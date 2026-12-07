@@ -1,4 +1,4 @@
-"""ARG65-02: every 1965 Argentine edition participant has >= 16 men; generated men are marked and banded."""
+"""ARG65-02: every 1965 Argentine edition participant has >= 20 men; generated men are marked and banded."""
 import json
 import sys
 from pathlib import Path
@@ -24,11 +24,11 @@ def _state():
     return clubs, squads, people, pct
 
 
-def test_every_argentine_1965_club_has_16_men():
+def test_every_argentine_1965_club_has_20_men():
     clubs, squads, _p, _s = _state()
     assert len(clubs) == 80
     short = {c: len((squads.get(c) or {}).get("players", [])) for c in clubs
-             if len((squads.get(c) or {}).get("players", [])) < 16}
+             if len((squads.get(c) or {}).get("players", [])) < 20}
     assert not short, short
 
 
@@ -72,7 +72,7 @@ def test_sourced_1965_men_kept_no_1966_only_men_and_second_run_adds_nothing():
     ind = squads["club-atletico-independiente"]["players"]
     assert "miguel-angel-santoro-1942" in ind and not gen_fill.is_generated(people["miguel-angel-santoro-1942"])
     boca = squads["boca-juniors"]["players"]
-    assert len(boca) == 16 and all(gen_fill.is_generated(people[m]) for m in boca)  # no 1965-sourced Boca man staged
+    assert len(boca) == 20 and all(gen_fill.is_generated(people[m]) for m in boca)  # no 1965-sourced Boca man staged
     assert "1966" not in squads["boca-juniors"].get("notes", "")
 
 

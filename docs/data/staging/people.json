@@ -659926,5 +659926,4165 @@
     ],
     "notes": "Generated president of the comision directiva of victoriano-arenas-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "walter-soria-1940",
+    "firstName": "Walter",
+    "lastName": "Soria",
+    "born": "1940-04-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for argentinos-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 69.6 (START65-02)."
+  },
+  {
+    "id": "lorenzo-romero-1945",
+    "firstName": "Lorenzo",
+    "lastName": "Romero",
+    "born": "1945-08-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for argentinos-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 69.6 (START65-02)."
+  },
+  {
+    "id": "atilio-santiago-herrera-1937",
+    "firstName": "Atilio Santiago",
+    "lastName": "Herrera",
+    "born": "1937-05-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for argentinos-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 69.6 (START65-02)."
+  },
+  {
+    "id": "angel-antonio-moreno-1939",
+    "firstName": "Ángel Antonio",
+    "lastName": "Moreno",
+    "born": "1939-07-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for argentinos-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 69.6 (START65-02)."
+  },
+  {
+    "id": "fabian-carrizo-1942",
+    "firstName": "Fabián",
+    "lastName": "Carrizo",
+    "born": "1942-10-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for banfield-athletic-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 83.5 (START65-02)."
+  },
+  {
+    "id": "victor-nunez-1943",
+    "firstName": "Víctor",
+    "lastName": "Núñez",
+    "born": "1943-09-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for banfield-athletic-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 83.5 (START65-02)."
+  },
+  {
+    "id": "ruben-dario-rios-1939",
+    "firstName": "Rubén Darío",
+    "lastName": "Ríos",
+    "born": "1939-12-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for banfield-athletic-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 83.5 (START65-02)."
+  },
+  {
+    "id": "tomas-nunez-1940",
+    "firstName": "Tomás",
+    "lastName": "Núñez",
+    "born": "1940-11-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for banfield-athletic-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 83.5 (START65-02)."
+  },
+  {
+    "id": "ignacio-garcia-1943",
+    "firstName": "Ignacio",
+    "lastName": "García",
+    "born": "1943-06-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
+  },
+  {
+    "id": "armando-gatti-1937",
+    "firstName": "Armando",
+    "lastName": "Gatti",
+    "born": "1937-02-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
+  },
+  {
+    "id": "julio-cesar-gomez-1937",
+    "firstName": "Julio César",
+    "lastName": "Gómez",
+    "born": "1937-08-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
+  },
+  {
+    "id": "rodolfo-romano-1941",
+    "firstName": "Rodolfo",
+    "lastName": "Romano",
+    "born": "1941-11-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
+  },
+  {
+    "id": "nicolas-ferreyra-1943",
+    "firstName": "Nicolás",
+    "lastName": "Ferreyra",
+    "born": "1943-10-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for chacarita-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 62.0 (START65-02)."
+  },
+  {
+    "id": "horacio-luis-rios-1940",
+    "firstName": "Horacio Luis",
+    "lastName": "Ríos",
+    "born": "1940-12-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for chacarita-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 62.0 (START65-02)."
+  },
+  {
+    "id": "amadeo-weber-1945",
+    "firstName": "Amadeo",
+    "lastName": "Weber",
+    "born": "1945-05-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for chacarita-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 62.0 (START65-02)."
+  },
+  {
+    "id": "antonio-rafael-guerrero-1940",
+    "firstName": "Antonio Rafael",
+    "lastName": "Guerrero",
+    "born": "1940-07-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for chacarita-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 62.0 (START65-02)."
+  },
+  {
+    "id": "genaro-cabrera-1943",
+    "firstName": "Genaro",
+    "lastName": "Cabrera",
+    "born": "1943-03-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-atlanta 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 74.7 (START65-02)."
+  },
+  {
+    "id": "aldo-garcia-1943",
+    "firstName": "Aldo",
+    "lastName": "García",
+    "born": "1943-08-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-atlanta 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 74.7 (START65-02)."
+  },
+  {
+    "id": "walter-cattaneo-1940",
+    "firstName": "Walter",
+    "lastName": "Cattaneo",
+    "born": "1940-04-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-atlanta 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 74.7 (START65-02)."
+  },
+  {
+    "id": "eduardo-miguel-iturralde-1943",
+    "firstName": "Eduardo Miguel",
+    "lastName": "Iturralde",
+    "born": "1943-02-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-atlanta 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 74.7 (START65-02)."
+  },
+  {
+    "id": "raul-alberto-dufour-1943",
+    "firstName": "Raúl Alberto",
+    "lastName": "Dufour",
+    "born": "1943-05-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-huracan 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 75.9 (START65-02)."
+  },
+  {
+    "id": "elias-prieto-1938",
+    "firstName": "Elías",
+    "lastName": "Prieto",
+    "born": "1938-03-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-huracan 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 75.9 (START65-02)."
+  },
+  {
+    "id": "carlos-alberto-rodriguez-1941",
+    "firstName": "Carlos Alberto",
+    "lastName": "Rodríguez",
+    "born": "1941-09-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-huracan 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 75.9 (START65-02)."
+  },
+  {
+    "id": "nicolas-funes-1938",
+    "firstName": "Nicolás",
+    "lastName": "Funes",
+    "born": "1938-08-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-huracan 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 75.9 (START65-02)."
+  },
+  {
+    "id": "fermin-mendizabal-1943",
+    "firstName": "Fermín",
+    "lastName": "Mendizábal",
+    "born": "1943-04-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-independiente 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 82.3 (START65-02)."
+  },
+  {
+    "id": "jose-suarez-1938",
+    "firstName": "José",
+    "lastName": "Suárez",
+    "born": "1938-05-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-independiente 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 82.3 (START65-02)."
+  },
+  {
+    "id": "aldo-kovacevich-1944",
+    "firstName": "Aldo",
+    "lastName": "Kovacevich",
+    "born": "1944-07-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-independiente 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 82.3 (START65-02)."
+  },
+  {
+    "id": "armando-gatti-1944",
+    "firstName": "Armando",
+    "lastName": "Gatti",
+    "born": "1944-10-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-independiente 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 82.3 (START65-02)."
+  },
+  {
+    "id": "alberto-oyarzun-1937",
+    "firstName": "Alberto",
+    "lastName": "Oyarzún",
+    "born": "1937-09-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-lanus 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
+  },
+  {
+    "id": "dante-oyarzun-1940",
+    "firstName": "Dante",
+    "lastName": "Oyarzún",
+    "born": "1940-04-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-lanus 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
+  },
+  {
+    "id": "carlos-juarez-1945",
+    "firstName": "Carlos",
+    "lastName": "Juárez",
+    "born": "1945-12-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-lanus 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
+  },
+  {
+    "id": "fermin-paez-1937",
+    "firstName": "Fermín",
+    "lastName": "Páez",
+    "born": "1937-09-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-lanus 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
+  },
+  {
+    "id": "valentin-bertoni-1937",
+    "firstName": "Valentín",
+    "lastName": "Bertoni",
+    "born": "1937-01-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for estudiantes-la-plata 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 92.4 (START65-02)."
+  },
+  {
+    "id": "teodoro-ruiz-1941",
+    "firstName": "Teodoro",
+    "lastName": "Ruiz",
+    "born": "1941-03-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for estudiantes-la-plata 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 92.4 (START65-02)."
+  },
+  {
+    "id": "delfor-ruiz-1937",
+    "firstName": "Delfor",
+    "lastName": "Ruiz",
+    "born": "1937-04-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for estudiantes-la-plata 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 92.4 (START65-02)."
+  },
+  {
+    "id": "osvaldo-zapata-1937",
+    "firstName": "Osvaldo",
+    "lastName": "Zapata",
+    "born": "1937-12-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for estudiantes-la-plata 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 92.4 (START65-02)."
+  },
+  {
+    "id": "bernardo-aguirre-1944",
+    "firstName": "Bernardo",
+    "lastName": "Aguirre",
+    "born": "1944-07-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for ferro-carril-oeste 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 89.9 (START65-02)."
+  },
+  {
+    "id": "francisco-mansilla-1939",
+    "firstName": "Francisco",
+    "lastName": "Mansilla",
+    "born": "1939-07-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for ferro-carril-oeste 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 89.9 (START65-02)."
+  },
+  {
+    "id": "ignacio-coronel-1937",
+    "firstName": "Ignacio",
+    "lastName": "Coronel",
+    "born": "1937-07-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for ferro-carril-oeste 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 89.9 (START65-02)."
+  },
+  {
+    "id": "eduardo-miguel-sequeira-1943",
+    "firstName": "Eduardo Miguel",
+    "lastName": "Sequeira",
+    "born": "1943-02-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for ferro-carril-oeste 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 89.9 (START65-02)."
+  },
+  {
+    "id": "victor-hugo-ferrer-1939",
+    "firstName": "Víctor Hugo",
+    "lastName": "Ferrer",
+    "born": "1939-12-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-la-plata 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 63.3 (START65-02)."
+  },
+  {
+    "id": "jose-gimenez-1943",
+    "firstName": "José",
+    "lastName": "Giménez",
+    "born": "1943-07-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-la-plata 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 63.3 (START65-02)."
+  },
+  {
+    "id": "tomas-caceres-1938",
+    "firstName": "Tomás",
+    "lastName": "Cáceres",
+    "born": "1938-02-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-la-plata 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 63.3 (START65-02)."
+  },
+  {
+    "id": "osvaldo-molina-1937",
+    "firstName": "Osvaldo",
+    "lastName": "Molina",
+    "born": "1937-07-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for gimnasia-y-esgrima-la-plata 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 63.3 (START65-02)."
+  },
+  {
+    "id": "eduardo-toledo-1940",
+    "firstName": "Eduardo",
+    "lastName": "Toledo",
+    "born": "1940-08-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for newells-old-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 86.1 (START65-02)."
+  },
+  {
+    "id": "enrique-ledesma-1938",
+    "firstName": "Enrique",
+    "lastName": "Ledesma",
+    "born": "1938-06-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for newells-old-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 86.1 (START65-02)."
+  },
+  {
+    "id": "luis-navarro-1942",
+    "firstName": "Luis",
+    "lastName": "Navarro",
+    "born": "1942-01-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for newells-old-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 86.1 (START65-02)."
+  },
+  {
+    "id": "hilario-mancini-1942",
+    "firstName": "Hilario",
+    "lastName": "Mancini",
+    "born": "1942-03-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for newells-old-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 86.1 (START65-02)."
+  },
+  {
+    "id": "mario-rios-1944",
+    "firstName": "Mario",
+    "lastName": "Ríos",
+    "born": "1944-05-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for platense 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 94.9 (START65-02)."
+  },
+  {
+    "id": "armando-mendizabal-1937",
+    "firstName": "Armando",
+    "lastName": "Mendizábal",
+    "born": "1937-01-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for platense 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 94.9 (START65-02)."
+  },
+  {
+    "id": "domingo-pons-1941",
+    "firstName": "Domingo",
+    "lastName": "Pons",
+    "born": "1941-04-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for platense 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 94.9 (START65-02)."
+  },
+  {
+    "id": "alfredo-marcelo-soria-1941",
+    "firstName": "Alfredo Marcelo",
+    "lastName": "Soria",
+    "born": "1941-03-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for platense 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 94.9 (START65-02)."
+  },
+  {
+    "id": "jorge-omar-tapia-1944",
+    "firstName": "Jorge Omar",
+    "lastName": "Tapia",
+    "born": "1944-05-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for racing-club-avellaneda 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 96.2 (START65-02)."
+  },
+  {
+    "id": "isidro-rossi-1945",
+    "firstName": "Isidro",
+    "lastName": "Rossi",
+    "born": "1945-09-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for racing-club-avellaneda 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 96.2 (START65-02)."
+  },
+  {
+    "id": "osvaldo-ariel-suarez-1942",
+    "firstName": "Osvaldo Ariel",
+    "lastName": "Suárez",
+    "born": "1942-07-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for racing-club-avellaneda 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 96.2 (START65-02)."
+  },
+  {
+    "id": "miguel-reynoso-1941",
+    "firstName": "Miguel",
+    "lastName": "Reynoso",
+    "born": "1941-05-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for racing-club-avellaneda 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 96.2 (START65-02)."
+  },
+  {
+    "id": "fabian-giordano-1938",
+    "firstName": "Fabián",
+    "lastName": "Giordano",
+    "born": "1938-05-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
+  },
+  {
+    "id": "antonio-rafael-tapia-1945",
+    "firstName": "Antonio Rafael",
+    "lastName": "Tapia",
+    "born": "1945-06-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
+  },
+  {
+    "id": "carlos-pizarro-1937",
+    "firstName": "Carlos",
+    "lastName": "Pizarro",
+    "born": "1937-08-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
+  },
+  {
+    "id": "ricardo-daniel-vidal-1939",
+    "firstName": "Ricardo Daniel",
+    "lastName": "Vidal",
+    "born": "1939-11-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for river-plate-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 98.7 (START65-02)."
+  },
+  {
+    "id": "hilario-barbieri-1938",
+    "firstName": "Hilario",
+    "lastName": "Barbieri",
+    "born": "1938-08-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for rosario-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 79.7 (START65-02)."
+  },
+  {
+    "id": "domingo-ramon-pons-1943",
+    "firstName": "Domingo Ramón",
+    "lastName": "Pons",
+    "born": "1943-05-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for rosario-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 79.7 (START65-02)."
+  },
+  {
+    "id": "alberto-ruben-fontana-1939",
+    "firstName": "Alberto Rubén",
+    "lastName": "Fontana",
+    "born": "1939-10-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for rosario-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 79.7 (START65-02)."
+  },
+  {
+    "id": "atilio-zubiria-1938",
+    "firstName": "Atilio",
+    "lastName": "Zubiría",
+    "born": "1938-08-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for rosario-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 79.7 (START65-02)."
+  },
+  {
+    "id": "luis-alberto-sanchez-1937",
+    "firstName": "Luis Alberto",
+    "lastName": "Sánchez",
+    "born": "1937-09-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for san-lorenzo-de-almagro 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 88.6 (START65-02)."
+  },
+  {
+    "id": "marcelo-mansilla-1944",
+    "firstName": "Marcelo",
+    "lastName": "Mansilla",
+    "born": "1944-06-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for san-lorenzo-de-almagro 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 88.6 (START65-02)."
+  },
+  {
+    "id": "nestor-navarro-1939",
+    "firstName": "Néstor",
+    "lastName": "Navarro",
+    "born": "1939-04-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for san-lorenzo-de-almagro 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 88.6 (START65-02)."
+  },
+  {
+    "id": "pedro-pablo-roldan-1938",
+    "firstName": "Pedro Pablo",
+    "lastName": "Roldán",
+    "born": "1938-01-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for san-lorenzo-de-almagro 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 88.6 (START65-02)."
+  },
+  {
+    "id": "faustino-ibanez-1937",
+    "firstName": "Faustino",
+    "lastName": "Ibáñez",
+    "born": "1937-02-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for velez-sarsfield 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 97.5 (START65-02)."
+  },
+  {
+    "id": "domingo-bertoni-1937",
+    "firstName": "Domingo",
+    "lastName": "Bertoni",
+    "born": "1937-04-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for velez-sarsfield 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 97.5 (START65-02)."
+  },
+  {
+    "id": "edgardo-petrovic-1945",
+    "firstName": "Edgardo",
+    "lastName": "Petrovic",
+    "born": "1945-08-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for velez-sarsfield 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 97.5 (START65-02)."
+  },
+  {
+    "id": "rodolfo-godoy-1941",
+    "firstName": "Rodolfo",
+    "lastName": "Godoy",
+    "born": "1941-10-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for velez-sarsfield 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 97.5 (START65-02)."
+  },
+  {
+    "id": "elias-orellana-1941",
+    "firstName": "Elías",
+    "lastName": "Orellana",
+    "born": "1941-09-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for all-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
+  },
+  {
+    "id": "dante-ernesto-lucero-1941",
+    "firstName": "Dante Ernesto",
+    "lastName": "Lucero",
+    "born": "1941-04-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for all-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
+  },
+  {
+    "id": "angel-antonio-nunez-1944",
+    "firstName": "Ángel Antonio",
+    "lastName": "Núñez",
+    "born": "1944-07-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for all-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
+  },
+  {
+    "id": "orlando-olmos-1944",
+    "firstName": "Orlando",
+    "lastName": "Olmos",
+    "born": "1944-12-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for all-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
+  },
+  {
+    "id": "jose-luis-crespo-1938",
+    "firstName": "José Luis",
+    "lastName": "Crespo",
+    "born": "1938-08-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-almagro 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 70.9 (START65-02)."
+  },
+  {
+    "id": "juan-lombardi-1940",
+    "firstName": "Juan",
+    "lastName": "Lombardi",
+    "born": "1940-07-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-almagro 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 70.9 (START65-02)."
+  },
+  {
+    "id": "ignacio-marino-1937",
+    "firstName": "Ignacio",
+    "lastName": "Marino",
+    "born": "1937-10-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-almagro 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 70.9 (START65-02)."
+  },
+  {
+    "id": "ignacio-diaz-1938",
+    "firstName": "Ignacio",
+    "lastName": "Díaz",
+    "born": "1938-04-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-almagro 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 70.9 (START65-02)."
+  },
+  {
+    "id": "norberto-santillan-1943",
+    "firstName": "Norberto",
+    "lastName": "Santillán",
+    "born": "1943-01-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for argentino-de-quilmes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 24.1 (START65-02)."
+  },
+  {
+    "id": "lorenzo-calvo-1938",
+    "firstName": "Lorenzo",
+    "lastName": "Calvo",
+    "born": "1938-05-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for argentino-de-quilmes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 24.1 (START65-02)."
+  },
+  {
+    "id": "emilio-rios-1938",
+    "firstName": "Emilio",
+    "lastName": "Ríos",
+    "born": "1938-09-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for argentino-de-quilmes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 24.1 (START65-02)."
+  },
+  {
+    "id": "cayetano-vidal-1943",
+    "firstName": "Cayetano",
+    "lastName": "Vidal",
+    "born": "1943-10-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for argentino-de-quilmes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 24.1 (START65-02)."
+  },
+  {
+    "id": "ruben-dario-lombardi-1945",
+    "firstName": "Rubén Darío",
+    "lastName": "Lombardi",
+    "born": "1945-08-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for arsenal-de-sarandi 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 72.2 (START65-02)."
+  },
+  {
+    "id": "luis-suarez-1938",
+    "firstName": "Luis",
+    "lastName": "Suárez",
+    "born": "1938-01-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for arsenal-de-sarandi 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 72.2 (START65-02)."
+  },
+  {
+    "id": "raul-conti-1941",
+    "firstName": "Raúl",
+    "lastName": "Conti",
+    "born": "1941-02-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for arsenal-de-sarandi 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 72.2 (START65-02)."
+  },
+  {
+    "id": "nestor-luna-1943",
+    "firstName": "Néstor",
+    "lastName": "Luna",
+    "born": "1943-02-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for arsenal-de-sarandi 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 72.2 (START65-02)."
+  },
+  {
+    "id": "ubaldo-gutierrez-1942",
+    "firstName": "Ubaldo",
+    "lastName": "Gutiérrez",
+    "born": "1942-10-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for central-cordoba-rosario 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
+  },
+  {
+    "id": "ubaldo-echeverria-1945",
+    "firstName": "Ubaldo",
+    "lastName": "Echeverría",
+    "born": "1945-01-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for central-cordoba-rosario 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
+  },
+  {
+    "id": "lazaro-nunez-1939",
+    "firstName": "Lázaro",
+    "lastName": "Núñez",
+    "born": "1939-09-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for central-cordoba-rosario 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
+  },
+  {
+    "id": "aldo-aguirre-1945",
+    "firstName": "Aldo",
+    "lastName": "Aguirre",
+    "born": "1945-07-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for central-cordoba-rosario 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
+  },
+  {
+    "id": "bernardo-palumbo-1943",
+    "firstName": "Bernardo",
+    "lastName": "Palumbo",
+    "born": "1943-09-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for colon-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 93.7 (START65-02)."
+  },
+  {
+    "id": "ramiro-leiva-1945",
+    "firstName": "Ramiro",
+    "lastName": "Leiva",
+    "born": "1945-09-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for colon-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 93.7 (START65-02)."
+  },
+  {
+    "id": "bruno-echeverria-1943",
+    "firstName": "Bruno",
+    "lastName": "Echeverría",
+    "born": "1943-10-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for colon-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 93.7 (START65-02)."
+  },
+  {
+    "id": "ricardo-daniel-arias-1941",
+    "firstName": "Ricardo Daniel",
+    "lastName": "Arias",
+    "born": "1941-06-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for colon-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 93.7 (START65-02)."
+  },
+  {
+    "id": "walter-hernan-novak-1939",
+    "firstName": "Walter Hernán",
+    "lastName": "Novak",
+    "born": "1939-03-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-defensores-de-belgrano 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 51.9 (START65-02)."
+  },
+  {
+    "id": "angel-antonio-mena-1940",
+    "firstName": "Ángel Antonio",
+    "lastName": "Mena",
+    "born": "1940-09-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-defensores-de-belgrano 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 51.9 (START65-02)."
+  },
+  {
+    "id": "julio-cesar-costa-1945",
+    "firstName": "Julio César",
+    "lastName": "Costa",
+    "born": "1945-09-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-defensores-de-belgrano 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 51.9 (START65-02)."
+  },
+  {
+    "id": "primo-soler-1940",
+    "firstName": "Primo",
+    "lastName": "Soler",
+    "born": "1940-02-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-defensores-de-belgrano 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 51.9 (START65-02)."
+  },
+  {
+    "id": "anibal-bertoni-1941",
+    "firstName": "Aníbal",
+    "lastName": "Bertoni",
+    "born": "1941-03-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-espanol-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 55.7 (START65-02)."
+  },
+  {
+    "id": "nestor-fabian-videla-1938",
+    "firstName": "Néstor Fabián",
+    "lastName": "Videla",
+    "born": "1938-09-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-espanol-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 55.7 (START65-02)."
+  },
+  {
+    "id": "jacinto-castro-1937",
+    "firstName": "Jacinto",
+    "lastName": "Castro",
+    "born": "1937-07-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-espanol-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 55.7 (START65-02)."
+  },
+  {
+    "id": "gabriel-ricci-1941",
+    "firstName": "Gabriel",
+    "lastName": "Ricci",
+    "born": "1941-12-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-espanol-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 55.7 (START65-02)."
+  },
+  {
+    "id": "ricardo-daniel-torres-1941",
+    "firstName": "Ricardo Daniel",
+    "lastName": "Torres",
+    "born": "1941-01-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-deportivo-moron 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 87.3 (START65-02)."
+  },
+  {
+    "id": "anibal-ernesto-peralta-1939",
+    "firstName": "Aníbal Ernesto",
+    "lastName": "Peralta",
+    "born": "1939-06-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-deportivo-moron 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 87.3 (START65-02)."
+  },
+  {
+    "id": "honorio-barrios-1941",
+    "firstName": "Honorio",
+    "lastName": "Barrios",
+    "born": "1941-12-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-deportivo-moron 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 87.3 (START65-02)."
+  },
+  {
+    "id": "gregorio-rios-1938",
+    "firstName": "Gregorio",
+    "lastName": "Ríos",
+    "born": "1938-11-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-deportivo-moron 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 87.3 (START65-02)."
+  },
+  {
+    "id": "ismael-mansilla-1945",
+    "firstName": "Ismael",
+    "lastName": "Mansilla",
+    "born": "1945-06-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sportivo-dock-sud 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 38.0 (START65-02)."
+  },
+  {
+    "id": "julio-cesar-sequeira-1941",
+    "firstName": "Julio César",
+    "lastName": "Sequeira",
+    "born": "1941-05-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sportivo-dock-sud 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 38.0 (START65-02)."
+  },
+  {
+    "id": "hilario-ibanez-1937",
+    "firstName": "Hilario",
+    "lastName": "Ibáñez",
+    "born": "1937-07-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sportivo-dock-sud 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 38.0 (START65-02)."
+  },
+  {
+    "id": "ovidio-prieto-1944",
+    "firstName": "Ovidio",
+    "lastName": "Prieto",
+    "born": "1944-04-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sportivo-dock-sud 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 38.0 (START65-02)."
+  },
+  {
+    "id": "dante-ernesto-iturralde-1945",
+    "firstName": "Dante Ernesto",
+    "lastName": "Iturralde",
+    "born": "1945-09-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-el-porvenir 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 36.7 (START65-02)."
+  },
+  {
+    "id": "mario-alfredo-weber-1937",
+    "firstName": "Mario Alfredo",
+    "lastName": "Weber",
+    "born": "1937-01-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-el-porvenir 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 36.7 (START65-02)."
+  },
+  {
+    "id": "fermin-iglesias-1937",
+    "firstName": "Fermín",
+    "lastName": "Iglesias",
+    "born": "1937-07-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-el-porvenir 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 36.7 (START65-02)."
+  },
+  {
+    "id": "atilio-coronel-1941",
+    "firstName": "Atilio",
+    "lastName": "Coronel",
+    "born": "1941-07-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-el-porvenir 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 36.7 (START65-02)."
+  },
+  {
+    "id": "horacio-luna-1941",
+    "firstName": "Horacio",
+    "lastName": "Luna",
+    "born": "1941-07-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for excursionistas-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 30.4 (START65-02)."
+  },
+  {
+    "id": "domingo-ramon-muller-1940",
+    "firstName": "Domingo Ramón",
+    "lastName": "Müller",
+    "born": "1940-09-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for excursionistas-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 30.4 (START65-02)."
+  },
+  {
+    "id": "domingo-ramon-ricci-1939",
+    "firstName": "Domingo Ramón",
+    "lastName": "Ricci",
+    "born": "1939-05-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for excursionistas-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 30.4 (START65-02)."
+  },
+  {
+    "id": "honorio-ponce-1942",
+    "firstName": "Honorio",
+    "lastName": "Ponce",
+    "born": "1942-04-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for excursionistas-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 30.4 (START65-02)."
+  },
+  {
+    "id": "amadeo-carrizo-1945",
+    "firstName": "Amadeo",
+    "lastName": "Carrizo",
+    "born": "1945-04-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-italiano-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 39.2 (START65-02)."
+  },
+  {
+    "id": "ricardo-daniel-iglesias-1943",
+    "firstName": "Ricardo Daniel",
+    "lastName": "Iglesias",
+    "born": "1943-06-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-italiano-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 39.2 (START65-02)."
+  },
+  {
+    "id": "elias-schmidt-1937",
+    "firstName": "Elías",
+    "lastName": "Schmidt",
+    "born": "1937-01-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-italiano-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 39.2 (START65-02)."
+  },
+  {
+    "id": "elias-santana-1943",
+    "firstName": "Elías",
+    "lastName": "Santana",
+    "born": "1943-06-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-italiano-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 39.2 (START65-02)."
+  },
+  {
+    "id": "mario-prieto-1941",
+    "firstName": "Mario",
+    "lastName": "Prieto",
+    "born": "1941-01-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-los-andes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 84.8 (START65-02)."
+  },
+  {
+    "id": "marcelo-vega-1941",
+    "firstName": "Marcelo",
+    "lastName": "Vega",
+    "born": "1941-04-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-los-andes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 84.8 (START65-02)."
+  },
+  {
+    "id": "bartolome-olivera-1942",
+    "firstName": "Bartolomé",
+    "lastName": "Olivera",
+    "born": "1942-02-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-los-andes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 84.8 (START65-02)."
+  },
+  {
+    "id": "enrique-petrovic-1937",
+    "firstName": "Enrique",
+    "lastName": "Petrovic",
+    "born": "1937-09-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-los-andes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 84.8 (START65-02)."
+  },
+  {
+    "id": "ramon-eduardo-montenegro-1944",
+    "firstName": "Ramón Eduardo",
+    "lastName": "Montenegro",
+    "born": "1944-01-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for nueva-chicago 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 68.4 (START65-02)."
+  },
+  {
+    "id": "miguel-rios-1941",
+    "firstName": "Miguel",
+    "lastName": "Ríos",
+    "born": "1941-05-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for nueva-chicago 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 68.4 (START65-02)."
+  },
+  {
+    "id": "ricardo-daniel-luna-1941",
+    "firstName": "Ricardo Daniel",
+    "lastName": "Luna",
+    "born": "1941-02-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for nueva-chicago 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 68.4 (START65-02)."
+  },
+  {
+    "id": "roberto-oscar-palacios-1937",
+    "firstName": "Roberto Oscar",
+    "lastName": "Palacios",
+    "born": "1937-10-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for nueva-chicago 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 68.4 (START65-02)."
+  },
+  {
+    "id": "ricardo-calvo-1937",
+    "firstName": "Ricardo",
+    "lastName": "Calvo",
+    "born": "1937-07-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for quilmes-cricket-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 91.1 (START65-02)."
+  },
+  {
+    "id": "leopoldo-kovacevich-1942",
+    "firstName": "Leopoldo",
+    "lastName": "Kovacevich",
+    "born": "1942-04-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for quilmes-cricket-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 91.1 (START65-02)."
+  },
+  {
+    "id": "jacinto-romero-1942",
+    "firstName": "Jacinto",
+    "lastName": "Romero",
+    "born": "1942-07-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for quilmes-cricket-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 91.1 (START65-02)."
+  },
+  {
+    "id": "gerardo-videla-1941",
+    "firstName": "Gerardo",
+    "lastName": "Videla",
+    "born": "1941-09-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for quilmes-cricket-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 91.1 (START65-02)."
+  },
+  {
+    "id": "faustino-giordano-1944",
+    "firstName": "Faustino",
+    "lastName": "Giordano",
+    "born": "1944-11-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-san-telmo 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
+  },
+  {
+    "id": "norberto-vera-1942",
+    "firstName": "Norberto",
+    "lastName": "Vera",
+    "born": "1942-10-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-san-telmo 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
+  },
+  {
+    "id": "norberto-coronel-1940",
+    "firstName": "Norberto",
+    "lastName": "Coronel",
+    "born": "1940-06-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-san-telmo 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
+  },
+  {
+    "id": "norberto-luis-schmidt-1945",
+    "firstName": "Norberto Luis",
+    "lastName": "Schmidt",
+    "born": "1945-07-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-san-telmo 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
+  },
+  {
+    "id": "ubaldo-russo-1938",
+    "firstName": "Ubaldo",
+    "lastName": "Russo",
+    "born": "1938-01-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-sarmiento-junin 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 53.2 (START65-02)."
+  },
+  {
+    "id": "osvaldo-ariel-lucero-1939",
+    "firstName": "Osvaldo Ariel",
+    "lastName": "Lucero",
+    "born": "1939-12-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-sarmiento-junin 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 53.2 (START65-02)."
+  },
+  {
+    "id": "bernardo-diaz-1944",
+    "firstName": "Bernardo",
+    "lastName": "Díaz",
+    "born": "1944-11-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-sarmiento-junin 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 53.2 (START65-02)."
+  },
+  {
+    "id": "ramiro-iglesias-1939",
+    "firstName": "Ramiro",
+    "lastName": "Iglesias",
+    "born": "1939-08-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-sarmiento-junin 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 53.2 (START65-02)."
+  },
+  {
+    "id": "valentin-escobar-1940",
+    "firstName": "Valentín",
+    "lastName": "Escobar",
+    "born": "1940-02-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for talleres-remedios-de-escalada 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 49.4 (START65-02)."
+  },
+  {
+    "id": "jorge-mariani-1939",
+    "firstName": "Jorge",
+    "lastName": "Mariani",
+    "born": "1939-06-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for talleres-remedios-de-escalada 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 49.4 (START65-02)."
+  },
+  {
+    "id": "aldo-arias-1942",
+    "firstName": "Aldo",
+    "lastName": "Arias",
+    "born": "1942-01-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for talleres-remedios-de-escalada 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 49.4 (START65-02)."
+  },
+  {
+    "id": "isidro-iturralde-1944",
+    "firstName": "Isidro",
+    "lastName": "Iturralde",
+    "born": "1944-02-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for talleres-remedios-de-escalada 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 49.4 (START65-02)."
+  },
+  {
+    "id": "miguel-franco-1942",
+    "firstName": "Miguel",
+    "lastName": "Franco",
+    "born": "1942-08-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-temperley 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 64.6 (START65-02)."
+  },
+  {
+    "id": "raul-benitez-1943",
+    "firstName": "Raúl",
+    "lastName": "Benítez",
+    "born": "1943-07-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-temperley 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 64.6 (START65-02)."
+  },
+  {
+    "id": "gabriel-gatti-1941",
+    "firstName": "Gabriel",
+    "lastName": "Gatti",
+    "born": "1941-01-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-temperley 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 64.6 (START65-02)."
+  },
+  {
+    "id": "roque-antonio-gimenez-1943",
+    "firstName": "Roque Antonio",
+    "lastName": "Giménez",
+    "born": "1943-04-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-temperley 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 64.6 (START65-02)."
+  },
+  {
+    "id": "elias-ledesma-1945",
+    "firstName": "Elías",
+    "lastName": "Ledesma",
+    "born": "1945-06-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-tigre 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 40.5 (START65-02)."
+  },
+  {
+    "id": "enrique-daniel-guerrero-1944",
+    "firstName": "Enrique Daniel",
+    "lastName": "Guerrero",
+    "born": "1944-05-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-tigre 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 40.5 (START65-02)."
+  },
+  {
+    "id": "roberto-reynoso-1938",
+    "firstName": "Roberto",
+    "lastName": "Reynoso",
+    "born": "1938-04-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-tigre 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 40.5 (START65-02)."
+  },
+  {
+    "id": "angel-zapata-1945",
+    "firstName": "Ángel",
+    "lastName": "Zapata",
+    "born": "1945-09-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-tigre 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 40.5 (START65-02)."
+  },
+  {
+    "id": "orlando-salinas-1943",
+    "firstName": "Orlando",
+    "lastName": "Salinas",
+    "born": "1943-08-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-union-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 58.2 (START65-02)."
+  },
+  {
+    "id": "oscar-alfredo-casas-1940",
+    "firstName": "Oscar Alfredo",
+    "lastName": "Casas",
+    "born": "1940-11-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-union-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 58.2 (START65-02)."
+  },
+  {
+    "id": "francisco-moreno-1942",
+    "firstName": "Francisco",
+    "lastName": "Moreno",
+    "born": "1942-10-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-union-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 58.2 (START65-02)."
+  },
+  {
+    "id": "walter-hernan-romano-1939",
+    "firstName": "Walter Hernán",
+    "lastName": "Romano",
+    "born": "1939-03-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-union-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 58.2 (START65-02)."
+  },
+  {
+    "id": "ricardo-daniel-vazquez-1942",
+    "firstName": "Ricardo Daniel",
+    "lastName": "Vázquez",
+    "born": "1942-02-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
+  },
+  {
+    "id": "walter-duarte-1944",
+    "firstName": "Walter",
+    "lastName": "Duarte",
+    "born": "1944-01-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
+  },
+  {
+    "id": "ramiro-cabrera-1937",
+    "firstName": "Ramiro",
+    "lastName": "Cabrera",
+    "born": "1937-12-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
+  },
+  {
+    "id": "vicente-arias-1942",
+    "firstName": "Vicente",
+    "lastName": "Arias",
+    "born": "1942-07-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
+  },
+  {
+    "id": "ovidio-oyarzun-1943",
+    "firstName": "Ovidio",
+    "lastName": "Oyarzún",
+    "born": "1943-01-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-almirante-brown 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 67.1 (START65-02)."
+  },
+  {
+    "id": "faustino-santana-1937",
+    "firstName": "Faustino",
+    "lastName": "Santana",
+    "born": "1937-04-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-almirante-brown 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 67.1 (START65-02)."
+  },
+  {
+    "id": "dionisio-de-luca-1944",
+    "firstName": "Dionisio",
+    "lastName": "De Luca",
+    "born": "1944-06-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-almirante-brown 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 67.1 (START65-02)."
+  },
+  {
+    "id": "luis-montenegro-1942",
+    "firstName": "Luis",
+    "lastName": "Montenegro",
+    "born": "1942-08-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-almirante-brown 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 67.1 (START65-02)."
+  },
+  {
+    "id": "silvio-novak-1938",
+    "firstName": "Silvio",
+    "lastName": "Novak",
+    "born": "1938-08-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for estudiantes-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 77.2 (START65-02)."
+  },
+  {
+    "id": "sergio-ortiz-1941",
+    "firstName": "Sergio",
+    "lastName": "Ortiz",
+    "born": "1941-08-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for estudiantes-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 77.2 (START65-02)."
+  },
+  {
+    "id": "jorge-rivero-1942",
+    "firstName": "Jorge",
+    "lastName": "Rivero",
+    "born": "1942-09-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for estudiantes-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 77.2 (START65-02)."
+  },
+  {
+    "id": "eduardo-arias-1939",
+    "firstName": "Eduardo",
+    "lastName": "Arias",
+    "born": "1939-01-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for estudiantes-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 77.2 (START65-02)."
+  },
+  {
+    "id": "primo-costa-1939",
+    "firstName": "Primo",
+    "lastName": "Costa",
+    "born": "1939-11-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-colegiales-argentina 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
+  },
+  {
+    "id": "angel-nunez-1938",
+    "firstName": "Ángel",
+    "lastName": "Núñez",
+    "born": "1938-04-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-colegiales-argentina 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
+  },
+  {
+    "id": "mario-colombo-1944",
+    "firstName": "Mario",
+    "lastName": "Colombo",
+    "born": "1944-07-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-colegiales-argentina 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
+  },
+  {
+    "id": "osvaldo-ariel-cisneros-1944",
+    "firstName": "Osvaldo Ariel",
+    "lastName": "Cisneros",
+    "born": "1944-12-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-colegiales-argentina 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
+  },
+  {
+    "id": "pedro-bruno-1942",
+    "firstName": "Pedro",
+    "lastName": "Bruno",
+    "born": "1942-02-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
+  },
+  {
+    "id": "dante-rodriguez-1945",
+    "firstName": "Dante",
+    "lastName": "Rodríguez",
+    "born": "1945-10-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
+  },
+  {
+    "id": "teodoro-mansilla-1943",
+    "firstName": "Teodoro",
+    "lastName": "Mansilla",
+    "born": "1943-06-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
+  },
+  {
+    "id": "mauricio-fernandez-1944",
+    "firstName": "Mauricio",
+    "lastName": "Fernández",
+    "born": "1944-06-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
+  },
+  {
+    "id": "delfor-torres-1940",
+    "firstName": "Delfor",
+    "lastName": "Torres",
+    "born": "1940-02-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for lujan-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
+  },
+  {
+    "id": "alberto-avila-1937",
+    "firstName": "Alberto",
+    "lastName": "Ávila",
+    "born": "1937-12-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for lujan-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
+  },
+  {
+    "id": "bruno-pereyra-1939",
+    "firstName": "Bruno",
+    "lastName": "Pereyra",
+    "born": "1939-03-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for lujan-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
+  },
+  {
+    "id": "alberto-leiva-1943",
+    "firstName": "Alberto",
+    "lastName": "Leiva",
+    "born": "1943-02-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for lujan-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
+  },
+  {
+    "id": "miguel-muller-1943",
+    "firstName": "Miguel",
+    "lastName": "Müller",
+    "born": "1943-01-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
+  },
+  {
+    "id": "gabriel-petrovic-1945",
+    "firstName": "Gabriel",
+    "lastName": "Petrovic",
+    "born": "1945-10-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
+  },
+  {
+    "id": "armando-bravo-1944",
+    "firstName": "Armando",
+    "lastName": "Bravo",
+    "born": "1944-10-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
+  },
+  {
+    "id": "mario-petrovic-1943",
+    "firstName": "Mario",
+    "lastName": "Petrovic",
+    "born": "1943-10-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
+  },
+  {
+    "id": "emilio-rivero-1941",
+    "firstName": "Emilio",
+    "lastName": "Rivero",
+    "born": "1941-12-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for leandro-n-alem-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 57.0 (START65-02)."
+  },
+  {
+    "id": "mario-alfredo-arce-1939",
+    "firstName": "Mario Alfredo",
+    "lastName": "Arce",
+    "born": "1939-12-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for leandro-n-alem-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 57.0 (START65-02)."
+  },
+  {
+    "id": "dante-flores-1945",
+    "firstName": "Dante",
+    "lastName": "Flores",
+    "born": "1945-02-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for leandro-n-alem-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 57.0 (START65-02)."
+  },
+  {
+    "id": "pedro-villalba-1942",
+    "firstName": "Pedro",
+    "lastName": "Villalba",
+    "born": "1942-10-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for leandro-n-alem-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 57.0 (START65-02)."
+  },
+  {
+    "id": "marcelo-campos-1944",
+    "firstName": "Marcelo",
+    "lastName": "Campos",
+    "born": "1944-04-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-cambaceres-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 45.6 (START65-02)."
+  },
+  {
+    "id": "juan-prieto-1939",
+    "firstName": "Juan",
+    "lastName": "Prieto",
+    "born": "1939-03-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-cambaceres-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 45.6 (START65-02)."
+  },
+  {
+    "id": "cayetano-ferrero-1938",
+    "firstName": "Cayetano",
+    "lastName": "Ferrero",
+    "born": "1938-02-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-cambaceres-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 45.6 (START65-02)."
+  },
+  {
+    "id": "victor-ruiz-1943",
+    "firstName": "Víctor",
+    "lastName": "Ruiz",
+    "born": "1943-03-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-cambaceres-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 45.6 (START65-02)."
+  },
+  {
+    "id": "jacinto-zarate-1938",
+    "firstName": "Jacinto",
+    "lastName": "Zárate",
+    "born": "1938-12-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for arsenal-de-llavallol-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 32.9 (START65-02)."
+  },
+  {
+    "id": "sergio-echeverria-1943",
+    "firstName": "Sergio",
+    "lastName": "Echeverría",
+    "born": "1943-04-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for arsenal-de-llavallol-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 32.9 (START65-02)."
+  },
+  {
+    "id": "bernardo-caruso-1939",
+    "firstName": "Bernardo",
+    "lastName": "Caruso",
+    "born": "1939-10-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for arsenal-de-llavallol-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 32.9 (START65-02)."
+  },
+  {
+    "id": "pedro-pablo-soria-1942",
+    "firstName": "Pedro Pablo",
+    "lastName": "Soria",
+    "born": "1942-08-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for arsenal-de-llavallol-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 32.9 (START65-02)."
+  },
+  {
+    "id": "angel-gallo-1941",
+    "firstName": "Ángel",
+    "lastName": "Gallo",
+    "born": "1941-09-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for flandria-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 43.0 (START65-02)."
+  },
+  {
+    "id": "hugo-vazquez-1939",
+    "firstName": "Hugo",
+    "lastName": "Vázquez",
+    "born": "1939-08-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for flandria-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 43.0 (START65-02)."
+  },
+  {
+    "id": "hilario-fontana-1943",
+    "firstName": "Hilario",
+    "lastName": "Fontana",
+    "born": "1943-01-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for flandria-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 43.0 (START65-02)."
+  },
+  {
+    "id": "rodolfo-anselmo-gallo-1943",
+    "firstName": "Rodolfo Anselmo",
+    "lastName": "Gallo",
+    "born": "1943-02-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for flandria-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 43.0 (START65-02)."
+  },
+  {
+    "id": "mario-alfredo-cano-1940",
+    "firstName": "Mario Alfredo",
+    "lastName": "Cano",
+    "born": "1940-11-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-riestra 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 35.4 (START65-02)."
+  },
+  {
+    "id": "marcelo-bustos-1940",
+    "firstName": "Marcelo",
+    "lastName": "Bustos",
+    "born": "1940-10-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-riestra 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 35.4 (START65-02)."
+  },
+  {
+    "id": "alfredo-medina-1939",
+    "firstName": "Alfredo",
+    "lastName": "Medina",
+    "born": "1939-06-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-riestra 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 35.4 (START65-02)."
+  },
+  {
+    "id": "genaro-petrovic-1942",
+    "firstName": "Genaro",
+    "lastName": "Petrovic",
+    "born": "1942-12-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-riestra 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 35.4 (START65-02)."
+  },
+  {
+    "id": "alberto-ruben-pereyra-1941",
+    "firstName": "Alberto Rubén",
+    "lastName": "Pereyra",
+    "born": "1941-07-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for comunicaciones-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 34.2 (START65-02)."
+  },
+  {
+    "id": "enrique-daniel-guerrero-1939",
+    "firstName": "Enrique Daniel",
+    "lastName": "Guerrero",
+    "born": "1939-09-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for comunicaciones-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 34.2 (START65-02)."
+  },
+  {
+    "id": "vicente-martinez-1938",
+    "firstName": "Vicente",
+    "lastName": "Martínez",
+    "born": "1938-01-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for comunicaciones-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 34.2 (START65-02)."
+  },
+  {
+    "id": "hector-hugo-orellana-1942",
+    "firstName": "Héctor Hugo",
+    "lastName": "Orellana",
+    "born": "1942-07-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for comunicaciones-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 34.2 (START65-02)."
+  },
+  {
+    "id": "nicolas-rizzo-1939",
+    "firstName": "Nicolás",
+    "lastName": "Rizzo",
+    "born": "1939-07-06",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sacachispas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 29.1 (START65-02)."
+  },
+  {
+    "id": "sergio-lombardi-1940",
+    "firstName": "Sergio",
+    "lastName": "Lombardi",
+    "born": "1940-02-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sacachispas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 29.1 (START65-02)."
+  },
+  {
+    "id": "anibal-greco-1942",
+    "firstName": "Aníbal",
+    "lastName": "Greco",
+    "born": "1942-11-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sacachispas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 29.1 (START65-02)."
+  },
+  {
+    "id": "ricardo-daniel-longo-1942",
+    "firstName": "Ricardo Daniel",
+    "lastName": "Longo",
+    "born": "1942-04-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sacachispas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 29.1 (START65-02)."
+  },
+  {
+    "id": "angel-antonio-guerrero-1941",
+    "firstName": "Ángel Antonio",
+    "lastName": "Guerrero",
+    "born": "1941-09-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for barracas-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 31.6 (START65-02)."
+  },
+  {
+    "id": "norberto-olmos-1937",
+    "firstName": "Norberto",
+    "lastName": "Olmos",
+    "born": "1937-03-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for barracas-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 31.6 (START65-02)."
+  },
+  {
+    "id": "ruben-moreno-1941",
+    "firstName": "Rubén",
+    "lastName": "Moreno",
+    "born": "1941-04-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for barracas-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 31.6 (START65-02)."
+  },
+  {
+    "id": "hugo-toledo-1945",
+    "firstName": "Hugo",
+    "lastName": "Toledo",
+    "born": "1945-02-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for barracas-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 31.6 (START65-02)."
+  },
+  {
+    "id": "delfor-conti-1938",
+    "firstName": "Delfor",
+    "lastName": "Conti",
+    "born": "1938-02-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for jj-urquiza-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 27.8 (START65-02)."
+  },
+  {
+    "id": "nestor-fabian-arce-1945",
+    "firstName": "Néstor Fabián",
+    "lastName": "Arce",
+    "born": "1945-07-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for jj-urquiza-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 27.8 (START65-02)."
+  },
+  {
+    "id": "walter-palumbo-1937",
+    "firstName": "Walter",
+    "lastName": "Palumbo",
+    "born": "1937-12-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for jj-urquiza-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 27.8 (START65-02)."
+  },
+  {
+    "id": "atilio-santiago-correa-1944",
+    "firstName": "Atilio Santiago",
+    "lastName": "Correa",
+    "born": "1944-07-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for jj-urquiza-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 27.8 (START65-02)."
+  },
+  {
+    "id": "eduardo-miguel-maldonado-1940",
+    "firstName": "Eduardo Miguel",
+    "lastName": "Maldonado",
+    "born": "1940-02-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for brown-de-adrogue-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 26.6 (START65-02)."
+  },
+  {
+    "id": "pascual-heredia-1941",
+    "firstName": "Pascual",
+    "lastName": "Heredia",
+    "born": "1941-06-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for brown-de-adrogue-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 26.6 (START65-02)."
+  },
+  {
+    "id": "marcelo-bazan-1943",
+    "firstName": "Marcelo",
+    "lastName": "Bazán",
+    "born": "1943-09-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for brown-de-adrogue-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 26.6 (START65-02)."
+  },
+  {
+    "id": "hector-hugo-larrea-1945",
+    "firstName": "Héctor Hugo",
+    "lastName": "Larrea",
+    "born": "1945-04-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for brown-de-adrogue-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 26.6 (START65-02)."
+  },
+  {
+    "id": "eduardo-lopez-1944",
+    "firstName": "Eduardo",
+    "lastName": "López",
+    "born": "1944-11-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for porteno-ac-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 21.5 (START65-02)."
+  },
+  {
+    "id": "hector-palacios-1937",
+    "firstName": "Héctor",
+    "lastName": "Palacios",
+    "born": "1937-08-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for porteno-ac-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 21.5 (START65-02)."
+  },
+  {
+    "id": "julio-suarez-1945",
+    "firstName": "Julio",
+    "lastName": "Suárez",
+    "born": "1945-03-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for porteno-ac-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 21.5 (START65-02)."
+  },
+  {
+    "id": "angel-martinez-1941",
+    "firstName": "Ángel",
+    "lastName": "Martínez",
+    "born": "1941-06-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for porteno-ac-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 21.5 (START65-02)."
+  },
+  {
+    "id": "alfredo-barbieri-1938",
+    "firstName": "Alfredo",
+    "lastName": "Barbieri",
+    "born": "1938-02-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sportivo-palermo-villa-lynch-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "victor-hugo-figueroa-1944",
+    "firstName": "Víctor Hugo",
+    "lastName": "Figueroa",
+    "born": "1944-09-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sportivo-palermo-villa-lynch-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "ricardo-pellegrini-1941",
+    "firstName": "Ricardo",
+    "lastName": "Pellegrini",
+    "born": "1941-01-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sportivo-palermo-villa-lynch-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "jose-avila-1937",
+    "firstName": "José",
+    "lastName": "Ávila",
+    "born": "1937-05-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for sportivo-palermo-villa-lynch-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "enrique-martinez-1937",
+    "firstName": "Enrique",
+    "lastName": "Martínez",
+    "born": "1937-01-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for 9-de-julio-merlo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "gregorio-duarte-1937",
+    "firstName": "Gregorio",
+    "lastName": "Duarte",
+    "born": "1937-10-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for 9-de-julio-merlo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "marcelo-contreras-1939",
+    "firstName": "Marcelo",
+    "lastName": "Contreras",
+    "born": "1939-03-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for 9-de-julio-merlo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "marcelo-santana-1938",
+    "firstName": "Marcelo",
+    "lastName": "Santana",
+    "born": "1938-10-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for 9-de-julio-merlo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "mario-colombo-1945",
+    "firstName": "Mario",
+    "lastName": "Colombo",
+    "born": "1945-10-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-acassuso 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "pedro-palumbo-1938",
+    "firstName": "Pedro",
+    "lastName": "Palumbo",
+    "born": "1938-05-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-acassuso 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "gerardo-carrizo-1940",
+    "firstName": "Gerardo",
+    "lastName": "Carrizo",
+    "born": "1940-07-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-acassuso 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "pedro-pablo-ferrero-1937",
+    "firstName": "Pedro Pablo",
+    "lastName": "Ferrero",
+    "born": "1937-02-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-acassuso 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "alberto-cano-1941",
+    "firstName": "Alberto",
+    "lastName": "Cano",
+    "born": "1941-04-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for atlas-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "enrique-daniel-benitez-1937",
+    "firstName": "Enrique Daniel",
+    "lastName": "Benítez",
+    "born": "1937-11-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for atlas-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "angel-antonio-aguirre-1940",
+    "firstName": "Ángel Antonio",
+    "lastName": "Aguirre",
+    "born": "1940-03-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for atlas-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "vicente-bazan-1945",
+    "firstName": "Vicente",
+    "lastName": "Bazán",
+    "born": "1945-03-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for atlas-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "horacio-luis-tapia-1937",
+    "firstName": "Horacio Luis",
+    "lastName": "Tapia",
+    "born": "1937-08-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for central-argentino-san-martin-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "primo-casas-1937",
+    "firstName": "Primo",
+    "lastName": "Casas",
+    "born": "1937-08-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for central-argentino-san-martin-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "pascual-bruno-1943",
+    "firstName": "Pascual",
+    "lastName": "Bruno",
+    "born": "1943-10-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for central-argentino-san-martin-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "dionisio-sandoval-1942",
+    "firstName": "Dionisio",
+    "lastName": "Sandoval",
+    "born": "1942-06-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for central-argentino-san-martin-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "faustino-nunez-1942",
+    "firstName": "Faustino",
+    "lastName": "Núñez",
+    "born": "1942-02-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for centro-espanol-villa-sarmiento-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 48.1 (START65-02)."
+  },
+  {
+    "id": "raul-alberto-aranda-1942",
+    "firstName": "Raúl Alberto",
+    "lastName": "Aranda",
+    "born": "1942-10-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for centro-espanol-villa-sarmiento-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 48.1 (START65-02)."
+  },
+  {
+    "id": "horacio-luis-campos-1945",
+    "firstName": "Horacio Luis",
+    "lastName": "Campos",
+    "born": "1945-06-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for centro-espanol-villa-sarmiento-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 48.1 (START65-02)."
+  },
+  {
+    "id": "jorge-omar-aranda-1945",
+    "firstName": "Jorge Omar",
+    "lastName": "Aranda",
+    "born": "1945-10-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for centro-espanol-villa-sarmiento-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 48.1 (START65-02)."
+  },
+  {
+    "id": "ruben-dario-heredia-1939",
+    "firstName": "Rubén Darío",
+    "lastName": "Heredia",
+    "born": "1939-12-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-almagro-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "dionisio-ojeda-1937",
+    "firstName": "Dionisio",
+    "lastName": "Ojeda",
+    "born": "1937-02-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-almagro-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "lorenzo-mena-1937",
+    "firstName": "Lorenzo",
+    "lastName": "Mena",
+    "born": "1937-05-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-almagro-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "julio-pellegrini-1938",
+    "firstName": "Julio",
+    "lastName": "Pellegrini",
+    "born": "1938-12-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-almagro-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "victor-hugo-villalba-1944",
+    "firstName": "Víctor Hugo",
+    "lastName": "Villalba",
+    "born": "1944-07-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-corrientes-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "ramon-ponce-1939",
+    "firstName": "Ramón",
+    "lastName": "Ponce",
+    "born": "1939-06-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-corrientes-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "vicente-arias-1945",
+    "firstName": "Vicente",
+    "lastName": "Arias",
+    "born": "1945-06-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-corrientes-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "salvador-calvo-1942",
+    "firstName": "Salvador",
+    "lastName": "Calvo",
+    "born": "1942-12-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for defensores-de-corrientes-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "isidro-ayala-1939",
+    "firstName": "Isidro",
+    "lastName": "Ayala",
+    "born": "1939-02-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-paraguayo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "gregorio-dominguez-1938",
+    "firstName": "Gregorio",
+    "lastName": "Domínguez",
+    "born": "1938-09-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-paraguayo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "atilio-santiago-roldan-1938",
+    "firstName": "Atilio Santiago",
+    "lastName": "Roldán",
+    "born": "1938-10-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-paraguayo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "armando-jose-conti-1942",
+    "firstName": "Armando José",
+    "lastName": "Conti",
+    "born": "1942-02-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for deportivo-paraguayo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "dionisio-echeverria-1945",
+    "firstName": "Dionisio",
+    "lastName": "Echeverría",
+    "born": "1945-09-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-ferrocarril-midland 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 22.8 (START65-02)."
+  },
+  {
+    "id": "oscar-sosa-1942",
+    "firstName": "Oscar",
+    "lastName": "Sosa",
+    "born": "1942-01-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-ferrocarril-midland 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 22.8 (START65-02)."
+  },
+  {
+    "id": "isidro-kaufmann-1941",
+    "firstName": "Isidro",
+    "lastName": "Kaufmann",
+    "born": "1941-02-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-ferrocarril-midland 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 22.8 (START65-02)."
+  },
+  {
+    "id": "domingo-ramon-castro-1939",
+    "firstName": "Domingo Ramón",
+    "lastName": "Castro",
+    "born": "1939-08-26",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-ferrocarril-midland 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 22.8 (START65-02)."
+  },
+  {
+    "id": "valentin-mancini-1943",
+    "firstName": "Valentín",
+    "lastName": "Mancini",
+    "born": "1943-09-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-lamadrid-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "ovidio-barrionuevo-1937",
+    "firstName": "Ovidio",
+    "lastName": "Barrionuevo",
+    "born": "1937-07-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-lamadrid-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "gabriel-weber-1943",
+    "firstName": "Gabriel",
+    "lastName": "Weber",
+    "born": "1943-03-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-lamadrid-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "hector-hugo-vidal-1941",
+    "firstName": "Héctor Hugo",
+    "lastName": "Vidal",
+    "born": "1941-10-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-lamadrid-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "eduardo-miguel-ricci-1942",
+    "firstName": "Eduardo Miguel",
+    "lastName": "Ricci",
+    "born": "1942-11-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-mitre-sarandi-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 78.5 (START65-02)."
+  },
+  {
+    "id": "eduardo-moreno-1942",
+    "firstName": "Eduardo",
+    "lastName": "Moreno",
+    "born": "1942-11-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-mitre-sarandi-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 78.5 (START65-02)."
+  },
+  {
+    "id": "oscar-mancini-1941",
+    "firstName": "Oscar",
+    "lastName": "Mancini",
+    "born": "1941-11-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-mitre-sarandi-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 78.5 (START65-02)."
+  },
+  {
+    "id": "atilio-alvarez-1937",
+    "firstName": "Atilio",
+    "lastName": "Álvarez",
+    "born": "1937-03-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-mitre-sarandi-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 78.5 (START65-02)."
+  },
+  {
+    "id": "hugo-casas-1944",
+    "firstName": "Hugo",
+    "lastName": "Casas",
+    "born": "1944-06-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-san-martin-avellaneda-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "bartolome-bruno-1941",
+    "firstName": "Bartolomé",
+    "lastName": "Bruno",
+    "born": "1941-12-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-san-martin-avellaneda-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "norberto-toledo-1937",
+    "firstName": "Norberto",
+    "lastName": "Toledo",
+    "born": "1937-09-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-san-martin-avellaneda-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "teodoro-ruiz-1938",
+    "firstName": "Teodoro",
+    "lastName": "Ruiz",
+    "born": "1938-01-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for general-san-martin-avellaneda-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "leopoldo-sandoval-1940",
+    "firstName": "Leopoldo",
+    "lastName": "Sandoval",
+    "born": "1940-02-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for ituzaingo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "fabian-pellegrini-1942",
+    "firstName": "Fabián",
+    "lastName": "Pellegrini",
+    "born": "1942-07-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for ituzaingo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "francisco-javier-barbieri-1944",
+    "firstName": "Francisco Javier",
+    "lastName": "Barbieri",
+    "born": "1944-07-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for ituzaingo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "pascual-vega-1938",
+    "firstName": "Pascual",
+    "lastName": "Vega",
+    "born": "1938-05-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for ituzaingo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "enrique-avila-1937",
+    "firstName": "Enrique",
+    "lastName": "Ávila",
+    "born": "1937-10-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for juventud-de-bernal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "alfredo-luna-1942",
+    "firstName": "Alfredo",
+    "lastName": "Luna",
+    "born": "1942-02-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for juventud-de-bernal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "atilio-santiago-castro-1940",
+    "firstName": "Atilio Santiago",
+    "lastName": "Castro",
+    "born": "1940-05-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for juventud-de-bernal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "norberto-rodriguez-1939",
+    "firstName": "Norberto",
+    "lastName": "Rodríguez",
+    "born": "1939-01-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for juventud-de-bernal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "miguel-santana-1943",
+    "firstName": "Miguel",
+    "lastName": "Santana",
+    "born": "1943-10-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for juventud-unida-san-miguel-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 20.3 (START65-02)."
+  },
+  {
+    "id": "mario-vidal-1939",
+    "firstName": "Mario",
+    "lastName": "Vidal",
+    "born": "1939-05-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for juventud-unida-san-miguel-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 20.3 (START65-02)."
+  },
+  {
+    "id": "mario-alfredo-cuello-1941",
+    "firstName": "Mario Alfredo",
+    "lastName": "Cuello",
+    "born": "1941-05-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for juventud-unida-san-miguel-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 20.3 (START65-02)."
+  },
+  {
+    "id": "edgardo-pizarro-1940",
+    "firstName": "Edgardo",
+    "lastName": "Pizarro",
+    "born": "1940-11-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for juventud-unida-san-miguel-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 20.3 (START65-02)."
+  },
+  {
+    "id": "antonio-iturralde-1939",
+    "firstName": "Antonio",
+    "lastName": "Iturralde",
+    "born": "1939-01-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for la-paternal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 17.7 (START65-02)."
+  },
+  {
+    "id": "ramon-morales-1940",
+    "firstName": "Ramón",
+    "lastName": "Morales",
+    "born": "1940-07-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for la-paternal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 17.7 (START65-02)."
+  },
+  {
+    "id": "silvio-herrera-1938",
+    "firstName": "Silvio",
+    "lastName": "Herrera",
+    "born": "1938-01-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for la-paternal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 17.7 (START65-02)."
+  },
+  {
+    "id": "luis-zapata-1938",
+    "firstName": "Luis",
+    "lastName": "Zapata",
+    "born": "1938-06-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for la-paternal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 17.7 (START65-02)."
+  },
+  {
+    "id": "hector-zapata-1940",
+    "firstName": "Héctor",
+    "lastName": "Zapata",
+    "born": "1940-10-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
+  },
+  {
+    "id": "domingo-ramon-suarez-1939",
+    "firstName": "Domingo Ramón",
+    "lastName": "Suárez",
+    "born": "1939-01-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
+  },
+  {
+    "id": "carlos-alberto-pellegrini-1942",
+    "firstName": "Carlos Alberto",
+    "lastName": "Pellegrini",
+    "born": "1942-08-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
+  },
+  {
+    "id": "roque-antonio-escobar-1941",
+    "firstName": "Roque Antonio",
+    "lastName": "Escobar",
+    "born": "1941-09-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
+  },
+  {
+    "id": "delfor-campos-1945",
+    "firstName": "Delfor",
+    "lastName": "Campos",
+    "born": "1945-07-25",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for macabi-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "jose-luis-kaufmann-1945",
+    "firstName": "José Luis",
+    "lastName": "Kaufmann",
+    "born": "1945-04-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for macabi-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "mario-alfredo-coronel-1939",
+    "firstName": "Mario Alfredo",
+    "lastName": "Coronel",
+    "born": "1939-06-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for macabi-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "ricardo-daniel-etchegaray-1941",
+    "firstName": "Ricardo Daniel",
+    "lastName": "Etchegaray",
+    "born": "1941-08-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for macabi-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "carlos-alberto-colombo-1941",
+    "firstName": "Carlos Alberto",
+    "lastName": "Colombo",
+    "born": "1941-06-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for pirana-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 44.3 (START65-02)."
+  },
+  {
+    "id": "norberto-torres-1941",
+    "firstName": "Norberto",
+    "lastName": "Torres",
+    "born": "1941-02-18",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for pirana-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 44.3 (START65-02)."
+  },
+  {
+    "id": "hector-hugo-gimenez-1943",
+    "firstName": "Héctor Hugo",
+    "lastName": "Giménez",
+    "born": "1943-07-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for pirana-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 44.3 (START65-02)."
+  },
+  {
+    "id": "domingo-ramon-molina-1942",
+    "firstName": "Domingo Ramón",
+    "lastName": "Molina",
+    "born": "1942-11-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for pirana-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 44.3 (START65-02)."
+  },
+  {
+    "id": "angel-antonio-arias-1939",
+    "firstName": "Ángel Antonio",
+    "lastName": "Arias",
+    "born": "1939-12-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-tristan-suarez 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 19.0 (START65-02)."
+  },
+  {
+    "id": "jose-luis-cano-1942",
+    "firstName": "José Luis",
+    "lastName": "Cano",
+    "born": "1942-01-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-tristan-suarez 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 19.0 (START65-02)."
+  },
+  {
+    "id": "angel-antonio-costa-1940",
+    "firstName": "Ángel Antonio",
+    "lastName": "Costa",
+    "born": "1940-02-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-tristan-suarez 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 19.0 (START65-02)."
+  },
+  {
+    "id": "lorenzo-campos-1937",
+    "firstName": "Lorenzo",
+    "lastName": "Campos",
+    "born": "1937-02-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-tristan-suarez 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 19.0 (START65-02)."
+  },
+  {
+    "id": "faustino-godoy-1939",
+    "firstName": "Faustino",
+    "lastName": "Godoy",
+    "born": "1939-12-01",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for victoriano-arenas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "genaro-barrionuevo-1942",
+    "firstName": "Genaro",
+    "lastName": "Barrionuevo",
+    "born": "1942-12-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for victoriano-arenas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "luis-sosa-1943",
+    "firstName": "Luis",
+    "lastName": "Sosa",
+    "born": "1943-12-10",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for victoriano-arenas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "roberto-oscar-giordano-1939",
+    "firstName": "Roberto Oscar",
+    "lastName": "Giordano",
+    "born": "1939-12-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for victoriano-arenas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   }
 ]
