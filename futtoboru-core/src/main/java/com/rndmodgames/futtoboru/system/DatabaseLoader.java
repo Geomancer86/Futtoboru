@@ -107,6 +107,8 @@ public class DatabaseLoader {
     private Set<String> laterClubs = new HashSet<>();
     /** People already given to a squad at load (a second listing gets a copy), over both squad passes */
     private Set<String> squadListed = new HashSet<>();
+    /** START65-09: each start-season squad's own posts (its {@code manager} and {@code president}), by club data id */
+    private Map<String, SquadPosts> squadPosts = new HashMap<>();
     private Set<String> squadGrounds = new HashSet<>();
     private HashMap<String, Season> seasonsByDataId = new HashMap<>();
     private HashMap<String, Continent> continentsByDataId = new HashMap<>();
@@ -502,6 +504,7 @@ public class DatabaseLoader {
         laterSquadSeasons = new ArrayList<>();
         laterClubs = new HashSet<>();
         squadListed = new HashSet<>();
+        squadPosts = new HashMap<>();
         squadGrounds = new HashSet<>();
         competitions = new ArrayList<>();
         continents = new ArrayList<>();
@@ -912,6 +915,12 @@ public class DatabaseLoader {
                 if (country == null) {
                     continue; // unknown country (reported by GameData)
                 }
+                if (shellCalendar(c)) {
+                    // START65-09: an entry with no rules of its own (the 1965-66 England shell, notes only) is no own
+                    // calendar: read as one it took the code defaults, FA Cup included, and moved the FA Cup of every
+                    // English career (an 1888 start too) onto a country calendar (NationalCups.ownCalendar)
+                    continue;
+                }
                 final int at = n;
                 com.rndmodgames.futtoboru.engine.temporal.CalendarRules rules =
                         com.rndmodgames.futtoboru.engine.temporal.CalendarRules.read(c,
@@ -946,6 +955,16 @@ public class DatabaseLoader {
         com.rndmodgames.futtoboru.engine.cup.NeutralVenues.install(neutral);
         useContractYear(data);
         Log.info(Log.DATA_LOADING, "Season calendars: " + calendars.keySet() + "; neutral grounds: " + neutral.keySet());
+    }
+
+    /** START65-09: true for a {@code countryCalendars} entry that holds nothing but its country, notes and sources */
+    static boolean shellCalendar(com.badlogic.gdx.utils.JsonValue entry) {
+        for (com.badlogic.gdx.utils.JsonValue f = entry == null ? null : entry.child; f != null; f = f.next) {
+            if (!"country".equals(f.name) && !"notes".equals(f.name) && !"sources".equals(f.name)) {
+                return false;
+            }
+        }
+        return true;
     }
 
     /**
@@ -1763,6 +1782,18 @@ public class DatabaseLoader {
         return before != null ? before : after;
     }
 
+    /**
+     * START65-09: a squad's own posts in the data: the man in its top post, its chairman (both people.json records,
+     * sourced or labelled placeholders) and its yearly wage bill in its own money; any of them may be null.
+     */
+    public record SquadPosts(Person manager, Person president, java.math.BigDecimal wageBill) {
+    }
+
+    /** START65-09: the posts the start season's squad of this club (data id) names, or null when it names none */
+    public SquadPosts getSquadPosts(String clubDataId) {
+        return clubDataId == null ? null : squadPosts.get(clubDataId);
+    }
+
     /** SCO-1890: true when the club (data id) enters the world on a later founding day, not at the start. */
     public boolean entersLater(String clubDataId) {
         return clubDataId != null && laterClubs.contains(clubDataId);
@@ -1805,6 +1836,13 @@ public class DatabaseLoader {
             // G-12a: a squad's own balance, else its standing's starting balance (economy.json)
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
                     : startingBalance(startYear, club.getDataId(), leagueClubs.contains(club.getDataId())));
+
+            // START65-09: the squad's own top post and chairman (people.json), for the start (PackPosts)
+            if (sq.ref("manager") != null || sq.ref("president") != null) {
+                squadPosts.put(club.getDataId(), new SquadPosts(personsByDataId.get(sq.ref("manager")),
+                        personsByDataId.get(sq.ref("president")),
+                        sq.has("wageBill") ? sq.decimal("wageBill") : null));
+            }
 
             // Ground
             if (sq.ref("ground") != null) {
@@ -1947,9 +1985,14 @@ public class DatabaseLoader {
             }
             // FIX-STOKE: reserves on expenses, a League club's wages within what its ground takes (no draw)
             boolean league = leagueClubs.contains(club.getDataId());
-            com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fit(club, band,
-                    com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear), band.getStanding()),
-                    league ? leagueClubs.size() - 1 : 0);
+            if (sq.has("wageBill")) { // START65-09: the squad's own yearly bill (1965-66 pack) sets its wages
+                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fitToBill(club, band, sq.decimal("wageBill"));
+            } else {
+                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fit(club, band,
+                        com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear),
+                                band.getStanding()),
+                        league ? leagueClubs.size() - 1 : 0);
+            }
 
             if (only == null) {
                 season.getClubs().add(club); // SCO-1890: a later club is no start-season club
