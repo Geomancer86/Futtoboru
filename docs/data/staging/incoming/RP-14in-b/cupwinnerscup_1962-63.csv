@@ -1,0 +1,49 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+PR,,rangers,sevilla-fc,4,0,,,https://www.rsssf.org/ec/ec196263.html
+PR,,sevilla-fc,rangers,2,0,,,https://www.rsssf.org/ec/ec196263.html
+PR,,lausanne-sports,sparta-rotterdam,3,0,,,https://www.rsssf.org/ec/ec196263.html
+PR,,sparta-rotterdam,lausanne-sports,4,2,,,https://www.rsssf.org/ec/ec196263.html
+PR,,bangor-city-1962,ssc-napoli,2,0,,,https://www.rsssf.org/ec/ec196263.html
+PR,,ssc-napoli,bangor-city-1962,3,1,,,https://www.rsssf.org/ec/ec196263.html
+PR-PO,,bangor-city-1962,ssc-napoli,1,2,,London (Highbury),"https://www.rsssf.org/ec/ec196263.html ; play-off at a neutral ground, first-named team listed as home"
+PR,,ujpest-fc,zaglebie-sosnowiec,5,0,,,https://www.rsssf.org/ec/ec196263.html
+PR,,zaglebie-sosnowiec,ujpest-fc,0,0,,,https://www.rsssf.org/ec/ec196263.html
+PR,,ofk-belgrade,sc-chemie-halle-1962,2,0,,,https://www.rsssf.org/ec/ec196263.html
+PR,,sc-chemie-halle-1962,ofk-belgrade,3,3,,,https://www.rsssf.org/ec/ec196263.html
+PR,,saint-etienne,vitoria-futebol-clube-setubal,1,1,,,https://www.rsssf.org/ec/ec196263.html
+PR,,vitoria-futebol-clube-setubal,saint-etienne,0,3,,,https://www.rsssf.org/ec/ec196263.html
+PR,,cs-alliance-dudelange-1962,b1913-1965,1,1,,Esch-sur-Alzette,https://www.rsssf.org/ec/ec196263.html ; first leg played in Esch
+PR,,b1913-1965,cs-alliance-dudelange-1962,8,1,,,https://www.rsssf.org/ec/ec196263.html
+PR,,steaua-bucuresti,botev-plovdiv,3,2,,,https://www.rsssf.org/ec/ec196263.html
+PR,,botev-plovdiv,steaua-bucuresti,5,1,,,https://www.rsssf.org/ec/ec196263.html
+R1,,tottenham-hotspur,rangers,5,2,,,https://www.rsssf.org/ec/ec196263.html
+R1,,rangers,tottenham-hotspur,2,3,,,https://www.rsssf.org/ec/ec196263.html
+R1,,lausanne-sports,slovan-bratislava,1,1,,,https://www.rsssf.org/ec/ec196263.html
+R1,,slovan-bratislava,lausanne-sports,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,ujpest-fc,ssc-napoli,1,1,,,https://www.rsssf.org/ec/ec196263.html
+R1,,ssc-napoli,ujpest-fc,1,1,,,https://www.rsssf.org/ec/ec196263.html
+R1-PO,,ujpest-fc,ssc-napoli,1,3,,Lausanne,"https://www.rsssf.org/ec/ec196263.html ; play-off at a neutral ground, first-named team listed as home"
+R1,,ofk-belgrade,portadown,5,1,,,https://www.rsssf.org/ec/ec196263.html
+R1,,portadown,ofk-belgrade,3,2,,,https://www.rsssf.org/ec/ec196263.html ; second leg played in Belfast
+R1,,saint-etienne,1-fc-nuernberg,0,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,1-fc-nuernberg,saint-etienne,3,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,grazer-ak,b1913-1965,1,1,,,https://www.rsssf.org/ec/ec196263.html
+R1,,b1913-1965,grazer-ak,5,3,,,https://www.rsssf.org/ec/ec196263.html
+R1,,shamrock-rovers,botev-plovdiv,0,4,,,https://www.rsssf.org/ec/ec196263.html
+R1,,botev-plovdiv,shamrock-rovers,1,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,athletic-club-de-madrid,hibernians-fc,4,0,,,https://www.rsssf.org/ec/ec196263.html
+R1,,hibernians-fc,athletic-club-de-madrid,0,1,,Gzira,https://www.rsssf.org/ec/ec196263.html ; second leg played in Gzira
+QF,,slovan-bratislava,tottenham-hotspur,2,0,,,https://www.rsssf.org/ec/ec196263.html
+QF,,tottenham-hotspur,slovan-bratislava,6,0,,,https://www.rsssf.org/ec/ec196263.html
+QF,,ofk-belgrade,ssc-napoli,2,0,,,https://www.rsssf.org/ec/ec196263.html
+QF,,ssc-napoli,ofk-belgrade,3,1,,,https://www.rsssf.org/ec/ec196263.html
+QF-PO,,ofk-belgrade,ssc-napoli,3,1,,Marseille,"https://www.rsssf.org/ec/ec196263.html ; play-off at a neutral ground, first-named team listed as home"
+QF,,1-fc-nuernberg,b1913-1965,1,0,,,https://www.rsssf.org/ec/ec196263.html
+QF,,b1913-1965,1-fc-nuernberg,0,6,,Augsburg,https://www.rsssf.org/ec/ec196263.html ; second leg played in Augsburg
+QF,,botev-plovdiv,athletic-club-de-madrid,1,1,,,https://www.rsssf.org/ec/ec196263.html
+QF,,athletic-club-de-madrid,botev-plovdiv,4,0,,,https://www.rsssf.org/ec/ec196263.html
+SF,,ofk-belgrade,tottenham-hotspur,1,2,,,https://www.rsssf.org/ec/ec196263.html
+SF,,tottenham-hotspur,ofk-belgrade,3,1,,,https://www.rsssf.org/ec/ec196263.html
+SF,,1-fc-nuernberg,athletic-club-de-madrid,2,1,,,https://www.rsssf.org/ec/ec196263.html
+SF,,athletic-club-de-madrid,1-fc-nuernberg,2,0,,,https://www.rsssf.org/ec/ec196263.html
+F,1963-05-15,tottenham-hotspur,athletic-club-de-madrid,5,1,49000,"Feijenoord Stadium, Rotterdam",https://www.rsssf.org/ec/ec196263.html
