@@ -95,6 +95,8 @@ public final class Regens {
     /** RG-14, REGENS.md §12 / Q-P5-1 default: the ages a boy is noted at */
     public static final int BOY_YOUNGEST = 14; // placeholder (D30)
     public static final int BOY_OLDEST = 16; // placeholder (D30)
+    /** the age a boy reaches the pools (Q-P5-6: 17 stays the signing age) */
+    public static final int BOY_PRO_AGE = 17;
     /** placeholder (D30): how much of the man's body a boy of 14 has, and what he gains each year */
     static final double BOY_SCALE_AT_14 = 0.6; // placeholder (D30)
     static final double BOY_SCALE_STEP = 0.1; // placeholder (D30)
@@ -525,6 +527,30 @@ public final class Regens {
             }
         }
         rederive(p);
+    }
+
+    /**
+     * RG-15: a year older on 1 May. His age rises (17 at most here: RG-17 takes a boy of 17 to the pools) and his
+     * attributes follow the age scale of {@link #scaleToAge}: each moves from the old factor to the new one.
+     */
+    public static void growBoy(Boy boy) {
+        int old = boy.getAge();
+        int age = Math.min(BOY_PRO_AGE, old + 1);
+        if (age == old || boy.getPlayer() == null) {
+            boy.setAge(age);
+            return;
+        }
+        double from = Math.min(1.0, BOY_SCALE_AT_14 + BOY_SCALE_STEP * (old - BOY_YOUNGEST));
+        double to = Math.min(1.0, BOY_SCALE_AT_14 + BOY_SCALE_STEP * (age - BOY_YOUNGEST));
+        Player p = boy.getPlayer();
+        for (String a : RegenProfiles.SHAPE_ATTRIBUTES) {
+            Float v = RegenProfiles.attribute(p, a);
+            if (v != null && !DERIVED.contains(a)) {
+                set(p, a, (float) Math.max(3, Math.round(3 + (v - 3) * to / from)));
+            }
+        }
+        rederive(p);
+        boy.setAge(age);
     }
 
     /** the derived attributes again after a body (dribbling, football sense) */
