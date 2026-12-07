@@ -1305,6 +1305,18 @@ public class DatabaseLoader {
      * a man with no entry gets only the base of his club's band. Deterministic, same value for every club that sees him.
      */
     public static void applyFame(Person person, String standing, GameData.SquadRating rating) {
+        applyFame(person, standing, rating, null);
+    }
+
+    /** START65-15: as above; a man with no rating entry takes the caps and honours of the squad's {@code fame} table. */
+    public static void applyFame(Person person, String standing, GameData.SquadRating rating, GameData.Evidence fame) {
+        if (person != null && rating == null && fame != null) {
+            person.setReputation(com.rndmodgames.futtoboru.system.generators.PlayerFame.reputation(standing,
+                    new com.rndmodgames.futtoboru.system.generators.PlayerFame.Facts(0, 0, 0,
+                            fame.caps() == null ? 0 : fame.caps(),
+                            fame.honours() == null ? java.util.List.of() : fame.honours(), false), null));
+            return;
+        }
         if (person == null) {
             return;
         }
@@ -1702,6 +1714,7 @@ public class DatabaseLoader {
         Map<String, Position> positions = data.squadPositions(sq);
         Map<String, GameData.SquadRating> ratings = "off".equals(System.getProperty("futtoboru.ratings"))
                 ? java.util.Collections.emptyMap() : data.squadRatings(sq);
+        Map<String, GameData.Evidence> fameOf = data.squadFame(sq); // START65-15
         int year = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(day.toLocalDate());
         for (String personId : sq.refs("players")) {
             Person canonical = personsByDataId.get(personId);
@@ -1733,7 +1746,7 @@ public class DatabaseLoader {
             }
             applyFame(person, com.rndmodgames.futtoboru.data.ContractBand.forClub(getContractBands(year), clubDataId,
                     seasonLeagueClubs.getOrDefault(year, java.util.Set.of()).contains(clubDataId)).getStanding(),
-                    rating); // RG-2
+                    rating, fameOf.get(personId)); // RG-2
             out.add(player);
         }
         com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(out);
@@ -1872,6 +1885,7 @@ public class DatabaseLoader {
             // -Dfuttoboru.ratings=off ignores them (to compare with the generated squads)
             Map<String, GameData.SquadRating> ratings = "off".equals(System.getProperty("futtoboru.ratings"))
                     ? java.util.Collections.emptyMap() : data.squadRatings(sq);
+            Map<String, GameData.Evidence> fameOf = data.squadFame(sq); // START65-15
             com.rndmodgames.futtoboru.data.ContractBand band = com.rndmodgames.futtoboru.data.ContractBand.forClub(
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
             // RULE-WAGE: a League club's squad starts within the maximum wage (none before 1901)
@@ -1912,7 +1926,7 @@ public class DatabaseLoader {
                     com.rndmodgames.futtoboru.system.generators.RatingProfile.apply(player, player.getPosition(),
                             rating.tier(), rating.roles(), rng.fork("player:" + person.getId()).fork("rating"));
                 }
-                applyFame(person, band.getStanding(), rating); // RG-2
+                applyFame(person, band.getStanding(), rating, fameOf.get(personId)); // RG-2
                 if (rating != null) {
                     ratedMen.put(player, personId);
                     player.setRatingBasis(basisOf(rating)); // RAT-E8: the page's "why" line
