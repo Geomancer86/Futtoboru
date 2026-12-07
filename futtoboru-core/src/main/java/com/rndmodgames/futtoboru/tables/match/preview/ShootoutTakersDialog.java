@@ -9,7 +9,6 @@ import java.util.function.Function;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisDialog;
-import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
@@ -57,7 +56,7 @@ public final class ShootoutTakersDialog extends VisDialog {
 
         VisTable body = new VisTable(true);
         body.add(new WrapLabel(LanguageModLoader.getValue("er66_09_takers_hint")))
-                .width(UiTheme.size("text.wrap.narrow")).left().row();
+                .width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).left().row();
         rows.top().left();
         VisScrollPane scroll = new VisScrollPane(rows);
         scroll.setName(LIST);
@@ -126,7 +125,7 @@ public final class ShootoutTakersDialog extends VisDialog {
         rows.clearChildren();
         for (int i = 0; i < order.size(); i++) {
             final int at = i;
-            VisLabel label = new VisLabel(LanguageModLoader.format("er66_09_takers_row", i + 1, name.apply(order.get(i))));
+            WrapLabel label = new WrapLabel(LanguageModLoader.format("er66_09_takers_row", i + 1, name.apply(order.get(i))));
             label.setName(ROW + i);
             if (i < com.rndmodgames.futtoboru.engine.cup.PenaltyShootout.KICKS) {
                 label.setColor(UiTheme.color("text.heading")); // the five who kick before sudden death
