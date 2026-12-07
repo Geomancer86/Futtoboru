@@ -75,6 +75,8 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
     clubs = clubs + new
     pct = gen_fill.load_strength(strength)
     pool = names.load(COUNTRY)
+    firsts = {n for d in pool["decades"] for n in d["firstNames"]}
+    lasts = {n for d in pool["decades"] for n in d["lastNames"]}
     people = _read(staging / "people.json")
     taken = {p["id"] for p in people}
     core_people = fill_squad.CORE / "people.json"
@@ -83,6 +85,18 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
     sq_path = staging / "seasons" / SEASON / "squads.json"
     squads = _read(sq_path)
     rows = {r["club"]: r for r in squads}
+    # FIX-REUSE-POOL: an earlier run's filler whose first or last name the game's pool no longer holds (a rebuilt pool bars a
+    # sourced man's names) is dropped, so his slot is redrawn below from the current pool; everyone else stays untouched
+    off = {p["id"] for p in people if gen_fill.is_generated(p) and p.get("country") == COUNTRY and "ARG65-02" in p.get("notes", "")
+           and not (p.get("firstName") in firsts and p.get("lastName") in lasts)}
+    if off:
+        people[:] = [p for p in people if p["id"] not in off]
+        for r in squads:
+            r["players"] = [m for m in r["players"] if m not in off]
+            for k in ("positions", "ratings"):
+                for m in off & set(r.get(k) or {}):
+                    del r[k][m]
+        taken -= off
     out = {}
     for club in clubs:
         row = rows.get(club)
