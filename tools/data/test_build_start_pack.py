@@ -627,3 +627,59 @@ def test_free_agents_keep_last_builds_men_whatever_the_name_pools_say(tmp_path):
     prev = [{"id": f"m{i}-1940", "firstName": f"m{i}", "lastName": "y", "generated": True} for i in range(n)]
     got = bsp.free_agents("1965-66", {"a"}, set(), root, staging, prev)
     assert [r["id"] for r in got] == [r["id"] for r in prev]
+
+
+def test_a_name_pool_change_between_builds_keeps_generated_men_and_new_slots_draw_new(tmp_path, monkeypatch):
+    """FIX-BUILD-CHURN: the builder's own fill step (reuse_generated + _fill, as build() runs it) on a tiny staging:
+    build 1 draws 6 men; the name pool then changes; build 2 keeps all 6 (same ids and names, so nothing is retired);
+    a club needing 9 keeps the 6 and draws only 3; a shorter squad keeps the first men and the last slots are gone."""
+    import copy
+    staging = tmp_path / "staging"
+    (staging / "seasons" / "1965-66").mkdir(parents=True)
+    (staging / "clubs.json").write_text(json.dumps([{"id": "tiny-fc", "country": "england"}]), encoding="utf-8")
+    (staging / "people.json").write_text("[]", encoding="utf-8")
+    (staging / "seasons" / "1965-66" / "squads.json").write_text("[]", encoding="utf-8")
+    real = bsp.fill_squad.names.load("england")
+
+    def pool_a(_country, *a, **k):
+        return real
+
+    def pool_b(_country, *a, **k):  # the rebuilt pool: 20 surnames gone from every decade, 20 new ones
+        p = copy.deepcopy(real)
+        for dec in p["decades"] if isinstance(p, dict) else p[0]["decades"]:
+            ln = dec["lastNames"]
+            for k_ in list(ln)[:20]:
+                del ln[k_]
+            for i in range(20):
+                ln[f"Scratchname{i}"] = 5
+        return p
+
+    def build(pool, need, prev_squads, prev_people):
+        monkeypatch.setattr(bsp.fill_squad.names, "load", pool)
+        sq = {"club": "tiny-fc", "players": []}
+        kept = bsp.reuse_generated("tiny-fc", need, sq, prev_squads, prev_people, set(prev_people), set(), set())
+        men, squad = list(kept["people"]), {"club": "tiny-fc", "players": list(kept["players"]),
+                                           "positions": dict(kept["positions"]), "ratings": dict(kept["ratings"])}
+        if need > len(men):
+            row = {"club": "tiny-fc", "players": list(kept["players"]), "positions": dict(kept["positions"])}
+            batch = bsp._fill(row, "1965-66", len(row["players"]) + need - len(men), staging, {r["id"] for r in men})
+            men += batch["people"]
+            squad["players"] += batch["squad"]["players"]
+            squad["positions"].update(batch["squad"]["positions"])
+            squad["ratings"].update(batch["squad"]["ratings"])
+        return men, squad
+
+    men1, squad1 = build(pool_a, 6, [], {})
+    assert len(men1) == 6
+    prev_people = {r["id"].lower(): r for r in men1}
+    men2, squad2 = build(pool_b, 6, [squad1], prev_people)
+    assert [(r["id"], r["firstName"], r["lastName"]) for r in men2] == [(r["id"], r["firstName"], r["lastName"]) for r in men1]
+    assert squad2 == squad1, "same men, positions and ratings: nothing retired, nothing to number"
+    men3, squad3 = build(pool_b, 9, [squad1], prev_people)
+    assert squad3["players"][:6] == squad1["players"] and len(squad3["players"]) == 9
+    assert len({r["id"] for r in men3}) == 9, "only the 3 new slots are drawn"
+    men4, squad4 = build(pool_b, 4, [squad1], prev_people)
+    assert squad4["players"] == squad1["players"][:4], "the slots that are gone drop the last men (retired by the build)"
+    # without the reuse (the old behaviour) the new pool gives other men
+    redrawn, _ = build(pool_b, 6, [], {})
+    assert {r["id"] for r in redrawn} != {r["id"] for r in men1}
