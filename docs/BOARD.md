@@ -15,7 +15,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | 1965 start track (D76, plan `docs/design/START_1965.md`; WS 1965 PM session): START65-01..06, TAC65-01..05/08/09, ARG65-01..04, CONT-01/04/05, RG-1a/1b in flight, then the rest of START65/TAC65/ARG65 + RG-2/3a/3b. B3 takes none of these cards (claims recorded late by WS PM, 6 Dec) | WORKSTATION | `ws/START65-*`, `ws/TAC65-*`, `ws/ARG65-*`, `ws/CONT-0*`, `ws/RG-1*` | 2026-12-06 |
-| POL-01 (bug, B3 next v2 #1): friendlies get their own laws (era default, home club's country) in EraRules reads, instant + ECS, so the League substitute rule stops reaching them | BOOK3PRO | `b3/POL-01` | 2026-12-06 |
 | POL-02 (bug, B3 next v2 #2): GroundRent / StartingTerms estimates read the 1888 subscriptions in economy.json in every era: read the dated economy rows | BOOK3PRO | `b3/POL-02` | 2026-12-06 |
 | POL-03 (bug, B3 next v2 #3, Opus/save): news letters share the game id counter with matches (PARITY-IDS): own counter, old saves load, goldens re-pinned once | BOOK3PRO | `b3/POL-03` | 2026-12-06 |
 
