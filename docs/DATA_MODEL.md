@@ -661,6 +661,8 @@ and the chosen archives' profiles join the career's pool once at start (saved wi
   `full-back`), `roles` (strings), `peakAge` (15-45), `arc` (early, prime, late; else from `peakAge`), `temperament`,
   `constitution`, `fame` (0-100), `dataId` (a sourced person: shares his cooldown and is skipped while he plays or when
   the world holds his own profile). A bad profile is skipped with a warning; the rest load.
+- RG-12: Settings → World "Export this world's archive" writes this schema from a career's retired men
+  (`engine/regen/RegenArchiveExport`, folder `world-<club>-<season>-<seed>`).
 
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |
