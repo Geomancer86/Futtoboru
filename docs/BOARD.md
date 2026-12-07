@@ -20,7 +20,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-PITCH65 (B3 next v2 #14; ECS): ECS pitch and nets read the scoped laws for every competition (ER65-01b covered League/FA Cup/Scottish only) | BOOK3PRO | `b3/ENG-PITCH65` | 2026-12-07 |
 | FIX-LINDEBT3 (D31): AiSigningRateTest red on develop again - 'Linfield slides into debt season on season' (FIX-LINDEBT2 had cured it) | BOOK3PRO | `b3/FIX-LINDEBT3` | 2026-12-07 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
-| FU-FLOODLIT (B3 next #1): grounds with floodlights start with GroundWorks.FLOODLIGHTS built, so they show pylons and host evening games | BOOK3PRO | `b3/FU-FLOODLIT` | 2026-12-07 |
+| FU-SUCCESSOR (B3 next #2): LivingHistoryData.owner + AuthorityOverview.countryOf follow StatesByDate.countryIdOn | BOOK3PRO | `b3/FU-SUCCESSOR` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -31,7 +31,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 2 | FU-SUCCESSOR | LivingHistoryData.owner and AuthorityOverview.countryOf follow StatesByDate.countryIdOn (dfb-1950 reads germany after 3 Oct 1990 everywhere, POL-04 gap) | Sonnet | POL-04 log |
 | 3 | FU-LEVYTAG | ECO-12's levy share gets its own ledger tag, so the POL-09 pools/TV forecast excludes it | Sonnet | POL-09 log |
 | 4 | FU-PRACTICEWATCH | the TS-01 practice game can be watched: resolve it through TrialScenes PRACTICE_GAME (both sides built in scenes()) on the TS-03 ground | Sonnet | TS-01/TS-03 logs |
 
