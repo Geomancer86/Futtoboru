@@ -112,6 +112,12 @@ public final class Honours {
         add(man, year, TITLE, clubId, club);
     }
 
+    /** ER66-06b: the club won a title of a split year (the Metropolitano, the Nacional): its secretary's honour */
+    public static void titleWon(SaveGame game, Club club) {
+        add(topPostOf(game, club), yearNow(game), TITLE, club == null ? null : club.getId(),
+                club == null ? null : club.getName());
+    }
+
     /** the club won a cup: its secretary's honour */
     public static void cupWon(SaveGame game, Club club) {
         add(topPostOf(game, club), yearNow(game), CUP, club == null ? null : club.getId(),

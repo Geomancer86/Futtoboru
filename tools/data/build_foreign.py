@@ -27,6 +27,12 @@ OUT = RESOURCES / "foreign" / "argentina.csv"
 GAMEDATA = RESOURCES / "gamedata"
 ARGENTINA = "argentine-primera-division"
 NUMBERS = ("played", "won", "drawn", "lost", "gf", "ga", "points")
+# ER66-06b (Q-ER66-7): from 1967 Argentina's year is two tournaments, researched as <kind>_<YEAR>_argentina-metropolitano
+# and <kind>_<YEAR>_argentina-nacional; the Metropolitano is the year's season (m/p/t lines), the Nacional its second
+# (nm/np/nt lines, the same fields; ForeignLeagues skips a prefix it does not read). A plain _argentina file of a split
+# year is not read.
+SPLIT_FROM = 1967
+SPLIT_PARTS = (("metropolitano", ""), ("nacional", "n"))
 
 
 def read_csv(path):
@@ -105,6 +111,29 @@ def season_lines(data, key, label, y, legacy):
     return body, used
 
 
+def split_years(data, key):
+    """ER66-06b: -> the split years (1967 on) with a results file of either tournament."""
+    years = set()
+    for part, _ in SPLIT_PARTS:
+        years |= {y for y, lab in season_files(data, f"{key}-{part}").items()
+                  if y >= SPLIT_FROM and (data / f"results_{lab}_{key}-{part}.csv").exists()}
+    return years
+
+
+def split_lines(data, key, y, legacy):
+    """ER66-06b: -> (body lines, club ids used) of one split year: the Metropolitano, then the Nacional (prefix n)."""
+    body, used = [], set()
+    for part, prefix in SPLIT_PARTS:
+        k = f"{key}-{part}"
+        label = season_files(data, k).get(y)
+        if label is None:
+            continue
+        lines, u = season_lines(data, k, label, y, legacy)
+        body += [prefix + line for line in lines]
+        used |= u
+    return body, used
+
+
 def build_league(entry, data=DATA, names=None, history=None):
     """-> the CSV text of one manifest entry."""
     keys = entry.get("data") or [entry["country"]]
@@ -116,9 +145,19 @@ def build_league(entry, data=DATA, names=None, history=None):
     if legacy:
         files = {k: {y: lab for y, lab in v.items() if (data / f"results_{lab}_{k}.csv").exists()}
                  for k, v in files.items()}
-    years = sorted({y for v in files.values() for y in v})
+    split = {y for k in keys for y in split_years(data, k)} if legacy else set()
+    years = sorted({y for v in files.values() for y in v} | split)
     body, used, ys, from_keys = [], set(), [], []
     for y in years:
+        if legacy and y >= SPLIT_FROM:  # ER66-06b: the two tournaments' files, never the plain year's
+            for k in keys:
+                lines, u = split_lines(data, k, y, legacy)
+                if lines:
+                    body += lines
+                    used |= u
+                    ys.append(y)
+                    break
+            continue
         for k in keys:
             if y in files[k]:
                 lines, u = season_lines(data, k, files[k][y], y, legacy)
