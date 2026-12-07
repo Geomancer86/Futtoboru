@@ -20,7 +20,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIX-LINDEBT3 (D31): AiSigningRateTest red on develop again - 'Linfield slides into debt season on season' (FIX-LINDEBT2 had cured it) | BOOK3PRO | `b3/FIX-LINDEBT3` | 2026-12-07 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | GALA-01 (B3 next #5): daytime galas - occasions.json, gate bonus/costs, 'Gala and display' on the arrange form, AI galas | BOOK3PRO | `b3/GALA-01` | 2026-12-07 |
-| FIX-CAP65b (D31): develop red test_fill_grounds::test_live_1965_capacities_match_setup (roker-park, city-ground-nottingham, oakwell) | BOOK3PRO | `b3/FIX-CAP65b` | 2026-12-07 |
+| VIEW-QPICK (B3 next #6): first-launch viewer benchmark suggests a graphics quality, shown on Settings > Match | BOOK3PRO | `b3/VIEW-QPICK` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -32,7 +32,6 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
 | 3 | VIEW-SUBS | substitutes in the viewer (1965+): bench/dugout per side, the sub walks on and the replaced man off at a dead ball, caption; view only (MatchWatchView hook: ask WS, TAC65 lock) | Sonnet | START_1965 TAC65; MATCH_VIEWER_PLAN 3 rows 25/27 |
-| 6 | VIEW-QPICK | first-launch viewer benchmark suggests a graphics quality, shown on Settings > Match | Sonnet | MATCH_VIEWER_PLAN 2.4, 7 Q8 |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
