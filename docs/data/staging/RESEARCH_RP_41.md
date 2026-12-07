@@ -10,3 +10,8 @@ Honours kinds: champion (top league), cup-winner, cup-finalist, international-tr
 Counts: England: all 22 WC men have a row; 16 with a capsTo figure (Banks 14, Wilson 29, Stiles 0, Charlton 56, J Charlton 0, Moore 26, Ball 0, Greaves 42, Hurst 0, Peters 0, Springett 30, Bonetti 0, Byrne 1, Hunter 0, Callaghan 0, Eastham 12), 6 null (Cohen, Connelly, Armfield, Flowers, Paine, Hunt). Scotland 11 rows (Baxter 24, Law 28, St John 20, McNeill 13, Johnstone 2, Yeats 1, Bremner 0, Murdoch 0; Gilzean, A Young, A Scott null). Argentina 1 row (Ferreiro, caps null).
 
 Gaps: other England internationals capped 1960-66 in staged squads (e.g. Bobby Smith, Peter Thompson, Joe Baker, Tambling) were not reached; Scots Bobby Collins (page URL guesses 404), McCreadie, Gemmell, Lennox, Simpson, Beattie, Wallace and others not reached; Argentina: the staged 1965 squads for Boca, River, Racing, San Lorenzo etc. hold generated filler ids, so the real internationals (Rattin, Roma, Marzolini, Perfumo, Onega, Artime, Albrecht...) have no staged person id and are NOT matched by name; only Ferreiro is a real staged id. Greaves' Tottenham honours come from article text (honours section partly unread). Eastham's by-year table (18) disagrees with his infobox (19).
+
+## Fold (RP-41, 2026-12-06)
+- `incoming/RP-41/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_honours_RP-41.json`: 34 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
