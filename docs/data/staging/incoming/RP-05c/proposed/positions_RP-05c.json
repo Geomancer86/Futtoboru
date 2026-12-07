@@ -1,0 +1,148 @@
+{
+  "_comment": "RP-05c: positions from the Wikipedia club list pages (GK/FW/FB/HB only).",
+  "rows": [
+    {
+      "person": "tony-moor-1940",
+      "nameAsPrinted": "Tony Moor",
+      "club": "darlington",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Darlington_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "joe-jacques-1944",
+      "nameAsPrinted": "Joe Jacques",
+      "club": "darlington",
+      "season": "1965-66",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Darlington_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "trevor-atkinson-1942",
+      "nameAsPrinted": "Trevor Atkinson",
+      "club": "darlington",
+      "season": "1965-66",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Darlington_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "tommy-northcott-1931",
+      "nameAsPrinted": "Tommy Northcott",
+      "club": "torquay-united",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "robin-stubbs-1941",
+      "nameAsPrinted": "Robin Stubbs",
+      "club": "torquay-united",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "john-fowler-1933",
+      "nameAsPrinted": "John Fowler",
+      "club": "colchester-united",
+      "season": "1965-66",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "mike-grice-1931",
+      "nameAsPrinted": "Mike Grice",
+      "club": "colchester-united",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "reg-stratton-1939",
+      "nameAsPrinted": "Reg Stratton",
+      "club": "colchester-united",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "peter-bullock-1941",
+      "nameAsPrinted": "Peter Bullock",
+      "club": "colchester-united",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "barry-dyson-1942",
+      "nameAsPrinted": "Barry Dyson",
+      "club": "tranmere-rovers",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Tranmere_Rovers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "harry-leyland-1930",
+      "nameAsPrinted": "Harry Leyland",
+      "club": "tranmere-rovers",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Tranmere_Rovers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "john-manning-1940",
+      "nameAsPrinted": "John Manning",
+      "club": "tranmere-rovers",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Tranmere_Rovers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "roy-sinclair-1944",
+      "nameAsPrinted": "Roy Sinclair",
+      "club": "tranmere-rovers",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Tranmere_Rovers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    }
+  ]
+}

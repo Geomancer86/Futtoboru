@@ -1,0 +1,60 @@
+[
+  {
+    "club": "darlington",
+    "players": [
+      "ron-greener-1934",
+      "john-peverell-1941",
+      "alan-sproates-1944",
+      "tony-moor-1940",
+      "les-o-neill-1943",
+      "brian-keeble-1938",
+      "joe-jacques-1944",
+      "trevor-atkinson-1942",
+      "george-mcgeachie-1939",
+      "ray-yeoman-1934"
+    ],
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Darlington_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "torquay-united",
+    "players": [
+      "tommy-northcott-1931",
+      "colin-bettany-1932",
+      "geoff-cox-1934",
+      "alan-smith-1939",
+      "robin-stubbs-1941",
+      "john-benson-1942",
+      "doug-clarke-1934"
+    ],
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "colchester-united",
+    "players": [
+      "john-fowler-1933",
+      "duncan-forbes-1941",
+      "mike-grice-1931",
+      "derek-trevis-1942",
+      "mick-loughton-1942",
+      "reg-stratton-1939",
+      "bobby-blackwood-1934",
+      "peter-bullock-1941"
+    ],
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  },
+  {
+    "club": "tranmere-rovers",
+    "players": [
+      "barry-dyson-1942",
+      "alan-king-1945",
+      "harry-leyland-1930",
+      "john-manning-1940",
+      "barrie-martin-1935",
+      "roy-parnell-1943",
+      "joe-pritchard-1943",
+      "eddie-robertson-1935",
+      "roy-sinclair-1944"
+    ],
+    "notes": "RP-05c: membership from https://en.wikipedia.org/wiki/List_of_Tranmere_Rovers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article."
+  }
+]
