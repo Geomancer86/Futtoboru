@@ -19,8 +19,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | POL-06 (QoL, B3 next v2 #6): 'Laws of this season' page (Club/Info menu, any era): rules in force from EraRules/PostwarRules in words, mid-season changes | BOOK3PRO | `b3/POL-06` | 2026-12-07 |
-| POL-07 (UI, B3 next v2 #7): money - converted sum inline (ours, theirs in small type) where hover is the only way today: market, offers, books | BOOK3PRO | `b3/POL-07` | 2026-12-07 |
 | POL-08 (QoL, B3 next v2 #8): Abroad list - 'will not sell' up front (word + why) and a 'willing only' filter | BOOK3PRO | `b3/POL-08` | 2026-12-07 |
+| POL-09 (QoL, B3 next v2 #9): pools/TV distribution forecast line on Finances before season end (last year's figure, placeholder) | BOOK3PRO | `b3/POL-09` | 2026-12-07 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -31,7 +31,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 9 | POL-09 (QoL) | pools/TV distribution forecast line on Finances before season end (last year's figure, `placeholder`) | Sonnet | review §4; ECO-12/13 |
 | 10 | POL-10 (UI) | staff overview screen for a multi-post club: posts, holders, effects in words + stars, vacancies | Sonnet | review §8; MGR posts |
 | 11 | POL-11 (UI) | two-leg ties: aggregate in preview, result and cup page; penalties lot / extra time shown as such | Sonnet | review §5; C2 sections |
 | 12 | VIEW-NIGHT | floodlit evening matches in the viewer: pylons from the ground's floodlight flag (1956+), light pools, night sky; dusk grade by clock and date (E-21i rest) | Sonnet | MATCH_VIEWER_PLAN E-21i; ECO-14 |
