@@ -368,7 +368,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/OutlawLeagues.java` | 26, 33, 35, 37, 39, 41 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Perception.java` | 40, 44, 53 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Poaching.java` | 47, 59 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/PracticeGame.java` | 17, 23 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/PracticeGame.java` | 20, 26 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Registrations.java` | 26, 42 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/ReserveScouting.java` | 36, 40, 42, 44 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/ScotchProfessors.java` | 39, 61, 63, 65, 75, 88 |
@@ -380,7 +380,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TransferGates.java` | 45, 53 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TransferMarkets.java` | 52 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TransferTerms.java` | 25, 31, 33, 35 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TrialDays.java` | 46, 52, 76, 100 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TrialDays.java` | 46, 52, 78, 102 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/TrialMatches.java` | 61, 71, 73, 75, 77, 79, 81, 85, 89, 91, 97 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/Trials.java` | 34, 36 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/recruitment/WatchTrips.java` | 29, 41, 43, 45 |

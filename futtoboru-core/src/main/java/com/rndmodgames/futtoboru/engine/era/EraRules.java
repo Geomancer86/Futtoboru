@@ -174,7 +174,14 @@ public final class EraRules {
             }
         }
         String[] shippedScope = shippedCompetitions().get(competition);
-        return shippedScope != null ? shippedScope.clone() : new String[2];
+        if (shippedScope != null) {
+            return shippedScope.clone();
+        }
+        // ENG-PITCH65: a league made in play with no record in the data (the Football Alliance) takes its country
+        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues
+                .byDataId(game, competition);
+        String country = league == null || league.getCountry() == null ? null : league.getCountry().getDataId();
+        return new String[] { country, null };
     }
 
     private static volatile Map<String, String[]> shippedCompetitions;
