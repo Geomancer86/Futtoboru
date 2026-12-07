@@ -1,0 +1,281 @@
+[
+  {
+    "file": "crowd/applause_full.ogg",
+    "sha256": "ba4c8b9b3681e2f04e7045ec98b5001d61a407a8f54f216ff28d1424a3b602e0",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "recorded: Applause_i.ogg cut 0.5 s + 6.0 s, 0.25 s fade in, 2.0 s fade out, normalised -1 dBFS, ffmpeg libvorbis q3 mono; script tools/audio/bake_crowd.py; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/applause_polite.ogg",
+    "sha256": "cdf32e6a176ce565d71710c9258833841935bd75c488c80b2746668582d9b70b",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "recorded: Applause_ii.ogg cut 0.3 s + 4.5 s, 0.2 s fade in, 1.5 s fade out, normalised -1 dBFS, ffmpeg libvorbis q3 mono; script tools/audio/bake_crowd.py; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/away_cheer.ogg",
+    "sha256": "ea9b36ce7e75b384b14afe1276cf7fa3097b6f326dc30340e635d03014c853bb",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "one-shot built from seeded grains of both PD takes under an attack/hold/decay envelope, band-limited, normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/bed_excite.ogg",
+    "sha256": "0888625a68ac7f647c1e878c8a6c21d9ba0d3b91252b65ffffd44f42bee548a7",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "granular bed: seeded grains (Hann window, seeded gain and resample pitch) cut from both PD takes, wrapped around the loop end, FFT band-limited, soft-flattened, stereo (two clouds), ffmpeg libvorbis q2 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/bed_jeer.ogg",
+    "sha256": "b76522eb1127094e2279ea3ed75d5602277872726ad35e6978afbe6becdf9211",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "granular bed: seeded grains (Hann window, seeded gain and resample pitch) cut from both PD takes, wrapped around the loop end, FFT band-limited, soft-flattened, stereo (two clouds), ffmpeg libvorbis q2 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/bed_murmur.ogg",
+    "sha256": "07cb4649aa1bf02bf4c339ccdeccf72cbeb45b7a6af658eb581efc606eee6d87",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "granular bed: seeded grains (Hann window, seeded gain and resample pitch) cut from both PD takes, wrapped around the loop end, FFT band-limited, soft-flattened, stereo (two clouds), ffmpeg libvorbis q2 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/boo.ogg",
+    "sha256": "2bbb80581de6e9186e9c6935042d7a7347e0471d8a24149db76c6deef8bed116",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "one-shot built from seeded grains of both PD takes under an attack/hold/decay envelope, band-limited, normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/chant_clap.ogg",
+    "sha256": "fe5969dab0b0569221633b2202741e5b5f0c7c88cbe4ccef57535e28a8ed884d",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "wordless rhythmic clapping: 8-beat pattern at 112 BPM, each clap a cloud of 40 jittered short grains from both PD takes, circular, band 500-6000 Hz, ffmpeg libvorbis q2 mono; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/chant_swell.ogg",
+    "sha256": "8f293578eaa15e87c6b800854eabeb70e5bc612eb9523e2c8669939074c6bdf6",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "wordless low terrace swell: slow grains pitched down 0.45-0.65 from both PD takes, band 90-700 Hz, circular loop; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/groan.ogg",
+    "sha256": "eef1bad1850124197cb7f6587a2f11bab21aa53da190673fa88098a6ca187899",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "one-shot built from seeded grains of both PD takes under an attack/hold/decay envelope, band-limited, normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/ooh.ogg",
+    "sha256": "fc50531f3218faa68bb46283372eea5e44a952b56d828962d7fb345a732c04e6",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "one-shot built from seeded grains of both PD takes under an attack/hold/decay envelope, band-limited, normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "crowd/roar.ogg",
+    "sha256": "fd0b3be02ba94b0e4a0a140371056c46f68afae05794ae9284825cca231e7515",
+    "author": "futtoboru contributors (grains: thore)",
+    "url": "https://commons.wikimedia.org/wiki/File:Applause_i.ogg ; https://commons.wikimedia.org/wiki/File:Applause_ii.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "one-shot built from seeded grains of both PD takes under an attack/hold/decay envelope, band-limited, normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_crowd.py seed 1888; takes are PD-author (PDSounds.org item on Commons), file pages state Public domain"
+  },
+  {
+    "file": "sfx/bounce_dry.ogg",
+    "sha256": "a293060fe718a85fc42a493541e7feb0ae5ee78da635e578fa93b06944a3da08",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; bounce_dry built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/bounce_wet.ogg",
+    "sha256": "e7c31275822e891ed078ce2247cc00a886d6ffb9f593686efd57148ee55d5c20",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; bounce_wet built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/charge.ogg",
+    "sha256": "68206dfb1a5c3a5f3a147ee9d77051d2d60e46747b85aade8c57fa95b29ad3e3",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; charge built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/header.ogg",
+    "sha256": "73b105aa31aa7cb94e062e54581c470e20f2495effebc3aeecacc0752c8bcd0d",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; header built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/keeper_catch.ogg",
+    "sha256": "1f9e9b4ef6f35122f7af6e40179058bd3be2a7c0fa6ab4adfef201b7b20edb16",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; keeper_catch built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/keeper_parry.ogg",
+    "sha256": "01233339c83da3d0bd601999cbabfb51038a737aadf32b6438918d7a4f6c7863",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; keeper_parry built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/keeper_punch.ogg",
+    "sha256": "956b5faef5645e1d03378bdfe4bf7c6f6d8a2901a3aa3fc81a6dbd0d7615767c",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; keeper_punch built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/kick_firm.ogg",
+    "sha256": "b6f23dd9bc176cd6f8cec9670edf3c04a53f6c3a0e53618831074a0bc1f62f89",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; kick_firm built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/kick_hard.ogg",
+    "sha256": "5516b1cef0cbd56fd408864837ab573594056e7f8f470e90394c12dd5b2d10e6",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; kick_hard built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/kick_soft.ogg",
+    "sha256": "915aaa0d23f219ff1b24aca9a4f1b4c3883c90046c1cc270d146123f6c699cc0",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; kick_soft built from damped sweeps + band-limited noise, normalised -1 dBFS, ffmpeg libvorbis q2 mono 44.1 kHz; script tools/audio/bake_sfx.py"
+  },
+  {
+    "file": "sfx/net.ogg",
+    "sha256": "bf5ed9266f63fc2a3ebba2b91355895e5a72f731c2457164e58cb815bb50f41a",
+    "author": "stephan",
+    "url": "https://commons.wikimedia.org/wiki/File:Hitting_a_wire_cage.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "cage rattle at 0.83 s, 1.0 s cut, band 300-6000 Hz, x0.7; layered over the seeded synthetic cloth swish (net()); normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_sfx.py seed 1888"
+  },
+  {
+    "file": "sfx/whistle_full.ogg",
+    "sha256": "9646a9ba9af590f0badff13b8b93a956d80cfdf6aa6e55c1ad9b47164c5390a6",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; pea whistle 'full': FM tone + pea trill + breath noise, normalised -3 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_whistle.py"
+  },
+  {
+    "file": "sfx/whistle_goal.ogg",
+    "sha256": "203a07c7f36d5afbbf39b8c0011ef9b7721de396172ea7f3a209b5e3b8ceed80",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; pea whistle 'goal': FM tone + pea trill + breath noise, normalised -3 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_whistle.py"
+  },
+  {
+    "file": "sfx/whistle_long.ogg",
+    "sha256": "cc711866392b03497efde304abe06443fe427c1aae7dd9d1854c46a583d6d7ea",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; pea whistle 'long': FM tone + pea trill + breath noise, normalised -3 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_whistle.py"
+  },
+  {
+    "file": "sfx/whistle_short.ogg",
+    "sha256": "bf2d2762a68c63b65360189bfba610bdf612e9637a50b3fc5c1b468fdbbf6790",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; pea whistle 'short': FM tone + pea trill + breath noise, normalised -3 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_whistle.py"
+  },
+  {
+    "file": "sfx/whistle_touchline.ogg",
+    "sha256": "592653798a9198ec2152af2f0a6fc194355259bbb6eb0f638a0e67d12cc89359",
+    "author": "futtoboru contributors",
+    "url": "",
+    "licence": "generated",
+    "fetched": "2026-12-07",
+    "edits": "seed 1888; pea whistle 'touchline': FM tone + pea trill + breath noise, normalised -3 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_whistle.py"
+  },
+  {
+    "file": "sfx/woodwork.ogg",
+    "sha256": "afdf0be74f127e6dc31e143d92080810ec5cefa649a376313e9e3606e6a1b55d",
+    "author": "stephan",
+    "url": "https://commons.wikimedia.org/wiki/File:Hitting_wooden_pole.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "hit at 1.30 s, 0.55 s cut, 40 ms fade; seeded synthetic thud/slap tail layered under it; normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_sfx.py seed 1888"
+  },
+  {
+    "file": "sfx/woodwork_2.ogg",
+    "sha256": "07dc74fa3b4b0239d4c863b4da1babcf3630e58bbd1bbc2672e136c47e3bec59",
+    "author": "stephan",
+    "url": "https://commons.wikimedia.org/wiki/File:Hitting_wooden_pole.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "hit at 1.90 s, 0.55 s cut, 40 ms fade; seeded synthetic thud/slap tail layered under it; normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_sfx.py seed 1888"
+  },
+  {
+    "file": "sfx/woodwork_3.ogg",
+    "sha256": "b3639da340cd3ae47d7835f8b7bed25cc923f9c83bb1aeab267848c540e49255",
+    "author": "stephan",
+    "url": "https://commons.wikimedia.org/wiki/File:Knocking_on_wood_or_door.ogg",
+    "licence": "PD",
+    "fetched": "2026-12-07",
+    "edits": "knock at 2.47 s, 0.55 s cut, 40 ms fade; seeded synthetic thud/slap tail layered under it; normalised -1 dBFS, ffmpeg libvorbis q3 mono 44.1 kHz; script tools/audio/bake_sfx.py seed 1888"
+  }
+]
