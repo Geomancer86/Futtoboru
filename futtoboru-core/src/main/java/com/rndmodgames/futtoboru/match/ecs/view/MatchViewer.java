@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.match.ecs.view;
 
 import com.rndmodgames.futtoboru.match.ecs.MatchSystems;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
+import com.rndmodgames.futtoboru.match.ecs.Surface;
 import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
 
 /**
@@ -36,6 +37,9 @@ public final class MatchViewer {
     private HalfTimeScene halfTime;
     /** E-02: what the era gate needs to know about this match; null = unknown (every era-gated look stays off). */
     private AtmosphereContext atmosphere;
+    /** TS-03: a trial day's own weather (view only), null: the world's pitch gives it. */
+    private Surface weatherSurface;
+    private double weatherWetness;
 
     /** A viewer with the default clock and the shipped quality knobs. */
     public MatchViewer(MatchWorld world) {
@@ -103,6 +107,15 @@ public final class MatchViewer {
         frame.setAtmosphere(atmosphere, era);
     }
 
+    /**
+     * TS-03: draws this day's weather over a scene simulated on the default pitch (view only; the sim never reads
+     * it). {@code null} gives the world's own pitch back.
+     */
+    public void setWeather(Surface surface, double wetness) {
+        this.weatherSurface = surface;
+        this.weatherWetness = wetness;
+    }
+
     /** VIEW-65: the era look of the match's day, set once by the match screen. */
     public void setEraLook(EraLook look) {
         frame.setEraLook(look);
@@ -151,8 +164,8 @@ public final class MatchViewer {
         frame.setReplaying(replaying);
         frame.setPlate(replaying && replayPlate);
         frame.setMatchSpeed(clock.speed());
-        frame.setWetness(world.pitch().wetness());
-        frame.setSurface(world.pitch().surfaceAt(0, 0));
+        frame.setWetness(weatherSurface != null ? weatherWetness : world.pitch().wetness());
+        frame.setSurface(weatherSurface != null ? weatherSurface : world.pitch().surfaceAt(0, 0));
         frame.setPatches(world.pitch() instanceof com.rndmodgames.futtoboru.match.ecs.PatchPitch p ? p : null); // A-10, read only
         var ball = world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.ball.BallSystem.class);
         if (ball != null) {
