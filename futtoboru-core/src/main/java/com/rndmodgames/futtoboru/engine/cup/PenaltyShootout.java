@@ -11,11 +11,13 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.Substitution;
 import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks;
+import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
@@ -32,6 +34,10 @@ import com.rndmodgames.futtoboru.system.data.EraProfile;
  * ({@link PenaltyKicks#scoredShare}), the same law as a penalty in play. Every draw comes from the stream
  * {@code shootout:<match id>}, so the same seed gives the same shoot-out, and no other draw moves. Both engines: the
  * shoot-out is played after the match by the tie's resolver, whatever engine played the ninety minutes.
+ * <p>
+ * ER66-09b: only the men on the pitch at the final whistle kick and keep goal ({@link #onPitch}: substitutes who came
+ * on count, men taken off do not). The watch screen shows these same kicks on the pitch (the ECS view's
+ * {@code ShootoutScene}, read back with {@link #decode}): no second result is ever drawn.
  */
 public final class PenaltyShootout {
 
@@ -80,6 +86,30 @@ public final class PenaltyShootout {
             }
             return out.toString();
         }
+    }
+
+    /**
+     * ER66-09b: the kicks of {@link Result#encode()}'s form, in the order taken (empty for null or blank). A part that
+     * cannot be read is left out.
+     */
+    public static List<Kick> decode(String encoded) {
+        List<Kick> out = new ArrayList<>();
+        if (encoded == null || encoded.isBlank()) {
+            return out;
+        }
+        for (String part : encoded.split(";")) {
+            String[] f = part.split(":", -1);
+            if (f.length != 3 || f[0].length() != 1) {
+                continue;
+            }
+            try {
+                Long taker = f[1].isEmpty() ? null : Long.valueOf(f[1]);
+                out.add(new Kick(f[0].charAt(0) == 'H', taker, PenaltyKicks.Result.valueOf(f[2])));
+            } catch (IllegalArgumentException e) {
+                // a damaged part: skipped
+            }
+        }
+        return out;
     }
 
     /** One side at the spot: the takers in order (cycled) and the chance each scores against the other keeper. */
@@ -149,27 +179,89 @@ public final class PenaltyShootout {
     }
 
     /**
+     * ER66-09b: the men on the pitch at the final whistle: the sheet's eleven in slot order, each substitute who came
+     * on in the place of the man he replaced (a man taken off is gone; a substitute of a substitute replaces him in
+     * turn), and the man in goal (the sheet's keeper, or whoever took the gloves when he went off). Both engines record
+     * their changes on the match ({@link Match#getSubstitutions()}), so this reads the same after either.
+     *
+     * @param ids    player ids by sheet slot (null for an empty place), substitutes in their man's place
+     * @param keeper the player id of the man in goal at the whistle (null: none known)
+     */
+    public record OnPitch(List<Long> ids, Long keeper) {
+
+        /** The men on the pitch, empty places left out, in slot order. */
+        public List<Long> men() {
+            List<Long> out = new ArrayList<>();
+            for (Long id : ids) {
+                if (id != null) {
+                    out.add(id);
+                }
+            }
+            return out;
+        }
+
+        /** The slot of {@code playerId} at the whistle, -1 when he is not on the pitch. */
+        public int slotOf(Long playerId) {
+            return playerId == null ? -1 : ids.indexOf(playerId);
+        }
+    }
+
+    /** ER66-09b: who of {@code clubId}'s {@code sheet} is on the pitch after {@code subs} (any order of clubs). */
+    public static OnPitch onPitch(TeamSheet sheet, List<Substitution> subs, Long clubId) {
+        List<Long> ids = new ArrayList<>();
+        Long keeper = null;
+        if (sheet == null) {
+            return new OnPitch(ids, null);
+        }
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            Long id = sheet.getPlayerId(s);
+            ids.add(id);
+            if (sheet.position(s) == Position.GOALKEEPER) {
+                keeper = id;
+            }
+        }
+        if (subs != null) {
+            for (Substitution sub : subs) {
+                if (sub == null || clubId == null || !clubId.equals(sub.getClubId())) {
+                    continue;
+                }
+                int at = ids.indexOf(sub.getOffId());
+                if (at < 0) {
+                    continue; // not on the pitch (a bad record): nobody comes on in his place
+                }
+                ids.set(at, sub.getOnId());
+                if (sub.getOffId() != null && sub.getOffId().equals(keeper)) {
+                    keeper = sub.getKeeperId() != null ? sub.getKeeperId() : sub.getOnId();
+                }
+            }
+        }
+        return new OnPitch(Collections.unmodifiableList(ids), keeper);
+    }
+
+    /**
      * The trainer's list: the men of the sheet's eleven by {@link #skill}, best first (ties to the lower id), the keeper
      * last. Empty without a sheet.
      */
     public static List<Player> trainerList(TeamSheet sheet, Map<Long, Player> squad) {
+        return trainerList(onPitch(sheet, null, null), squad);
+    }
+
+    /**
+     * ER66-09b: the trainer's list of the men on the pitch at the whistle ({@link #onPitch}): by {@link #skill}, best
+     * first (ties to the lower id), the man in goal last.
+     */
+    public static List<Player> trainerList(OnPitch on, Map<Long, Player> squad) {
         List<Player> out = new ArrayList<>();
-        if (sheet == null || squad == null) {
+        if (on == null || squad == null) {
             return out;
         }
-        Long keeperId = null;
-        for (int s = 0; s < TeamShape.SLOTS; s++) {
-            if (sheet.position(s) == Position.GOALKEEPER) {
-                keeperId = sheet.getPlayerId(s);
-            }
-        }
-        for (Long id : sheet.selectedIds()) {
+        for (Long id : on.men()) {
             Player p = squad.get(id);
-            if (p != null) {
+            if (p != null && !out.contains(p)) {
                 out.add(p);
             }
         }
-        final Long keeper = keeperId;
+        final Long keeper = on.keeper();
         out.sort(Comparator.<Player>comparingInt(p -> p.getId().equals(keeper) ? 1 : 0)
                 .thenComparing(Comparator.comparingDouble(PenaltyShootout::skill).reversed())
                 .thenComparingLong(Player::getId));
@@ -178,7 +270,15 @@ public final class PenaltyShootout {
 
     /** The order the side kicks in: the secretary's chosen men (on the sheet) first, then the trainer's list. */
     public static List<Player> takers(TeamSheet sheet, Map<Long, Player> squad) {
-        List<Player> trainer = trainerList(sheet, squad);
+        return takers(sheet, onPitch(sheet, null, null), squad);
+    }
+
+    /**
+     * ER66-09b: the order the side kicks in: the secretary's chosen men still on the pitch first, then the trainer's
+     * list of the men on the pitch at the whistle. A man taken off never kicks; a substitute who came on may.
+     */
+    public static List<Player> takers(TeamSheet sheet, OnPitch on, Map<Long, Player> squad) {
+        List<Player> trainer = trainerList(on, squad);
         List<Long> chosen = sheet != null ? sheet.getShootoutTakerIds() : null;
         if (chosen == null || chosen.isEmpty()) {
             return trainer;
@@ -197,6 +297,12 @@ public final class PenaltyShootout {
             }
         }
         return out;
+    }
+
+    /** ER66-09b: the skill in goal of the man {@code on} names as keeper ({@link PenaltyKicks#NO_KEEPER}: nobody). */
+    public static double keeperSkill(OnPitch on, Map<Long, Player> squad) {
+        Player k = on != null && on.keeper() != null && squad != null ? squad.get(on.keeper()) : null;
+        return k != null ? TeamRatings.line(k, Position.Line.GOAL) : PenaltyKicks.NO_KEEPER;
     }
 
     /**
@@ -306,9 +412,12 @@ public final class PenaltyShootout {
             otherSheet = other.getTeamSheet();
         }
         Map<Long, Player> squad = TeamSheets.squadById(club);
+        // ER66-09b: the men on the pitch at the final whistle kick and keep goal (substitutes in, men taken off out)
+        OnPitch on = onPitch(sheet, match.getSubstitutions(), club.getId());
         double keeper = otherSheet != null && other != null
-                ? PenaltyKicks.keeper(otherSheet, TeamSheets.squadById(other)) : EVEN_SKILL;
-        return side(takers(sheet, squad), keeper);
+                ? keeperSkill(onPitch(otherSheet, match.getSubstitutions(), other.getId()), TeamSheets.squadById(other))
+                : EVEN_SKILL;
+        return side(takers(sheet, on, squad), keeper);
     }
 
     /** Puts the shoot-out on the match it followed (the tie's resolver reads it from there). */

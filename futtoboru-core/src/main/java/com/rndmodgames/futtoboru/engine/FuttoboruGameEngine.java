@@ -395,6 +395,8 @@ public class FuttoboruGameEngine {
         private final MatchSimulator.Prepared prepared;
         private final WatchedMatch watched;
         private final boolean readOnly;
+        /** ER66-09b: the outcome is applied and recorded (at the whistle for a tie that may go to kicks). */
+        private boolean recorded;
 
         private WatchSession(MatchSimulator simulator, MatchSimulator.Prepared prepared, WatchedMatch watched) {
             this(simulator, prepared, watched, false);
@@ -496,11 +498,41 @@ public class FuttoboruGameEngine {
         if (session.readOnly()) {
             return; // F-07: a match watched again records nothing
         }
-        session.apply();
-        resultRecorder().record(session.prepared().match());
+        record(session);
         if (mainMenuManager != null) {
             mainMenuManager.updateDynamicComponents();
         }
+    }
+
+    /** Applies and records the watched match once (ER66-09b: it may already be, at the final whistle). */
+    private void record(WatchSession session) {
+        if (session.recorded) {
+            return;
+        }
+        session.recorded = true;
+        session.apply();
+        resultRecorder().record(session.prepared().match());
+    }
+
+    /**
+     * ER66-09b: at the final whistle of a watched cup tie the era may settle from the penalty mark (the European
+     * cups from 1970-71, {@link com.rndmodgames.futtoboru.engine.cup.PenaltyShootout#mayDecide}), the match is
+     * recorded at once, so the tie's resolver plays any extra time and shoot-out now, on their own streams, and the
+     * screen can show the recorded kicks ({@code Match#getShootoutKicks}) before its result. {@link #finishWatch} then
+     * records nothing again. Any other match waits for {@link #finishWatch} as before.
+     *
+     * @return true when the match was recorded now
+     */
+    public boolean recordAtWhistle(WatchSession session) {
+        if (session == null || session.readOnly() || session.recorded || !session.watched().live().finished()) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.data.Match match = session.prepared().match();
+        if (!com.rndmodgames.futtoboru.engine.cup.PenaltyShootout.mayDecide(gameInstance.getCurrentGame(), match)) {
+            return false;
+        }
+        record(session);
+        return true;
     }
 
     /**

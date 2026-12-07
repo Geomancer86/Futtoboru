@@ -53,6 +53,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.PostMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.PreMatchScene;
 import com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer;
 import com.rndmodgames.futtoboru.match.ecs.view.ReplayPlate;
+import com.rndmodgames.futtoboru.match.ecs.view.ShootoutScene;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewFrame;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewerClock;
 import com.rndmodgames.futtoboru.system.GameOptions;
@@ -179,6 +180,15 @@ public final class MatchWatchView {
     private boolean halfTimePanelPending;
     private final VisLabel tossLine = new WrapLabel();
     private final VisTable tossBox = new VisTable();
+    /** ER66-09b: the shoot-out after a level tie (the recorded kicks), whether it was looked for, and its box. */
+    private ShootoutScene shootout;
+    private boolean shootoutChecked;
+    private java.util.List<String> shootoutNames = java.util.List.of();
+    private final VisTable shootoutBox = new VisTable();
+    private final VisLabel shootoutTitle = new WrapLabel();
+    private final VisLabel shootoutScore = new WrapLabel();
+    private final VisLabel shootoutKick = new WrapLabel();
+    private final Futtoboru gameRef;
     private final VisTable lines = new VisTable();
     private final VisScrollPane scroll;
     private final VisTextButton pauseButton;
@@ -298,6 +308,7 @@ public final class MatchWatchView {
     public MatchWatchView(Futtoboru game, FuttoboruGameEngine.WatchSession session, Runnable onDone) {
         this.session = session;
         this.onDone = onDone;
+        this.gameRef = game;
         this.live = session.watched().live();
         this.tally = live.tally();
         this.match = session.prepared().match();
@@ -593,8 +604,105 @@ public final class MatchWatchView {
         if (outro == null || !outroDue(outroStarted, over(), skipping, viewer.replaying(), autoReplayTick >= 0)) {
             return;
         }
+        if (!shootoutChecked) {
+            shootoutChecked = true;
+            startShootout();
+        }
+        if (shootoutActive()) {
+            return; // ER66-09b: the full-time scene follows the kicks
+        }
         outroStarted = true;
         viewer.setOutro(outro);
+    }
+
+    /**
+     * ER66-09b: at the final whistle of a tie that may go to kicks the match is recorded now (the tie's resolver plays
+     * any extra time and the shoot-out on their own streams), then the recorded kicks are shown on the pitch before the
+     * full-time scene. A match watched again shows the kicks it keeps. Nothing is drawn here.
+     */
+    private void startShootout() {
+        if (!session.readOnly()) {
+            gameRef.getGameEngine().recordAtWhistle(session);
+        }
+        if (!ShootoutPlan.has(match)) {
+            return;
+        }
+        shootout = new ShootoutScene(frame.pitch(), ShootoutPlan.of(match, homeClub, awayClub));
+        shootoutNames = ShootoutPlan.takerNames(match, homeClub, awayClub);
+        String title = LanguageModLoader.getValue("er66_09b_title");
+        if (Boolean.TRUE.equals(match.getExtraTime()) && match.getHomeGoals() != null) {
+            title += "\n" + LanguageModLoader.format("er66_09b_extra_time", homeClub.getName(), match.getHomeGoals(),
+                    match.getAwayGoals(), awayClub.getName());
+        }
+        shootoutTitle.setText(title);
+        shootoutTitle.setFontScale(UiTheme.fontScale("subheading"));
+        shootoutTitle.setColor(UiTheme.color("ticker.ink"));
+        shootoutScore.setFontScale(UiTheme.fontScale("heading"));
+        shootoutScore.setColor(UiTheme.color("ticker.ink"));
+        shootoutKick.setColor(UiTheme.color("ticker.ink"));
+        shootoutBox.setBackground(tinted("ticker.paper"));
+        shootoutBox.pad(UiTheme.space("sm"));
+        shootoutBox.add(shootoutTitle).center().row();
+        shootoutBox.add(shootoutScore).center().row();
+        shootoutBox.add(shootoutKick).center().row();
+        shootoutBox.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        shootoutBox.setVisible(false);
+        stage.addActor(shootoutBox);
+        viewer.setShootout(shootout);
+        Log.info(Log.UI_MATCH, "MatchWatchView", "shoot-out shown: " + match.getShootoutHome() + "-"
+                + match.getShootoutAway() + " (" + shootout.kicks().size() + " kicks)");
+    }
+
+    /** ER66-09b: the running score and the last kick over the pitch while the kicks are shown. */
+    private void layoutShootout() {
+        boolean on = shootoutActive();
+        shootoutBox.setVisible(on);
+        if (!on) {
+            return;
+        }
+        double t = shootout.time();
+        int[] score = shootout.score(t);
+        shootoutScore.setText(LanguageModLoader.format("er66_09b_score", homeClub.getName(), score[0], score[1],
+                awayClub.getName()));
+        shootoutKick.setText(kickLine(shootout.lastShown(t)));
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        float centre = (worldW - UiTheme.size("ticker.w")) / 2f;
+        shootoutBox.pack();
+        shootoutBox.setPosition(centre - shootoutBox.getWidth() / 2f, worldH * 0.80f - shootoutBox.getHeight() / 2f);
+    }
+
+    /** ER66-09b: the line of kick {@code i} ("Smith scores"), the skip hint before the first. */
+    String kickLine(int i) {
+        if (shootout == null || i < 0 || i >= shootout.kicks().size()) {
+            return LanguageModLoader.getValue("er66_09b_skip_hint");
+        }
+        String who = i < shootoutNames.size() ? shootoutNames.get(i) : null;
+        if (who == null) {
+            who = LanguageModLoader.getValue("er66_09b_someone");
+        }
+        return switch (shootout.kicks().get(i).outcome()) {
+            case SCORED -> LanguageModLoader.format("er66_09b_scored", who);
+            case SAVED -> LanguageModLoader.format("er66_09b_saved", who);
+            case MISSED -> LanguageModLoader.format("er66_09b_missed", who);
+        };
+    }
+
+    /** ER66-09b: the kicks are being shown. */
+    public boolean shootoutActive() {
+        return shootout != null && shootout.active();
+    }
+
+    /** ER66-09b: the shown kicks (null when the match had none to show), for the tests. */
+    public ShootoutScene shootout() {
+        return shootout;
+    }
+
+    /** ER66-09b: ends the kicks now (Esc, SPACE, ENTER, a click); the full-time scene follows. */
+    public void skipShootout() {
+        if (shootout != null) {
+            shootout.skip();
+        }
     }
 
     /** ANIM-04: the scene starts once, at full time only, not over a replay (or one about to start) and never after a skip. */
@@ -1551,6 +1659,10 @@ public final class MatchWatchView {
                     skipIntro(); // a click anywhere off the buttons
                     return true;
                 }
+                if (shootoutActive()) {
+                    skipShootout();
+                    return true;
+                }
                 if (outroActive()) {
                     skipOutro();
                     return true;
@@ -1564,6 +1676,11 @@ public final class MatchWatchView {
 
             @Override
             public boolean keyDown(int keycode) {
+                if (shootoutActive() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER
+                        || keycode == Input.Keys.ESCAPE)) {
+                    skipShootout();
+                    return true;
+                }
                 if (outroActive() && (keycode == Input.Keys.SPACE || keycode == Input.Keys.ENTER
                         || keycode == Input.Keys.ESCAPE)) {
                     skipOutro();
@@ -1744,6 +1861,7 @@ public final class MatchWatchView {
         layoutReplayCard();
         layoutMinuteCard();
         layoutIntro();
+        layoutShootout();
         layoutStats();
         layoutPauseMenu();
         layoutScoreboard();
