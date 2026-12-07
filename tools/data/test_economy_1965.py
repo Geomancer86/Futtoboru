@@ -109,20 +109,24 @@ def _by_league():
 
 
 # ECO65-ANCHOR (WS PM): Divisions 2-4 are priced per squad like the Everton-anchored Division 1, so their bill / 22 no longer
-# reads as Chester's per-man earnings (re-pinned old -> new mean bill: D2 36,795 -> 59,809, D3 30,446 -> 49,500, D4 22,921 ->
-# 37,279; per man over 22: +74% on Chester for each). What is checked instead is Chester's shape: Div 1 : Div 2 = 1.28
-# (2,000 / 1,560) and the D2 : D3 : D4 steps within TOL of Chester's (0.888, 0.771; the model keeps the old fit's 0.828, 0.623).
-# Context, not asserted: Chester's Fourth Division total wage bill 1963-66 (2.4m / 3 / 24 = 33.3k a club) vs the model's 37.3k.
+# reads as Chester's per-man earnings (ECO65-ANCHOR re-pin: D2 36,795 -> 59,809, D3 30,446 -> 49,500, D4 22,921 -> 37,279).
+# ECO65-ANCHOR2 (WS PM): Division 4 is anchored on the Chester Report's Fourth Division wage bill 1963-66 (para 164: 2,400,000
+# / 3 seasons / 24 clubs = 33,333 a club-year) and Divisions 2-3 keep their log position between Div 1 (Everton) and Div 4.
+# Re-pinned old -> new mean bill (the bottom anchor replaces the one-share fit): D2 59,809 -> 57,555, D3 49,500 -> 46,254,
+# D4 37,279 -> 33,325 (D1 76,577 unchanged). Chester's 1.28 (Div 1 : Div 2 earnings 2,000 / 1,560, 1964) is now a CHECK
+# within 0.15 (actual 1.33), not a target; the D2 : D3 step stays within TOL of Chester's (the D4 step yields to the anchor).
 def test_wage_shape_follows_chester_earnings():
     by = _by_league()
     mean = {d: sum(r["wageBill"] for r in by[f"England Division {d}"]) / len(by[f"England Division {d}"]) for d in (1, 2, 3, 4)}
     earn = {d: _num(_pick("England", f"average annual earnings, all League players, Division {d}")) for d in (1, 2, 3, 4)}
-    assert abs(mean[1] / mean[2] - earn[1] / earn[2]) <= 0.02, mean
-    for d in (3, 4):
-        assert abs((mean[d] / mean[2]) / (earn[d] / earn[2]) - 1) <= TOL, (d, mean)
+    ratio = mean[1] / mean[2]
+    assert abs(ratio - earn[1] / earn[2]) <= 0.15, (round(ratio, 3), mean)
+    assert abs(mean[4] / eb.CHESTER_D4_MEAN - 1) <= 0.01, mean
+    assert abs((mean[3] / mean[2]) / (earn[3] / earn[2]) - 1) <= TOL, mean
     assert mean[1] > mean[2] > mean[3] > mean[4]
     for d in (2, 3, 4):
-        assert all("everton accounts" in r["wageBillSource"]["note"] and "1.28" in r["wageBillSource"]["note"]
+        assert all("everton accounts" in r["wageBillSource"]["note"] and "33,333" in r["wageBillSource"]["note"]
+                   and "1.28" in r["wageBillSource"]["note"]
                    and r["wageBillSource"]["confidence"] == "placeholder" for r in by[f"England Division {d}"])
 
 

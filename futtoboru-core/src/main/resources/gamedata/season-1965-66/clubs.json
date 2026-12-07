@@ -96,44 +96,6 @@
     "notes": "C2-18R: Burton Albion, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as burton-albion (founded 1950), unverified). City not read. confidence placeholder."
   },
   {
-    "id": "cambridge-united",
-    "name": "Cambridge United",
-    "fullName": "Cambridge United Football Club",
-    "country": "england",
-    "origin": "other",
-    "founded": 1912,
-    "nicknames": [
-      {
-        "name": "The U's",
-        "period": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
-        ]
-      }
-    ],
-    "nameHistory": [
-      {
-        "name": "Abbey United",
-        "from": 1912,
-        "to": 1951,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
-        ]
-      },
-      {
-        "name": "Cambridge United",
-        "from": 1951,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
-        ]
-      }
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
-    ],
-    "notes": "R-329: founded 1912 as Abbey United, after the Abbey district of Cambridge; Cambridge United from 1951; professional from 1949; the page notes an unrelated club called Cambridge United existed from 1909. Abbey Stadium, Newmarket Road, since 1932 (opening match a friendly v Cambridge University Press on 31 August 1932; capacity 7,953 infobox, 8,127 stadium section, 7,937 introduction). Southern League Premier Division champions 1968-69 and 1969-70; elected to the Football League in 1970 in place of Bradford (Park Avenue); Fourth Division champions 1976-77; Third Division champions 1990-91; relegated 2005; Conference play-off winners 2014; FA Trophy 2013-14; promoted from League Two in 2026 (as printed). Page read to 100,000 of 186,096 characters. PROMO-CAMB-HER: promoted into the 1965-66 pack as a non-League club so the 1970 re-election vote (ER66-07) can pin it by id; a Southern League club in 1965-66 (champions 1968-69 and 1969-70), no FA Cup first-round place in 1965-66 read, so it has no cup edition entry. Squad = generated men (D65), ground = placeholder capacity (D30)."
-  },
-  {
     "id": "colchester-united",
     "name": "Colchester United",
     "fullName": "Colchester United Football Club",
@@ -446,6 +408,1286 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
     "notes": "C2-18R: Merthyr Tydfil, printed in the 1965-66 FA Cup first/second round proper. Not merged with any staged club on the name alone (possible same club as merthyr-town, unverified). City not read. confidence placeholder."
+  },
+  {
+    "id": "nl65-alnwick",
+    "name": "Alnwick Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-andover",
+    "name": "Andover Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-ashford",
+    "name": "Ashford Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-ashington",
+    "name": "Ashington Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-atherstone",
+    "name": "Atherstone Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-aylesbury",
+    "name": "Aylesbury Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-bacup",
+    "name": "Bacup Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-banbury",
+    "name": "Banbury Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-barnstaple",
+    "name": "Barnstaple Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-basingstoke",
+    "name": "Basingstoke Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-belper",
+    "name": "Belper Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-bideford",
+    "name": "Bideford Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-billingham",
+    "name": "Billingham United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-bishops-stortford",
+    "name": "Bishop's Stortford Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-blyth",
+    "name": "Blyth Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-boston",
+    "name": "Boston Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-braintree",
+    "name": "Braintree Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-bridgwater",
+    "name": "Bridgwater Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-bridlington",
+    "name": "Bridlington Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-bromsgrove",
+    "name": "Bromsgrove Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-bury-st-edmunds",
+    "name": "Bury St Edmunds United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-buxton",
+    "name": "Buxton United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-cambridge",
+    "name": "Cambridge Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-canterbury",
+    "name": "Canterbury United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-chelmsford",
+    "name": "Chelmsford Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-chesham",
+    "name": "Chesham Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-chorley",
+    "name": "Chorley Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-clacton",
+    "name": "Clacton Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-clitheroe",
+    "name": "Clitheroe Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-colne",
+    "name": "Colne Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-congleton",
+    "name": "Congleton Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-consett",
+    "name": "Consett Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-crawley",
+    "name": "Crawley United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-darwen",
+    "name": "Darwen Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-dorchester",
+    "name": "Dorchester Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-dorking",
+    "name": "Dorking Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-dover",
+    "name": "Dover Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-dudley",
+    "name": "Dudley Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-eastbourne",
+    "name": "Eastbourne Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-ely",
+    "name": "Ely Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-evesham",
+    "name": "Evesham Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-fareham",
+    "name": "Fareham Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-frickley",
+    "name": "Frickley Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-gainsborough",
+    "name": "Gainsborough Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-goole",
+    "name": "Goole Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-harrogate",
+    "name": "Harrogate United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-harwich",
+    "name": "Harwich Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-hastings",
+    "name": "Hastings Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-havant",
+    "name": "Havant Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-hexham",
+    "name": "Hexham Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-hinckley",
+    "name": "Hinckley Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-hitchin",
+    "name": "Hitchin Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-horsham",
+    "name": "Horsham Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-ilkeston",
+    "name": "Ilkeston Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-jarrow",
+    "name": "Jarrow Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-keighley",
+    "name": "Keighley Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-kendal",
+    "name": "Kendal Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-kettering",
+    "name": "Kettering Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-kings-lynn",
+    "name": "King's Lynn Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-lancaster",
+    "name": "Lancaster United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-leek",
+    "name": "Leek Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-letchworth",
+    "name": "Letchworth United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-leyland",
+    "name": "Leyland Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-lichfield",
+    "name": "Lichfield Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-loughborough",
+    "name": "Loughborough Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-louth",
+    "name": "Louth Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-lowestoft",
+    "name": "Lowestoft United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-ludlow",
+    "name": "Ludlow Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-lymington",
+    "name": "Lymington United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-macclesfield",
+    "name": "Macclesfield Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-maidenhead",
+    "name": "Maidenhead Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-maidstone",
+    "name": "Maidstone Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-march",
+    "name": "March Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-margate",
+    "name": "Margate Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-matlock",
+    "name": "Matlock United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-minehead",
+    "name": "Minehead Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-morecambe",
+    "name": "Morecambe United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-morpeth",
+    "name": "Morpeth United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-nantwich",
+    "name": "Nantwich Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-nelson",
+    "name": "Nelson Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-newbury",
+    "name": "Newbury Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-northwich",
+    "name": "Northwich Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-nuneaton",
+    "name": "Nuneaton Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-ossett",
+    "name": "Ossett Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-oswestry",
+    "name": "Oswestry Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-penrith",
+    "name": "Penrith Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-pontefract",
+    "name": "Pontefract Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-poole",
+    "name": "Poole Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-prescot",
+    "name": "Prescot Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-radcliffe",
+    "name": "Radcliffe United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-ramsgate",
+    "name": "Ramsgate Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-redditch",
+    "name": "Redditch Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-redhill",
+    "name": "Redhill United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-retford",
+    "name": "Retford Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-ripon",
+    "name": "Ripon United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-rugby",
+    "name": "Rugby Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-rugeley",
+    "name": "Rugeley United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-runcorn",
+    "name": "Runcorn Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-rushden",
+    "name": "Rushden Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-salisbury",
+    "name": "Salisbury Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-seaham",
+    "name": "Seaham Sports",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-selby",
+    "name": "Selby Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-sittingbourne",
+    "name": "Sittingbourne Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-skegness",
+    "name": "Skegness Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-skipton",
+    "name": "Skipton Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-slough",
+    "name": "Slough Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-spalding",
+    "name": "Spalding United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-spennymoor",
+    "name": "Spennymoor Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-st-albans",
+    "name": "St Albans Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-stafford",
+    "name": "Stafford Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-stamford",
+    "name": "Stamford Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-stanley",
+    "name": "Stanley Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-stevenage",
+    "name": "Stevenage Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-stockton",
+    "name": "Stockton Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-stourbridge",
+    "name": "Stourbridge Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-sudbury",
+    "name": "Sudbury Athletic",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-tamworth",
+    "name": "Tamworth Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-thorne",
+    "name": "Thorne Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-tonbridge",
+    "name": "Tonbridge Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-ulverston",
+    "name": "Ulverston Amateurs",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-wellington",
+    "name": "Wellington United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the West Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-whitby",
+    "name": "Whitby United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the Yorkshire for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-whitehaven",
+    "name": "Whitehaven Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the North West for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-winchester",
+    "name": "Winchester Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-witney",
+    "name": "Witney United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-woking",
+    "name": "Woking Rovers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-worksop",
+    "name": "Worksop Wanderers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the East Midlands for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
+  },
+  {
+    "id": "nl65-worthing",
+    "name": "Worthing Rangers",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",
+      "docs/data/staging/proposed/formats_C2-18R.json"
+    ],
+    "notes": "FA-QUAL65: a generated non-League club of the South East for the 1965-66 FA Cup qualifying rounds (placeholder, D30): the real entrants are not staged; a plain period name, no real club the data holds."
   },
   {
     "id": "oxford-united",

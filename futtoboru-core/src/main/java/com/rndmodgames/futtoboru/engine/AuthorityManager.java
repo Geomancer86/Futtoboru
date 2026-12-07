@@ -1359,6 +1359,18 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
      */
     static List<LocalDateTime> earlyQualifyingDates(SaveGame game, Competition cup, CompetitionEdition edition,
             LocalDate drawDay) {
+        if (edition != null && edition.hasSourcedQualifying()) {
+            // FA-QUAL65: the data's qualifying days as printed, when the cup is drawn before the first of them
+            List<LocalDateTime> sourced = new ArrayList<>();
+            for (String d : edition.getQualifyingDays()) {
+                LocalDate day = LocalDate.parse(d);
+                if (!day.isAfter(drawDay)) {
+                    return null;
+                }
+                sourced.add(day.atTime(SeasonCalendar.KICK_OFF));
+            }
+            return sourced;
+        }
         if (edition == null || edition.getQualifyingRounds() <= 0 || edition.getExemptClubsIds().isEmpty()) {
             return null;
         }
@@ -1677,9 +1689,21 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // C2-11: an edition entered by its cup's structure: each club in at its round, the first round on its draw
         com.rndmodgames.futtoboru.engine.cup.CupStructure structure = knockoutClubs != null ? null
                 : com.rndmodgames.futtoboru.engine.cup.CupStructure.of(currentGame, cup, edition);
+        java.util.Map<Long, Integer> entryRounds = structure != null
+                ? structure.entryRounds(currentGame, edition, holderBefore(cup, edition)) : null;
+        if (entryRounds != null && edition.hasSourcedQualifying()) {
+            // FA-QUAL65: the clubs entering at a round proper are the exempt (their letters and the cup page's "why")
+            List<Long> exempt = new ArrayList<>();
+            for (java.util.Map.Entry<Long, Integer> en : entryRounds.entrySet()) {
+                if (en.getValue() > edition.getQualifyingRounds()) {
+                    exempt.add(en.getKey());
+                }
+            }
+            edition.setExemptClubsIds(exempt);
+        }
         List<Match> allMatches = structure != null
             ? bracketGenerator.generateStructuredBracket(
-                structure.entryRounds(currentGame, edition, holderBefore(cup, edition)), cup.getId(), edition.getId(),
+                entryRounds, cup.getId(), edition.getId(),
                 rounds -> {
                     List<LocalDateTime> dates = new ArrayList<>(cupRoundDates(cup, rounds, currentDate));
                     for (int i = 0; qualifyingDates != null && i < qualifyingDates.size() && i < dates.size(); i++) {

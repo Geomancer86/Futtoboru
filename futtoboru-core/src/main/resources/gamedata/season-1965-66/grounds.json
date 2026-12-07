@@ -579,22 +579,12 @@
   },
   {
     "id": "hereford-united-ground",
-    "name": "Edgar Street",
+    "name": "Hereford United ground",
     "capacity": 3000,
     "sources": [
       "https://en.wikipedia.org/wiki/Hereford_United_F.C."
     ],
-    "notes": "PROMO-CAMB-HER: Edgar Street, where Hereford United played throughout (Wikipedia; no opening year printed). START-89: capacity 3000 is a placeholder (D30, D67): the only figure printed is modern (infobox 5,250), no 1960s capacity."
-  },
-  {
-    "id": "abbey-stadium-cambridge",
-    "name": "Abbey Stadium",
-    "capacity": 3000,
-    "opened": 1932,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Cambridge_United_F.C."
-    ],
-    "notes": "PROMO-CAMB-HER: Cambridge United's ground on Newmarket Road, used since 1932 (opening match a friendly v Cambridge University Press on 31 August 1932, Wikipedia). The only capacities printed are modern (7,953 infobox, 8,127 stadium section), no 1960s figure: 3000 is the placeholder band of the pack's other non-League grounds (D30, D67)."
+    "notes": "START-89: generated ground for hereford-united 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "ibrox-park-1899",
@@ -653,6 +643,1158 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
     "notes": "START-89: generated ground for merthyr-tydfil-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-alnwick-ground",
+    "name": "Alnwick Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-alnwick 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-andover-ground",
+    "name": "Andover Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-andover 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-ashford-ground",
+    "name": "Ashford Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-ashford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-ashington-ground",
+    "name": "Ashington Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-ashington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-atherstone-ground",
+    "name": "Atherstone Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-atherstone 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-aylesbury-ground",
+    "name": "Aylesbury Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-aylesbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-bacup-ground",
+    "name": "Bacup Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-bacup 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-banbury-ground",
+    "name": "Banbury Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-banbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-barnstaple-ground",
+    "name": "Barnstaple Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-barnstaple 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-basingstoke-ground",
+    "name": "Basingstoke Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-basingstoke 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-belper-ground",
+    "name": "Belper Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-belper 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-bideford-ground",
+    "name": "Bideford Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-bideford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-billingham-ground",
+    "name": "Billingham United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-billingham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-bishops-stortford-ground",
+    "name": "Bishop's Stortford Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-bishops-stortford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-blyth-ground",
+    "name": "Blyth Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-blyth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-boston-ground",
+    "name": "Boston Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-boston 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-braintree-ground",
+    "name": "Braintree Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-braintree 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-bridgwater-ground",
+    "name": "Bridgwater Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-bridgwater 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-bridlington-ground",
+    "name": "Bridlington Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-bridlington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-bromsgrove-ground",
+    "name": "Bromsgrove Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-bromsgrove 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-bury-st-edmunds-ground",
+    "name": "Bury St Edmunds United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-bury-st-edmunds 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-buxton-ground",
+    "name": "Buxton United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-buxton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-cambridge-ground",
+    "name": "Cambridge Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-cambridge 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-canterbury-ground",
+    "name": "Canterbury United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-canterbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-chelmsford-ground",
+    "name": "Chelmsford Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-chelmsford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-chesham-ground",
+    "name": "Chesham Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-chesham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-chorley-ground",
+    "name": "Chorley Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-chorley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-clacton-ground",
+    "name": "Clacton Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-clacton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-clitheroe-ground",
+    "name": "Clitheroe Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-clitheroe 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-colne-ground",
+    "name": "Colne Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-colne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-congleton-ground",
+    "name": "Congleton Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-congleton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-consett-ground",
+    "name": "Consett Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-consett 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-crawley-ground",
+    "name": "Crawley United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-crawley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-darwen-ground",
+    "name": "Darwen Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-darwen 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-dorchester-ground",
+    "name": "Dorchester Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-dorchester 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-dorking-ground",
+    "name": "Dorking Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-dorking 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-dover-ground",
+    "name": "Dover Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-dover 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-dudley-ground",
+    "name": "Dudley Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-dudley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-eastbourne-ground",
+    "name": "Eastbourne Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-eastbourne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-ely-ground",
+    "name": "Ely Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-ely 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-evesham-ground",
+    "name": "Evesham Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-evesham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-fareham-ground",
+    "name": "Fareham Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-fareham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-frickley-ground",
+    "name": "Frickley Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-frickley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-gainsborough-ground",
+    "name": "Gainsborough Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-gainsborough 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-goole-ground",
+    "name": "Goole Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-goole 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-harrogate-ground",
+    "name": "Harrogate United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-harrogate 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-harwich-ground",
+    "name": "Harwich Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-harwich 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-hastings-ground",
+    "name": "Hastings Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-hastings 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-havant-ground",
+    "name": "Havant Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-havant 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-hexham-ground",
+    "name": "Hexham Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-hexham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-hinckley-ground",
+    "name": "Hinckley Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-hinckley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-hitchin-ground",
+    "name": "Hitchin Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-hitchin 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-horsham-ground",
+    "name": "Horsham Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-horsham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-ilkeston-ground",
+    "name": "Ilkeston Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-ilkeston 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-jarrow-ground",
+    "name": "Jarrow Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-jarrow 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-keighley-ground",
+    "name": "Keighley Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-keighley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-kendal-ground",
+    "name": "Kendal Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-kendal 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-kettering-ground",
+    "name": "Kettering Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-kettering 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-kings-lynn-ground",
+    "name": "King's Lynn Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-kings-lynn 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-lancaster-ground",
+    "name": "Lancaster United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-lancaster 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-leek-ground",
+    "name": "Leek Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-leek 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-letchworth-ground",
+    "name": "Letchworth United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-letchworth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-leyland-ground",
+    "name": "Leyland Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-leyland 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-lichfield-ground",
+    "name": "Lichfield Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-lichfield 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-loughborough-ground",
+    "name": "Loughborough Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-loughborough 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-louth-ground",
+    "name": "Louth Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-louth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-lowestoft-ground",
+    "name": "Lowestoft United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-lowestoft 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-ludlow-ground",
+    "name": "Ludlow Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-ludlow 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-lymington-ground",
+    "name": "Lymington United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-lymington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-macclesfield-ground",
+    "name": "Macclesfield Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-macclesfield 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-maidenhead-ground",
+    "name": "Maidenhead Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-maidenhead 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-maidstone-ground",
+    "name": "Maidstone Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-maidstone 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-march-ground",
+    "name": "March Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-march 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-margate-ground",
+    "name": "Margate Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-margate 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-matlock-ground",
+    "name": "Matlock United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-matlock 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-minehead-ground",
+    "name": "Minehead Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-minehead 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-morecambe-ground",
+    "name": "Morecambe United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-morecambe 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-morpeth-ground",
+    "name": "Morpeth United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-morpeth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-nantwich-ground",
+    "name": "Nantwich Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-nantwich 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-nelson-ground",
+    "name": "Nelson Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-nelson 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-newbury-ground",
+    "name": "Newbury Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-newbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-northwich-ground",
+    "name": "Northwich Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-northwich 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-nuneaton-ground",
+    "name": "Nuneaton Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-nuneaton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-ossett-ground",
+    "name": "Ossett Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-ossett 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-oswestry-ground",
+    "name": "Oswestry Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-oswestry 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-penrith-ground",
+    "name": "Penrith Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-penrith 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-pontefract-ground",
+    "name": "Pontefract Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-pontefract 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-poole-ground",
+    "name": "Poole Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-poole 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-prescot-ground",
+    "name": "Prescot Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-prescot 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-radcliffe-ground",
+    "name": "Radcliffe United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-radcliffe 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-ramsgate-ground",
+    "name": "Ramsgate Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-ramsgate 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-redditch-ground",
+    "name": "Redditch Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-redditch 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-redhill-ground",
+    "name": "Redhill United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-redhill 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-retford-ground",
+    "name": "Retford Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-retford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-ripon-ground",
+    "name": "Ripon United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-ripon 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-rugby-ground",
+    "name": "Rugby Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-rugby 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-rugeley-ground",
+    "name": "Rugeley United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-rugeley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-runcorn-ground",
+    "name": "Runcorn Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-runcorn 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-rushden-ground",
+    "name": "Rushden Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-rushden 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-salisbury-ground",
+    "name": "Salisbury Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-salisbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-seaham-ground",
+    "name": "Seaham Sports ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-seaham 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-selby-ground",
+    "name": "Selby Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-selby 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-sittingbourne-ground",
+    "name": "Sittingbourne Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-sittingbourne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-skegness-ground",
+    "name": "Skegness Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-skegness 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-skipton-ground",
+    "name": "Skipton Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-skipton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-slough-ground",
+    "name": "Slough Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-slough 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-spalding-ground",
+    "name": "Spalding United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-spalding 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-spennymoor-ground",
+    "name": "Spennymoor Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-spennymoor 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-st-albans-ground",
+    "name": "St Albans Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-st-albans 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-stafford-ground",
+    "name": "Stafford Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-stafford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-stamford-ground",
+    "name": "Stamford Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-stamford 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-stanley-ground",
+    "name": "Stanley Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-stanley 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-stevenage-ground",
+    "name": "Stevenage Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-stevenage 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-stockton-ground",
+    "name": "Stockton Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-stockton 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-stourbridge-ground",
+    "name": "Stourbridge Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-stourbridge 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-sudbury-ground",
+    "name": "Sudbury Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-sudbury 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-tamworth-ground",
+    "name": "Tamworth Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-tamworth 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-thorne-ground",
+    "name": "Thorne Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-thorne 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-tonbridge-ground",
+    "name": "Tonbridge Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-tonbridge 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-ulverston-ground",
+    "name": "Ulverston Amateurs ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-ulverston 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-wellington-ground",
+    "name": "Wellington United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-wellington 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-whitby-ground",
+    "name": "Whitby United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-whitby 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-whitehaven-ground",
+    "name": "Whitehaven Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-whitehaven 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-winchester-ground",
+    "name": "Winchester Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-winchester 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-witney-ground",
+    "name": "Witney United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-witney 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-woking-ground",
+    "name": "Woking Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-woking 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-worksop-ground",
+    "name": "Worksop Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-worksop 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "nl65-worthing-ground",
+    "name": "Worthing Rangers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "START-89: generated ground for nl65-worthing 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "north-end-park-cowdenbeath",

@@ -30,8 +30,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import assign_ids  # noqa: E402
+import fa_qualifying  # noqa: E402
 import fill_squad  # noqa: E402
 import gen_fill  # noqa: E402
+import name_pool  # noqa: E402
 import promote_season  # noqa: E402
 import validate  # noqa: E402
 
@@ -186,11 +188,22 @@ def minimum_squad(contracts: list, club: str, league: bool) -> int:
     return 0
 
 
+def in_pool(person: dict, pool_of=None) -> bool:
+    """FIX-REUSE-POOL: both names of a generated man are still names of his country's pool (core/names, England's when
+    the country has none; any decade, since the free men draw from a decade cut of the pool, not their birth decade).
+    A pool rebuild that bars a name (a sourced man's) makes a man holding it off-pool."""
+    pool = (pool_of or name_pool.load)(person.get("country") or name_pool.FALLBACK)
+    firsts = {n for d in pool["decades"] for n in d["firstNames"]}
+    lasts = {n for d in pool["decades"] for n in d["lastNames"]}
+    return person.get("firstName") in firsts and person.get("lastName") in lasts
+
+
 def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_people: dict, prev_generated: set,
-                    here: set, staged_ids: set) -> dict:
+                    here: set, staged_ids: set, pool_of=None) -> dict:
     """FIX-BUILD-CHURN: up to `need` men the pack's last build generated for `club` (generated, in its squad, in squad
     order, not named by this staging squad or staged people), with their position and rating, to keep instead of a new
-    draw. A man whose slot is gone is simply not returned (retire_left_fillers retires him)."""
+    draw. A man whose slot is gone is simply not returned (retire_left_fillers retires him), nor is one whose first or
+    last name the current pool no longer holds (FIX-REUSE-POOL: his slot is redrawn, he is retired)."""
     old = next((r for r in prev_squads if r.get("club") == club), None) or {}
     now = {p.lower() for p in sq.get("players") or []}
     out = {"people": [], "players": [], "positions": {}, "ratings": {}}
@@ -199,6 +212,8 @@ def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_peop
         if len(out["people"]) >= need:
             break
         if low not in prev_generated or low in now or low in staged_ids or low in here or low not in prev_people:
+            continue
+        if not in_pool(prev_people[low], pool_of):
             continue
         out["people"].append(prev_people[low])
         out["players"].append(pid)
@@ -856,7 +871,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             fmt["sources"] = list(dict.fromkeys(list(fmt.get("sources") or []) + [FA_CUP_SOURCE]))
             fmt["notes"] = ("Format sourced by C2-18R (" + FA_CUP_SOURCE + "): qualifying rounds Q1-Q4 on 4 Sep, 18 Sep, "
                             "2 Oct and 16 Oct 1965; the 44 Division 1 and 2 clubs enter at round 3, the 48 Division 3 "
-                            "and 4 clubs at round 1 (START65-07).")
+                            "and 4 clubs at round 1 (START65-07). FA-QUAL65 (D78): the four qualifying rounds are played in "
+                            "the background on those days (`qualifyingDays`), 32 non-League clubs come through into round 1 "
+                            "proper (80 clubs); the qualifying field is generated (`qualifyingEntry`, placeholder, D30).")
     if only_country and is_calendar(season):  # ARG65-04: the card reads "1965 (Argentina)" (START_1965 section 2)
         season_rec["name"] = f"{season} ({country})"
     carry_unowned(season_rec, prev_season)
@@ -965,6 +982,19 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         raise SystemExit(f"{len(missing)} records needed by the season but in neither a pack nor staging "
                          f"(first {min(len(missing), MISSING_SHOWN)}): " + ", ".join(missing[:MISSING_SHOWN]))
 
+    # FA-QUAL65 (D78): the FA Cup qualifying rounds' generated non-League entrants (fixed list: same clubs, same ids)
+    if not follow_on:
+        comps_ = {r["id"]: r for r in _read(staging / "competitions.json") or [] if isinstance(r, dict) and r.get("id")}
+        comps_.update({r["id"]: r for r in _read(core / "competitions.json") or [] if isinstance(r, dict) and r.get("id")})
+        names_ = {r.get("name") for r in _read(staging / "clubs.json") or [] if isinstance(r, dict)}
+        for p_ in root.iterdir():
+            if p_.is_dir():
+                names_ |= {r.get("name") for r in _read(p_ / "clubs.json") or []
+                           if isinstance(r, dict) and not str(r.get("id", "")).startswith("nl65-")}
+        have_club = {r["id"] for r in added["club"]}
+        _EXTRA_CLUBS[:] = fa_qualifying.apply(season_rec, league_clubs(season_rec, comps_), names_)
+        added["club"] += [c for c in _EXTRA_CLUBS if c["id"] not in have_club]
+
     # top up every squad (and every participant without one) to an eleven on the start day
     participants = []
     for ed in season_rec.get("editions", []):
@@ -1050,6 +1080,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     # PACK-AR93: an amateur calendar-year league (Argentina 1893) has no retained lists, so no released free men
     prev_free = [prev_people[i.lower()] for i in prev_free_ids
                  if i.lower() in prev_people and i.lower() in prev_generated]
+    prev_free = [r for r in prev_free if in_pool(r)]  # FIX-REUSE-POOL: an off-pool free man is redrawn (his slot index shifts)
     free = [] if is_calendar(season) or follow_on else free_agents(season, league, taken, root, staging, prev_free)
     generated += free
     if free:
@@ -1376,6 +1407,7 @@ def _name_pool(country: str, season_year: int = 1888):
 
 
 _POOL = fill_squad.name_pool
+_EXTRA_CLUBS = []  # FA-QUAL65: the generated club records of the build in hand (fill_squad reads a club record)
 fill_squad.name_pool = _name_pool
 
 
@@ -1385,7 +1417,7 @@ def _fill(sq: dict, season: str, to: int, staging: Path, taken: set) -> dict:
     with tempfile.TemporaryDirectory() as tmp:
         t = Path(tmp)
         _write(t / "seasons" / season / "squads.json", [sq])
-        _write(t / "clubs.json", _read(staging / "clubs.json") or [])
+        _write(t / "clubs.json", (_read(staging / "clubs.json") or []) + list(_EXTRA_CLUBS))  # FA-QUAL65: + generated
         _write(t / "people.json", [{"id": i} for i in sorted(taken)])
         return fill_squad.fill(sq["club"], season, to, FILL_SEED, staging=t)
 

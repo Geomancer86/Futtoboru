@@ -325,7 +325,7 @@
     "club": "ardwick",
     "band": 1,
     "percentileWorld": 92.2,
-    "balance": 25200,
+    "balance": 25000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -333,7 +333,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 96200,
+    "wageBill": 92600,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -342,13 +342,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 9755,
-      "maxWeeklyPence": 39021,
+      "minWeeklyPence": 9388,
+      "maxWeeklyPence": 37551,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -550,7 +550,7 @@
     "club": "hull-city",
     "band": 1,
     "percentileWorld": 86.7,
-    "balance": 27000,
+    "balance": 26600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -558,7 +558,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 90900,
+    "wageBill": 85000,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -567,13 +567,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 9755,
-      "maxWeeklyPence": 39021,
+      "minWeeklyPence": 9116,
+      "maxWeeklyPence": 36463,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -648,7 +648,7 @@
     "club": "southampton",
     "band": 1,
     "percentileWorld": 84.4,
-    "balance": 26500,
+    "balance": 26300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -656,7 +656,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 86200,
+    "wageBill": 82900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -665,13 +665,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 9755,
-      "maxWeeklyPence": 39021,
+      "minWeeklyPence": 9388,
+      "maxWeeklyPence": 37551,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -713,7 +713,7 @@
     "club": "bristol-city",
     "band": 1,
     "percentileWorld": 82.8,
-    "balance": 21800,
+    "balance": 21700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -721,7 +721,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 83200,
+    "wageBill": 80100,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -730,13 +730,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 9755,
-      "maxWeeklyPence": 39021,
+      "minWeeklyPence": 9388,
+      "maxWeeklyPence": 37551,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -935,7 +935,7 @@
     "club": "coventry-city",
     "band": 1,
     "percentileWorld": 77.3,
-    "balance": 23600,
+    "balance": 23400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -943,7 +943,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 72100,
+    "wageBill": 69400,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -952,13 +952,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 9755,
-      "maxWeeklyPence": 39021,
+      "minWeeklyPence": 9388,
+      "maxWeeklyPence": 37551,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -1000,7 +1000,7 @@
     "club": "millwall-athletic",
     "band": 1,
     "percentileWorld": 75.8,
-    "balance": 17100,
+    "balance": 16900,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1008,7 +1008,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 70600,
+    "wageBill": 66000,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1017,13 +1017,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 9755,
-      "maxWeeklyPence": 39021,
+      "minWeeklyPence": 9116,
+      "maxWeeklyPence": 36463,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -1032,7 +1032,7 @@
     "club": "wolverhampton-wanderers",
     "band": 1,
     "percentileWorld": 75.0,
-    "balance": 28000,
+    "balance": 27800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1040,7 +1040,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 66900,
+    "wageBill": 64400,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1049,13 +1049,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "leading",
       "currency": "gbp",
-      "minWeeklyPence": 9755,
-      "maxWeeklyPence": 39021,
+      "minWeeklyPence": 9388,
+      "maxWeeklyPence": 37551,
       "bandId": "band-leading-1961",
       "confidence": "placeholder"
     }
@@ -1064,7 +1064,7 @@
     "club": "huddersfield-town",
     "band": 2,
     "percentileWorld": 74.2,
-    "balance": 17600,
+    "balance": 17500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1072,7 +1072,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 55400,
+    "wageBill": 53300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1081,13 +1081,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1183,7 +1183,7 @@
     "club": "rotherham-united",
     "band": 2,
     "percentileWorld": 71.1,
-    "balance": 17900,
+    "balance": 17800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1191,7 +1191,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 59500,
+    "wageBill": 57300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1200,13 +1200,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1215,7 +1215,7 @@
     "club": "derby-county",
     "band": 2,
     "percentileWorld": 70.3,
-    "balance": 13600,
+    "balance": 13500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1223,7 +1223,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 57000,
+    "wageBill": 54900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1232,13 +1232,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1247,7 +1247,7 @@
     "club": "crystal-palace",
     "band": 2,
     "percentileWorld": 69.5,
-    "balance": 13100,
+    "balance": 13000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1255,7 +1255,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 56500,
+    "wageBill": 54300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1264,13 +1264,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1279,7 +1279,7 @@
     "club": "small-heath",
     "band": 2,
     "percentileWorld": 68.8,
-    "balance": 18500,
+    "balance": 18300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1287,7 +1287,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 57900,
+    "wageBill": 55700,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1296,13 +1296,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1340,7 +1340,7 @@
     "club": "norwich-city",
     "band": 2,
     "percentileWorld": 67.2,
-    "balance": 21500,
+    "balance": 21300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1348,7 +1348,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 54500,
+    "wageBill": 52400,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1357,13 +1357,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1401,7 +1401,7 @@
     "club": "portsmouth",
     "band": 2,
     "percentileWorld": 65.6,
-    "balance": 14600,
+    "balance": 14500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1409,7 +1409,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 54500,
+    "wageBill": 52500,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1418,13 +1418,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1520,7 +1520,7 @@
     "club": "queens-park-rangers",
     "band": 2,
     "percentileWorld": 62.5,
-    "balance": 13200,
+    "balance": 13100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1528,7 +1528,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 55800,
+    "wageBill": 52200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1537,13 +1537,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1552,7 +1552,7 @@
     "club": "carlisle-united",
     "band": 2,
     "percentileWorld": 61.7,
-    "balance": 18300,
+    "balance": 18200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1560,7 +1560,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 55800,
+    "wageBill": 53700,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1569,13 +1569,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1617,7 +1617,7 @@
     "club": "preston-north-end",
     "band": 2,
     "percentileWorld": 60.2,
-    "balance": 18500,
+    "balance": 18300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1625,7 +1625,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 54100,
+    "wageBill": 52100,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1634,13 +1634,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1649,7 +1649,7 @@
     "club": "charlton-athletic",
     "band": 2,
     "percentileWorld": 59.4,
-    "balance": 20700,
+    "balance": 20600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1657,7 +1657,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 55500,
+    "wageBill": 53400,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1666,13 +1666,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1681,7 +1681,7 @@
     "club": "plymouth-argyle",
     "band": 2,
     "percentileWorld": 58.6,
-    "balance": 21400,
+    "balance": 21200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1689,7 +1689,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 55000,
+    "wageBill": 52900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1698,13 +1698,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1713,7 +1713,7 @@
     "club": "ipswich-town",
     "band": 2,
     "percentileWorld": 57.8,
-    "balance": 15800,
+    "balance": 15700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1721,7 +1721,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 51700,
+    "wageBill": 49800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1730,13 +1730,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1745,7 +1745,7 @@
     "club": "scunthorpe-united",
     "band": 2,
     "percentileWorld": 57.0,
-    "balance": 11400,
+    "balance": 11300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1753,7 +1753,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 52300,
+    "wageBill": 48900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1762,13 +1762,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1777,7 +1777,7 @@
     "club": "bolton-wanderers",
     "band": 2,
     "percentileWorld": 56.2,
-    "balance": 19600,
+    "balance": 19500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1785,7 +1785,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 50700,
+    "wageBill": 48800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1794,13 +1794,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1809,7 +1809,7 @@
     "club": "workington",
     "band": 2,
     "percentileWorld": 55.5,
-    "balance": 15000,
+    "balance": 14800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1817,7 +1817,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 54100,
+    "wageBill": 50500,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1826,13 +1826,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1841,7 +1841,7 @@
     "club": "new-brompton",
     "band": 2,
     "percentileWorld": 54.7,
-    "balance": 13200,
+    "balance": 13100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1849,7 +1849,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 50200,
+    "wageBill": 46900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1858,13 +1858,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1873,7 +1873,7 @@
     "club": "reading",
     "band": 2,
     "percentileWorld": 53.9,
-    "balance": 10300,
+    "balance": 10200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1881,7 +1881,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 52600,
+    "wageBill": 49100,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1890,13 +1890,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1934,7 +1934,7 @@
     "club": "bury",
     "band": 2,
     "percentileWorld": 52.3,
-    "balance": 13700,
+    "balance": 13600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1942,7 +1942,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 50900,
+    "wageBill": 48900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1951,13 +1951,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1966,7 +1966,7 @@
     "club": "swindon-town",
     "band": 2,
     "percentileWorld": 51.6,
-    "balance": 13200,
+    "balance": 13000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1974,7 +1974,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 51200,
+    "wageBill": 47800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -1983,13 +1983,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -1998,7 +1998,7 @@
     "club": "walsall",
     "band": 2,
     "percentileWorld": 50.8,
-    "balance": 18200,
+    "balance": 18000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2006,7 +2006,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 48100,
+    "wageBill": 44900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2015,13 +2015,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2059,7 +2059,7 @@
     "club": "cardiff-city",
     "band": 3,
     "percentileWorld": 49.2,
-    "balance": 12500,
+    "balance": 12400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2067,7 +2067,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 47800,
+    "wageBill": 46000,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2076,13 +2076,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2091,7 +2091,7 @@
     "club": "oxford-united",
     "band": 3,
     "percentileWorld": 48.4,
-    "balance": 8500,
+    "balance": 8300,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2099,7 +2099,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 48200,
+    "wageBill": 45000,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2108,13 +2108,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2123,7 +2123,7 @@
     "club": "middlesbrough",
     "band": 3,
     "percentileWorld": 47.7,
-    "balance": 13000,
+    "balance": 12900,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2131,7 +2131,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 49200,
+    "wageBill": 47300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2140,13 +2140,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2155,7 +2155,7 @@
     "club": "shrewsbury-town",
     "band": 3,
     "percentileWorld": 46.9,
-    "balance": 9200,
+    "balance": 9000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2163,7 +2163,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 49000,
+    "wageBill": 45800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2172,13 +2172,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2187,7 +2187,7 @@
     "club": "grimsby-town",
     "band": 3,
     "percentileWorld": 46.1,
-    "balance": 8900,
+    "balance": 8800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2195,7 +2195,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 46900,
+    "wageBill": 43900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2204,13 +2204,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2219,7 +2219,7 @@
     "club": "peterborough-united",
     "band": 3,
     "percentileWorld": 45.3,
-    "balance": 10800,
+    "balance": 10700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2227,7 +2227,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 49500,
+    "wageBill": 46300,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2236,13 +2236,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2251,7 +2251,7 @@
     "club": "doncaster-rovers",
     "band": 3,
     "percentileWorld": 44.5,
-    "balance": 9500,
+    "balance": 9200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2259,7 +2259,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 47000,
+    "wageBill": 42000,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2268,13 +2268,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6280,
+      "maxWeeklyPence": 15701,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2312,7 +2312,7 @@
     "club": "darlington",
     "band": 3,
     "percentileWorld": 43.0,
-    "balance": 8400,
+    "balance": 8200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2320,7 +2320,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 47900,
+    "wageBill": 42900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2329,13 +2329,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6280,
+      "maxWeeklyPence": 15701,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2344,7 +2344,7 @@
     "club": "brighton-and-hove-albion",
     "band": 3,
     "percentileWorld": 42.2,
-    "balance": 10300,
+    "balance": 10100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2352,7 +2352,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 49000,
+    "wageBill": 45800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2361,13 +2361,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2376,7 +2376,7 @@
     "club": "bristol-rovers",
     "band": 3,
     "percentileWorld": 41.4,
-    "balance": 8700,
+    "balance": 8600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2384,7 +2384,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 44900,
+    "wageBill": 41900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2393,13 +2393,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2437,70 +2437,6 @@
     "club": "swansea-town",
     "band": 3,
     "percentileWorld": 39.8,
-    "balance": 10100,
-    "balanceSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
-    },
-    "wageBill": 45300,
-    "wageBillSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
-        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
-        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
-      ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
-    },
-    "contractBand": {
-      "standing": "middling",
-      "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
-      "bandId": "band-middling-1961",
-      "confidence": "placeholder"
-    }
-  },
-  {
-    "club": "colchester-united",
-    "band": 3,
-    "percentileWorld": 39.1,
-    "balance": 9300,
-    "balanceSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
-    },
-    "wageBill": 48000,
-    "wageBillSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
-        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
-        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
-      ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
-    },
-    "contractBand": {
-      "standing": "middling",
-      "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
-      "bandId": "band-middling-1961",
-      "confidence": "placeholder"
-    }
-  },
-  {
-    "club": "luton-town",
-    "band": 3,
-    "percentileWorld": 38.3,
     "balance": 9900,
     "balanceSource": {
       "kind": "generated",
@@ -2509,7 +2445,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 44200,
+    "wageBill": 42400,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2518,245 +2454,21 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
   },
   {
-    "club": "afc-bournemouth",
+    "club": "colchester-united",
     "band": 3,
-    "percentileWorld": 37.5,
-    "balance": 8400,
-    "balanceSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
-    },
-    "wageBill": 43600,
-    "wageBillSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
-        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
-        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
-      ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
-    },
-    "contractBand": {
-      "standing": "middling",
-      "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
-      "bandId": "band-middling-1961",
-      "confidence": "placeholder"
-    }
-  },
-  {
-    "club": "watford",
-    "band": 3,
-    "percentileWorld": 36.7,
-    "balance": 10300,
-    "balanceSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
-    },
-    "wageBill": 43400,
-    "wageBillSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
-        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
-        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
-      ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
-    },
-    "contractBand": {
-      "standing": "middling",
-      "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
-      "bandId": "band-middling-1961",
-      "confidence": "placeholder"
-    }
-  },
-  {
-    "club": "tranmere-rovers",
-    "band": 3,
-    "percentileWorld": 35.9,
-    "balance": 7900,
-    "balanceSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
-    },
-    "wageBill": 45000,
-    "wageBillSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
-        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
-        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
-      ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
-    },
-    "contractBand": {
-      "standing": "middling",
-      "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
-      "bandId": "band-middling-1961",
-      "confidence": "placeholder"
-    }
-  },
-  {
-    "club": "torquay-united",
-    "band": 3,
-    "percentileWorld": 35.2,
-    "balance": 9600,
-    "balanceSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
-    },
-    "wageBill": 45000,
-    "wageBillSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
-        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
-        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
-      ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
-    },
-    "contractBand": {
-      "standing": "middling",
-      "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
-      "bandId": "band-middling-1961",
-      "confidence": "placeholder"
-    }
-  },
-  {
-    "club": "mansfield-town",
-    "band": 3,
-    "percentileWorld": 34.4,
-    "balance": 8800,
-    "balanceSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
-    },
-    "wageBill": 44100,
-    "wageBillSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
-        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
-        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
-      ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
-    },
-    "contractBand": {
-      "standing": "middling",
-      "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
-      "bandId": "band-middling-1961",
-      "confidence": "placeholder"
-    }
-  },
-  {
-    "club": "oldham-athletic",
-    "band": 3,
-    "percentileWorld": 33.6,
-    "balance": 6400,
-    "balanceSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
-    },
-    "wageBill": 42200,
-    "wageBillSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
-        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
-        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
-      ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
-    },
-    "contractBand": {
-      "standing": "middling",
-      "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
-      "bandId": "band-middling-1961",
-      "confidence": "placeholder"
-    }
-  },
-  {
-    "club": "chester",
-    "band": 3,
-    "percentileWorld": 32.8,
-    "balance": 12100,
-    "balanceSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
-      ]
-    },
-    "wageBill": 42000,
-    "wageBillSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
-        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
-        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
-      ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
-    },
-    "contractBand": {
-      "standing": "middling",
-      "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
-      "bandId": "band-middling-1961",
-      "confidence": "placeholder"
-    }
-  },
-  {
-    "club": "southend-united",
-    "band": 3,
-    "percentileWorld": 32.0,
+    "percentileWorld": 39.1,
     "balance": 9000,
     "balanceSource": {
       "kind": "generated",
@@ -2765,7 +2477,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 42200,
+    "wageBill": 42900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2774,13 +2486,301 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6280,
+      "maxWeeklyPence": 15701,
+      "bandId": "band-middling-1961",
+      "confidence": "placeholder"
+    }
+  },
+  {
+    "club": "luton-town",
+    "band": 3,
+    "percentileWorld": 38.3,
+    "balance": 9600,
+    "balanceSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
+      ]
+    },
+    "wageBill": 39500,
+    "wageBillSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
+        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
+      ],
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
+    },
+    "contractBand": {
+      "standing": "middling",
+      "currency": "gbp",
+      "minWeeklyPence": 6280,
+      "maxWeeklyPence": 15701,
+      "bandId": "band-middling-1961",
+      "confidence": "placeholder"
+    }
+  },
+  {
+    "club": "afc-bournemouth",
+    "band": 3,
+    "percentileWorld": 37.5,
+    "balance": 8200,
+    "balanceSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
+      ]
+    },
+    "wageBill": 40700,
+    "wageBillSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
+        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
+      ],
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
+    },
+    "contractBand": {
+      "standing": "middling",
+      "currency": "gbp",
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
+      "bandId": "band-middling-1961",
+      "confidence": "placeholder"
+    }
+  },
+  {
+    "club": "watford",
+    "band": 3,
+    "percentileWorld": 36.7,
+    "balance": 10200,
+    "balanceSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
+      ]
+    },
+    "wageBill": 40500,
+    "wageBillSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
+        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
+      ],
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
+    },
+    "contractBand": {
+      "standing": "middling",
+      "currency": "gbp",
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
+      "bandId": "band-middling-1961",
+      "confidence": "placeholder"
+    }
+  },
+  {
+    "club": "tranmere-rovers",
+    "band": 3,
+    "percentileWorld": 35.9,
+    "balance": 7700,
+    "balanceSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
+      ]
+    },
+    "wageBill": 40200,
+    "wageBillSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
+        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
+      ],
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
+    },
+    "contractBand": {
+      "standing": "middling",
+      "currency": "gbp",
+      "minWeeklyPence": 6280,
+      "maxWeeklyPence": 15701,
+      "bandId": "band-middling-1961",
+      "confidence": "placeholder"
+    }
+  },
+  {
+    "club": "torquay-united",
+    "band": 3,
+    "percentileWorld": 35.2,
+    "balance": 9400,
+    "balanceSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
+      ]
+    },
+    "wageBill": 40200,
+    "wageBillSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
+        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
+      ],
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
+    },
+    "contractBand": {
+      "standing": "middling",
+      "currency": "gbp",
+      "minWeeklyPence": 6280,
+      "maxWeeklyPence": 15701,
+      "bandId": "band-middling-1961",
+      "confidence": "placeholder"
+    }
+  },
+  {
+    "club": "mansfield-town",
+    "band": 3,
+    "percentileWorld": 34.4,
+    "balance": 8600,
+    "balanceSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
+      ]
+    },
+    "wageBill": 41200,
+    "wageBillSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
+        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
+      ],
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
+    },
+    "contractBand": {
+      "standing": "middling",
+      "currency": "gbp",
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
+      "bandId": "band-middling-1961",
+      "confidence": "placeholder"
+    }
+  },
+  {
+    "club": "oldham-athletic",
+    "band": 3,
+    "percentileWorld": 33.6,
+    "balance": 6300,
+    "balanceSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
+      ]
+    },
+    "wageBill": 39400,
+    "wageBillSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
+        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
+      ],
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
+    },
+    "contractBand": {
+      "standing": "middling",
+      "currency": "gbp",
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
+      "bandId": "band-middling-1961",
+      "confidence": "placeholder"
+    }
+  },
+  {
+    "club": "chester",
+    "band": 3,
+    "percentileWorld": 32.8,
+    "balance": 11800,
+    "balanceSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
+      ]
+    },
+    "wageBill": 37600,
+    "wageBillSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
+        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
+      ],
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
+    },
+    "contractBand": {
+      "standing": "middling",
+      "currency": "gbp",
+      "minWeeklyPence": 6280,
+      "maxWeeklyPence": 15701,
+      "bandId": "band-middling-1961",
+      "confidence": "placeholder"
+    }
+  },
+  {
+    "club": "southend-united",
+    "band": 3,
+    "percentileWorld": 32.0,
+    "balance": 8900,
+    "balanceSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
+      ]
+    },
+    "wageBill": 39500,
+    "wageBillSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "tools/data/economy_build.py START65-06 (generated placeholder, D30)",
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html",
+        "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
+      ],
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
+    },
+    "contractBand": {
+      "standing": "middling",
+      "currency": "gbp",
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2789,7 +2789,7 @@
     "club": "clapton-orient",
     "band": 3,
     "percentileWorld": 31.2,
-    "balance": 10300,
+    "balance": 10200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2797,7 +2797,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 45200,
+    "wageBill": 43500,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2806,13 +2806,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6759,
+      "maxWeeklyPence": 16898,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2850,7 +2850,7 @@
     "club": "notts-county",
     "band": 3,
     "percentileWorld": 29.7,
-    "balance": 12000,
+    "balance": 11700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2858,7 +2858,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 42200,
+    "wageBill": 37700,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2867,13 +2867,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6280,
+      "maxWeeklyPence": 15701,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2882,7 +2882,7 @@
     "club": "exeter-city",
     "band": 3,
     "percentileWorld": 28.9,
-    "balance": 7900,
+    "balance": 7700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2890,7 +2890,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 41900,
+    "wageBill": 39100,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2899,13 +2899,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2914,7 +2914,7 @@
     "club": "brentford",
     "band": 3,
     "percentileWorld": 28.1,
-    "balance": 8700,
+    "balance": 8600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2922,7 +2922,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 41100,
+    "wageBill": 38400,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2931,13 +2931,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6563,
+      "maxWeeklyPence": 16408,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -2975,7 +2975,7 @@
     "club": "barrow",
     "band": 3,
     "percentileWorld": 26.6,
-    "balance": 7900,
+    "balance": 7700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2983,7 +2983,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 41800,
+    "wageBill": 37400,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -2992,13 +2992,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6280,
+      "maxWeeklyPence": 15701,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -3007,7 +3007,7 @@
     "club": "southport-central",
     "band": 3,
     "percentileWorld": 25.8,
-    "balance": 7800,
+    "balance": 7600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3015,7 +3015,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 41200,
+    "wageBill": 36800,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3024,13 +3024,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6280,
+      "maxWeeklyPence": 15701,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -3039,7 +3039,7 @@
     "club": "bradford-park-avenue",
     "band": 3,
     "percentileWorld": 25.0,
-    "balance": 11400,
+    "balance": 11100,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3047,7 +3047,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 40400,
+    "wageBill": 36100,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3056,13 +3056,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "middling",
       "currency": "gbp",
-      "minWeeklyPence": 7024,
-      "maxWeeklyPence": 17560,
+      "minWeeklyPence": 6280,
+      "maxWeeklyPence": 15701,
       "bandId": "band-middling-1961",
       "confidence": "placeholder"
     }
@@ -3100,7 +3100,7 @@
     "club": "newport-county",
     "band": 4,
     "percentileWorld": 23.4,
-    "balance": 4600,
+    "balance": 4500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3108,7 +3108,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 33400,
+    "wageBill": 29900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3117,13 +3117,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3132,7 +3132,7 @@
     "club": "stockport-county",
     "band": 4,
     "percentileWorld": 22.7,
-    "balance": 5200,
+    "balance": 5000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3140,7 +3140,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 32000,
+    "wageBill": 28600,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3149,13 +3149,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3222,7 +3222,7 @@
     "club": "halifax-town",
     "band": 4,
     "percentileWorld": 20.3,
-    "balance": 5600,
+    "balance": 5400,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3230,7 +3230,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 32400,
+    "wageBill": 28900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3239,13 +3239,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3254,7 +3254,7 @@
     "club": "chesterfield-fc",
     "band": 4,
     "percentileWorld": 19.5,
-    "balance": 4900,
+    "balance": 4700,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3262,7 +3262,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 31500,
+    "wageBill": 28200,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3271,13 +3271,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3286,7 +3286,7 @@
     "club": "burslem-port-vale",
     "band": 4,
     "percentileWorld": 18.8,
-    "balance": 5700,
+    "balance": 5500,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3294,7 +3294,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 32500,
+    "wageBill": 29100,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3303,13 +3303,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3318,7 +3318,7 @@
     "club": "hartlepools-united",
     "band": 4,
     "percentileWorld": 18.0,
-    "balance": 6900,
+    "balance": 6600,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3326,7 +3326,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 33500,
+    "wageBill": 29900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3335,13 +3335,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3350,7 +3350,7 @@
     "club": "rochdale",
     "band": 4,
     "percentileWorld": 17.2,
-    "balance": 5000,
+    "balance": 4800,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3358,7 +3358,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 30900,
+    "wageBill": 27600,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3367,13 +3367,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3382,7 +3382,7 @@
     "club": "crewe-alexandra",
     "band": 4,
     "percentileWorld": 16.4,
-    "balance": 4100,
+    "balance": 4000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3390,7 +3390,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 31900,
+    "wageBill": 28500,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3399,13 +3399,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3414,7 +3414,7 @@
     "club": "aldershot",
     "band": 4,
     "percentileWorld": 15.6,
-    "balance": 4100,
+    "balance": 3900,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3422,7 +3422,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 32600,
+    "wageBill": 29100,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3431,13 +3431,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3446,7 +3446,7 @@
     "club": "york-city",
     "band": 4,
     "percentileWorld": 14.8,
-    "balance": 6100,
+    "balance": 6000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3454,7 +3454,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 30900,
+    "wageBill": 28900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3463,13 +3463,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4376,
+      "maxWeeklyPence": 9116,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3478,7 +3478,7 @@
     "club": "barnsley",
     "band": 4,
     "percentileWorld": 14.1,
-    "balance": 4300,
+    "balance": 4200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3486,7 +3486,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 31200,
+    "wageBill": 27900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3495,13 +3495,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3568,7 +3568,7 @@
     "club": "bradford-city",
     "band": 4,
     "percentileWorld": 11.7,
-    "balance": 5400,
+    "balance": 5200,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3576,7 +3576,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 30800,
+    "wageBill": 27500,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3585,13 +3585,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3687,7 +3687,7 @@
     "club": "wrexham",
     "band": 4,
     "percentileWorld": 8.6,
-    "balance": 4100,
+    "balance": 4000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3695,7 +3695,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 27800,
+    "wageBill": 24900,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3704,13 +3704,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
@@ -3719,7 +3719,7 @@
     "club": "lincoln-city",
     "band": 4,
     "percentileWorld": 7.8,
-    "balance": 5200,
+    "balance": 5000,
     "balanceSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3727,7 +3727,7 @@
         "tools/data/economy_build.py START65-06 (generated placeholder, D30)"
       ]
     },
-    "wageBill": 29500,
+    "wageBill": 26400,
     "wageBillSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -3736,13 +3736,13 @@
         "https://bluecorrespondent.co.uk/1965-66/july1965.html",
         "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
       ],
-      "note": "generated, priced per squad like the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)): the England Division 1 : England Division 2 mean bill is Chester's 1.28 (all-players earnings 2,000 / 1,560, 1964), Divisions 2-4 one share x1.626 (placeholder estimate, D30)"
+      "note": "generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.454 (placeholder estimate, D30)"
     },
     "contractBand": {
       "standing": "small",
       "currency": "gbp",
-      "minWeeklyPence": 4683,
-      "maxWeeklyPence": 9755,
+      "minWeeklyPence": 4187,
+      "maxWeeklyPence": 8723,
       "bandId": "band-small-1961",
       "confidence": "placeholder"
     }
