@@ -2,7 +2,7 @@
   {
     "club": "liverpool",
     "ground": "anfield",
-    "ground_staged": false,
+    "ground_staged": true,
     "season": "1965-66",
     "source": "https://en.wikipedia.org/wiki/Anfield",
     "capacity_1960s": null,
@@ -26,7 +26,7 @@
   {
     "club": "burnley",
     "ground": "turf-moor",
-    "ground_staged": false,
+    "ground_staged": true,
     "season": "1965-66",
     "source": "https://en.wikipedia.org/wiki/Turf_Moor",
     "capacity_1960s": null,
@@ -102,7 +102,7 @@
   {
     "club": "sheffield-united",
     "ground": "bramall-lane",
-    "ground_staged": false,
+    "ground_staged": true,
     "season": "1965-66",
     "source": "https://en.wikipedia.org/wiki/Bramall_Lane",
     "capacity_1960s": null,
@@ -238,7 +238,7 @@
   {
     "club": "blackburn-rovers",
     "ground": "ewood-park",
-    "ground_staged": false,
+    "ground_staged": true,
     "season": "1965-66",
     "source": "https://en.wikipedia.org/wiki/Ewood_Park",
     "capacity_1960s": null,
@@ -358,7 +358,7 @@
   {
     "club": "heart-of-midlothian",
     "ground": "tynecastle-park",
-    "ground_staged": false,
+    "ground_staged": true,
     "season": "1965-66",
     "source": "https://en.wikipedia.org/wiki/Tynecastle_Park",
     "capacity_1960s": null,
