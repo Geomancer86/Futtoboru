@@ -89,6 +89,28 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** RG-7: regens on (the default) or off, and the share of generated newcomers that are regens */
+    private boolean regens = true;
+    private RegenShare regenShare = RegenShare.DEFAULT;
+
+    public boolean regens() {
+        return regens;
+    }
+
+    public NewCareerChoices regens(boolean on) {
+        this.regens = on;
+        return this;
+    }
+
+    public RegenShare regenShare() {
+        return regenShare;
+    }
+
+    public NewCareerChoices regenShare(RegenShare share) {
+        this.regenShare = share != null ? share : RegenShare.DEFAULT;
+        return this;
+    }
+
     /** W-11: the Sandbox rule book picks of the new career (only read when the world setting is Sandbox) */
     private final com.rndmodgames.futtoboru.engine.era.SandboxRules.Picks sandboxPicks =
             new com.rndmodgames.futtoboru.engine.era.SandboxRules.Picks();
