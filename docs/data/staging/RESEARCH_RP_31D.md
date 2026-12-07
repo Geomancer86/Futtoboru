@@ -25,3 +25,12 @@ New productive sources: Grecian Archive (grecianarchive.exeter.ac.uk, Exeter Cit
 
 ## Dead this pass
 Oxford Times 403, Griffin Park forum 403, thechels.info and wolvescompletehistory ECONNREFUSED, Papers Past (not retried), playupliverpool page 2 429, nufc-history 1964-65 page (no figures), lcfc.com news/3847245 (page not found).
+
+
+## PM at fold (2026-12-07)
+Leicester rows remapped leicester-city -> leicester-fosse: the staged 1965-66 editions name the club by that id (one club, renamed 1919; D73 keeps the stable id).
+
+## Fold (RP-31d, 2026-12-07)
+- `incoming/RP-31d/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/economy_1965_RP-31d.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
