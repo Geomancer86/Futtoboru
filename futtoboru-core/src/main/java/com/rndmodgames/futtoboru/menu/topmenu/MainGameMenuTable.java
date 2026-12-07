@@ -568,7 +568,12 @@ public class MainGameMenuTable extends VisTable {
         if (busy.busy() || autoAdvancing || save == null || save.getCurrentClub() == null || save.getGameDate() == null) {
             return;
         }
-        UiDialogs.show(stage, new CommitteeHolidayDialog(save.getGameDate().toLocalDate(), (until, picked) -> {
+        // ARG-PLAY-8 (D71 Q5): the jump ahead to the next milestone (a league's founding, the first League match)
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = futtoboru.getSession().database();
+        com.rndmodgames.futtoboru.engine.holiday.Milestones.Milestone milestone = db == null ? null
+                : com.rndmodgames.futtoboru.engine.holiday.Milestones.next(save, db.getFoundedLeagues(),
+                        db::getCompetitionByDataId, save.getGameDate().toLocalDate());
+        UiDialogs.show(stage, new CommitteeHolidayDialog(save.getGameDate().toLocalDate(), milestone, (until, picked) -> {
             if (busy.busy() || !beginBusy()) {
                 return;
             }
