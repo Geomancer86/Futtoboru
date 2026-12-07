@@ -2918,7 +2918,7 @@ def check_press_papers(data, where: str, rep: Report):
                 for p in v:
                     if isinstance(p, str) and re.search(r"\{(?![0-3]\})", p):
                         rep.error(f"{w}.{k}", f"`{p}`: only {{0}}..{{3}} may be used")
-    if isinstance(data, list) and data and fallbacks != 1:
+    if isinstance(data, list) and data and fallbacks != 1 and not where.startswith("season-"):  # a season pack adds regional papers to the core fallback (ENG65-AGENTS)
         rep.error(where, f"exactly one paper must have no `regions` (the fallback), found {fallbacks}")
     for country, n in own.items():
         if n < 1:

@@ -3,7 +3,7 @@
     860000,
     869999
   ],
-  "next": 867387,
+  "next": 867400,
   "ids": {
     "continent": {},
     "country": {},
@@ -7425,8 +7425,23 @@
       "press-and-journal": 867385,
       "belfast-telegraph": 867386
     },
-    "agent": {},
-    "press-paper": {},
+    "agent": {
+      "agent-newcastle-atkinson": 867394,
+      "agent-manchester-harris": 867395,
+      "agent-birmingham-hall": 867396,
+      "agent-bristol-baker": 867397,
+      "agent-glasgow-fraser": 867398,
+      "agent-aberdeen-mclean": 867399
+    },
+    "press-paper": {
+      "northern-saturday-sports": 867387,
+      "red-rose-football-final": 867388,
+      "midland-saturday-football-mail": 867389,
+      "metropolitan-saturday-final": 867390,
+      "western-football-herald": 867391,
+      "scottish-saturday-sports-post": 867392,
+      "ulster-football-sun": 867393
+    },
     "training-activity": {},
     "training-intensity": {},
     "training-plan": {},
