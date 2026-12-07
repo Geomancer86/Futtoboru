@@ -153,10 +153,16 @@ class England1965PackTests {
             c.setStature(100.0 - id);
             firsts.add(c);
         }
+        // START65-12: 1965-66 is a sourced season, so the nine clubs of the `declined` list stay out, by data id
+        List<String> declined = List.of("arsenal", "chelsea", "everton", "liverpool", "newton-heath",
+                "nottingham-forest", "sheffield-wednesday", "tottenham-hotspur", "wolverhampton-wanderers");
+        for (int i = 0; i < 22; i++) {
+            firsts.get(i).setDataId(i < declined.size() ? declined.get(i) : "first-division-club-" + i);
+        }
         List<Long> out = s.decliners(firsts, 1L, c -> 1);
-        assertEquals(9, out.size(), "nine First Division clubs stay out (placeholder by stature)");
+        assertEquals(8, out.size(), "the nine sourced decliners stay out, less the player's club (arsenal, id 1)");
         assertFalse(out.contains(1L), "never the player's club");
-        assertTrue(s.decliners(firsts, null, c -> 2).isEmpty(), "only First Division clubs decline");
+        assertEquals(9, s.decliners(firsts, null, c -> 1).size(), "all nine with no player club among them");
     }
 
     @Test
