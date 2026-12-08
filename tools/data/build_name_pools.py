@@ -30,7 +30,8 @@ ROOT = Path(__file__).resolve().parents[2]
 GAMEDATA = ROOT / "futtoboru-core" / "src" / "main" / "resources" / "gamedata"
 STAGING = ROOT / "docs" / "data" / "staging" / "people.json"
 FEMALE = Path(__file__).resolve().parent / "name_pools_female"  # SUCC-12: female first names, sourced per country
-FEMALE_DECADES = range(1850, 1970, 10)  # birth decades a woman's name is drawn for (1850s-1960s)
+FEMALE_SOURCE = "compiled from general knowledge, not read from a list; verify (SUCC-12 research)"
+FEMALE_DECADES =range(1850, 1970, 10)  # birth decades a woman's name is drawn for (1850s-1960s)
 EXTRA = Path(__file__).resolve().parent / "name_pools"  # RG-1b: hand-made era pools folded in (staging sources)
 MIN_PEOPLE = 25
 MIN_BUCKET = 30
@@ -129,14 +130,13 @@ def female_rows(table: dict) -> list:
     other takes the nearest listed decade (the earlier on a tie) and is `placeholder`. A table whose source starts
     with `placeholder` is placeholder throughout. Weight = rank (best first gets the most)."""
     listed = {int(k): v for k, v in table["decades"].items()}
-    src, stand_in = table["source"], table["source"].startswith("placeholder")
     rows = []
     for d in FEMALE_DECADES:
         a = min(listed, key=lambda k: (abs(k - d), k))
         names = listed[a]
-        sourced = a == d and not stand_in
-        rows.append({"decade": d, "source": src if (sourced or stand_in) else f"{src}; the {a}s list stands in",
-                     "confidence": "unverified" if sourced else "placeholder",
+        # nobody read a published list: the table's `source` is only the list to verify against (SUCC-12 research)
+        rows.append({"decade": d, "source": FEMALE_SOURCE if a == d else f"{FEMALE_SOURCE}; the {a}s list stands in",
+                     "confidence": "placeholder",
                      "firstNames": {n: len(names) - i for i, n in enumerate(names)}})
     return rows
 

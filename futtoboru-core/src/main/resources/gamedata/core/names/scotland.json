@@ -8474,8 +8474,8 @@
     "female": [
       {
         "decade": 1850,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Mary": 11,
@@ -8493,8 +8493,8 @@
       },
       {
         "decade": 1860,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Mary": 11,
@@ -8512,8 +8512,8 @@
       },
       {
         "decade": 1870,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Mary": 11,
@@ -8531,8 +8531,8 @@
       },
       {
         "decade": 1880,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Mary": 11,
@@ -8550,8 +8550,8 @@
       },
       {
         "decade": 1890,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Mary": 11,
@@ -8569,8 +8569,8 @@
       },
       {
         "decade": 1900,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Mary": 11,
@@ -8588,8 +8588,8 @@
       },
       {
         "decade": 1910,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Mary": 11,
@@ -8607,8 +8607,8 @@
       },
       {
         "decade": 1920,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Mary": 11,
@@ -8626,8 +8626,8 @@
       },
       {
         "decade": 1930,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Mary": 11,
@@ -8645,8 +8645,8 @@
       },
       {
         "decade": 1940,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Catherine": 11,
@@ -8664,8 +8664,8 @@
       },
       {
         "decade": 1950,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Elizabeth": 12,
           "Margaret": 11,
@@ -8683,8 +8683,8 @@
       },
       {
         "decade": 1960,
-        "source": "National Records of Scotland (NRS), Scotland's most popular first names (historical lists from the 1850s onward) and the statutory birth registers, compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Susan": 12,
           "Karen": 11,

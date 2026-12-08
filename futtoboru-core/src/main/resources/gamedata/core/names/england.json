@@ -16783,8 +16783,8 @@
     "female": [
       {
         "decade": 1850,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Mary": 12,
           "Elizabeth": 11,
@@ -16802,8 +16802,8 @@
       },
       {
         "decade": 1860,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Mary": 12,
           "Elizabeth": 11,
@@ -16821,8 +16821,8 @@
       },
       {
         "decade": 1870,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Mary": 12,
           "Elizabeth": 11,
@@ -16840,8 +16840,8 @@
       },
       {
         "decade": 1880,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Mary": 12,
           "Annie": 11,
@@ -16859,8 +16859,8 @@
       },
       {
         "decade": 1890,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Mary": 12,
           "Florence": 11,
@@ -16878,8 +16878,8 @@
       },
       {
         "decade": 1900,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Mary": 12,
           "Florence": 11,
@@ -16897,8 +16897,8 @@
       },
       {
         "decade": 1910,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Mary": 12,
           "Margaret": 11,
@@ -16916,8 +16916,8 @@
       },
       {
         "decade": 1920,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Joan": 11,
@@ -16935,8 +16935,8 @@
       },
       {
         "decade": 1930,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Joan": 11,
@@ -16954,8 +16954,8 @@
       },
       {
         "decade": 1940,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Margaret": 12,
           "Patricia": 11,
@@ -16973,8 +16973,8 @@
       },
       {
         "decade": 1950,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Susan": 12,
           "Linda": 11,
@@ -16992,8 +16992,8 @@
       },
       {
         "decade": 1960,
-        "source": "ONS, Baby names in England and Wales (historical top names by decade, 1904 onward) and GRO birth registers (earlier decades), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "Susan": 11,
           "Julie": 10,

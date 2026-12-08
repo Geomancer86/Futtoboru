@@ -63,7 +63,8 @@ class FemaleNamePoolTests {
             for (JsonValue d = r.raw("female") == null ? null : r.raw("female").child; d != null; d = d.next) {
                 assertTrue(!d.getString("source").isEmpty());
                 String c = d.getString("confidence");
-                assertTrue(c.equals("unverified") || c.equals("placeholder"), c);
+                assertEquals("placeholder", c);
+                assertTrue(d.getString("source").startsWith("compiled from general knowledge"));
             }
         }
         // Argentina lists no 1850s: it borrows the 1860s and says so

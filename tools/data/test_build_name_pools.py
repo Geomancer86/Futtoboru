@@ -172,7 +172,8 @@ def test_female_rows_source_each_decade_and_fill_from_the_nearest_as_placeholder
     rows = bnp.female_rows(table)
     assert [r["decade"] for r in rows] == list(range(1850, 1970, 10))
     by = {r["decade"]: r for r in rows}
-    assert by[1900]["confidence"] == "unverified" and by[1900]["firstNames"] == {"Mary": 2, "Alice": 1}
+    assert by[1900]["confidence"] == "placeholder" and by[1900]["source"] == bnp.FEMALE_SOURCE
+    assert "ONS" not in by[1900]["source"] and by[1900]["firstNames"] == {"Mary": 2, "Alice": 1}
     assert by[1850]["confidence"] == "placeholder" and "1900s list stands in" in by[1850]["source"]
     assert by[1910]["firstNames"] == {"Mary": 2, "Alice": 1}  # nearer 1900 than 1930
     assert by[1920]["firstNames"] == {"Joan": 2, "Jean": 1}

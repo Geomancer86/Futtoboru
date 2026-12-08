@@ -5397,7 +5397,7 @@
     "female": [
       {
         "decade": 1850,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line; the 1860s list stands in",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1860s list stands in",
         "confidence": "placeholder",
         "firstNames": {
           "María": 12,
@@ -5416,8 +5416,8 @@
       },
       {
         "decade": 1860,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "María": 12,
           "Juana": 11,
@@ -5435,8 +5435,8 @@
       },
       {
         "decade": 1870,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "María": 12,
           "Rosa": 11,
@@ -5454,8 +5454,8 @@
       },
       {
         "decade": 1880,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "María": 12,
           "Rosa": 11,
@@ -5473,8 +5473,8 @@
       },
       {
         "decade": 1890,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "María": 12,
           "Rosa": 11,
@@ -5492,8 +5492,8 @@
       },
       {
         "decade": 1900,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "María": 12,
           "Rosa": 11,
@@ -5511,8 +5511,8 @@
       },
       {
         "decade": 1910,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "María": 12,
           "Rosa": 11,
@@ -5530,8 +5530,8 @@
       },
       {
         "decade": 1920,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "María": 12,
           "Rosa": 11,
@@ -5549,8 +5549,8 @@
       },
       {
         "decade": 1930,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "María": 12,
           "Rosa": 11,
@@ -5568,8 +5568,8 @@
       },
       {
         "decade": 1940,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "María": 12,
           "Ana": 11,
@@ -5587,8 +5587,8 @@
       },
       {
         "decade": 1950,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "María": 12,
           "Ana": 11,
@@ -5606,8 +5606,8 @@
       },
       {
         "decade": 1960,
-        "source": "Argentine registry (Registro Nacional de las Personas) and published popular-name lists by decade of birth (Argentine press and genealogical compilations), compiled from the published lists and not yet checked line by line",
-        "confidence": "unverified",
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
         "firstNames": {
           "María": 12,
           "Ana": 11,
