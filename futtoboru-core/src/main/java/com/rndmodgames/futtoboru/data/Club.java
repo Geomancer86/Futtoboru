@@ -323,6 +323,28 @@ public class Club implements Serializable {
         this.name = name;
     }
 
+    /** CLUB-RENAME-LIVE: old name by the last year it was in use (null on an old save: no rename seen yet) */
+    private java.util.TreeMap<Integer, String> formerNames;
+
+    /** CLUB-RENAME-LIVE: records that {@code oldName} was the club's name up to and including {@code lastYear} */
+    public void rememberFormerName(int lastYear, String oldName) {
+        if (formerNames == null) {
+            formerNames = new java.util.TreeMap<>();
+        }
+        formerNames.put(lastYear, oldName);
+    }
+
+    /** CLUB-RENAME-LIVE: the name the club bore in {@code year}: a former name if it had since been renamed */
+    public String nameInYear(int year) {
+        if (formerNames != null) {
+            java.util.Map.Entry<Integer, String> e = formerNames.ceilingEntry(year);
+            if (e != null) {
+                return e.getValue();
+            }
+        }
+        return name;
+    }
+
     public String getFullName() {
         return fullName;
     }
