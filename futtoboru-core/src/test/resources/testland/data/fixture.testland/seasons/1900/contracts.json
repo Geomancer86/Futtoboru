@@ -1,0 +1,36 @@
+[
+ {
+  "standing": "league",
+  "professionalShare": 0.85,
+  "seasonWageMin": 20,
+  "seasonWageMax": 100,
+  "summerWageMin": 10,
+  "summerWageMax": 20,
+  "summerPayShare": 0.5,
+  "amateurExpenses": 2,
+  "minimumSquad": 12,
+  "squadSize": 14,
+  "confidence": "placeholder",
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "fictional"
+ },
+ {
+  "standing": "other",
+  "professionalShare": 0.5,
+  "seasonWageMin": 5,
+  "seasonWageMax": 25,
+  "summerWageMin": 2,
+  "summerWageMax": 10,
+  "summerPayShare": 0.25,
+  "amateurExpenses": 2,
+  "minimumSquad": 12,
+  "squadSize": 14,
+  "confidence": "placeholder",
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "fictional"
+ }
+]
