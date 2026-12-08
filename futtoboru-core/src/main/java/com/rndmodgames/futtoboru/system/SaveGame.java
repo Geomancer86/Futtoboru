@@ -1152,6 +1152,16 @@ public class SaveGame implements Serializable {
         return familiarity;
     }
 
+    /** GP-05a: each club's results per shape and book, packed, by club id (engine/report/ShapeRecords). Optional in saves. */
+    private java.util.Map<String, String> shapeRecords = new java.util.TreeMap<>();
+
+    public java.util.Map<String, String> getShapeRecords() {
+        if (shapeRecords == null) {
+            shapeRecords = new java.util.TreeMap<>();
+        }
+        return shapeRecords;
+    }
+
     /** TAC-10: each club's tactics ledger, packed, by club id (engine/report/TacticLedger). Optional in saves, no bump. */
     private java.util.Map<String, String> tacticLedger = new java.util.TreeMap<>();
 
