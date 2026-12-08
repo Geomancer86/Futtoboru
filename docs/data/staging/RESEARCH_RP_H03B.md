@@ -50,3 +50,8 @@ Tally Div 2 (22 rows): 18 verified, 1 differs (St Andrew's), 3 not re-readable (
 
 ## Not done
 Club history / stadium sites; tails past 100,000 characters; Northampton and Hamilton (RP-H03 dead URLs); Div 3/4 and Scottish Div Two; second read of the Arsenal 1932 name sentence.
+
+## Fold (RP-H03B, 2026-12-08)
+- `incoming/RP-H03B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_1965_66_RP-H03B.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
