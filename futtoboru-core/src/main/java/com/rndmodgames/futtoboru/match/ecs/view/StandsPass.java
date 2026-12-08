@@ -69,6 +69,9 @@ public class StandsPass extends EntitySystem implements DrawPass {
     private int galaPieces;
     private GalaDressing.Plan gala = GalaDressing.Plan.NONE;
     private int[] galaColours;
+    /** VIEW-GANTRY: this match's camera platform, and the pieces drawn (or, headless, that would be) in the last frame. */
+    private TvGantry.Plan tv = TvGantry.Plan.NONE;
+    private int tvPieces;
     private Batch batch;
     private TextureRegion white;
     private ViewCamera cam;
@@ -103,16 +106,18 @@ public class StandsPass extends EntitySystem implements DrawPass {
         pieces = 0;
         draws = 0;
         galaPieces = 0;
+        tvPieces = 0;
         GroundStands.Layout layout = view.stands();
         if (!view.quality().on(MODULE)) {
             return;
         }
         gala = GalaDressing.plan(view);
         galaColours = gala.any() ? GalaDressing.palette(view.sideColour(0)) : null;
-        if (layout == null && !(gala.bunting() && slot == FRONT)) {
+        PitchGeometry pitch = view.pitch();
+        tv = slot == BACK ? TvGantry.plan(view, pitch) : TvGantry.Plan.NONE;
+        if (layout == null && !(gala.bunting() && slot == FRONT) && tv.kind() != TvGantry.Kind.TOWER) {
             return;
         }
-        PitchGeometry pitch = view.pitch();
         cam = view.viewCamera();
         if (view.draws()) {
             batch = view.batch();
@@ -124,6 +129,7 @@ public class StandsPass extends EntitySystem implements DrawPass {
         if (layout == null) {
             // a ground with no stands of its own: the gala bunting runs along the rope between two poles
             galaRope(pitch);
+            tvTower(pitch, CrowdLayout.MAX_ROWS_TOUCHLINE);
             if (batch != null) {
                 ViewColors.white(batch);
                 batch.end();
@@ -152,6 +158,14 @@ public class StandsPass extends EntitySystem implements DrawPass {
                     near(s, pitch);
                 }
             }
+        }
+        if (tv.kind() == TvGantry.Kind.TOWER) {
+            int rows = CrowdLayout.MAX_ROWS_TOUCHLINE;
+            GroundStands.Section open = layout.open(GroundStands.Side.FAR);
+            for (GroundStands.Section s : layout.structures(GroundStands.Side.FAR)) {
+                rows = Math.max(rows, s.maxRows());
+            }
+            tvTower(pitch, open == null ? rows : Math.max(rows, open.maxRows()));
         }
         if (batch != null) {
             ViewColors.white(batch);
@@ -252,6 +266,7 @@ public class StandsPass extends EntitySystem implements DrawPass {
                 double mid = (x0 + x1) / 2;
                 double half = (x1 - x0) / 2;
                 galaFlags(mid - half * 0.5, mid + half * 0.5, yBack, PAVILION_PEAK_M - 0.3);
+                tvGantry(s, yFront, yBack, VERANDAH_M + 0.2, eave);
                 return;
             }
             ViewColors.set(batch, s.covered ? SHADE : boards(), 1f);
@@ -265,6 +280,7 @@ public class StandsPass extends EntitySystem implements DrawPass {
                 ViewColors.set(batch, ROOF_EDGE, 1f);
                 wall(x0, x1, yBack, top + 0.1, top + 0.3);
                 galaFlags(x0 + 1, x1 - 1, yBack, top + 0.3);
+                tvGantry(s, yFront, yBack, top + 0.2, eave);
             }
             return;
         }
@@ -375,6 +391,38 @@ public class StandsPass extends EntitySystem implements DrawPass {
         }
         wall(x0, x1, y, RAIL_M - 0.1, RAIL_M);
         galaBunting(s.index + 20, x0, x1, y, RAIL_M + 0.8);
+    }
+
+    // ---- VIEW-GANTRY: the television camera platform (TvGantry) ----------------------------------------------------
+
+    /** The gantry on the roof of the main stand {@code s}, a little back from the eave on the slope from (yBack, zBack) to (yFront, zFront). */
+    private void tvGantry(GroundStands.Section s, double yFront, double yBack, double zBack, double zFront) {
+        if (tv.kind() != TvGantry.Kind.GANTRY || s != TvGantry.mainStand(view.stands())) {
+            return;
+        }
+        double t = 0.15;
+        double y = yFront + (yBack - yFront) * t;
+        double z = zFront + (zBack - zFront) * t;
+        if (batch == null) {
+            tvPieces++;
+        } else {
+            tvPieces += TvGantry.gantry(batch, white, cam, tv, view.vfxSeed(), view.ballViewX(), view.viewSeconds(),
+                    view.pitch().halfLength(), y, z);
+        }
+    }
+
+    /** The scaffold tower behind the far bank of {@code rows} rows. */
+    private void tvTower(PitchGeometry pitch, int rows) {
+        if (tv.kind() != TvGantry.Kind.TOWER) {
+            return;
+        }
+        double y = pitch.halfWidth() + CrowdPass.FAR_FRONT_M + rows * CrowdPass.ROW_M + 0.8;
+        if (batch == null) {
+            tvPieces++;
+        } else {
+            tvPieces += TvGantry.tower(batch, white, cam, tv, view.vfxSeed(), view.ballViewX(), view.viewSeconds(),
+                    pitch.halfLength(), y);
+        }
     }
 
     // ---- GALA-02: the dressing of a gala day (GalaDressing) --------------------------------------------------------
@@ -510,6 +558,16 @@ public class StandsPass extends EntitySystem implements DrawPass {
     /** GALA-02: bunting pennants and flags drawn (or, headless, that would be) in the last frame. */
     public int galaPieces() {
         return galaPieces;
+    }
+
+    /** VIEW-GANTRY: the camera platform of the last frame (a gantry or a tower counts 1; none 0; BACK slot only). */
+    public int tvPieces() {
+        return tvPieces;
+    }
+
+    /** VIEW-GANTRY: what carries the camera in the last frame. */
+    public TvGantry.Plan tvPlan() {
+        return tv;
     }
 
     /** Flat blocks drawn in the last frame (0 headless). */
