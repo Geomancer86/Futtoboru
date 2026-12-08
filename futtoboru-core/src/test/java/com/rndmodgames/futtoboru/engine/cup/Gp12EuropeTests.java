@@ -31,11 +31,11 @@ class Gp12EuropeTests {
         Club inter = ContinentalCups.foreignClub(game, "internazionale-milano", "Internazionale", AUTUMN_1965,
                 RandomSource.seeded(1L));
         List<ContinentalCompetitions.Star> stars = ContinentalCups.starsOf(data, inter, AUTUMN_1965);
-        assertEquals(10, stars.size(), "found by the slug of the club's name when its record id differs");
+        assertEquals(11, stars.size(), "found by the slug of the club's name when its record id differs");
         ContinentalCups.ensureSquad(game, inter, AUTUMN_1965, RandomSource.seeded(1L), stars);
         assertEquals(ContinentalCups.SQUAD.length, inter.getPlayers().size());
         long named = inter.getPlayers().stream().filter(p -> !p.getPerson().getName().startsWith("No. ")).count();
-        assertEquals(10, named, "ten named men");
+        assertEquals(11, named, "eleven named men");
         assertTrue(inter.getPlayers().stream().anyMatch(p -> "Facchetti".equals(p.getPerson().getLastname())));
         assertTrue(inter.getPlayers().stream().anyMatch(p -> p.getPerson().getName().startsWith("No. ")),
                 "the men below are generated and marked so");
