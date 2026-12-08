@@ -20196,5 +20196,16 @@
       "https://en.wikipedia.org/wiki/1963_Copa_Libertadores"
     ],
     "notes": "PM scan: same last name and same full birth date 1942-03-30 (placeholder id with a club suffix whose birth was set later)."
+  },
+  {
+    "keep": "luis-artime-1938",
+    "drop": "luis-artime-1938-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Luis_Artime",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "ARG65-SQ-LINK: same man, same full birth date 1938-12-02; the article record merged into the older one.",
+    "applied": true
   }
 ]

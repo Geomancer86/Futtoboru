@@ -9,11 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| MATCH-UX-13 (D31 after-report defects: dock below the fold at 1280x720/960x540, transport labels cut at 960, column header clipped, team-sheet rating words + keys overlay keys truncated, scoreboard off-centre at 1920, half-time card capture, Substitute 0/0 in a 1965-66 match) (WS lane) | WORKSTATION | `ws/MATCH-UX-13` | 2026-12-08 |
-| FIX-SCOT88 (D31: ScotlandStartEnglandUnchangedTest English 1888 digest mismatch; ScottishSeasonBotTest 1888 friendly fields 0 men) (WS lane, Opus) | WORKSTATION | `ws/FIX-SCOT88` | 2026-12-08 |
-| CAL-65g (ECS 1965: levelAttackMinute for England 4th + Scotland 2nd draws; trim Div 1 home edge after CAL-65f (+4 home wins)) (WS lane, Opus) | WORKSTATION | `ws/CAL-65g` | 2026-12-08 |
-| STAFF-ANCHOR (dated staff changes as season-pack anchors, like transfer anchors: a manager/trainer leaves and the named man takes over on the date, Historical mode only; Boca Rossi 18 Apr 1965, Rosario Central's dated men) (WS lane) | WORKSTATION | `ws/STAFF-ANCHOR` | 2026-12-08 |
-| CAL-GATE65c / CAL-65f / MATCH-UX-R (Scottish clubs on the 1965 crowd curve; ECS draw tendency for England 1st (+4.4 at 300 games); watch-screen after-report: headless captures at 3 sizes before/after the MATCH-UX round, private HTML for the producer) (WS lanes) | WORKSTATION | `ws/CAL-GATE65c`, `ws/CAL-65f`, `ws/MATCH-UX-R` | 2026-12-08 |
 | ER66-06c / ECO65-PH2 / FIX-POOL-1865 + ARG-NAMEPOOL-91 / FIX-ARG65-POOLS / WAGE-NOCAP (research PM slots) | WORKSTATION | `ws/ER66-06c`, `ws/ECO65-PH2`, `ws/FIX-POOL-1865`, `ws/FIX-ARG65-POOLS` | 2026-12-07 |
 | ER66-07 (re-election vote, shown) / ER66-08 (Third Lanark folds 1967; AI folds, player rescues) / ER66-09 (penalty shoot-out 1970-71, instant + ECS) (WS lanes) | WORKSTATION | `ws/ER66-07`, `ws/ER66-08`, `ws/ER66-09` | 2026-12-07 |
 | CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |

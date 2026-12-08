@@ -850,6 +850,12 @@ SPECS = {
                            "noLeagueScale": ("num", True), "yearLeftShare": ("num", True),
                            "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                            "notes": ("str", False)},
+    # STAFF-ANCHOR: a dated real change in a club's staff post (club, outgoing, incoming are data ids; role a profession id)
+    "staff_anchor": {"id": ("str", True), "date": ("date", True), "dateCertainty": ("str", False),
+                     "club": ("str", True), "role": ("str", True), "outgoing": ("str", False),
+                     "incoming": ("str", True), "incomingName": ("str", False),
+                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                     "notes": ("str", False)},
     "price_index": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
                     "date": ("date", True), "index": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
@@ -1307,6 +1313,7 @@ PACK_FILES = {
     "transfers/markets.json": ("transfer_market", None),
     "transfers/anchors.json": ("transfer_anchor", None),
     "transfers/fee_models.json": ("transfer_fee_model", None),
+    "staff/anchors.json": ("staff_anchor", None),
     "currencies.json": ("currency", "currency"),
     "exchange_rates.json": ("exchange_rate", None),
     "price_index.json": ("price_index", None),
@@ -2668,6 +2675,23 @@ def check_transfer_anchors(data, where: str, rep: Report):
         days.add(key)
 
 
+def check_staff_anchors(data, where: str, rep: Report):
+    """STAFF-ANCHOR: ids once; a source or `placeholder`; the outgoing and incoming men differ; one change per club,
+    role and day."""
+    seen, days = set(), set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"staff anchor `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if r.get("outgoing") is not None and r.get("outgoing") == r.get("incoming"):
+            rep.error(w, "the outgoing and the incoming man are different")
+        key = (r.get("club"), r.get("role"), r.get("date"))
+        if key in days:
+            rep.error(w, f"{r.get('club')} changes its {r.get('role')} twice on {r.get('date')}")
+        days.add(key)
+
+
 def check_league_distributions(data, where: str, rep: Report):
     """ECO-13: ids once; kind `pools` (1959 on) or `tv` (1964 on); one record per body, kind and season; a total above
     zero; members above zero when given; a source or `placeholder`."""
@@ -3195,6 +3219,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "internationals/sides.json": check_national_sides,
                "finances/bank_rate.json": check_bank_rate,
                "transfers/anchors.json": check_transfer_anchors,
+               "staff/anchors.json": check_staff_anchors,
                "finances/league_distributions.json": check_league_distributions,
                "finances/admission.json": check_admission,
                "finances/gate_shares.json": check_gate_shares,

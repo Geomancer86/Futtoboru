@@ -624,6 +624,14 @@ records uses the `england` level through the dated exchange rate (placeholder st
 
 `core/finances/gate_shares.json` (ECO-12, GATE65-01), spec `gate_share`, no runtime ids (read by `engine/finances/AdmissionTables`): `id`, `country`, `date`, `visitorsShare` (the visitors' share of a League gate after the levy) and `levy` (share of the gross gate to the league's pool), both 0-0.5; optional `cupVisitorsShare` and `cupLevy`, also 0-0.5: the same two for a cup tie at a home ground (`cupLevy` = the competition's expenses, no club books it; the visitors take `cupVisitorsShare` of the rest). Without them a country has no cup rule and the home club keeps a cup gate. `sources`, `confidence`; all `placeholder` until researched (D30).
 
+## Staff anchors (STAFF-ANCHOR)
+`<pack>/staff/anchors.json`, spec `staff_anchor`, no runtime ids (read by `engine/jobs/StaffAnchors`, hooked in `Registrations.daily`
+beside the TRF-16 `transfer_anchor`s; Historical careers only, Living and Sandbox ignore it): a dated real change in a club's staff
+post. `club`, `outgoing` (optional) and `incoming` are data ids (a man or club absent from the save leaves the anchor skipped),
+`role` a profession id (`secretary` is the manager's top post, `trainer`), `incomingName` the name as printed. On the day an AI
+club's outgoing man leaves and the incoming man takes the post (a vacant or runtime-generated post is filled too); at the
+player's own top post nothing happens, at another post of his club he gets a letter, never forced.
+
 ## Transfer markets (TRF-02, D73)
 `core/transfers/markets.json`, spec `transfer_market` (read by `engine/recruitment/TransferMarkets`): one row per
 country and `from` day, holding until the country's next row; a country without a row (or a day before its first)
@@ -728,3 +736,8 @@ chosen set wins. Mods add or replace rows by id; two rows of one country on one 
 | 2026-12-08 | person | tom-waddell-1865 | thomas-waddell-1870 | Same person: staging dedupe.json merged the numbered id into the kept id (PM scan / R-726 rows, same birth); the rebuild of season-1892-93 writes the alias instead of refusing a sourced man who left (FIX-OLDPACKS). The kept man is loaded (moved into season-1892-93 from a later pack where his squads need him, PACK-98). | WS PM, FIX-OLDPACKS |
 | 2026-12-08 | person | alex-robertson-1865-4 | alex-robertson-1865 | Same person: staging dedupe.json merged the numbered id into the kept id (PM scan / R-726 rows, same birth); the rebuild of season-1905-06 writes the alias instead of refusing a sourced man who left (FIX-OLDPACKS). The kept man is loaded (moved into season-1905-06 from a later pack where his squads need him, PACK-98). | WS PM, FIX-OLDPACKS |
 | 2026-12-08 | person | 670 ids `<stem>-1865` in season-1925-26 (batch) | `<stem>-<sourced birth year>` or `<stem>-u` | FOLD65's rule (PLACEHOLDER_ERA 1925) on the first rebuild of season-1925-26 since FOLD65: the 1865 in the id was the staging stand-in (a man born 1865 is 60 in 1925-26); sourced year where staging has one, else `-u`, born re-generated (placeholder). Full list: [2026-12-08-1925-26-staging-1865-placeholder.tsv](data/renames/2026-12-08-1925-26-staging-1865-placeholder.tsv); each pair is in the pack `aliases.json`. | WS PM, FIX-OLDPACKS |
+| 2026-12-08 | person | aristobulo-deambrossi-1911 | aristobulo-deambrossi-1917 | Aristóbulo Luis Deambrossi, b. 1917-06-19: placeholder birth year in the id corrected from his own es.wikipedia article, which lists him as Boca's coach 1963-65. | WS PM, VERIFY-STAFF65 |
+| 2026-12-08 | person | jose-damico-1911 | jose-damico-1914 | José D'Amico, b. 1914-03-11: placeholder year corrected from his es.wikipedia article (Rosario Central coach 1964-65). | WS PM, VERIFY-STAFF65 |
+| 2026-12-08 | person | victor-hugo-bagnulo-1919 | victor-hugo-bagnulo-1915 | Víctor Hugo Bagnulo Fernández (Montevideo): the 1919 had no basis; his es.wikipedia page prints 23 July 1915 in the text but category 1916, so no date is set and 1915 stays a placeholder year. | WS PM, VERIFY-STAFF65 |
+| 2026-12-08 | person | nestor-rossi-1916 | nestor-rossi-1925 | Néstor Raúl Rossi, b. 1925-05-10: the Boca coach of 1965-66 is the River Plate player already staged as nestor-rossi-1925 (same full date); nestor-rossi-1911 (retired by MGR65-DATA) aliases there too. | WS PM, VERIFY-STAFF65 |
+| 2026-12-08 | person | luis-artime-1938-2 | luis-artime-1938 | Same person: Luis Artime, b. 1938-12-02 on both records (the 1966 World Cup squads page and his es.wikipedia article); River Plate 1962-65, Independiente from 1966. The ARG65-SQ-DATA record merged into the older one (dedupe.json row, aliased by the season-1965 build; the number stays with the alias). | WS PM, ARG65-SQ-LINK |

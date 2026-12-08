@@ -36,6 +36,11 @@ class Data:
                 if f.is_file():
                     for rec in _read(f):
                         into.setdefault(rec["id"], rec)
+        self.anchors = []
+        for p in packs:
+            f = ROOT / p / "staff" / "anchors.json"
+            if f.is_file():
+                self.anchors += _read(f)
         self.squads = {}
         for f in SQUAD_FILES:
             for sq in _read(ROOT / f):
@@ -94,7 +99,15 @@ def check(d: Data, f: dict):
         return None if pos["position"] in f["any_of"] else (
             f"position `{pos['position']}` ({pos.get('source', '?')[:40]}), expected one of {f['any_of']}")
     if k == "club_manager":
-        return None if sq.get("manager") == f["person"] else f"manager is `{sq.get('manager')}`, expected `{f['person']}`"
+        if sq.get("manager") != f["person"]:
+            return f"manager is `{sq.get('manager')}`, expected `{f['person']}`"
+        nxt = f.get("takes_over")  # ARG65-SQ-LINK: the dated change is read from the pack's staff/anchors.json
+        if nxt:
+            hit = [a for a in d.anchors if a.get("club") == f["club"] and a.get("outgoing") == f["person"]
+                   and a.get("incoming") == nxt["person"] and a.get("date") == nxt["date"]]
+            if not hit:
+                return f"no staff anchor {f['person']} -> {nxt['person']} on {nxt['date']}"
+        return None
     return f"unknown fact kind {k}"
 
 
