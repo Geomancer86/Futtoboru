@@ -267,6 +267,10 @@ public class MatchResultRecorder {
         boolean awayTie = cup && match.getAwayGoals() > match.getHomeGoals();
         com.rndmodgames.futtoboru.engine.fans.FanMeter.applyAfterMatch(game, match, Futtoboru.randomOf(gameInstance),
                 homeTie, awayTie, homeClub.getId().equals(champion), awayClub.getId().equals(champion));
+        // SUCC-08: a derby won or lost moves the top-post man's standing with his club's fans (every club, D31)
+        com.rndmodgames.futtoboru.engine.career.ManagerStanding.afterMatch(game, match,
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(homeClub),
+                match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0);
         // G-09: the match costs every man on the sheets some condition
         com.rndmodgames.futtoboru.engine.training.Training.afterMatch(game, match,
                 com.rndmodgames.futtoboru.engine.training.TrainingRules.of(gameInstance.getSession().database()));

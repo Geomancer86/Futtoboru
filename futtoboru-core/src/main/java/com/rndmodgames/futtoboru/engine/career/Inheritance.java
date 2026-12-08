@@ -59,9 +59,16 @@ public final class Inheritance {
      * @param honours      honours he won at the club
      * @param clubLanguage the club's language id (the protégé's club-language step), may be null
      * @param yearsBeside  years the successor spent beside him (a protégé's years on the staff)
+     * @param fanPoints    SUCC-08: the old man's fan standing points at the club ({@link ManagerStanding})
+     * @param playerPoints SUCC-08: the successor's own playing standing points at the club (an ex-player's carry-over)
      */
     public record Rules(String country, int year, String end, int seasons, int honours, String clubLanguage,
-            int yearsBeside) {
+            int yearsBeside, double fanPoints, double playerPoints) {
+
+        public Rules(String country, int year, String end, int seasons, int honours, String clubLanguage,
+                int yearsBeside) {
+            this(country, year, end, seasons, honours, clubLanguage, yearsBeside, 0, 0);
+        }
     }
 
     /** What one skill passes: the old man's value, the successor's own, the share and what is kept, lost and pooled. */
@@ -187,7 +194,7 @@ public final class Inheritance {
         }
         int fame = part(score, kind, "fame", c, y);
         int trust = part(score, kind, "committee", c, y);
-        int fans = part(score, kind, "fans", c, y);
+        int fans = part(score, kind, "fans", c, y) + ManagerStanding.legacyFans(kind, rules);
         return new Preview(kind, skills, pool ? rate : 0, kept, lostRegions, langs, home, score, fame, trust, fans);
     }
 

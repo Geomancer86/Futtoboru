@@ -310,7 +310,7 @@ public final class Succession {
         }
         if (Inheritance.isKind(kind)) {
             // SUCC-02 (D83): the kind's share of the old man's skills, XP and legacy; the same function serves AI clubs
-            Inheritance.apply(old, man, kind, rules(old, gone, club, year));
+            Inheritance.apply(old, man, kind, rules(old, gone, club, year, man));
         }
         int fame = successful && !Inheritance.isKind(kind) ? legacyFame(old) : 0;
         if (fame > 0) {
@@ -332,6 +332,14 @@ public final class Succession {
      * he went, his seasons and his honours at the club.
      */
     public static Inheritance.Rules rules(Person old, Predecessor gone, Club club, int year) {
+        return rules(old, gone, club, year, null);
+    }
+
+    /**
+     * SUCC-08: as {@link #rules(Person, Predecessor, Club, int)}, with the old man's fan standing at the club (kept
+     * fresh from his honours and seasons) and the successor's own playing standing there (an ex-player's carry-over).
+     */
+    public static Inheritance.Rules rules(Person old, Predecessor gone, Club club, int year, Person man) {
         String country = club != null ? CountryContext.of(club)
                 : old.getCountry() != null ? old.getCountry().getDataId() : null;
         int honours = 0;
@@ -343,8 +351,21 @@ public final class Succession {
                 }
             }
         }
+        double fanPoints = 0;
+        double playerPoints = 0;
+        if (club != null) {
+            fanPoints = com.rndmodgames.futtoboru.engine.career.ManagerStanding
+                    .refresh(old, club.getId(), honours, gone.getSeasons(), country, year).getPoints();
+            if (man != null) {
+                for (com.rndmodgames.futtoboru.data.Player p : club.getPlayers()) {
+                    if (p.getPerson() == man && p.getFans() != null) {
+                        playerPoints = p.getFans().getPoints();
+                    }
+                }
+            }
+        }
         return new Inheritance.Rules(country, year, gone.getReason(), gone.getSeasons(), honours,
-                club != null ? CareerLanguages.languageOf(club) : old.getHomeLanguage(), 0);
+                club != null ? CareerLanguages.languageOf(club) : old.getHomeLanguage(), 0, fanPoints, playerPoints);
     }
 
     /**

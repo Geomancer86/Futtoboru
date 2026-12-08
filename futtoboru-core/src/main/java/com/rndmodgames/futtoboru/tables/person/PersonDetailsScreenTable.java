@@ -238,6 +238,19 @@ public class PersonDetailsScreenTable extends VisTable {
                 ManagerDetailsData.reputationStars(d.reputation,
                         p == owner ? ManagerDetailsData.SELF_SPREAD : ManagerDetailsData.OTHER_SPREAD),
                 GameFormat.integer(d.reputation), false));
+        // SUCC-08 (D46): what the crowd at his club thinks of him, in words and stars, with why
+        String fansWhy = ManagerDetailsData.fanStandingWhy(p, p.getCurrentClubId());
+        if (fansWhy != null) {
+            int fanTier = com.rndmodgames.futtoboru.engine.career.ManagerStanding.tierAt(p, p.getCurrentClubId());
+            Cards.pair(card, LanguageModLoader.getValue("fans_standing"),
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
+                            ManagerDetailsData.fanStandingWord(fanTier), ManagerDetailsData.fanStandingStars(fanTier),
+                            GameFormat.integer((int) Math.round(
+                                    com.rndmodgames.futtoboru.engine.career.ManagerStanding.pointsAt(p, p.getCurrentClubId()))),
+                            false));
+            Cards.paragraph(card, fansWhy, paragraph()).colspan(2);
+            card.row();
+        }
         // CAREER-02: why it moved, the last three lines (words only)
         for (com.rndmodgames.futtoboru.engine.jobs.FameLog.Entry e : ManagerDetailsData.fameWhy(p, FAME_LINES)) {
             Cards.paragraph(card, ManagerDetailsData.fameWhyLine(e), paragraph()).colspan(2);
