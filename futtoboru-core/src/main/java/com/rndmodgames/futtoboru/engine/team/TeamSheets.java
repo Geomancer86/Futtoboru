@@ -234,6 +234,10 @@ public final class TeamSheets {
             Player taker = com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.taker(frozen, squadById(club));
             frozen.setPenaltyTakerId(taker != null ? taker.getId() : null);
         }
+        // ORD-FOG: an AI side's secretary gives the murk order by its long game and the forecast (every club by the
+        // same rule, D31); the player's sheet keeps the order he gave on the match preview
+        com.rndmodgames.futtoboru.engine.tactics.MurkOrders.giveAtKickOff(frozen, !playerPicks(club, game, day), root,
+                match, home ? club : game != null ? game.getClubById(match.getHomeClubId()) : null);
         List<Long> outIds = new ArrayList<>(); // MOR-01a: who could not play today (read by Spirits on Monday)
         if (club != null && club.getPlayers() != null) {
             for (Player p : club.getPlayers()) {

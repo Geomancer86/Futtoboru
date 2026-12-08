@@ -52,6 +52,8 @@ public class TeamSheet implements Serializable {
     private Long ordersCaptainId;
     /** MATCH-02: the standing order for the change of ends (null: none, as {@link StandingOrder#NONE}). */
     private StandingOrder standingOrder;
+    /** ORD-FOG: the order for a murky day (null: none, as {@link MurkOrder#CAPTAIN}). */
+    private MurkOrder murkOrder;
     /** MATCH-05: the man the secretary names to take penalty kicks (optional; null: the best by attributes) */
     private Long penaltyTakerId;
     /** ER66-09: the secretary's shoot-out order (optional; null: the trainer's list) */
@@ -103,6 +105,7 @@ public class TeamSheet implements Serializable {
         c.ordersStyle = ordersStyle;
         c.ordersCaptainId = ordersCaptainId;
         c.standingOrder = standingOrder;
+        c.murkOrder = murkOrder;
         c.penaltyTakerId = penaltyTakerId;
         c.shootoutTakerIds = shootoutTakerIds != null ? new ArrayList<>(shootoutTakerIds) : null;
         c.selectionMode = selectionMode;
@@ -415,6 +418,16 @@ public class TeamSheet implements Serializable {
             return;
         }
         this.standingOrder = standingOrder;
+    }
+
+    /** ORD-FOG: the order for a murky day, never null ({@link MurkOrder#CAPTAIN}: left to the captain). */
+    public MurkOrder getMurkOrder() {
+        return MurkOrder.orCaptain(murkOrder);
+    }
+
+    /** ORD-FOG: sets the order for a murky day (null or {@link MurkOrder#CAPTAIN}: left to the captain, not stored). */
+    public void setMurkOrder(MurkOrder order) {
+        this.murkOrder = order == MurkOrder.CAPTAIN ? null : order;
     }
 
     /**

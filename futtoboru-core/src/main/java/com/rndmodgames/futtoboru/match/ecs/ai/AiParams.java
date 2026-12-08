@@ -553,6 +553,11 @@ public final class AiParams {
     public double sightLongGain = 0.8, sightLongLoftRef = 0.5, sightDribblingLong = 0.25;
     /** The share of the shift an order against it holds back (an in-match order, a man's place note). */
     public double sightOrderHold = 0.6;
+    /**
+     * ORD-FOG: the share of the shift a side ordered to "play our usual game" holds back (every part of it; "keep it
+     * on the ground" holds nothing back, not even for an order or a place note).
+     */
+    public double sightUsualHold = 0.6;
     /** The shift changes in steps of 1 / {@code sightSteps} (a side rethinks its game in steps, not every tick). */
     public int sightSteps = 20;
 
@@ -629,7 +634,7 @@ public final class AiParams {
                 && coverLaneM >= 0 && dangerM >= 0 && dribblerM >= 0 && coverBehindM >= 0 && dutyRadiusM >= 0 && dutyWeight >= 0
                 && dutyWeight <= 1, "unit defending (B-08)");
         req(sightFogStartM > sightFogFullM && sightFogFullM > 0 && sightDarkFullShare > 0 && sightLongGain >= 0
-                && sightLongLoftRef > 0 && sightDribblingLong >= 0 && sightOrderHold >= 0 && sightOrderHold <= 1
+                && sightLongLoftRef > 0 && sightDribblingLong >= 0 && sightOrderHold >= 0 && sightOrderHold <= 1 && sightUsualHold >= 0 && sightUsualHold <= 1
                 && sightSteps >= 1 && sightKeeperHomeShift >= 0 && sightKeeperHomeShift * (1 + sightLongGain) < 1
                 && sightWingerWidthShift * (1 + sightLongGain) > -1, "sight adaptation (ENG-SIGHT-c)");
         req(separationM >= 0 && separationWeight >= 0 && steerFromBallM >= 0 && avoidLookM >= 0 && avoidClearM >= 0 && avoidWeight >= 0,
