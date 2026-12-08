@@ -292,7 +292,7 @@ public class ReElectionManager {
         if (own != null && own.getId().equals(vote.getOwnClubId())) {
             messages.deliverMessage(applyMessage(league, season, vote, own, now)); // ALL-01d
         }
-        if (own != null && startYear >= ReElectionBallot.FROM_SEASON_YEAR && Leagues.lists(league, own)
+        if (own != null && ReElectionBallot.sent(startYear, com.rndmodgames.futtoboru.engine.country.CountryContext.of(league)) && Leagues.lists(league, own)
                 && !vote.getRetiringIds().contains(own.getId()) && !vote.candidates().isEmpty()) {
             messages.deliverMessage(ballotMessage(league, season, vote)); // ER66-07: the member's vote
         }
@@ -603,7 +603,7 @@ public class ReElectionManager {
     /** @return true when the FA Cup edition of the season's start year has started and has no winner yet */
     static boolean cupUndecided(SaveGame save, League league, CompetitionEdition season) {
         if (save == null || save.getAllCups() == null || season == null || season.getStartDate() == null
-                || (league.getCountryDataId() != null && !"england".equals(league.getCountryDataId()))) {
+                || com.rndmodgames.futtoboru.engine.temporal.CalendarRules.hasOwn(league.getCountryDataId())) {
             return false;
         }
         int year = season.getStartDate().getYear();

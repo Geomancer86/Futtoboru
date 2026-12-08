@@ -1274,6 +1274,12 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance),
                 messageManager != null ? messageManager::deliverMessage : null));
 
+        // FIX-LINDEBT3 (D31): an AI club on bare books that cannot meet an away cup tie's fare scratches it (walkover)
+        step("cups.scratch", () -> com.rndmodgames.futtoboru.engine.cup.CupScratch.daily(gameInstance.getCurrentGame(),
+                newDate.toLocalDate(), com.rndmodgames.futtoboru.engine.travel.TravelRules.of(
+                        gameInstance.getDatabase() != null ? gameInstance.getDatabase().getGameData() : null),
+                resultRecorder()::recordWalkover, messageManager != null ? messageManager::deliverMessage : null));
+
         // ALL-01b: the Football Alliance's founding (May 1889 at the earliest, after the League's annual meeting)
         step("alliance.founding", () -> com.rndmodgames.futtoboru.engine.season.AllianceFounding.daily(gameInstance,
                 newDate));
@@ -1348,6 +1354,11 @@ public class FuttoboruGameEngine {
         // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
         // RF-02: training takes its context from the session (no static lookups inside engine/training)
         step("training", () -> com.rndmodgames.futtoboru.engine.training.Training.daily(trainingContext(), newDate));
+        // CLUB-RENAME-LIVE: a dated rename falling today takes effect (first of the month), news or a letter
+        step("clubs.renames", () -> com.rndmodgames.futtoboru.engine.club.ClubRenames.daily(
+                gameInstance.getCurrentGame(), gameInstance.getSession().database() != null
+                        ? gameInstance.getSession().database().getGameData() : null,
+                newDate, messageManager::deliverMessage));
         // TRN-01/02: trainers given notice, applicants arriving, men engaged; an AI club may change its trainer
         step("trainer.hiring", () -> com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));

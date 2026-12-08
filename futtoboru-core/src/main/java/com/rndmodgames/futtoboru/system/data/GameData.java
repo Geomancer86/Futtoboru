@@ -551,7 +551,9 @@ public class GameData {
                 // GATE-SCOPE2: history-only season flag; data only, the game ignores it
                 "historyOnly", "bool",
                 // SCOT-PLAY-1: the only countries a career may start in on this start season (empty = any selected)
-                "startCountries", "refs:country");
+                "startCountries", "refs:country",
+                // DC-04b (D80): a calendar-year start whose other countries join from their own packs (was COMPANION_FROM_YEAR)
+                "companions", "bool");
         spec("edition", "id", "str!", "competition", "ref:competition!", "name", "str!", "participants",
                 "refs:club!", "sources", "strs!", "notes", "str", "neutralVenues", "obj:neutral_venues",
                 "format", "obj:cup_format");
@@ -821,6 +823,7 @@ public class GameData {
                 "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "exitAllowed", "enum:exit_allowed",
                 "exitAge", "int", "outsideFifa", "bool", "foreignOnField", "int", "professionalLevels", "int",
                 "defectorBarMonths", "int", // TRF-15
+                "default", "bool", // DC-03b: the one default market (a country without a row reads it)
                 "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person

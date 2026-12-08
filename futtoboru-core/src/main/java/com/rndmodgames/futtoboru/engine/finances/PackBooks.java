@@ -95,7 +95,8 @@ public final class PackBooks {
      * FIX-ARG-LONG (D31): the later bands' scale is measured against {@code band} (the club's band at the plain rate):
      * a man at the band's middle asks the pack's average weekly wage. It used to be the opening contracts' factor, but
      * the start squad's terms were fitted to the pack's m$n bill as if it were pounds and then turned into m$n once
-     * more (about 480 times too much), so that factor was about 1/480 and every engagement after the first rollover
+     * more (about 480 times too much; FIX-START-TERMS-MN fits them in pounds now, so the opening factor is about 1
+     * and agrees with this scale, which stays as the exact measure), so that factor was about 1/480 and every engagement after the first rollover
      * cost m$n 1 a week: the clubs' wage bills vanished and their books ran past m$n 100 million by 1967. Without a
      * paid band (or no band) the opening factor stands, as before.
      */

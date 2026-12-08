@@ -113,9 +113,13 @@ class KeepElevenTests extends BaseTest {
         c.getPlayerContracts().remove(c.getContractForPlayer(keeper.getId()));
         Player free = man(g, "Freeman", Position.GOALKEEPER);
         g.getFreeAgents().add(free);
+        // FIX-LINDEBT3 (D31): another club had him on its list (a tip): engaged here, he leaves it at once
+        g.getShortlist().add(new com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry(999L, free.getId(), "tip",
+                "listed", SEPT));
         List<Player> men = ContractManager.keepEleven(g, c, SEPT.toLocalDate(), RandomSource.seeded(7L));
         assertEquals(List.of(free), men);
         assertTrue(g.getFreeAgents().isEmpty(), "off the free agents");
+        assertTrue(g.getShortlist().isEmpty(), "off every club's shortlist the day he is engaged");
     }
 
     @Test

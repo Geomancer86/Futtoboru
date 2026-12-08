@@ -33,8 +33,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  */
 public final class TableRules {
 
-    /** Before 1981 the League gave two points for a win: a modern start keeps the modern defaults (3-1-0, GD). */
-    public static final int MODERN_POINTS_YEAR = 1981;
+    /** DC-04a: the era flag that, from its dated row (1981 in England), gives the modern defaults (3-1-0, GD). */
+    public static final String MODERN_POINTS = "league.modernPoints";
 
     /** The line of a table a tie can sit on. */
     public enum Zone {
@@ -148,10 +148,10 @@ public final class TableRules {
 
     /**
      * A league's rules on {@code date}: the table block's for a historical date, the modern defaults from
-     * {@link #MODERN_POINTS_YEAR}; {@code fallback} when the competition has no block for the date.
+     * {@link #MODERN_POINTS}; {@code fallback} when the competition has no block for the date.
      */
     public static CompetitionRules leagueRules(LocalDate date, String competition, CompetitionRules fallback) {
-        if (date != null && date.getYear() >= MODERN_POINTS_YEAR) {
+        if (date != null && EraRules.onFor(date, competition, MODERN_POINTS)) {
             return CompetitionRules.createDefaultRules();
         }
         TableRules t = at(date, competition);
@@ -163,7 +163,8 @@ public final class TableRules {
      * the date is historical; otherwise its rules stay as they are (a modern start, a league without a block).
      */
     public static void refresh(League league, LocalDate date) {
-        if (league == null || league.getDataId() == null || date == null || date.getYear() >= MODERN_POINTS_YEAR) {
+        if (league == null || league.getDataId() == null || date == null
+                || EraRules.onFor(date, league.getDataId(), MODERN_POINTS)) {
             return;
         }
         TableRules t = at(date, league.getDataId());

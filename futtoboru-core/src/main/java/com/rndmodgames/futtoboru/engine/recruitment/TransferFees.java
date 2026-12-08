@@ -66,7 +66,7 @@ public final class TransferFees {
 
     /** England's market on {@code day} (TRF-02: the default market; its era scope is the Football League) */
     private static TransferMarkets.Market england(LocalDate day) {
-        return TransferMarkets.england(day);
+        return TransferMarkets.defaultMarket(day);
     }
 
     /** @return true when the League holds a man's registration on {@code day} (retain and transfer, 1893) */

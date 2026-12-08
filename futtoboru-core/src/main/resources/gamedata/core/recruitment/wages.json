@@ -31,6 +31,7 @@
   {
     "id": "band-leading-1885",
     "type": "band",
+    "country": "england",
     "from": "1885",
     "until": "1893",
     "standing": "leading",
@@ -45,6 +46,7 @@
   {
     "id": "band-middling-1885",
     "type": "band",
+    "country": "england",
     "from": "1885",
     "until": "1893",
     "standing": "middling",
@@ -59,6 +61,7 @@
   {
     "id": "band-small-1885",
     "type": "band",
+    "country": "england",
     "from": "1885",
     "until": "1893",
     "standing": "small",
@@ -73,6 +76,7 @@
   {
     "id": "band-leading-1893",
     "type": "band",
+    "country": "england",
     "from": "1893",
     "until": "1901",
     "standing": "leading",
@@ -87,6 +91,7 @@
   {
     "id": "band-middling-1893",
     "type": "band",
+    "country": "england",
     "from": "1893",
     "until": "1901",
     "standing": "middling",
@@ -100,6 +105,7 @@
   {
     "id": "band-small-1893",
     "type": "band",
+    "country": "england",
     "from": "1893",
     "until": "1901",
     "standing": "small",
@@ -113,6 +119,7 @@
   {
     "id": "band-capped-1901",
     "type": "band",
+    "country": "england",
     "from": "1901",
     "standing": "any",
     "minWeeklyPence": 240,
@@ -127,6 +134,7 @@
   {
     "id": "band-capped-1946",
     "type": "band",
+    "country": "england",
     "from": "1946-08-31",
     "until": "1958-09-01",
     "standing": "any",
@@ -139,6 +147,7 @@
   {
     "id": "band-capped-1958",
     "type": "band",
+    "country": "england",
     "from": "1958-09-01",
     "until": "1961-01-18",
     "standing": "any",
@@ -163,6 +172,7 @@
   {
     "id": "band-leading-1961",
     "type": "band",
+    "country": "england",
     "from": "1961-01-18",
     "standing": "leading",
     "minWeeklyPence": 6000,
@@ -176,6 +186,7 @@
   {
     "id": "band-middling-1961",
     "type": "band",
+    "country": "england",
     "from": "1961-01-18",
     "standing": "middling",
     "minWeeklyPence": 4320,
@@ -187,6 +198,7 @@
   {
     "id": "band-small-1961",
     "type": "band",
+    "country": "england",
     "from": "1961-01-18",
     "standing": "small",
     "minWeeklyPence": 2880,

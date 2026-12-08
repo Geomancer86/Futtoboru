@@ -42,6 +42,7 @@ scripts
 authority.schedule
 continental.cups
 matches.postpone
+cups.scratch
 alliance.founding
 leagues.founding
 clubs.arrivals
@@ -60,6 +61,7 @@ recruitment.signings
 recruitment.trialmatch
 matchday.watch
 training
+clubs.renames
 trainer.hiring
 spirits
 words

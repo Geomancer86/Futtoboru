@@ -193,7 +193,30 @@ public final class GameInvariants {
                 off += com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron.POINTS_OFF;
             }
         }
+        // FIX-LINDEBT3: a bribery scandal (Hazards, W-10) takes its points off too: "<day> bribery-scandal <club>"
+        // with ";points=n" in the hazard log, on a day of this edition
+        String suffix = " " + com.rndmodgames.futtoboru.engine.era.Hazards.SCANDAL + " " + club.getId();
+        for (Map.Entry<String, String> e : game.getHazardLog().entrySet()) {
+            if (club.getId() == null || !e.getKey().endsWith(suffix)) {
+                continue;
+            }
+            java.time.LocalDate day = java.time.LocalDate.parse(e.getKey().substring(0, e.getKey().indexOf(' ')));
+            java.util.regex.Matcher m = java.util.regex.Pattern.compile("(?:^|;)points=(\\d+)").matcher(e.getValue());
+            if (m.find() && (edition.getStartDate() == null || !day.isBefore(edition.getStartDate().toLocalDate()))) {
+                off += Integer.parseInt(m.group(1));
+            }
+        }
         return off;
+    }
+
+    private static String hazardsOf(SaveGame game, Club club) {
+        StringBuilder b = new StringBuilder();
+        for (Map.Entry<String, String> e : game.getHazardLog().entrySet()) {
+            if (e.getKey().endsWith(" " + club.getId())) {
+                b.append('[').append(e.getKey()).append(": ").append(e.getValue()).append(']');
+            }
+        }
+        return b.length() == 0 ? "none" : b.toString();
     }
 
     public static void tables(String where, SaveGame game) {
@@ -238,7 +261,10 @@ public final class GameInvariants {
                 int off = sanctionedPoints(game, c, edition);
                 int points = nz(c.getPoints());
                 check(points == earned || points >= 0 && points < earned && earned - points <= off, w,
-                        "points do not follow the rules");
+                        "points do not follow the rules (" + points + " pts, the matches earn " + earned + " at "
+                                + rules.getPointsForWin() + "/" + rules.getPointsForDraw() + "/"
+                                + rules.getPointsForLoss() + ", sanctions " + off + ", hazards "
+                                + hazardsOf(game, c) + ")");
                 check(p <= 2 * (n - 1), w, "played " + p + " of " + 2 * (n - 1));
                 int[] r = fromMatches.getOrDefault(c.getId(), new int[5]);
                 String rec = p + "p " + nz(c.getMatchesWon()) + "w " + nz(c.getMatchesDrawn()) + "d "
@@ -250,6 +276,18 @@ public final class GameInvariants {
             }
             check(gf == ga, where + " " + league.getName(), "goals for " + gf + " != goals against " + ga);
         }
+    }
+
+    /** the club's under-the-table cases with a verdict, for a failure's message */
+    private static String verdictsOf(SaveGame game, Club c) {
+        StringBuilder out = new StringBuilder();
+        for (com.rndmodgames.futtoboru.data.recruitment.UnderTheTable u : game.getUnderTheTable()) {
+            if (u != null && c.getId() != null && c.getId().equals(u.getClub()) && u.getVerdict() != null) {
+                out.append('[').append(u.getVerdict()).append(" made ").append(u.getMade()).append(" inquiry ")
+                        .append(u.getInquiry()).append(" due ").append(u.getDue()).append(']');
+            }
+        }
+        return out.toString();
     }
 
     static boolean inEdition(Match m, CompetitionEdition edition) {

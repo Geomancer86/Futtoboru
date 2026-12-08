@@ -96,6 +96,12 @@ public final class TieText {
     public static String lineOf(com.rndmodgames.futtoboru.system.SaveGame save, com.rndmodgames.futtoboru.data.Match match,
             java.util.List<com.rndmodgames.futtoboru.data.Match> editionMatches,
             com.rndmodgames.futtoboru.engine.random.RandomSource random) {
+        if (match != null && match.getWalkoverClubId() != null) { // FIX-LINDEBT3: a tie scratched, not played
+            Long other = match.getWalkoverClubId().equals(match.getHomeClubId()) ? match.getAwayClubId()
+                    : match.getHomeClubId();
+            return LanguageModLoader.format("lindebt3_walkover_line", names(save).apply(match.getWalkoverClubId()),
+                    names(save).apply(other));
+        }
         return line(TieState.of(save, match, editionMatches, random), names(save));
     }
 
