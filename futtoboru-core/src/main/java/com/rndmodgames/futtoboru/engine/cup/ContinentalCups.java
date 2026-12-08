@@ -450,9 +450,19 @@ public final class ContinentalCups {
     /** The tie rules of round token {@code round} of an edition starting in {@code start} (data; legacy when none). */
     public static TieRules tieRules(ContinentalCompetitions.Competition c, int start, String round) {
         TieRules t = c != null ? TieRules.fromBlocks(c.ties(), start, round) : null;
-        // ER66-09: the era's decider for the season (a shoot-out from 1970-71), read on the season's opening day
-        return t != null ? t.withShootout(PenaltyShootout.inForce(java.time.LocalDate.of(start, 8, 1), c.id()))
+        // ER66-09: the era's decider for the season (a shoot-out from 1970-71), read on the edition's first day
+        return t != null ? t.withShootout(PenaltyShootout.inForce(editionOpens(c, start), c.id()))
                 : TieRules.LEGACY;
+    }
+
+    /** The edition's own first day: the first leg day of its first round (the calendar data, not a fixed date). */
+    static LocalDate editionOpens(ContinentalCompetitions.Competition c, int start) {
+        for (List<LocalDate> days : ContinentalCalendar.roundDays(c, start).values()) {
+            if (!days.isEmpty()) {
+                return days.get(0);
+            }
+        }
+        return seasonOpens(ContinentalSeasonKeys.Kind.SPLIT, start);
     }
 
     static Match match(SaveGame game, Competition comp, CompetitionEdition e, int round, int position,
