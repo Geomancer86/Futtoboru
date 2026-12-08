@@ -72,11 +72,11 @@
     "band": 1,
     "percentileWorld": 100.0,
     "currency": "ars-mn",
-    "manager": "nestor-rossi-1911",
+    "manager": "aristobulo-deambrossi-1911",
     "managerSource": {
       "kind": "sourced",
-      "from": "18 de abril de 1965",
-      "to": "2 de octubre de 1966",
+      "from": "31 de julio de 1963",
+      "to": "5 de abril de 1965",
       "sources": [
         "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
       ],
@@ -320,13 +320,15 @@
     "band": 1,
     "percentileWorld": 89.9,
     "currency": "ars-mn",
-    "manager": "enrique-daniel-vera-1916",
+    "manager": "pedro-dellacha-1924",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste"
+      ],
+      "confidence": "single-source"
     },
     "president": "aldo-palumbo-1921",
     "presidentSource": {
@@ -456,15 +458,13 @@
     "band": 1,
     "percentileWorld": 96.2,
     "currency": "ars-mn",
-    "manager": "juan-jose-pizzuti-1911",
+    "manager": "gabriel-pontoni-1925",
     "managerSource": {
-      "kind": "sourced",
-      "from": "1965",
-      "to": null,
+      "kind": "generated",
+      "confidence": "placeholder",
       "sources": [
-        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_Racing_Club"
-      ],
-      "confidence": "single-source"
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
     },
     "president": "santiago-saccol-1899",
     "presidentSource": {
@@ -530,13 +530,15 @@
     "band": 1,
     "percentileWorld": 79.7,
     "currency": "ars-mn",
-    "manager": "roberto-garcia-1907",
+    "manager": "jose-damico-1911",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "26/04/1964",
+      "to": "20/06/1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+      ],
+      "confidence": "single-source"
     },
     "president": "bernardo-roldan-1906",
     "presidentSource": {

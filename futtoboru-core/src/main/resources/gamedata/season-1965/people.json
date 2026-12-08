@@ -2494,6 +2494,18 @@
     "generated": true
   },
   {
+    "id": "aristobulo-deambrossi-1911",
+    "firstName": "Aristóbulo",
+    "lastName": "Deambrossi",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+    ],
+    "notes": "Director tecnico of boca-juniors in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors ('Aristóbulo Deambrossi', 31 de julio de 1963 to 5 de abril de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
     "id": "armando-arias-1939",
     "firstName": "Armando",
     "lastName": "Arias",
@@ -6806,19 +6818,6 @@
     "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
   },
   {
-    "id": "enrique-daniel-vera-1916",
-    "firstName": "Enrique Daniel",
-    "lastName": "Vera",
-    "born": "1916",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of ferro-carril-oeste 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "enrique-daniel-vidal-1902",
     "firstName": "Enrique Daniel",
     "lastName": "Vidal",
@@ -8274,6 +8273,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
+  },
+  {
+    "id": "gabriel-pontoni-1925",
+    "firstName": "Gabriel",
+    "lastName": "Pontoni",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of racing-club-avellaneda 1965 (MGR65-DATA, D30): not a real man; RP-ARG65M prints several undated 1965 men for the club (conflict). Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "gabriel-reynoso-1944",
@@ -12003,6 +12015,18 @@
     "generated": true
   },
   {
+    "id": "jose-damico-1911",
+    "firstName": "José",
+    "lastName": "D'Amico",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "notes": "Director tecnico of rosario-central in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José D'Amico', 26/04/1964 to 20/06/1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
     "id": "jose-diano-1918",
     "firstName": "José",
     "lastName": "Diano",
@@ -12736,18 +12760,6 @@
     ],
     "notes": "Generated director tecnico of club-sportivo-desamparados 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
-  },
-  {
-    "id": "juan-jose-pizzuti-1911",
-    "firstName": "Juan José",
-    "lastName": "Pizzuti",
-    "born": "1911",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_Racing_Club"
-    ],
-    "notes": "Director tecnico of racing-club-avellaneda at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_Racing_Club ('Juan José Pizzuti', 1965 to None); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1911: placeholder (D30)."
   },
   {
     "id": "juan-lombardi-1940",
@@ -15939,18 +15951,6 @@
     "notes": "Generated filler for club-atletico-atlanta 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 74.7 (START65-02)."
   },
   {
-    "id": "nestor-rossi-1911",
-    "firstName": "Néstor",
-    "lastName": "Rossi",
-    "born": "1911",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
-    ],
-    "notes": "Director tecnico of boca-juniors at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors ('Néstor Rossi', 18 de abril de 1965 to 2 de octubre de 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1911: placeholder (D30)."
-  },
-  {
     "id": "nestor-ruiz-1938",
     "firstName": "Néstor",
     "lastName": "Ruiz",
@@ -18125,6 +18125,18 @@
     "notes": "Generated filler for la-paternal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 17.7 (START65-02)."
   },
   {
+    "id": "pedro-dellacha-1924",
+    "firstName": "Pedro",
+    "lastName": "Dellacha",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste"
+    ],
+    "notes": "Director tecnico of ferro-carril-oeste in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste ('Pedro Dellacha', 1965 to 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1924: placeholder (D30)."
+  },
+  {
     "id": "pedro-ferrer-1942",
     "firstName": "Pedro",
     "lastName": "Ferrer",
@@ -20169,19 +20181,6 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
     ],
     "notes": "R-176: birth 1935-04-25 from Wikidata Q2096033 (exact English label 'Roberto Ferreiro', occupation footballer, birth year 1906 to 1944; the club list holds club-atletico-independiente, a club a staged page places him at). Printed in the XI as Roberto Ferreiro. Country as the team's country (nationality not read). R-177: 1963 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate roberto-ferreiro-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
-    "id": "roberto-garcia-1907",
-    "firstName": "Roberto",
-    "lastName": "García",
-    "born": "1907",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of rosario-central 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "roberto-gomez-1945",

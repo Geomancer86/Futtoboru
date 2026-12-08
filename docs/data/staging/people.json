@@ -60915,6 +60915,18 @@
     "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Panathinaikos). Country = greece (the club's country, or the nationality the page prints). Printed in Intercontinental Cup 1971, second leg. R-194: named in the XI/substitutes of panathinaikos 1970-71 (the XI of the 1971 European Cup final (manager Ferenc Puskas, captain Mimis Domazos) plus the five substitutes the page prints). Birth 1939-03-02 from Wikidata via a SPARQL query on the exact English label, footballer, club list holding Panathinaikos (the club a page read places him at). Country = the club's (or national team's) country: nationality is not printed on the match pages."
   },
   {
+    "id": "aristobulo-deambrossi-1911",
+    "firstName": "Aristóbulo",
+    "lastName": "Deambrossi",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+    ],
+    "notes": "Director tecnico of boca-juniors in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors ('Aristóbulo Deambrossi', 31 de julio de 1963 to 5 de abril de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
     "id": "aristodemo-santamaria-1892",
     "firstName": "Aristodemo",
     "lastName": "Santamaria",
@@ -193896,19 +193908,6 @@
     "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
   },
   {
-    "id": "enrique-daniel-vera-1916",
-    "firstName": "Enrique Daniel",
-    "lastName": "Vera",
-    "born": "1916",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of ferro-carril-oeste 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "enrique-daniel-vidal-1902",
     "firstName": "Enrique Daniel",
     "lastName": "Vidal",
@@ -238018,6 +238017,19 @@
       "https://en.wikipedia.org/wiki/2025_Clube_Atlético_Mineiro_season"
     ],
     "notes": "R-343: first-team squad of 2025 printed on the season page (club atletico-mineiro), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
+  },
+  {
+    "id": "gabriel-pontoni-1925",
+    "firstName": "Gabriel",
+    "lastName": "Pontoni",
+    "born": "1925",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated director tecnico of racing-club-avellaneda 1965 (MGR65-DATA, D30): not a real man; RP-ARG65M prints several undated 1965 men for the club (conflict). Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "gabriel-popescu-1973",
@@ -405898,6 +405910,18 @@
     "notes": "R-209: 1982 FIFA World Cup squad of Honduras (shirt 17, DF, club Motagua; birth date as printed on the squads page). Country = the national team."
   },
   {
+    "id": "jose-damico-1911",
+    "firstName": "José",
+    "lastName": "D'Amico",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "notes": "Director tecnico of rosario-central in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José D'Amico', 26/04/1964 to 20/06/1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
     "id": "jose-daniel-carreno-1865",
     "firstName": "José Daniel",
     "lastName": "Carreño",
@@ -419062,18 +419086,6 @@
       "https://en.wikipedia.org/wiki/2025_Club_de_Gimnasia_y_Esgrima_La_Plata_season"
     ],
     "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL). Merged duplicate juan-jose-perez-gimnasia-y-esgrima-la-plata-1865. R-343: first-team squad of 2025 printed on the season page (club gimnasia-y-esgrima-la-plata), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (COL)."
-  },
-  {
-    "id": "juan-jose-pizzuti-1911",
-    "firstName": "Juan José",
-    "lastName": "Pizzuti",
-    "born": "1911",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_Racing_Club"
-    ],
-    "notes": "Director tecnico of racing-club-avellaneda at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_Racing_Club ('Juan José Pizzuti', 1965 to None); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1911: placeholder (D30)."
   },
   {
     "id": "juan-jose-pizzuti-1927",
@@ -509932,18 +509944,6 @@
     "notes": "Generated filler for club-atletico-atlanta 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 74.7 (START65-02)."
   },
   {
-    "id": "nestor-rossi-1911",
-    "firstName": "Néstor",
-    "lastName": "Rossi",
-    "born": "1911",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
-    ],
-    "notes": "Director tecnico of boca-juniors at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors ('Néstor Rossi', 18 de abril de 1965 to 2 de octubre de 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1911: placeholder (D30)."
-  },
-  {
     "id": "nestor-rossi-1925",
     "firstName": "Néstor",
     "lastName": "Rossi",
@@ -537997,6 +537997,18 @@
       "https://en.wikipedia.org/wiki/2025_Leagues_Cup_final"
     ],
     "notes": "R-339: named in the line-up (XI, substitutes or printed bench) of event press-20250831-leagues-cup-2025-final-seattle-sounders-v-inter-miami. Birth 2001-02-07 from Wikidata (SPARQL on query.wikidata.org, exact English label, footballer, full club statements p:P54/ps:P54; his club list holds a club the event places him at). Country from his single Wikidata citizenship (P27), or the nation of the club where Wikidata lists several or only the United Kingdom."
+  },
+  {
+    "id": "pedro-dellacha-1924",
+    "firstName": "Pedro",
+    "lastName": "Dellacha",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste"
+    ],
+    "notes": "Director tecnico of ferro-carril-oeste in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste ('Pedro Dellacha', 1965 to 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1924: placeholder (D30)."
   },
   {
     "id": "pedro-dellacha-1926",
@@ -578952,19 +578964,6 @@
       "https://en.wikipedia.org/wiki/1949_South_American_Championship_squads"
     ],
     "notes": "R-138: 1949 South American Championship squad of uruguay (club printed 'Montevideo Wanderers'). Birth as printed on the squads page (en.wikipedia); no birth printed, 1865 placeholder (Burnley precedent)."
-  },
-  {
-    "id": "roberto-garcia-1907",
-    "firstName": "Roberto",
-    "lastName": "García",
-    "born": "1907",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of rosario-central 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "roberto-gayon-1905",
