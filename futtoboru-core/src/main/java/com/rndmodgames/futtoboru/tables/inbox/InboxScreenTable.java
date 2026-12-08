@@ -869,6 +869,11 @@ public class InboxScreenTable extends VisTable {
         if (tabledPress != null) {
             messageDetailTable.add(tabledPress).left().pad(UiTheme.space("xs")).row();
         }
+        // GP-09a: the chairman's ask (Do it / Plead my case / Refuse)
+        VisTable boardAsk = BoardAskActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (boardAsk != null) {
+            messageDetailTable.add(boardAsk).left().pad(UiTheme.space("xs")).row();
+        }
         // W-13: the club delegate's letter before a League AGM / FA meeting (For / Against / Abstain, table a motion)
         VisTable delegate = DelegateLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (delegate != null) {

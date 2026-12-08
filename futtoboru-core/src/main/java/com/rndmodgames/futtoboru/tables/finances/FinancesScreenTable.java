@@ -115,6 +115,16 @@ public class FinancesScreenTable extends VisTable {
                             : "finances_wage_budget_within")));
             budget.setName(WAGE_BUDGET_NAME);
             this.add(budget).left().growX().padLeft(gap).padRight(gap).row();
+            java.math.BigDecimal transfers = // GP-09a: the transfer budget beside it, shaped by the chairman's trait
+                    com.rndmodgames.futtoboru.engine.finances.TransferBudget.of(currentGame, club);
+            if (transfers != null) {
+                VisLabel line = new WrapLabel(LanguageModLoader.format("finances_transfer_budget_line",
+                        com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, transfers),
+                        LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(com.rndmodgames.futtoboru.engine.club.BoardAsks.TRAIT_PREFIX,
+                                com.rndmodgames.futtoboru.engine.club.BoardTraits.chairmanOf(club)))));
+                line.setName(TRANSFER_BUDGET_NAME);
+                this.add(line).left().growX().padLeft(gap).padRight(gap).row();
+            }
         }
         this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
         this.add(WeeklyChart.card(club, getCurrentSeasonStart(), currentGame.getGameDate())).left().growX().pad(gap)
@@ -495,6 +505,7 @@ public class FinancesScreenTable extends VisTable {
 
     /** TRAVEL-01: name of the standing travel policy button, for the flow test */
     public static final String WAGE_BUDGET_NAME = "finance-wage-budget";
+    public static final String TRANSFER_BUDGET_NAME = "finance-transfer-budget";
     public static final String TRAVEL_POLICY_NAME = "finance-travel-policy";
 
     /**

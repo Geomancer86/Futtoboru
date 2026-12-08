@@ -1,0 +1,350 @@
+[
+{
+"id": "chairman-weight-thrifty-1888",
+"group": "chairman-weight",
+"key": "thrifty",
+"value": 4,
+"from": 1888,
+"to": 1959,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's chairman, dated by era."
+},
+{
+"id": "chairman-weight-ambitious-1888",
+"group": "chairman-weight",
+"key": "ambitious",
+"value": 2,
+"from": 1888,
+"to": 1959,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's chairman, dated by era."
+},
+{
+"id": "chairman-weight-patient-1888",
+"group": "chairman-weight",
+"key": "patient",
+"value": 3,
+"from": 1888,
+"to": 1959,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's chairman, dated by era."
+},
+{
+"id": "chairman-weight-meddling-1888",
+"group": "chairman-weight",
+"key": "meddling",
+"value": 1,
+"from": 1888,
+"to": 1959,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's chairman, dated by era."
+},
+{
+"id": "manager-weight-youth-minded-1888",
+"group": "manager-weight",
+"key": "youth-minded",
+"value": 1,
+"from": 1888,
+"to": 1959,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's AI manager, dated by era."
+},
+{
+"id": "manager-weight-cautious-1888",
+"group": "manager-weight",
+"key": "cautious",
+"value": 4,
+"from": 1888,
+"to": 1959,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's AI manager, dated by era."
+},
+{
+"id": "manager-weight-attacking-1888",
+"group": "manager-weight",
+"key": "attacking",
+"value": 3,
+"from": 1888,
+"to": 1959,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's AI manager, dated by era."
+},
+{
+"id": "manager-weight-wheeler-dealer-1888",
+"group": "manager-weight",
+"key": "wheeler-dealer",
+"value": 1,
+"from": 1888,
+"to": 1959,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's AI manager, dated by era."
+},
+{
+"id": "chairman-weight-thrifty-1960",
+"group": "chairman-weight",
+"key": "thrifty",
+"value": 2,
+"from": 1960,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's chairman, dated by era."
+},
+{
+"id": "chairman-weight-ambitious-1960",
+"group": "chairman-weight",
+"key": "ambitious",
+"value": 3,
+"from": 1960,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's chairman, dated by era."
+},
+{
+"id": "chairman-weight-patient-1960",
+"group": "chairman-weight",
+"key": "patient",
+"value": 2,
+"from": 1960,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's chairman, dated by era."
+},
+{
+"id": "chairman-weight-meddling-1960",
+"group": "chairman-weight",
+"key": "meddling",
+"value": 3,
+"from": 1960,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's chairman, dated by era."
+},
+{
+"id": "manager-weight-youth-minded-1960",
+"group": "manager-weight",
+"key": "youth-minded",
+"value": 2,
+"from": 1960,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's AI manager, dated by era."
+},
+{
+"id": "manager-weight-cautious-1960",
+"group": "manager-weight",
+"key": "cautious",
+"value": 3,
+"from": 1960,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's AI manager, dated by era."
+},
+{
+"id": "manager-weight-attacking-1960",
+"group": "manager-weight",
+"key": "attacking",
+"value": 3,
+"from": 1960,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's AI manager, dated by era."
+},
+{
+"id": "manager-weight-wheeler-dealer-1960",
+"group": "manager-weight",
+"key": "wheeler-dealer",
+"value": 2,
+"from": 1960,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a (Council FUT-05): a game estimate, placeholder (D30): the weight of this trait in the draw made once at career start for each club's AI manager, dated by era."
+},
+{
+"id": "transfer-share-thrifty-1888",
+"group": "transfer-share",
+"key": "thrifty",
+"value": 0.1,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: a game estimate, placeholder (D30): the share of a season's wage budget (52 weeks) the board sets aside for transfer fees under a chairman of this trait."
+},
+{
+"id": "transfer-share-ambitious-1888",
+"group": "transfer-share",
+"key": "ambitious",
+"value": 0.35,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: a game estimate, placeholder (D30): the share of a season's wage budget (52 weeks) the board sets aside for transfer fees under a chairman of this trait."
+},
+{
+"id": "transfer-share-patient-1888",
+"group": "transfer-share",
+"key": "patient",
+"value": 0.2,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: a game estimate, placeholder (D30): the share of a season's wage budget (52 weeks) the board sets aside for transfer fees under a chairman of this trait."
+},
+{
+"id": "transfer-share-meddling-1888",
+"group": "transfer-share",
+"key": "meddling",
+"value": 0.25,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: a game estimate, placeholder (D30): the share of a season's wage budget (52 weeks) the board sets aside for transfer fees under a chairman of this trait."
+},
+{
+"id": "ask-cadence-days-1888",
+"group": "ask",
+"key": "cadence-days",
+"value": 56,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: a game estimate, placeholder (D30): days between a chairman's asks of his manager."
+},
+{
+"id": "ask-reply-days-1888",
+"group": "ask",
+"key": "reply-days",
+"value": 10,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: a game estimate, placeholder (D30): days a manager has to answer the chairman before the board takes silence for a refusal."
+},
+{
+"id": "ask-confidence-yes-thrifty-1888",
+"group": "ask-confidence-yes",
+"key": "thrifty",
+"value": 3,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the board's confidence change when the manager agrees to a thrifty chairman's ask."
+},
+{
+"id": "ask-confidence-plead-thrifty-1888",
+"group": "ask-confidence-plead",
+"key": "thrifty",
+"value": 0,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the change when he pleads his case."
+},
+{
+"id": "ask-confidence-no-thrifty-1888",
+"group": "ask-confidence-no",
+"key": "thrifty",
+"value": -3,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the change when he refuses."
+},
+{
+"id": "ask-confidence-yes-ambitious-1888",
+"group": "ask-confidence-yes",
+"key": "ambitious",
+"value": 3,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the board's confidence change when the manager agrees to a ambitious chairman's ask."
+},
+{
+"id": "ask-confidence-plead-ambitious-1888",
+"group": "ask-confidence-plead",
+"key": "ambitious",
+"value": -1,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the change when he pleads his case."
+},
+{
+"id": "ask-confidence-no-ambitious-1888",
+"group": "ask-confidence-no",
+"key": "ambitious",
+"value": -4,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the change when he refuses."
+},
+{
+"id": "ask-confidence-yes-patient-1888",
+"group": "ask-confidence-yes",
+"key": "patient",
+"value": 2,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the board's confidence change when the manager agrees to a patient chairman's ask."
+},
+{
+"id": "ask-confidence-plead-patient-1888",
+"group": "ask-confidence-plead",
+"key": "patient",
+"value": 1,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the change when he pleads his case."
+},
+{
+"id": "ask-confidence-no-patient-1888",
+"group": "ask-confidence-no",
+"key": "patient",
+"value": -1,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the change when he refuses."
+},
+{
+"id": "ask-confidence-yes-meddling-1888",
+"group": "ask-confidence-yes",
+"key": "meddling",
+"value": 3,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the board's confidence change when the manager agrees to a meddling chairman's ask."
+},
+{
+"id": "ask-confidence-plead-meddling-1888",
+"group": "ask-confidence-plead",
+"key": "meddling",
+"value": -2,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the change when he pleads his case."
+},
+{
+"id": "ask-confidence-no-meddling-1888",
+"group": "ask-confidence-no",
+"key": "meddling",
+"value": -6,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09a: placeholder (D30): the change when he refuses."
+}
+]

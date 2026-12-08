@@ -1094,6 +1094,9 @@ public final class NewCareerBuilder {
         }
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
+        // GP-09a: every club's chairman and AI manager get their trait (named draws)
+        com.rndmodgames.futtoboru.engine.club.BoardTraits.ensureAll(currentGame, database().getGameData(),
+                Futtoboru.randomOf(app));
         // START65-09 (D31): a pack naming its squads' presidents gives every committee its chairman by name
         com.rndmodgames.futtoboru.engine.club.PackPosts.chairmen(currentGame);
         // FU-FLOODLIT: a ground whose data says its lights were on by the start day has them built (AI and player)

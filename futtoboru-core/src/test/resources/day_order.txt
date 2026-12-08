@@ -71,6 +71,7 @@ motions.ai
 motions.tabled
 press.ai
 press.letters
+board.asks
 ground-works
 ground-lease
 turf

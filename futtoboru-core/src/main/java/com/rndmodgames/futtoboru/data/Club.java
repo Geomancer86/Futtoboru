@@ -127,6 +127,9 @@ public class Club implements Serializable {
      */
     private Double stature;
 
+    /** GP-09a: the chairman's and the AI manager's traits and the chairman's open ask; optional in saves. */
+    private BoardBook board;
+
     /** G-09: the club's training ({@code engine.training.Training#of}); optional in saves. */
     private ClubTraining training;
     
@@ -643,6 +646,15 @@ public class Club implements Serializable {
 
     public void setStature(Double stature) {
         this.stature = stature;
+    }
+
+    /** GP-09a: the board book, or null before the traits were drawn ({@code engine.club.BoardTraits}). */
+    public BoardBook getBoard() {
+        return board;
+    }
+
+    public void setBoard(BoardBook board) {
+        this.board = board;
     }
 
     /** ECO-15: the club's membership books, or null before the first month ({@code engine.finances.MemberClubs}). */
