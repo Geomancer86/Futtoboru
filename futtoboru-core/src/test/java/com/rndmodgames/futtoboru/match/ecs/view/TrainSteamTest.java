@@ -135,4 +135,39 @@ class TrainSteamTest {
     private static int brightness(int rgb) {
         return ((rgb >> 16 & 0xFF) + (rgb >> 8 & 0xFF) + (rgb & 0xFF)) / 3;
     }
+
+    @Test
+    void everyFlaggedGroundIsARealPackGround() {
+        Set<String> real = GroundRailways.packGroundIds();
+        assertTrue(GroundRailways.shared().groundIds().size() >= 8, "the flag file loaded");
+        for (String id : GroundRailways.shared().groundIds()) {
+            assertTrue(real.contains(id), "not a ground of any pack: " + id);
+            assertTrue(GroundRailways.shared().status(id).equals("sourced")
+                    || GroundRailways.shared().status(id).equals("placeholder"), id);
+        }
+        assertEquals("sourced", GroundRailways.shared().status("hyde-road"));
+        assertEquals("placeholder", GroundRailways.shared().status("victoria-ground"));
+    }
+
+    @Test
+    void fromAndToGateTheFlag() {
+        GroundRailways r = GroundRailways.parse("{\"schemaVersion\":1,\"grounds\":["
+                + "{\"ground\":\"a\",\"status\":\"sourced\",\"from\":1890,\"to\":1900},"
+                + "{\"ground\":\"b\",\"status\":\"placeholder\"}]}", Set.of("a", "b"));
+        assertFalse(r.beside("a", LocalDate.of(1889, 12, 31)), "before the line");
+        assertTrue(r.beside("a", LocalDate.of(1890, 1, 1)));
+        assertTrue(r.beside("a", LocalDate.of(1900, 12, 31)));
+        assertFalse(r.beside("a", LocalDate.of(1901, 1, 1)), "after the ground or line");
+        assertTrue(r.beside("b", LocalDate.of(1850, 1, 1)), "undated is always");
+        assertTrue(r.beside("a", null), "no day: any");
+        assertThrows(IllegalArgumentException.class, () -> GroundRailways.parse(
+                "{\"schemaVersion\":1,\"grounds\":[{\"ground\":\"a\",\"status\":\"sourced\",\"from\":1900,\"to\":1890}]}",
+                Set.of("a")));
+    }
+
+    @Test
+    void noPlumeOutsideTheGroundsYears() {
+        assertTrue(TrainSteam.active(frame("hyde-road", LocalDateTime.of(1894, 9, 8, 15, 30))));
+        assertFalse(TrainSteam.active(frame("hyde-road", LocalDateTime.of(1893, 9, 9, 15, 30))), "before from");
+    }
 }

@@ -1,11 +1,66 @@
 {
   "schemaVersion": 1,
-  "description": "VIEW-STEAM: grounds beside a railway; the viewer draws the steam of a passing train over their skyline (era row train-steam). status: sourced or placeholder (D30). View only.",
+  "description": "VIEW-STEAM: grounds beside a railway; the viewer draws the steam of a passing train over their skyline (era row train-steam). from/to: optional inclusive years the line and ground allow. status: sourced or placeholder (D30). View only.",
   "grounds": [
     {
       "ground": "alexandra-recreation-ground",
       "status": "sourced",
       "source": "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C. (the Alexandra Recreation Ground, Nantwich Road, near Crewe railway station)"
+    },
+    {
+      "ground": "hyde-road",
+      "status": "sourced",
+      "from": 1894,
+      "source": "https://en.wikipedia.org/wiki/Hyde_Road_(stadium) (Layout: a railway line to the neighbouring Galloway boilerworks ran between the terrace and the pitch, 1894 map)"
+    },
+    {
+      "ground": "burnden-park",
+      "status": "sourced",
+      "from": 1895,
+      "source": "https://en.wikipedia.org/wiki/Burnden_Park (the railway embankment of Burnden Park; Bolton's ground 1895-1997)"
+    },
+    {
+      "ground": "victoria-ground",
+      "status": "placeholder",
+      "source": "https://en.wikipedia.org/wiki/Victoria_Ground",
+      "note": "Stoke's ground 1878-1997 sat by Stoke station and the North Staffordshire line; the article does not say so, find a railway-history source."
+    },
+    {
+      "ground": "baseball-ground-derby",
+      "status": "placeholder",
+      "from": 1890,
+      "source": "https://en.wikipedia.org/wiki/Baseball_Ground",
+      "note": "Derby's ground sat among Midland Railway lines and works; the article only mentions a 1990 halt, find a 1890s map or source."
+    },
+    {
+      "ground": "hampden-park-1884",
+      "status": "placeholder",
+      "from": 1886,
+      "to": 1903,
+      "source": "https://en.wikipedia.org/wiki/Hampden_Park (second ground, opened 1884, beside the Cathcart District Railway that displaced the first ground)",
+      "note": "The line opened 1886 and the article says it was planned through the first site; adjacency to the second ground needs a map source."
+    },
+    {
+      "ground": "tynecastle-park",
+      "status": "placeholder",
+      "from": 1886,
+      "source": "https://en.wikipedia.org/wiki/Tynecastle_Park",
+      "note": "Gorgie ground near the Haymarket railway yards and the Caledonian lines; adjacency of the line to the 1886 ground is unsourced."
+    },
+    {
+      "ground": "bank-street-clayton",
+      "status": "placeholder",
+      "from": 1893,
+      "source": "https://en.wikipedia.org/wiki/Bank_Street_(stadium)",
+      "note": "Newton Heath ground 1893-1910 in the L&YR railway district of Clayton; adjacency unsourced."
+    },
+    {
+      "ground": "north-road",
+      "status": "placeholder",
+      "from": 1878,
+      "to": 1893,
+      "source": "https://en.wikipedia.org/wiki/North_Road_(stadium)",
+      "note": "Newton Heath LYR ground 1878-1893 beside the Lancashire and Yorkshire Railway depot; adjacency unsourced."
     }
   ]
 }

@@ -87,7 +87,7 @@ public final class TrainSteam {
         AtmosphereContext ctx = view.atmosphere();
         String ground = ctx != null && ctx.groundId() != null ? ctx.groundId()
                 : view.stands() == null ? null : view.stands().groundId;
-        return GroundRailways.shared().beside(ground) && AtmosphereEmitters.allowed(view, EFFECT);
+        return GroundRailways.shared().beside(ground, ctx == null ? null : ctx.day()) && AtmosphereEmitters.allowed(view, EFFECT);
     }
 
     private static double unit(long h) {
