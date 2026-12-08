@@ -31,9 +31,9 @@
     "seasons/1965-66/results.json",
     "seasons/1965-66/season.json",
     "seasons/1965-66/squads.json",
-    "transfers/anchors.json",
     "text/en/history.json",
     "text/es/history.json",
+    "transfers/anchors.json",
     "ids.json"
   ]
 }
