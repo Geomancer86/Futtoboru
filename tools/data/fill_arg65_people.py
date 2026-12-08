@@ -635,16 +635,22 @@ def birth_upgrade(row: dict, existing: dict):
     return True, ""
 
 
-def _upgrade_birth(r: dict, ex: dict, row: dict, squads: list, rep: dict, taken: set) -> None:
+def _upgrade_birth(r: dict, ex: dict, row: dict, squads: list, rep: dict, taken: set, tie: str = "name") -> None:
     """Apply `birth_upgrade`: the article's date, confidence `unverified`, the article + AFA PDF in his sources, a note, his
     position from the article. An id embedding a wrong year (a staging `-1865`, or a year other than the article's) becomes
     `first-last-<article year>` in staging people and squads, recorded as an applied dedupe row (the pack build aliases the old
     id, keeping its number); a year-free id stays."""
     old, born, was = ex["id"], r["birth_date"], ex.get("born")
+    span = f"club span quoted '{r.get('club_span_quoted')}'"
+    if tie == "name":
+        how = (f"tied by two independent sourced records at the same club in 1965 (his record's own sources: {', '.join(map(str, ex['sources']))}; "
+               f"the AFA 1965 line-ups + his article, {span}), the same printed name in that squad")
+    else:
+        how = f"tied by the RP-ARG65S overlap list (his exact id) and his article ({span})"
     ex["born"], ex["confidence"] = born, "unverified"
     ex["sources"] = list(ex["sources"]) + [u for u in (r["article_url"], AFA_PDF) if u not in ex["sources"]]
-    ex["notes"] = (ex.get("notes", "") + f" BIRTH65-ID: birth {born} from his own article {r['article_url']} (same printed name at the same "
-                   f"1965 club, club span quoted '{r.get('club_span_quoted')}', one full date); replaces the placeholder '{was}'.").strip()
+    ex["notes"] = (ex.get("notes", "") + f" BIRTH65-ID: identity {how}, not by a sourced birth on the old record; birth {born} "
+                   f"(one full date) from his own article {r['article_url']}, unverified; replaces the placeholder '{was}'.").strip()
     new = old
     m = re.search(r"-(\d{4})(-\d+)?$", old)
     if m and m.group(1) != born[:4]:
@@ -699,9 +705,9 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
     def sourced(row):
         return sum(1 for m in row["players"] if m in people and people[m].get("generated") is not True)
 
-    def upgrade(r, pid, row):
+    def upgrade(r, pid, row, tie="name"):
         """BIRTH65-ID on staging person `pid`; re-keys people, the squad index and the url map when his id changes."""
-        _upgrade_birth(r, people[pid], row, squads, rep, taken)
+        _upgrade_birth(r, people[pid], row, squads, rep, taken, tie)
         nid = people[pid]["id"]
         if nid != pid:
             items = [(nid if k == pid else k, v) for k, v in people.items()]
@@ -734,7 +740,7 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
         if link is not None and in_squads.get(link) == club:
             cs["linked_in_squad"] += 1
             if people[link].get("confidence") == "placeholder" and birth_upgrade(r, people[link])[0]:
-                link = upgrade(r, link, row)  # BIRTH65-ID: tied to the article by a shared source or an overlap id
+                link = upgrade(r, link, row, "overlap")  # BIRTH65-ID: tied to the article by a shared source or an overlap id
                 continue
             rep["linked"].append((club, r["printed"], link))
             slot = map_position(r["position"])
