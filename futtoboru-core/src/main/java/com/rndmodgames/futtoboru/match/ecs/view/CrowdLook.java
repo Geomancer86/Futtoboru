@@ -15,8 +15,10 @@ import java.util.Set;
  * @param scarfShare   share of figures wearing a club-colour scarf, 0..1
  * @param rosetteShare share of figures wearing a club-colour rosette, 0..1
  * @param hatShare     share of figures still wearing a hat or cap, 0..1
+ * @param womenShare   VIEW-WOMEN: share of the whole crowd that are women (row {@code women-in-crowd}, 0 when no row covers the day)
  */
-public record CrowdLook(boolean rattles, double rattleShare, double scarfShare, double rosetteShare, double hatShare) {
+public record CrowdLook(boolean rattles, double rattleShare, double scarfShare, double rosetteShare, double hatShare,
+        double womenShare) {
 
     /** placeholder (D30): the share of an end that carries a rattle, by the row's rarity. */
     public static final double RATTLE_RARE = 0.04;
@@ -28,7 +30,7 @@ public record CrowdLook(boolean rattles, double rattleShare, double scarfShare, 
     public static final double UNDATED_HATS = 0.9;
 
     /** No date: hats as in 1888, no scarves, rosettes or rattles. */
-    public static final CrowdLook NONE = new CrowdLook(false, 0, 0, 0, UNDATED_HATS);
+    public static final CrowdLook NONE = new CrowdLook(false, 0, 0, 0, UNDATED_HATS, 0);
 
     /** The look on {@code day} in {@code region} for a fixture of these event kinds, from the era table. */
     public static CrowdLook at(AtmosphereEra era, LocalDate day, String region, Set<String> kinds) {
@@ -42,7 +44,7 @@ public record CrowdLook(boolean rattles, double rattleShare, double scarfShare, 
         double favours = era.allow("crowd-favours", day, region, kinds).allowed() ? FAVOUR_ROSETTES : 0;
         return new CrowdLook(rattle.allowed(), rattleShare, era.share("crowd-scarves", day, region, kinds),
                 Math.min(1, era.share("crowd-rosettes", day, region, kinds) + favours),
-                era.share("crowd-hats", day, region, kinds));
+                era.share("crowd-hats", day, region, kinds), era.share("women-in-crowd", day, region, kinds));
     }
 
     /** The look of a match from its context; {@link #NONE} with no context or day. */
@@ -59,6 +61,30 @@ public record CrowdLook(boolean rattles, double rattleShare, double scarfShare, 
         return (z >>> 11) * 0x1.0p-53;
     }
 
+    /** placeholder (D30): women are this many times the row's share in the stand and pavilion, and this on the end terraces. */
+    public static final double WOMEN_STAND = 1.6;
+    public static final double WOMEN_TERRACE = 0.4;
+
+    /**
+     * VIEW-WOMEN: is figure {@code i} (in {@code stand}: {@link CrowdMoments#FAR}, NEAR or END) a woman? A hash of the
+     * crowd seed and the seat, so the same seats are the same people every frame and on replay. The stand takes
+     * {@link #WOMEN_STAND} times the row's share, the end terraces {@link #WOMEN_TERRACE}.
+     */
+    public boolean woman(long seed, int i, int stand) {
+        double weight = stand == CrowdMoments.END ? WOMEN_TERRACE : WOMEN_STAND;
+        return pick(seed, i, SALT_WOMAN) < womenShare * weight;
+    }
+
+    /**
+     * VIEW-WOMEN: how far down the body a woman's skirt falls, 0.15..0.45 of the figure: ankle-length while the crowd
+     * is hatted (the era's own look, read from the hat share), rising toward the knee as the hats go.
+     */
+    public double skirtLength() {
+        double t = Math.max(0, Math.min(1, (hatShare - 0.2) / 0.7));
+        return 0.15 + 0.3 * t;
+    }
+
+    public static final long SALT_WOMAN = 0x574F_4D4EL;
     public static final long SALT_HAT = 0x4841_5400L;
     public static final long SALT_SCARF = 0x5343_4152L;
     public static final long SALT_ROSETTE = 0x524F_5345L;

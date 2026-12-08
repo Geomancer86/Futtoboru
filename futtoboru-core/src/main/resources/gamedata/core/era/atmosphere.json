@@ -503,23 +503,32 @@
         "england"
       ],
       "event": null,
-      "share": [
-        [
-          1888,
-          0.05
-        ],
-        [
-          1900,
-          0.1
-        ]
-      ],
+      "share": [[1888,0.05],[1900,0.1],[1920,0.15],[1950,0.2],[1965,0.25]],
       "rarity": "common",
       "status": "active",
       "confidence": "medium",
       "sources": [
-        "estimate: Lewis"
+        "estimate: Lewis; 1900 onward is a placeholder curve (D30)"
       ],
-      "note": "share 0.05-0.10, stand-weighted"
+      "note": "share of the whole crowd that are women (VIEW-WOMEN: x1.6 in the stand, x0.4 on the end terraces); 1888-1900 estimated, later values placeholder (D30)"
+    },
+    {
+      "id": "women-in-crowd-gala",
+      "effect": "women-in-crowd",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": "gala",
+      "share": [[1888,0.12],[1900,0.18],[1920,0.22],[1950,0.28],[1965,0.32]],
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [
+        "gala and sports-day crowds drew families and ladies in the pavilion (general social history); values placeholder"
+      ],
+      "note": "VIEW-WOMEN: a gala day raises the share of women; values placeholder (D30)"
     },
     {
       "id": "band",
