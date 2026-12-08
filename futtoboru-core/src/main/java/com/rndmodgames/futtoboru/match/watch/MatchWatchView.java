@@ -254,6 +254,8 @@ public final class MatchWatchView {
     /** STAT-WIDGETS: the movable stat panels over the pitch, their saved layout and the button of their menu (key P) */
     private final StatPanelLayout panelLayout;
     private StatPanels panels;
+    /** MATCH-UX-6: the thin stats strip under the timeline */
+    private final StatsStrip strip;
     private final VisTextButton panelsButton = new VisTextButton("");
     private float panelsAge = 1f;
     /** the panels' refresh period, real seconds */
@@ -482,6 +484,8 @@ public final class MatchWatchView {
         stage.addActor(scoreboard);
         timeline = new MatchTimeline(live.events()); // FUT-03 D-13: goals, cards, injuries and the interval under it
         stage.addActor(timeline);
+        strip = new StatsStrip();
+        stage.addActor(strip);
         panels = new StatPanels(stage.getRoot(), panelLayout, this::savePanels, homeClub.getName(), awayClub.getName(),
                 surnameOf);
         buildBanner();
@@ -2683,6 +2687,10 @@ public final class MatchWatchView {
         timeline.sync(eventsRead);
         timeline.setSize(scoreboard.getWidth(), timeline.getPrefHeight());
         timeline.setPosition(scoreboard.getX(), scoreboard.getY() - timeline.getHeight());
+        float stripW = Math.min(scoreboard.getWidth(), pitchWidth(worldW)); // never into the ticker column
+        strip.setSize(stripW, strip.getPrefHeight());
+        strip.setPosition(Math.round(scoreboardX(worldW, stripW)), timeline.getY() - strip.getHeight());
+        strip.setVisible(!intro.active() && !statsPanel.isVisible());
     }
 
     /** STAT-WIDGETS: saves where the panels are (the preferences, never the save) */
@@ -2702,8 +2710,9 @@ public final class MatchWatchView {
         if (panels.consumeDirty() || panelsAge >= PANELS_REFRESH_SECONDS) {
             panelsAge = 0f;
             int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
-            panels.update(MatchStats.fromEvents(live.events(), tally), year,
-                    MatchMarks.of(live.events(), managerSide.ordinal()));
+            MatchStats stats = MatchStats.fromEvents(live.events(), tally);
+            strip.update(stats, year);
+            panels.update(stats, year, MatchMarks.of(live.events(), managerSide.ordinal()));
         }
         panels.layout(pitchWidth(stage.getViewport().getWorldWidth()), stage.getViewport().getWorldHeight());
     }

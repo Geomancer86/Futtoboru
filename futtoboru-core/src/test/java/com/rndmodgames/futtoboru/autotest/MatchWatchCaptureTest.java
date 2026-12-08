@@ -272,6 +272,17 @@ class MatchWatchCaptureTest extends BaseTest {
                     && lo.y + b.getHeight() <= UiTheme.size("transport.h") + 0.5f, where + ": '" + b.getText()
                     + "' outside the window or over the pitch: " + lo + " " + b.getWidth() + "x" + b.getHeight());
         }
+        // MATCH-UX-6: the stats strip sits under the scoreboard, inside the window, clear of the pitch's centre
+        Actor strip = (Actor) field(view, "strip");
+        Actor board = (Actor) field(view, "scoreboard");
+        if (strip.isVisible()) {
+            Vector2 lo = strip.localToStageCoordinates(new Vector2(0, 0));
+            assertTrue(lo.x >= -0.5f && lo.x + strip.getWidth() <= colX + 0.5f && lo.y >= -0.5f
+                    && lo.y + strip.getHeight() <= h + 0.5f, where + ": the stats strip outside the window over the pitch: "
+                    + lo + " " + strip.getWidth() + "x" + strip.getHeight());
+            assertTrue(lo.y + strip.getHeight() <= board.getY() + 0.5f, where + ": the strip is under the scoreboard");
+            assertTrue(lo.y >= h / 2f, where + ": the strip is in the top half, off the pitch's centre: " + lo.y);
+        }
         assertTrue(scroll.getHeight() > 0, where + ": the commentary has height");
         Actor stats = (Actor) field(view, "statsPanel");
         if (stats.isVisible()) {
