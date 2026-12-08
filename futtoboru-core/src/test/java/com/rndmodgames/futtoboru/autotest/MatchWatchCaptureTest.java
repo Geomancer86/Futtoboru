@@ -159,7 +159,7 @@ class MatchWatchCaptureTest extends BaseTest {
         view.skipIntro();
         frames(view, 30);
         written.addAll(capture(view, stage, live, "1_kickoff", header));
-        assertReplayIncident(view, live);
+        assertReplayIncident(view, live, written, header);
         // MATCH-UX-7: a long headline (the real goal comes with the half-time panel up, which hides it) at every size
         Object head = field(view, "headline");
         java.lang.reflect.Method show = head.getClass().getDeclaredMethod("show", String.class, double.class);
@@ -170,13 +170,29 @@ class MatchWatchCaptureTest extends BaseTest {
         boolean mid = false;
         boolean goal = false;
         boolean half = false;
-        while (!live.finished() && !(mid && goal && half)) {
+        // MATCH-UX-13: the test steps the engine only to the 43rd minute; the break is the screen's own (it starts its
+        // half-time scene when its engine turns about: a test that ticked through the break would have it only replayed)
+        while (!live.finished() && !(mid && goal) && live.events().minuteOf(live.world().tickCount()) < 43) {
             live.tick();
             int minute = live.events().minuteOf(live.world().tickCount());
             if (!mid && minute >= 22) {
                 mid = true;
                 frames(view, 10);
                 written.addAll(capture(view, stage, live, "2_mid_first_half", header));
+                // MATCH-UX-R: the overlays open, captured at every size for the after-report
+                view.openOrders();
+                frames(view, 3);
+                written.addAll(capture(view, stage, live, "2b_orders_popout", header));
+                view.closeOrders();
+                view.toggleSheets();
+                frames(view, 3);
+                written.addAll(capture(view, stage, live, "2c_team_sheets", header));
+                view.toggleSheets();
+                view.openKeys();
+                frames(view, 3);
+                written.addAll(capture(view, stage, live, "2d_keys_overlay", header));
+                view.closeKeys();
+                frames(view, 3);
                 sheetsFit(view, stage); // MATCH-UX-4: the live team sheets (key T) inside the window at every size
                 assertKeysOverlayFits(view, stage);
                 assertOrdersPopFits(view, stage);
@@ -186,11 +202,29 @@ class MatchWatchCaptureTest extends BaseTest {
                 frames(view, 10);
                 written.addAll(capture(view, stage, live, "4_goal", header));
             }
-            if (!half && live.events().count(MatchEventType.HALF_TIME) > 0) {
+        }
+        if (!live.finished()) {
+            {
                 half = true;
-                frames(view, 10);
-                written.addAll(capture(view, stage, live, "3a_half_time_scene", header));
-                view.skipHalfTime();
+                // MATCH-UX-R: the screen plays on to its own half-time card (the test's ticks run ahead of what is shown)
+                // (skip() would pass the scene by: a skipped match shows no half-time scene); the screen runs at 4x to its break
+                view.setPaused(false);
+                view.setSpeed(4);
+                // the break shows as the scene (live play) and then the card, or as the card alone (a run-ahead clip): wait for either
+                boolean scene = false;
+                for (int i = 0; i < 60000 && !view.statsShown(); i++) {
+                    frames(view, 1);
+                    if (view.halfTimeActive() && !scene) {
+                        scene = true;
+                        frames(view, 10);
+                        written.addAll(capture(view, stage, live, "3a_half_time_scene", header));
+                        view.skipHalfTime();
+                    }
+                }
+                // MATCH-UX-13: it is the screen's own half-time state we capture (the card), and it fits (assertFits at each size)
+                assertTrue(view.statsShown(), "the screen reached its own half-time card: ticks " + live.ticksDone() + "/"
+                        + live.totalTicks() + " second half " + live.inSecondHalf() + " skipping " + view.skipping()
+                        + " replaying " + view.replaying());
                 frames(view, 5);
                 written.addAll(capture(view, stage, live, "3b_half_time_panel", header));
                 if (view.statsShown()) {
@@ -339,10 +373,10 @@ class MatchWatchCaptureTest extends BaseTest {
                     .append(view.outroActive()).append('\n');
             out.append("# depth class name [x,y w x h] visible text\n");
             dump(stage.getRoot(), 0, true, out);
+            String name = moment + "_" + size[0] + "x" + size[1] + ".txt";
+            Files.writeString(OUT.resolve(name), out.toString(), StandardCharsets.UTF_8); // before the asserts: a failure leaves its dump
             assertFits(view, stage, moment + " " + size[0] + "x" + size[1]);
             assertStageSound(view, stage, moment + " " + size[0] + "x" + size[1]);
-            String name = moment + "_" + size[0] + "x" + size[1] + ".txt";
-            Files.writeString(OUT.resolve(name), out.toString(), StandardCharsets.UTF_8);
             names.add(name);
         }
         return names;
@@ -416,8 +450,8 @@ class MatchWatchCaptureTest extends BaseTest {
     }
 
     /** MATCH-UX-12: an incident tick still in the ring replays (a goal row's click is this call); a tick long gone does not */
-    private static void assertReplayIncident(MatchWatchView view, EcsMatchEngine.Live live)
-            throws ReflectiveOperationException {
+    private static void assertReplayIncident(MatchWatchView view, EcsMatchEngine.Live live, List<String> written,
+            String header) throws Exception {
         frames(view, 1500); // 50 s of play: the ring (the last 20 s) no longer reaches back to the first tick
         assertTrue(!view.replayIncident(-1), "a negative tick starts nothing");
         if (view.replaying()) {
@@ -431,6 +465,8 @@ class MatchWatchCaptureTest extends BaseTest {
         assertTrue(view.replayIncident(inRing), "an incident tick in the ring replays (ring " + ring.size() + " frames, from "
                 + ring.tickAt(0) + ", replaying " + view.replaying() + ", skipping " + view.skipping() + ")");
         assertTrue(view.replaying(), "the replay runs");
+        frames(view, 5);
+        written.addAll(capture(view, stageOf(view), live, "1c_replay", header));
         view.toggleReplay();
         assertTrue(!view.replaying(), "the replay ends");
         assertTrue(ring.tickAt(0) > 1, "the ring has moved on, from " + ring.tickAt(0));
@@ -493,7 +529,80 @@ class MatchWatchCaptureTest extends BaseTest {
                 }
             }
         }
+        assertEssentials(view, stage, where, bad);
         assertTrue(bad.isEmpty(), String.join("\n", bad));
+    }
+
+    /**
+     * MATCH-UX-13: no visible label or button text is cut (a one-line label's preferred width is inside its cell; the
+     * ellipsis labels of the team sheets cut on purpose); the dock's essentials show without scrolling; the commentary
+     * keeps its minimum; the scoreboard is centred over the pitch.
+     */
+    private static void assertEssentials(MatchWatchView view, Stage stage, String where, List<String> bad)
+            throws ReflectiveOperationException {
+        List<Label> labels = new ArrayList<>();
+        textLabels(stage.getRoot(), true, labels);
+        for (Label l : labels) {
+            if (l.getWrap() || ellipsis(l) || l.getWidth() <= 0) {
+                continue;
+            }
+            if (l.getPrefWidth() > l.getWidth() + 0.5f) {
+                bad.add(where + ": label \"" + l.getText() + "\" is cut, wants " + l.getPrefWidth() + " has " + l.getWidth());
+            }
+        }
+        Actor dock = (Actor) field(view, "dock");
+        com.badlogic.gdx.scenes.scene2d.ui.ScrollPane dockPane = (com.badlogic.gdx.scenes.scene2d.ui.ScrollPane) field(view,
+                "dockPane");
+        if (shownChain(dock)) {
+            if (dockPane.getMaxY() > 0.5f) {
+                bad.add(where + ": the dock scrolls (" + dockPane.getMaxY() + " px under the fold)");
+            }
+            Rectangle pane = bounds(dockPane);
+            List<TextButton> inDock = new ArrayList<>();
+            buttons(dock, inDock);
+            for (TextButton b : inDock) {
+                Rectangle r = bounds(b);
+                if (r.y < pane.y - 0.5f || r.y + r.height > pane.y + pane.height + 0.5f) {
+                    bad.add(where + ": dock button '" + b.getText() + "' below the fold " + r + " pane " + pane);
+                }
+            }
+        }
+        Actor scroll = (Actor) field(view, "scroll");
+        if (scroll.getHeight() < UiTheme.size("col.short") * 3 - 0.5f) {
+            bad.add(where + ": the commentary is under its minimum: " + scroll.getHeight());
+        }
+        Actor board = (Actor) field(view, "scoreboard");
+        float centre = board.getX() + board.getWidth() / 2f;
+        float pitchCentre = (stage.getWidth() - UiTheme.size("ticker.w")) / 2f;
+        if (Math.abs(centre - pitchCentre) > 1.5f) {
+            bad.add(where + ": the scoreboard is off the pitch's centre: " + centre + " vs " + pitchCentre);
+        }
+    }
+
+    private static boolean ellipsis(Label l) {
+        try {
+            Field f = Label.class.getDeclaredField("ellipsis");
+            f.setAccessible(true);
+            return f.get(l) != null;
+        } catch (ReflectiveOperationException e) {
+            throw new IllegalStateException(e);
+        }
+    }
+
+    /** visible one-line labels, those inside buttons and scroll panes too */
+    private static void textLabels(Actor a, boolean parentShown, List<Label> out) {
+        boolean shown = parentShown && a.isVisible();
+        if (!shown) {
+            return;
+        }
+        if (a instanceof Label) {
+            out.add((Label) a);
+        }
+        if (a instanceof Group) {
+            for (Actor c : ((Group) a).getChildren()) {
+                textLabels(c, shown, out);
+            }
+        }
     }
 
     private static Rectangle bounds(Actor a) {
