@@ -733,6 +733,9 @@ public class GameData {
         spec("delegation_rule", "id", "str!", "scope", "str!", "key", "str!", "eligible", "strs!", "default", "str!",
                 "delegable", "bool!", "weights", "obj:delegation_weights", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
+        // GP-16: the one-time help line of a letter kind (`letter` = the message type, `text` = a bundle key)
+        spec("letter_help", "id", "str!", "letter", "str!", "text", "str!", "confidence", "enum:data_confidence!",
+                "sources", "strs!", "notes", "str");
         // DEL-01a: a delegation scorer's placeholder weights (discipline; supporters' petition)
         spec("delegation_weights", "absence", "num", "lateTrain", "num", "drink", "num", "repeat", "num", "faPending",
                 "num", "worthScale", "num", "ownMinutes", "num", "gapDays", "num", "replyDays", "num", "hearGain",
@@ -952,6 +955,7 @@ public class GameData {
         PACK_FILES.put("committee/rules.json", new String[] { "committee_rule", COMMITTEE_RULE });
         PACK_FILES.put("morale/rules.json", new String[] { "spirits_rule", SPIRITS_RULE });
         PACK_FILES.put("inbox/delegation.json", new String[] { "delegation_rule", null });
+        PACK_FILES.put("help/letter_help.json", new String[] { "letter_help", null }); // GP-16
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
@@ -3382,6 +3386,7 @@ public class GameData {
         case "training_rule":
         case "training_template":
         case "delegation_rule":
+        case "letter_help":
             checkSourced(v, where);
             break;
         case "origin_club":

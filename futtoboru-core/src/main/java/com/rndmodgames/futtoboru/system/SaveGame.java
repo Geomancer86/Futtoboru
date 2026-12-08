@@ -133,6 +133,20 @@ public class SaveGame implements Serializable {
      */
     private List<String> announcedEraEvents = new ArrayList<>();
 
+    /**
+     * GP-16: the letter kinds (message types) whose one-time help line was already shown in this career. Optional:
+     * null in older saves ({@link #getSeenLetterKinds()} makes it), so no save version bump.
+     */
+    private List<String> seenLetterKinds;
+
+    /** @return the letter kinds whose first-time help line was shown (never null; mutable) */
+    public List<String> getSeenLetterKinds() {
+        if (seenLetterKinds == null) {
+            seenLetterKinds = new ArrayList<>();
+        }
+        return seenLetterKinds;
+    }
+
     /** FS-01: the guided pre-season's progress. Optional: null in older saves ({@link #getPreseason()} makes it). */
     private com.rndmodgames.futtoboru.data.PreseasonProgress preseason;
 
