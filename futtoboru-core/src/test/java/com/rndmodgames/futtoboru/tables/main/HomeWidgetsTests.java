@@ -162,6 +162,16 @@ class HomeWidgetsTests {
     }
 
     @Test
+    void fullTableButtonTargetsTheClubsOwnLeagueDetail() {
+        // FIX-HOME-TABLE: the widget's league is what the button opens, on the league detail, not the divisions list
+        assertSame(league, HomeDashboard.ownLeague(game, preston));
+        List<Object> seen = new ArrayList<>();
+        com.rndmodgames.futtoboru.tables.widgets.EntityLink.openLeague(seen::add, seen::add,
+                HomeDashboard.ownLeague(game, preston));
+        assertEquals(List.of(league, com.rndmodgames.futtoboru.menu.GameScreenId.LEAGUE_DETAIL), seen);
+    }
+
+    @Test
     void leagueSliceShowsEveryRowAndNoExpandWhenSmall() {
         HomeDashboard.LeagueSlice slice = HomeDashboard.leagueSlice(game, preston);
         assertNotNull(slice);
