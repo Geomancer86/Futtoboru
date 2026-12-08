@@ -437,7 +437,7 @@
     "subscriptions": 78572,
     "foreignGuarantee": 21520,
     "manager": "harry-catterick-1917",
-    "president": "george-forster-1909"
+    "president": "e-holland-hughes-1909"
   },
   {
     "club": "sheffield-wednesday",
@@ -883,7 +883,7 @@
     "subscriptions": 97000,
     "foreignGuarantee": 21520,
     "manager": "bill-shankly-1923",
-    "president": "albert-porter-1904"
+    "president": "sidney-cecil-reakes-1904"
   },
   {
     "club": "ardwick",
@@ -916,7 +916,7 @@
     "subscriptions": 65200,
     "foreignGuarantee": 16180,
     "manager": "don-smith-1913",
-    "president": "teddy-foxall-1907",
+    "president": "albert-alexander-jnr-1907",
     "positions": {
       "harry-dowd-1938": {
         "position": "goalkeeper",
@@ -1257,7 +1257,7 @@
     "subscriptions": 37500,
     "foreignGuarantee": 16180,
     "manager": "tom-johnston-1910",
-    "president": "archie-harris-1915",
+    "president": "roger-b-kaye-1915",
     "positions": {
       "allan-gilliver-1944": {
         "position": "forward",
@@ -2426,7 +2426,7 @@
     "subscriptions": 87000,
     "foreignGuarantee": 21520,
     "manager": "tony-waddington-1923",
-    "president": "cliff-hurst-1916",
+    "president": "g-taylor-1916",
     "ratings": {
       "john-farmer-1947": {
         "R": 0.4828,
@@ -2849,7 +2849,7 @@
     "subscriptions": 59700,
     "foreignGuarantee": 21520,
     "manager": "dave-bowen-1924",
-    "president": "clem-pape-1899",
+    "president": "ted-buller-1899",
     "ratings": {
       "norman-coe-u": {
         "R": 0.4392,
@@ -3554,7 +3554,7 @@
     "subscriptions": 99600,
     "foreignGuarantee": 21520,
     "manager": "don-revie-1915",
-    "president": "fred-lees-1896",
+    "president": "harry-reynolds-1896",
     "positions": {
       "jim-storrie-1940": {
         "position": "forward",
@@ -4199,7 +4199,7 @@
     "subscriptions": 85000,
     "foreignGuarantee": 21520,
     "manager": "bill-nicholson-1909",
-    "president": "billy-crisp-1895",
+    "president": "fred-wale-1895",
     "positions": {
       "jimmy-greaves-1940": {
         "position": "forward",
@@ -4606,7 +4606,7 @@
     "subscriptions": 76500,
     "foreignGuarantee": 21520,
     "manager": "joe-harvey-1912",
-    "president": "billy-relph-1900",
+    "president": "lord-westwood-william-westwood-2nd-baron-westwood-1900",
     "positions": {
       "pop-robson-1945": {
         "position": "forward",
@@ -4728,7 +4728,7 @@
     "subscriptions": 67500,
     "foreignGuarantee": 21520,
     "manager": "johnny-carey-1917",
-    "president": "billy-shelley-1897",
+    "president": "g-f-sisson-1897",
     "positions": {
       "colin-addison-1940": {
         "position": "forward",
@@ -4855,7 +4855,7 @@
     "subscriptions": 70000,
     "foreignGuarantee": 21520,
     "manager": "ian-mccoll-1922",
-    "president": "george-hughes-1901",
+    "president": "syd-collings-1901",
     "positions": {
       "george-mulhall-1936": {
         "position": "forward",
@@ -6462,7 +6462,7 @@
     "subscriptions": 38200,
     "foreignGuarantee": 16180,
     "manager": "dick-graham-1923",
-    "president": "billy-woodcock-1895"
+    "president": "arthur-wait-1895"
   },
   {
     "club": "ipswich-town",
@@ -6644,7 +6644,7 @@
     "subscriptions": 35100,
     "foreignGuarantee": 16180,
     "manager": "bill-mcgarry-1920",
-    "president": "freddie-carter-1911"
+    "president": "john-cobbold-1911"
   },
   {
     "club": "norwich-city",
@@ -6796,7 +6796,7 @@
     "subscriptions": 36900,
     "foreignGuarantee": 16180,
     "manager": "ron-ashman-1920",
-    "president": "jimmy-woodcock-1896"
+    "president": "geoffrey-watling-1896"
   },
   {
     "club": "charlton-athletic",
@@ -6963,7 +6963,7 @@
     "subscriptions": 37600,
     "foreignGuarantee": 16180,
     "manager": "bob-stokoe-1920",
-    "president": "george-potts-1912"
+    "president": "michael-gliksten-1912"
   },
   {
     "club": "preston-north-end",
@@ -7449,7 +7449,7 @@
     "subscriptions": 32400,
     "foreignGuarantee": 16180,
     "manager": "jimmy-scoular-1916",
-    "president": "bobby-gray-1909"
+    "president": "fred-dewey-1909"
   },
   {
     "club": "plymouth-argyle",
@@ -8700,7 +8700,7 @@
     "subscriptions": 14400,
     "foreignGuarantee": 10920,
     "manager": "eddie-turnbull-1917",
-    "president": "george-preston-1909"
+    "president": "charles-b-forbes-1909"
   },
   {
     "club": "dundee",
@@ -18867,7 +18867,7 @@
     "subscriptions": 20400,
     "foreignGuarantee": 10920,
     "manager": "jerry-kerr-1921",
-    "president": "sam-nibloe-1900"
+    "president": "j-johnston-grant-1900"
   },
   {
     "club": "falkirk",
@@ -19724,7 +19724,7 @@
     "subscriptions": 26200,
     "foreignGuarantee": 10920,
     "manager": "scot-symon-1926",
-    "president": "tom-henderson-1899"
+    "president": "john-lawrence-1899"
   },
   {
     "club": "st-johnstone",

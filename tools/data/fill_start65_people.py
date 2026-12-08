@@ -97,7 +97,9 @@ def pick(rows: list):
     st_ = [(r, status(r)) for r in rows]
     yes = [r for r, s in st_ if s == "yes"]
     if yes:
-        return yes[-1], None
+        # H06-DATA: two rows proving a man in post (Everton: Moores 1961-73 on a club-less article, Hughes from July 1965):
+        # the later start is the man who took over; a tie keeps the last row
+        return max(reversed(yes), key=lambda r: (parse_range(r.get("from")) or (date.min,))[0]), None
     maybe = [r for r, s in st_ if s == "maybe"]
     if not maybe:
         return None, None
@@ -140,6 +142,10 @@ def clubs_of(season_doc: dict) -> list:
 
 def split_name(printed: str) -> tuple:
     parts = printed.split()
+    if len(parts) > 2 and parts[0] in ("Mr", "Mr."):  # H06-DATA: "Mr G. Taylor" is G. Taylor
+        parts = parts[1:]
+    if len(parts) > 2 and parts[-1].lower() in ("jnr", "jnr.", "jr", "jr.", "snr", "snr."):  # "Albert Alexander jnr": the surname keeps it
+        return " ".join(parts[:-2]), " ".join(parts[-2:])
     return " ".join(parts[:-1]), parts[-1]
 
 
@@ -218,13 +224,17 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                        "confidence": row.get("confidence", "single-source")}
                 if note:
                     src["ambiguity"] = note
+                if row.get("caveat"):  # H06-DATA: the researcher's or PM's caveat on the row (unverified, a conflict, ...)
+                    src["caveat"] = row["caveat"]
+                if not row.get("from") and not row.get("to"):  # H06-DATA: tied to the season by the club's own article
+                    src["termNote"] = "term not printed; named in the 1965-66 season article"
                 if rid:
                     pid = rid
                 else:
                     born = YEAR - rng.randint(*ages)
                     p = _person(taken, first, last, born, country,
                                 f"{title} of {club} at the 1965-66 start as printed by {row['source'][0]} ('{printed(row)}', "
-                                f"{row.get('from')} to {row.get('to')}); new person by name as printed, never matched to an existing "
+                                f"{(row.get('from') or '') + ' to ' + (row.get('to') or '') if (row.get('from') or row.get('to')) else 'term not printed'}); new person by name as printed, never matched to an existing "
                                 f"man on name + year ({TAG}). Birth year estimated {born}: placeholder (D30).", list(row["source"]), False)
                     people.append(p)
                     pid = p["id"]
@@ -242,6 +252,22 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                 people.append(p)
                 pid = p["id"]
                 src = {"kind": "generated", "confidence": "placeholder", "sources": [SOURCE]}
+                # H06-DATA: a sourced chairman who took over AFTER the start (Derby: Longson, 3 Dec 1965) is a person of the
+                # pack for the club's staff anchor (staff/anchors.json); he is nobody's chairman at the start
+                later = sorted((r for r in rows if status(r) == "no" and (parse_range(r.get("from")) or (date.min,))[0] > OPENING),
+                               key=lambda r: parse_range(r["from"])[0])
+                if post == "chairman" and later:
+                    r2 = later[0]
+                    f2, l2 = split_name(printed(r2))
+                    rid2 = r2.get("person") if r2.get("person") in {e["id"] for e in existing} else reusable(f2, l2, r2.get("birthDate"), existing)
+                    if not rid2:
+                        born2 = YEAR - random.Random(f"fill_start65_people|{club}|later|{SEASON}|{SEED}").randint(*ages)
+                        people.append(_person(taken, f2, l2, born2, country,
+                                              f"Chairman of {club} from {r2.get('from')} as printed by {r2['source'][0]} ('{printed(r2)}'); "
+                                              f"a new person by name as printed, never matched on name + year; not the chairman at the 1965-66 "
+                                              f"start (the club's staff anchor puts him in on that day). Birth year estimated {born2}: "
+                                              f"placeholder (D30) ({TAG}).", list(r2["source"]), False))
+                    src["laterChairman"] = {"from": r2.get("from"), "name": printed(r2), "sources": list(r2["source"])}
                 if secretary:
                     entry["managerPost"] = "secretary"
             entry[post] = pid

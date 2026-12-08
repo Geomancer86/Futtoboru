@@ -1,0 +1,147 @@
+{
+  "_comment": "RP-H06B: second pass, chairmen in post during 1965-66. person null everywhere. Partial.",
+  "rows": [
+    {
+      "club": "ardwick",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Albert Alexander jnr",
+      "from": "1965-04",
+      "to": "1971",
+      "source": [
+        "https://purelymancity.blogspot.com/2008/04/in-pictures-citys-chairmen-from-1894-to.html"
+      ],
+      "confidence": "low",
+      "note": "Fan blog: 'Albert Alexander jnr (1965 to 1971)'; directors timeline '1965 (Apr): Albert Alexander (jnr) becomes chairman.'; predecessor 'Alan Douglas (c1960 to 1965)'; '1971 (Early Dec): His son Eric Alexander becomes chairman.' The gjfootballarchive page says only 'City's Chairman by this point' (1965), no years.",
+      "caveat": "unverified: one fan blog (purelymancity.blogspot.com)"
+    },
+    {
+      "club": "stoke",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Mr G. Taylor",
+      "from": "",
+      "to": "",
+      "source": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+      ],
+      "confidence": "single-source",
+      "note": "1965-66 season article infobox Chairman: 'Mr G. Taylor.' Full name and term not printed. A search summary said the 1966-67 page lists Albert Henshall as chairman (not fetched, not staged)."
+    },
+    {
+      "club": "northampton-town",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Ted Buller",
+      "from": "",
+      "to": "",
+      "source": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      ],
+      "confidence": "single-source",
+      "note": "1965-66 season article infobox Chairman: 'Ted Buller.' No term printed."
+    },
+    {
+      "club": "huddersfield-town",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Roger B. Kaye",
+      "from": "",
+      "to": "",
+      "source": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season"
+      ],
+      "confidence": "single-source",
+      "note": "1965-66 season article infobox Chairman: 'Roger B. Kaye'. No term printed."
+    },
+    {
+      "club": "cardiff-city",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Fred Dewey",
+      "from": "",
+      "to": "",
+      "source": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season"
+      ],
+      "confidence": "single-source",
+      "note": "1965-66 season article infobox Chairman: 'Fred Dewey.' No term printed."
+    },
+    {
+      "club": "aberdeen",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Charles B. Forbes",
+      "from": "",
+      "to": "",
+      "source": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aberdeen_F.C._season"
+      ],
+      "confidence": "single-source",
+      "note": "1965-66 season article infobox Chairman: 'Charles B. Forbes.' No term printed. A search summary said the 1959-60, 1960-61 and 1964-65 season pages also list him (not fetched)."
+    },
+    {
+      "club": "dundee-united",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "J. Johnston-Grant",
+      "from": "",
+      "to": "",
+      "source": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dundee_United_F.C._season"
+      ],
+      "confidence": "single-source",
+      "note": "1965-66 season article infobox Chairman: 'J. Johnston-Grant'. No term printed."
+    },
+    {
+      "club": "nottingham-forest",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "G F Sisson",
+      "from": "1963",
+      "to": "1966",
+      "source": [
+        "https://thecityground.com/chairmen.php"
+      ],
+      "confidence": "single-source",
+      "note": "Table row '| 1963-1966 | GF Sisson |'; above '1960-1963 JH Wilmer', below '1966-1969 A Wood'. Fan site; ranges as printed."
+    },
+    {
+      "club": "everton",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Sir John Moores",
+      "from": "1960-06",
+      "to": "1965-07",
+      "source": [
+        "https://www.toffeeweb.com/club/business/chairmen/"
+      ],
+      "confidence": "single-source",
+      "note": "ToffeeWeb chairmen list: 'Sir John Moores / Jun 1960 - Jul 1965'. Ends before 1965-66 on this source. CONFLICTS with en Liverpool F.C. article (RP-H06 row: Moores chairman 1961-73). Nothing decided."
+    },
+    {
+      "club": "everton",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "E. Holland Hughes",
+      "from": "1965-07",
+      "to": "1968-06",
+      "source": [
+        "https://www.toffeeweb.com/club/business/chairmen/"
+      ],
+      "confidence": "medium",
+      "note": "ToffeeWeb: 'E. Holland Hughes / Jul 1965 - Jun 1968', then 'Jack Sharp Jun 1968 - Aug 1970', 'George Watts Aug 1970 - Aug 1972', 'Sir John Moores Aug 1972 - Aug 1973'. Agrees with RP-H06 bluecorrespondent row (Echo 30 Jul 1965). Conflict with the Liverpool F.C. article kept; nothing decided.",
+      "caveat": "name as printed only; conflicts with the Liverpool F.C. article (Moores 1961-73); the later start decides (WS PM, H06-DATA)"
+    }
+  ]
+}

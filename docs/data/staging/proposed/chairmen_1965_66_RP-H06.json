@@ -1,0 +1,205 @@
+{
+  "_comment": "RP-H06: chairmen in post during 1965-66 for pack clubs lacking a sourced chairman. person is null everywhere (no birth dates). Partial: 13 clubs of ~56 targeted.",
+  "rows": [
+    {
+      "club": "liverpool",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Sidney Cecil Reakes",
+      "from": "1964-06",
+      "to": "1967",
+      "source": [
+        "https://playupliverpool.com/1980/01/01/all-lfc-chairmen/"
+      ],
+      "confidence": "single-source",
+      "note": "Season table (Season | Chairman | Comments): 1964-1965 Sidney Cecil Reakes (New Board structure); 1965-1966 Sidney Cecil Reakes; 1966-1967 Sidney Cecil Reakes; 1967-1968 H. Cartwright. The 1964-06 start is from a search summary of the same site's page 'Sidney Cecil Reakes the new chairman of Liverpool F.C.' (not re-read); the table gives seasons only."
+    },
+    {
+      "club": "everton",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "E. Holland Hughes",
+      "from": "1965-07",
+      "to": "",
+      "source": [
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "confidence": "single-source",
+      "note": "Liverpool Echo 30 July 1965 as reproduced there: directors 'elected Mr. E. Holland Hughes as chairman to succeed Mr. John Moores'; Moores told the AGM 'he was resigning as chairman'. No end date printed. CONFLICT kept: see next row.",
+      "caveat": "name as printed only. Liverpool Echo 30 Jul 1965 and toffeeweb (Jul 1965 to Jun 1968) agree. Conflicts with the Liverpool F.C. article (Moores chairman 1961-73); the later start decides (WS PM, H06-DATA)"
+    },
+    {
+      "club": "everton",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "John Moores",
+      "from": "1961",
+      "to": "1973",
+      "source": [
+        "https://en.wikipedia.org/wiki/Liverpool_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Printed on the Liverpool F.C. article: 'was chairman of Everton from 1961 to 1973'. Disagrees with the July 1965 newspaper (Moores resigned as chairman). Both kept, nothing decided."
+    },
+    {
+      "club": "leeds-united",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Harry Reynolds",
+      "from": "1961",
+      "to": "1967",
+      "source": [
+        "http://www.mightyleeds.co.uk/chairmen.htm"
+      ],
+      "confidence": "single-source",
+      "note": "Table row 'Harry Reynolds 1961-67'; above 'Sam Bolton 1948-61', below 'Albert Morris 1967-68'."
+    },
+    {
+      "club": "tottenham-hotspur",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Fred Wale",
+      "from": "1961-10",
+      "to": "1969-10",
+      "source": [
+        "https://tottenhamhotspur.com/news-archive-1/manager-list"
+      ],
+      "confidence": "single-source",
+      "note": "Official page headed 'MANAGER LIST' but the rows sit under its Chairmen section: 'Fred Wale - October, 1961 to October, 1969'; before him 'Fred J. Bearman - August, 1943 to October, 1961'; after 'Sidney A. Wale - October, 1969 to March, 1980'."
+    },
+    {
+      "club": "newcastle-united",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Lord Westwood (William Westwood, 2nd Baron Westwood)",
+      "from": "1963",
+      "to": "1978-01",
+      "source": [
+        "https://en.wikipedia.org/wiki/William_Westwood,_2nd_Baron_Westwood"
+      ],
+      "confidence": "single-source",
+      "note": "Quotes: 'Westwood became a director of Newcastle United in 1960 and became chairman in 1963.' 'He stood down as chairman in January 1978.'"
+    },
+    {
+      "club": "sunderland",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Syd Collings",
+      "from": "1957",
+      "to": "1969",
+      "source": [
+        "https://safcstats.co.uk/chairmen"
+      ],
+      "confidence": "single-source",
+      "note": "Entry 'Syd Collings (1957-1969)'; before 'Frederick W. Yule (1951-1957)', after 'Keith Collings (1969-1980)'. A search summary (not re-read) gave other dates: Sunderland Echo 1960-1968, roker-roar 'end of the 1959/60 season'. Start year differs between sources; all cover 1965-66.",
+      "caveat": "start 1957 (safcstats) vs 1960 (Echo, search summary): both cover 21 Aug 1965, so no conflict"
+    },
+    {
+      "club": "rangers",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "John Lawrence",
+      "from": "1963-02-12",
+      "to": "1973-06-19",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._chairmen"
+      ],
+      "confidence": "single-source",
+      "note": "Table (Name | From | To | Tenure): 'John Lawrence | 12 February 1963 | 19 June 1973'; before 'John Wilson | April 1949 | 12 February 1963'."
+    },
+    {
+      "club": "ipswich-town",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "John Cobbold",
+      "from": "1957",
+      "to": "1976",
+      "source": [
+        "https://en.wikipedia.org/wiki/John_Cobbold_(businessman)"
+      ],
+      "confidence": "single-source",
+      "note": "Quotes: 'He chaired Ipswich Town F.C. from 1957 to 1976.' 'Johnny had developed cancer and stood down as Chairman in 1976 in favour of Patrick.'"
+    },
+    {
+      "club": "fulham",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Tommy Trinder",
+      "from": "1959",
+      "to": "1976",
+      "source": [
+        "https://en.wikipedia.org/wiki/Tommy_Trinder"
+      ],
+      "confidence": "single-source",
+      "note": "Quote: 'from 1959 until 1976, he was chairman of the club.' A search summary said London Remembers gives a 1955 start (not re-read); all cover 1965-66."
+    },
+    {
+      "club": "derby-county",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Sam Longson",
+      "from": "1965-12-03",
+      "to": "1977",
+      "source": [
+        "https://en.wikipedia.org/wiki/Sam_Longson"
+      ],
+      "confidence": "single-source",
+      "note": "Quotes: 'became the chairman in December 1965'; 'He became chairman on 3 December 1965'. Page is inconsistent on the end (lead: resigned 24 February 1980; body 1977; infobox 1965-1977). He covers only from December 1965: the chairman at the start of 1965-66 (Aug-Dec) is NOT found.",
+      "caveat": "Longson became chairman on 3 Dec 1965, after the start; nobody found for Aug-Dec 1965, so the club opens on a generated chairman and the change is the staff anchor staff-1965-derby-county-president-sam-longson"
+    },
+    {
+      "club": "crystal-palace",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Arthur Wait",
+      "from": "1958",
+      "to": "1972",
+      "source": [
+        "https://en.wikipedia.org/wiki/Arthur_Wait"
+      ],
+      "confidence": "single-source",
+      "note": "Quote: 'In 1958 he became the Chairman, before being replaced by Raymond Bloye in 1972'."
+    },
+    {
+      "club": "norwich-city",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Geoffrey Watling",
+      "from": "1957",
+      "to": "1973",
+      "source": [
+        "https://en.wikipedia.org/wiki/Geoffrey_Watling"
+      ],
+      "confidence": "single-source",
+      "note": "Lead: 'president and chairman of Norwich City (1957-1973 and 1996)'. Life section: 'Watling became Chairman of Norwich City Football Club in 1957' (no end date there)."
+    },
+    {
+      "club": "charlton-athletic",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Michael Gliksten",
+      "from": "1962",
+      "to": "1982",
+      "source": [
+        "http://addickschampionshipdiary.blogspot.com/2009/02/michael-gliksten.html"
+      ],
+      "confidence": "low",
+      "note": "Fan blog: 'the chairman of Charlton from 1962 to 1982.' Single fan-blog source.",
+      "caveat": "unverified: one fan blog (addickschampionshipdiary)"
+    }
+  ]
+}
