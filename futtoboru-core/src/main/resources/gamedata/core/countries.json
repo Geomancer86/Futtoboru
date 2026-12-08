@@ -332,6 +332,7 @@
     "name": "Republic of Ireland",
     "continent": "europe",
     "friendlyReach": "british-isles",
+    "namesFrom": "ireland",
     "from": "1921-05-03",
     "nameHistory": [
       {

@@ -9,6 +9,42 @@
     "notes": "START-89: generated ground for ac-viktoria-wien 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "andover-ground",
+    "name": "Andover ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for andover 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "bedminster-ground",
+    "name": "Bedminster ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for bedminster 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "brentford-ground",
+    "name": "Brentford ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for brentford 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "brighton-united-ground",
+    "name": "Brighton United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for brighton-united 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "bristol-city-ground",
     "name": "Bristol City ground",
     "capacity": 3000,
@@ -16,6 +52,24 @@
       "https://en.wikipedia.org/wiki/Bristol_City_F.C."
     ],
     "notes": "START-89: generated ground for bristol-city 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "chatham-town-ground",
+    "name": "Chatham Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chatham_Town_F.C."
+    ],
+    "notes": "START-89: generated ground for chatham-town 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "chesham-town-ground",
+    "name": "Chesham Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for chesham-town 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "city-ground-nottingham",
@@ -28,7 +82,6 @@
       "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
     ],
     "notes": "R-80: first used a week before the 1898 FA Cup final; officially opened at the first match of 1898-99, a Division One game v Blackburn Rovers on 3 September 1898 (15,000). Wooden main stand on the west side with a barrel roof, a narrow shelter over the Trent End, a shorter roof over part of the east side. Rent not given. 32,070 for an FA Cup first-round tie v Aston Villa 'in 1898' (no date; the page does not call it a record). Coordinates 52.9400, -1.1328. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -39,7 +92,26 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 10000
+  },
+  {
+    "id": "cowes-ground",
+    "name": "Cowes ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for cowes 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "eastleigh-athletic-ground",
+    "name": "Eastleigh Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for eastleigh-athletic 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "first-vienna-fc-ground",
@@ -49,6 +121,33 @@
       "https://en.wikipedia.org/wiki/First_Vienna_FC"
     ],
     "notes": "START-89: generated ground for first-vienna-fc 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "freemantle-ground",
+    "name": "Freemantle ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for freemantle 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "fulham-ground",
+    "name": "Fulham ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for fulham 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "gravesend-united-ground",
+    "name": "Gravesend United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for gravesend-united 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "jarrow-ground",
@@ -67,6 +166,15 @@
       "https://en.wikipedia.org/wiki/Kettering_Town_F.C."
     ],
     "notes": "START-89: generated ground for kettering 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "maidenhead-ground",
+    "name": "Maidenhead ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for maidenhead 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "north-road-glossop",
@@ -88,7 +196,6 @@
       "https://en.wikipedia.org/wiki/Barnsley_F.C."
     ],
     "notes": "R-65: the Barnsley page says the club moved to Oakwell the year after its 1887 founding. No 1898 capacity, rent or opening match on any page read (23,287 is the modern figure; record 40,225 v Stoke, 15 Feb 1936). The club owned the stadium until 2003. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 10000,
     "capacityHistory": [
       {
         "from": 1965,
@@ -99,7 +206,8 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
-    ]
+    ],
+    "capacity": 10000
   },
   {
     "id": "roker-park",
@@ -126,6 +234,69 @@
     ]
   },
   {
+    "id": "royal-artillery-portsmouth-ground",
+    "name": "Royal Artillery (Portsmouth) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for royal-artillery-portsmouth 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "ryde-ground",
+    "name": "Ryde ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for ryde 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "sandown-bay-ground",
+    "name": "Sandown Bay ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for sandown-bay 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "shepherds-bush-ground",
+    "name": "Shepherds Bush ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for shepherds-bush 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "sheppey-united-ground",
+    "name": "Sheppey United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for sheppey-united 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "southall-ground",
+    "name": "Southall ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for southall 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "st-albans-ground",
+    "name": "St Albans ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for st-albans 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "tower-athletic-ground",
     "name": "Tower Athletic Ground",
     "description": "The multi-purpose sports ground of the New Brighton Tower company beside the Tower, with a football pitch, running and cycling tracks, covered stands on the sides and standing ends; home of New Brighton Tower F.C. 1898-1901.",
@@ -136,5 +307,50 @@
     ],
     "notes": "R-65: opening date not given. The New Brighton page claims a capacity of 80,000 (not repeated by the ground page and not used here). First League match 10 September 1898, New Brighton Tower 3-2 Gainsborough Trinity, 2,000; January 1899 10,000 v Manchester City (club league record then). The later club New Brighton AFC bought the ground in 1958 and it was sold in 1977; the 1957 and 1946 records on the ground page belong to that later club. Coordinates 53.436, -3.038. START-89: capacity generated (placeholder, D67); no source gave one.",
     "capacity": 10000
+  },
+  {
+    "id": "uxbridge-ground",
+    "name": "Uxbridge ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for uxbridge 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "watford-ground",
+    "name": "Watford ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for watford 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "west-ham-united-ground",
+    "name": "West Ham United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+    ],
+    "notes": "START-89: generated ground for west-ham-united 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "wolverton-lnwr-ground",
+    "name": "Wolverton L&NWR ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for wolverton-lnwr 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "wycombe-wanderers-ground",
+    "name": "Wycombe Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for wycombe-wanderers 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   }
 ]

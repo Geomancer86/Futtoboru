@@ -122,6 +122,23 @@ class Eco1965WalkTest extends BaseTest {
         inBand("Div4 weekly wage bill", wages(div4), D4_WEEKLY_WAGES_MIN, D4_WEEKLY_WAGES_MAX);
     }
 
+    /** ECO65-PH2: each club books its own members' money (squad {@code subscriptions}), not the 500-pound league row */
+    @Test
+    void membersMoneyIsTheClubsOwn() {
+        inBand("Div1 members' money a year", div1.getSubscriptions(), 20_000, 150_000);
+        inBand("Div4 members' money a year", div4.getSubscriptions(), 2_000, 40_000);
+        BigDecimal week = new ExpenseCalculator(run.app).calculateWeeklyExpenses(div1,
+                LocalDate.of(1965, 9, 6).atStartOfDay()).getSubscriptions();
+        inBand("Div1 week's members' money", week, 20_000 / 52.0, 150_000 / 52.0);
+    }
+
+    /** ECO65-PH3: a club pays a foreign visitor its own division's guarantee: above Exeter's printed 650 pounds in Div 1, below it in Div 4 */
+    @Test
+    void foreignFriendlyGuaranteeScalesByDivision() {
+        inBand("Div1 foreign guarantee (pounds)", div1.getForeignGuarantee().divide(BigDecimal.valueOf(20)), 651, 5_000);
+        inBand("Div4 foreign guarantee (pounds)", div4.getForeignGuarantee().divide(BigDecimal.valueOf(20)), 50, 649);
+    }
+
     @Test
     void aHomeGateDay() {
         inBand("Div1 first home gate", firstHomeGate(div1), D1_GATE_MIN, D1_GATE_MAX);

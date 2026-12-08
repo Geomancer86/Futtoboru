@@ -308,9 +308,12 @@ def start_balance(contracts: list, economies: list, club: str, league: bool, men
     1 Sep 1889: a League man cost 20-22 pounds net (wages in April, retainers and overheads to September, less the
     friendlies' gates), so 26 keeps a fifth over."""
     band = band_of(contracts, club, league)
-    top = next((b.get("seasonWageMax", 0) for b in contracts if b.get("standing") == "league"), 0) or 1
+    top = next((b.get("seasonWageMax", 0) for b in contracts if b.get("standing") == "league"), 0)
     floor = next((e.get("startingBalance", 0) for e in economies if e.get("standing") == band.get("standing")), 0)
-    need = men * LEAGUE_COST_PER_MAN * band.get("seasonWageMax", 0) / top
+    mine = band.get("seasonWageMax", 0)
+    # WAGE-NOCAP: "none" (no maximum) is not a number: a band without one costs what the League's does
+    share = mine / top if isinstance(mine, (int, float)) and isinstance(top, (int, float)) and top else 1
+    need = men * LEAGUE_COST_PER_MAN * share
     return int(max(floor, -(-need // 10) * 10))
 
 
@@ -689,10 +692,14 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> None:
 
 # ARG65-04: a start season's club setup (director tecnico, comision president, balance in the country's money, wage
 # bill, socios) by season, from staging/proposed
-SETUP_FILES = {"1965": ["club_setup_ARG65-03.json"],
+SETUP_FILES = {"1965": ["club_setup_ARG65-03.json", "club_setup_ER66-06c.json"],
                # START65-07: managers + chairmen (START65-04) and money in pounds (START65-06), merged by club
                "1965-66": ["club_setup_START65-04.json", "club_setup_START65-06.json"]}
-SETUP_FIELDS = ("currency", "balance", "wageBill", "socios")
+SETUP_FIELDS = ("currency", "balance", "wageBill", "subscriptions", "foreignGuarantee", "socios")  # ECO65-PH2: members' money
+# ER66-06c: proposed files whose clubs join a start season's world in no league, with a squad (generated men) and a
+# ground: the Argentine Nacional's interior clubs of 1967-72 (ArgentineSplitYear.INTERIOR), money from the same rows
+WORLD_FILES = {"1965": ["club_setup_ER66-06c.json"]}
+WORLD_SQUAD = 20  # the season-1965 pack's squadTarget (every Argentine squad 20+ men)
 
 
 def setup_money_note(row: dict) -> str:
@@ -701,16 +708,27 @@ def setup_money_note(row: dict) -> str:
     estimate names its anchor; a row without them keeps the ARG65-04 line (both generated placeholders)."""
     cur = row.get("currency", "gbp")
     bs, ws = row.get("balanceSource"), row.get("wageBillSource")
-    if not (isinstance(bs, dict) and isinstance(ws, dict) and (bs.get("note") or ws.get("note") or "sourced" in (bs.get("kind"), ws.get("kind")))):
-        return (f"ARG65-04: balance {row['balance']} {cur} and the two posts are generated placeholders (D30) unless the "
-                f"post is sourced (RP-17a).")
 
     def one(label, value, src):
         if src.get("kind") == "sourced":
             return f"{label} {value} {cur} is sourced ({src.get('note') or ', '.join(src.get('sources') or [])})"
         return f"{label} {value} {cur} is a placeholder (D30): {src.get('note') or 'generated'}"
-    return (f"ECO65-ANCHOR: {one('balance', row['balance'], bs)}; {one('wage bill', row['wageBill'], ws)}. The two posts "
-            f"are generated placeholders (D30) unless the post is sourced (RP-17a).")
+    ss = row.get("subscriptionsSource")
+    members = (f"; {one('members money', row['subscriptions'], ss)}"
+               if isinstance(ss, dict) and row.get("subscriptions") is not None else "")  # ECO65-PH2
+    fs = row.get("foreignGuaranteeSource")  # ECO65-PH3: shillings, one() prints pounds
+    if isinstance(fs, dict) and row.get("foreignGuarantee") is not None:
+        pounds = row["foreignGuarantee"] / 20
+        members += (f"; foreign visitor's friendly guarantee {pounds:g} gbp is "
+                    + ("sourced" if fs.get("kind") == "sourced" else "a placeholder (D30)") + f" ({fs.get('note')})")
+    if not (isinstance(bs, dict) and isinstance(ws, dict) and (bs.get("note") or ws.get("note") or "sourced" in (bs.get("kind"), ws.get("kind")))):
+        if members:
+            return (f"ARG65-04: balance {row['balance']} {cur} and the two posts are generated placeholders (D30) unless the "
+                    f"post is sourced (RP-17a){members}.")
+        return (f"ARG65-04: balance {row['balance']} {cur} and the two posts are generated placeholders (D30) unless the "
+                f"post is sourced (RP-17a).")
+    return (f"ECO65-ANCHOR: {one('balance', row['balance'], bs)}; {one('wage bill', row['wageBill'], ws)}{members}. The two "
+            f"posts are generated placeholders (D30) unless the post is sourced (RP-17a).")
 FA_CUP_SOURCE = "docs/data/staging/proposed/formats_C2-18R.json"
 MANIFEST_EXTRA = {"1965-66": {
     "level": "L1", "squadTarget": 20,
@@ -828,6 +846,11 @@ def carried_files(out: Path) -> dict:
             if not BUILT_FILE.match(rel) and (out / rel).is_file()}
 
 
+def pack_squad_floor(manifest: dict | None) -> int:
+    """FIX-SQUADTARGET: the pack.json `squadTarget` a rebuild keeps every squad at (0 when the pack sets none)."""
+    return gen_fill.squad_target(manifest) if (manifest or {}).get("squadTarget") else 0
+
+
 def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = False,
           evidence: bool | None = None, only_country: str | None = None, history: bool = True) -> dict:
     """`follow_on` (PACK-90, D61 L1): a season a running career enters, not a New Game start: no `startSeasons`, no
@@ -837,6 +860,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if not (sdir / "season.json").exists():
         raise SystemExit(f"no staged season `{season}`")
     out = root / pack
+    # PACK-98: a start pack that gains an edition naming a club a later pack holds takes the record over, like a follow-on
+    extend_start = not follow_on and not only_country
     kept_ids = _read(out / "ids.json")
     old_manifest = _read(out / "pack.json") or {}  # ARG-PLAY-8b: its hand-written D61 fields survive the rebuild
     prev_generated = {r["id"].lower() for r in _read(out / "people.json") or []  # REBUILD65: the pack's own fillers
@@ -846,6 +871,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     prev, prev_text = {}, {}
     keep_prev = follow_on or bool(only_country)  # START65-07: a rebuilt country start pack keeps its held records too
     prev_hist = _read(out / "seasons" / season / "history.json") if keep_prev else None
+    # ER66-06c (FIX-POOL-1865): the competitions the pack held last build, whatever the flags
+    held_comps = {r.get("id") for r in _read(out / "competitions.json") or [] if isinstance(r, dict)} \
+        if out.exists() else set()
     prev_results = _read(out / "seasons" / season / "results.json") if keep_prev else None
     if keep_prev and out.exists():
         for kind, fname in promote_season.KIND_FILE.items():
@@ -876,6 +904,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     squads = _read(sdir / "squads.json") or []
     history = _read(sdir / "history.json")
     setup = {}
+    world_squad = {}  # ER66-06c: club -> the squad a world club is filled to
     next_rec = None
     if only_country:
         ccomps = {r["id"]: r for r in _read(staging / "competitions.json") or [] if isinstance(r, dict) and r.get("id")}
@@ -888,6 +917,15 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             entrants = {c for ed in next_rec["editions"] for c in ed.get("participants") or []}
             have_rows = {sq["club"] for sq in squads}
             squads += [sq for sq in all_squads if sq["club"] in entrants and sq["club"] not in have_rows]
+        for fname in WORLD_FILES.get(season, []):  # ER66-06c: clubs in the world, in no league (the Nacional's interior)
+            have_rows = {sq["club"] for sq in squads}
+            for r in _read(staging / "proposed" / fname) or []:
+                world_squad[r["club"]] = WORLD_SQUAD
+                if r["club"] not in have_rows:
+                    row_ = next((sq for sq in all_squads if sq["club"] == r["club"]), None)
+                    squads.append(row_ or {"club": r["club"], "players": [],
+                                           "notes": "ER66-06c: no sourced squad; generated men (D65)."})
+                    have_rows.add(r["club"])
         for fname in SETUP_FILES.get(season, []):  # one row per club, the files' fields merged
             if (staging / "proposed" / fname).exists():
                 for r in _read(staging / "proposed" / fname):
@@ -931,6 +969,12 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         for kind, recs in prev.items():  # START65-07: a record the pack held and staging lacks stays
             for rid, r in recs.items():
                 later.setdefault(kind, {}).setdefault(rid, (out, r))
+    if extend_start:
+        for p in later_packs(root, pack):  # PACK-98: what a later pack holds moves here when this start pack's editions name it
+            for kind, fname in promote_season.KIND_FILE.items():
+                for r in _read(p / fname) or []:
+                    if isinstance(r, dict) and r.get("id"):
+                        later.setdefault(kind, {}).setdefault(r["id"], (p, r))
     if follow_on:
         for p in later_packs(root, pack):
             for kind, fname in promote_season.KIND_FILE.items():
@@ -956,6 +1000,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     need["person"] = {keep.get(r, r) for r in need["person"]}
     for row in setup.values():  # ARG65-04: the director tecnico and the comision president are people of the pack
         need["person"].update(row[k] for k in ("manager", "president", "chairman") if row.get(k))
+    # ER66-06c (FIX-POOL-1865, D31): a staged competition the pack already held stays in it (season-1893's Argentine
+    # levels 2-4 and the 1967 Metropolitano and Nacional are no 1893 edition's competition; a rebuild dropped them)
+    staged_comps = {r.get("id") for r in _read(staging / "competitions.json") or [] if isinstance(r, dict)}
+    need["competition"] |= {c for c in held_comps if c in staged_comps}
     # PACK-92: the staged seasons between the last season a loaded pack holds and this one come along as history
     # (season.json without rules, history.json, real results: reference only, D17), so the history screens have no gap
     hist_recs = {}
@@ -1039,6 +1087,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     on_start = registered(squads, start)
     taken = other_packs_people(root, pack) | {r["id"] for r in added["person"]}
     taken |= {r.get("id") for r in _read(staging / "people.json") or [] if isinstance(r, dict)}
+    # PACK-98: the free men the last build drew keep their ids (FIX-BUILD-CHURN), so a squad top-up never draws the same one
+    taken |= {i for i in prev_free_ids if isinstance(i, str)} | {i.lower() for i in prev_free_ids if isinstance(i, str)}
     # REBUILD65: a retired id (this pack's kept registry or any other pack's) is never drawn again for a generated man
     for reg_ in [kept_ids] + [_read(p_ / "ids.json") for p_ in root.iterdir() if p_.is_dir() and p_.name != pack]:
         if isinstance(reg_, dict):
@@ -1057,7 +1107,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         for f in STRIP:
             sq.pop(f, None)
         club = sq["club"]
-        target = max(XI, minimum_squad(contracts, club, club in league))
+        # FIX-SQUADTARGET (D31): the pack's own pack.json `squadTarget` (what fill_pack_squads/promote_season top up
+        # to) is a floor of the build too, so a plain rebuild can never shrink a squad topped up to it
+        target = max(XI, minimum_squad(contracts, club, club in league), world_squad.get(club, 0),
+                     pack_squad_floor(old_manifest))
         # sourced moves out in the close season (and the men a club signs back) are history: top up so the squad
         # holds `target` at its thinnest day between the start and the first League Saturday
         need = target - low[club]
@@ -1210,7 +1263,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     # translation rule wants every en entry translated)
     langs = sorted(p.name for p in (core / "text").iterdir() if p.is_dir())
     texts = {lang: _read(staging / "text" / lang / "history.json") or {} for lang in langs}
-    for p in reversed(later_packs(root, pack)) if follow_on else []:  # PACK-90: a moved record keeps its own text
+    for p in reversed(later_packs(root, pack)) if (follow_on or extend_start) else []:  # PACK-90: a moved record keeps its own text
         for lang in langs:
             ptext = _read(p / "text" / lang / "history.json") or {}
             for kind in ("club", "person"):
@@ -1283,8 +1336,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         manifest = {k: merged[k] for k in [*old, *merged] if k in merged and k != "files"} | {"files": manifest["files"]}
     _write(out / "pack.json", manifest)
     yielded = {}
-    if follow_on:
+    if follow_on or extend_start:
         yielded = yield_to(root, pack, moved)
+    if follow_on:
         for p in later_packs(root, pack):  # PACK-90: a later start pack that carried the season as history drops it
             m = _read(p / "pack.json")
             if season in (m.get("seasons") or []):

@@ -140,6 +140,16 @@ public final class CountryContext {
         return com.rndmodgames.futtoboru.engine.recruitment.TransferMarkets.defaultCountry();
     }
 
+    /**
+     * ENG65-POOLS (D80): the country whose name pool men of {@code dataId} draw from: the country's {@code namesFrom}
+     * in the data (the Republic of Ireland's men: Ireland's pool), else itself.
+     */
+    public static String namesFrom(String dataId) {
+        DataRecord r = record(GameData.COUNTRY, dataId);
+        String other = r != null ? r.ref("namesFrom") : null;
+        return other != null ? other : dataId;
+    }
+
     /** @return the loaded {@link Country} of a data id, or null (no database, unknown id) */
     public static Country country(String dataId) {
         DatabaseLoader db = dataId == null ? null : DatabaseLoader.loadedOrNull();

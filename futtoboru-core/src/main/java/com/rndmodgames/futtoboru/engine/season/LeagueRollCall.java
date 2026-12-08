@@ -109,7 +109,31 @@ public final class LeagueRollCall {
         for (String id : ids) {
             Club club = inGame(save, db, id);
             League other = club != null ? Leagues.of(save, club) : null;
-            if (other != null && other != league && playing(other, now)) {
+            if (other != null && other != league && playing(other, now)
+                    && !electedAway(save, league, club, startYear)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * FIX-SECTION-VOTE (D31): true when the club plays in another league than {@code league} because that league's
+     * annual vote after its season before {@code startYear} elected it (the game's vote outranks the season pack's
+     * list, D17).
+     */
+    static boolean electedAway(SaveGame save, League league, Club club, int startYear) {
+        League in = Leagues.of(save, club);
+        if (in == null || in == league || in.getEditions() == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.CompetitionEdition e : in.getEditions()) {
+            com.rndmodgames.futtoboru.data.ReElection vote = e != null ? e.getReElection() : null;
+            if (vote == null || !vote.isHeld() || e.getStartDate() == null
+                    || e.getStartDate().getYear() != startYear - 1) {
+                continue;
+            }
+            if (vote.getElectedIds().contains(club.getId()) || vote.getSecondElectedIds().contains(club.getId())) {
                 return true;
             }
         }
@@ -157,6 +181,13 @@ public final class LeagueRollCall {
             if (club == null) {
                 Log.error(Log.ENGINE_AUTHORITY, "LeagueRollCall", league.getDataId() + ": `" + id
                         + "` has no club record, left out");
+                continue;
+            }
+            if (inGame != null && electedAway(save, league, inGame, startYear)) {
+                // FIX-SECTION-VOTE (D31): the game's own vote elected it to another league this summer (D17): it
+                // stays there, and the edition is drawn without it (no club is invented in its place)
+                Log.info(Log.ENGINE_AUTHORITY, "LeagueRollCall", inGame.getName() + " was elected away: not in the "
+                        + league.getName() + " " + startYear);
                 continue;
             }
             target.add(club);

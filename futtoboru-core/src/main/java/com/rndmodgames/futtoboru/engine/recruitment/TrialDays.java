@@ -533,7 +533,7 @@ public final class TrialDays {
     static boolean aiDay(SaveGame game, Club club, Player man, LocalDateTime now, RandomSource root,
             ClubJudges judges) {
         String region = regionOf(game, man);
-        com.rndmodgames.futtoboru.data.recruitment.PoolRegion home = CandidatePools.regionOf(club);
+        com.rndmodgames.futtoboru.data.recruitment.PoolRegion home = CandidatePools.regionOf(game, club);
         if (region == null || home == null || !region.equals(home.dataId())) {
             return false;
         }

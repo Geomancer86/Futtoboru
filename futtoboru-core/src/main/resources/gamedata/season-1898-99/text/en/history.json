@@ -11,6 +11,31 @@
         "https://en.wikipedia.org/wiki/1931_Mitropa_Cup",
         "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions"
       ]
+    },
+    "fulham": {
+      "hook": "A church Sunday-school side from West Kensington that won the Southern League twice and joined the Football League in 1907.",
+      "history": [
+        "Fulham began in September 1879 as St Andrew's Church Sunday School FC, a West Kensington church side of keen cricketers; they were Fulham St Andrews and then Fulham from December 1888. They moved from pitch to pitch (the Mud Pond, Lillie Road, Ranelagh House, Barn Elms, Parsons Green, Putney) until, in 1896, they began playing at Craven Cottage beside the Thames.",
+        "They turned professional on 12 December 1898, entered the Southern League Division Two that year and went up in 1902-03. Southern League champions in 1905-06 and 1906-07, they were elected to the Football League Second Division in 1907 and finished fourth in their first season. In the 1908 FA Cup they won 8-3 at Luton, then lost 6-0 to Newcastle United in the semi-final, a record margin for a semi-final."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fulham_F.C.",
+        "https://en.wikipedia.org/wiki/Craven_Cottage",
+        "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
+      ]
+    },
+    "west-ham-united": {
+      "hook": "The Thames Ironworks works team that became West Ham United in 1900.",
+      "history": [
+        "Thames Ironworks F.C. was founded in 1895 as the works team of the Thames Ironworks and Shipbuilding Company, set up by the owner Arnold Hills and the foreman Dave Taylor. They won the London League in 1897 and played at the Memorial Grounds, which Hills paid for and opened on 22 June 1897.",
+        "In 1898 they turned professional and entered Southern League Division Two, won the London section in 1898-99 and were promoted. A test-match win over Fulham (5-1) kept them up in 1900.",
+        "In June 1900, after disputes over running and money, the club was disbanded and relaunched as West Ham United on 5 July 1900 under Syd King. They finished sixth in the Southern League in 1900-01."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
+        "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground",
+        "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+      ]
     }
   }
 }

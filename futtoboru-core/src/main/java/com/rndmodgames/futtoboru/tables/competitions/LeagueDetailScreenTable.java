@@ -140,10 +140,23 @@ public class LeagueDetailScreenTable extends VisTable {
         // Standings (F-14): position, movement, kit swatch, club, P W D L F A GAv Pts, form
         contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("league_standings"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
         List<LeagueTableData.Row> table = LeagueTableData.rows(selectedLeague, currentGame.getCurrentClub());
+        // RS-01: a division in regional sections shows each section's own table under its name
+        List<LeagueTableData.Section> sections = LeagueTableData.sections(selectedLeague,
+                currentGame.getCurrentClub(), currentGame.getGameDate());
         if (table.isEmpty()) {
             addParticipatingClubs(pad);
+        } else if (!sections.isEmpty()) {
+            for (LeagueTableData.Section section : sections) {
+                VisLabel name = CompetitionUi.dim(section.name() != null ? section.name()
+                        : LanguageModLoader.getValue("competitions_unnamed_league"));
+                name.setName(SECTION_NAME);
+                contentTable.add(name).padLeft(pad).padTop(UiTheme.space("xs")).row();
+                addStandings(section.rows(), pad, false);
+            }
+            addTestMatchCard(pad);
         } else {
-            addStandings(table, pad);
+            addStandings(table, pad, true);
+            addTestMatchCard(pad); // LG-1892g
         }
 
         // Latest results (G-03): every club's matches, each score opens its result and report
@@ -249,8 +262,16 @@ public class LeagueDetailScreenTable extends VisTable {
     /** DESK-ART: the actor name of a standings row's crest (layout tests) */
     public static final String CREST_ROW_NAME = "league-row-crest";
 
-    /** the standings: a header row and one row table per club (the walker bands them), the player's club washed */
-    private void addStandings(List<LeagueTableData.Row> table, float pad) {
+    /** RS-01: the actor name of a section's name line above its table (layout tests) */
+    public static final String SECTION_NAME = "league-section-name";
+    /** RS-01: the actor name of each standings table (layout tests) */
+    public static final String STANDINGS_NAME = "league-standings";
+
+    /**
+     * the standings: a header row and one row table per club (the walker bands them), the player's club washed;
+     * {@code zonesOn} false for a section's table (the division's zones are not a section's)
+     */
+    private void addStandings(List<LeagueTableData.Row> table, float pad, boolean zonesOn) {
         VisTable standings = new VisTable();
         standings.defaults().left().growX();
         VisTable header = new VisTable();
@@ -277,7 +298,8 @@ public class LeagueDetailScreenTable extends VisTable {
         standings.add(header).row();
 
         LocalDate seasonDate = currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null;
-        java.util.Map<Integer, LeagueZones.Kind> zones = LeagueZones.marks(currentGame, selectedLeague, table.size()); // LG-1892g
+        java.util.Map<Integer, LeagueZones.Kind> zones = zonesOn // LG-1892g
+                ? LeagueZones.marks(currentGame, selectedLeague, table.size()) : java.util.Map.of();
         for (LeagueTableData.Row r : table) {
             Club club = r.club();
             VisTable row = new VisTable();
@@ -322,6 +344,7 @@ public class LeagueDetailScreenTable extends VisTable {
         }
         // FIX-FITPANE: the fixed columns (~790 px) were cut off by the content panel at 960x540; they shrink (the name cuts)
         com.rndmodgames.futtoboru.ui.UiFit.fit(standings);
+        standings.setName(STANDINGS_NAME);
         contentTable.add(standings).padLeft(pad).padRight(pad).fill(false, false).row();
         if (!zones.isEmpty()) {
             VisTable legend = new VisTable(true);
@@ -335,7 +358,6 @@ public class LeagueDetailScreenTable extends VisTable {
             }
             contentTable.add(legend).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
         }
-        addTestMatchCard(pad); // LG-1892g
     }
 
     /** LG-1892g: the test-match card of the two divisions, on either league's page once a series exists. */

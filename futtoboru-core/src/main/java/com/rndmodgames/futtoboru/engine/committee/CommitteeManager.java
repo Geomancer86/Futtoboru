@@ -538,6 +538,19 @@ public final class CommitteeManager {
         return standing(sizeRank(club, league.getLeagueClubs()), league.getLeagueClubs().size());
     }
 
+    /**
+     * WAGE-NOCAP: the club's standing by its size in its League today ("leading", "middling" or "small"), not the one
+     * its committee stored (a committee made before the League's season is drawn up stored "small" for every club); the
+     * stored one only for a club with no League.
+     */
+    public static String standingNow(SaveGame game, Club club) {
+        League league = club == null || club.getId() == null ? null : leagueOf(game, club);
+        if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()) {
+            return standingOf(game, club);
+        }
+        return standing(sizeRank(club, league.getLeagueClubs()), league.getLeagueClubs().size());
+    }
+
     /** The club's size for its expectations: its ground and its balance (placeholder weights, D30). */
     static double size(Club club) {
         int capacity = club.getStadium() != null && club.getStadium().getCapacity() != null

@@ -4,6 +4,7 @@
     "name": "Lancashire",
     "country": "england",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "lancashire",
     "places": ["Preston", "Blackburn", "Bolton", "Accrington", "Burnley", "Darwen", "Blackpool", "Manchester"],
     "clubs": ["preston-north-end", "blackburn-rovers", "bolton-wanderers", "accrington", "burnley", "witton", "halliwell", "south-shore"],
@@ -26,13 +27,14 @@
       "https://livrepository.liverpool.ac.uk/3176267/1/258705.pdf",
       "estimate: Germans in England and Wales 1891 about 50,599, Lancashire's foreigners 25,109 of about 3.9 million (docs/data/history/LANGUAGES_LITERACY_1880-1914.md 4.3)"
     ],
-    "notes": "Irish-born 42 per 1,000 in 1891 (LANGUAGES_LITERACY 4.1). Pool size, monthly arrivals and local club name patterns are placeholders (D30 A3)."
+    "notes": "Irish-born 42 per 1,000 in 1891 (LANGUAGES_LITERACY 4.1). Pool size, monthly arrivals and local club name patterns are placeholders (D30 A3). ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "liverpool",
     "name": "Liverpool",
     "country": "england",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "liverpool",
     "places": ["Liverpool", "Bootle", "Birkenhead"],
     "clubs": ["everton", "bootle"],
@@ -51,13 +53,14 @@
     },
     "confidence": "estimate",
     "sources": ["https://livrepository.liverpool.ac.uk/3176267/1/258705.pdf"],
-    "notes": "Irish-born 91 per 1,000 in 1891, about twice Lancashire's (LANGUAGES_LITERACY 4.1); 25 of 112 Liverpool clubs in 1885 had church links (RECRUITMENT_1888-1900.md 1.7). Sizes and club patterns are placeholders."
+    "notes": "Irish-born 91 per 1,000 in 1891, about twice Lancashire's (LANGUAGES_LITERACY 4.1); 25 of 112 Liverpool clubs in 1885 had church links (RECRUITMENT_1888-1900.md 1.7). Sizes and club patterns are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "birmingham",
     "name": "Birmingham and the Black Country",
     "country": "england",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "england-other",
     "places": ["Birmingham", "West Bromwich", "Wolverhampton", "Walsall", "Smethwick", "Wednesbury"],
     "clubs": ["aston-villa", "wolverhampton-wanderers", "west-bromwich-albion", "birmingham-st-georges", "small-heath", "walsall"],
@@ -92,13 +95,14 @@
       "https://thewildgeese.irish/profiles/blogs/irish-in-britain-census-statistics",
       "estimate: Germans in England and Wales 1891 about 50,599 of about 29 million, half of them in London (LANGUAGES_LITERACY 4.3)"
     ],
-    "notes": "Irish-born in England and Wales 1881: 562,374 of about 26 million (LANGUAGES_LITERACY 4.2). Sizes and club patterns are placeholders."
+    "notes": "Irish-born in England and Wales 1881: 562,374 of about 26 million (LANGUAGES_LITERACY 4.2). Sizes and club patterns are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "derby-nottingham",
     "name": "Derby and Nottingham",
     "country": "england",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "england-other",
     "places": ["Derby", "Nottingham", "Long Eaton", "Chesterfield", "Staveley"],
     "clubs": ["derby-county", "notts-county", "nottingham-forest", "derby-junction", "notts-rangers", "long-eaton-rangers"],
@@ -129,13 +133,14 @@
     ],
     "confidence": "estimate",
     "sources": ["https://thewildgeese.irish/profiles/blogs/irish-in-britain-census-statistics"],
-    "notes": "England-wide Irish-born share (LANGUAGES_LITERACY 4.2). Sizes and club patterns are placeholders."
+    "notes": "England-wide Irish-born share (LANGUAGES_LITERACY 4.2). Sizes and club patterns are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "stoke",
     "name": "The Potteries and Cheshire",
     "country": "england",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "england-other",
     "places": ["Stoke", "Hanley", "Burslem", "Crewe"],
     "clubs": ["stoke", "crewe-alexandra"],
@@ -154,13 +159,14 @@
     },
     "confidence": "estimate",
     "sources": ["https://thewildgeese.irish/profiles/blogs/irish-in-britain-census-statistics"],
-    "notes": "England-wide Irish-born share (LANGUAGES_LITERACY 4.2). Sizes and club patterns are placeholders."
+    "notes": "England-wide Irish-born share (LANGUAGES_LITERACY 4.2). Sizes and club patterns are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "sheffield",
     "name": "Sheffield and South Yorkshire",
     "country": "england",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "england-other",
     "places": ["Sheffield", "Rotherham", "Heeley", "Attercliffe"],
     "clubs": ["sheffield-wednesday", "heeley"],
@@ -191,13 +197,14 @@
     ],
     "confidence": "estimate",
     "sources": ["https://thewildgeese.irish/profiles/blogs/irish-in-britain-census-statistics"],
-    "notes": "England-wide Irish-born share (LANGUAGES_LITERACY 4.2). Sizes and club patterns are placeholders."
+    "notes": "England-wide Irish-born share (LANGUAGES_LITERACY 4.2). Sizes and club patterns are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "lincolnshire",
     "name": "Lincolnshire",
     "country": "england",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "england-other",
     "places": ["Grimsby", "Cleethorpes", "Lincoln", "Gainsborough"],
     "clubs": ["grimsby-town"],
@@ -216,13 +223,14 @@
     },
     "confidence": "placeholder",
     "sources": [],
-    "notes": "No local rate found: about half the England-wide Irish-born share, a guess. Sizes and club patterns are placeholders."
+    "notes": "No local rate found: about half the England-wide Irish-born share, a guess. Sizes and club patterns are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "north-east",
     "name": "The North East",
     "country": "england",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "england-other",
     "places": ["Sunderland", "Newcastle", "Middlesbrough", "Darlington"],
     "clubs": ["sunderland-albion"],
@@ -241,13 +249,14 @@
     },
     "confidence": "estimate",
     "sources": ["https://thewildgeese.irish/profiles/blogs/irish-in-britain-census-statistics"],
-    "notes": "England-wide Irish-born share (LANGUAGES_LITERACY 4.2). Sizes and club patterns are placeholders."
+    "notes": "England-wide Irish-born share (LANGUAGES_LITERACY 4.2). Sizes and club patterns are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "london",
     "name": "London and the South",
     "country": "england",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "england-other",
     "places": ["London", "Woolwich", "Chatham", "Brighton", "Westminster"],
     "clubs": ["old-westminsters", "swifts", "old-brightonians", "chatham-town", "old-carthusians"],
@@ -270,13 +279,14 @@
       "https://en.wikipedia.org/wiki/Historical_immigration_to_Great_Britain",
       "https://en.wikipedia.org/wiki/Italians_in_the_United_Kingdom"
     ],
-    "notes": "About half of England's 1891 Germans lived in London (about 25,000 of about 4.2 million); Italians in London 5,138 (LANGUAGES_LITERACY 4.3, 4.6). Sizes and club patterns are placeholders."
+    "notes": "About half of England's 1891 Germans lived in London (about 25,000 of about 4.2 million); Italians in London 5,138 (LANGUAGES_LITERACY 4.3, 4.6). Sizes and club patterns are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "scotland-west",
     "name": "Glasgow, Dunbartonshire and Ayrshire",
     "country": "scotland",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "scotland-lowlands",
     "places": ["Glasgow", "Dumbarton", "Renton", "Alexandria", "Kilmarnock", "Partick", "Paisley"],
     "clubs": [],
@@ -299,13 +309,14 @@
       "https://thewildgeese.irish/profiles/blogs/irish-in-britain-census-statistics",
       "https://en.wikipedia.org/wiki/Lithuanians_in_the_United_Kingdom"
     ],
-    "notes": "Irish-born in Scotland 1881: 218,745 of about 3.7 million (LANGUAGES_LITERACY 4.2); Lithuanians a few hundred in the 1880s (4.7). Recruits were mostly about 21 (RECRUITMENT_1888-1900.md 1.3). Sizes are placeholders."
+    "notes": "Irish-born in Scotland 1881: 218,745 of about 3.7 million (LANGUAGES_LITERACY 4.2); Lithuanians a few hundred in the 1880s (4.7). Recruits were mostly about 21 (RECRUITMENT_1888-1900.md 1.3). Sizes are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "scotland-east",
     "name": "Edinburgh and the East",
     "country": "scotland",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "scotland-lowlands",
     "places": ["Edinburgh", "Leith", "Dundee"],
     "clubs": [],
@@ -325,13 +336,14 @@
     },
     "confidence": "estimate",
     "sources": ["https://thewildgeese.irish/profiles/blogs/irish-in-britain-census-statistics"],
-    "notes": "Scotland-wide Irish-born share (LANGUAGES_LITERACY 4.2). Sizes are placeholders."
+    "notes": "Scotland-wide Irish-born share (LANGUAGES_LITERACY 4.2). Sizes are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "north-wales",
     "name": "North Wales",
     "country": "wales",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "denbighshire",
     "places": ["Wrexham", "Ruabon", "Chirk", "Druids"],
     "clubs": ["wrexham"],
@@ -350,13 +362,14 @@
     },
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Irish-born share a guess; sizes and club patterns are placeholders."
+    "notes": "Irish-born share a guess; sizes and club patterns are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   },
   {
     "id": "ulster",
     "name": "Belfast and Ulster",
     "country": "ireland",
     "careerCountries": ["england", "scotland", "wales", "ireland"],
+    "until": 1939,
     "area": "ulster",
     "places": ["Belfast", "Lurgan", "Distillery"],
     "clubs": ["linfield"],
@@ -374,6 +387,6 @@
     },
     "confidence": "placeholder",
     "sources": [],
-    "notes": "Sizes and club patterns are placeholders."
+    "notes": "Sizes and club patterns are placeholders. ENG65-POOLS: built to 1939 (placeholder: the last pre-war season); the 1960s regions of season-1965-66 take over from 1940."
   }
 ]

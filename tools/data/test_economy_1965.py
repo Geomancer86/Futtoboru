@@ -125,9 +125,41 @@ def test_wage_shape_follows_chester_earnings():
     assert abs((mean[3] / mean[2]) / (earn[3] / earn[2]) - 1) <= TOL, mean
     assert mean[1] > mean[2] > mean[3] > mean[4]
     for d in (2, 3, 4):
+        # ECO65-PH2: Port Vale's printed 1964-65 wages are sourced, the rest of Division 4 is scaled around them
         assert all("everton accounts" in r["wageBillSource"]["note"] and "33,333" in r["wageBillSource"]["note"]
                    and "1.28" in r["wageBillSource"]["note"]
-                   and r["wageBillSource"]["confidence"] == "placeholder" for r in by[f"England Division {d}"])
+                   and r["wageBillSource"]["confidence"] == "placeholder" for r in by[f"England Division {d}"]
+                   if r["club"] != "burslem-port-vale")
+
+
+# ECO65-PH2 (D79): Port Vale (Division 4 in 1965-66) printed its accounts (RP-31d): its bill is the 1964-65 players' wages
+# 41,092 (sourced, the year before the start like Everton's; was 29,100 generated). The 1965-66 line 54,552 sits above every
+# band-1 club (min 46,800), so it is noted, not used. The other 23 Div 4 bills take x0.985 so the mean stays on Chester's 33,333.
+def test_port_vale_on_its_printed_accounts():
+    rows = _by_league()["England Division 4"]
+    pv = next(r for r in rows if r["club"] == "burslem-port-vale")
+    assert pv["wageBill"] == 41092 and pv["wageBillSource"]["kind"] == "sourced"
+    assert "54,552" in pv["wageBillSource"]["note"]
+    assert abs(sum(r["wageBill"] for r in rows) / len(rows) / eb.CHESTER_D4_MEAN - 1) <= 0.01
+
+
+# ECO65-PH2 (D79): members' money per club (squad `subscriptions`). Everton = its printed 1964-65 season-ticket sales 78,572
+# (sourced); Div 1 = 1.025 x the wage bill, Div 4 = Port Vale's 1964-65 gates 24,117 x Everton's season tickets : League gates
+# 0.585 / its wages 41,092 = 0.343 x the bill, Divs 2-3 and Scotland between at their log position. Was 500 pounds for every
+# League club (the economy.json row, now only a fallback). Exeter adds its printed lottery 23,000 + Supporters Club 461.
+def test_members_money_between_two_anchors():
+    by = _by_league()
+    ev = next(r for r in by["England Division 1"] if r["club"] == "everton")
+    assert ev["subscriptions"] == 78572 and ev["subscriptionsSource"]["kind"] == "sourced"
+    mean = {d: sum(r["subscriptions"] for r in by[f"England Division {d}"]) / len(by[f"England Division {d}"]) for d in (1, 2, 3, 4)}
+    assert mean[1] > mean[2] > mean[3] > mean[4] > 500
+    pv = next(r for r in by["England Division 4"] if r["club"] == "burslem-port-vale")
+    assert pv["subscriptions"] == 14100 and pv["subscriptionsSource"]["confidence"] == "placeholder"
+    ex = next(r for r in by["England Division 3"] if r["club"] == "exeter-city")
+    assert "23,000" in ex["subscriptionsSource"]["note"] and ex["subscriptions"] > 23461
+    for rows in by.values():
+        for r in rows:
+            assert r["subscriptions"] > 0 and r["subscriptionsSource"]["note"]
 
 
 # ECO65-ANCHOR (D79): Division 1 is centred on Everton's 1964-65 accounts (RP-31c, Liverpool Echo 6 Jul 1965): Everton's own
@@ -183,3 +215,20 @@ def test_every_league_row_positive_and_build_is_deterministic():
     for rows in _by_league().values():
         assert all(r["balance"] > 0 and r["wageBill"] > 0 for r in rows)
     assert json.dumps(_live(), sort_keys=True) == json.dumps(_live(), sort_keys=True)
+
+
+# ECO65-PH3 (RP-31e, unverified): Exeter City (Division 3) 'had to guarantee the Czech side' Slovan Bratislava 650 pounds at a
+# floodlit friendly (Grecian Archive, report of 6 Dec 1965). Squad `foreignGuarantee` (shillings): Exeter 13,000 (sourced), a Div 3
+# club the same, other divisions scaled by their mean wage bill over Division 3's (placeholder estimates).
+def test_foreign_guarantee_anchored_on_exeter():
+    by = _by_league()
+    ex = next(r for r in by["England Division 3"] if r["club"] == "exeter-city")
+    assert ex["foreignGuarantee"] == 13000 and ex["foreignGuaranteeSource"]["kind"] == "sourced"
+    assert "650" in ex["foreignGuaranteeSource"]["note"] and "Grecian Archive" in ex["foreignGuaranteeSource"]["sources"][0]
+    mean = {d: sum(r["foreignGuarantee"] for r in by[f"England Division {d}"]) / len(by[f"England Division {d}"]) for d in (1, 2, 3, 4)}
+    assert mean[1] > mean[2] > mean[3] > mean[4] > 0 and mean[3] == 13000
+    for rows in by.values():
+        for r in rows:
+            assert r["foreignGuarantee"] > 0 and r["foreignGuarantee"] % 20 == 0
+            if r["club"] != "exeter-city":
+                assert r["foreignGuaranteeSource"]["confidence"] == "placeholder" and "D30" in r["foreignGuaranteeSource"]["note"]

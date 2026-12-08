@@ -8,7 +8,9 @@ import java.util.List;
 import com.rndmodgames.futtoboru.data.Authority;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
@@ -423,7 +425,68 @@ public final class Leagues {
         if (club.getCurrentLeague() == league) {
             club.setCurrentLeague(null);
         }
+        if (removed) {
+            expunge(league, club);
+        }
         return removed;
+    }
+
+    /**
+     * FIX-SECTION-VOTE (D31): a club that leaves a league takes its unplayed fixtures in it along (they are expunged
+     * from both sides' lists) and leaves the league's unfinished seasons (participants and sections), so the tables
+     * and the season's completion count the same clubs and no orphan fixture is left to play. Its played games stay
+     * on the record. AI and player clubs alike.
+     */
+    static int expunge(League league, Club club) {
+        int gone = 0;
+        Long id = club.getId();
+        if (club.getScheduledMatches() != null) {
+            for (Match m : new ArrayList<>(club.getScheduledMatches())) {
+                if (m == null || Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchType() == null
+                        || m.getMatchType() != Match.LEAGUE_MATCH) {
+                    continue;
+                }
+                Long otherId = id.equals(m.getHomeClubId()) ? m.getAwayClubId()
+                        : id.equals(m.getAwayClubId()) ? m.getHomeClubId() : null;
+                Club other = memberById(league, otherId);
+                if (other == null) {
+                    continue; // not a fixture of this league (the club's other league, or a stale entry)
+                }
+                club.getScheduledMatches().remove(m);
+                if (other.getScheduledMatches() != null) {
+                    other.getScheduledMatches().remove(m);
+                }
+                gone++;
+            }
+        }
+        if (league.getEditions() != null) {
+            for (CompetitionEdition e : league.getEditions()) {
+                if (e == null || !e.getFinalStandings().isEmpty()) {
+                    continue;
+                }
+                if (e.getParticipantClubsIds() != null && e.getParticipantClubsIds().remove(id)) {
+                    e.setParticipantClubs(e.getParticipantClubsIds().size());
+                }
+                for (com.rndmodgames.futtoboru.data.CupSection s : e.getSections()) {
+                    if (s != null && s.getClubIds() != null) {
+                        s.getClubIds().remove(id);
+                    }
+                }
+            }
+        }
+        return gone;
+    }
+
+    private static Club memberById(League league, Long id) {
+        if (id == null || league.getLeagueClubs() == null) {
+            return null;
+        }
+        for (Club c : league.getLeagueClubs()) {
+            if (c != null && id.equals(c.getId())) {
+                return c;
+            }
+        }
+        return null;
     }
 
     /** @return the clubs listed by more than one league of the game (empty when the one-league rule holds) */

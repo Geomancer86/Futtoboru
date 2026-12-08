@@ -272,5 +272,11 @@ class RuleDivTests extends BaseTest {
         List<Message> sent = letters(TestMatches.MSG_AUTOMATIC);
         assertEquals(2, sent.size(), "the news and the player's club's letter");
         assertTrue(sent.stream().anyMatch(m -> m.getPriority() == MessagePriority.URGENT));
+        // FIX-SQUADTARGET: the player's letter says why, in period words: the rule and the table place
+        String own = sent.stream().filter(m -> m.getPriority() == MessagePriority.URGENT).findFirst().orElseThrow()
+                .getPlainTextMessage();
+        assertTrue(own.contains("The League's rules send the bottom two down; you finished "), own);
+        assertFalse(own.contains("move_why") || own.contains("{"), "never a raw key");
+        assertTrue(own.matches("(?s).*you finished [a-z-]+ of [a-z-]+\\.\\s*"), "place in words: " + own);
     }
 }

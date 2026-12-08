@@ -26,11 +26,23 @@ import java.util.Map;
  *                    every career
  * @param from        FIX-ARG65-POOLS: the first season (start year) the region is built, or null (always)
  * @param until       FIX-ARG65-POOLS: the last season (start year) the region is built, or null (open)
+ * @param communities ENG65-POOLS: country data id -> share of the men born here who take that country's names and
+ *                    home language (an Irish, Scots or West Indian family in England); drawn only for a native-born man
+ *                    of a region with no single {@code community}; empty = none
  */
 public record PoolRegion(String dataId, long runtimeId, String name, String country, String area, List<String> places,
         List<String> clubs, int size, int monthly, List<String> sourceKinds, List<String> originClubs,
         List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people,
-        String community, List<String> careerCountries, Integer from, Integer until) {
+        String community, List<String> careerCountries, Integer from, Integer until, Map<String, Double> communities) {
+
+    /** The region without the ENG65-POOLS communities. */
+    public PoolRegion(String dataId, long runtimeId, String name, String country, String area, List<String> places,
+            List<String> clubs, int size, int monthly, List<String> sourceKinds, List<String> originClubs,
+            List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people,
+            String community, List<String> careerCountries, Integer from, Integer until) {
+        this(dataId, runtimeId, name, country, area, places, clubs, size, monthly, sourceKinds, originClubs, localClubs,
+                foreignBorn, upbringing, people, community, careerCountries, from, until, Map.of());
+    }
 
     /** The region without the FIX-ARG65-POOLS era: built in every season. */
     public PoolRegion(String dataId, long runtimeId, String name, String country, String area, List<String> places,
@@ -38,7 +50,7 @@ public record PoolRegion(String dataId, long runtimeId, String name, String coun
             List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people,
             String community, List<String> careerCountries) {
         this(dataId, runtimeId, name, country, area, places, clubs, size, monthly, sourceKinds, originClubs, localClubs,
-                foreignBorn, upbringing, people, community, careerCountries, null, null);
+                foreignBorn, upbringing, people, community, careerCountries, null, null, Map.of());
     }
 
     /** The region without the ARG-POOL fields: no community, built in every career. */
@@ -46,7 +58,7 @@ public record PoolRegion(String dataId, long runtimeId, String name, String coun
             List<String> clubs, int size, int monthly, List<String> sourceKinds, List<String> originClubs,
             List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people) {
         this(dataId, runtimeId, name, country, area, places, clubs, size, monthly, sourceKinds, originClubs, localClubs,
-                foreignBorn, upbringing, people, null, List.of(), null, null);
+                foreignBorn, upbringing, people, null, List.of(), null, null, Map.of());
     }
 
     /** @return true when the region is built in the season starting in {@code season} (FIX-ARG65-POOLS; no era = always) */
@@ -81,6 +93,8 @@ public record PoolRegion(String dataId, long runtimeId, String name, String coun
         localClubs = List.copyOf(localClubs);
         foreignBorn = java.util.Collections.unmodifiableMap(new java.util.LinkedHashMap<>(foreignBorn));
         people = List.copyOf(people);
+        communities = communities == null ? Map.of()
+                : java.util.Collections.unmodifiableMap(new java.util.LinkedHashMap<>(communities));
     }
 
     /**

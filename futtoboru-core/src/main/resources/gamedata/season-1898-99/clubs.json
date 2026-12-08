@@ -12,6 +12,70 @@
     "notes": "Minimal record. Runners-up of the 1898-99 Challenge Cup (1-4 to First Vienna, 5 Mar 1899, Jesuitenwiese); beat FC 98 3-1 in the semi-final. Founding year not read."
   },
   {
+    "id": "andover",
+    "name": "Andover",
+    "fullName": "Andover F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Division Two South-West 1898-99 (sixth of six)."
+  },
+  {
+    "id": "bedminster",
+    "name": "Bedminster",
+    "fullName": "Bedminster F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Founded as Southville in 1887; joined Division One in 1898-99 from the Western League (eighth, 10-4-10); sixth in 1899-1900; merged into Bristol City in 1900 (Ashton Gate was its ground)."
+  },
+  {
+    "id": "brentford",
+    "name": "Brentford",
+    "fullName": "Brentford F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Joined Division Two London in 1898-99 (fourth); Division Two champions 1900-01 (14-2-0, 63-11) and promoted after the test matches."
+  },
+  {
+    "id": "brighton-united",
+    "name": "Brighton United",
+    "fullName": "Brighton United F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Joined Division One 1898-99 (tenth); resigned in 1899-1900 after 22 matches (record expunged). Opponents of Southampton in the first match at The Dell, 3 Sep 1898."
+  },
+  {
+    "id": "cowes",
+    "name": "Cowes",
+    "fullName": "Cowes F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Isle of Wight club; champions of Division Two South-West 1898-99 (10 wins in 10) and promoted by beating Royal Artillery 4-1 in the test match; resigned from Division One in 1899-1900 after 13 matches."
+  },
+  {
+    "id": "eastleigh-athletic",
+    "name": "Eastleigh Athletic",
+    "fullName": "Eastleigh Athletic F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Division Two South-West 1898-99 (fifth of six)."
+  },
+  {
     "id": "first-vienna-fc",
     "name": "First Vienna",
     "fullName": "First Vienna Football Club 1894",
@@ -24,6 +88,17 @@
     "notes": "Founded 22 Aug 1894 in Dobling, Vienna; oldest club in Austria; colours from Rothschild racing uniforms; first official match 15 Nov 1894, lost 0-4 to the Vienna Cricket and Football Club; triskelion crest by Manx player William Beale; Challenge Cup winner 1899 and 1900. Founders not named on the page."
   },
   {
+    "id": "fulham",
+    "name": "Fulham",
+    "fullName": "Fulham F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Joined Division Two London in 1898-99 (tenth); runners-up in 1899-1900 (lost the test match 1-5 to Thames Ironworks); fifth in 1900-01."
+  },
+  {
     "id": "jarrow",
     "name": "Jarrow",
     "country": "england",
@@ -33,5 +108,62 @@
       "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
     ],
     "notes": "R-439: Jarrow (town from the name). 3 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Jarrow_F.C. (read 2026-12-03): the page describes an original club of 1894 that disbanded in 1902 (earlier names Jarrow Croft, Jarrow Croft Villa, Palmers Jarrow in the page text, no years read); the current club continues Jarrow Croft Villa. It prints no 1893-97 FA Cup tie, so which Jarrow club played the 1895-97 ties is not stated: no founding set. Placeholder: the page read does not state a founding year for the 1893-97 club. confidence placeholder."
+  },
+  {
+    "id": "ryde",
+    "name": "Ryde",
+    "fullName": "Ryde F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Isle of Wight club; second in Division Two South-West 1898-99, left the league at the season's end."
+  },
+  {
+    "id": "sandown-bay",
+    "name": "Sandown Bay",
+    "fullName": "Sandown Bay F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Division Two South-West 1898-99 (fourth of six); the section was liquidated at season's end."
+  },
+  {
+    "id": "shepherds-bush",
+    "name": "Shepherds Bush",
+    "fullName": "Shepherds Bush F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Division Two London 1898-99 to 1900-01 (ninth, sixth, fourth)."
+  },
+  {
+    "id": "watford",
+    "name": "Watford",
+    "fullName": "Watford F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Division Two London 1898-99 (third, 14 wins in 22); Division Two champions 1899-1900 after beating Sheppey United 2-1 in the test match; Division One 1900-01 (14th, kept their place after a 0-0 test match)."
+  },
+  {
+    "id": "west-ham-united",
+    "name": "West Ham United",
+    "fullName": "West Ham United Football Club",
+    "country": "england",
+    "founded": 1895,
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
+      "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Boleyn_Ground"
+    ],
+    "notes": "R-63: founded 1895 as Thames Ironworks F.C., the works team of the Thames Ironworks and Shipbuilding Company (Arnold Hills the owner, foreman Dave Taylor); announced June 1895. London League winners 1897; professional from 1898 on entering Southern League Division Two (London section champions 1898-99, 19-1-2, 39 points) and promoted. Hermit Road to 1896, then temporary land at Browning Road, East Ham; the Memorial Grounds opened 22 Jun 1897. Thames Ironworks disbanded June 1900 after disputes and relaunched as West Ham United on 5 Jul 1900 (Syd King manager). Sixth in Southern League Division One 1900-01. | R-80: Memorial Grounds (memorial-grounds-west-ham) until 1904, then the Boleyn Ground (boleyn-ground-upton-park), taken over from Old Castle Swifts; from about 1912 rented Green Street House and grounds from the Roman Catholic Church (citation needed on the page)."
   }
 ]
