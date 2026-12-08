@@ -62,5 +62,8 @@ class EnglandPools1888PinTests extends BaseTest {
     }
 
     private static final int PIN_COUNT = 282;
-    private static final int PIN_HASH = -1982343187;
+    // re-pinned in batch 24 (D31): FIX-POOL-1865 dropped placeholder-birth men from the core name pools (england 1860s
+    // 1813 -> 1038 entries), so the 1888 draws now take only real 1860s men's names; regions and count unchanged
+    // (with the pre-FIX-POOL-1865 name pools the merged tree still gives the old -1982343187)
+    private static final int PIN_HASH = 1632898928;
 }
