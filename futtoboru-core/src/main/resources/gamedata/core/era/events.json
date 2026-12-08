@@ -198,6 +198,66 @@
     "notes": "First official use: North v South at Nottingham, January 1891. League-wide nets: league-1891-goal-nets."
   },
   {
+    "id": "ifab-1891-penalty-vote-letter",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1891-03-02",
+    "effective": "1891-03-02",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1891-penalty-vote-letter",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "DC-04a: the spring letter of the VOTE-91 penalty-kick vote (Living History); the day is a placeholder (D30), moved here from PenaltyVote. International body: no country scope."
+  },
+  {
+    "id": "ifab-1891-penalty-vote-reply-by",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1891-03-31",
+    "effective": "1891-03-31",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1891-penalty-vote-reply-by",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "DC-04a: the last day to answer the VOTE-91 letter (placeholder, D30)."
+  },
+  {
+    "id": "ifab-1891-penalty-vote-special",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1891-04-01",
+    "effective": "1891-04-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1891-penalty-vote-special",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "DC-04a: the Living History special meeting of the VOTE-91 vote (placeholder, D30)."
+  },
+  {
     "id": "league-1891-fourteen-clubs",
     "kind": "authority",
     "authority": "football-league",
@@ -1129,6 +1189,32 @@
     ]
   },
   {
+    "id": "fifa-1904-founded",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1904-05-21",
+    "effective": "1904-05-21",
+    "dateCertainty": "day",
+    "effects": [
+      {
+        "param": "league.fifaMembers",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.fifa-1904-founded",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/FIFA"
+    ],
+    "notes": "DC-04a: FIFA founded in Paris on 21 May 1904; from it international clearance and outside-FIFA bodies exist (TransferGates, OutlawLeagues). Unscoped: an international body, read for the buying club's country."
+  },
+  {
     "id": "fa-1904-knees-uncovered",
     "kind": "equipment",
     "authority": "fa",
@@ -1785,6 +1871,37 @@
     "notes": "PACK-25: in force from the first League Saturday of 1925-26, 29 August 1925 (the 1925-26 calendar: club season pages show the first matches that day); it was 1 September, so a 1925-26 career played its opening day under the old law."
   },
   {
+    "id": "league-1931-afa-professional",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1931-01-01",
+    "effective": "1931-01-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.professionalLeague",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.league-1931-afa-professional",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "DC-04a: the AFA's professional league (Liga Argentina de Football, 1931) starts; Argentine clubs follow the League contract band from the season (FIX-ARG-LONG, placeholder day 1 January)."
+  },
+  {
     "id": "afa-1931-professional-league",
     "kind": "authority",
     "authority": "press",
@@ -2019,6 +2136,41 @@
       "https://en.wikipedia.org/wiki/1939%E2%80%9340_in_English_football"
     ],
     "notes": "W-08: the Second World War. The League season 1939-40 was abandoned after three matches when war was declared on 3 September 1939; regional wartime leagues replaced it until the League resumed for 1946-47 on 31 August 1946 (the Football League's own history). E class: it happens on its day in every world setting."
+  },
+  {
+    "id": "league-1946-members-ballot",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1946-01-01",
+    "effective": "1946-01-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland",
+        "wales",
+        "ireland",
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.membersBallot",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.league-1946-members-ballot",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_Re-election"
+    ],
+    "notes": "DC-04a: from the post-war seasons a member club's secretary has a ballot letter for the annual re-election meeting (ER66-07). Placeholder (D30): the five countries that had it in the game before DC-04a."
   },
   {
     "id": "afa-1946-title-playoff",
@@ -3513,6 +3665,58 @@
     "notes": "ER66-09: IFAB adopted kicks from the penalty mark at its meeting of 27 June 1970; the European Cup and the Cup Winners' Cup used them from 1970-71 (first: Honved beat Aberdeen 5-4 on 30 September 1970, Cup Winners' Cup first round). The coin toss after a level play-off becomes a shoot-out. The first English shoot-out was the Watney Cup semi-final, Hull City v Manchester United, 5 August 1970 (no Watney Cup in the data yet). The FA Cup and League Cup kept replays: no event. The Fairs Cup is not named by the source: left out until verified."
   },
   {
+    "id": "ifab-1970-cards-in-laws",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1970-07-01",
+    "effective": "1970-07-01",
+    "dateCertainty": "day",
+    "effects": [
+      {
+        "param": "rules.cardsInLaws",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1970-cards-in-laws",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_card"
+    ],
+    "notes": "DC-04a: yellow and red cards enter the Laws (IFAB, 1970); before it the laws page says there were none. Unscoped (IFAB)."
+  },
+  {
+    "id": "decimal-day-1971",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1971-02-15",
+    "effective": "1971-02-15",
+    "dateCertainty": "day",
+    "effects": [
+      {
+        "param": "league.decimalPounds",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.decimal-day-1971",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Decimal_Day"
+    ],
+    "notes": "DC-04a: the pound's Decimal Day (15 February 1971): the pound shows decimal when no currency data is loaded (Money). Currency row, unscoped; currencies.json holds the real switch."
+  },
+  {
     "id": "league-1972-reelection-hereford",
     "kind": "authority",
     "authority": "football-league",
@@ -3633,6 +3837,41 @@
       "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
     ],
     "notes": "ER66-05 placeholder (D30, unverified): Italy reopens in 1980-81 with one foreigner a club (market-italy-1980 QUOTA 1)."
+  },
+  {
+    "id": "league-1981-modern-points",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1981-01-01",
+    "effective": "1981-01-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland",
+        "wales",
+        "ireland",
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.modernPoints",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.league-1981-modern-points",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Three_points_for_a_win"
+    ],
+    "notes": "DC-04a: from 1981 (England's three points for a win, 1981-82) a league takes the modern defaults 3-1-0 with goal difference; placeholder (D30) for the other four countries, as before."
   },
   {
     "id": "ifab-1993-technical-area",

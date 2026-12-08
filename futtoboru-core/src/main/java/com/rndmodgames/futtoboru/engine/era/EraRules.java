@@ -297,6 +297,45 @@ public final class EraRules {
         return null;
     }
 
+    // ---------------------------------------------------------------------------------- DC-04a: dated per-country rows
+
+    /**
+     * DC-04a (D80): true when the flag era parameter {@code param} holds on {@code date} for {@code country} (data id;
+     * null: only rows with no country scope apply). The dated rows live in core/era/events.json, not in code.
+     */
+    public static boolean on(LocalDate date, String country, String param) {
+        if (date == null) {
+            return false;
+        }
+        EraProfile.Resolved r = profile().scoped(date, country, null, null);
+        return r.has(param) && r.getBoolean(param);
+    }
+
+    /** DC-04a: {@link #on(LocalDate, String, String)} for a competition's country (a data id; null: no country). */
+    public static boolean onFor(LocalDate date, String competition, String param) {
+        return on(date, competitionScope(competition)[0], param);
+    }
+
+    /** DC-04a: the {@code effective} day of the era event {@code id}, or null when no such row is loaded. */
+    public static LocalDate eventDate(String id) {
+        for (EraProfile.Event e : loadedProfile().events()) {
+            if (e.id().equals(id)) {
+                return e.effective();
+            }
+        }
+        return null;
+    }
+
+    /** DC-04a: the {@code announced} day of the era event {@code id}, or null when no such row is loaded. */
+    public static LocalDate eventAnnounced(String id) {
+        for (EraProfile.Event e : loadedProfile().events()) {
+            if (e.id().equals(id)) {
+                return e.announced();
+            }
+        }
+        return null;
+    }
+
     /** RULE-90: the era parameter of the penalty kick proposed but not yet law (McCrum, IFAB June 1890, put off). */
     public static final String PENALTY_KICK_PROPOSED = "rules.penaltyKickProposed";
 

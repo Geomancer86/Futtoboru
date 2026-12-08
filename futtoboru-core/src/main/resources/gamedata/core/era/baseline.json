@@ -34,7 +34,8 @@
       "minutes": 90,
       "addedTime": false,
       "handballIntentOnly": false,
-      "benchOrders": 0
+      "benchOrders": 0,
+      "cardsInLaws": false
     },
     "ball": {
       "radiusM": 0.111,
@@ -88,7 +89,12 @@
       "averageSeasons": 0,
       "foreignOnField": 0,
       "reelection": "VOTE",
-      "foreignSigningsAllowed": true
+      "foreignSigningsAllowed": true,
+      "modernPoints": false,
+      "fifaMembers": false,
+      "decimalPounds": false,
+      "membersBallot": false,
+      "professionalLeague": false
     },
     "tie": {
       "decider": "REPLAY"
