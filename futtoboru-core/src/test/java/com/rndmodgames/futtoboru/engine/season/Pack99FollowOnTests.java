@@ -76,7 +76,8 @@ class Pack99FollowOnTests extends BaseTest {
         PlayerBot bot = newGame();
         SaveGame g = bot.game();
         LocalDate until = LocalDate.of(1899, 9, 6);
-        for (int guard = 0; guard < 4000 && g.getGameDate().toLocalDate().isBefore(until); guard++) {
+        // the 1888 career opens on 1 Apr 1888: 6 Sep 1899 is ~4,175 days on, one day per playDay(), so the cap is 5000
+        for (int guard = 0; guard < 5000 && g.getGameDate().toLocalDate().isBefore(until); guard++) {
             bot.playDay();
         }
         assertFalse(g.getGameDate().toLocalDate().isBefore(until), "the career reached 6 September 1899");
