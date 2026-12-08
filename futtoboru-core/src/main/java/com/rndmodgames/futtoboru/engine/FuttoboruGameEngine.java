@@ -227,7 +227,8 @@ public class FuttoboruGameEngine {
         if (action != CONTINUE_GAME_ACTION) {
             com.rndmodgames.futtoboru.data.Message call = openGroundCall();
             return call != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, call)
-                    : AutoAdvanceStop.of(AutoAdvanceStop.Kind.MATCH_DAY);
+                    : AutoAdvanceStop.matchDay(gameInstance.getCurrentGame().getGameDate() != null
+                            ? gameInstance.getCurrentGame().getGameDate().toLocalDate() : null);
         }
         com.rndmodgames.futtoboru.data.Message reply = null;
         AutoAdvanceStop important = null;

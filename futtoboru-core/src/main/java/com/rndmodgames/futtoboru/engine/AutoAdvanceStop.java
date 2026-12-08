@@ -10,7 +10,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * BUG-01: why "Continue to next event" stopped. {@code letter} is the letter that stopped it (a reply wanted or an
  * important item), else null.
  */
-public record AutoAdvanceStop(Kind kind, Message letter) {
+public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
 
     public enum Kind {
         /** a mandatory draw is waiting */
@@ -27,8 +27,23 @@ public record AutoAdvanceStop(Kind kind, Message letter) {
         DAY_CAP
     }
 
+    public AutoAdvanceStop(Kind kind, Message letter) {
+        this(kind, letter, null);
+    }
+
     public static AutoAdvanceStop of(Kind kind) {
-        return new AutoAdvanceStop(kind, null);
+        return new AutoAdvanceStop(kind, null, null);
+    }
+
+    /** POL-26: the player's match day {@code day}: "Stopped: Saturday's match, your side plays today". */
+    public static AutoAdvanceStop matchDay(LocalDate day) {
+        return new AutoAdvanceStop(Kind.MATCH_DAY, null, day);
+    }
+
+    /** POL-26: who wrote the letter (the person's name), or null. */
+    public String from() {
+        return letter != null && letter.getRemitent() != null && letter.getRemitent().getName() != null
+                && !letter.getRemitent().getName().isBlank() ? letter.getRemitent().getName() : null;
     }
 
     /** The reply-by day of the letter, or null. */
@@ -42,11 +57,17 @@ public record AutoAdvanceStop(Kind kind, Message letter) {
         case DRAW:
             return "continue_stop_draw";
         case MATCH_DAY:
-            return "continue_stop_match_day";
+            return day != null ? "continue_stop_match_day_on" : "continue_stop_match_day";
         case REPLY_NEEDED:
+            if (from() != null) {
+                return replyBy() != null ? "continue_stop_reply_from_by" : "continue_stop_reply_from";
+            }
             return replyBy() != null ? "continue_stop_reply_by" : "continue_stop_reply";
         case IMPORTANT:
-            return "continue_stop_important";
+            if (letter != null && "JOB_OFFER".equals(letter.getMessageType())) {
+                return "continue_stop_job_offer";
+            }
+            return from() != null ? "continue_stop_important_from" : "continue_stop_important";
         case PLAYER:
             return "continue_stop_player";
         default:
@@ -58,6 +79,14 @@ public record AutoAdvanceStop(Kind kind, Message letter) {
     public String text() {
         String date = replyBy() != null ? GameFormat.mediumDate(replyBy()) : "";
         String title = letter != null && letter.getTitle() != null ? letter.getTitle() : "";
-        return LanguageModLoader.format(key(), date, title);
+        String from = from() != null ? from() : "";
+        String weekday = day != null
+                ? day.getDayOfWeek().getDisplayName(java.time.format.TextStyle.FULL, GameFormat.locale()) : "";
+        return LanguageModLoader.format(key(), date, title, from, weekday);
+    }
+
+    /** POL-26: true when the stop line has an item to open: the letter, or the match day or draw screen. */
+    public boolean opensSomething() {
+        return letter != null || kind == Kind.MATCH_DAY || kind == Kind.DRAW;
     }
 }
