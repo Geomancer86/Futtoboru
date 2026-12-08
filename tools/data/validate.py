@@ -4366,13 +4366,15 @@ SCORING_KNOBS = {"goals": (0.1, 3.0), "homeAdvantage": (0.8, 1.6), "strengthExpo
 
 def check_engine_scoring(data, where: str, rep: Report, refs: list):
     """CAL-65d (D80): engine/scoring.json, the instant result's dated scoring rows: a unique id, a `from` date, an
-    optional `country` and/or `competition` scope, at least one knob in range, a confidence and a source."""
+    optional `country` and/or `competition` scope, at least one knob in range, a confidence and a source.
+    CAL-65e: an optional `ecs` block maps ECS engine parameter paths (`ai.coverBehindMinM`) to numbers; it counts as
+    a knob."""
     rows = data.get("rows") if isinstance(data, dict) else None
     if not isinstance(rows, list):
         rep.error(where, "expected an object with a `rows` list")
         return
     seen = set()
-    allowed = set(SCORING_KNOBS) | {"id", "from", "country", "competition", "confidence", "source", "notes"}
+    allowed = set(SCORING_KNOBS) | {"id", "from", "country", "competition", "confidence", "source", "notes", "ecs"}
     for i, r in enumerate(rows):
         w = f"{where}.rows[{i}]"
         if not isinstance(r, dict):
@@ -4394,7 +4396,11 @@ def check_engine_scoring(data, where: str, rep: Report, refs: list):
         if r.get("competition") is not None:
             refs.append(("competition", r["competition"], f"{w}.competition"))
         knobs = [k for k in SCORING_KNOBS if k in r]
-        if not knobs:
+        ecs = r.get("ecs")
+        if ecs is not None and (not isinstance(ecs, dict) or not ecs or not all(
+                isinstance(k, str) and "." in k and is_num(v) for k, v in ecs.items())):
+            rep.error(w, "`ecs` must map ECS parameter paths (`ai.coverBehindMinM`) to numbers")
+        if not knobs and not ecs:
             rep.error(w, f"sets no knob ({sorted(SCORING_KNOBS)})")
         for k in knobs:
             lo, hi = SCORING_KNOBS[k]

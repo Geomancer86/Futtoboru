@@ -1298,6 +1298,16 @@ def test_scoring_rows_need_known_scope_knobs_in_range_and_a_source(pack):
     assert "sets no knob" in out
 
 
+def test_scoring_ecs_block_maps_paths_to_numbers(pack):
+    """CAL-65e: a scoring row's `ecs` block maps ECS parameter paths to numbers and alone counts as a knob."""
+    path = pack / "core" / "engine" / "scoring.json"
+    edit(path, lambda d: d["rows"].append({"id": "ecs-only", "from": "1965-07-01", "ecs": {"ai.coverBehindMinM": 3.0},
+                                           "confidence": "placeholder", "source": "x"}))
+    assert errors(pack) == ""
+    edit(path, lambda d: d["rows"][-1].update(ecs={"cover": "far"}))
+    assert "`ecs` must map ECS parameter paths" in errors(pack)
+
+
 def test_brains_two_profiles_for_one_line_is_an_error(pack):
     path = pack / "core" / "engine" / "brains.json"
     edit(path, lambda d: d["profiles"]["back"]["lines"].append("HALF"))

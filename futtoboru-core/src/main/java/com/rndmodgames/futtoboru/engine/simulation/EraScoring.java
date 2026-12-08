@@ -15,7 +15,7 @@ import com.rndmodgames.futtoboru.engine.era.EraRules;
 
 /**
  * CAL65-FIX (D78): the post-war scoring level of both engines (the instant result here, the ECS engine through
- * {@link #ecsTuning} in {@code EcsMatchEngineAdapter}). Both engines are tuned on 1888-89 (CAL-00, E-20:
+ * {@link #ecsTuning} in {@code EcsMatchEngineAdapter}; CAL-65e: its knobs are the rows' {@code ecs} blocks). Both engines are tuned on 1888-89 (CAL-00, E-20:
  * 4.45 goals a game); the League after 1946 scored far less, and the 1965-66 squads played 4.7-5.1 goals a game on the
  * 1888 numbers (instant; ECS 3.7-4.1 in England) against the real 2.95-3.15 (England, four divisions) and 3.7 (Scotland). From the first post-war season
  * a match's goal expectation and the home side's edge are scaled here; before it the factors are exactly 1, so every
@@ -40,56 +40,41 @@ public final class EraScoring {
      */
     public static final String RESOURCE = "gamedata/core/engine/scoring.json";
 
-    /**
-     * placeholder (D30): the ECS engine's cover man (second defender) after 1946, metres goal-side of the ball (CAL-E's
-     * floor {@code ai.coverBehindMinM} is 4.0 from 1897): the post-war back line covers tighter. Real 1965-66 England:
-     * 2.95-3.15 goals a game, draws 22-28% (Cal65AdvisoryTest).
-     */
-    static final double POSTWAR_ECS_COVER_M = 2.8;
-    /** placeholder (D30): as {@link #POSTWAR_ECS_COVER_M} in Scotland (real 1965-66: 3.7 goals a game). */
-    static final double POSTWAR_ECS_COVER_M_SCOTLAND = 3.5;
-    /**
-     * CAL65-FIXb placeholder (D30): the worst keeper's dive reach after 1946, metres (engine/ticks.json: 0.22). The cover
-     * floor stops taking goals off below 2.8 m and the dry roll drag barely moves them (1.4 against the clock's 2.1: under
-     * 0.05 goals), so the post-war keeper, gloved and trained, reaches further: England's four divisions 3.33-3.66 to
-     * 2.9-3.2 goals a game with {@link #POSTWAR_ECS_DIVE_REACH_MAX_M} (real 1965-66: 2.95-3.15, Cal65AdvisoryTest).
-     */
-    static final double POSTWAR_ECS_DIVE_REACH_MIN_M = 0.40;
-    /** CAL65-FIXb placeholder (D30): the best keeper's dive reach after 1946, metres (engine/ticks.json: 0.45). */
-    static final double POSTWAR_ECS_DIVE_REACH_MAX_M = 0.62;
-    /**
-     * CAL65-FIXb placeholder (D30): the away side's noise gain after 1946 (engine/ticks.json: 0.45; higher, the away side
-     * plays the ball worse). The better keepers took the home edge down with the goals (Division 4 home wins 49.5 %);
-     * at 0.6 England's home wins sit at 48-55 % and the home goal share at 0.60-0.64 (real 1965-66: 52-55 %, 0.60-0.63).
-     */
-    static final double POSTWAR_ECS_AWAY_NOISE = 0.6;
-    /**
-     * CAL65-FIXb placeholder (D30): Scotland's away noise gain after 1946: its home goal share ran about +0.04 over the real
-     * 0.57-0.59 at the clock's 0.45. Scotland keeps the clock's keeper (its goals sit at the real 3.7 already).
-     */
-    static final double POSTWAR_ECS_AWAY_NOISE_SCOTLAND = 0.4;
-
     private EraScoring() {
     }
 
     /**
-     * The ECS engine's post-war tuning for a match on {@code date} at a club of {@code homeCountry} (paths of
-     * {@code PhysicsParams#withTuning}); empty before 1946 (or with no date), so 1888-1939 play bit for bit the same.
-     * The adapter lays it over the clock's calibration (engine/ticks.json sets its own keeper and noise values), so these
-     * win after 1946.
+     * CAL-65e (D78, D80): the ECS engine's post-war tuning for a match on {@code date} at a club of {@code homeCountry}
+     * in {@code competition} (paths of {@code PhysicsParams#withTuning}): the {@code ecs} blocks of the scoring.json rows
+     * that hold on the day, laid as the instant knobs are (general, then country, then competition; each path the most
+     * specific row names wins). Empty before 1946 (or with no date), so 1888-1939 play bit for bit the same. The adapter
+     * lays it over the clock's calibration (engine/ticks.json sets its own keeper and noise values), so these win.
      */
-    public static Map<String, Double> ecsTuning(LocalDate date, String homeCountry) {
-        if (!postwar(date)) {
+    public static Map<String, Double> ecsTuning(LocalDate date, String homeCountry, String competition) {
+        return ecsTuning(rows(), date, homeCountry, competition);
+    }
+
+    /** The ECS tuning {@code rows} give a match on {@code date} (null: 1888-89). */
+    static Map<String, Double> ecsTuning(List<Row> rows, LocalDate date, String homeCountry, String competition) {
+        if (date == null) {
             return Map.of();
         }
-        if ("scotland".equals(homeCountry)) {
-            return Map.of("ai.coverBehindMinM", POSTWAR_ECS_COVER_M_SCOTLAND,
-                    "action.awayNoiseGain", POSTWAR_ECS_AWAY_NOISE_SCOTLAND);
+        Map<String, Double> out = new java.util.LinkedHashMap<>();
+        for (int pass = 0; pass < 3; pass++) {
+            for (Row r : rows) {
+                if (applies(r, pass, date, homeCountry, competition)) {
+                    out.putAll(r.ecs);
+                }
+            }
         }
-        return Map.of("ai.coverBehindMinM", POSTWAR_ECS_COVER_M,
-                "action.diveReachMinM", POSTWAR_ECS_DIVE_REACH_MIN_M,
-                "action.diveReachMaxM", POSTWAR_ECS_DIVE_REACH_MAX_M,
-                "action.awayNoiseGain", POSTWAR_ECS_AWAY_NOISE);
+        return Map.copyOf(out);
+    }
+
+    private static boolean applies(Row r, int pass, LocalDate date, String homeCountry, String competition) {
+        if (r.from.isAfter(date) || specificity(r) != pass) {
+            return false;
+        }
+        return !(pass == 1 && !r.country.equals(homeCountry) || pass == 2 && !r.competition.equals(competition));
     }
 
     /** The day is after the war (a null day is 1888-89). */
@@ -139,7 +124,7 @@ public final class EraScoring {
 
     /** One dated row of scoring.json; NaN for a knob it does not set. */
     record Row(LocalDate from, String country, String competition, double goals, double homeAdvantage,
-            double strengthExponent, double drawPull) {
+            double strengthExponent, double drawPull, Map<String, Double> ecs) {
     }
 
     private static volatile List<Row> rows;
@@ -161,10 +146,7 @@ public final class EraScoring {
         // 0 general rows, 1 the home country's, 2 the competition's; each in file order (dated ascending)
         for (int pass = 0; pass < 3; pass++) {
             for (Row r : rows) {
-                if (r.from.isAfter(date) || specificity(r) != pass) {
-                    continue;
-                }
-                if (pass == 1 && !r.country.equals(homeCountry) || pass == 2 && !r.competition.equals(competition)) {
+                if (!applies(r, pass, date, homeCountry, competition)) {
                     continue;
                 }
                 double[] knobs = { r.goals, r.homeAdvantage, r.strengthExponent, r.drawPull };
@@ -203,10 +185,19 @@ public final class EraScoring {
             out.add(new Row(LocalDate.parse(r.getString("from")), r.getString("country", null),
                     r.getString("competition", null), r.getDouble("goals", Double.NaN),
                     r.getDouble("homeAdvantage", Double.NaN), r.getDouble("strengthExponent", Double.NaN),
-                    r.getDouble("drawPull", Double.NaN)));
+                    r.getDouble("drawPull", Double.NaN), ecsOf(r.get("ecs"))));
         }
         out.sort(java.util.Comparator.comparing(Row::from)); // stable: same day keeps file order
         return List.copyOf(out);
+    }
+
+    /** A row's {@code ecs} block: tuning path to value, file order (none: empty). */
+    private static Map<String, Double> ecsOf(JsonValue ecs) {
+        Map<String, Double> out = new java.util.LinkedHashMap<>();
+        for (JsonValue v = ecs == null ? null : ecs.child; v != null; v = v.next) {
+            out.put(v.name, v.asDouble());
+        }
+        return java.util.Collections.unmodifiableMap(out);
     }
 
     private static String readResource(String path) {

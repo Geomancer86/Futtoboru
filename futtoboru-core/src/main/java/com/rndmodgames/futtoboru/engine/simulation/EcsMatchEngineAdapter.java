@@ -187,7 +187,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         // dry.rollDrag), so an era value wins; an empty map before 1946 leaves 1888-1939 bit for bit the same
         com.rndmodgames.futtoboru.match.ecs.PhysicsParams clocked = ticks.apply(params, profile)
                 .withTuning(EraScoring.ecsTuning(date,
-                        com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home())));
+                        com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home()), fixture.competition()));
         return new EcsMatchEngine(clocked, pitch,
                 com.rndmodgames.futtoboru.match.ecs.body.KitParams.fromEra(resolved));
     }

@@ -16,8 +16,8 @@ class EraScoringTests {
                 LocalDate.of(1946, 6, 30) }) {
             assertEquals(1.0, EraScoring.goals(d, "england", null));
             assertEquals(1.0, EraScoring.goals(d, "scotland", null));
-            assertTrue(EraScoring.ecsTuning(d, "england").isEmpty());
-            assertTrue(EraScoring.ecsTuning(d, "scotland").isEmpty());
+            assertTrue(EraScoring.ecsTuning(d, "england", "football-league").isEmpty());
+            assertTrue(EraScoring.ecsTuning(d, "scotland", "scottish-league").isEmpty());
         }
     }
 
@@ -27,13 +27,15 @@ class EraScoringTests {
         double england = EraScoring.goals(d, "england", null);
         double scotland = EraScoring.goals(d, "scotland", null);
         assertTrue(england < 1 && scotland < 1 && england < scotland, england + " / " + scotland);
-        double coverEngland = EraScoring.ecsTuning(d, "england").get("ai.coverBehindMinM");
-        double coverScotland = EraScoring.ecsTuning(d, null).get("ai.coverBehindMinM");
-        assertEquals(EraScoring.POSTWAR_ECS_COVER_M, coverEngland);
-        assertEquals(EraScoring.POSTWAR_ECS_COVER_M, coverScotland); // no country: the English figure
-        assertTrue(EraScoring.ecsTuning(d, "scotland").get("ai.coverBehindMinM") > coverEngland);
-        // the tuning paths are real PhysicsParams paths (an unknown path throws)
-        new com.rndmodgames.futtoboru.match.ecs.PhysicsParams().withTuning(EraScoring.ecsTuning(d, "scotland"));
+        double coverEngland = EraScoring.ecsTuning(d, "england", null).get("ai.coverBehindMinM");
+        double coverNone = EraScoring.ecsTuning(d, null, null).get("ai.coverBehindMinM");
+        assertEquals(coverEngland, coverNone); // no country: the general row
+        assertTrue(EraScoring.ecsTuning(d, "scotland", null).get("ai.coverBehindMinM") > coverEngland);
+        // the tuning paths are real PhysicsParams paths (an unknown path throws), for every row's block
+        for (EraScoring.Row r : EraScoring.rows()) {
+            new com.rndmodgames.futtoboru.match.ecs.PhysicsParams().withTuning(r.ecs());
+            assertTrue(r.ecs().isEmpty() || !r.from().isBefore(LocalDate.of(1946, 7, 1)), r.toString());
+        }
     }
 
     @Test
@@ -54,6 +56,16 @@ class EraScoringTests {
         assertEquals(0.3, league.drawPull());
         assertEquals(0.0, EraScoring.level(rows, LocalDate.of(1955, 1, 1), "testland", "testland-league").drawPull());
         assertEquals(EraScoring.Level.NONE, EraScoring.level(rows, LocalDate.of(1939, 9, 2), "testland", null));
+        // CAL-65e: the ecs blocks lay the same way, per path
+        java.util.List<EraScoring.Row> ecsRows = EraScoring.parse("{\"rows\": ["
+                + "{\"from\": \"1946-07-01\", \"ecs\": {\"a.x\": 1.0, \"a.y\": 2.0}},"
+                + "{\"from\": \"1946-07-01\", \"competition\": \"testland-league\", \"ecs\": {\"a.y\": 5.0}},"
+                + "{\"from\": \"1946-07-01\", \"country\": \"testland\", \"ecs\": {\"a.x\": 3.0, \"a.y\": 4.0}}]}");
+        assertEquals(java.util.Map.of("a.x", 3.0, "a.y", 5.0),
+                EraScoring.ecsTuning(ecsRows, LocalDate.of(1965, 1, 1), "testland", "testland-league"));
+        assertEquals(java.util.Map.of("a.x", 1.0, "a.y", 2.0),
+                EraScoring.ecsTuning(ecsRows, LocalDate.of(1965, 1, 1), "elsewhere", null));
+        assertTrue(EraScoring.ecsTuning(ecsRows, LocalDate.of(1939, 9, 2), "testland", "testland-league").isEmpty());
         // the shipped file: every factor exactly 1 before the war, a pull only after it
         assertEquals(EraScoring.Level.NONE, EraScoring.level(LocalDate.of(1888, 9, 8), "england", "football-league"));
     }
@@ -71,11 +83,14 @@ class EraScoringTests {
         com.rndmodgames.futtoboru.match.ecs.PhysicsParams prewar = adapter.engineFor(at(f, 1938), unwatched).params();
         assertEquals(clock.get("action.diveReachMinM"), prewar.action.diveReachMinM, 1e-12);
         assertEquals(clock.get("action.awayNoiseGain"), prewar.action.awayNoiseGain, 1e-12);
-        com.rndmodgames.futtoboru.match.ecs.PhysicsParams postwar = adapter.engineFor(at(f, 1965), unwatched).params();
-        assertEquals(EraScoring.POSTWAR_ECS_DIVE_REACH_MIN_M, postwar.action.diveReachMinM, 1e-12);
-        assertEquals(EraScoring.POSTWAR_ECS_DIVE_REACH_MAX_M, postwar.action.diveReachMaxM, 1e-12);
-        assertEquals(EraScoring.POSTWAR_ECS_AWAY_NOISE, postwar.action.awayNoiseGain, 1e-12);
-        assertEquals(EraScoring.POSTWAR_ECS_COVER_M, postwar.ai.coverBehindMinM, 1e-12);
+        MatchFixture f65 = at(f, 1965);
+        com.rndmodgames.futtoboru.match.ecs.PhysicsParams postwar = adapter.engineFor(f65, unwatched).params();
+        java.util.Map<String, Double> era = EraScoring.ecsTuning(f65.kickOff().toLocalDate(),
+                com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(f65.home()), f65.competition());
+        assertEquals(era.get("action.diveReachMinM"), postwar.action.diveReachMinM, 1e-12);
+        assertEquals(era.get("action.diveReachMaxM"), postwar.action.diveReachMaxM, 1e-12);
+        assertEquals(era.get("action.awayNoiseGain"), postwar.action.awayNoiseGain, 1e-12);
+        assertEquals(era.get("ai.coverBehindMinM"), postwar.ai.coverBehindMinM, 1e-12);
     }
 
     private static MatchFixture at(MatchFixture f, int year) {
