@@ -36,3 +36,8 @@ Searched per no-row club: the es club article (the sections above) and, for Banf
 
 ## Next
 1. Non-Wikipedia dated sources for Racing 1965 (three men), San Lorenzo 1965 (Palma, Lorenzo), Newell's 1965 (Díaz, Belén, Celli/Zof). 2. Club histories for Huracán, Argentinos, Banfield, Chacarita, Atlanta, Gimnasia, Platense. 3. Primera B 1965.
+
+## Fold (RP-ARG65M, 2026-12-08)
+- `incoming/RP-ARG65M/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/managers_1965_RP-ARG65M.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
