@@ -761,6 +761,22 @@
       "confidence": "placeholder",
       "sources": [],
       "note": "VIEW-GANTRY: a camera gantry on the main stand roof (a scaffold tower where there is no covered main stand) from the first Match of the Day (BBC, 22 Aug 1964); share = base chance, scaled by ground capacity and big ties in TvGantry. Years and curve placeholder (D30)"
+    },
+    {
+      "id": "goal-toss-paper",
+      "effect": "goal-toss-paper",
+      "from": "1950",
+      "to": null,
+      "region": [
+        "argentina"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "papelitos: torn paper thrown from the home end at a home goal, settles on the track and pitch edge. Year is a placeholder (D30), research pending (the tradition is well attested by the 1978 World Cup)"
     }
   ]
 }

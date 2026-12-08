@@ -163,6 +163,9 @@ public final class MatchSystems {
         world.addDrawPass(new SkylinePass(frame));
         world.addDrawPass(new PitchPass(frame));
         world.addDrawPass(new MarksPass(frame, interpolation));
+        com.rndmodgames.futtoboru.match.ecs.view.Papelitos papelitos = com.rndmodgames.futtoboru.match.ecs.view.Papelitos.create();
+        world.addDrawPass(new com.rndmodgames.futtoboru.match.ecs.view.PapelitosPass.Ground(frame, papelitos)); // VIEW-PAPELITOS
+        world.addDrawPass(new com.rndmodgames.futtoboru.match.ecs.view.PapelitosPass.Air(frame, papelitos));
         world.addDrawPass(new CloudPass(frame));
         world.addDrawPass(new ShadowPass(frame, interpolation));
         world.addDrawPass(new TouchlinePass.Buildings(frame));
