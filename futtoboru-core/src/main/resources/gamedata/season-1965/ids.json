@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 212320,
+  "next": 212327,
   "ids": {
     "continent": {},
     "country": {},
@@ -93,6 +93,9 @@
       "villa-dalmine": 210079,
       "club-atletico-defensores-unidos": 211960,
       "pilar-1965": 211961,
+      "kimberley-mar-del-plata": 212032,
+      "san-lorenzo-mar-del-plata-1965": 212033,
+      "talleres-cordoba": 212034,
       "chaco-for-ever": 212311,
       "club-atletico-belgrano": 212312,
       "club-atletico-central-cordoba-santiago-del-estero": 212313,
@@ -101,10 +104,7 @@
       "club-huracan-ingeniero-white": 212316,
       "club-sportivo-desamparados": 212317,
       "club-sportivo-independiente-rivadavia": 212318,
-      "gimnasia-y-esgrima-de-mendoza": 212319,
-      "kimberley-mar-del-plata": 212032,
-      "san-lorenzo-mar-del-plata-1965": 212033,
-      "talleres-cordoba": 212034
+      "gimnasia-y-esgrima-de-mendoza": 212319
     },
     "ground": {
       "9-de-julio-merlo-1965-ground": 210080,
@@ -2315,7 +2315,14 @@
       "oscar-albrecht-1944": 212307,
       "eduardo-maldonado-1942": 212308,
       "ignacio-barrionuevo-1933": 212309,
-      "oscar-martinez-1942": 212310
+      "oscar-martinez-1942": 212310,
+      "herminio-sande-1922": 212320,
+      "italo-pedro-gimenez-1903": 212321,
+      "jose-amalfitani-1909": 212322,
+      "ricardo-soriva-1922": 212323,
+      "rodolfo-sued-1923": 212324,
+      "santiago-saccol-1899": 212325,
+      "alberto-j-armando-1900": 212326
     },
     "region": {},
     "season": {
@@ -2394,11 +2401,15 @@
       "fabian-giordano-1938",
       "fermin-paez-1937",
       "gabriel-sandoval-1940",
+      "gerardo-marino-1914",
+      "hector-hugo-duarte-1919",
       "hilario-mancini-1942",
       "horacio-dufour-1945",
       "ignacio-garcia-1943",
       "isidro-rossi-1945",
+      "jorge-contreras-1921",
       "jorge-omar-tapia-1944",
+      "jose-luis-palacios-1902",
       "julio-cesar-gomez-1937",
       "luis-franco-1944",
       "miguel-reynoso-1941",
@@ -2408,6 +2419,7 @@
       "osvaldo-ariel-suarez-1942",
       "ovidio-alvarez-1945",
       "pascual-benitez-1941",
+      "pedro-pablo-gimenez-1916",
       "pedro-pablo-lombardi-1942",
       "pedro-pablo-roldan-1938",
       "ramiro-leiva-1945",
@@ -2417,10 +2429,12 @@
       "rodolfo-romano-1941",
       "roque-antonio-gimenez-1943",
       "ruben-dario-rios-1939",
+      "teodoro-martinez-1920",
       "tomas-nunez-1940",
       "vicente-arias-1942",
       "victor-nunez-1943",
-      "victor-prieto-1939"
+      "victor-prieto-1939",
+      "alberto-j-armando-1900"
     ]
   }
 }

@@ -3,7 +3,7 @@
     830000,
     839999
   ],
-  "next": 830139,
+  "next": 830145,
   "ids": {
     "continent": {},
     "country": {},
@@ -152,7 +152,13 @@
       "juan-campbell-1866": 830135,
       "alfredo-laforia-1863": 830136,
       "arnoldo-chiappe-1865": 830137,
-      "carlos-ohaco-1865": 830138
+      "carlos-ohaco-1865": 830138,
+      "alfredo-mallen-1864": 830139,
+      "bautista-rossi-1859": 830140,
+      "duncan-paflik-1869": 830141,
+      "frank-orion-1866": 830142,
+      "haroldo-mackeon-1871": 830143,
+      "john-barrios-1864": 830144
     },
     "region": {},
     "season": {
@@ -244,7 +250,13 @@
       "walter-thompson-1872",
       "wilson-carter-1871",
       "wilson-hill-1864",
-      "wilson-phillips-1869"
+      "wilson-phillips-1869",
+      "alfredo-mallen-1864",
+      "bautista-rossi-1859",
+      "duncan-paflik-1869",
+      "frank-orion-1866",
+      "haroldo-mackeon-1871",
+      "john-barrios-1864"
     ]
   }
 }

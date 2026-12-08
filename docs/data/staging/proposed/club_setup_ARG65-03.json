@@ -82,7 +82,7 @@
       ],
       "confidence": "single-source"
     },
-    "president": "teodoro-martinez-1920",
+    "president": "rodolfo-sued-1923",
     "presidentSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -220,13 +220,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "jose-luis-palacios-1902",
+    "president": "herminio-sande-1922",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1966",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+      ],
+      "confidence": "single-source"
     },
     "ground": "club-atletico-independiente-ground",
     "capacity": 63000,
@@ -464,13 +466,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "jorge-contreras-1921",
+    "president": "santiago-saccol-1899",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1967",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+      ],
+      "confidence": "single-source"
     },
     "ground": "racing-club-avellaneda-ground",
     "capacity": 48000,
@@ -568,13 +572,15 @@
         "https://www.rsssf.org/tablesa/arg65.html"
       ]
     },
-    "president": "gerardo-marino-1914",
+    "president": "ricardo-soriva-1922",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+      ],
+      "confidence": "single-source"
     },
     "ground": "san-lorenzo-de-almagro-ground",
     "capacity": 59000,
@@ -604,13 +610,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "hector-hugo-duarte-1919",
+    "president": "jose-amalfitani-1909",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1941",
+      "to": "1969",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+      ],
+      "confidence": "single-source"
     },
     "ground": "velez-sarsfield-ground",
     "capacity": 55000,
@@ -808,13 +816,15 @@
         "https://www.rsssf.org/tablesa/arg65.html"
       ]
     },
-    "president": "pedro-pablo-gimenez-1916",
+    "president": "italo-pedro-gimenez-1903",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "febrero de 1964",
+      "to": "23 de junio de 1970",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Colón"
+      ],
+      "confidence": "single-source"
     },
     "ground": "colon-santa-fe-ground",
     "capacity": 61000,
