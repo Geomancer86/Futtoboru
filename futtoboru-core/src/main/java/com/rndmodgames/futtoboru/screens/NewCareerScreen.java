@@ -489,13 +489,16 @@ public class NewCareerScreen implements Screen {
                 if (!where.isEmpty()) {
                     Label country = new WrapLabel(where, skin.smallAccentStyle);
                     country.setName("season-country");
+                    country.setWrap(true);
                     line.add(country).growX().left().minWidth(WrapLabel.narrowest()).row();
                 }
                 Label name = new WrapLabel(option.name(), skin.textStyle);
                 name.setName("season-name");
+                name.setWrap(true);
                 line.add(name).growX().left().minWidth(WrapLabel.narrowest()).row();
                 Label sub = new WrapLabel(rowLine(option), skin.smallDimStyle);
                 sub.setName("season-row-line");
+                sub.setWrap(true); // the League / Starts line wraps inside its card
                 line.add(sub).growX().left().minWidth(WrapLabel.narrowest()).row();
                 card.add(line).growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xs")).row();
             }

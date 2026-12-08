@@ -41,7 +41,7 @@ import com.rndmodgames.futtoboru.system.newgame.StartSeasonFixture;
 class StartSeasonPickerLayoutTest extends BaseTest {
 
     private static final float EPS = 0.5f;
-    private static final int[][] SIZES = { { 1280, 720 }, { 2560, 1440 } };
+    private static final int[][] SIZES = { { 960, 540 }, { 1280, 720 }, { 2560, 1440 } };
 
     private static boolean loadedVisUi;
 
@@ -167,10 +167,20 @@ class StartSeasonPickerLayoutTest extends BaseTest {
         float columnLeft = left(scroll);
         float columnRight = columnLeft + scroll.getWidth();
         for (Actor card : grid.getChildren()) {
+            insideCard(card, where);
             float cardLeft = left(card);
             assertTrue(card.getWidth() > 0f, where + ": card without width");
             assertTrue(cardLeft >= columnLeft - EPS && cardLeft + card.getWidth() <= columnRight + EPS,
                     where + ": card outside the step column");
+        }
+    }
+
+    /** FIX-UI-OVERFLOW65: the season row lines (League, Starts) lie inside their card */
+    private static void insideCard(Actor card, String where) {
+        Actor line = card instanceof Group g ? g.findActor("season-row-line") : null;
+        if (line != null) {
+            float right = left(line) + line.getWidth();
+            assertTrue(right <= left(card) + card.getWidth() + EPS, where + ": the League line overflows its card");
         }
     }
 

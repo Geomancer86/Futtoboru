@@ -32,6 +32,7 @@ import com.rndmodgames.futtoboru.system.save.SaveSlotsData;
 import com.rndmodgames.futtoboru.system.save.SaveSummary;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.ui.gfx.PortraitArt;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 import com.rndmodgames.localization.GameFormat;
@@ -212,6 +213,7 @@ public class LoadGameDialog extends VisDialog {
         VisTable title = new VisTable();
         Label name = new WrapLabel(save.getName(), skin.textStyle);
         name.setEllipsis(true);
+        UiTooltips.tipText(name, save.getName()); // the full name when the row ellipsizes it
         title.add(name).left().growX().minWidth(UiTheme.space("none"));
         for (SaveList.Badge badge : SaveList.badges(save)) {
             title.add(skin.tag(t(badgeKey(badge)), badge.problem())).padLeft(UiTheme.space("xs"));
