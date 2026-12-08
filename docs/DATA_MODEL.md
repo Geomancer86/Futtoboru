@@ -637,6 +637,10 @@ man's share of a transfer fee, paid by the buyer), read by `TransferTerms`.
 TRF-15: `defectorBarMonths` (only with `exitAllowed` `NONE`/`AGE`; absent = 18, placeholder): how long a man who
 leaves the body without its leave may not play, read by `StateFootball`.
 
+H-10a (Q-9): dated moves are `transfer_anchor` rows (TRF-16), in `core/transfers/anchors.json` or a season pack's own
+`transfers/anchors.json` (`person`, `from`, `to`, `date`, optional `fee`+`currency`+`feeText` in the seller's money, `sources`);
+Historical only: AI-AI moves happen on their day, a move naming the player's club comes as an approach or a letter.
+
 ## Role ladder (MGR-01, D73)
 `roles/ladder.json` ([MANAGER_CAREER.md](design/MANAGER_CAREER.md) §2-§5), spec `role_ladder`, no id table; read by
 `system/data/Ladder` (`Ladder.of(gameData)`: `rungAt(country, date)`, `label`/`nativeLabel`, `holder(rung, power)`,

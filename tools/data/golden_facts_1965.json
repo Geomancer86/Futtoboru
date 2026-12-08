@@ -1,0 +1,684 @@
+{
+ "about": "H-16a golden facts, first 71 (H-16a 30, H-16b 41: Scotland, Argentina, England): things a 1965-66 fan spots at once, about the game's data (never match results, D17). Checked by tools/data/test_golden_facts.py; failures are listed in golden_facts_gaps.txt.",
+ "facts": [
+  {
+   "id": "G01",
+   "what": "Liverpool play at Anfield",
+   "kind": "ground_name",
+   "club": "liverpool",
+   "ground": "anfield",
+   "name_contains": "Anfield",
+   "source": "https://en.wikipedia.org/wiki/Anfield"
+  },
+  {
+   "id": "G02",
+   "what": "Manchester United play at Old Trafford",
+   "kind": "ground_name",
+   "club": "newton-heath",
+   "ground": "old-trafford",
+   "name_contains": "Old Trafford",
+   "source": "https://en.wikipedia.org/wiki/Old_Trafford"
+  },
+  {
+   "id": "G03",
+   "what": "Tottenham Hotspur play at White Hart Lane",
+   "kind": "ground_name",
+   "club": "tottenham-hotspur",
+   "ground": "white-hart-lane",
+   "name_contains": "White Hart Lane",
+   "source": "https://en.wikipedia.org/wiki/White_Hart_Lane"
+  },
+  {
+   "id": "G04",
+   "what": "West Ham United play at the Boleyn Ground (Upton Park)",
+   "kind": "ground_name",
+   "club": "west-ham-united",
+   "ground": "boleyn-ground-upton-park",
+   "name_contains": "Boleyn Ground",
+   "source": "https://en.wikipedia.org/wiki/Boleyn_Ground"
+  },
+  {
+   "id": "G05",
+   "what": "Celtic play at Celtic Park",
+   "kind": "ground_name",
+   "club": "celtic",
+   "ground": "celtic-park-1892",
+   "name_contains": "Celtic Park",
+   "source": "https://en.wikipedia.org/wiki/Celtic_Park"
+  },
+  {
+   "id": "G06",
+   "what": "Rangers play at Ibrox",
+   "kind": "ground_name",
+   "club": "rangers",
+   "ground": "ibrox-park-1899",
+   "name_contains": "Ibrox",
+   "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+  },
+  {
+   "id": "G07",
+   "what": "Everton play at Goodison Park",
+   "kind": "ground_name",
+   "club": "everton",
+   "ground": "goodison-park",
+   "name_contains": "Goodison Park",
+   "source": "https://en.wikipedia.org/wiki/Goodison_Park"
+  },
+  {
+   "id": "C01",
+   "what": "Anfield holds 40,000 to 80,000 in 1965 (record crowd 61,905 in 1952)",
+   "kind": "ground_capacity",
+   "club": "liverpool",
+   "min": 40000,
+   "max": 80000,
+   "source": "https://en.wikipedia.org/wiki/Anfield"
+  },
+  {
+   "id": "C02",
+   "what": "Old Trafford holds 45,000 to 80,000 in 1965 (record crowd 76,962 in 1939)",
+   "kind": "ground_capacity",
+   "club": "newton-heath",
+   "min": 45000,
+   "max": 80000,
+   "source": "https://en.wikipedia.org/wiki/Old_Trafford"
+  },
+  {
+   "id": "C03",
+   "what": "Goodison Park holds 40,000 to 80,000 in 1965 (record crowd 78,299 in 1948)",
+   "kind": "ground_capacity",
+   "club": "everton",
+   "min": 40000,
+   "max": 80000,
+   "source": "https://en.wikipedia.org/wiki/Goodison_Park"
+  },
+  {
+   "id": "C04",
+   "what": "Celtic Park holds 50,000 to 100,000 in 1965 (record crowd 83,500 in 1938)",
+   "kind": "ground_capacity",
+   "club": "celtic",
+   "min": 50000,
+   "max": 100000,
+   "source": "https://en.wikipedia.org/wiki/Celtic_Park"
+  },
+  {
+   "id": "C05",
+   "what": "Ibrox holds 50,000 to 125,000 in 1965 (record crowd 118,567 in 1939)",
+   "kind": "ground_capacity",
+   "club": "rangers",
+   "min": 50000,
+   "max": 125000,
+   "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+  },
+  {
+   "id": "P01",
+   "what": "Bobby Charlton is a Manchester United man (1956-1973)",
+   "kind": "person_club",
+   "person": "bobby-charlton-1937",
+   "club": "newton-heath",
+   "source": "https://en.wikipedia.org/wiki/Bobby_Charlton"
+  },
+  {
+   "id": "P02",
+   "what": "Denis Law is a Manchester United man (1962-1973)",
+   "kind": "person_club",
+   "person": "denis-law-1940",
+   "club": "newton-heath",
+   "source": "https://en.wikipedia.org/wiki/Denis_Law"
+  },
+  {
+   "id": "P03",
+   "what": "Ron Yeats is a Liverpool man (joined 1961)",
+   "kind": "person_club",
+   "person": "ron-yeats-1937",
+   "club": "liverpool",
+   "source": "https://en.wikipedia.org/wiki/Ron_Yeats"
+  },
+  {
+   "id": "P04",
+   "what": "Jimmy Greaves is a Tottenham man (1961-1970)",
+   "kind": "person_club",
+   "person": "jimmy-greaves-1940",
+   "club": "tottenham-hotspur",
+   "source": "https://en.wikipedia.org/wiki/Jimmy_Greaves"
+  },
+  {
+   "id": "P05",
+   "what": "Bobby Moore is a West Ham man (1958-1974)",
+   "kind": "person_club",
+   "person": "bobby-moore-1941",
+   "club": "west-ham-united",
+   "source": "https://en.wikipedia.org/wiki/Bobby_Moore"
+  },
+  {
+   "id": "P06",
+   "what": "Jim Baxter left Rangers for Sunderland in 1965",
+   "kind": "person_club",
+   "person": "jim-baxter-1939",
+   "club": "sunderland",
+   "source": "https://en.wikipedia.org/wiki/Jim_Baxter_(footballer)"
+  },
+  {
+   "id": "P07",
+   "what": "Billy McNeill is a Celtic man",
+   "kind": "person_club",
+   "person": "billy-mcneill-1940",
+   "club": "celtic",
+   "source": "https://en.wikipedia.org/wiki/Billy_McNeill"
+  },
+  {
+   "id": "Q01",
+   "what": "Bobby Charlton is a forward or midfielder",
+   "kind": "person_position",
+   "person": "bobby-charlton-1937",
+   "club": "newton-heath",
+   "any_of": [
+    "forward",
+    "centre-forward",
+    "striker",
+    "inside-right",
+    "inside-left",
+    "left-wing",
+    "right-wing",
+    "half-back"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bobby_Charlton"
+  },
+  {
+   "id": "Q02",
+   "what": "Denis Law is a forward",
+   "kind": "person_position",
+   "person": "denis-law-1940",
+   "club": "newton-heath",
+   "any_of": [
+    "forward",
+    "centre-forward",
+    "striker",
+    "inside-right",
+    "inside-left",
+    "left-wing",
+    "right-wing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Denis_Law"
+  },
+  {
+   "id": "Q03",
+   "what": "Ron Yeats is a centre-half",
+   "kind": "person_position",
+   "person": "ron-yeats-1937",
+   "club": "liverpool",
+   "any_of": [
+    "centre-half"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ron_Yeats"
+  },
+  {
+   "id": "Q04",
+   "what": "Jimmy Greaves is a forward",
+   "kind": "person_position",
+   "person": "jimmy-greaves-1940",
+   "club": "tottenham-hotspur",
+   "any_of": [
+    "forward",
+    "centre-forward",
+    "striker",
+    "inside-right",
+    "inside-left",
+    "left-wing",
+    "right-wing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jimmy_Greaves"
+  },
+  {
+   "id": "Q05",
+   "what": "Bobby Moore is a defender (half-back or back)",
+   "kind": "person_position",
+   "person": "bobby-moore-1941",
+   "club": "west-ham-united",
+   "any_of": [
+    "half-back",
+    "wing-half",
+    "centre-half",
+    "full-back"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bobby_Moore"
+  },
+  {
+   "id": "Q06",
+   "what": "Billy McNeill is a centre-half",
+   "kind": "person_position",
+   "person": "billy-mcneill-1940",
+   "club": "celtic",
+   "any_of": [
+    "centre-half"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Billy_McNeill"
+  },
+  {
+   "id": "M01",
+   "what": "Bill Shankly manages Liverpool (from December 1959)",
+   "kind": "club_manager",
+   "club": "liverpool",
+   "person": "bill-shankly-1923",
+   "source": "https://en.wikipedia.org/wiki/Bill_Shankly"
+  },
+  {
+   "id": "M02",
+   "what": "Matt Busby manages Manchester United",
+   "kind": "club_manager",
+   "club": "newton-heath",
+   "person": "matt-busby-1911",
+   "source": "https://en.wikipedia.org/wiki/Matt_Busby"
+  },
+  {
+   "id": "M03",
+   "what": "Jock Stein manages Celtic (from 1965)",
+   "kind": "club_manager",
+   "club": "celtic",
+   "person": "jock-stein-1929",
+   "source": "https://en.wikipedia.org/wiki/Jock_Stein"
+  },
+  {
+   "id": "D01",
+   "what": "Liverpool are in the 1965-66 Football League First Division",
+   "kind": "club_in_edition",
+   "edition": "football-league-1965-66",
+   "club": "liverpool",
+   "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+  },
+  {
+   "id": "D02",
+   "what": "Boca Juniors are in the 1965 Argentine Primera Division",
+   "kind": "club_in_edition",
+   "edition": "argentine-primera-division-1965",
+   "club": "boca-juniors",
+   "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+  },
+  {
+   "id": "G08",
+   "what": "Hearts play at Tynecastle",
+   "kind": "ground_name",
+   "club": "heart-of-midlothian",
+   "ground": "tynecastle-park",
+   "name_contains": "Tynecastle",
+   "source": "https://en.wikipedia.org/wiki/Tynecastle_Park"
+  },
+  {
+   "id": "G09",
+   "what": "Hibernian play at Easter Road",
+   "kind": "ground_name",
+   "club": "hibernian",
+   "ground": "easter-road",
+   "name_contains": "Easter Road",
+   "source": "https://en.wikipedia.org/wiki/Easter_Road"
+  },
+  {
+   "id": "G10",
+   "what": "Aberdeen play at Pittodrie",
+   "kind": "ground_name",
+   "club": "aberdeen",
+   "ground": "pittodrie",
+   "name_contains": "Pittodrie",
+   "source": "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+  },
+  {
+   "id": "G11",
+   "what": "Dundee play at Dens Park",
+   "kind": "ground_name",
+   "club": "dundee",
+   "ground": "dens-park",
+   "name_contains": "Dens Park",
+   "source": "https://en.wikipedia.org/wiki/Dens_Park"
+  },
+  {
+   "id": "G12",
+   "what": "Kilmarnock play at Rugby Park",
+   "kind": "ground_name",
+   "club": "kilmarnock",
+   "ground": "rugby-park",
+   "name_contains": "Rugby Park",
+   "source": "https://en.wikipedia.org/wiki/Rugby_Park"
+  },
+  {
+   "id": "M04",
+   "what": "Scot Symon manages Rangers (1954-1967)",
+   "kind": "club_manager",
+   "club": "rangers",
+   "person": "scot-symon-1926",
+   "source": "https://en.wikipedia.org/wiki/Scot_Symon"
+  },
+  {
+   "id": "M05",
+   "what": "Tommy Walker manages Hearts (1951-1966)",
+   "kind": "club_manager",
+   "club": "heart-of-midlothian",
+   "person": "tommy-walker-1916",
+   "source": "https://en.wikipedia.org/wiki/Tommy_Walker_(footballer,_born_1915)"
+  },
+  {
+   "id": "M06",
+   "what": "Bob Shankly manages Hibernian (1965-1969)",
+   "kind": "club_manager",
+   "club": "hibernian",
+   "person": "bob-shankly-1918",
+   "source": "https://en.wikipedia.org/wiki/Bob_Shankly"
+  },
+  {
+   "id": "M07",
+   "what": "Eddie Turnbull manages Aberdeen (1965-1971)",
+   "kind": "club_manager",
+   "club": "aberdeen",
+   "person": "eddie-turnbull-1917",
+   "source": "https://en.wikipedia.org/wiki/Eddie_Turnbull"
+  },
+  {
+   "id": "M08",
+   "what": "Malky MacDonald manages Kilmarnock (second spell from 1 July 1965)",
+   "kind": "club_manager",
+   "club": "kilmarnock",
+   "person": "malky-macdonald-1922",
+   "source": "https://en.wikipedia.org/wiki/Malky_MacDonald"
+  },
+  {
+   "id": "M09",
+   "what": "Bobby Ancell manages Dundee (1965-1968)",
+   "kind": "club_manager",
+   "club": "dundee",
+   "person": "bobby-ancell-1919",
+   "source": "https://en.wikipedia.org/wiki/Bobby_Ancell"
+  },
+  {
+   "id": "D03",
+   "what": "Kilmarnock are in the 1965-66 Scottish First Division (finished third)",
+   "kind": "club_in_edition",
+   "edition": "scottish-league-1965-66",
+   "club": "kilmarnock",
+   "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One"
+  },
+  {
+   "id": "G13",
+   "what": "Boca Juniors play at La Bombonera (Estadio de Boca Juniors in 1965)",
+   "kind": "ground_name",
+   "club": "boca-juniors",
+   "ground": "boca-juniors-ground",
+   "name_contains": "Bombonera",
+   "source": "https://en.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+  },
+  {
+   "id": "G14",
+   "what": "River Plate play at the Monumental",
+   "kind": "ground_name",
+   "club": "river-plate-buenos-aires",
+   "ground": "river-plate-buenos-aires-ground",
+   "name_contains": "Monumental",
+   "source": "https://en.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
+  },
+  {
+   "id": "G15",
+   "what": "Racing Club play at El Cilindro, Avellaneda (Estadio Presidente Peron)",
+   "kind": "ground_name",
+   "club": "racing-club-avellaneda",
+   "ground": "racing-club-avellaneda-ground",
+   "name_contains": "Cilindro",
+   "source": "https://en.wikipedia.org/wiki/Estadio_Presidente_Per%C3%B3n"
+  },
+  {
+   "id": "G16",
+   "what": "Independiente play at La Doble Visera, Avellaneda (the 1928 ground, used to 2006)",
+   "kind": "ground_name",
+   "club": "club-atletico-independiente",
+   "ground": "club-atletico-independiente-ground",
+   "name_contains": "Doble Visera",
+   "source": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+  },
+  {
+   "id": "P09",
+   "what": "Antonio Rattin is a Boca Juniors man (1956-1970)",
+   "kind": "person_club",
+   "person": "antonio-rattin-1937",
+   "club": "boca-juniors",
+   "source": "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+  },
+  {
+   "id": "P10",
+   "what": "Ermindo Onega is a River Plate man (1957-1968)",
+   "kind": "person_club",
+   "person": "ermindo-onega-1940",
+   "club": "river-plate-buenos-aires",
+   "source": "https://en.wikipedia.org/wiki/Ermindo_Onega"
+  },
+  {
+   "id": "P11",
+   "what": "Luis Artime is at Independiente from 1965 or 1966 (infobox 1965-1967; text says 1966)",
+   "kind": "person_club",
+   "person": "luis-artime-1938",
+   "club": "club-atletico-independiente",
+   "source": "https://en.wikipedia.org/wiki/Luis_Artime"
+  },
+  {
+   "id": "P12",
+   "what": "Roberto Perfumo is a Racing Club man (1962-1970)",
+   "kind": "person_club",
+   "person": "roberto-perfumo-1942",
+   "club": "racing-club-avellaneda",
+   "source": "https://en.wikipedia.org/wiki/Roberto_Perfumo"
+  },
+  {
+   "id": "Q07",
+   "what": "Antonio Rattin is a holding midfielder (half-back)",
+   "kind": "person_position",
+   "person": "antonio-rattin-1937",
+   "club": "boca-juniors",
+   "any_of": [
+    "half-back",
+    "wing-half",
+    "centre-half"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+  },
+  {
+   "id": "Q08",
+   "what": "Roberto Perfumo is a defender (centre-half or half-back)",
+   "kind": "person_position",
+   "person": "roberto-perfumo-1942",
+   "club": "racing-club-avellaneda",
+   "any_of": [
+    "centre-half",
+    "half-back",
+    "full-back"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Roberto_Perfumo"
+  },
+  {
+   "id": "M10",
+   "what": "Osvaldo Zubeldia manages Estudiantes (1965-1970)",
+   "kind": "club_manager",
+   "club": "estudiantes-la-plata",
+   "person": "osvaldo-zubeldia-1926",
+   "source": "https://en.wikipedia.org/wiki/Osvaldo_Zubeld%C3%ADa"
+  },
+  {
+   "id": "M11",
+   "what": "Juan Jose Pizzuti manages Racing Club (from 1965 to 1969)",
+   "kind": "club_manager",
+   "club": "racing-club-avellaneda",
+   "person": "juan-jose-pizzuti-1911",
+   "source": "https://en.wikipedia.org/wiki/Juan_Jos%C3%A9_Pizzuti"
+  },
+  {
+   "id": "M12",
+   "what": "Renato Cesarini manages River Plate (1965-66)",
+   "kind": "club_manager",
+   "club": "river-plate-buenos-aires",
+   "person": "renato-cesarini-1916",
+   "source": "https://en.wikipedia.org/wiki/Renato_Cesarini"
+  },
+  {
+   "id": "M13",
+   "what": "Nestor Rossi manages Boca Juniors (1965-66)",
+   "kind": "club_manager",
+   "club": "boca-juniors",
+   "person": "nestor-rossi-1911",
+   "source": "https://en.wikipedia.org/wiki/N%C3%A9stor_Rossi"
+  },
+  {
+   "id": "M14",
+   "what": "Manuel Giudice manages Independiente (1963-1966)",
+   "kind": "club_manager",
+   "club": "club-atletico-independiente",
+   "person": "manuel-giudice-1919",
+   "source": "https://en.wikipedia.org/wiki/Manuel_Gi%C3%BAdice"
+  },
+  {
+   "id": "G17",
+   "what": "Arsenal play at Highbury (1913-2006)",
+   "kind": "ground_name",
+   "club": "royal-arsenal",
+   "ground": "highbury",
+   "name_contains": "Highbury",
+   "source": "https://en.wikipedia.org/wiki/Highbury"
+  },
+  {
+   "id": "G18",
+   "what": "Sheffield Wednesday play at Hillsborough (opened 1899)",
+   "kind": "ground_name",
+   "club": "sheffield-wednesday",
+   "ground": "owlerton-hillsborough",
+   "name_contains": "Hillsborough",
+   "source": "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+  },
+  {
+   "id": "G19",
+   "what": "Birmingham City play at St Andrew's (since 1906)",
+   "kind": "ground_name",
+   "club": "small-heath",
+   "ground": "st-andrews-birmingham",
+   "name_contains": "St Andrew",
+   "source": "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+  },
+  {
+   "id": "G20",
+   "what": "Leeds United play at Elland Road (since 1919)",
+   "kind": "ground_name",
+   "club": "leeds-united",
+   "ground": "elland-road",
+   "name_contains": "Elland Road",
+   "source": "https://en.wikipedia.org/wiki/Elland_Road"
+  },
+  {
+   "id": "M15",
+   "what": "Don Revie manages Leeds United (March 1961 to 1974)",
+   "kind": "club_manager",
+   "club": "leeds-united",
+   "person": "don-revie-1915",
+   "source": "https://en.wikipedia.org/wiki/Don_Revie"
+  },
+  {
+   "id": "M16",
+   "what": "Matt Gillies manages Leicester City (1958-1968)",
+   "kind": "club_manager",
+   "club": "leicester-fosse",
+   "person": "matt-gillies-1911",
+   "source": "https://en.wikipedia.org/wiki/Matt_Gillies"
+  },
+  {
+   "id": "M17",
+   "what": "Harry Catterick manages Everton (1961-1973)",
+   "kind": "club_manager",
+   "club": "everton",
+   "person": "harry-catterick-1917",
+   "source": "https://en.wikipedia.org/wiki/Harry_Catterick"
+  },
+  {
+   "id": "M18",
+   "what": "Alf Ramsey manages England, not a club: no club has him as manager in 1965-66 (left Ipswich 1963)",
+   "kind": "person_not_manager",
+   "person": "alf-ramsey-1920",
+   "source": "https://en.wikipedia.org/wiki/Alf_Ramsey"
+  },
+  {
+   "id": "P13",
+   "what": "Billy Bremner is a Leeds United man (1960-1976)",
+   "kind": "person_club",
+   "person": "billy-bremner-1942",
+   "club": "leeds-united",
+   "source": "https://en.wikipedia.org/wiki/Billy_Bremner"
+  },
+  {
+   "id": "P14",
+   "what": "Gordon Banks is a Leicester City man (1959-1967)",
+   "kind": "person_club",
+   "person": "gordon-banks-1937",
+   "club": "leicester-fosse",
+   "source": "https://en.wikipedia.org/wiki/Gordon_Banks"
+  },
+  {
+   "id": "P15",
+   "what": "Roger Hunt is a Liverpool man (1958-1969)",
+   "kind": "person_club",
+   "person": "roger-hunt-1938",
+   "club": "liverpool",
+   "source": "https://en.wikipedia.org/wiki/Roger_Hunt"
+  },
+  {
+   "id": "P16",
+   "what": "Ray Wilson is an Everton man (1964-1969)",
+   "kind": "person_club",
+   "person": "ray-wilson-1934",
+   "club": "everton",
+   "source": "https://en.wikipedia.org/wiki/Ray_Wilson_(English_footballer)"
+  },
+  {
+   "id": "Q09",
+   "what": "Billy Bremner is a midfielder",
+   "kind": "person_position",
+   "person": "billy-bremner-1942",
+   "club": "leeds-united",
+   "any_of": [
+    "half-back",
+    "wing-half",
+    "inside-right",
+    "inside-left"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Billy_Bremner"
+  },
+  {
+   "id": "Q10",
+   "what": "Gordon Banks is a goalkeeper",
+   "kind": "person_position",
+   "person": "gordon-banks-1937",
+   "club": "leicester-fosse",
+   "any_of": [
+    "goalkeeper"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gordon_Banks"
+  },
+  {
+   "id": "Q11",
+   "what": "Roger Hunt is a forward",
+   "kind": "person_position",
+   "person": "roger-hunt-1938",
+   "club": "liverpool",
+   "any_of": [
+    "forward",
+    "centre-forward",
+    "striker",
+    "inside-right",
+    "inside-left",
+    "right-wing",
+    "left-wing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Roger_Hunt"
+  },
+  {
+   "id": "Q12",
+   "what": "Ray Wilson is a left-back",
+   "kind": "person_position",
+   "person": "ray-wilson-1934",
+   "club": "everton",
+   "any_of": [
+    "full-back"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ray_Wilson_(English_footballer)"
+  }
+ ]
+}

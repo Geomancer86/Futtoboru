@@ -14,7 +14,11 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.recruitment.Approach;
+import com.rndmodgames.futtoboru.engine.club.BoardTraits;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.finances.TransferBudget;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetail;
@@ -72,7 +76,7 @@ public final class AiOffers {
                 continue;
             }
             RandomSource rng = root.fork("recruit:offer:" + CandidateSources.clubKey(rival) + ":" + day);
-            if (rng.nextDouble() >= OFFER_A_WEEK) {
+            if (rng.nextDouble() >= OFFER_A_WEEK * TransferBudget.bidRate(game, rival, DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null)) { // GP-09b: the manager's trait
                 continue;
             }
             bid(game, rival, now, rng, root);
@@ -95,9 +99,28 @@ public final class AiOffers {
         if (targets.isEmpty()) {
             return null;
         }
-        targets.sort(Comparator.comparingDouble((Target t) -> -t.ability()).thenComparing(t -> t.man().getId()));
+        rank(rival, targets, day);
         Target t = targets.get(rng.nextInt(Math.min(Poaching.LOOKS_AT, targets.size())));
         return offer(game, rival, t, now, root);
+    }
+
+    /** an AI manager of this trait looks younger (GAPS-1; the trait's name is data in {@link BoardTraits#MANAGER}) */
+    public static final String YOUTH_MINDED = "youth-minded";
+    /** a youth-minded manager adds this much ability (0-1 scale) for each year a man is under {@link #YOUTH_PIVOT} (placeholder, D30) */
+    static final double YOUTH_AGE_WEIGHT = 0.01;
+    /** the age above which a youth-minded manager's weight is nil (placeholder) */
+    static final int YOUTH_PIVOT = 30;
+
+    /** the target's worth to {@code rival}: his ability, and a youth-minded manager's lean to younger men */
+    static double appeal(Club rival, Target t, LocalDate day) {
+        double youth = YOUTH_MINDED.equals(BoardTraits.managerOf(rival))
+                ? YOUTH_AGE_WEIGHT * Math.max(0, YOUTH_PIVOT - ContractTerms.age(t.man(), day)) : 0;
+        return t.ability() + youth;
+    }
+
+    /** sorts the targets best first by {@link #appeal}, lowest man id on a tie */
+    static void rank(Club rival, List<Target> targets, LocalDate day) {
+        targets.sort(Comparator.comparingDouble((Target t) -> -appeal(rival, t, day)).thenComparing(t -> t.man().getId()));
     }
 
     /** the men of other clubs {@code rival} needs and could bid for on the day */
@@ -168,6 +191,11 @@ public final class AiOffers {
                 : OpenBid.aiFee(game, rival, own, p, day, root);
         if (fee == null || fee <= 0 || TransferFees.overCap(rival, own, fee, day)
                 || !TransferFees.affords(rival, offered * 12, fee)) {
+            return null;
+        }
+        if (TransferBudget.verdict(game, rival, Shortlists.pounds(fee), // GP-09b: an AI chairman holds his purse too
+                DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null)
+                == TransferBudget.Verdict.REFUSE) {
             return null;
         }
         String why = why(rival, own, p, t.need(), t.place(), fee, day);

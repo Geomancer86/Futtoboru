@@ -9,6 +9,8 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.UnrestRequest;
 import com.rndmodgames.futtoboru.engine.career.DressingRoom;
+import com.rndmodgames.futtoboru.engine.club.BoardTraits;
+import com.rndmodgames.futtoboru.engine.recruitment.AiOffers;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease;
@@ -57,6 +59,9 @@ public final class TransferRequests {
     static final double LIST_GAIN = 3.0;
     /** An AI secretary keeps a man ranked in the squad's best this many (placeholder). */
     static final int AI_KEEP_TOP = 8;
+
+    /** A youth-minded AI manager refuses to list a man under this age (placeholder, D30). */
+    static final int YOUTH_KEEP_UNDER = 21;
 
     public static final String ROOM_SOURCE = "transfer_refused";
     public static final String CROWD_CAUSE = "transfer_refused";
@@ -124,6 +129,11 @@ public final class TransferRequests {
     public static UnrestRequests.Answer advise(SaveGame game, Club club, Player p) {
         if (club == null || p == null) {
             return UnrestRequests.Answer.VOID;
+        }
+        if (club.getPlayers() != null && AiOffers.YOUTH_MINDED.equals(BoardTraits.managerOf(club)) && game != null
+                && game.getGameDate() != null
+                && ContractTerms.age(p, game.getGameDate().toLocalDate()) < YOUTH_KEEP_UNDER) {
+            return UnrestRequests.Answer.REFUSE; // GAPS-1: a youth-minded manager keeps his young men
         }
         boolean spare = club.getPlayers().size() > MidSeasonRelease.MIN_MEN + 1 && rank(club, p) >= AI_KEEP_TOP;
         if (!spare) {

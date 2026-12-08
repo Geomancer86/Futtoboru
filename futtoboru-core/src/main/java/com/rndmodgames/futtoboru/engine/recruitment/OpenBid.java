@@ -11,6 +11,9 @@ import com.rndmodgames.futtoboru.data.recruitment.Approach;
 import com.rndmodgames.futtoboru.data.recruitment.Registration;
 import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
 import com.rndmodgames.futtoboru.engine.finances.BookMoney;
+import com.rndmodgames.futtoboru.engine.finances.TransferBudget;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -45,7 +48,7 @@ public final class OpenBid {
 
     /** how a seller answered */
     public enum Outcome {
-        ACCEPTED, COUNTER, REFUSED, WILL_NOT_SELL, NO_FEE, CANNOT_PAY, BARRED, GONE
+        ACCEPTED, COUNTER, REFUSED, WILL_NOT_SELL, NO_FEE, CANNOT_PAY, BARRED, GONE, OVER_BUDGET
     }
 
     /** the seller's mood on the day: reads its money against the price */
@@ -181,6 +184,12 @@ public final class OpenBid {
             return reply(game, buyer, now, name, new Answer(Outcome.CANNOT_PAY, null, null,
                     LanguageModLoader.format(KEY + "cannot_pay", name)));
         }
+        // GP-09b: the chairman holds the purse; a bid far past it is not made (an accepted counter is settled the same way)
+        GameData budgetData = DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null;
+        if (TransferBudget.verdict(game, buyer, Shortlists.pounds(offerPence), budgetData) == TransferBudget.Verdict.REFUSE) {
+            return reply(game, buyer, now, name, new Answer(Outcome.OVER_BUDGET, null, null,
+                    LanguageModLoader.format(KEY + "over_budget", buyer.getName(), name)));
+        }
         String money = TransferMoney.sellerText(buyer, seller, offerPence, day);
         int[] counter = new int[1];
         Outcome o;
@@ -228,6 +237,10 @@ public final class OpenBid {
      */
     static boolean register(SaveGame game, Approach a, Club buyer, Club seller, Player p, LocalDateTime now) {
         LocalDate today = now.toLocalDate();
+        if (a.getFeePence() != null && a.getFeePence() > 0) { // GP-09b: the buyer's purse is spent, the seller's gets a share back
+            TransferBudget.settle(game, buyer, seller, Shortlists.pounds(a.getFeePence()),
+                    DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null);
+        }
         a.setStatus(Approach.LEFT);
         a.setReleased(true);
         int season = CandidatePools.poolSeason(game, today);

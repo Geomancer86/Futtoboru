@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.ui;
 
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.scenes.scene2d.Touchable;
+import com.badlogic.gdx.scenes.scene2d.ui.Cell;
 import com.badlogic.gdx.scenes.scene2d.ui.Image;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.badlogic.gdx.utils.Align;
@@ -28,6 +29,8 @@ public final class Scoreboard extends VisTable {
 
     private final VisLabel score = new WrapLabel();
     private final VisLabel clock = new WrapLabel();
+    private Cell<?> homeCell;
+    private Cell<?> awayCell;
 
     /**
      * @param homeKit the home shirt colour, null when unknown (the neutral grey then)
@@ -46,7 +49,7 @@ public final class Scoreboard extends VisTable {
         pad(UiTheme.space("xs"), UiTheme.space("sm"), UiTheme.space("xs"), UiTheme.space("sm"));
         setTouchable(Touchable.disabled);
         float chip = UiTheme.size("scoreboard.chip");
-        add(name(homeName, Align.right)).width(nameW).right();
+        homeCell = add(name(homeName, Align.right)).width(nameW).right();
         add(chip(homeKit)).size(chip).padLeft(UiTheme.space("xs")).padRight(UiTheme.space("xs"));
         VisTable centre = new VisTable();
         score.setColor(UiTheme.color(INK));
@@ -58,7 +61,15 @@ public final class Scoreboard extends VisTable {
         centre.add(clock).growX();
         add(centre).width(UiTheme.size("scoreboard.centre.w"));
         add(chip(awayKit)).size(chip).padLeft(UiTheme.space("xs")).padRight(UiTheme.space("xs"));
-        add(name(awayName, Align.left)).width(nameW).left();
+        awayCell = add(name(awayName, Align.left)).width(nameW).left();
+    }
+
+    /** MATCH-UX-8: shrinks the names so the strip is no wider than {@code width} (the room over the pitch), at every size */
+    public void fitTo(float width) {
+        float nameW = nameWidthFor(width);
+        homeCell.width(nameW);
+        awayCell.width(nameW);
+        invalidateHierarchy();
     }
 
     /** the score and the clock line (from {@link #clockText}, or a tag such as "REPLAY") */

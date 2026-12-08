@@ -183,7 +183,7 @@ public final class IndexActorSprites implements ActorSprites {
                     kits.awayChange() == KitColours.Change.NEUTRAL ? kits.neutral() : -1);
             loadLooks(atlas, 1, s);
             mud[s] = load(atlas, index.ofKind("overlay", s));
-            for (String kind : new String[] { "officials", "people", "ball", "crowd", "touchline" }) {
+            for (String kind : new String[] { "officials", "people", "ball", "crowd", "touchline", HawkerArt.KIND }) {
                 byKind.computeIfAbsent(kind, k -> new Loaded[3])[s] = load(atlas, index.ofKind(kind, s));
             }
         }

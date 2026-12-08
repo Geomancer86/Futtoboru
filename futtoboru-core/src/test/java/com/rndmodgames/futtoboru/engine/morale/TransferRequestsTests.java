@@ -91,6 +91,30 @@ class TransferRequestsTests extends BaseTest {
         assertFalse(r.isOpen());
     }
 
+    /** GAPS-1: a youth-minded AI manager keeps an under-21 requester that a cautious one would list */
+    @Test
+    void aYouthMindedClubKeepsAnUnder21RequesterACautiousOneLists() {
+        Club ai = game.getAllClubs().stream().filter(c -> c != preston && c.getPlayers().size() > 13).findFirst()
+                .orElseThrow();
+        Player spare = null;
+        for (Player p : ai.getPlayers()) {
+            if (TransferRequests.rank(ai, p) == ai.getPlayers().size() - 1) {
+                spare = p;
+            }
+        }
+        spare.getPerson().setBirthDate(game.getGameDate().minusYears(19));
+        if (ai.getBoard() == null) {
+            ai.setBoard(new com.rndmodgames.futtoboru.data.BoardBook());
+        }
+        ai.getBoard().setManagerTrait("cautious");
+        // the dressing room must not hold the line: a cautious club lists a spare man
+        UnrestRequests.Answer cautious = TransferRequests.advise(game, ai, spare);
+        ai.getBoard().setManagerTrait(com.rndmodgames.futtoboru.engine.recruitment.AiOffers.YOUTH_MINDED);
+        assertEquals(UnrestRequests.Answer.REFUSE, TransferRequests.advise(game, ai, spare));
+        spare.getPerson().setBirthDate(game.getGameDate().minusYears(25));
+        assertEquals(cautious, TransferRequests.advise(game, ai, spare), "a man of 25 is judged as any other");
+    }
+
     @Test
     void anAiClubListsAManItCanSpareAndRefusesAKeyMan() {
         Club ai = game.getAllClubs().stream().filter(c -> c != preston && c.getPlayers().size() > 13).findFirst()

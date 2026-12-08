@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.engine.finances;
 
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubEconomy;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.fans.Supporters;
@@ -33,9 +35,43 @@ public final class LeagueGate {
         if (match == null || match.getMatchType() == null || match.getMatchType() != Match.LEAGUE_MATCH) {
             return mood;
         }
+        double members = membersShare(game, match);
+        if (members > 0) {
+            return mood * members; // CAL-GATE65b: the club's own pull, not the ground's share
+        }
         return mood * (isOtherLeague(game, Leagues.ofMatchCompetition(game, match.getCompetitionId()))
                 ? ALLIANCE_CROWD : 1.0);
     }
+
+    /**
+     * CAL-GATE65b: from a season whose economy row carries a League crowd curve ({@code economy.json}
+     * {@code leagueCrowdScale}, {@code leagueCrowdPull}, {@code leagueCrowdLevels}; 1965-66 on), a League match draws
+     * the crowd of the home club's own members' money ({@link Club#getSubscriptions()}: the bigger the following, the
+     * bigger the gate) and its division's level, not a share of its ground. Returned as the factor on the day's sale
+     * that makes the week's expected sale ({@link GateBook#SELLING_DAYS} days drawn evenly between the day's minimum
+     * and maximum) come to that crowd; the ground still caps it. 0 (no curve, no members' money, no ground): the
+     * older rule stands, so the 1888 era moves no number.
+     */
+    static double membersShare(SaveGame game, Match match) {
+        Club home = game != null && match.getHomeClubId() != null ? game.getClubById(match.getHomeClubId()) : null;
+        if (home == null || home.getSubscriptions() == null || home.getStadium() == null
+                || home.getStadium().getCapacity() == null || home.getStadium().getCapacity() <= 0
+                || match.getMatchDateTime() == null) {
+            return 0;
+        }
+        ClubEconomy economy = ClubEconomies.of(game, home, match.getMatchDateTime().toLocalDate());
+        League league = Leagues.ofMatchCompetition(game, match.getCompetitionId());
+        double crowd = economy.leagueCrowd(home.getSubscriptions(),
+                Leagues.levelOf(game, league != null ? league : Leagues.of(game, home)));
+        if (crowd <= 0) {
+            return 0;
+        }
+        double perShare = GateBook.SELLING_DAYS / 2.0 * (SALE_MIN_PER_DAY + home.getStadium().getCapacity() / 7.0);
+        return crowd / perShare;
+    }
+
+    /** the least a League match sells a day at a full share ({@code MatchScheduler}, {@link GateBook#forecast}) */
+    static final int SALE_MIN_PER_DAY = 20;
 
     /** @return the share a home league match of a club in {@code league} draws (the committee's means) */
     public static double crowdFactor(SaveGame game, League league) {

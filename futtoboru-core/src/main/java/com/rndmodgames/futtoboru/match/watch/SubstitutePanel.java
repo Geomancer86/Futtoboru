@@ -57,6 +57,8 @@ public final class SubstitutePanel extends VisTable {
     private String waitingKey;
     private boolean picking;
     private int built = -1; // 0 hidden, 1 shown
+    /** MATCH-UX-5: "Substitute 0/1" and the laws' why, read from the era's rules (null: the plain button) */
+    private SubCount count;
 
     public SubstitutePanel(String ink, String soft, Listener listener) {
         super(true);
@@ -91,6 +93,11 @@ public final class SubstitutePanel extends VisTable {
             }
         });
         refresh(SubstituteMenu.HIDDEN, null);
+    }
+
+    /** MATCH-UX-5: the count the button reads and the laws' why shown as its second line when nothing else is said */
+    void setCount(SubCount next) {
+        this.count = next;
     }
 
     /** the Substitute button */
@@ -148,9 +155,14 @@ public final class SubstitutePanel extends VisTable {
         }
         boolean open = state.open() && waitingKey == null;
         button.setDisabled(!open && !picking);
+        String text = count != null ? count.label() : LanguageModLoader.getValue("watch_sub_button");
+        if (!text.equals(String.valueOf(button.getText()))) {
+            button.setText(text);
+        }
         String line = waitingKey != null ? LanguageModLoader.getValue(waitingKey)
                 : state.line() != null ? state.line() // CONT-12: the competition's own why
-                : state.why() != null ? LanguageModLoader.getValue(SubstituteMenu.whyKey(state.why())) : "";
+                : state.why() != null ? LanguageModLoader.getValue(SubstituteMenu.whyKey(state.why()))
+                : count != null ? count.why() : ""; // MATCH-UX-5: the laws' why as the second line
         if (!line.equals(String.valueOf(why.getText()))) {
             why.setText(line);
             why.invalidateHierarchy();

@@ -676,10 +676,14 @@ public final class InstantMatchEngine implements MatchEngine {
 
         // CAL65-FIX: the post-war strength exponent (CAL-00's before 1946)
         double exponent = EraScoring.strengthExponent(fixture, STRENGTH_EXPONENT);
-        int homeGoals = generateScore(homeAttack, awayDefence, share * homeWord, MAX_GOALS - homeBefore, exponent,
-                random);
-        int awayGoals = generateScore(awayAttack, homeDefence, share * awayWord, MAX_GOALS - awayBefore, exponent,
-                random);
+        // CAL-65d: the era's draw pull on the score so far (0 before 1946 and at kick-off: the half bit for bit)
+        double pull = homeBefore == awayBefore ? 0.0 : EraScoring.drawPull(fixture);
+        double homePull = pull == 0.0 ? 1.0 : homeBefore > awayBefore ? 1.0 - pull : 1.0 + pull;
+        double awayPull = pull == 0.0 ? 1.0 : awayBefore > homeBefore ? 1.0 - pull : 1.0 + pull;
+        int homeGoals = generateScore(homeAttack, awayDefence, share * homeWord * homePull, MAX_GOALS - homeBefore,
+                exponent, random);
+        int awayGoals = generateScore(awayAttack, homeDefence, share * awayWord * awayPull, MAX_GOALS - awayBefore,
+                exponent, random);
         // SUB-03: the eleven at the end of the half (a substitute who came on in it may score; the man he replaced not)
         List<Long> homeScorers = scorers(home.sheetAt(to), home.club, home.injuries, to, homeGoals, random);
         List<Long> awayScorers = scorers(away.sheetAt(to), away.club, away.injuries, to, awayGoals, random);
