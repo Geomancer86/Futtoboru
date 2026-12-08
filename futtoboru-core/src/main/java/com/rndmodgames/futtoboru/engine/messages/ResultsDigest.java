@@ -75,6 +75,11 @@ public final class ResultsDigest {
 
     /** "FA Cup: Preston North End 3, Bolton Wanderers 1" */
     static String line(SaveGame game, Match match, Club home, Club away) {
+        if (match.getWalkoverClubId() != null) { // FIX-LINDEBT3: "FA Cup: Linfield scratched: ... could not meet the fare"
+            boolean homeThrough = home != null && match.getWalkoverClubId().equals(home.getId());
+            return com.rndmodgames.futtoboru.engine.cup.CupScratch.line(competitionName(game, match),
+                    homeThrough ? home : away, homeThrough ? away : home);
+        }
         return LanguageModLoader.format("results_digest_line", competitionName(game, match), nameOf(home),
                 match.getHomeGoals(), nameOf(away), match.getAwayGoals());
     }

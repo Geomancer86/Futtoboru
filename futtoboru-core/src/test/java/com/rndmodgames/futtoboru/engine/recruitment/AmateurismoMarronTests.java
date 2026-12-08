@@ -226,6 +226,39 @@ class AmateurismoMarronTests extends BaseTest {
         assertEquals(Set.of(UnderTheTable.FINE, UnderTheTable.POINTS, UnderTheTable.BAN), verdicts);
     }
 
+    /**
+     * FIX-LINDEBT3 (D31): an AI club's points verdict is the record of its table's deduction: the case is kept a year
+     * (pruned after {@code PRUNE_DAYS} before, the table stood below its matches with no sanction on record; a league
+     * may play past the contracts' 30 April); a fine is pruned as before.
+     */
+    @Test
+    void aPointsVerdictStaysOnRecordAYear() {
+        Club a = club(1, "argentina", 14, 10f);
+        Club b = club(2, "argentina", 14, 15f);
+        Club mine = club(3, "argentina", 14, 10f);
+        SaveGame g = game(mine, a, b);
+        LocalDateTime made = LocalDateTime.of(1893, 9, 4, 4, 0);
+        UnderTheTable points = new UnderTheTable(1L, 2L, 205L, UnderTheTable.LURE, UnderTheTable.MONEY, 0, made);
+        points.setStatus(UnderTheTable.JOINED);
+        points.setInquiry(made.plusDays(7));
+        points.setVerdict(UnderTheTable.POINTS);
+        UnderTheTable fine = new UnderTheTable(1L, 2L, 206L, UnderTheTable.LURE, UnderTheTable.MONEY, 0, made);
+        fine.setStatus(UnderTheTable.JOINED);
+        fine.setInquiry(made.plusDays(7));
+        fine.setVerdict(UnderTheTable.FINE);
+        g.getUnderTheTable().add(points);
+        g.getUnderTheTable().add(fine);
+        RandomSource root = RandomSource.seeded(1L);
+        LocalDateTime later = made.plusDays(7 + AmateurismoMarron.PRUNE_DAYS + 7); // a Monday in the season
+        AmateurismoMarron.daily(g, later.plusDays(1), root);
+        assertTrue(g.getUnderTheTable().contains(points), "the deduction stays on record while its season runs");
+        assertFalse(g.getUnderTheTable().contains(fine), "a fine goes as before");
+        AmateurismoMarron.daily(g, LocalDateTime.of(1894, 5, 8, 4, 0), root);
+        assertTrue(g.getUnderTheTable().contains(points), "still there in May: a league may play into it");
+        AmateurismoMarron.daily(g, LocalDateTime.of(1894, 9, 18, 4, 0), root);
+        assertFalse(g.getUnderTheTable().contains(points), "gone a year after the verdict");
+    }
+
     @Test
     void aHumanClubIsWarnedAndMayKeepItsMan() {
         Club lomas = club(1, "argentina", 14, 10f);

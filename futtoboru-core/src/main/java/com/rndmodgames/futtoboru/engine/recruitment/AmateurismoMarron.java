@@ -328,6 +328,10 @@ public final class AmateurismoMarron {
         game.getUnderTheTable().removeIf(c -> !c.isOpen() && (c.getInquiry() == null || c.getVerdict() != null)
                 && !(c.isCoach() && UnderTheTable.GIVEN.equals(c.getStatus()))
                 && c.getMade() != null && last(c).plusDays(PRUNE_DAYS).isBefore(day)
+                // FIX-LINDEBT3 (D31): a points verdict is the record of the table's deduction: kept a year, past its
+                // league's season whatever the calendar (pruned earlier, the table stood below its matches with no
+                // sanction on record)
+                && !(UnderTheTable.POINTS.equals(c.getVerdict()) && !last(c).plusYears(1).isBefore(day))
                 && !Shortlists.isHuman(game, game.getClubById(c.getClub()))
                 && !Shortlists.isHuman(game, game.getClubById(c.getOtherClub())));
     }
