@@ -1164,6 +1164,18 @@ MANAGER_IDENTITIES = [
      "why": "Roberto Resquín, b. 1 January 1929 Caballito; the es article, reached from the es category of San Lorenzo coaches, lists San Lorenzo '(65, 77 y 78)' (the AFA prints him rounds 5-14, 9 May - 27 Jun)"},
     {"old": "vicente-de-la-mata-1914", "do": "unconfirmed",
      "why": "es 'Vicente de la Mata' (b. 1918-01-15, staged as vicente-de-la-mata-1918) lists Independiente staff roles without years and no 1965 coaching: not tied"},
+    # ARG-DEDUPE65 (WS PM): two -u men settled on a club-history page that itself names the club in 1965; `first`: the page leads the sources
+    {"old": "antonio-mario-imbelloni-u", "do": "confirm", "born": "1924-08-25", "first": True,
+     "article": "https://laferropedia.com/persona/antonio-mario-imbelloni-di-leo/", "site": "laferropedia.com profile",
+     "why": "Antonio Mario Imbelloni Di Leo, b. 25 August 1924 Gerli; the profile states 'en 1965, a Independiente' and its full name is the AFA print; "
+            "the date is the one his en.wikipedia article also gives; note: the en article omits Independiente; confidence unverified"},
+    {"old": "geronimo-diaz-u", "do": "confirm", "born": "1905-10-13", "article": "https://cunadeases.com/2021/10/13/geronimo-diaz-el-oso/",
+     "site": "cunadeases.com (Newell's history) profile",
+     "why": "Gerónimo Díaz 'el Oso', b. 13 October 1905 Barrancas as printed; the page names Newell's in 1965 ('En 1965 regresa al Club la Bruja Raúl Belén, "
+            "y el Oso Díaz comienza a mermar su participación', replaced by Celli) after his return for the 1964 tournament"},
+    {"old": "antonio-faldutti-u", "do": "note",
+     "why": "club-page evidence (cap.org.ar / El Gráfico 1965): at Platense from 22 Aug 1964, aged 36 in 1965; the birth year is NOT computed from that, "
+            "the placeholder birth stays and the id stays -u"},
 ]
 
 
@@ -1187,6 +1199,13 @@ def apply_manager_identities(staging: Path = STAGING, write: bool = True, anchor
             continue
         p = by_id[old]
         stem = re.sub(r"-(\d{4}|u)$", "", old)
+        if s["do"] == "note":
+            tag = f" ARG-DEDUPE65 note: {s['why']}."
+            if tag not in p.get("notes", ""):
+                p["notes"] = (p.get("notes", "") + tag).strip()
+                if write:
+                    st.write_people(staging / "people.json", people)
+            continue
         if s["do"] == "link":
             k = by_id[s["keep"]]
             for u in (s["article"], AFA_PDF):
@@ -1204,8 +1223,8 @@ def apply_manager_identities(staging: Path = STAGING, write: bool = True, anchor
         if s["do"] == "confirm":
             base = f"{stem}-{s['born'][:4]}"
             p["born"], p["confidence"] = s["born"], "unverified"
-            p["sources"] = list(p["sources"]) + [s["article"]]
-            p["notes"] = (p.get("notes", "") + f" VERIFY-STAFF65b: identity checked on his own es.wikipedia article {s['article']} "
+            p["sources"] = ([s["article"]] + list(p["sources"])) if s.get("first") else list(p["sources"]) + [s["article"]]
+            p["notes"] = (p.get("notes", "") + f" VERIFY-STAFF65b: identity checked on his own {s.get('site', 'es.wikipedia article')} {s['article']} "
                           f"reached by a link; {s['why']}. Birth {s['born']} replaces the seeded placeholder; id year corrected from {old}.").strip()
         elif s["do"] == "rename_u":
             base = f"{stem}-u"
@@ -1222,7 +1241,7 @@ def apply_manager_identities(staging: Path = STAGING, write: bool = True, anchor
         taken.add(new)
         p["id"] = new
         mapping[old] = new
-        rows.append({"keep": new, "drop": old, "confidence": "certain", "sources": list(p["sources"][-1:]), "applied": True,
+        rows.append({"keep": new, "drop": old, "confidence": "certain", "sources": [s["article"]] if s.get("article") else list(p["sources"][-1:]), "applied": True,
                      "notes": f"VERIFY-STAFF65b: same man; the seeded birth year in the id was no source ({s['do']})."})
     if write and mapping:
         st.write_people(staging / "people.json", [p for p in people if p["id"] not in gone])
@@ -1251,6 +1270,9 @@ def main(argv=None) -> int:
     sm = apply_squad_men(write=not a.dry_run)
     print(f"ARG65-SQ-LINK dupes merged: {apply_dupe_links(write=not a.dry_run)}")
     print(f"ground names (RP-ARG65G): {apply_ground_names(write=not a.dry_run)}")
+    import dedupe_same_man  # noqa: E402  ARG-DEDUPE65: the same-man rules run after every fill, so a re-fill keeps the links
+    dd = dedupe_same_man.apply(STAGING, write=not a.dry_run)
+    print(f"ARG-DEDUPE65: {len(dd['linked'])} same-man links, {len(dd['near'])} near-misses")
     print(f"{SQ_TAG}: {len(sm['added'])} new men, {len(sm['linked'])} linked, {len(sm['retired'])} fillers retired, {len(sm['held'])} held")
     for c, p, tw, srcs in sm.get("relinked", []):
         print(f"  linked {c}: {p} -> {tw} (+ {' + '.join(srcs)})")

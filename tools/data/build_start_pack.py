@@ -280,6 +280,9 @@ def dedupe_aliases(staging: Path, ids_doc, loaded: set, prev_aliases: dict) -> d
             continue
         if d.get("keep") and d.get("drop") and d["keep"] != d["drop"]:
             pairs[d["drop"]] = d["keep"]
+    for a_old, a_new in list((prev_aliases or {}).items()):  # ARG-DEDUPE65: a merge row names the id as staged (-1865); the pack numbered its alias target
+        if a_old in pairs and a_new not in pairs and a_new not in loaded:
+            pairs[a_new] = pairs[a_old]
     for old in numbered:
         if old in loaded or old in out or old not in pairs:
             continue

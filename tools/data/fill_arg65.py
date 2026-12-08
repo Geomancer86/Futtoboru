@@ -158,6 +158,9 @@ def main(argv=None) -> int:
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     res = fill(to=a.to, write=not a.dry_run)
+    import dedupe_same_man  # noqa: E402  ARG-DEDUPE65: a re-fill keeps the same-man links
+    dd = dedupe_same_man.apply(dedupe_same_man.STAGING, write=not a.dry_run)
+    print(f"ARG-DEDUPE65: {len(dd['linked'])} same-man links")
     print(f"{len(res)} clubs, {sum(n for _k, n in res.values())} men generated, "
           f"{sum(1 for _k, n in res.values() if n)} clubs topped up")
     return 0
