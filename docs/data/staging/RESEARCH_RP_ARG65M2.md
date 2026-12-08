@@ -30,3 +30,8 @@ Also read: es Wikipedia "Juan José Pizzuti" (Racing: "En septiembre de 1965 asu
 - es "Campeonato de Primera División de Argentina 1965", "Temporada 1965 del Racing Club", "Anexo:Temporada 1965 del Racing Club": 404. es "Nicolás Palma" is a different (Chilean) person. WebSearch "Remigio Irondo" Racing 1965 returned nothing usable.
 - Not searched: newspaper archives (La Nación, Clarín), club history sites for the day-level appointments; they would only refine the day inside the bounds above.
 - No Wikidata, no curl; no person matched by name + year.
+
+## Fold (RP-ARG65M2, 2026-12-08)
+- `incoming/RP-ARG65M2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/managers_1965_RP-ARG65M2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
