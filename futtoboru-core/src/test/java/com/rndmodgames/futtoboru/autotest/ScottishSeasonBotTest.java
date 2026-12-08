@@ -58,10 +58,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // (run in a detached develop worktree); then FIX-SCOTREG on purpose: every club left under eleven men or without a
     // 2-3-5 engages local men at once (Signings.keepEleven), which English and Irish clubs short of a keeper or a line do
     // before May 1890 (Newcastle West End June 1889, Forest August 1889, Oldpark, Glentoran, Milford spring 1890)
-    // FIX-LINDEBT3 re-pin (was 6fa0e2e83243fabe/1391), on purpose: an AI club on bare books scratches an away cup tie
+    // FIX-LINDEBT3 re-pin (was 6fa0e2e83243fabe/1391; measured on develop with PACK-CHAIN), on purpose: an AI club on bare books scratches an away cup tie
     // whose fare it cannot meet (CupScratch, walkover from the FA Cup of Feb 1889), a man engaged by keepEleven leaves
     // every shortlist at once, and a points verdict stays on record a year: the run before May 1890 moves
-    static final String ENGLAND_TO_FOUNDING = "7e7e5c47966479c6/1398";
+    static final String ENGLAND_TO_FOUNDING = "d9079ae8e862fb9e/1397";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -72,7 +72,7 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-SCOTREG re-pin (was 0b7831521354db92/320): plain develop 3ea828f49 gives 807ecd977ff825ee/320 (drift, as
     // above); FIX-SCOTREG moves it on purpose with England's run before the 1890 elections (same cause)
     // FIX-LINDEBT3 re-pin (was 7e6ceeab2d7cc537/320): the same cause (see ENGLAND_TO_FOUNDING)
-    static final String ENGLAND_FIXTURES_1890 = "7babd07a70cd02eb/320";
+    static final String ENGLAND_FIXTURES_1890 = "c475319045276185/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -83,8 +83,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // founding move. England to the founding and its 1890-91 fixtures stay bit-identical (asserted above)
     // SCOT-PLAY-2 sync (reported only): 5ed0bfc4f33d7662/2378 after the WS money merges (develop alone: a060c78f0dc1abc8/2390)
     // FIX-SCOTREG (reported only): edce86c55cf31e9c/2390 (plain develop 3ea828f49: 07c7f717c67a8fd3/2385)
-    // FIX-LINDEBT3 (reported only): a32b994e751af818/2372 (cup scratches, see ENGLAND_TO_FOUNDING)
-    static final String ENGLAND_TO_1891 = "a32b994e751af818/2372";
+    // FIX-LINDEBT3 (reported only): 420d4ff05859bd1d/2386 (cup scratches, see ENGLAND_TO_FOUNDING)
+    static final String ENGLAND_TO_1891 = "420d4ff05859bd1d/2386";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
