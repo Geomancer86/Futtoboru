@@ -28,3 +28,8 @@ One request at a time. The man's own es.wikipedia article; URL taken from the cl
 - Seven earlier clubs: river-plate-buenos-aires +3 (Hugo Gatti, Luis Artime, Jorge Solari; 2 overlaps); boca-juniors +2 (César Menotti, Oreste Corbatta); estudiantes-la-plata +1 (Carlos Pachamé; Hugo Spadaro guessed URL 404); velez-sarsfield +1 (Rogelio Domínguez); racing-club-avellaneda +1 (Angel Bargas; Luis Carrizo not confirmed; found no 1965 span); san-lorenzo-de-almagro +2 (Alberto Rendo, Victorio Casa); independiente +0 (Tomás Rolán guessed URL 404).
 
 Total: 37 identity rows (2 flagged weaker, 2 overlaps, 4 with conflicting birth dates left null), 1 held out.
+
+## Fold (RP-ARG65S3, 2026-12-08)
+- `incoming/RP-ARG65S3/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/identities_1965_RP-ARG65S3.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
