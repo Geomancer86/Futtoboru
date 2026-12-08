@@ -62,6 +62,17 @@ public final class AugustStart {
      * @return what was done for the club (null when the player has no club: the world only moves on)
      */
     public static Summary playCloseSeason(Futtoboru app, SaveGame game, LocalDateTime deskDay) {
+        return playCloseSeason(app, game, deskDay, StartProgress.NONE);
+    }
+
+    /**
+     * As {@link #playCloseSeason(Futtoboru, SaveGame, LocalDateTime)}, telling {@code progress} each day (FIX-START-HOLIDAY):
+     * while the committee is in charge the world's matches play on the instant result and the Monday talk and
+     * open-market bids wait for the desk (D31: a 1965 start took minutes); a cancel stops the days, the career then
+     * beginning on the day reached.
+     */
+    public static Summary playCloseSeason(Futtoboru app, SaveGame game, LocalDateTime deskDay, StartProgress progress) {
+        StartProgress told = progress != null ? progress : StartProgress.NONE;
         FuttoboruGameEngine engine = app.getGameEngine();
         LocalDateTime from = game.getGameDate();
         if (engine == null || from == null || deskDay == null || !deskDay.isAfter(from)) {
@@ -78,17 +89,24 @@ public final class AugustStart {
         boolean autosave = engine.getAutosave().isEnabled();
         engine.getAutosave().setEnabled(false);
         game.setCommitteeInCharge(true);
-        int guard = (int) java.time.temporal.ChronoUnit.DAYS.between(from.toLocalDate(), deskDay.toLocalDate()) * 2 + 8;
+        int total = (int) java.time.temporal.ChronoUnit.DAYS.between(from.toLocalDate(), deskDay.toLocalDate());
+        int guard = total * 2 + 8;
         try {
-            while (game.getGameDate().toLocalDate().isBefore(deskDay.toLocalDate()) && guard-- > 0) {
+            told.day(0, total, game.getGameDate().toLocalDate());
+            while (game.getGameDate().toLocalDate().isBefore(deskDay.toLocalDate()) && guard-- > 0
+                    && !told.cancelled()) {
                 readDraws(app, game);
                 engine.continueGame();
+                told.day((int) java.time.temporal.ChronoUnit.DAYS.between(from.toLocalDate(),
+                        game.getGameDate().toLocalDate()), total, game.getGameDate().toLocalDate());
             }
         } finally {
             game.setCommitteeInCharge(false);
             engine.getAutosave().setEnabled(autosave);
         }
-        if (game.getGameDate().toLocalDate().isBefore(deskDay.toLocalDate())) {
+        if (game.getGameDate().toLocalDate().isBefore(deskDay.toLocalDate()) && told.cancelled()) {
+            Log.info(Log.UI_MENU, TAG + ": the start run was cancelled on " + game.getGameDate().toLocalDate());
+        } else if (game.getGameDate().toLocalDate().isBefore(deskDay.toLocalDate())) {
             Log.warn(Log.UI_MENU, TAG + ": the close season stopped on " + game.getGameDate().toLocalDate());
         }
         // the months' letters went to nobody: dropped, except the draws (read)

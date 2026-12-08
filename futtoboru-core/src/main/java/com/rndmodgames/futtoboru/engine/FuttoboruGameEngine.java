@@ -1384,6 +1384,9 @@ public class FuttoboruGameEngine {
         // RG-8: Mondays, hype claims ("the next X") re-read, grown, faded or settled; every club's voices may raise new ones
         // RG-9: the club's own staff write when they raise "the next X" about one of its young men (same step)
         step("regen.hype", () -> {
+            if (gameInstance.getCurrentGame().isCommitteeInCharge()) {
+                return; // FIX-START-HOLIDAY (D31): no talk of young men before the desk day (a minute of a 1965 start)
+            }
             com.rndmodgames.futtoboru.engine.regen.Hype.weekly(gameInstance.getCurrentGame(), newDate,
                     gameInstance.random());
             com.rndmodgames.futtoboru.engine.regen.HypeLetters.weekly(gameInstance.getCurrentGame(), newDate,
@@ -1623,6 +1626,9 @@ public class FuttoboruGameEngine {
             return;
         }
         
+        if (gameInstance.getCurrentGame().isCommitteeInCharge()) {
+            return; // FIX-START-HOLIDAY (D31): before the desk day the men keep their start ratings (no daily drift)
+        }
         Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "Updating player attributes daily...");
         
         int playersUpdated = 0;
@@ -2104,8 +2110,11 @@ public class FuttoboruGameEngine {
         if (!matchesToSimulate.isEmpty() && com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS
                 .equals(simulator.engine().id())) {
             for (Match match : matchesToSimulate) {
-                if (com.rndmodgames.futtoboru.engine.foreign.QuickLeagues.playsQuick(game, match)) {
-                    day.quick.add(match); // LD-04: a quick league's AI match, on the instant result
+                if (game.isCommitteeInCharge() || com.rndmodgames.futtoboru.engine.foreign.QuickLeagues.playsQuick(game, match)) {
+                    // LD-04: a quick league's AI match, on the instant result; FIX-START-HOLIDAY (D31): so is every
+                    // match of a new career's close season before the desk day (AugustStart: the committee runs the
+                    // club, nobody watches; a 1965 April of world friendlies on the ECS engine took minutes)
+                    day.quick.add(match);
                     continue;
                 }
                 MatchSimulator.Prepared p = resultRecorder().isPlayable(match) ? simulator.prepare(match) : null;
