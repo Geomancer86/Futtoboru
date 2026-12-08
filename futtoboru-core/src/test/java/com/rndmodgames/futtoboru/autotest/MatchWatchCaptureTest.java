@@ -47,7 +47,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 @Tag("slow")
 class MatchWatchCaptureTest extends BaseTest {
 
-    private static final int[][] SIZES = { { 960, 540 }, { 1920, 1080 } };
+    private static final int[][] SIZES = { { 960, 540 }, { 1280, 720 }, { 1920, 1080 } };
     private static final Path OUT = Path.of("target", "match-ux");
     private static boolean loadedVisUi;
     private static Career1965 run;
@@ -218,7 +218,7 @@ class MatchWatchCaptureTest extends BaseTest {
     }
 
     private static List<String> capture(MatchWatchView view, Stage stage, EcsMatchEngine.Live live, String moment,
-            String header) throws IOException {
+            String header) throws Exception {
         List<String> names = new ArrayList<>();
         for (int[] size : SIZES) {
             view.resize(size[0], size[1]);
@@ -236,11 +236,56 @@ class MatchWatchCaptureTest extends BaseTest {
                     .append(view.outroActive()).append('\n');
             out.append("# depth class name [x,y w x h] visible text\n");
             dump(stage.getRoot(), 0, true, out);
+            assertFits(view, stage, moment + " " + size[0] + "x" + size[1]);
             String name = moment + "_" + size[0] + "x" + size[1] + ".txt";
             Files.writeString(OUT.resolve(name), out.toString(), StandardCharsets.UTF_8);
             names.add(name);
         }
         return names;
+    }
+
+    /** MATCH-UX-1: every control of the dock inside the 320 column and the window, the commentary has height, the panel fits */
+    private static void assertFits(MatchWatchView view, Stage stage, String where) throws ReflectiveOperationException {
+        float w = stage.getWidth();
+        float h = stage.getHeight();
+        float colX = w - UiTheme.size("ticker.w");
+        Actor dock = (Actor) field(view, "dock");
+        Actor scroll = (Actor) field(view, "scroll");
+        List<TextButton> buttons = new ArrayList<>();
+        buttons(dock, buttons);
+        assertTrue(!buttons.isEmpty(), where + ": the dock has buttons");
+        for (TextButton b : buttons) {
+            Vector2 lo = b.localToStageCoordinates(new Vector2(0, 0));
+            assertTrue(lo.x >= colX - 0.5f && lo.x + b.getWidth() <= w + 0.5f, where + ": '" + b.getText()
+                    + "' outside the column at " + lo.x + " w " + b.getWidth());
+        }
+        assertTrue(scroll.getHeight() > 0, where + ": the commentary has height");
+        Actor stats = (Actor) field(view, "statsPanel");
+        if (stats.isVisible()) {
+            Vector2 lo = stats.localToStageCoordinates(new Vector2(0, 0));
+            assertTrue(lo.x >= -0.5f && lo.x + stats.getWidth() <= colX + 0.5f && lo.y >= -0.5f
+                    && lo.y + stats.getHeight() <= h + 0.5f, where + ": the stats panel outside the window over the pitch: " + lo + " " + stats.getWidth() + "x" + stats.getHeight() + " window " + w + "x" + h);
+        }
+    }
+
+    private static Object field(MatchWatchView view, String name) throws ReflectiveOperationException {
+        Field f = MatchWatchView.class.getDeclaredField(name);
+        f.setAccessible(true);
+        return f.get(view);
+    }
+
+    private static void buttons(Actor a, List<TextButton> out) {
+        if (a instanceof TextButton) {
+            if (a.isVisible()) {
+                out.add((TextButton) a);
+            }
+            return;
+        }
+        if (a instanceof Group) {
+            for (Actor c : ((Group) a).getChildren()) {
+                buttons(c, out);
+            }
+        }
     }
 
     private static void dump(Actor a, int depth, boolean parentShown, StringBuilder out) {
