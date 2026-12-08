@@ -3759,16 +3759,21 @@
     "notes": "Manager of bristol-rovers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Bristol_Rovers_F.C._managers ('Bert Tann', January 1950 to April 1968); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1910: placeholder (D30)."
   },
   {
-    "id": "bertie-auld-1938-2",
+    "id": "bertie-auld-1938",
     "firstName": "Bertie",
     "lastName": "Auld",
     "born": "1938-03-23",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Bertie_Auld"
+      "https://en.wikipedia.org/wiki/Bertie_Auld",
+      "https://www.wikidata.org/wiki/Q828189",
+      "https://www.londonhearts.com/scotland/games/19590527.html",
+      "https://www.londonhearts.com/scotland/games/19590603.html",
+      "https://www.londonhearts.com/scotland/games/19591104.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=234"
     ],
-    "notes": "SQ6566-DATA (RP-H08b): 'Bertie Auld' named for celtic in 1965-66. Evidence: named in the celtic line-up on londonhearts.com full match pages in: 1966-03-05; also in the Celtic XI of the 1966 Scottish Cup final replay (Wikipedia). born 1938-03-23 on his own article (https://en.wikipedia.org/wiki/Bertie_Auld). {SQ6566 celtic Bertie Auld}"
+    "notes": "R-171: birth 1938-03-23 from Wikidata Q828189 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1959-0527-netherlands-v-scotland; press-1959-0603-portugal-v-scotland; press-1959-1104-scotland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE-XSEASON: merged the same man bertie-auld-1938-2 (placed at celtic in 1965-66): same name, same full birth date 1938-03-23. Birth source: https://en.wikipedia.org/wiki/Bertie_Auld (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Bertie Auld' named for celtic in 1965-66. Evidence: named in the celtic line-up on londonhearts.com full match pages in: 1966-03-05; also in the Celtic XI of the 1966 Scottish Cup final replay (Wikipedia). born 1938-03-23 on his own article (https://en.wikipedia.org/wiki/Bertie_Auld). {SQ6566 celtic Bertie Auld}"
   },
   {
     "id": "bertie-black-1934",
@@ -18946,16 +18951,18 @@
     "notes": "Generated filler for raith-rovers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 12.9 (START65-02)."
   },
   {
-    "id": "jim-craig-1943-2",
+    "id": "jim-craig-1943",
     "firstName": "Jim",
     "lastName": "Craig",
     "born": "1943-04-30",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer)"
+      "https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer)",
+      "https://www.wikidata.org/wiki/Q719897",
+      "https://en.wikipedia.org/wiki/1966_Scottish_Cup_final"
     ],
-    "notes": "SQ6566-DATA (RP-H08b): 'Jim Craig' named for celtic in 1965-66. Evidence: named in the celtic line-up on londonhearts.com full match pages in: 1966-01-29, 1966-03-09; also in the Celtic XI of the 1966 Scottish Cup final replay (Wikipedia 1966_Scottish_Cup_final). born 1943-04-30 on his own article (https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer). {SQ6566 celtic Jim Craig}"
+    "notes": "R-178: birth 1943-04-30 from Wikidata Q719897 (exact English label, footballer, club in his Wikidata club list matching: Celtic). Named in: press-1966-0427-scottish-cup-final-replay-rangers-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE-XSEASON: merged the same man jim-craig-1943-2 (placed at celtic in 1965-66): same name, same full birth date 1943-04-30. Birth source: https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer) (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Jim Craig' named for celtic in 1965-66. Evidence: named in the celtic line-up on londonhearts.com full match pages in: 1966-01-29, 1966-03-09; also in the Celtic XI of the 1966 Scottish Cup final replay (Wikipedia 1966_Scottish_Cup_final). born 1943-04-30 on his own article (https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer). {SQ6566 celtic Jim Craig}"
   },
   {
     "id": "jim-cram-1932",
@@ -21817,16 +21824,19 @@
     "notes": "Generated filler for oxford-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 48.4 (START65-02)."
   },
   {
-    "id": "john-fallon-1940-2",
+    "id": "john-fallon-1940",
     "firstName": "John",
     "lastName": "Fallon",
     "born": "1940-08-16",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/John_Fallon_(footballer)"
+      "https://en.wikipedia.org/wiki/John_Fallon_(footballer)",
+      "https://www.wikidata.org/wiki/Q332384",
+      "https://en.wikipedia.org/wiki/1965_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final"
     ],
-    "notes": "SQ6566-DATA (RP-CEL65): 'John Fallon' named for celtic in 1965-66. Evidence: era only, no 1965-66 match page fetched: his own Wikipedia article lists Celtic 1959-1971 (goalkeeper); the Celtic Star Fallon profile prints the same birth date. born 1940-08-16 on his own article (https://en.wikipedia.org/wiki/John_Fallon_(footballer)). {SQ6566 celtic John Fallon}"
+    "notes": "R-178: birth 1940-08-16 from Wikidata Q332384 (exact English label, footballer, club in his Wikidata club list matching: Celtic). Named in: press-1964-1024-scottish-league-cup-final-rangers-celtic; press-1965-0424-scottish-cup-final-celtic-dunfermline. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE-XSEASON: merged the same man john-fallon-1940-2 (placed at celtic in 1965-66): same name, same full birth date 1940-08-16. Birth source: https://en.wikipedia.org/wiki/John_Fallon_(footballer) (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-CEL65): 'John Fallon' named for celtic in 1965-66. Evidence: era only, no 1965-66 match page fetched: his own Wikipedia article lists Celtic 1959-1971 (goalkeeper); the Celtic Star Fallon profile prints the same birth date. born 1940-08-16 on his own article (https://en.wikipedia.org/wiki/John_Fallon_(footballer)). {SQ6566 celtic John Fallon}"
   },
   {
     "id": "john-fantham-1939",
@@ -36619,16 +36629,18 @@
     "generated": true
   },
   {
-    "id": "willie-oneill-1940-2",
+    "id": "willie-oneill-1940",
     "firstName": "Willie",
     "lastName": "O'Neill",
     "born": "1940-12-30",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940)"
+      "https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940)",
+      "https://www.wikidata.org/wiki/Q2165405",
+      "https://en.wikipedia.org/wiki/1961_Scottish_Cup_final"
     ],
-    "notes": "SQ6566-DATA (RP-CEL65): 'Willie O'Neill' named for celtic in 1965-66. Evidence: era only, no 1965-66 match page fetched: his own Wikipedia article lists Celtic 1961-1969 (full-back), and names the 1966 Scottish League Cup final (1966-67). born 1940-12-30 on his own article (https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940)). {SQ6566 celtic Willie O'Neill}"
+    "notes": "R-171: birth 1940-12-30 from Wikidata Q2165405 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0426-scottish-cup-final-replay-dunfermline-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE-XSEASON: merged the same man willie-oneill-1940-2 (placed at celtic in 1965-66): same name, same full birth date 1940-12-30. Birth source: https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940) (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-CEL65): 'Willie O'Neill' named for celtic in 1965-66. Evidence: era only, no 1965-66 match page fetched: his own Wikipedia article lists Celtic 1961-1969 (full-back), and names the 1966 Scottish League Cup final (1966-67). born 1940-12-30 on his own article (https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940)). {SQ6566 celtic Willie O'Neill}"
   },
   {
     "id": "willie-penman-1939",

@@ -20547,5 +20547,49 @@
     ],
     "applied": true,
     "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "bertie-auld-1938",
+    "drop": "bertie-auld-1938-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bertie_Auld",
+      "https://www.wikidata.org/wiki/Q828189"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1938-03-23); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Bertie_Auld, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "jim-craig-1943",
+    "drop": "jim-craig-1943-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer)",
+      "https://www.wikidata.org/wiki/Q719897"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1943-04-30); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "john-fallon-1940",
+    "drop": "john-fallon-1940-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Fallon_(footballer)",
+      "https://www.wikidata.org/wiki/Q332384"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1940-08-16); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/John_Fallon_(footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "willie-oneill-1940",
+    "drop": "willie-oneill-1940-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940)",
+      "https://www.wikidata.org/wiki/Q2165405"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1940-12-30); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
   }
 ]

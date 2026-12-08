@@ -7830,10 +7830,10 @@
       "bobby-murdoch-1944",
       "ronnie-simpson-1930",
       "ian-young-1943",
-      "jim-craig-1943-2",
-      "bertie-auld-1938-2",
-      "john-fallon-1940-2",
-      "willie-oneill-1940-2",
+      "jim-craig-1943",
+      "bertie-auld-1938",
+      "john-fallon-1940",
+      "willie-oneill-1940",
       "sandy-wilson-1944",
       "johnny-knox-1935",
       "bob-miller-1936"
@@ -7852,19 +7852,19 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "jim-craig-1943-2": {
-        "position": "full-back",
-        "source": "https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer"
-      },
-      "bertie-auld-1938-2": {
+      "bertie-auld-1938": {
         "position": "inside-left",
         "source": "https://en.wikipedia.org/wiki/Bertie_Auld"
       },
-      "john-fallon-1940-2": {
+      "jim-craig-1943": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer"
+      },
+      "john-fallon-1940": {
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/John_Fallon_(footballer)"
       },
-      "willie-oneill-1940-2": {
+      "willie-oneill-1940": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940)"
       },
