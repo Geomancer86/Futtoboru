@@ -23,7 +23,7 @@ public final class Pyramids {
     /** One pyramid's divisions by level, and its feeders. */
     record Pyramid(String id, Map<String, Integer> levels, List<String> tops, List<String> feeders,
             List<PyramidSeason.Link> links, Map<String, PyramidSeason.Formation> formations,
-            List<PyramidSeason.Lapse> lapses) {
+            List<PyramidSeason.Lapse> lapses, String country, String body) {
     }
 
     private static GameData cachedFor;
@@ -90,7 +90,7 @@ public final class Pyramids {
                 links.add(PyramidSeason.Link.parse(ln)); // C2-07
             }
             out.put(r.id(), new Pyramid(r.id(), levels, tops, feeders != null ? feeders : List.of(),
-                    List.copyOf(links), formations, List.copyOf(lapses)));
+                    List.copyOf(links), formations, List.copyOf(lapses), r.str("country", null), r.str("body", null)));
         }
         return out;
     }
@@ -147,6 +147,40 @@ public final class Pyramids {
     public static List<String> tops(String pyramidId) {
         Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
         return p != null ? p.tops() : List.of();
+    }
+
+    /** DC-06w (D80): the body that runs the pyramid (its record's {@code body}, an authority id), or null */
+    public static String bodyOf(String pyramidId) {
+        Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
+        return p != null ? p.body() : null;
+    }
+
+    /**
+     * DC-06w (D80): the country's league pyramid (the record whose {@code country} is it; the first by id when the
+     * data gives one country two), or null for a country with none.
+     */
+    public static String ofCountry(String country) {
+        return ofCountry(all(), country);
+    }
+
+    /** {@link #ofCountry(String)} over these pyramids (package-private for tests) */
+    static String ofCountry(Map<String, Pyramid> pyramids, String country) {
+        if (country == null) {
+            return null;
+        }
+        String best = null;
+        for (Pyramid p : pyramids.values()) {
+            if (country.equals(p.country()) && (best == null || p.id().compareTo(best) < 0)) {
+                best = p.id();
+            }
+        }
+        return best;
+    }
+
+    /** DC-06w (D80): the first top division of the country's pyramid ({@link #ofCountry}), or null */
+    public static String topOfCountry(String country) {
+        List<String> tops = tops(ofCountry(country));
+        return tops.isEmpty() ? null : tops.get(0);
     }
 
     /** @return true when the pyramid names this league (a competition data id) among its feeders */

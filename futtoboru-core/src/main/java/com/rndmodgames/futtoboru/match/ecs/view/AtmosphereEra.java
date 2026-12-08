@@ -61,12 +61,30 @@ public final class AtmosphereEra {
     }
 
     /** No rows: every look is off. */
-    public static final AtmosphereEra EMPTY = new AtmosphereEra(Collections.emptyList());
+    public static final AtmosphereEra EMPTY = new AtmosphereEra(Collections.emptyList(), null);
 
     private final List<Row> rows;
+    /** DC-06w (D80): the file's {@code defaultRegion}: the region a country with no row of its own reads (null: none) */
+    private final String defaultRegion;
 
-    private AtmosphereEra(List<Row> rows) {
+    private AtmosphereEra(List<Row> rows, String defaultRegion) {
         this.rows = Collections.unmodifiableList(rows);
+        this.defaultRegion = defaultRegion;
+    }
+
+    /**
+     * DC-06w (D80: a new country is data only): the region a match in {@code country} (a data id) reads: the country
+     * itself when a row names it, else the table's {@code defaultRegion} (a later pack's wins), else the country.
+     */
+    public String region(String country) {
+        if (country != null) {
+            for (Row r : rows) {
+                if (r.region().contains(country)) {
+                    return country;
+                }
+            }
+        }
+        return defaultRegion != null ? defaultRegion : country;
     }
 
     public List<Row> rows() {
@@ -127,8 +145,10 @@ public final class AtmosphereEra {
      */
     public static AtmosphereEra parse(List<String> filesJson) {
         Map<String, Row> byId = new LinkedHashMap<>();
+        String defaultRegion = null;
         for (String text : filesJson) {
             JsonValue root = new JsonReader().parse(text);
+            defaultRegion = root.getString("defaultRegion", defaultRegion);
             JsonValue list = root.get("rows");
             if (list == null) {
                 throw new IllegalArgumentException("atmosphere file has no `rows`");
@@ -140,7 +160,7 @@ public final class AtmosphereEra {
         }
         List<Row> rows = new ArrayList<>(byId.values());
         checkOverlap(rows);
-        return new AtmosphereEra(rows);
+        return new AtmosphereEra(rows, defaultRegion);
     }
 
     private static Row readRow(JsonValue j) {

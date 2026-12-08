@@ -2785,11 +2785,13 @@ public class DatabaseLoader {
     }
 
     /**
-     * RG-1b: the name pool of a country (core/names/&lt;country&gt;.json), else England's, else null (no pools loaded).
+     * RG-1b: the name pool of a country (core/names/&lt;country&gt;.json), else the default country's
+     * (DC-06w, D80: the one {@code transfers/markets.json} flags {@code default: true}), else null (no pools loaded).
      */
     public com.rndmodgames.futtoboru.system.generators.NamePool getNamePool(Country country) {
         com.rndmodgames.futtoboru.system.generators.NamePool pool = country == null ? null : namePools.get(country.getDataId());
-        return pool != null ? pool : namePools.get("england");
+        return pool != null ? pool
+                : namePools.get(com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault());
     }
 
     /** @return the last names the generator uses for a country (empty when there are none) */
