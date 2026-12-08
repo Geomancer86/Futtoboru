@@ -39365,12 +39365,12 @@
       "nicky-bailey-1945",
       "tommy-standen-1939",
       "roy-glazier-1946",
-      "dennis-gabriel-1943",
       "maurice-parr-1937",
       "chris-asprey-1945",
       "des-jenkins-1939",
       "martin-sharpe-1942",
-      "colin-megson-1937"
+      "colin-megson-1937",
+      "tommy-odonnell-1943"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -39430,10 +39430,6 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "dennis-gabriel-1943": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "maurice-parr-1937": {
         "position": "inside-right",
         "source": "placeholder"
@@ -39452,6 +39448,10 @@
       },
       "colin-megson-1937": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "tommy-odonnell-1943": {
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
@@ -39526,11 +39526,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "dennis-gabriel-1943": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "maurice-parr-1937": {
         "tier": 2,
         "roles": [],
@@ -39552,6 +39547,11 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "colin-megson-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "tommy-odonnell-1943": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -39784,7 +39784,6 @@
       "charlie-leighton-1934",
       "roy-murray-1938",
       "peter-white-1938",
-      "gary-gabriel-1941",
       "alan-atyeo-1934",
       "john-coates-1940",
       "alf-farmer-1939",
@@ -39794,7 +39793,8 @@
       "bert-scott-1933",
       "jimmy-shilton-1943",
       "bill-oates-1943",
-      "leonard-tainton-1941"
+      "leonard-tainton-1941",
+      "ronnie-court-1942"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -39832,10 +39832,6 @@
       },
       "peter-white-1938": {
         "position": "inside-left",
-        "source": "placeholder"
-      },
-      "gary-gabriel-1941": {
-        "position": "half-back",
         "source": "placeholder"
       },
       "alan-atyeo-1934": {
@@ -39876,6 +39872,10 @@
       },
       "leonard-tainton-1941": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "ronnie-court-1942": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -39925,11 +39925,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "gary-gabriel-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "alan-atyeo-1934": {
         "tier": 3,
         "roles": [],
@@ -39976,6 +39971,11 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "leonard-tainton-1941": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ronnie-court-1942": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -41268,7 +41268,6 @@
       "thomas-heward-1938",
       "steve-chilton-1941",
       "keith-allen-1935",
-      "bob-gabriel-1941",
       "norman-everitt-1941",
       "jim-robson-1933",
       "des-cheetham-1937",
@@ -41278,7 +41277,8 @@
       "tony-finney-1939",
       "barry-leck-1945",
       "maurice-jones-1939",
-      "charlie-haynes-1934"
+      "charlie-haynes-1934",
+      "bobby-fairfax-1945"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -41316,10 +41316,6 @@
       },
       "keith-allen-1935": {
         "position": "inside-left",
-        "source": "placeholder"
-      },
-      "bob-gabriel-1941": {
-        "position": "half-back",
         "source": "placeholder"
       },
       "norman-everitt-1941": {
@@ -41360,6 +41356,10 @@
       },
       "charlie-haynes-1934": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "bobby-fairfax-1945": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -41409,11 +41409,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "bob-gabriel-1941": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "norman-everitt-1941": {
         "tier": 2,
         "roles": [],
@@ -41460,6 +41455,11 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "charlie-haynes-1934": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bobby-fairfax-1945": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -50805,7 +50805,6 @@
       "dennis-hore-1944",
       "henry-rogers-1942",
       "joe-parsons-1940",
-      "graham-gabriel-1944",
       "ernie-leach-1940",
       "keith-peters-1941",
       "tony-angus-1938",
@@ -50818,7 +50817,8 @@
       "tommy-mcgrath-1933",
       "ernie-leach-1942",
       "john-heslop-1945",
-      "doug-angus-1935"
+      "doug-angus-1935",
+      "bruce-thomson-1942"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -50844,10 +50844,6 @@
       },
       "joe-parsons-1940": {
         "position": "half-back",
-        "source": "placeholder"
-      },
-      "graham-gabriel-1944": {
-        "position": "centre-forward",
         "source": "placeholder"
       },
       "ernie-leach-1940": {
@@ -50901,6 +50897,10 @@
       "doug-angus-1935": {
         "position": "inside-left",
         "source": "placeholder"
+      },
+      "bruce-thomson-1942": {
+        "position": "centre-forward",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -50931,11 +50931,6 @@
       },
       "joe-parsons-1940": {
         "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "graham-gabriel-1944": {
-        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
@@ -51000,6 +50995,11 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "doug-angus-1935": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bruce-thomson-1942": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -54193,7 +54193,6 @@
     "players": [
       "david-walton-1942",
       "steve-leighton-1939",
-      "john-gabriel-1946",
       "mike-lee-1947",
       "roy-barrowcliffe-1938",
       "david-chapman-1942",
@@ -54210,7 +54209,8 @@
       "eric-venables-1941",
       "johnny-stevens-1937",
       "bill-curtis-1937",
-      "steve-mcarthur-1944"
+      "steve-mcarthur-1944",
+      "david-waller-1942"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -54220,10 +54220,6 @@
       },
       "steve-leighton-1939": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "john-gabriel-1946": {
-        "position": "half-back",
         "source": "placeholder"
       },
       "mike-lee-1947": {
@@ -54293,6 +54289,10 @@
       "steve-mcarthur-1944": {
         "position": "inside-left",
         "source": "placeholder"
+      },
+      "david-waller-1942": {
+        "position": "half-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -54303,11 +54303,6 @@
       },
       "steve-leighton-1939": {
         "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "john-gabriel-1946": {
-        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
@@ -54393,6 +54388,11 @@
       },
       "steve-mcarthur-1944": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "david-waller-1942": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -55263,14 +55263,14 @@
       "keith-jennings-1946",
       "ron-aston-1939",
       "cecil-lindsay-1945",
-      "peter-gabriel-1945",
       "barry-callaghan-1941",
       "brian-wignall-1939",
       "mick-cooper-1947",
       "barry-wimshurst-1935",
       "brian-smith-1944",
       "phil-jennings-1943",
-      "des-leigh-1937"
+      "des-leigh-1937",
+      "dennis-taylor-1947"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -55322,10 +55322,6 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "peter-gabriel-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "barry-callaghan-1941": {
         "position": "half-back",
         "source": "placeholder"
@@ -55352,6 +55348,10 @@
       },
       "des-leigh-1937": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "dennis-taylor-1947": {
+        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -55416,11 +55416,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "peter-gabriel-1945": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "barry-callaghan-1941": {
         "tier": 3,
         "roles": [],
@@ -55453,6 +55448,11 @@
       },
       "des-leigh-1937": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "dennis-taylor-1947": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -56327,10 +56327,10 @@
       "kevin-hellawell-1939",
       "phil-walden-1944",
       "alec-beavon-1937",
-      "john-gabriel-1940",
       "howard-stainwright-1942",
       "john-hateley-1937",
-      "alan-mannion-1938"
+      "alan-mannion-1938",
+      "john-aspden-1937"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -56398,10 +56398,6 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "john-gabriel-1940": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "howard-stainwright-1942": {
         "position": "centre-forward",
         "source": "placeholder"
@@ -56412,6 +56408,10 @@
       },
       "alan-mannion-1938": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-aspden-1937": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -56496,11 +56496,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "john-gabriel-1940": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "howard-stainwright-1942": {
         "tier": 2,
         "roles": [],
@@ -56513,6 +56508,11 @@
       },
       "alan-mannion-1938": {
         "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "john-aspden-1937": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
