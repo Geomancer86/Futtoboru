@@ -249,6 +249,24 @@ public final class SeasonCalendar {
         return in(cup.finalDay);
     }
 
+    /**
+     * LAWS-65: the day of the first round the data names for a cup of this season (null when the season names no round
+     * days for it); {@code source} / {@code confidence} of that day are on {@link CalendarRules.Cup}.
+     */
+    public LocalDate cupFirstRound(String competition) {
+        CalendarRules.Cup c = rules.cup(competition);
+        if (c == null || !competition.equals(c.getCompetition()) || c.firstRoundDay() == null) {
+            return null;
+        }
+        return c.firstRoundDay().atYear(rules.yearIn(c.firstRoundDay().getMonth(), startYear));
+    }
+
+    /** LAWS-65: the cup's calendar rules of this season (the source of its round days), null when it has none of its own */
+    public CalendarRules.Cup cupRules(String competition) {
+        CalendarRules.Cup c = rules.cup(competition);
+        return c != null && competition.equals(c.getCompetition()) ? c : null;
+    }
+
     /** The proper-round Saturdays, earliest first: two weeks apart, from the final back to the first one in February */
     public List<LocalDate> cupSaturdays() {
         List<LocalDate> dates = new ArrayList<>();

@@ -67,7 +67,51 @@ public final class LawsPage {
         }
     }
 
+    /** LAWS-65: one era event whose effective day falls in the season: its day, the bundle key of its title and its source. */
+    public record NewLaw(LocalDate from, String id, String key, String source) {
+    }
+
     private LawsPage() {
+    }
+
+    /**
+     * LAWS-65 (GP-13): the season's new laws, in day order: the era events of the season {@code date} falls in (the one
+     * being prepared from April on) that take effect in it, for {@code country} (an event with no country applies to all)
+     * and one of {@code competitions} (an event with none is open). Events with no title in the bundle, and the engine-only
+     * rows, are left out. Nothing here names a country or a year: it reads the era data.
+     */
+    public static List<NewLaw> newThisSeason(LocalDate date, String country, java.util.Collection<String> competitions) {
+        LocalDate end = seasonEnd(date);
+        if (date.getMonthValue() >= 4 && date.getMonthValue() <= 6) { // SEASON-WINDOW-OK the season being prepared from April
+            end = end.plusYears(1);
+        }
+        LocalDate start = end.minusYears(1).plusDays(1);
+        List<NewLaw> out = new ArrayList<>();
+        for (EraProfile.Event e : EraRules.profile().events()) {
+            LocalDate d = e.effective();
+            if (d == null || e.silent() || e.messageKey() == null || d.isBefore(start) || d.isAfter(end)
+                    || !com.rndmodgames.localization.LanguageModLoader.hasValue(e.messageKey() + ".title")) {
+                continue;
+            }
+            if (country != null && !e.countries().isEmpty() && !e.countries().contains(country)) {
+                continue;
+            }
+            if (!e.competitions().isEmpty() && java.util.Collections.disjoint(e.competitions(), competitions)) {
+                continue;
+            }
+            out.add(new NewLaw(d, e.id(), e.messageKey(), e.sources().isEmpty() ? null : e.sources().get(0)));
+        }
+        out.sort(java.util.Comparator.comparing(NewLaw::from).thenComparing(NewLaw::id));
+        return out;
+    }
+
+    /** LAWS-65: the first day of the season {@code date} belongs to or is being prepared for (1 July), for the calendar's year */
+    public static int seasonStartYear(LocalDate date) {
+        LocalDate end = seasonEnd(date);
+        if (date.getMonthValue() >= 4 && date.getMonthValue() <= 6) { // SEASON-WINDOW-OK the season being prepared from April
+            end = end.plusYears(1);
+        }
+        return end.getYear() - 1;
     }
 
     /** The 30 June that ends the season {@code date} falls in (a season runs 1 July to 30 June). */

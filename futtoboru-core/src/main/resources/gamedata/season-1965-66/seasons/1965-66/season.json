@@ -924,6 +924,8 @@
         "properFrom": "09-01",
         "daysBetweenRounds": 14,
         "maxEarlyRounds": 0,
+        "roundDaysSource": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+        "roundDaysConfidence": "placeholder",
         "roundDays": [
           "09-01",
           "09-22",
