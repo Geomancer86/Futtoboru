@@ -61,7 +61,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // PACK-CHAIN re-pin (was 6fa0e2e83243fabe/1391): FIX-SOUTHERN-ROLL (the roll call moves the game's own club; a
     // data-founded league waits for a season it takes a club from) with PACK-96/97 and FIX-SHORTLIST-ELEVEN on develop
     // 41ad76b23: the Alliance and Southern-side roll calls move England's run before May 1890, on purpose
-    static final String ENGLAND_TO_FOUNDING = "e9d617d97c72d6ce/1396";
+    // FIX-L1892 re-pin (was e9d617d97c72d6ce/1396): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
+    static final String ENGLAND_TO_FOUNDING = "65bdba00dfdc75cd/1437";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -72,7 +74,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-SCOTREG re-pin (was 0b7831521354db92/320): plain develop 3ea828f49 gives 807ecd977ff825ee/320 (drift, as
     // above); FIX-SCOTREG moves it on purpose with England's run before the 1890 elections (same cause)
     // PACK-CHAIN re-pin (was 7e6ceeab2d7cc537/320): same cause; still 320 fixtures
-    static final String ENGLAND_FIXTURES_1890 = "3eb87ea169520064/320";
+    // FIX-L1892 re-pin (was 3eb87ea169520064/320): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
+    static final String ENGLAND_FIXTURES_1890 = "7d90bcf163bb6859/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -84,7 +88,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // SCOT-PLAY-2 sync (reported only): 5ed0bfc4f33d7662/2378 after the WS money merges (develop alone: a060c78f0dc1abc8/2390)
     // FIX-SCOTREG (reported only): edce86c55cf31e9c/2390 (plain develop 3ea828f49: 07c7f717c67a8fd3/2385)
     // PACK-CHAIN (reported only): c45bd3e8192bc702/2393
-    static final String ENGLAND_TO_1891 = "c45bd3e8192bc702/2393";
+    // FIX-L1892 re-pin (was c45bd3e8192bc702/2393): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
+    static final String ENGLAND_TO_1891 = "6af4d51746931722/2449";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
@@ -96,7 +102,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // and Scottish clubs short of a line now engage a local man (Greenock Morton July 1890, Linthouse, Raith Rovers):
     // 31 ties, 2 replays
     // PACK-CHAIN re-pin (was 78c6af985972d1aa/31): the run moved before the founding (see ENGLAND_TO_FOUNDING): 34 ties
-    static final String SCOTTISH_CUP_1891 = "4cdcd9106b4ca818/34";
+    // FIX-L1892 re-pin (was 4cdcd9106b4ca818/34): the run moved before the founding (see ENGLAND_TO_FOUNDING): 36 ties
+    static final String SCOTTISH_CUP_1891 = "e227761ed2c9bf33/36";
 
     @AfterAll
     static void finish() {
@@ -107,6 +114,8 @@ class ScottishSeasonBotTest extends BaseTest {
     void theScottishLeaguePlaysItsFirstSeasonAndEnglandIsUnchanged() {
         GameplayRun.Plan p = GameplayRun.Plan.of(1888L);
         p.strategy.clubDataId = "nottingham-forest";
+        // FIX-L1892: DC-03c founds only the ticked countries' leagues; this run plays the British game it had before
+        p.strategy.alsoCountries = java.util.List.of("scotland", "ireland");
         p.until = LocalDate.of(1891, 6, 5);
         LocalDate[] founded = new LocalDate[1];
         LocalDate[] nextSeason = new LocalDate[1];
