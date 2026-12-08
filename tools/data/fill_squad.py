@@ -18,9 +18,9 @@ Ids never collide with a person of staging, core or the batch itself.
 """
 import argparse
 import json
-import unicodedata
 import random
 import sys
+import unicodedata
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -50,7 +50,9 @@ def load(path: Path):
 
 
 def slug(s: str) -> str:
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()  # accents fold to ASCII
+    """Lower-case ascii id part; accents fold (FIX-BUILD-STABLE: `García` -> `garcia`; the Argentine pool's accented
+    names gave ids validate refuses)."""
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
     return "".join(c for c in s.lower().replace(" ", "-") if c.isalnum() or c == "-")
 
 

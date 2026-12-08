@@ -606,7 +606,7 @@ public class GameData {
         spec("calendar_cup", "competition", "ref:competition!", "opens", "obj:day_rule!", "firstDraw", "obj:day_rule!",
                 "laterDraws", "enum:later_draws!", "drawDaysAfterRound", "int", "final", "obj:day_rule!",
                 "properFrom", "monthday!", "daysBetweenRounds", "int!", "earlyRoundsOn", "enum:weekday",
-                "maxEarlyRounds", "int", "roundDays", "monthdays", "groupDays", "monthdays", "legPairs", "monthdays", "tieDays", "monthdays", "sources", "strs!", "notes", "str");
+                "maxEarlyRounds", "int", "roundDays", "monthdays", "groupDays", "monthdays", "legPairs", "monthdays", "tieDays", "monthdays", "roundDaysSource", "str", "roundDaysConfidence", "enum:confidence", "sources", "strs!", "notes", "str");
         spec("day_rule", "onOrAfter", "monthday", "onOrBefore", "monthday", "weekday", "enum:weekday!",
                 "confidence", "enum:confidence!", "source", "str", "notes", "str");
         spec("neutral_venues", "rounds", "list:neutral_round!", "gate", "enum:neutral_gate!", "gateConfidence",
@@ -856,6 +856,12 @@ public class GameData {
         spec("transfer_anchor", "id", "str!", "date", "date!", "dateCertainty", "str", "person", "str!", "from", "str!",
                 "to", "str!", "fee", "num", "currency", "ref:currency", "feeText", "str", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // STAFF-ANCHOR: a dated real change in a club's staff post (StaffAnchors, Historical only); like transfer_anchor
+        // the ids are data ids, not refs: a man or club absent from the save leaves the anchor skipped. `role` is a
+        // profession data id (the manager's top post is `secretary`); `incoming` names a person record
+        spec("staff_anchor", "id", "str!", "date", "date!", "dateCertainty", "str", "club", "str!", "role", "str!",
+                "outgoing", "str", "incoming", "str!", "incomingName", "str", "confidence", "enum:data_confidence!",
+                "sources", "strs!", "notes", "str");
         // TRF-02: a country's transfer market from a day (TransferMarkets); the *Param fields point at era parameters
         spec("transfer_market", "id", "str!", "country", "ref:country!", "from", "date!", "system",
                 "enum:transfer_system!", "amateur", "enum:amateur_status", "eraCompetition", "str", "retainParam", "str",
@@ -944,6 +950,7 @@ public class GameData {
         PACK_FILES.put("finances/admission.json", new String[] { "admission_price", null });
         PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
         PACK_FILES.put("transfers/anchors.json", new String[] { "transfer_anchor", null });
+        PACK_FILES.put("staff/anchors.json", new String[] { "staff_anchor", null });
         PACK_FILES.put("transfers/markets.json", new String[] { "transfer_market", null });
         PACK_FILES.put("transfers/fee_models.json", new String[] { "transfer_fee_model", null });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });

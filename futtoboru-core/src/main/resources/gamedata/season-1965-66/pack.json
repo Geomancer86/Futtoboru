@@ -21,19 +21,19 @@
     "clubs.json",
     "grounds.json",
     "people.json",
+    "press/papers.json",
     "recruitment/agents.json",
     "recruitment/newspapers.json",
     "recruitment/pools.json",
-    "press/papers.json",
     "seasons/1965-66/contracts.json",
     "seasons/1965-66/economy.json",
     "seasons/1965-66/history.json",
     "seasons/1965-66/results.json",
     "seasons/1965-66/season.json",
     "seasons/1965-66/squads.json",
-    "transfers/anchors.json",
     "text/en/history.json",
     "text/es/history.json",
+    "transfers/anchors.json",
     "ids.json"
   ]
 }

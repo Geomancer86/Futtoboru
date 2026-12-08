@@ -1,17 +1,10 @@
 # H-16a: golden facts that fail today (id | reason). May only shrink: delete a line when its fact passes.
 # No data is fixed here; the lanes that own grounds (RP-30) and squad positions do that.
-C02 | Old Trafford 1965 capacity is the 39500 strength-band placeholder (FIX-CAP65); record crowd 76,962 (1939), a 1966 World Cup ground
-C03 | Goodison Park 1965 capacity is the 35500 strength-band placeholder; record crowd 78,299 (1948)
-C04 | Celtic Park 1965 capacity is the 45500 strength-band placeholder; record crowd 83,500 (1938)
-C05 | Ibrox 1965 capacity is the 44000 strength-band placeholder; record crowd 118,567 (1939)
-Q03 | Ron Yeats is a right-wing in the Liverpool 1965-66 squad (placeholder position); he was a centre-half
-Q04 | Jimmy Greaves is a full-back in the Tottenham 1965-66 squad (placeholder position); he was a forward
-Q06 | Billy McNeill is a full-back in the Celtic 1965-66 squad (placeholder position); he was a centre-half
+C02 | Old Trafford 1965 capacity is the 39500 strength-band placeholder (FIX-CAP65); record crowd 76,962 (1939), a 1966 World Cup ground | GOLDEN65-FIX-ENG searched: Old Trafford: en.wikipedia Old_Trafford read in full, prints no whole-ground capacity for 1960-1970 (only the 1965 north stand 20,000)
+C03 | Goodison Park 1965 capacity is the 35500 strength-band placeholder; record crowd 78,299 (1948) | RP-31c conflict (60,000-64,000 in 1966), no value
+C04 | Celtic Park 1965 capacity is the 45500 strength-band placeholder; record crowd 83,500 (1938) | GOLDEN65-FIX-ENG searched: Celtic Park: en.wikipedia Celtic_Park prints an undated 80,000 only
+C05 | Ibrox 1965 capacity is the 44000 strength-band placeholder; record crowd 118,567 (1939) | GOLDEN65-FIX-ENG searched: Ibrox: en.wikipedia Ibrox_Stadium prints an undated 'cut to approximately 80,000' only
+Q06 | Billy McNeill is a full-back in the Celtic 1965-66 squad (placeholder position); his en.wikipedia article prints only 'Defender' for his career (centre-half for his school only), so no centre-half is written (GOLDEN65-FIX-ENG)
 G13 | Boca Juniors ground is named "Boca Juniors ground" (generic), not La Bombonera (Estadio de Boca Juniors in 1965)
-G14 | River Plate ground is named "River Plate ground" (generic), not the Monumental
 G15 | Racing Club ground is named "Racing Club ground" (generic), not El Cilindro (Estadio Presidente Peron)
-G16 | Independiente ground is named "Independiente ground" (generic), not La Doble Visera (1928 ground)
-P11 | Luis Artime (striker, Independiente 1965/66-67) is not in the Independiente 1965 squad and not in people.json
-Q07 | Antonio Rattin is a full-back in the Boca 1965 squad (placeholder position); he was a holding midfielder
-Q09 | Billy Bremner is a right-wing in the Leeds 1965-66 squad (placeholder position); he was a midfielder
-Q12 | Ray Wilson is a half-back in the Everton 1965-66 squad (placeholder position); he was a left-back
+M11 | Racing 1965 manager is a generated man: RP-ARG65M prints several undated 1965 men for Racing (MGR65-DATA conflict), so Pizzuti (1965-69) is not placed

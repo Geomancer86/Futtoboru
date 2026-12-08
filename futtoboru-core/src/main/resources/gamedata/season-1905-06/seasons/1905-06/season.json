@@ -227,11 +227,8 @@
     "notes": "R-533: calendar rules of 1905-06 from the dates on the Wikipedia and footballsite pages read."
   },
   "freeAgents": [
-    "horatio-turner-1884",
     "fred-smith-1884",
     "edgar-phillips-1884",
-    "griffith-cooper-1878",
-    "theophilus-thomas-1883",
     "reuben-smith-1877",
     "richard-williams-1881",
     "frederick-turner-1877",
@@ -239,7 +236,6 @@
     "noah-roberts-1882",
     "edward-lewis-1878",
     "edmund-griffiths-1878",
-    "simeon-morris-1885",
     "andrew-carter-1886",
     "elijah-wood-1878",
     "luke-thomas-1878",
@@ -249,13 +245,11 @@
     "levi-brown-1873",
     "jesse-jones-1883",
     "george-griffiths-1882",
-    "theophilus-parker-1877",
     "arthur-davies-1882",
     "matthew-thompson-1883",
     "francis-harrison-1881",
     "joseph-clarke-1879",
     "reuben-green-1883",
-    "clement-baker-1877",
     "herbert-johnson-1883",
     "michael-wood-1884",
     "ellis-green-1883",
@@ -264,7 +258,6 @@
     "simon-allen-1881",
     "ellis-davies-1881",
     "cornelius-watson-1878",
-    "emanuel-wilson-1880",
     "adam-baker-1879",
     "frank-martin-1879",
     "albert-phillips-1880",
@@ -272,6 +265,13 @@
     "ernest-parker-1879",
     "rowland-shaw-1882",
     "nathan-turner-1881",
-    "nicholas-morgan-1883"
+    "nicholas-morgan-1883",
+    "harry-byrne-1879",
+    "fred-dyer-1880",
+    "bill-riley-1884",
+    "charlie-davison-1879",
+    "peter-hardman-1882",
+    "percy-hynds-1881",
+    "ted-cope-1883"
   ]
 }

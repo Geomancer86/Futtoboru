@@ -14,7 +14,7 @@
     "sources": [
       "https://spartacus-educational.com/Fwages.htm"
     ],
-    "notes": "PACK-AR93: no 1893 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds. 1892-93: no staged money row; every field inherited (see provenance)."
+    "notes": "PACK-AR93: no 1893 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds. 1892-93: no staged money row; every field inherited (see provenance). FX-ARG (D82): plain inherited English values (H-13b's x scale is gone); the market rate comes from the dated exchange rows of core/exchange_rates.json (fx-ars-mn-1893-01-01 = 5.04 gold pesos a pound x Williams' printed gold premium 3.24)."
   },
   {
     "standing": "other",
@@ -31,7 +31,7 @@
     "sources": [
       "https://bluecorrespondent.co.uk/1888-89/august1888.html"
     ],
-    "notes": "PACK-AR93: no 1893 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds. 1892-93: no staged money row; every field inherited (see provenance)."
+    "notes": "PACK-AR93: no 1893 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds. 1892-93: no staged money row; every field inherited (see provenance). FX-ARG (D82): plain inherited English values (H-13b's x scale is gone); the market rate comes from the dated exchange rows of core/exchange_rates.json (fx-ars-mn-1893-01-01 = 5.04 gold pesos a pound x Williams' printed gold premium 3.24)."
   },
   {
     "standing": "other",

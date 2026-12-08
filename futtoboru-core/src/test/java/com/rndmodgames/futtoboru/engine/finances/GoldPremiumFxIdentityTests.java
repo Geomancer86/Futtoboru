@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.math.BigDecimal;
+import java.math.RoundingMode;
 import java.time.LocalDate;
 import java.util.List;
 
@@ -70,7 +71,7 @@ class GoldPremiumFxIdentityTests extends BaseTest {
         assertEquals(18, fx.records("ars-mn", FxRates.GOLD_PREMIUM).size());
         assertTrue(fx.records("ars-mn").stream().noneMatch(r -> FxRates.GOLD_COIN.equals(r.pivot())));
         assertEquals(fx.records("ars-mn"), fx.records("ars-mn", FxRates.OFFICIAL));
-        // before the first official m$n record the 1930 rate still holds (the premium is not a rate to the dollar)
-        assertEquals(0, new BigDecimal("2.5").compareTo(fx.rate("usd", "ars-mn", LocalDate.of(1895, 1, 1))));
+        // FX-ARG: the official m$n table starts in 1881: 1895 is 5.04 x 3.44 m$n a pound (the premium itself is no rate to the dollar)
+        assertEquals(0, new BigDecimal("17.3376").compareTo(fx.rate("gbp", "ars-mn", LocalDate.of(1895, 1, 1)).setScale(4, RoundingMode.HALF_UP)));
     }
 }

@@ -308,6 +308,23 @@ public class LanguageModLoader {
 		return null;
 	}
 
+	/** GP-15: the data id of the career's country ({@code key@country} overrides read first); null for none */
+	private static volatile String countryScope;
+
+	/** GP-15: reads the country's own words ({@code key@<country id>}) from now on; null clears */
+	public static void useCountry(String countryDataId) {
+	    countryScope = countryDataId;
+	    countrySource = null;
+	}
+
+	private static volatile java.util.function.Supplier<String> countrySource;
+
+	/** GP-15: the country is asked of {@code source} on each read (the career's club may change); null clears */
+	public static void useCountrySource(java.util.function.Supplier<String> source) {
+	    countrySource = source;
+	    countryScope = null;
+	}
+
 	/**
 	 * Returns a value from the loaded language: the chosen pack, then the override pack of its base language, then the
 	 * built-in bundle, then English (UK).
@@ -316,6 +333,15 @@ public class LanguageModLoader {
 	 * @return
 	 */
 	public static String getValue(String key) {
+	    // GP-15 (D80): a country's own words: "<key>@<country id>" wins over "<key>" while a career of that country is on
+	    java.util.function.Supplier<String> source = countrySource;
+	    String scope = source != null ? source.get() : countryScope;
+	    if (scope != null && key.indexOf('@') < 0) {
+	        String scoped = key + "@" + scope;
+	        if (hasValue(scoped)) {
+	            return getValue(scoped);
+	        }
+	    }
 
 	    if (baseBundle == null && activePack == null) {
 	        // no bundle loaded yet (headless tests, early statics): the English (US) file from the classpath

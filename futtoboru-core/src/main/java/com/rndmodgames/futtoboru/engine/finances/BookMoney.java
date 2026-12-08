@@ -24,8 +24,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * the pivot; a pound figure becomes book money where it reaches a club's ledger ({@link #toBooks(Club, BigDecimal)},
  * at the day's rate, to the centavo) and book money goes back to pounds where it meets pound
  * figures ({@link #toPounds}). FIX-ECORATE: the rate is the dated one ({@link FxRates}, pounds to the book money on the
- * game's day, {@link #useDay}) once the money's exchange table has started; before it (Argentina's m$n table starts in
- * 1930) the country's era {@code currencyPerPound} holds, so a 1891/1893 career is what it was. Stored balances are
+ * game's day, {@link #useDay}) once the money's exchange table has started (Argentina's m$n table starts in 1881, FX-ARG);
+ * before it the country's era {@code currencyPerPound} holds. Stored balances are
  * never rescaled when the rate moves: they are already in the club's money. A £ club (and a club of a country with no era rate) has no rate: its books are pounds
  * and nothing it does is touched, so an English game is byte for byte what it was.
  * <p>
@@ -254,7 +254,7 @@ public final class BookMoney {
 
     /**
      * FIX-ARG-WAGES: the club's units per pound from the dated exchange table on {@code day}, once its money's table
-     * has started (Argentina's m$n from 1930); null before it, for a £ club or without a day (the era rate governs then)
+     * has started (Argentina's m$n from 1881 (FX-ARG)); null before it, for a £ club or without a day (the era rate governs then)
      */
     public static BigDecimal tableRate(Club club, LocalDate day) {
         if (day == null || rate(club, day) == null) {

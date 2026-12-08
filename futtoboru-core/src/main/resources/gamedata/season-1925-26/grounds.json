@@ -726,29 +726,6 @@
     ]
   },
   {
-    "id": "the-dell-southampton",
-    "name": "The Dell",
-    "description": "Southampton's ground on Milton Road, opened 3 September 1898 (4-1 v Brighton United); home until 2001. Fish merchant George Thomas bought the cleared site from the Didcot, Newbury and Southampton Railway and leased it to the club for three years at 250 pounds a year.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
-    ],
-    "notes": "R-63: Thomas spent 7,500 to 9,000 pounds on the site and stands. Original layout (Southampton Observer): standing area on the north side for about 5,500, covered east and west stands seating about 4,000, bank on the south side for about 15,000, total about 24,500 (capacity field uses that). Hosted England 3-0 Ireland in 1900-01. Coordinates 50.9147, -1.4131.",
-    "opened": 1898,
-    "capacity": 24500,
-    "ownedByClub": false,
-    "capacityHistory": [
-      {
-        "from": 1965,
-        "capacity": 41000,
-        "confidence": "placeholder",
-        "sources": [
-          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-        ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
-      }
-    ]
-  },
-  {
     "id": "the-den-1910",
     "name": "The Den (Cold Blow Lane)",
     "opened": 1910,

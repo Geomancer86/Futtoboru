@@ -55,6 +55,8 @@ class Cal65AdvisoryTest extends BaseTest {
     /** placeholder (CAL-65c): ECS fixtures per league; {@code -Dcal65.ecsCap=0} skips the ECS side. */
     private static final int ECS_CAP = Integer.getInteger("cal65.ecsCap", 120);
     private static final boolean ECS_WATCHED = !"unwatched".equals(System.getProperty("cal65.ecsPath", "watched"));
+    /** CAL-65f: {@code -Dcal65.only="England first"} plays only the leagues whose label holds this text. */
+    private static final String ONLY = System.getProperty("cal65.only", "");
     private static final String NL = System.lineSeparator();
     /** score-line buckets, winner's goals first: 0-0 .. 3-3, then 4-x and 5+ (the winner's goals). */
     private static final String[] LINES = { "0-0", "1-0", "1-1", "2-0", "2-1", "2-2", "3-0", "3-1", "3-2", "3-3",
@@ -110,6 +112,9 @@ class Cal65AdvisoryTest extends BaseTest {
         }
         hist.append(NL);
         for (Map.Entry<String, Map<String, String>> phase : PHASES.entrySet()) {
+            if (phase.getValue().keySet().stream().noneMatch(k -> k.contains(ONLY))) {
+                continue;
+            }
             phase(phase.getKey(), phase.getValue(), out, hist);
         }
         String report = out.toString() + hist;
@@ -131,6 +136,9 @@ class Cal65AdvisoryTest extends BaseTest {
         PlayerAttributeGenerator attributes = new PlayerAttributeGenerator();
         Map<String, List<Pairing>> real = new LinkedHashMap<>();
         for (Map.Entry<String, String> e : leagues.entrySet()) {
+            if (!e.getKey().contains(ONLY)) {
+                continue;
+            }
             List<Pairing> pairs = read(e.getValue(), COMPETITIONS.get(e.getKey()));
             assertFalse(pairs.isEmpty(), "no results in " + e.getValue());
             real.put(e.getKey(), pairs);

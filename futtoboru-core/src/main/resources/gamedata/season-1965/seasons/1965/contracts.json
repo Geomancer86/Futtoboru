@@ -2,37 +2,36 @@
   {
     "standing": "league",
     "professionalShare": 0.85,
-    "seasonWageMin": 20,
-    "seasonWageMax": 50,
-    "summerWageMin": 10,
-    "summerWageMax": 20,
+    "seasonWageMin": 380,
+    "seasonWageMax": 1870,
+    "summerWageMin": 190,
+    "summerWageMax": 748,
     "summerPayShare": 0.5,
-    "amateurExpenses": 2,
+    "amateurExpenses": 38,
     "minimumSquad": 16,
     "squadSize": 20,
     "confidence": "placeholder",
     "sources": [
-      "https://bluecorrespondent.co.uk/1888-89/august1888.html",
-      "https://bluecorrespondent.co.uk/1888-89/september1888.html"
+      "docs/data/staging/seasons/1965/squads.json: the pack placeholder wage bills (D30); no Argentine wage source exists"
     ],
-    "notes": "START-89: no 1965 figure staged; 1888-89's values carried over (D30). generated D65 (R-812): Shillings a week. Season wage 20-50s and summer pay 20s for a good man are sourced (docs/data/history/RECRUITMENT_1888-1900.md 4.2: Everton offered Holt 45s a week in the season and 20s in the summer, Aug 1888; Ross's retaining fee implies about 50s). Amateurs take no wage (4.5); their weekly expenses, the summer lower bound, the shares and the squad sizes are placeholders (D30 A3)."
+    "notes": "H-13 (D82 Q-6): Argentina 1965; shillings a week in engine pounds (about 24 m$n a shilling at the dated rate of about 482 m$n a pound). NO SOURCED ANCHOR: every figure is a PLACEHOLDER (D30). Scale = the pack's own placeholder per-man weekly pay (squads.json wageBill / 20 men / 52): Primera A clubs 9,267 to 44,772 m$n a week (mean 27,548), about 380 to 1,870 shillings. League min = 380 s (1888-89's x19), League max = 1,870 s (x37.4); the 'other' and 'amateur' rows keep 1888-89's shape with the same two factors (min x19, max x37.4). No Argentine 1965 wage is staged. Searched: docs/data/staging/proposed/economy*.json (anchors: England, Scotland, three Boca money items), RESEARCH_RP_31.md ('Argentina: no wages, ticket prices, socio dues or club balances found'), RESEARCH_RP_31B.md, RESEARCH_R_ARG_GOLD.md (gold premium only), proposed/club_setup_ARG65-03.json (balances and wage bills: generated), and a grep of docs/data/staging for sueldo, salario, ficha, pase."
   },
   {
     "standing": "other",
     "professionalShare": 0.5,
-    "seasonWageMin": 5,
-    "seasonWageMax": 25,
-    "summerWageMin": 2,
-    "summerWageMax": 10,
+    "seasonWageMin": 95,
+    "seasonWageMax": 935,
+    "summerWageMin": 38,
+    "summerWageMax": 374,
     "summerPayShare": 0.25,
-    "amateurExpenses": 2,
+    "amateurExpenses": 38,
     "minimumSquad": 12,
     "squadSize": 16,
     "confidence": "placeholder",
     "sources": [
-      "https://bluecorrespondent.co.uk/1888-89/august1888.html"
+      "docs/data/staging/seasons/1965/squads.json: the pack placeholder wage bills (D30); no Argentine wage source exists"
     ],
-    "notes": "START-89: no 1965 figure staged; 1888-89's values carried over (D30). generated D65 (R-812): Clubs outside the Football League (FA Cup entrants): lower wages than a League club. Every figure is a placeholder (D30 A3); G-12a: the season wage follows R-02 band-small in recruitment/wages.json (5s-25s, a few shillings a match plus a job found; South Shore paid half-a-crown a match, docs/data/history/clubs/south-shore.md), summer pay below it."
+    "notes": "H-13 (D82 Q-6): Argentina 1965; shillings a week in engine pounds (about 24 m$n a shilling at the dated rate of about 482 m$n a pound). NO SOURCED ANCHOR: every figure is a PLACEHOLDER (D30). Scale = the pack's own placeholder per-man weekly pay (squads.json wageBill / 20 men / 52): Primera A clubs 9,267 to 44,772 m$n a week (mean 27,548), about 380 to 1,870 shillings. League min = 380 s (1888-89's x19), League max = 1,870 s (x37.4); the 'other' and 'amateur' rows keep 1888-89's shape with the same two factors (min x19, max x37.4). No Argentine 1965 wage is staged. Searched: docs/data/staging/proposed/economy*.json (anchors: England, Scotland, three Boca money items), RESEARCH_RP_31.md ('Argentina: no wages, ticket prices, socio dues or club balances found'), RESEARCH_RP_31B.md, RESEARCH_R_ARG_GOLD.md (gold premium only), proposed/club_setup_ARG65-03.json (balances and wage bills: generated), and a grep of docs/data/staging for sueldo, salario, ficha, pase."
   },
   {
     "standing": "other",
@@ -70,19 +69,13 @@
     "summerWageMin": 0,
     "summerWageMax": 0,
     "summerPayShare": 0,
-    "amateurExpenses": 2,
+    "amateurExpenses": 38,
     "minimumSquad": 12,
     "squadSize": 16,
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
-      "https://en.wikipedia.org/wiki/Old_Westminsters_F.C.",
-      "https://en.wikipedia.org/wiki/Old_Brightonians_F.C.",
-      "https://en.wikipedia.org/wiki/Swifts_F.C.",
-      "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
-      "https://en.wikipedia.org/wiki/Heeley_F.C.",
-      "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
+      "docs/data/staging/seasons/1965/squads.json: the pack placeholder wage bills (D30); no Argentine wage source exists"
     ],
-    "notes": "START-89: no 1965 figure staged; 1888-89's values carried over (D30). Public-school old boys' clubs and the amateur clubs of the club histories (Swifts, Chatham, Heeley, Derby Junction: docs/data/history/clubs/): amateurs only, no professional forms; they do not apply to the professional League (FIX-APPLICANTS). Expenses and squad sizes are placeholders."
+    "notes": "H-13 (D82 Q-6): Argentina 1965; shillings a week in engine pounds (about 24 m$n a shilling at the dated rate of about 482 m$n a pound). NO SOURCED ANCHOR: every figure is a PLACEHOLDER (D30). Scale = the pack's own placeholder per-man weekly pay (squads.json wageBill / 20 men / 52): Primera A clubs 9,267 to 44,772 m$n a week (mean 27,548), about 380 to 1,870 shillings. League min = 380 s (1888-89's x19), League max = 1,870 s (x37.4); the 'other' and 'amateur' rows keep 1888-89's shape with the same two factors (min x19, max x37.4). No Argentine 1965 wage is staged. Searched: docs/data/staging/proposed/economy*.json (anchors: England, Scotland, three Boca money items), RESEARCH_RP_31.md ('Argentina: no wages, ticket prices, socio dues or club balances found'), RESEARCH_RP_31B.md, RESEARCH_R_ARG_GOLD.md (gold premium only), proposed/club_setup_ARG65-03.json (balances and wage bills: generated), and a grep of docs/data/staging for sueldo, salario, ficha, pase."
   }
 ]

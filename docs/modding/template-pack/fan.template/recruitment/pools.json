@@ -1,0 +1,49 @@
+[
+ {
+  "id": "testland-town",
+  "name": "Testland town",
+  "country": "testland",
+  "community": "england",
+  "careerCountries": [
+   "testland"
+  ],
+  "places": [
+   "Ashby",
+   "Barlow"
+  ],
+  "clubs": [
+   "testland-ashby",
+   "testland-barlow",
+   "testland-crook",
+   "testland-dixon"
+  ],
+  "size": 12,
+  "monthly": 1,
+  "sourceKinds": [
+   "amateur",
+   "local-junior"
+  ],
+  "originClubs": [],
+  "localClubs": [
+   "{place} Athletic"
+  ],
+  "foreignBorn": {},
+  "upbringing": {
+   "style": "dribbling",
+   "tendencies": {
+    "dexterity": 1
+   },
+   "chance": 0.2,
+   "confidence": "placeholder",
+   "sources": [
+    "fictional: DC-01 test data"
+   ],
+   "notes": "fictional"
+  },
+  "confidence": "placeholder",
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "fictional"
+ }
+]

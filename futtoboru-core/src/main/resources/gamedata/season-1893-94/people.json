@@ -1234,24 +1234,6 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (9 apps, 0 goals). Nationality as on the page. Merged duplicate george-eccles-1865. R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). George Samuel Eccles, full back (not the Stoke man jack-eccles-1865)."
   },
   {
-    "id": "george-bowman-1872",
-    "firstName": "George",
-    "lastName": "Bowman",
-    "born": "1872-06",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18920319.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://londonhearts.com/scores/games/189309231.html",
-      "https://londonhearts.com/scores/games/189408181.html",
-      "https://en.wikipedia.org/wiki/George_Bowman_(footballer)"
-    ],
-    "notes": "Full name as sourced: George Alexander Bowman. Clubs named in the cap sources: Montrose. Scotland caps in the 1888-92 Home Championship (1): 19 Mar 1892 v Ireland (3-2, Belfast). Debut for Scotland on 19 Mar 1892. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). Merged duplicate george-alexander-bowman-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
     "id": "george-campbell-1865",
     "firstName": "George",
     "lastName": "Campbell",
@@ -3975,10 +3957,10 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Forward; Newcastle United 1893-94 (28 apps, 10 goals). R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). Top scorer 1894-95 (18 league goals)."
   },
   {
-    "id": "simeon-james-1871",
-    "firstName": "Simeon",
-    "lastName": "James",
-    "born": "1871",
+    "id": "archie-hartley-1872",
+    "firstName": "Archie",
+    "lastName": "Hartley",
+    "born": "1872",
     "country": "scotland",
     "confidence": "placeholder",
     "generated": true,
@@ -4079,19 +4061,6 @@
     "notes": "Generated man for nottingham-forest 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "jonas-ward-1869",
-    "firstName": "Jonas",
-    "lastName": "Ward",
-    "born": "1869",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
-    ],
-    "notes": "Generated man for nottingham-forest 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "ebenezer-wright-1867",
     "firstName": "Ebenezer",
     "lastName": "Wright",
@@ -4105,9 +4074,9 @@
     "notes": "Generated man for nottingham-forest 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "simeon-davies-1865",
-    "firstName": "Simeon",
-    "lastName": "Davies",
+    "id": "bert-hullock-1865",
+    "firstName": "Bert",
+    "lastName": "Hullock",
     "born": "1865",
     "country": "england",
     "confidence": "placeholder",
@@ -4118,10 +4087,23 @@
     "notes": "Generated man for nottingham-forest 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "augustus-carter-1872",
-    "firstName": "Augustus",
-    "lastName": "Carter",
-    "born": "1872",
+    "id": "robert-martin-1868",
+    "firstName": "Robert",
+    "lastName": "Martin",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+    ],
+    "notes": "Generated man for nottingham-forest 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "josiah-davis-1867",
+    "firstName": "Josiah",
+    "lastName": "Davis",
+    "born": "1867",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -4131,10 +4113,10 @@
     "notes": "Generated man for derby-county 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "josiah-davis-1867",
-    "firstName": "Josiah",
-    "lastName": "Davis",
-    "born": "1867",
+    "id": "george-willett-1869",
+    "firstName": "George",
+    "lastName": "Willett",
+    "born": "1869",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -4209,19 +4191,6 @@
     "notes": "Generated man for west-bromwich-albion 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "clement-davies-1872",
-    "firstName": "Clement",
-    "lastName": "Davies",
-    "born": "1872",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
-    ],
-    "notes": "Generated man for west-bromwich-albion 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "horace-harris-1871",
     "firstName": "Horace",
     "lastName": "Harris",
@@ -4239,6 +4208,19 @@
     "firstName": "Sidney",
     "lastName": "Harrison",
     "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+    ],
+    "notes": "Generated man for west-bromwich-albion 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "morris-beresford-1862",
+    "firstName": "Morris",
+    "lastName": "Beresford",
+    "born": "1862",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -4313,32 +4295,6 @@
     "notes": "Generated man for blackburn-rovers 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "simeon-cooper-1875",
-    "firstName": "Simeon",
-    "lastName": "Cooper",
-    "born": "1875",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
-    ],
-    "notes": "Generated man for preston-north-end 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "sampson-griffiths-1870",
-    "firstName": "Sampson",
-    "lastName": "Griffiths",
-    "born": "1870",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
-    ],
-    "notes": "Generated man for preston-north-end 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "enoch-james-1866",
     "firstName": "Enoch",
     "lastName": "James",
@@ -4352,10 +4308,49 @@
     "notes": "Generated man for preston-north-end 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "allen-davies-1865",
-    "firstName": "Allen",
-    "lastName": "Davies",
-    "born": "1865",
+    "id": "joseph-powell-1871",
+    "firstName": "Joseph",
+    "lastName": "Powell",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+    ],
+    "notes": "Generated man for preston-north-end 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "billy-bury-1868",
+    "firstName": "Billy",
+    "lastName": "Bury",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+    ],
+    "notes": "Generated man for preston-north-end 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "gordon-williams-1871",
+    "firstName": "Gordon",
+    "lastName": "Williams",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+    ],
+    "notes": "Generated man for preston-north-end 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joshua-morris-1872",
+    "firstName": "Joshua",
+    "lastName": "Morris",
+    "born": "1872",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -4365,10 +4360,10 @@
     "notes": "Generated man for newton-heath 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "joshua-morris-1872",
-    "firstName": "Joshua",
-    "lastName": "Morris",
-    "born": "1872",
+    "id": "thomas-ackroyd-1865",
+    "firstName": "Thomas",
+    "lastName": "Ackroyd",
+    "born": "1865",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -4573,19 +4568,6 @@
     "notes": "Generated man for bolton-wanderers 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "allen-jackson-1867",
-    "firstName": "Allen",
-    "lastName": "Jackson",
-    "born": "1867",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
-    ],
-    "notes": "Generated man for grimsby-town 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "nicholas-king-1863",
     "firstName": "Nicholas",
     "lastName": "King",
@@ -4625,35 +4607,22 @@
     "notes": "Generated man for grimsby-town 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "augustus-shaw-1869",
-    "firstName": "Augustus",
-    "lastName": "Shaw",
-    "born": "1869",
+    "id": "billy-allan-1868",
+    "firstName": "Billy",
+    "lastName": "Allan",
+    "born": "1868",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+      "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
     ],
-    "notes": "Generated man for crewe-alexandra 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for grimsby-town 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "ambrose-jones-1870",
     "firstName": "Ambrose",
     "lastName": "Jones",
-    "born": "1870",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
-    ],
-    "notes": "Generated man for crewe-alexandra 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "sampson-phillips-1870",
-    "firstName": "Sampson",
-    "lastName": "Phillips",
     "born": "1870",
     "country": "england",
     "confidence": "placeholder",
@@ -4690,6 +4659,32 @@
     "notes": "Generated man for crewe-alexandra 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "alf-moon-1868",
+    "firstName": "Alf",
+    "lastName": "Moon",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "Generated man for crewe-alexandra 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "thomas-burrows-1870",
+    "firstName": "Thomas",
+    "lastName": "Burrows",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "Generated man for crewe-alexandra 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "philip-cooper-1872",
     "firstName": "Philip",
     "lastName": "Cooper",
@@ -4716,19 +4711,6 @@
     "notes": "Generated man for northwich-victoria 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "theophilus-johnson-1872",
-    "firstName": "Theophilus",
-    "lastName": "Johnson",
-    "born": "1872",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
-    ],
-    "notes": "Generated man for northwich-victoria 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "frederick-walker-1865",
     "firstName": "Frederick",
     "lastName": "Walker",
@@ -4746,6 +4728,19 @@
     "firstName": "Enoch",
     "lastName": "Martin",
     "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C."
+    ],
+    "notes": "Generated man for northwich-victoria 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ralph-gray-1873",
+    "firstName": "Ralph",
+    "lastName": "Gray",
+    "born": "1873",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -4794,10 +4789,10 @@
     "notes": "Generated man for walsall 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "horatio-wilson-1872",
-    "firstName": "Horatio",
-    "lastName": "Wilson",
-    "born": "1872",
+    "id": "john-leaning-1870",
+    "firstName": "John",
+    "lastName": "Leaning",
+    "born": "1870",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -4805,32 +4800,6 @@
       "https://en.wikipedia.org/wiki/Walsall_F.C."
     ],
     "notes": "Generated man for walsall 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jeremiah-baker-1865",
-    "firstName": "Jeremiah",
-    "lastName": "Baker",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
-    ],
-    "notes": "Generated man for darwen 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "job-morgan-1867",
-    "firstName": "Job",
-    "lastName": "Morgan",
-    "born": "1867",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
-    ],
-    "notes": "Generated man for darwen 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "elijah-clarke-1866",
@@ -4863,6 +4832,32 @@
     "firstName": "Lawrence",
     "lastName": "White",
     "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated man for darwen 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "billy-hadley-1873",
+    "firstName": "Billy",
+    "lastName": "Hadley",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)"
+    ],
+    "notes": "Generated man for darwen 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "charles-belfield-1873",
+    "firstName": "Charles",
+    "lastName": "Belfield",
+    "born": "1873",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -5275,19 +5270,6 @@
     "notes": "Generated man for burton-swifts 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "griffith-edwards-1870",
-    "firstName": "Griffith",
-    "lastName": "Edwards",
-    "born": "1870",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)"
-    ],
-    "notes": "Generated man for rotherham-town 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "rees-cook-1870",
     "firstName": "Rees",
     "lastName": "Cook",
@@ -5331,6 +5313,19 @@
     "firstName": "Edward",
     "lastName": "Hill",
     "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)"
+    ],
+    "notes": "Generated man for rotherham-town 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "frank-brown-1872",
+    "firstName": "Frank",
+    "lastName": "Brown",
+    "born": "1872",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -5431,32 +5426,6 @@
     "notes": "Generated man for reading 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "emanuel-hughes-1871",
-    "firstName": "Emanuel",
-    "lastName": "Hughes",
-    "born": "1871",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Reading_F.C."
-    ],
-    "notes": "Generated man for reading 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "sampson-hill-1866",
-    "firstName": "Sampson",
-    "lastName": "Hill",
-    "born": "1866",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Reading_F.C."
-    ],
-    "notes": "Generated man for reading 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "enoch-wilson-1867",
     "firstName": "Enoch",
     "lastName": "Wilson",
@@ -5496,23 +5465,36 @@
     "notes": "Generated man for reading 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "hugh-taylor-1874",
-    "firstName": "Hugh",
-    "lastName": "Taylor",
-    "born": "1874",
+    "id": "lawrence-foster-1865",
+    "firstName": "Lawrence",
+    "lastName": "Foster",
+    "born": "1865",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Heanor_Town_F.C."
+      "https://en.wikipedia.org/wiki/Reading_F.C."
     ],
-    "notes": "Generated man for heanor-town 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for reading 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "phillip-edwards-1868",
-    "firstName": "Phillip",
-    "lastName": "Edwards",
-    "born": "1868",
+    "id": "jack-whalley-1866",
+    "firstName": "Jack",
+    "lastName": "Whalley",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading_F.C."
+    ],
+    "notes": "Generated man for reading 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hugh-taylor-1874",
+    "firstName": "Hugh",
+    "lastName": "Taylor",
+    "born": "1874",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -5587,19 +5569,6 @@
     "notes": "Generated man for heanor-town 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "israel-turner-1865",
-    "firstName": "Israel",
-    "lastName": "Turner",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Heanor_Town_F.C."
-    ],
-    "notes": "Generated man for heanor-town 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "john-turner-1873",
     "firstName": "John",
     "lastName": "Turner",
@@ -5643,6 +5612,32 @@
     "firstName": "Owen",
     "lastName": "Allen",
     "born": "1863",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heanor_Town_F.C."
+    ],
+    "notes": "Generated man for heanor-town 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jack-leatherbarrow-1872",
+    "firstName": "Jack",
+    "lastName": "Leatherbarrow",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heanor_Town_F.C."
+    ],
+    "notes": "Generated man for heanor-town 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "george-quinn-1868",
+    "firstName": "George",
+    "lastName": "Quinn",
+    "born": "1868",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -5873,32 +5868,6 @@
     "notes": "Generated man for middlesbrough 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "squire-moore-1866",
-    "firstName": "Squire",
-    "lastName": "Moore",
-    "born": "1866",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
-    ],
-    "notes": "Generated man for middlesbrough 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "griffith-griffiths-1867",
-    "firstName": "Griffith",
-    "lastName": "Griffiths",
-    "born": "1867",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
-    ],
-    "notes": "Generated man for middlesbrough 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "sidney-harris-1871",
     "firstName": "Sidney",
     "lastName": "Harris",
@@ -5938,19 +5907,6 @@
     "notes": "Generated man for middlesbrough 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "horatio-smith-1863",
-    "firstName": "Horatio",
-    "lastName": "Smith",
-    "born": "1863",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
-    ],
-    "notes": "Generated man for middlesbrough 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "caleb-lee-1865",
     "firstName": "Caleb",
     "lastName": "Lee",
@@ -5964,17 +5920,43 @@
     "notes": "Generated man for middlesbrough 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "job-moore-1865",
-    "firstName": "Job",
-    "lastName": "Moore",
-    "born": "1865",
+    "id": "walter-noble-1868",
+    "firstName": "Walter",
+    "lastName": "Noble",
+    "born": "1868",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/South_Shore_F.C."
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
     ],
-    "notes": "Generated man for south-shore 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for middlesbrough 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bill-knowles-1869",
+    "firstName": "Bill",
+    "lastName": "Knowles",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+    ],
+    "notes": "Generated man for middlesbrough 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "charles-richardson-1867",
+    "firstName": "Charles",
+    "lastName": "Richardson",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+    ],
+    "notes": "Generated man for middlesbrough 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "oliver-edwards-1872",
@@ -6007,19 +5989,6 @@
     "firstName": "Dennis",
     "lastName": "Carter",
     "born": "1861",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/South_Shore_F.C."
-    ],
-    "notes": "Generated man for south-shore 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "sampson-walker-1867",
-    "firstName": "Sampson",
-    "lastName": "Walker",
-    "born": "1867",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -6120,6 +6089,32 @@
     "notes": "Generated man for south-shore 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "chris-baynham-1865",
+    "firstName": "Chris",
+    "lastName": "Baynham",
+    "born": "1865",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Shore_F.C."
+    ],
+    "notes": "Generated man for south-shore 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "john-pangborn-1872",
+    "firstName": "John",
+    "lastName": "Pangborn",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Shore_F.C."
+    ],
+    "notes": "Generated man for south-shore 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "frederick-cooper-1873",
     "firstName": "Frederick",
     "lastName": "Cooper",
@@ -6137,19 +6132,6 @@
     "firstName": "Horace",
     "lastName": "Allen",
     "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Stockport_County_F.C."
-    ],
-    "notes": "Generated man for stockport-county 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "sampson-taylor-1867",
-    "firstName": "Sampson",
-    "lastName": "Taylor",
-    "born": "1867",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -6263,10 +6245,10 @@
     "notes": "Generated man for stockport-county 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "sampson-green-1866",
-    "firstName": "Sampson",
-    "lastName": "Green",
-    "born": "1866",
+    "id": "rowland-whittle-1862",
+    "firstName": "Rowland",
+    "lastName": "Whittle",
+    "born": "1862",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -6276,17 +6258,17 @@
     "notes": "Generated man for stockport-county 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "phillip-thomas-1873",
-    "firstName": "Phillip",
-    "lastName": "Thomas",
-    "born": "1873",
+    "id": "harry-bagshaw-1865",
+    "firstName": "Harry",
+    "lastName": "Bagshaw",
+    "born": "1865",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
+      "https://en.wikipedia.org/wiki/Stockport_County_F.C."
     ],
-    "notes": "Generated man for burton-wanderers 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for stockport-county 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "frederic-shaw-1865",
@@ -6419,10 +6401,23 @@
     "notes": "Generated man for burton-wanderers 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "israel-hill-1872",
-    "firstName": "Israel",
-    "lastName": "Hill",
-    "born": "1872",
+    "id": "bernard-elliott-1873",
+    "firstName": "Bernard",
+    "lastName": "Elliott",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
+    ],
+    "notes": "Generated man for burton-wanderers 1893-94 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "albert-costley-1865",
+    "firstName": "Albert",
+    "lastName": "Costley",
+    "born": "1865",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -6554,20 +6549,6 @@
     ],
     "notes": "Generated free man for the 1893-94 start (START-89b, D65, placeholder D30): released at a 1893 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
     "birthArea": "lancashire"
-  },
-  {
-    "id": "jeremiah-harrison-1866",
-    "firstName": "Jeremiah",
-    "lastName": "Harrison",
-    "born": "1866",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Derby_County_F.C."
-    ],
-    "notes": "Generated free man for the 1893-94 start (START-89b, D65, placeholder D30): released at a 1893 retained list, from the derby-nottingham pool region; not a real man; name from the game's pool, birth year estimated.",
-    "birthArea": "england-other"
   },
   {
     "id": "philip-harris-1867",
@@ -6778,34 +6759,6 @@
     "birthArea": "england-other"
   },
   {
-    "id": "clement-turner-1869",
-    "firstName": "Clement",
-    "lastName": "Turner",
-    "born": "1869",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
-    ],
-    "notes": "Generated free man for the 1893-94 start (START-89b, D65, placeholder D30): released at a 1893 retained list, from the birmingham pool region; not a real man; name from the game's pool, birth year estimated.",
-    "birthArea": "england-other"
-  },
-  {
-    "id": "horatio-harrison-1872",
-    "firstName": "Horatio",
-    "lastName": "Harrison",
-    "born": "1872",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Stoke_City_F.C."
-    ],
-    "notes": "Generated free man for the 1893-94 start (START-89b, D65, placeholder D30): released at a 1893 retained list, from the stoke pool region; not a real man; name from the game's pool, birth year estimated.",
-    "birthArea": "england-other"
-  },
-  {
     "id": "jonathan-cooper-1863",
     "firstName": "Jonathan",
     "lastName": "Cooper",
@@ -6843,20 +6796,6 @@
     "generated": true,
     "sources": [
       "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
-    ],
-    "notes": "Generated free man for the 1893-94 start (START-89b, D65, placeholder D30): released at a 1893 retained list, from the birmingham pool region; not a real man; name from the game's pool, birth year estimated.",
-    "birthArea": "england-other"
-  },
-  {
-    "id": "emanuel-brown-1865",
-    "firstName": "Emanuel",
-    "lastName": "Brown",
-    "born": "1865",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
     ],
     "notes": "Generated free man for the 1893-94 start (START-89b, D65, placeholder D30): released at a 1893 retained list, from the birmingham pool region; not a real man; name from the game's pool, birth year estimated.",
     "birthArea": "england-other"
@@ -6935,6 +6874,62 @@
     "firstName": "Seth",
     "lastName": "Cooper",
     "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+    ],
+    "notes": "Generated free man for the 1893-94 start (START-89b, D65, placeholder D30): released at a 1893 retained list, from the stoke pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "james-porteous-1869",
+    "firstName": "James",
+    "lastName": "Porteous",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+    ],
+    "notes": "Generated free man for the 1893-94 start (START-89b, D65, placeholder D30): released at a 1893 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "tom-sykes-1868",
+    "firstName": "Tom",
+    "lastName": "Sykes",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+    ],
+    "notes": "Generated free man for the 1893-94 start (START-89b, D65, placeholder D30): released at a 1893 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "david-kay-1873",
+    "firstName": "David",
+    "lastName": "Kay",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley_F.C."
+    ],
+    "notes": "Generated free man for the 1893-94 start (START-89b, D65, placeholder D30): released at a 1893 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "william-grundy-1875",
+    "firstName": "William",
+    "lastName": "Grundy",
+    "born": "1875",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,

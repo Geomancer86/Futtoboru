@@ -60,12 +60,14 @@
       "goals": 0.625,
       "drawPull": 0.25,
       "ecs": {
-        "action.diveReachMinM": 0.37,
-        "action.diveReachMaxM": 0.58
+        "action.diveReachMinM": 0.39,
+        "action.diveReachMaxM": 0.6,
+        "action.awayNoiseGain": 0.4,
+        "ai.levelAttackMinute": 55
       },
       "confidence": "placeholder",
       "sources": [],
-      "note": "Instant (CAL-65d): docs/data/results_1965-66_first.csv (Cal65AdvisoryTest). ECS (CAL-65e): First Division keepers a little shorter than the general post-war row (2.96 to ~3.17 goals a game, real 3.15)."
+      "note": "Instant (CAL-65d): docs/data/results_1965-66_first.csv (Cal65AdvisoryTest). ECS (CAL-65e): First Division keepers a little shorter than the general post-war row (2.96 to ~3.17 goals a game, real 3.15). ECS (CAL-65f): a level side goes at them from the 55th minute (ai.levelAttackMinute), draws 26.7 % to ~23.3 % (real 22.3) at ~3.21 goals a game. ECS (CAL-65g): away noise 0.4 (post-war row 0.6) trims the home edge, home wins 56.3 to ~52.7 % (real 53.0), away 20.3 to ~26.0 % (real 24.7), draws ~21.3 %; keepers 0.39/0.60 hold the goals near 3.35."
     },
     {
       "id": "postwar-football-league-second",
@@ -94,9 +96,12 @@
       "competition": "football-league-fourth",
       "goals": 0.64,
       "homeAdvantage": 1.25,
+      "ecs": {
+        "ai.levelAttackMinute": 55
+      },
       "confidence": "placeholder",
       "sources": [],
-      "note": "Instant (CAL-65d): docs/data/results_1965-66_fourth.csv (Cal65AdvisoryTest)."
+      "note": "Instant (CAL-65d): docs/data/results_1965-66_fourth.csv (Cal65AdvisoryTest). ECS (CAL-65g): a level side goes at them from the 55th minute (ai.levelAttackMinute), draws 25.7 to ~23.3 % (real 21.6) at ~3.17 goals a game (3.12 before)."
     },
     {
       "id": "postwar-scottish-league",
@@ -120,9 +125,12 @@
       "goals": 0.78,
       "homeAdvantage": 1.18,
       "drawPull": 0.2,
+      "ecs": {
+        "ai.levelAttackMinute": 55
+      },
       "confidence": "placeholder",
       "sources": [],
-      "note": "Instant (CAL-65d): docs/data/scottish_results_1965-66_second.csv (Cal65AdvisoryTest)."
+      "note": "Instant (CAL-65d): docs/data/scottish_results_1965-66_second.csv (Cal65AdvisoryTest). ECS (CAL-65g): a level side goes at them from the 55th minute (ai.levelAttackMinute), draws to ~21.3 % (real 21.9, +4.7 points before) at ~3.56 goals a game."
     }
   ]
 }
