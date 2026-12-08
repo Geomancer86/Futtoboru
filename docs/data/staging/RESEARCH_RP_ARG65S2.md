@@ -101,3 +101,8 @@ Per man, one request at a time: the man's own es.wikipedia article, URL guessed 
 - Confirmed: none
 - Searched, not confirmed: none
 - Not searched (club not started): all 26 men
+
+## Fold (RP-ARG65S2, 2026-12-08)
+- `incoming/RP-ARG65S2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/identities_1965_RP-ARG65S2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
