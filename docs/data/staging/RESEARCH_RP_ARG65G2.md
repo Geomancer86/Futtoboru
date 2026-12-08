@@ -31,3 +31,8 @@ Result: **no 1965-dated capacity found for any club.** Gains: Los Andes ground a
 
 ## Rules kept
 No Wikidata, no curl, nothing inferred. Output: `proposed/grounds_1965_RP-ARG65G2.json` (4 rows, capacity null).
+
+## Fold (RP-ARG65G2, 2026-12-08)
+- `incoming/RP-ARG65G2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_1965_RP-ARG65G2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

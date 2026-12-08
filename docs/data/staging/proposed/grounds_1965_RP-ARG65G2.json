@@ -7,7 +7,9 @@
       "capacity": null,
       "capacityYear": null,
       "recordAttendance": null,
-      "sources": ["https://lomasconectado.com/?p=18124"],
+      "sources": [
+        "https://lomasconectado.com/?p=18124"
+      ],
       "note": "Local news page (Lomas Conectado): inaugurated 28 Sep 1940 (printed). Not named Eduardo Gallardon until later (name year not on this page); 1965 use is implied by the 1940-on history, not stated for 1965. Page prints 'se inauguro con una capacidad para 38.000' (1940) and 'capacidad total de 38.000' now: not taken as a 1965 capacity (identical 1940 and current figures look unreliable). Works: 1950-51 main stand extended by 21 rows; local stand built in the period of the first promotion to Primera (1960, no exact year); 2007 south end. Floodlights: new system 2013 only. No record.",
       "floodlightsFrom": null
     },
@@ -44,7 +46,9 @@
       "capacity": null,
       "capacityYear": null,
       "recordAttendance": null,
-      "sources": ["https://billiken.lat/mi-pais/estadio-presidente-peron-curiosidades-del-cilindro-de-avellaneda-casa-de-racing-club-que-hoy-cumple-75-anos-de-historia/"],
+      "sources": [
+        "https://billiken.lat/mi-pais/estadio-presidente-peron-curiosidades-del-cilindro-de-avellaneda-casa-de-racing-club-que-hoy-cumple-75-anos-de-historia/"
+      ],
       "note": "Billiken: 'mas de 50.000 espectadores' with no year: not used. No 1960s works or record on that page.",
       "floodlightsFrom": null
     }
