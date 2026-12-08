@@ -30,12 +30,17 @@ public final class HawkerLife {
     }
 
     /** One vendor: ground position (m), height of his feet on the terrace (m), facing (compass index) and his ware. */
-    public record Hawker(Ware ware, double x, double y, double z, int dir) {
+    public record Hawker(Ware ware, double x, double y, double z, int dir, boolean shortJacket) {
     }
 
     /** What the era table and the quality knobs allow for this match. */
-    public record Plan(boolean pies, boolean cards, boolean programmes, int cap) {
+    public record Plan(boolean pies, boolean cards, boolean programmes, int cap, boolean shortJackets) {
         public static final Plan NONE = new Plan(false, false, false, 0);
+
+        /** A plan in the early coat and apron. */
+        public Plan(boolean pies, boolean cards, boolean programmes, int cap) {
+            this(pies, cards, programmes, cap, false);
+        }
     }
 
     /** Most vendors on a ground at once. placeholder (D30) */
@@ -95,7 +100,7 @@ public final class HawkerLife {
             double z = (y - halfWidth - AISLE_NEAR_M) * RISE;
             double x = AISLES[(aisle + i) % AISLES.length] * halfLength + 0.4 * Math.sin(t * 0.6 + i * 1.7);
             // up the terrace he faces away from the pitch (N, 4), back down he faces it (S, 0)
-            out.add(new Hawker(ware, x, y, z, up ? 4 : 0));
+            out.add(new Hawker(ware, x, y, z, up ? 4 : 0, plan.shortJackets()));
         }
         return out;
     }

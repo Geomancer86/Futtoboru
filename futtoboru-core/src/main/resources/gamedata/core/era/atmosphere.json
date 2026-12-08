@@ -841,6 +841,22 @@
         "https://en.wikipedia.org/wiki/Football_programme (Aston Villa among the first clubs with a real programme, Villa News and Record; no date given)"
       ],
       "note": "a vendor sells printed programmes. Start year 1900 is still a guess: sources only say Aston Villa published a real programme without a date; cricket-scorecard origin, sold at a halfpenny or given free (headersandvolleys.substack.com). Scotland: a 1875 Queens Park v Wanderers programme exists but its sale is not shown. Placeholder (D30)"
+    },
+    {
+      "id": "hawkers-short-jackets",
+      "effect": "hawkers-short-jackets",
+      "from": "1950",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "vendors wear a short white jacket and carry a tray box in front of them instead of the long pale coat, apron and neck-strap tray. Start year is a guess, research pending. Placeholder (D30)"
     }
   ]
 }
