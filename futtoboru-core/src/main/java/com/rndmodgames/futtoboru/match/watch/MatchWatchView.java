@@ -131,6 +131,8 @@ public final class MatchWatchView {
     private final VisLabel ordersTitle = new WrapLabel(LanguageModLoader.getValue("watch_orders"));
     /** U-20 lane C: the orders and the controls, dressed in the front-end theme ({@link #dressDock}) */
     private final VisTable dock = new VisTable();
+    /** MATCH-UX-13: the scroll pane round the dock; the essentials fit it without scrolling */
+    private VisScrollPane dockPane;
     /** the theme skin that dresses the dock; taken on the first frame (GL thread), given back in dispose */
     private com.rndmodgames.futtoboru.ui.shell.ShellSkin shellSkin;
     private boolean shellSkinTried;
@@ -920,7 +922,9 @@ public final class MatchWatchView {
         lines.top().left();
         scroll.setFadeScrollBars(false);
         scroll.setScrollingDisabled(true, false);
-        column.add(scroll).grow().minHeight(UiTheme.size("col.short") * 3).row();
+        // MATCH-UX-13: the commentary asks for no height of its own (its lines run to hundreds of px): it takes what the dock leaves
+        column.add(scroll).grow().minHeight(UiTheme.size("col.short") * 3)
+                .prefHeight(com.badlogic.gdx.scenes.scene2d.ui.Value.zero).row();
 
         column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
         // U-20 lane C: the orders and the controls sit in a dock; on a front-end theme it takes the theme's panel and
@@ -946,7 +950,7 @@ public final class MatchWatchView {
             orderNote.setColor(UiTheme.color("text.secondary"));
         }
         // MATCH-UX-1: the dock takes the column's width, never more; a window too short for it scrolls the dock
-        VisScrollPane dockPane = new VisScrollPane(dock);
+        dockPane = new VisScrollPane(dock);
         dockPane.setFadeScrollBars(false);
         dockPane.setScrollingDisabled(true, false);
         fit(column.add(dockPane)).growX().maxHeight(stage.getViewport().getWorldHeight() * 0.6f);
@@ -1348,14 +1352,14 @@ public final class MatchWatchView {
                 toggleReplay();
             }
         });
-        fit(controls.add(tip(replayButton, "watch_tip_replay"))).colspan(4).growX().row();
+        fit(controls.add(tip(replayButton, "watch_tip_replay"))).growX().uniformX();
         statsButton.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 toggleStats();
             }
         });
-        fit(controls.add(tip(statsButton, "watch_tip_stats"))).colspan(4).growX().row();
+        fit(controls.add(tip(statsButton, "watch_tip_stats"))).growX().uniformX().row();
         sheetsButton.setText(LanguageModLoader.getValue("watch_sheets_button")); // MATCH-UX-4
         sheetsButton.addListener(new ChangeListener() {
             @Override
@@ -1363,7 +1367,7 @@ public final class MatchWatchView {
                 toggleSheets();
             }
         });
-        fit(controls.add(tip(sheetsButton, "watch_tip_sheets"))).colspan(4).growX().row();
+        fit(controls.add(tip(sheetsButton, "watch_tip_sheets"))).growX().uniformX();
         labelsButton.setText(labelsText(frame.labelMode()));
         labelsButton.addListener(new ChangeListener() {
             @Override
@@ -1371,7 +1375,7 @@ public final class MatchWatchView {
                 cycleLabels();
             }
         });
-        fit(controls.add(tip(labelsButton, "watch_tip_labels"))).colspan(4).growX().row();
+        fit(controls.add(tip(labelsButton, "watch_tip_labels"))).growX().uniformX().row();
         panelsButton.setText(LanguageModLoader.getValue("watch_panels"));
         panelsButton.addListener(new ChangeListener() {
             @Override
@@ -1379,7 +1383,7 @@ public final class MatchWatchView {
                 panels.toggleMenu();
             }
         });
-        fit(controls.add(tip(panelsButton, "watch_tip_panels"))).colspan(4).growX().row();
+        fit(controls.add(tip(panelsButton, "watch_tip_panels"))).growX().uniformX();
         resultButton.setVisible(false);
         resultButton.addListener(new ChangeListener() {
             @Override
@@ -1387,7 +1391,7 @@ public final class MatchWatchView {
                 finish();
             }
         });
-        fit(controls.add(tip(resultButton, "tip_ux_watch_result"))).colspan(4).growX().row();
+        fit(controls.add(tip(resultButton, "tip_ux_watch_result"))).growX().uniformX().row();
         return controls;
     }
 
@@ -2099,6 +2103,7 @@ public final class MatchWatchView {
         layoutScoreboard();
         layoutPanels(delta);
         dressDock();
+        transportBar.fitWords(); // MATCH-UX-13
         stage.getViewport().apply(true);
         stage.act(delta);
         stage.draw();
@@ -2905,7 +2910,7 @@ public final class MatchWatchView {
         keysOverlay.add(title).colspan(2).center().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
         keysOverlay.add(rule()).colspan(2).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
         for (KeysOverlay.Binding b : KeysOverlay.BINDINGS) {
-            VisLabel keys = new VisLabel(b.keys());
+            VisLabel keys = new WrapLabel(b.keys());
             keys.setColor(UiTheme.color("ticker.ink"));
             VisLabel words = new WrapLabel(LanguageModLoader.getValue(b.wordsKey()));
             words.setColor(UiTheme.color("ticker.ink"));
