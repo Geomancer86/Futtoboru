@@ -681,16 +681,17 @@
     "notes": "Generated filler for club-atletico-san-telmo 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
   },
   {
-    "id": "alejandro-galan-u",
+    "id": "alejandro-galan-1912",
     "firstName": "Alejandro",
     "lastName": "Galán",
-    "born": "1907",
+    "born": "1912-07-06",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://es.wikipedia.org/wiki/Jim_Lopes"
     ],
-    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Alejandro \"Jim López\" Galán', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1907: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Gimnasia (La Plata)'s 1965 coach); the birth year 1907 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (alejandro-galan-1907 -> -u)."
+    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Alejandro \"Jim López\" Galán', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1907: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Gimnasia (La Plata)'s 1965 coach); the birth year 1907 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (alejandro-galan-1907 -> -u). VERIFY-STAFF65b: identity checked on his own es.wikipedia article https://es.wikipedia.org/wiki/Jim_Lopes reached by a link; Alejandro Galán 'Jim Lopes/López' (the AFA prints the nickname), b. 1912-07-06 Buenos Aires; the es article, reached from the es category of Gimnasia y Esgrima La Plata coaches, lists Gimnasia y Esgrima La Plata 1964-1965 (the AFA prints him rounds 1-9, to 25 May). Birth 1912-07-06 replaces the seeded placeholder; id year corrected from alejandro-galan-u."
   },
   {
     "id": "alejo-medina-1941",
@@ -12230,7 +12231,7 @@
     "notes": "Printed 'José Malleo' in the AFA 1965 first-division line-ups of argentinos-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Jos%C3%A9_Malleo: full name as on the article 'José Malleo', born 1944-01-29 at Rosario, Argentina, position as printed 'delantero', club span quoted 'Argentinos Juniors infobox 1965-1968, clubs table 1965-1969; text \"en cuatro temporadas (1965-1968)\"'. Research note: URL from es Argentinos Juniors category"
   },
   {
-    "id": "jose-maria-casullo-1911",
+    "id": "jose-maria-casullo-u",
     "firstName": "José María",
     "lastName": "Casullo",
     "born": "1911",
@@ -12239,7 +12240,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
     ],
-    "notes": "Director tecnico of rosario-central from 26/09/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José María Casullo', 26/09/1965 to 19/12/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1911: placeholder (D30). VERIFY-STAFF65: identity checked on https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Casullo (born Rosario; coached Rosario Central again in 1965), but the page prints no birth date (infobox 'siglo XX'): birth year stays the placeholder."
+    "notes": "Director tecnico of rosario-central from 26/09/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José María Casullo', 26/09/1965 to 19/12/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1911: placeholder (D30). VERIFY-STAFF65: identity checked on https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Casullo (born Rosario; coached Rosario Central again in 1965), but the page prints no birth date (infobox 'siglo XX'): birth year stays the placeholder. ARG-IDS65: identity stays as checked, but the birth year 1911 in the id is a PLACEHOLDER, not a source (his own es article lists Rosario Central again in 1965 but prints no birth date (infobox 'siglo XX'): 1911 was an estimate): the id drops the year (jose-maria-casullo-1911 -> -u)."
   },
   {
     "id": "jose-maria-silvero-1931-2",
@@ -20709,16 +20710,17 @@
     "notes": "R-179: 1966 World Cup squad of Argentina (shirt 4), club as printed 'Racing Club'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
-    "id": "roberto-resquin-u",
+    "id": "roberto-resquin-1929",
     "firstName": "Roberto",
     "lastName": "Resquín",
-    "born": "1919",
+    "born": "1929-01-01",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://es.wikipedia.org/wiki/Roberto_Resqu%C3%ADn"
     ],
-    "notes": "Director tecnico of san-lorenzo-de-almagro from 9 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 9 de mayo de 1965 to 27 de junio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 Roberto Resquín] VERIFY-STAFF65b: identity NOT confirmed (red link ('Roberto Resquin') on the es San Lorenzo Anexo: no article); the birth year 1919 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (roberto-resquin-1919 -> -u)."
+    "notes": "Director tecnico of san-lorenzo-de-almagro from 9 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 9 de mayo de 1965 to 27 de junio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 Roberto Resquín] VERIFY-STAFF65b: identity NOT confirmed (red link ('Roberto Resquin') on the es San Lorenzo Anexo: no article); the birth year 1919 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (roberto-resquin-1919 -> -u). VERIFY-STAFF65b: identity checked on his own es.wikipedia article https://es.wikipedia.org/wiki/Roberto_Resqu%C3%ADn reached by a link; Roberto Resquín, b. 1 January 1929 Caballito; the es article, reached from the es category of San Lorenzo coaches, lists San Lorenzo '(65, 77 y 78)' (the AFA prints him rounds 5-14, 9 May - 27 Jun). Birth 1929-01-01 replaces the seeded placeholder; id year corrected from roberto-resquin-u."
   },
   {
     "id": "roberto-reynoso-1938",
@@ -23332,7 +23334,7 @@
     "notes": "Generated filler for estudiantes-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 77.2 (START65-02)."
   },
   {
-    "id": "victor-hugo-bagnulo-1915",
+    "id": "victor-hugo-bagnulo-u",
     "firstName": "Víctor Hugo",
     "lastName": "Bagnulo",
     "born": "1915",
@@ -23342,7 +23344,7 @@
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central",
       "https://es.wikipedia.org/wiki/Hugo_Bagnulo"
     ],
-    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Hugo_Bagnulo), which lists him as Rosario Central coach in 1965; Víctor Hugo Bagnulo Fernández, Montevideo. Two printed readings of the birth disagree on that one page: text '23 de julio de 1915', category 'Nacidos en 1916'. birth_dates_seen: 1915-07-23, 1916. Neither is set as a date: the year 1915 in the id/born is one of the two readings, kept as a placeholder (D30). Old id victor-hugo-bagnulo-1919 had no basis."
+    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Hugo_Bagnulo), which lists him as Rosario Central coach in 1965; Víctor Hugo Bagnulo Fernández, Montevideo. Two printed readings of the birth disagree on that one page: text '23 de julio de 1915', category 'Nacidos en 1916'. birth_dates_seen: 1915-07-23, 1916. Neither is set as a date: the year 1915 in the id/born is one of the two readings, kept as a placeholder (D30). Old id victor-hugo-bagnulo-1919 had no basis. ARG-IDS65: identity stays as checked, but the birth year 1915 in the id is a PLACEHOLDER, not a source (his own es article (Hugo Bagnulo) lists Rosario Central in 1965, but prints 23 July 1915 in the text and category 1916: no date is set, 1915 was one placeholder reading): the id drops the year (victor-hugo-bagnulo-1915 -> -u)."
   },
   {
     "id": "victor-hugo-bruno-1944",

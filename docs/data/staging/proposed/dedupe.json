@@ -20547,5 +20547,45 @@
     ],
     "applied": true,
     "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "victor-hugo-bagnulo-u",
+    "drop": "victor-hugo-bagnulo-1915",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Hugo_Bagnulo"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (rename_u)."
+  },
+  {
+    "keep": "jose-maria-casullo-u",
+    "drop": "jose-maria-casullo-1911",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (rename_u)."
+  },
+  {
+    "keep": "alejandro-galan-1912",
+    "drop": "alejandro-galan-u",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jim_Lopes"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "roberto-resquin-1929",
+    "drop": "roberto-resquin-u",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Roberto_Resqu%C3%ADn"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
   }
 ]
