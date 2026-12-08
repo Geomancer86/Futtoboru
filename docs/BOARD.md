@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| H-02a (FUT-05 G3: evidence rating weights so the famous are famous; top-50 per country before/after) | WS | 2026-12-08 | ws/H-02a |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | FIX-CONTSLICE-b (D31: ECS MatchSight treats a continental tie as lit, like DarkStops) | BOOK3PRO | `b3/FIX-CONTSLICE-b` | 2026-12-08 |
