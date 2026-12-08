@@ -23,7 +23,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 /**
  * TRN-03a: the trainer's methods. On top of the week's days the secretary (with the trainer's advice) sets a
  * <b>regime</b>: one method in each of five kinds, from what the era has: the roads (walks, long walks, runs), the
- * ball (little, some, much; "much" only from {@link #BALL_FROM}), baths (brine, Turkish), the table (plain, the
+ * ball (little, some, much; "much" only from {@link #ballFrom}), baths (brine, Turkish), the table (plain, the
  * trainer's table) and the drink rule (beer allowed, temperance). Every method has a cost per man a week, an effect
  * on condition, sharpness (match fitness) and spirits, a risk and a why line (bundle key
  * {@code training_method_why_<id>}). A better trainer gets more from the same regime ({@link #scale}), and a man who
@@ -43,7 +43,9 @@ public final class TrainingMethods {
     public static final List<String> KINDS = List.of(ROADS, BALL, BATHS, TABLE, DRINK);
 
     /** placeholder (D30): ball practice in earnest is not done before this year (Needham 1901 keeps ball work light) */
-    public static final int BALL_FROM = 1895;
+    public static int ballFrom() {
+        return com.rndmodgames.futtoboru.engine.era.EraRules.on(null, null).getInt("league.ballTrainingFromYear");
+    }
     /** placeholder (D30): the lost day's wage a working man is made good for, pence per man per day away */
     public static final int WAGE_PENCE_PER_MAN_DAY = 24;
     /** placeholder (D30): an AI club spends at most this share of its balance a week on its regime */
@@ -112,7 +114,7 @@ public final class TrainingMethods {
         m.put(BALL, List.of(
                 new Method("ball-little", BALL, 1880, 0, 0, 0, 0, 0.8, 0.7, 0.8, 1, 3),
                 new Method("ball-some", BALL, 1880, 0, 0, 0, 0, 1, 1, 1, 1, 3),
-                new Method("ball-much", BALL, BALL_FROM, 0, 0, 0.3, 0.2, 1.15, 1.4, 1.4, 1, 12)));
+                new Method("ball-much", BALL, ballFrom(), 0, 0, 0.3, 0.2, 1.15, 1.4, 1.4, 1, 12)));
         m.put(BATHS, List.of(
                 new Method("baths-none", BATHS, 1880, 0, 0, 0, 0, 1, 1, 1, 1, 3),
                 new Method("brine-baths", BATHS, 1880, 12, 0.8, 0, 0.2, 1, 1, 1, 1, 6),

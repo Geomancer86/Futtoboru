@@ -17,8 +17,10 @@ import com.rndmodgames.futtoboru.engine.era.EraRules;
  */
 public final class EraScoring {
 
-    /** The first post-war League season (1946-47 kicked off 31 August 1946). */
-    static final LocalDate POSTWAR = LocalDate.of(1946, 7, 1);
+    /** DC-04b: the first post-war League season starts on {@code league.postwarFrom} (era baseline, 1946-07-01). */
+    static LocalDate postwarFrom() {
+        return com.rndmodgames.futtoboru.engine.era.EraRules.dateParam(null, null, "league.postwarFrom");
+    }
     /**
      * placeholder (D30): post-war goal expectation, both sides. Real 1965-66 England: 2.95-3.15 goals a game, draws
      * 22-28%, home wins 52-55%, home goal share 0.60-0.63 (Cal65AdvisoryTest).
@@ -92,7 +94,7 @@ public final class EraScoring {
 
     /** The day is after the war (a null day is 1888-89). */
     static boolean postwar(LocalDate date) {
-        return date != null && !date.isBefore(POSTWAR);
+        return date != null && !date.isBefore(postwarFrom());
     }
 
     private static LocalDate dayOf(MatchFixture fixture) {

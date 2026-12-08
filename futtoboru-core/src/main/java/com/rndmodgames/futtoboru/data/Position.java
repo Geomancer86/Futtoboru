@@ -39,7 +39,10 @@ public enum Position {
      * placeholder (D30, until RP-40): the day the modern position words take over: a wing-half reads "midfield" and the
      * staged words {@code midfielder} / {@code forward} name the v2 places (START_1965.md §5, §7).
      */
-    public static final LocalDate MODERN_WORDS_FROM = LocalDate.of(1965, 7, 1);
+    /** DC-04b: from this day the modern words hold ({@code league.modernWordsFrom}, era baseline; placeholder). */
+    public static LocalDate modernWordsFrom() {
+        return com.rndmodgames.futtoboru.engine.era.EraRules.dateParam(null, null, "league.modernWordsFrom");
+    }
 
     /**
      * Staged position words (docs/data/staging) and spelling variants, read as the place an old-era source means:
@@ -55,7 +58,7 @@ public enum Position {
             "centre-back", CENTRE_HALF,
             "centre-half-back", CENTRE_HALF);
 
-    /** From {@link #MODERN_WORDS_FROM}: the staged words that name a v2 place in a modern source. */
+    /** From {@link #modernWordsFrom}: the staged words that name a v2 place in a modern source. */
     static final Map<String, Position> MODERN_ALIASES = Map.of(
             "midfielder", WING_HALF,
             "forward", STRIKER);
@@ -124,10 +127,10 @@ public enum Position {
 
     /**
      * @param date the game day (null = the base word)
-     * @return the era's word for the place: a wing-half is "midfield" from {@link #MODERN_WORDS_FROM} (placeholder)
+     * @return the era's word for the place: a wing-half is "midfield" from {@link #modernWordsFrom} (placeholder)
      */
     public String labelKey(LocalDate date) {
-        if (this == WING_HALF && date != null && !date.isBefore(MODERN_WORDS_FROM)) {
+        if (this == WING_HALF && date != null && !date.isBefore(modernWordsFrom())) {
             return labelKey() + "_modern";
         }
         return labelKey();
@@ -156,10 +159,10 @@ public enum Position {
     /**
      * @param id   a data id or staged word
      * @param date the season the word comes from (null = old-era reading)
-     * @return the position, reading {@code midfielder} / {@code forward} as v2 places from {@link #MODERN_WORDS_FROM}
+     * @return the position, reading {@code midfielder} / {@code forward} as v2 places from {@link #modernWordsFrom}
      */
     public static Position fromDataId(String id, LocalDate date) {
-        if (id != null && date != null && !date.isBefore(MODERN_WORDS_FROM)) {
+        if (id != null && date != null && !date.isBefore(modernWordsFrom())) {
             Position modern = MODERN_ALIASES.get(id);
             if (modern != null) {
                 return modern;

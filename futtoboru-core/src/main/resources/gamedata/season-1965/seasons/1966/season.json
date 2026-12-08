@@ -10,6 +10,7 @@
   "countries": [
     "argentina"
   ],
+  "companions": true,
   "countryCalendars": [
     {
       "country": "argentina",
