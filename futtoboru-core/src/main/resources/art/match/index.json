@@ -914,7 +914,7 @@
    "pixelsPerMetre": 5,
    "club": "arsenal-de-llavallol-1965",
    "season": "1964-65",
-   "uncertain": false,
+   "uncertain": true,
    "pattern": "band",
    "colours": ["#1c3f94", "#f2c200"]
   },
@@ -1085,7 +1085,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#f2c200", "#1c1a1c"]
+   "colours": ["#1c3f94", "#f2c200"]
   },
   {
    "id": "kits/1964-65/club-atletico-acassuso_1x",
@@ -1148,7 +1148,7 @@
    "pixelsPerMetre": 5,
    "club": "club-atletico-colegiales-argentina",
    "season": "1964-65",
-   "uncertain": false,
+   "uncertain": true,
    "pattern": "plain",
    "colours": ["#1c3f94"]
   },
@@ -1579,7 +1579,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#e8e4d6", "#1c1a1c"]
+   "colours": ["#1c1a1c", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/ferro-carril-oeste_1x",
@@ -3060,7 +3060,7 @@
    "pixelsPerMetre": 10,
    "club": "arsenal-de-llavallol-1965",
    "season": "1964-65",
-   "uncertain": false,
+   "uncertain": true,
    "pattern": "band",
    "colours": ["#1c3f94", "#f2c200"]
   },
@@ -3231,7 +3231,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#f2c200", "#1c1a1c"]
+   "colours": ["#1c3f94", "#f2c200"]
   },
   {
    "id": "kits/1964-65/club-atletico-acassuso_2x",
@@ -3294,7 +3294,7 @@
    "pixelsPerMetre": 10,
    "club": "club-atletico-colegiales-argentina",
    "season": "1964-65",
-   "uncertain": false,
+   "uncertain": true,
    "pattern": "plain",
    "colours": ["#1c3f94"]
   },
@@ -3725,7 +3725,7 @@
    "season": "1964-65",
    "uncertain": true,
    "pattern": "stripes",
-   "colours": ["#e8e4d6", "#1c1a1c"]
+   "colours": ["#1c1a1c", "#e8e4d6"]
   },
   {
    "id": "kits/1964-65/ferro-carril-oeste_2x",
