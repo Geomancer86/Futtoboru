@@ -25,3 +25,8 @@ Ron Saunders (1965-67, b. 1932-11-06), Vic Halom (1965-67; birth date conflict 1
 
 ## Not reached (no search made)
 Crystal Palace, Preston North End, Rotherham, Middlesbrough, Plymouth, Bolton, Derby, Southampton. Season articles for Norwich, Coventry, Middlesbrough and Millwall return 404: do not refetch.
+
+## Fold (RP-H07b, 2026-12-08)
+- `incoming/RP-H07b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/squads_1965-66_RP-H07b.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
