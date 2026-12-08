@@ -95,6 +95,30 @@ public class CompetitionEdition implements Serializable {
         this.sections = sections;
     }
 
+    /**
+     * RS-01: a league division in regional sections ({@link #getSections()} named, from the data edition's
+     * {@code sections}): how its champion is decided ({@code sectionOutcome.champion}, null = the sections' own
+     * winners) and the current play-off match between the section winners (null = none yet).
+     */
+    private String sectionChampionRule;
+    private Long sectionPlayOffMatchId;
+
+    public String getSectionChampionRule() {
+        return sectionChampionRule;
+    }
+
+    public void setSectionChampionRule(String sectionChampionRule) {
+        this.sectionChampionRule = sectionChampionRule;
+    }
+
+    public Long getSectionPlayOffMatchId() {
+        return sectionPlayOffMatchId;
+    }
+
+    public void setSectionPlayOffMatchId(Long sectionPlayOffMatchId) {
+        this.sectionPlayOffMatchId = sectionPlayOffMatchId;
+    }
+
     public TestMatchSeries getTestMatches() {
         return testMatches;
     }

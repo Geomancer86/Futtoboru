@@ -65,7 +65,25 @@ class Pack98FollowOnTests extends BaseTest {
         assertEquals(18, data.get(GameData.EDITION, "football-league-1898-99").refs("participants").size());
         assertEquals(18, data.get(GameData.EDITION, "football-league-second-1898-99").refs("participants").size());
         assertEquals(13, data.get(GameData.EDITION, "southern-league-1898-99").refs("participants").size());
-        assertEquals(12, data.get(GameData.EDITION, "southern-league-second-1898-99").refs("participants").size());
+        assertEquals(18, data.get(GameData.EDITION, "southern-league-second-1898-99").refs("participants").size());
+    }
+
+    /** RS-01: Division Two is two sections, London 12 and South-West 6, and the section winners play off for the title. */
+    @Test
+    void divisionTwoIsTheLondonAndSouthWestSections() {
+        newGame();
+        GameData data = DatabaseLoader.getInstance().getGameData();
+        LeagueSections.Plan plan = LeagueSections.of(data.get(GameData.EDITION, "southern-league-second-1898-99"));
+        assertEquals(2, plan.sections().size());
+        assertEquals("London Section", plan.sections().get(0).name());
+        assertEquals(12, plan.sections().get(0).clubs().size());
+        assertEquals("South-West Section", plan.sections().get(1).name());
+        assertEquals(List.of("cowes", "ryde", "freemantle", "sandown-bay", "eastleigh-athletic", "andover"),
+                plan.sections().get(1).clubs(), "the printed South-West table, in order");
+        assertEquals(LeagueSections.PLAY_OFF, plan.champion());
+        for (String club : plan.sections().get(1).clubs()) {
+            assertNotNull(data.get(GameData.CLUB, club), club + " is a club of the world");
+        }
     }
 
     /** The rollover from 1897-98: the bot plays past the opening Saturday (3 Sep) of 1898-99, nothing breaks on the way. */
@@ -84,7 +102,13 @@ class Pack98FollowOnTests extends BaseTest {
         assertNotNull(one, "the Southern League exists");
         assertNotNull(two, "Division Two exists");
         assertEquals(13, one.getLeagueClubs().size(), "Division One: the 1898-99 edition (FIX-SOUTHERN-ROLL)");
-        assertEquals(12, two.getLeagueClubs().size());
+        // RS-01: London 12 + South-West 6; the running career's AGM vote may elect a London club to the Football League
+        // (seed 1888: Wycombe Wanderers), as it may change the Second Division below
+        int twos = two.getLeagueClubs().size();
+        assertTrue(twos >= 17 && twos <= 18, "Division Two after the 1898 AGM: " + twos);
+        for (String sw : List.of("cowes", "ryde", "freemantle", "sandown-bay", "eastleigh-athletic", "andover")) {
+            assertTrue(two.getLeagueClubs().stream().anyMatch(c -> sw.equals(c.getDataId())), sw + " in Division Two");
+        }
         assertTrue(one.getLeagueClubs().stream().mapToInt(Club::getMatchesPlayed).sum() > 0, "its opening day was played");
         assertEquals(18, Leagues.byDataId(g, "football-league").getLeagueClubs().size());
         // the Second Division's 1898 intake is the simulated AGM vote of the running career (SEASON_PACKS design choice 3), not the real 18

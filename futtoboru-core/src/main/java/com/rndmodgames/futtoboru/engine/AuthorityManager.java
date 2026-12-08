@@ -249,8 +249,13 @@ public class AuthorityManager {
             for (League league : leagues) {
                 if (league == null || league.isLapsed()) continue; // LG-1892e: a lapsed league plays no more
                 
+                // RS-01: a division in sections waits for its section winners' play-off (scheduled here)
+                if (com.rndmodgames.futtoboru.engine.season.LeagueSections.waitsForPlayOff(currentGame, league,
+                        standingsManager)) {
+                    continue;
+                }
                 // Check if league is complete
-                if (standingsManager.isLeagueComplete(league)) {
+                if (standingsManager.isLeagueComplete(league, currentGame.getGameDate())) {
                     // Check if already completed (champions declared)
                     // We need a way to check if this specific season is already awarded
                     // For now, let's check if the champion message was already sent
@@ -327,10 +332,20 @@ public class AuthorityManager {
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Season complete for league: " + league.getName());
         
         List<Club> standings = standingsManager.calculateStandings(league);
+        // RS-01: a division in sections: its final order is each section's table in turn, its champion by its rule
+        List<Club> sectioned = com.rndmodgames.futtoboru.engine.season.LeagueSections.finalOrder(league,
+                currentGame.getGameDate(), standingsManager);
+        Club[] decided = com.rndmodgames.futtoboru.engine.season.LeagueSections.champions(currentGame, league,
+                standingsManager);
+        if (!sectioned.isEmpty()) {
+            standings = sectioned;
+            com.rndmodgames.futtoboru.engine.season.LeagueSections.keepTables(league, currentGame.getGameDate(),
+                    standingsManager);
+        }
         if (standings.isEmpty()) return;
-        
-        Club champion = standings.get(0);
-        Club runnerUp = standings.size() > 1 ? standings.get(1) : null;
+
+        Club champion = decided != null ? decided[0] : standings.get(0);
+        Club runnerUp = decided != null ? decided[1] : standings.size() > 1 ? standings.get(1) : null;
         
         // The season being completed
         com.rndmodgames.futtoboru.data.CompetitionEdition edition = findEditionToComplete(league);

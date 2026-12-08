@@ -496,7 +496,14 @@ SPECS = {
                 "name": ("str", True), "participants": ("refs:club", True), "sources": ("strs", True),
                 "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False),
                 # VAL-03 (SEASON_PACKS §2): a cup edition's entry rule (a rule; `participants` stays start state/reference)
-                "format": ("obj:cup_format", False)},
+                "format": ("obj:cup_format", False),
+                # RS-01: a division played in regional sections (each its own round robin and table; the clubs of
+                # every section are participants) and how the division's outcome is decided between them
+                "sections": ("list:league_section", False), "sectionOutcome": ("obj:section_outcome", False)},
+    "league_section": {"id": ("str", True), "name": ("str", True), "clubs": ("refs:club", True),
+                       "notes": ("str", False)},
+    "section_outcome": {"champion": ("enum:section_champion", True), "confidence": ("enum:data_confidence", True),
+                        "sources": ("strs", False), "notes": ("str", False)},
     "cup_format": {"qualifyingRounds": ("int", True), "properClubs": ("int", True), "exempt": ("obj:cup_exempt", True),
                    "sources": ("strs", False), "notes": ("str", False),
                    # FA-QUAL65: the start season's qualifying-round days (ISO dates, one per round) and the round each
@@ -1055,6 +1062,41 @@ ENUMS.update({"ladder_rung": set(LADDER_RUNGS), "ladder_post": LADDER_POSTS, "la
               "power_holder": POWER_HOLDERS})
 # RG-1a: where a name pool's decade comes from (tools/data/build_name_pools.py)
 ENUMS.update({"name_origin": {"packs", "staging", "packs+staging"}})
+# RS-01: the champion of a division in sections: `play-off` = the section winners meet; `sections` = each its own
+ENUMS.update({"section_champion": {"play-off", "sections"}})
+
+
+def check_sections(ed: dict, where: str, rep) -> None:
+    """RS-01: an edition's sections split its participants: every participant in exactly one section, at least two
+    sections of two clubs or more, distinct section ids; a `sectionOutcome` needs sections."""
+    secs = ed.get("sections")
+    if secs is None:
+        if ed.get("sectionOutcome") is not None:
+            rep.error(f"{where}.sectionOutcome", "a section outcome without sections")
+        return
+    if not isinstance(secs, list) or len(secs) < 2:
+        rep.error(f"{where}.sections", "a division in sections needs two sections or more")
+        return
+    parts = [p.lower() for p in ed.get("participants") or [] if isinstance(p, str)]
+    seen, ids = [], set()
+    for j, s in enumerate(secs):
+        if not isinstance(s, dict):
+            continue
+        if s.get("id") in ids:
+            rep.error(f"{where}.sections[{j}]", f"duplicate section id `{s.get('id')}`")
+        ids.add(s.get("id"))
+        clubs = [c.lower() for c in s.get("clubs") or [] if isinstance(c, str)]
+        if len(clubs) < 2:
+            rep.error(f"{where}.sections[{j}]", "a section needs two clubs or more")
+        for c in clubs:
+            if c in seen:
+                rep.error(f"{where}.sections[{j}]", f"`{c}` is in two sections")
+            elif c not in parts:
+                rep.error(f"{where}.sections[{j}]", f"`{c}` is not a participant of the edition")
+            seen.append(c)
+    missing = [p for p in parts if p not in seen]
+    if missing:
+        rep.error(f"{where}.sections", f"participants in no section: {', '.join(missing)}")
 LADDER_SPECS = {"role_ladder", "ladder_rung", "ladder_country"}
 # MGR-04 (MANAGER_CAREER §2.2): the kinds of a club's governing body, dated per country in `bodies`
 LADDER_BODIES = {"members-committee", "board", "comision-directiva"}
@@ -5481,6 +5523,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     for i, ed in enumerate(data.get("editions") or []):
                         if isinstance(ed, dict):
                             register("edition", ed, f"{where}.editions[{i}]")
+                            check_sections(ed, f"{where}.editions[{i}]", rep)
                     seasons[sid] = data
                     continue
                 spec = SEASON_FILES.get(name)

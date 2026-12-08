@@ -175,10 +175,27 @@ public class LeagueStandingsManager {
      * @return true if all matches in the league have been played
      */
     public boolean isLeagueComplete(League league) {
+        return isLeagueComplete(league, null);
+    }
+
+    /**
+     * RS-01: as {@link #isLeagueComplete(League)}, a division in sections on {@code now} (null: its first open
+     * edition) being complete when every section has played its own round robin.
+     */
+    public boolean isLeagueComplete(League league, java.time.LocalDateTime now) {
         if (league == null || league.getLeagueClubs() == null) {
             return false;
         }
-        
+        List<League> parts = com.rndmodgames.futtoboru.engine.season.LeagueSections.parts(league, now);
+        if (!parts.isEmpty()) {
+            for (League part : parts) {
+                if (!isLeagueComplete(part, now)) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
         CompetitionRules rules = league.getRulesOrDefault();
         int numberOfClubs = league.getLeagueClubs().size();
         

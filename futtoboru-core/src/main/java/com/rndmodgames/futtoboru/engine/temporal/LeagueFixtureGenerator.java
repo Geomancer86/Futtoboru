@@ -206,17 +206,27 @@ public class LeagueFixtureGenerator {
         Log.info(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", "Generating fixtures for league: " + league.getName() + " with " + numClubs + " clubs");
         
         List<Match> allMatches = new ArrayList<>();
-        
+
+        // RS-01: a division in regional sections (data edition `sections`): a round robin per section, the
+        // sections' rounds on the same match days
+        List<List<Match>> sectionDays = sectionMatchDays(league, clubs, seasonStartDate);
+        if (sectionDays != null) {
+            for (List<Match> day : sectionDays) {
+                allMatches.addAll(day);
+            }
+        } else {
+
         // Generate first half fixtures with proper home/away rotation
         List<Match> firstHalfFixtures = generateRoundRobinFixtures(clubs);
-        
+
         // Generate second half fixtures by reversing home/away for each match
         // This ensures each club plays every other club once at home and once away
         List<Match> secondHalfFixtures = generateReturnFixtures(firstHalfFixtures);
-        
+
         // Combine and schedule matches
         allMatches.addAll(firstHalfFixtures);
         allMatches.addAll(secondHalfFixtures);
+        }
         
         Log.info(Log.ENGINE_SCHEDULING, "TOTAL MATCHES GENERATED: " + allMatches.size());
         if (!allMatches.isEmpty()) {
@@ -232,7 +242,11 @@ public class LeagueFixtureGenerator {
 
         // Schedule matches across season dates (pass actual number of clubs for correct matchday calculation)
         // SCO-1890: on the league's own country calendar (Scotland: August to May); null = England's
-        scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate, league.getCountryDataId());
+        if (sectionDays != null) {
+            scheduleSectionDays(sectionDays, seasonStartDate, league.getCountryDataId());
+        } else {
+            scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate, league.getCountryDataId());
+        }
         // E-06: a club's first home match in the season its ground opened is an occasion (fireworks after play)
         Occasions.stampGroundOpenings(allMatches, id -> game().getClubById(id),
                 SeasonCalendar.forDate(seasonStartDate.toLocalDate(), league.getCountryDataId()).getStartYear());
@@ -324,6 +338,74 @@ public class LeagueFixtureGenerator {
      * @param clubs List of clubs
      * @return List of matches (first half of season)
      */
+    /**
+     * RS-01: the match days of a division in sections, or null when the season is one table. The season's edition
+     * takes the sections of its data edition ({@code LeagueSections}) unless it already holds them; each section plays
+     * its own home-and-away round robin, and round k of every section falls on match day k.
+     */
+    private List<List<Match>> sectionMatchDays(League league, List<Club> clubs, LocalDateTime seasonStart) {
+        com.rndmodgames.futtoboru.data.CompetitionEdition edition =
+                com.rndmodgames.futtoboru.engine.season.LeagueSections.editionFor(league, seasonStart);
+        if (edition == null) {
+            return null;
+        }
+        if (edition.getSections().size() < 2) {
+            com.rndmodgames.futtoboru.engine.season.LeagueSections.Plan plan;
+            try {
+                plan = com.rndmodgames.futtoboru.engine.season.LeagueSections.forSeason(
+                        com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance(), league, seasonStart.toLocalDate());
+            } catch (RuntimeException e) {
+                Log.warn(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", "no data sections for " + league.getName() + ": " + e);
+                return null;
+            }
+            if (!com.rndmodgames.futtoboru.engine.season.LeagueSections.attach(edition, league, plan)) {
+                return null;
+            }
+        }
+        List<List<Match>> days = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.CupSection section : edition.getSections()) {
+            List<Club> group = com.rndmodgames.futtoboru.engine.season.LeagueSections.clubsOf(league, section);
+            group.retainAll(clubs);
+            if (group.size() < 2) {
+                continue;
+            }
+            List<Match> first = generateRoundRobinFixtures(group);
+            List<List<Match>> rounds = byRound(first, group.size());
+            rounds.addAll(byRound(generateReturnFixtures(first), group.size()));
+            for (int d = 0; d < rounds.size(); d++) {
+                if (days.size() <= d) {
+                    days.add(new ArrayList<>());
+                }
+                days.get(d).addAll(rounds.get(d));
+            }
+        }
+        Log.info(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", league.getName() + ": " + edition.getSections().size()
+                + " sections, " + days.size() + " match days");
+        return days.isEmpty() ? null : days;
+    }
+
+    /** the round-robin matches of {@code clubs} clubs cut into its rounds ({@code clubs / 2} matches each) */
+    private static List<List<Match>> byRound(List<Match> matches, int clubs) {
+        int per = Math.max(1, clubs / 2);
+        List<List<Match>> out = new ArrayList<>();
+        for (int i = 0; i < matches.size(); i += per) {
+            out.add(new ArrayList<>(matches.subList(i, Math.min(matches.size(), i + per))));
+        }
+        return out;
+    }
+
+    /** RS-01: one era-calendar league match day per entry of {@code days} (P2-11, as {@link #scheduleMatchesAcrossSeason}) */
+    private void scheduleSectionDays(List<List<Match>> days, LocalDateTime seasonStart, String country) {
+        SeasonCalendar calendar = SeasonCalendar.forDate(seasonStart.toLocalDate(), country);
+        List<LocalDateTime> dates = calendar.leagueMatchDays(days.size(), seasonStart.toLocalDate());
+        for (int d = 0; d < days.size(); d++) {
+            for (Match match : days.get(d)) {
+                match.setMatchDateTime(dates.get(d));
+                match.setProposeDateTime(dates.get(d));
+            }
+        }
+    }
+
     private List<Match> generateRoundRobinFixtures(List<Club> clubs) {
         Log.info(Log.ENGINE_SCHEDULING, "generateRoundRobinFixtures() called with " + clubs.size() + " clubs");
         
