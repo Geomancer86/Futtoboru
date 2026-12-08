@@ -508,9 +508,11 @@
       "status": "active",
       "confidence": "medium",
       "sources": [
-        "estimate: Lewis; 1900 onward is a placeholder curve (D30)"
+        "estimate: Lewis; 1900 onward is a placeholder curve (D30)",
+        "https://en.wikipedia.org/wiki/Women%27s_football_in_England (Preston North End let women in free from April 1885, c.2,000 came; other clubs copied; free entry discontinued by the late 1890s as revenue was lost)",
+        "https://spartacus-educational.com/Fwomen.htm"
       ],
-      "note": "share of the whole crowd that are women (VIEW-WOMEN: x1.6 in the stand, x0.4 on the end terraces); 1888-1900 estimated, later values placeholder (D30)"
+      "note": "share of the whole crowd that are women (VIEW-WOMEN: x1.6 in the stand, x0.4 on the end terraces); 1888-1900 estimated: free or reduced entry for women was common from 1885 and withdrawn by the late 1890s, so the early-1890s share is the high point of the era and the 1900 onward values stay placeholder (D30). No attendance counts by sex found for 1900-1965; the 1895 ladies-ground change was not found in any source"
     },
     {
       "id": "women-in-crowd-gala",
@@ -528,7 +530,7 @@
       "sources": [
         "gala and sports-day crowds drew families and ladies in the pavilion (general social history); values placeholder"
       ],
-      "note": "VIEW-WOMEN: a gala day raises the share of women; values placeholder (D30)"
+      "note": "VIEW-WOMEN: a gala day raises the share of women; values placeholder (D30). RES-ATMOS: no source found for gala-day shares"
     },
     {
       "id": "band",
@@ -721,12 +723,12 @@
       "status": "active",
       "confidence": "placeholder",
       "sources": [],
-      "note": "hawkers with a tray or basket of pies and drinks work the terraces before the start and at the interval, few in play. Generic wares, no brands. Research pending, Scotland has no row until sourced. Placeholder (D30)"
+      "note": "hawkers with a tray or basket of pies and drinks work the terraces before the start and at the interval, few in play. Generic wares, no brands. RES-ATMOS searched Wikipedia, club-history and general web sources: none dates food and drink sellers at English grounds (only Melbourne and London street trade turned up). Needs a book (e.g. Inglis, Football Grounds of Britain) or a BNA newspaper report. Scotland has no row until sourced. Placeholder (D30)"
     },
     {
       "id": "hawkers-cards",
       "effect": "hawkers-cards",
-      "from": "1890",
+      "from": "1889-01-01",
       "to": null,
       "region": [
         "england"
@@ -735,9 +737,12 @@
       "share": null,
       "rarity": "common",
       "status": "active",
-      "confidence": "placeholder",
-      "sources": [],
-      "note": "a boy sells match cards (a penny sheet of the teams). Start year is a guess, research pending. Placeholder (D30)"
+      "confidence": "low",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_programme (programmes began as a scorecard sheet of teams and positions with advertising, used from the late 1880s)",
+        "https://headersandvolleys.substack.com/p/a-history-of-the-football-programme-"
+      ],
+      "note": "a boy sells match cards (a sheet of the teams). Start moved 1890 to 1889 from the late-1880s card sources; who sold them and the price (penny or halfpenny) are not sourced, so confidence is low (sourced, pending a better source)"
     },
     {
       "id": "hawkers-programmes",
@@ -752,8 +757,10 @@
       "rarity": "common",
       "status": "active",
       "confidence": "placeholder",
-      "sources": [],
-      "note": "a vendor sells printed programmes. Start year is a guess, research pending. Placeholder (D30)"
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_programme (Aston Villa among the first clubs with a real programme, Villa News and Record; no date given)"
+      ],
+      "note": "a vendor sells printed programmes. Start year 1900 is still a guess: sources only say Aston Villa published a real programme without a date; cricket-scorecard origin, sold at a halfpenny or given free (headersandvolleys.substack.com). Scotland: a 1875 Queens Park v Wanderers programme exists but its sale is not shown. Placeholder (D30)"
     }
   ]
 }
