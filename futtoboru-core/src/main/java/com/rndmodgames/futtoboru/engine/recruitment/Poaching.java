@@ -414,13 +414,14 @@ public final class Poaching {
         }
         PlayerContract c = mine.getContractForPlayer(p.getId());
         String name = CandidateSources.name(p.getPerson());
-        Message m = Signings.post(game, mine, now, MSG_APPROACH,
+        Message m = Signings.postAbout(game, mine, now, MSG_APPROACH,
                 LanguageModLoader.format("poach_title", name, rival.getName()),
                 LanguageModLoader.format("poach_body", name, rival.getName(),
                         Signings.money(TransferMoney.pence(rival, mine, offeredPence)), // TRF-09: in our money
                         Signings.money(c != null ? Signings.pence(c.getWeeklyWage()) : 0),
                         GameFormat.mediumDate(a.getDue().toLocalDate()))
-                        + (feePence != null ? "\n\n" + feeLetterLines(rival, mine, feePence, now.toLocalDate()) : ""));
+                        + (feePence != null ? "\n\n" + feeLetterLines(rival, mine, feePence, now.toLocalDate()) : ""),
+                p, rival);
         a.setLetter(m.getId());
         return a;
     }
@@ -706,13 +707,14 @@ public final class Poaching {
                 body += " " + abroadWhy; // TRF-11: why he went abroad, or would not
             }
             if (Shortlists.isHuman(game, own)) {
-                Signings.post(game, own, now, MSG_OUTCOME, LanguageModLoader.format("poach_outcome_title", name), body);
+                Signings.postAbout(game, own, now, MSG_OUTCOME, LanguageModLoader.format("poach_outcome_title", name), body,
+                        p, rival);
             } else if (Shortlists.isHuman(game, rival)) {
                 // TRF-11: the player's own approach abroad: the answer comes to the buyer
-                Signings.post(game, rival, now, MSG_OUTCOME, LanguageModLoader.format("poach_outcome_title", name),
+                Signings.postAbout(game, rival, now, MSG_OUTCOME, LanguageModLoader.format("poach_outcome_title", name),
                         LanguageModLoader.format(go ? "trf11_bought_left" : "trf11_bought_stayed", name,
                                 rival.getName(), own.getName()) + (feeWhy != null ? " " + feeWhy : "")
-                                + (abroadWhy != null ? " " + abroadWhy : ""));
+                                + (abroadWhy != null ? " " + abroadWhy : ""), p, own);
             }
         }
     }

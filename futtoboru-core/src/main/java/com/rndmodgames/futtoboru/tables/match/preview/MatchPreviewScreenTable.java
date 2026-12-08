@@ -1043,6 +1043,7 @@ public class MatchPreviewScreenTable extends VisTable {
             VisLabel oppMan = man.player() != null
                     ? com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu(), man.player(), name(man.player()))
                     : new WrapLabel(LanguageModLoader.getValue("preview_empty_place"));
+            oppMan.setName(PREVIEW_MAN_OPP);
             left.add(oppMan).left().width(UiTheme.size("preview.col.name"));
             if (man.view().seen()) {
                 left.add(PerceptionCard.strong(LanguageModLoader.getValue(man.wordKey()))).left();
@@ -1077,11 +1078,31 @@ public class MatchPreviewScreenTable extends VisTable {
         for (OppositionData.Text t : card.out()) {
             right.add(wrapped(OppositionData.render(t), "text.primary")).left().growX().row();
         }
+        addNamedMen(right, card.named());
 
         // TAC65-13: the form and the fear under the eleven in a narrow panel
         body.add(new com.rndmodgames.futtoboru.ui.SideBySide(left, right, UiTheme.space("md"), UiTheme.size("col.xwide"), false)).top().left();
         this.row();
         this.add(body).center().top().pad(UiTheme.space("sm"));
+    }
+
+    /** POL-25: name of the card's list of the men its fear and out lines name (each a link to his page) */
+    public static final String NAMED_MEN_NAME = "hub-opposition-named";
+
+    /** POL-25: the men the card's lines name (to fear, out) as links to their pages, under a small caption. */
+    private void addNamedMen(VisTable right, java.util.List<Player> named) {
+        if (named == null || named.isEmpty()) {
+            return;
+        }
+        VisTable men = new VisTable(true);
+        men.setName(NAMED_MEN_NAME);
+        men.add(CompetitionUi.dim(LanguageModLoader.getValue("opp_named_men"))).left().row();
+        for (Player p : named) {
+            VisLabel link = com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu(), p, name(p));
+            link.setName(PREVIEW_MAN_OPP);
+            men.add(link).left().row();
+        }
+        right.add(men).left().padTop(UiTheme.space("xs")).row();
     }
 
     /** OPP-WATCH: name of the watcher's line on the opposition card, and prefix of the send buttons (index follows). */
@@ -1449,6 +1470,12 @@ public class MatchPreviewScreenTable extends VisTable {
             VisLabel man;
             if (line.player() != null && !line.unavailable() && !marked) {
                 man = com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu(), line.player(), shown);
+            } else if (line.player() != null && line.unavailable() && !marked && menu() != null) {
+                // POL-25: a man who cannot play is still a man to look up: a link that keeps the warning colour
+                Player out = line.player();
+                man = new com.rndmodgames.futtoboru.tables.widgets.EntityLink(shown,
+                        () -> com.rndmodgames.futtoboru.tables.widgets.EntityLink.openPlayer(menu(), out),
+                        "state.critical");
             } else {
                 man = new WrapLabel(shown);
                 if (line.unavailable()) {
@@ -1472,7 +1499,7 @@ public class MatchPreviewScreenTable extends VisTable {
         VisTable bench = com.rndmodgames.futtoboru.tables.squad.BenchSlots.rows(club, sheet,
                 com.rndmodgames.futtoboru.engine.team.Bench.size(match, save),
                 com.rndmodgames.futtoboru.engine.team.Bench.reason(match, save), own && !frozen,
-                this::updateDynamicComponents);
+                this::updateDynamicComponents, menu());
         if (bench != null) {
             column.add(section("preview_bench_heading")).left().colspan(4);
             column.row();

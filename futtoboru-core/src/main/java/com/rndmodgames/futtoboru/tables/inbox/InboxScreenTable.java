@@ -889,7 +889,7 @@ public class InboxScreenTable extends VisTable {
             messageDetailTable.add(NewspaperView.of(message, currentGame)).growX().pad(UiTheme.space("xs")).row(); // F-09
         } else {
             String dateText = message.getMessageTime() != null ? message.getMessageTime().format(dateFormatter) : "";
-            messageDetailTable.add(MessageView.of(message, InboxData.kindOf(message), dateText)).growX()
+            messageDetailTable.add(MessageView.of(message, InboxData.kindOf(message), dateText, MessageView.via(menuManager), currentGame)).growX()
                     .pad(UiTheme.space("xs")).row(); // F-19: letter, telegram or circular
         }
 

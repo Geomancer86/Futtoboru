@@ -133,6 +133,19 @@ class OfficialsCardLayoutTest extends BaseTest {
                 assertTrue(all.contains("R. Holmes"), where + ": our committee man stands for us: " + all);
                 assertTrue(all.contains(LanguageModLoader.getValue("official_umpire_own")), where);
                 assertTrue(all.contains(crew.awayUmpire().name()), where);
+                // POL-25: an official has no page, so his name carries a hover card (name, town, matches this season)
+                List<Actor> nameLabels = named(card, OfficialsCard.NAME_LABEL);
+                assertEquals(3, nameLabels.size(), where);
+                for (Actor n : nameLabels) {
+                    boolean tip = false;
+                    for (com.badlogic.gdx.scenes.scene2d.EventListener l : n.getListeners()) {
+                        tip |= l.getClass().getName().contains("Tooltip");
+                    }
+                    assertTrue(tip, where + ": a hover card on " + n);
+                }
+                assertTrue(OfficialsCard.cardText(crew.referee(), 3).contains(crew.referee().town()), where);
+                assertTrue(OfficialsCard.cardText(crew.referee(), 3).contains("3"), where);
+                assertFalse(OfficialsCard.cardText(crew.awayUmpire(), 0).contains("null"), where);
                 List<Actor> lines = named(card, OfficialsCard.LINE_NAME);
                 assertEquals(3, lines.size(), where);
                 for (Actor l : lines) {

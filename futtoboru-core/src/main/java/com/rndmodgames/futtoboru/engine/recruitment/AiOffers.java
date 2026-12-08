@@ -215,10 +215,11 @@ public final class AiOffers {
         a.setWhy(why);
         game.getApproaches().add(a);
         String name = CandidateSources.name(p.getPerson());
-        Message m = Signings.post(game, own, now, Poaching.MSG_APPROACH,
+        Message m = Signings.postAbout(game, own, now, Poaching.MSG_APPROACH,
                 LanguageModLoader.format(KEY + "title", rival.getName(), name),
                 why + "\n\n" + (ask.why() != null ? ask.why() + "\n\n" : "")
-                        + LanguageModLoader.format(KEY + "answer_by", GameFormat.mediumDate(a.getDue().toLocalDate())));
+                        + LanguageModLoader.format(KEY + "answer_by", GameFormat.mediumDate(a.getDue().toLocalDate())),
+                p, rival);
         a.setLetter(m.getId());
         return a;
     }
@@ -349,8 +350,9 @@ public final class AiOffers {
     /** the answer as a letter to the player's club (the record), and back in words */
     private static String said(SaveGame game, Parties x, LocalDateTime now, String line) {
         if (Shortlists.isHuman(game, x.own())) {
-            Signings.post(game, x.own(), now, Poaching.MSG_OUTCOME,
-                    LanguageModLoader.format(KEY + "outcome_title", x.name(), x.rival().getName()), line);
+            Signings.postAbout(game, x.own(), now, Poaching.MSG_OUTCOME,
+                    LanguageModLoader.format(KEY + "outcome_title", x.name(), x.rival().getName()), line, x.man(),
+                    x.rival());
         }
         return line;
     }

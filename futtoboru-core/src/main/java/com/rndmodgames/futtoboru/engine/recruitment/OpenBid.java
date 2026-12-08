@@ -160,34 +160,34 @@ public final class OpenBid {
         String name = CandidateSources.name(man.getPerson());
         AskingPrice.Ask ask = AskingPrice.answer(game, seller, man, now);
         if (ask.pence() == null) {
-            return reply(game, buyer, now, name, new Answer(Outcome.NO_FEE, null, null, ask.why()));
+            return reply(game, buyer, seller, man, now, name, new Answer(Outcome.NO_FEE, null, null, ask.why()));
         }
         if (ask.willNotSell()) {
-            return reply(game, buyer, now, name, new Answer(Outcome.WILL_NOT_SELL, null, null, ask.why()));
+            return reply(game, buyer, seller, man, now, name, new Answer(Outcome.WILL_NOT_SELL, null, null, ask.why()));
         }
         String gate = TransferGates.refusal(man, seller, buyer, day);
         if (gate != null) {
-            return reply(game, buyer, now, name, new Answer(Outcome.BARRED, null, null, gate));
+            return reply(game, buyer, seller, man, now, name, new Answer(Outcome.BARRED, null, null, gate));
         }
         if (!Poaching.canLose(seller, man) && !Shortlists.isHuman(game, seller)) {
-            return reply(game, buyer, now, name, new Answer(Outcome.WILL_NOT_SELL, null, null,
+            return reply(game, buyer, seller, man, now, name, new Answer(Outcome.WILL_NOT_SELL, null, null,
                     LanguageModLoader.format(KEY + "cannot_spare", seller.getName())));
         }
         if (TransferFees.overCap(buyer, seller, offerPence, day)) {
             String cap = TransferFees.capLine(day);
-            return reply(game, buyer, now, name, new Answer(Outcome.BARRED, null, null,
+            return reply(game, buyer, seller, man, now, name, new Answer(Outcome.BARRED, null, null,
                     LanguageModLoader.getValue("fee_ask_result_over_cap") + (cap != null ? " " + cap : "")));
         }
         int wage = ContractBand.shillings(seller.getContractForPlayer(man.getId()).getWeeklyWage());
         int offered = TransferMoney.shillings(seller, buyer, (int) Math.ceil(Math.max(1, wage) * Poaching.RAISE_MIN));
         if (!Poaching.canPay(game, buyer, offered, day) || !TransferFees.affords(buyer, offered * 12, offerPence)) {
-            return reply(game, buyer, now, name, new Answer(Outcome.CANNOT_PAY, null, null,
+            return reply(game, buyer, seller, man, now, name, new Answer(Outcome.CANNOT_PAY, null, null,
                     LanguageModLoader.format(KEY + "cannot_pay", name)));
         }
         // GP-09b: the chairman holds the purse; a bid far past it is not made (an accepted counter is settled the same way)
         GameData budgetData = DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null;
         if (TransferBudget.verdict(game, buyer, Shortlists.pounds(offerPence), budgetData) == TransferBudget.Verdict.REFUSE) {
-            return reply(game, buyer, now, name, new Answer(Outcome.OVER_BUDGET, null, null,
+            return reply(game, buyer, seller, man, now, name, new Answer(Outcome.OVER_BUDGET, null, null,
                     LanguageModLoader.format(KEY + "over_budget", buyer.getName(), name)));
         }
         String money = TransferMoney.sellerText(buyer, seller, offerPence, day);
@@ -209,15 +209,16 @@ public final class OpenBid {
             a = new Answer(o, null, null, LanguageModLoader.format(
                     counterPence != null ? KEY + "refused_after_counter" : KEY + "refused", seller.getName(), name, money));
         }
-        return reply(game, buyer, now, name, a);
+        return reply(game, buyer, seller, man, now, name, a);
     }
 
     /** the letter to the buyer (when it is the player's club), and the answer back */
-    private static Answer reply(SaveGame game, Club buyer, LocalDateTime now, String name, Answer a) {
+    private static Answer reply(SaveGame game, Club buyer, Club seller, Player man, LocalDateTime now, String name,
+            Answer a) {
         if (Shortlists.isHuman(game, buyer)) {
-            Signings.post(game, buyer, now, Poaching.MSG_OUTCOME,
+            Signings.postAbout(game, buyer, now, Poaching.MSG_OUTCOME,
                     LanguageModLoader.format(KEY + "title_" + a.outcome().name().toLowerCase(java.util.Locale.ROOT), name),
-                    a.why());
+                    a.why(), man, seller);
         }
         return a;
     }
