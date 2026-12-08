@@ -355,6 +355,11 @@ public class ShortlistScreenTable extends VisTable {
                 updateDynamicComponents();
             })).left().row();
             end.add(watchControl(p, today)).left().row();
+            VisTable scoutControl = ScoutManControl.build(save, currentClub, p, game.random(),
+                    this::updateDynamicComponents); // GP-03a
+            if (scoutControl != null) {
+                end.add(scoutControl).left().row();
+            }
             end.add(TrialControl.build(game, save, currentClub, p, today, this::updateDynamicComponents)).left();
             rows.add(end).left();
             rows.row();
