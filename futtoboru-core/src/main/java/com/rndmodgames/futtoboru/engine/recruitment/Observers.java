@@ -7,6 +7,8 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.Profession;
+import com.rndmodgames.futtoboru.engine.jobs.StaffPosts;
 import com.rndmodgames.futtoboru.data.StaffJudgement;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -23,6 +25,8 @@ public final class Observers {
     public static final String TRAINER = "trainer";
     public static final String COMMITTEE = "committee";
     public static final String CAPTAIN = "captain";
+    /** GP-03a: the chief scout (a staff post; his watching narrows the club's view like any observer's) */
+    public static final String SCOUT = "scout";
 
     /** One observer: key, role, shown name, judgement. */
     public static final class Observer {
@@ -104,6 +108,10 @@ public final class Observers {
         Person trainer = StaffRoles.trainerOf(game, club);
         if (trainer != null && trainer.getId() != null && trainer.getJudgement() != null) {
             out.add(new Observer(personKey(trainer), TRAINER, fullName(trainer), trainer.getJudgement()));
+        }
+        Person scout = StaffPosts.holderOf(game, club, Profession.CHIEF_SCOUT);
+        if (scout != null && scout.getId() != null && scout.getJudgement() != null) {
+            out.add(new Observer(personKey(scout), SCOUT, fullName(scout), scout.getJudgement()));
         }
         for (Observer o : committee(club)) {
             out.add(o);

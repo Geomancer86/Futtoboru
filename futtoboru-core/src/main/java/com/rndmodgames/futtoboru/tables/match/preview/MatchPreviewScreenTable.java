@@ -238,6 +238,13 @@ public class MatchPreviewScreenTable extends VisTable {
         this.row();
         this.add(OfficialsCard.card(save, match)).center().padTop(UiTheme.space("sm"));
 
+        // GP-03a: the chief scout's order and his reports on the other side
+        VisTable scoutCard = ScoutCard.card(save, match, Futtoboru.randomOf(game), this::updateDynamicComponents);
+        if (scoutCard != null) {
+            this.row();
+            this.add(scoutCard).center().padTop(UiTheme.space("sm"));
+        }
+
         // TAC65-13: the two elevens side by side where the panel has room, the away eleven under the home one where
         // it has not (960x540: a ~650 panel)
         VisTable homeColumn = new VisTable(true);

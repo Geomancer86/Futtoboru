@@ -59,6 +59,7 @@ recruitment.sources
 recruitment.signings
 recruitment.trialmatch
 matchday.watch
+matchday.scout
 training
 clubs.renames
 trainer.hiring

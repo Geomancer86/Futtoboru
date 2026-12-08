@@ -1072,6 +1072,17 @@ public class SaveGame implements Serializable {
         return oppositionWatches;
     }
 
+    /** GP-03a: the orders clubs gave their chief scouts. Optional in saves (no version bump). */
+    private List<com.rndmodgames.futtoboru.data.matchday.ScoutOrder> scoutOrders = new ArrayList<>();
+
+    /** @return the chief scouts' orders (never null) */
+    public List<com.rndmodgames.futtoboru.data.matchday.ScoutOrder> getScoutOrders() {
+        if (scoutOrders == null) {
+            scoutOrders = new ArrayList<>();
+        }
+        return scoutOrders;
+    }
+
     /** RES-03b: the played matches of the reserve competitions. Optional in saves. */
     private List<com.rndmodgames.futtoboru.data.ReserveFixtureResult> reserveFixtures = new ArrayList<>();
 
