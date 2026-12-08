@@ -1,6 +1,6 @@
 {
   "note": "DC-01 ratchet: per-file hardcode counts, may only go down. Lower with -Dhardcode.write=true.",
-  "total": 174,
+  "total": 58,
   "files": {
     "com/rndmodgames/futtoboru/engine/club/ChairmanLetter.java": 2,
     "com/rndmodgames/futtoboru/engine/committee/CommitteeSelection.java": 1,
@@ -9,8 +9,6 @@
     "com/rndmodgames/futtoboru/engine/era/FirstSubstitutes.java": 1,
     "com/rndmodgames/futtoboru/engine/era/PenaltyVote.java": 1,
     "com/rndmodgames/futtoboru/engine/era/SeasonLaws.java": 5,
-    "com/rndmodgames/futtoboru/engine/finances/LeagueDistributions.java": 9,
-    "com/rndmodgames/futtoboru/engine/finances/MemberClubs.java": 8,
     "com/rndmodgames/futtoboru/engine/foreign/DetailCrossing.java": 1,
     "com/rndmodgames/futtoboru/engine/foreign/ForeignLeagues.java": 3,
     "com/rndmodgames/futtoboru/engine/grounds/Floodlights.java": 1,
@@ -18,18 +16,7 @@
     "com/rndmodgames/futtoboru/engine/internationals/CallUps.java": 2,
     "com/rndmodgames/futtoboru/engine/jobs/ClubStaffManager.java": 1,
     "com/rndmodgames/futtoboru/engine/jobs/Succession.java": 1,
-    "com/rndmodgames/futtoboru/engine/recruitment/CandidatePools.java": 1,
-    "com/rndmodgames/futtoboru/engine/recruitment/CandidateSources.java": 1,
-    "com/rndmodgames/futtoboru/engine/recruitment/CrossBorderFees.java": 11,
-    "com/rndmodgames/futtoboru/engine/recruitment/ForeignAnswer.java": 36,
     "com/rndmodgames/futtoboru/engine/recruitment/OutlawLeagues.java": 1,
-    "com/rndmodgames/futtoboru/engine/recruitment/Perception.java": 1,
-    "com/rndmodgames/futtoboru/engine/recruitment/Registrations.java": 2,
-    "com/rndmodgames/futtoboru/engine/recruitment/ScotchProfessors.java": 3,
-    "com/rndmodgames/futtoboru/engine/recruitment/Signings.java": 1,
-    "com/rndmodgames/futtoboru/engine/recruitment/StaffRoles.java": 1,
-    "com/rndmodgames/futtoboru/engine/recruitment/TransferGates.java": 39,
-    "com/rndmodgames/futtoboru/engine/recruitment/TrialMatches.java": 1,
     "com/rndmodgames/futtoboru/engine/season/ArgentineSplitYear.java": 2,
     "com/rndmodgames/futtoboru/engine/season/ExpansionCampaign.java": 1,
     "com/rndmodgames/futtoboru/engine/season/Leagues.java": 2,
@@ -54,7 +41,6 @@
     "com/rndmodgames/futtoboru/system/newgame/LeagueDetail.java": 1,
     "com/rndmodgames/futtoboru/system/newgame/WorldOptions.java": 1,
     "com/rndmodgames/futtoboru/system/save/SaveCodec.java": 1,
-    "com/rndmodgames/futtoboru/tables/authority/AuthorityOverview.java": 1,
-    "com/rndmodgames/futtoboru/tables/recruitment/CandidatesScreenTable.java": 2
+    "com/rndmodgames/futtoboru/tables/authority/AuthorityOverview.java": 1
   }
 }

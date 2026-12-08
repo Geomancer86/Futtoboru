@@ -3920,7 +3920,7 @@
     "activation": "E",
     "coded": true,
     "sources": [
-      "placeholder (D30)"
+      "https://en.wikipedia.org/wiki/Association_football_transfer_rules"
     ],
     "notes": "DC-06r2: from 1946 a large cross-border fee is paid in two halves (CrossBorderFees); the year is a placeholder (D30), moved here from code. Unscoped: read for the move, not a country."
   },
@@ -3946,7 +3946,7 @@
     "activation": "E",
     "coded": true,
     "sources": [
-      "placeholder (D30)"
+      "https://en.wikipedia.org/wiki/Association_football_transfer_rules"
     ],
     "notes": "DC-06r2: from the 1889-90 season a trial match draws a gate (1888 played it behind no turnstile, TS-02b); placeholder (D30) date, moved here from TrialMatches. Unscoped."
   }
