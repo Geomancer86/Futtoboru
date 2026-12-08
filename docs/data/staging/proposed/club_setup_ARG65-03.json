@@ -84,13 +84,17 @@
       ],
       "confidence": "single-source"
     },
-    "president": "rodolfo-sued-1923",
+    "president": "alberto-j-armando-1899",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1980",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_chairmen",
+        "https://en.wikipedia.org/wiki/Alberto_Armando",
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors"
+      ],
+      "confidence": "three-pages-agree"
     },
     "ground": "boca-juniors-ground",
     "capacity": 61500,
@@ -303,13 +307,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "mario-etchegaray-1919",
+    "president": "mariano-mangano-1900",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1970",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Presidentes_del_Club_Estudiantes_de_La_Plata"
+      ],
+      "confidence": "single-source"
     },
     "ground": "estudiantes-la-plata-ground",
     "capacity": 61500,
@@ -375,13 +381,16 @@
       ],
       "confidence": "single-source"
     },
-    "president": "anibal-ernesto-zarate-1901",
+    "president": "laureano-duran-1914",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1957",
+      "to": "1967",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Gimnasia_y_Esgrima_La_Plata",
+        "https://en.wikipedia.org/wiki/Presidents_of_Club_de_Gimnasia_y_Esgrima_La_Plata"
+      ],
+      "confidence": "two-source"
     },
     "ground": "gimnasia-y-esgrima-la-plata-ground",
     "capacity": 35000,
@@ -557,13 +566,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "bernardo-roldan-1906",
+    "president": "adolfo-boerio-1915",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1968",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Rosario_Central"
+      ],
+      "confidence": "single-source"
     },
     "ground": "rosario-central-ground",
     "capacity": 60500,

@@ -6856,6 +6856,18 @@
     "notes": "R-271: 2010 FIFA World Cup squad of Mexico (shirt 21, FW; club Guadalajara (MEX) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Same name as placeholder-birth id(s) adolfo-bautista-1865 (not merged here: birth year unknown there). Merged duplicate adolfo-bautista-1865. R-265: in the XI or bench printed for 20100811-copa-libertadores-2010-final-first-leg-guadalajara-v-internac; 20100818-copa-libertadores-2010-final-second-leg-internacional-v-guada (club Guadalajara as printed). Country = club country, not nationality. Birth date 1979-05-15 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, with C.D. Guadalajara in his full club statements p:P54/ps:P54; article URL built from the English label, sitelink not queried)."
   },
   {
+    "id": "adolfo-boerio-1915",
+    "firstName": "Adolfo",
+    "lastName": "Boerio",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Rosario_Central"
+    ],
+    "notes": "President of the comision directiva of rosario-central at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Rosario_Central ('Adolfo Boerio', 1965 to 1968); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1915: placeholder (D30). Source note: es list: chronology 'Adolfo Boerio 1965/1968' but the name-by-name line prints 'Mandato: 1963-1968'; election table prints 1965 Boerio 61% v Federico Flynn 39%; Flynn's chronology row is 1951/1963 (name line 1951-1963); the page's own biography text is inconsistent on whether Boerio won in 1963 or 1965. Kept as printed in the chronology; the 1963 start is a page conflict. No president listed for 1964 in the chronology."
+  },
+  {
     "id": "adolfo-bracero-1909",
     "firstName": "Adolfo",
     "lastName": "Bracero",
@@ -18634,6 +18646,20 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-atletico-acassuso 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "alberto-j-armando-1899",
+    "firstName": "Alberto J.",
+    "lastName": "Armando",
+    "born": "1899",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_chairmen",
+      "https://en.wikipedia.org/wiki/Alberto_Armando",
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors"
+    ],
+    "notes": "President of the comision directiva of boca-juniors at the 1965 start as printed by https://en.wikipedia.org/wiki/List_of_Boca_Juniors_chairmen ('Alberto J. Armando', 1960 to 1980); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1900: placeholder (D30). Source note: Conflict RP-17c/PR-01a decided for Armando: en list prints one row covering 1965, 'Alberto J. Armando 1960-1980'; en bio prints terms 1954-1955 and 1960-1980; es list row 25 prints 1960-1980 (titles 1962/64/65 under his row). Miguel Zappino appears on the es list only as a line '(1960-1973)' under Armando's row with no role printed, and on no other fetched page (a web search found no page naming him): so no source prints Zappino as president. Decision rests on the printed rows, no inference about Zappino's role."
   },
   {
     "id": "alberto-j-benitez-1865",
@@ -52600,19 +52626,6 @@
     "notes": "Generated filler for club-atletico-sarmiento-junin 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 53.2 (START65-02)."
   },
   {
-    "id": "anibal-ernesto-zarate-1901",
-    "firstName": "Aníbal Ernesto",
-    "lastName": "Zárate",
-    "born": "1901",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of gimnasia-y-esgrima-la-plata 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "anibal-franco-1912",
     "firstName": "Aníbal",
     "lastName": "Franco",
@@ -80983,19 +80996,6 @@
       "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_squads"
     ],
     "notes": "R-220: 1990 FIFA World Cup squad of Colombia (club Deportivo Cali (Colombia); birth date as printed on the squads page, read through the fetch tool). Country = the national team."
-  },
-  {
-    "id": "bernardo-roldan-1906",
-    "firstName": "Bernardo",
-    "lastName": "Roldán",
-    "born": "1906",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of rosario-central 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "bernardo-sequeira-1939",
@@ -439711,6 +439711,19 @@
     "notes": "R-324: named in the line-up of the final in event press-20201222-concacaf-cl-2020-final-tigres-v-lafc for los-angeles-fc; birth date from Wikidata Q28180314 (SPARQL on query.wikidata.org read through the fetch tool, exact English label 'Latif Blessing', footballer, full club statements p:P54/ps:P54 list Los Angeles FC; Toronto FC; a small model copied the result rows). Country = his single Wikidata citizenship (P27): Ghana."
   },
   {
+    "id": "laureano-duran-1914",
+    "firstName": "Laureano",
+    "lastName": "Durán",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Gimnasia_y_Esgrima_La_Plata",
+      "https://en.wikipedia.org/wiki/Presidents_of_Club_de_Gimnasia_y_Esgrima_La_Plata"
+    ],
+    "notes": "President of the comision directiva of gimnasia-y-esgrima-la-plata at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Gimnasia_y_Esgrima_La_Plata ('Laureano Durán', 1957 to 1967); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1914: placeholder (D30). Source note: es list and en list both print no. 50 'Dr. Laureano Durán' 1957 to 1967 (en is probably built from the same list; counted as two pages). Next row 51 Pedro Osvaldo Enrique Soria 1967-1968."
+  },
+  {
     "id": "lauren-1865",
     "firstName": "",
     "lastName": "Lauren",
@@ -471956,6 +471969,18 @@
     "notes": "R-317: Mariano appears in 2022 UEFA Super Cup as printed; no Wikidata row with this exact label and a club statement at the side the page places him at came back (R-317 query, p:P54/ps:P54), so the birth is a placeholder (1865, Burnley precedent); nationality not printed in the page used (country of the side he is placed at)."
   },
   {
+    "id": "mariano-mangano-1900",
+    "firstName": "Mariano",
+    "lastName": "Mangano",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Presidentes_del_Club_Estudiantes_de_La_Plata"
+    ],
+    "notes": "President of the comision directiva of estudiantes-la-plata at the 1965 start as printed by https://es.wikipedia.org/wiki/Presidentes_del_Club_Estudiantes_de_La_Plata ('Mariano Mangano', 1960 to 1970); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1900: placeholder (D30). Source note: Single es Wikipedia list row 'Mariano Mangano | 1960-1970'; years only, no month."
+  },
+  {
     "id": "mariano-martin-1919",
     "firstName": "Mariano",
     "lastName": "Martín",
@@ -473056,19 +473081,6 @@
       "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Mackenzie founder (1898); scored in the first official Paulista match, 3 May 1902 (2-1 v Germânia) and again on 7 Jun 1902; spelled Eppingaus/Eppinghauss."
-  },
-  {
-    "id": "mario-etchegaray-1919",
-    "firstName": "Mario",
-    "lastName": "Etchegaray",
-    "born": "1919",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of estudiantes-la-plata 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "mario-evaristo-1908",
@@ -581240,19 +581252,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
-  },
-  {
-    "id": "rodolfo-sued-1923",
-    "firstName": "Rodolfo",
-    "lastName": "Sued",
-    "born": "1923",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of boca-juniors 1965 (ARG65-03, D30): not a real man; the one printed president row names a second man for the same term (PR-01a conflict). Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "rodolfo-zimmermann-1865",

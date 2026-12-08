@@ -118,12 +118,15 @@ def test_bands_order_money_and_idempotent():
 PACK = HERE.parent.parent / "futtoboru-core" / "src" / "main" / "resources" / "gamedata" / "season-1965"
 REAL = {  # PR-01a: club -> the president of the staged RP-17c row whose printed years cover 1965
     "club-atletico-independiente": "Sande", "racing-club-avellaneda": "Saccol",
-    "san-lorenzo-de-almagro": "Soriva", "velez-sarsfield": "Amalfitani", "colon-santa-fe": "Giménez"}
+    "san-lorenzo-de-almagro": "Soriva", "velez-sarsfield": "Amalfitani", "colon-santa-fe": "Giménez",
+    "boca-juniors": "Armando", "gimnasia-y-esgrima-la-plata": "Durán", "estudiantes-la-plata": "Mangano",
+    "rosario-central": "Boerio"}  # PR-01b rows (RP-PR01B); Newell's and River stay conflicts
 
 
 def test_sourced_presidents_cover_1965_only():
     rows, conflicts = fp.sourced_presidents()
-    assert {c: r["name"].split()[-1] for c, r in rows.items()} == REAL and set(conflicts) == {"boca-juniors"}  # one man printed, a second named for the same term
+    assert {c: r["name"].split()[-1] for c, r in rows.items()} == REAL and set(conflicts) == {"newells-old-boys", "river-plate-buenos-aires"}  # Newell's: two men share 1965; River: a row marked "conflict"
+    assert rows["boca-juniors"]["name"] == "Alberto J. Armando" and len(rows["boca-juniors"]["source"]) == 3  # decided, the 3-source row
     # a start year with no end year does not cover; a 1966-only row is no evidence for 1965
     assert "river-plate-buenos-aires" not in rows
 
@@ -142,10 +145,10 @@ def test_pack_primera_a_presidents_real_or_generated():
         assert p["id"] not in retired
         if c in REAL:
             real += 1
-            assert not p.get("generated") and p["lastName"] == REAL[c] and "es.wikipedia.org/wiki/Anexo:Presidentes" in p["sources"][0]
+            assert not p.get("generated") and p["lastName"] == REAL[c] and "wikipedia.org/wiki/" in p["sources"][0]
         else:
             assert p["generated"] is True
-    assert real == 4  # Colon is outside Primera A
+    assert real == 8  # Colon is outside Primera A
     assert "alberto-j-armando-1900" in retired and "alberto-j-armando-1900" not in people
     numbers = list(ids["ids"]["person"].values())
     assert len(numbers) == len(set(numbers))
@@ -153,6 +156,16 @@ def test_pack_primera_a_presidents_real_or_generated():
     for old in ("teodoro-martinez-1920", "jose-luis-palacios-1902", "jorge-contreras-1921", "gerardo-marino-1914",
                 "hector-hugo-duarte-1919", "pedro-pablo-gimenez-1916"):
         assert old in retired and old in ids["ids"]["person"] and old not in people
+
+
+def test_pr01b_boca_ground_name_and_river_not_liberti():
+    grounds = {g["id"]: g for g in _read(PACK / "grounds.json")}
+    assert grounds["boca-juniors-ground"]["name"] == "Estadio de Boca Juniors"
+    assert "La Bombonera" in grounds["boca-juniors-ground"]["notes"] and "placeholder" in grounds["boca-juniors-ground"]["notes"]
+    people = {p["id"]: p for p in _read(PACK / "people.json")}
+    squads = {s["club"]: s for s in _read(PACK / "seasons" / "1965" / "squads.json")}
+    assert people[squads["river-plate-buenos-aires"]["president"]]["generated"] is True
+    assert people[squads["newells-old-boys"]["president"]]["generated"] is True
 
 
 def test_a_note_naming_a_second_man_for_an_overlapping_term_is_a_conflict():
