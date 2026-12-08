@@ -283,6 +283,8 @@ public class MatchScheduler {
                 
                 // WEATHER-01: a ground the secretary chose to play on while frozen or sodden keeps some of the crowd away
                 attendanceMultiplier *= GroundCalls.crowdFactor(scheduled);
+                // POL-KICKOFF-LIGHT: an earlier friendly kick-off beats the dusk but the works are not out
+                attendanceMultiplier *= com.rndmodgames.futtoboru.engine.grounds.KickOffLight.crowdFactor(scheduled);
 
                 int maxPerDay = (int)(baseMaxPerDay * attendanceMultiplier);
                 
