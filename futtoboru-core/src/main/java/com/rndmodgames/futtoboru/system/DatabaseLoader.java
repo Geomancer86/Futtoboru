@@ -1642,7 +1642,9 @@ public class DatabaseLoader {
         Set<String> here = new java.util.LinkedHashSet<>();
         for (DataRecord sq : data.records("squad", r.id())) {
             DataRecord club = data.get(GameData.CLUB, sq.ref("club"));
-            if (club != null && countries.contains(club.ref("country"))) {
+            // FIX-FACUP-252: a club of another country that plays in a ticked country's league (Cardiff in the English
+            // divisions) loads with it
+            if (club != null && (countries.contains(club.ref("country")) || leagueClubs.contains(club.id()))) {
                 here.add(club.id());
             }
         }

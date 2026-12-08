@@ -277,7 +277,15 @@ public final class NewCareerBuilder {
         Set<Country> background = backgroundCountries(season);
         for (Country country : listed) {
             if (offered.contains(country) && !background.contains(country)) {
-                out.add(countryOption(country));
+                CountryOption option = countryOption(country);
+                // FIX-FACUP-252: Wales' clubs load inside the English divisions, but Wales has no league of its own in
+                // a 1965 world: it stays greyed (no data), never ticked into an empty country
+                if (option.available() && ownCompetitions(country) == 0
+                        && calendarYearStart(season) && startDay(season).getYear() >= 1946
+                        && (season == null || season.getCountries() == null || !season.getCountries().contains(country))) {
+                    option = new CountryOption(country, 0, 0, option.leagues(), option.cups());
+                }
+                out.add(option);
             }
         }
         // WORLD-AIONLY: the countries that only run as background leagues, last, never tickable
@@ -397,6 +405,17 @@ public final class NewCareerBuilder {
         int year = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
                 .startYearOf(season.getStartDate().toLocalDate(), country);
         return com.rndmodgames.futtoboru.engine.temporal.CalendarRules.forSeason(year, country).isInverted();
+    }
+
+    /** FIX-FACUP-252: the competitions that belong to the country itself (not those its clubs only play in) */
+    private int ownCompetitions(Country country) {
+        int n = 0;
+        for (Competition c : database().getCompetitions()) {
+            if (c != null && c.getCountryId() != null && c.getCountryId().equals(country.getId())) {
+                n++;
+            }
+        }
+        return n;
     }
 
     CountryOption countryOption(Country country) {
