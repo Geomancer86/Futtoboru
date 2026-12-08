@@ -105,6 +105,28 @@ class FixArg65WorldTests extends BaseTest {
                 "the FA Cup creation script is in the game");
     }
 
+    /** FIX-FACUP-252: Welsh clubs in English divisions load with the ticked England; the cup edition resolves all */
+    @Test
+    void welshClubsOfEnglishLeaguesLoadAndCupResolvesAll() {
+        SaveGame game = start(List.of("argentina", "england", "scotland"));
+        List<String> ids = new ArrayList<>();
+        for (Club c : game.getAllClubs()) {
+            ids.add(c.getDataId());
+        }
+        for (String id : List.of("cardiff-city", "swansea-town", "newport-county", "wrexham")) {
+            assertTrue(ids.contains(id), id + " plays in the English divisions");
+        }
+        for (Competition cup : DatabaseLoader.getInstance().getCompetitions()) {
+            if ("fa-cup".equals(cup.getDataId())) {
+                for (CompetitionEdition e : cup.getEditions()) {
+                    if (e.getDataId() != null && e.getDataId().contains("1965")) {
+                        assertEquals(252, e.getParticipantClubsIds().size(), e.getDataId());
+                    }
+                }
+            }
+        }
+    }
+
     @Test
     void argentinaAloneBringsNoBritishClubs() {
         SaveGame game = start(List.of("argentina"));
