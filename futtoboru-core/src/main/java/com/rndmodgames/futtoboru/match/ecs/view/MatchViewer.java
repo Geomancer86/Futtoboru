@@ -84,6 +84,11 @@ public final class MatchViewer {
             throw new IllegalStateException("MatchSystems.installDrawPasses must install the InterpolationPass");
         }
         interpolation.setCelebration(frame.celebration());
+        for (var e : world.engine().getEntitiesFor(
+                com.badlogic.ashley.core.Family.all(com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent.class).get())) {
+            frame.setAbandoned(e.getComponent(com.rndmodgames.futtoboru.match.ecs.laws.PlayStateComponent.class)
+                    .abandonAtTick > 0); // VIEW-DARKSTOP
+        }
         SoundCuePass sounds = world.engine().getSystem(SoundCuePass.class);
         this.sounds = sounds;
         if (sounds != null) {
@@ -243,6 +248,9 @@ public final class MatchViewer {
      */
     public void setOutro(PostMatchScene scene) {
         this.outro = scene;
+        if (scene != null) {
+            scene.setStopped(frame.darkStop()); // VIEW-DARKSTOP: the referee waves them off, no cheers
+        }
         frame.setOutro(scene);
         interpolation.setOutro(scene);
     }

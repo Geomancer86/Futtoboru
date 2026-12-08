@@ -198,6 +198,7 @@ public final class EcsMatchEngine {
             this.halfTicks = (long) input.halfMinutes() * 60L * params.tickHz;
             this.tally = new com.rndmodgames.futtoboru.engine.report.MatchStats.Tally(s.world());
             this.ticksPerMinute = 60L * params.tickHz;
+            s.play().abandonAtTick = input.abandonAtMinute() > 0 ? input.abandonAtMinute() * ticksPerMinute : 0;
             this.trail = new StateTrail(params.tickHz);
             trail.add(s.world().stateHash());
             // SUB-05b: only a match with a bench needs the substitutes' log (none before 1965)

@@ -14,6 +14,10 @@ public final class DarknessCue {
 
     /** The caption's bundle key (mods/language/fragments/en_uk/VIEW-DARKCUE.properties). */
     public static final String CAPTION_KEY = "view_darkcue_caption";
+    /** VIEW-DARKSTOP: the caption of a match the referee stopped for bad light (VIEW-DARKSTOP.properties). */
+    public static final String STOP_CAPTION_KEY = "view_darkstop_caption";
+    /** Seconds the stop caption takes to fade in after the whistle. placeholder (D30) */
+    static final double STOP_FADE_S = 0.8;
     /** The era effect that gates the whole cue. */
     public static final String EFFECT = "darkness-cue";
     /** Darkness (LightGrade.darkness) from which the cue is live. placeholder (D30) */
@@ -84,6 +88,17 @@ public final class DarknessCue {
         double in = Math.min(1, (now - captionAt) / CAPTION_FADE_S);
         double out = Math.min(1, (captionAt + CAPTION_S - now) / CAPTION_FADE_S);
         return (float) Math.max(0, Math.min(in, out));
+    }
+
+    /**
+     * VIEW-DARKSTOP: opacity 0..1 of the "Stopped for bad light" caption {@code sinceWhistle} seconds after the
+     * referee's whistle (NaN: not yet). It stays up for the rest of the scene, in place of the usual caption.
+     */
+    public static float stopAlpha(double sinceWhistle) {
+        if (Double.isNaN(sinceWhistle) || sinceWhistle < 0) {
+            return 0f;
+        }
+        return (float) Math.min(1, sinceWhistle / STOP_FADE_S);
     }
 
     /** Whether the caption has shown (or is showing): it is a one-time line. */
