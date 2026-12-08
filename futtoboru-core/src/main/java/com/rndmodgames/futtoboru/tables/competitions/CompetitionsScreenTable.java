@@ -73,6 +73,8 @@ public class CompetitionsScreenTable extends VisTable {
     public static final String FOREIGN_ROW_PREFIX = "competitions-foreign-";
 
     /** the names of the filter's buttons and of the country headings, for the headless tests */
+    /** H-14c: the name of the World Cup link, for the headless tests */
+    public static final String WORLD_CUP_LINK = "competitions-world-cup";
     public static final String FILTER_ALL = "competitions-filter-all";
     public static final String FILTER_PREFIX = "competitions-filter-";
     public static final String GROUP_PREFIX = "competitions-group-";
@@ -234,6 +236,23 @@ public class CompetitionsScreenTable extends VisTable {
                 LanguageModLoader.getValue("competitions_cup_name"), LanguageModLoader.getValue("competitions_teams"),
                 LanguageModLoader.getValue("competitions_country"));
             addRows(cupTable, shownCups, grouping);
+        }
+
+        // H-14c: the World Cup, when the tournament is in the game's data
+        com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.Result cup =
+            com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.of(currentGame.getSeed() == null ? 0L : currentGame.getSeed());
+        if (com.rndmodgames.futtoboru.engine.internationals.WorldCupView.offered(cup,
+                currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate())) {
+            this.add(CompetitionUi.heading(LanguageModLoader.getValue("wc_competitions_heading"))).growX()
+                .pad(UiTheme.space("md"), pad, UiTheme.space("xs"), pad).row();
+            com.kotcrab.vis.ui.widget.LinkLabel wc = new com.kotcrab.vis.ui.widget.LinkLabel(LanguageModLoader.getValue("wc_title"));
+            wc.setName(WORLD_CUP_LINK);
+            wc.setListener(url -> {
+                if (menuManager != null) {
+                    menuManager.setActiveMainScreen(GameScreenId.WORLD_CUP);
+                }
+            });
+            this.add(wc).padLeft(pad).left().row();
         }
 
         // RES-03b: the reserve competitions of the season (second elevens and local sides)

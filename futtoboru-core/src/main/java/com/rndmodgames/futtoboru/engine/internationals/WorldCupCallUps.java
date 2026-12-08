@@ -213,7 +213,7 @@ public final class WorldCupCallUps {
         return m;
     }
 
-    private static String full(Player p) {
+    public static String full(Player p) {
         Person person = p.getPerson();
         if (person == null) {
             return String.valueOf(p.getId());
