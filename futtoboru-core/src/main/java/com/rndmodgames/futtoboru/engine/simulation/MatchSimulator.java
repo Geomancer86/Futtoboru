@@ -168,7 +168,8 @@ public class MatchSimulator {
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
                 InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match),
                 abandonMinuteOf(match)).withAnachronism(WorldOptions.anachronism(currentGame))
-                .withVenue(neutral ? match.getVenue() : null).withExhibition(match.getExhibition());
+                .withVenue(neutral ? match.getVenue() : null).withExhibition(match.getExhibition())
+                .withContinental(match.isContinental());
         // TAC-08: the readings the match was played with (none before TAC-08: played and replayed without)
         com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding[] read =
                 com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding.decodePair(match.getUnderstanding());
@@ -344,7 +345,7 @@ public class MatchSimulator {
                 null, competitionDataId(currentGame, match), abandon > 0 ? abandon : dark)
                 .withAnachronism(WorldOptions.anachronism(currentGame)).withVenue(neutral ? match.getVenue() : null)
                 .withUnderstanding(homeUnderstanding, awayUnderstanding)
-                .withExhibition(match.getExhibition()); // ENG-SIGHT-a: the lamps' unlit patches
+                .withExhibition(match.getExhibition()).withContinental(match.isContinental()); // ENG-SIGHT-a: the lamps' unlit patches
         return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture, dark);
     }
 
