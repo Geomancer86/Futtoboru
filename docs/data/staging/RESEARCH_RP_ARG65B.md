@@ -24,3 +24,8 @@ Output: `proposed/squads_1965_RP-ARG65B.json` (club ids = pack club ids of editi
 
 ## Notes
 Colon names as printed by the articles (accents dropped); "Sanlta" is an OCR form inside the Revista quote. Veglio's birth date rests on one aggregator page: do not promote without a second source.
+
+## Fold (RP-ARG65B, 2026-12-08)
+- `incoming/RP-ARG65B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/squads_1965_RP-ARG65B.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
