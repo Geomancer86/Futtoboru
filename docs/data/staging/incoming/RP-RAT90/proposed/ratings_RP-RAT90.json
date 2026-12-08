@@ -1,0 +1,3635 @@
+{
+ "_comment": "RP-RAT90: League/FA Cup apps and goals from the club season pages' squad statistics tables, men mapped only through the staged record's own cited article link (R-790 evidence shape). caps/honours not read (null). Proposal only.",
+ "rows": [
+  {
+   "person": "pat-finnerhan-1872",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 30,
+   "leagueGoals": 15,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "alexander-rowan-1865",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 24,
+   "leagueGoals": 12,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "charlie-williams-1873",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 23,
+   "leagueGoals": 0,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "wally-mcreddie-1871",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 20,
+   "leagueGoals": 9,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "john-walker-1865-5",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 19,
+   "leagueGoals": 1,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "robert-jones-1865",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 18,
+   "leagueGoals": 0,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "billy-meredith-1874",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 18,
+   "leagueGoals": 12,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "joseph-nash-1865",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 17,
+   "leagueGoals": 1,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "david-robson-1865",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 17,
+   "leagueGoals": 0,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "frank-dyer-1865",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 12,
+   "leagueGoals": 2,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "walter-bowman-1865",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 10,
+   "leagueGoals": 0,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "tommy-little-1865",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 7,
+   "leagueGoals": 3,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "alec-wallace-1865",
+   "season": "1894-95",
+   "club": "ardwick",
+   "leagueApps": 6,
+   "leagueGoals": 1,
+   "cupApps": null,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals); no FA Cup columns on the page.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "john-mcnee-1865",
+   "season": "1894-95",
+   "club": "newcastle-united",
+   "leagueApps": 21,
+   "leagueGoals": 4,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, League columns (Division 1 apps/goals).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season (appearances and goals table)"
+   ]
+  },
+  {
+   "person": "pat-finnerhan-1872",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 30,
+   "leagueGoals": 9,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "david-robson-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 30,
+   "leagueGoals": 1,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "charlie-williams-1873",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 30,
+   "leagueGoals": 0,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-meredith-1874",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 29,
+   "leagueGoals": 12,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alexander-rowan-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 21,
+   "leagueGoals": 11,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 3, FA Cup goals 1.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "hugh-morris-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 16,
+   "leagueGoals": 9,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 1.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "wally-mcreddie-1871",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 11,
+   "leagueGoals": 3,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bob-hill-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 9,
+   "leagueGoals": 4,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tommy-little-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 9,
+   "leagueGoals": 2,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "walter-bowman-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 7,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tom-porteous-1865-2",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 5,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "hughie-clifford-1873",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 4,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alex-gillies-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 3,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jimmie-robertson-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 3,
+   "leagueGoals": 2,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "charlie-ditchfield-1865-2",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 3, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bobby-moffatt-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "frank-dyer-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jock-espie-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jack-hillman-1871",
+   "season": "1895-96",
+   "club": "everton",
+   "leagueApps": 29,
+   "leagueGoals": 0,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 3, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "james-adams-1864",
+   "season": "1895-96",
+   "club": "everton",
+   "leagueApps": 28,
+   "leagueGoals": 1,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 3, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "smart-arridge-1872",
+   "season": "1895-96",
+   "club": "everton",
+   "leagueApps": 23,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "hugh-goldie-1865-3",
+   "season": "1895-96",
+   "club": "everton",
+   "leagueApps": 15,
+   "leagueGoals": 1,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "abe-hartley-1865",
+   "season": "1895-96",
+   "club": "everton",
+   "leagueApps": 15,
+   "leagueGoals": null,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1. League goals null: the page prints inconsistent goal figures for this man (League goals vs Total goals vs FA Cup goals); not decided.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "john-cameron-1865-5",
+   "season": "1895-96",
+   "club": "everton",
+   "leagueApps": 13,
+   "leagueGoals": 4,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 3, FA Cup goals 1.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alex-latta-1867",
+   "season": "1895-96",
+   "club": "everton",
+   "leagueApps": 5,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "david-storrier-1865",
+   "season": "1895-96",
+   "club": "everton",
+   "leagueApps": 3,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "albert-flewitt-1865",
+   "season": "1895-96",
+   "club": "everton",
+   "leagueApps": 3,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "charlie-parry-1869",
+   "season": "1895-96",
+   "club": "everton",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alf-schofield-1865",
+   "season": "1895-96",
+   "club": "everton",
+   "leagueApps": 1,
+   "leagueGoals": 1,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "frank-becton-1873",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 24,
+   "leagueGoals": 17,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 2, FA Cup goals 1.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "archie-goldie-1865",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 22,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tom-wilkie-1865-2",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 21,
+   "leagueGoals": 1,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "george-allan-1865",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 20,
+   "leagueGoals": 25,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 2, FA Cup goals 1.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "johnny-holmes-1865",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 17,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-dunlop-1865-2",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 12,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "david-hannah-1867",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 11,
+   "leagueGoals": 3,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "harry-storer-1865",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 11,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "john-mclean-liverpool-1872",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 8,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "john-curran-liverpool-1864",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 6,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "thomas-cleghorn-1865",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 3,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bernard-battles-1865",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "john-whitehead-1865",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "ben-bull-1865",
+   "season": "1895-96",
+   "club": "liverpool",
+   "leagueApps": 1,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "fred-wheldon-1869",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 30,
+   "leagueGoals": 7,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 4, FA Cup goals 3. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "john-oliver-1865-2",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 29,
+   "leagueGoals": 0,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 3, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "frank-mobley-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 28,
+   "leagueGoals": 11,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 1, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tommy-hands-1870",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 25,
+   "leagueGoals": 1,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 3, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "frank-lester-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 20,
+   "leagueGoals": 0,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 4, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "adam-fraser-1865-2",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 19,
+   "leagueGoals": 0,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 4, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-ollis-1871",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 19,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jim-roach-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 15,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 1, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alex-leake-1871",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 14,
+   "leagueGoals": 1,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 4, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bill-meates-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 12,
+   "leagueGoals": 0,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 3, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jack-hallam-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 12,
+   "leagueGoals": 1,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 3, FA Cup goals 1. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "thomas-farnall-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 11,
+   "leagueGoals": 0,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 3, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "teddy-jolley-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 11,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "harry-haynes-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 9,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-walton-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 9,
+   "leagueGoals": 1,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 1, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "william-robertson-1865-3",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 8,
+   "leagueGoals": 2,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 4, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bill-purves-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 7,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "james-adlington-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 6,
+   "leagueGoals": 4,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "charles-izon-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 6,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "harry-haddon-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 5,
+   "leagueGoals": 2,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "joe-fall-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "thomas-dunlop-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 1, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "lewis-vaughan-lodge-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "james-deeley-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "joe-fountain-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "walter-abbott-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 0,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 1, FA Cup goals 1. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bill-lewis-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "leagueApps": 0,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'First Division (printed 'League')' columns; FA Cup apps 0, FA Cup goals 0. Test-match column not counted.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "davy-brodie-1863",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 29,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jimmy-grewer-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 29,
+   "leagueGoals": 1,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tommy-hyslop-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 27,
+   "leagueGoals": 17,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 3, FA Cup goals 4.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "george-clawley-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 26,
+   "leagueGoals": 0,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "william-maxwell-1865-2",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 23,
+   "leagueGoals": 7,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 4, FA Cup goals 4.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tom-lonie-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 9,
+   "leagueGoals": 4,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "freddie-johnson-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 8,
+   "leagueGoals": 1,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alan-maxwell-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 8,
+   "leagueGoals": 1,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 4, FA Cup goals 2.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alf-wood-1865-2",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 4,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "albert-boardman-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 3,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "edward-proctor-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 3,
+   "leagueGoals": 2,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "arthur-brookfield-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-heames-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 2,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bill-capewell-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "teddy-sandland-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 1,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "william-sawers-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "dick-ray-1876",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 30,
+   "leagueGoals": 1,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "charlie-williams-1873",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 30,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-meredith-1874",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 27,
+   "leagueGoals": 10,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "pat-finnerhan-1872",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 25,
+   "leagueGoals": 3,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "charlie-bannister-1865",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 18,
+   "leagueGoals": 2,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bob-hill-1865",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 12,
+   "leagueGoals": 5,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-holmes-1865",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 12,
+   "leagueGoals": 1,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bobby-moffatt-1865",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 11,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "fred-williams-1865",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 11,
+   "leagueGoals": 5,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "charlie-ditchfield-1865-2",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 10,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "walter-bowman-1865",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "frank-hesham-1865",
+   "season": "1896-97",
+   "club": "ardwick",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 2' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tommy-bowman-1865-2",
+   "season": "1896-97",
+   "club": "blackpool",
+   "leagueApps": 30,
+   "leagueGoals": 2,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Second Division' columns; FA Cup apps 4, FA Cup goals 0. The table is cut off in the read (first 15 rows only).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bob-norris-1865",
+   "season": "1896-97",
+   "club": "blackpool",
+   "leagueApps": 30,
+   "leagueGoals": 1,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Second Division' columns; FA Cup apps 4, FA Cup goals 1. The table is cut off in the read (first 15 rows only).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "john-clarkin-1865-3",
+   "season": "1896-97",
+   "club": "blackpool",
+   "leagueApps": 28,
+   "leagueGoals": 6,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Second Division' columns; FA Cup apps 3, FA Cup goals 0. The table is cut off in the read (first 15 rows only).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "harry-stirzaker-1865",
+   "season": "1896-97",
+   "club": "blackpool",
+   "leagueApps": 27,
+   "leagueGoals": 3,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Second Division' columns; FA Cup apps 4, FA Cup goals 1. The table is cut off in the read (first 15 rows only).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tom-bradshaw-1865",
+   "season": "1896-97",
+   "club": "blackpool",
+   "leagueApps": 18,
+   "leagueGoals": 5,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Second Division' columns; FA Cup apps 3, FA Cup goals 0. The table is cut off in the read (first 15 rows only).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "sam-donnelly-1865",
+   "season": "1896-97",
+   "club": "blackpool",
+   "leagueApps": 14,
+   "leagueGoals": 5,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Second Division' columns; FA Cup apps 4, FA Cup goals 1. The table is cut off in the read (first 15 rows only).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "george-colville-1865-2",
+   "season": "1896-97",
+   "club": "blackpool",
+   "leagueApps": 5,
+   "leagueGoals": 0,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Second Division' columns; FA Cup apps 3, FA Cup goals 0. The table is cut off in the read (first 15 rows only).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bob-birket-1865",
+   "season": "1896-97",
+   "club": "blackpool",
+   "leagueApps": 1,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Second Division' columns; FA Cup apps 0, FA Cup goals 0. The table is cut off in the read (first 15 rows only).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "david-storrier-1865",
+   "season": "1896-97",
+   "club": "everton",
+   "leagueApps": 25,
+   "leagueGoals": 0,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 3, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "smart-arridge-1872",
+   "season": "1896-97",
+   "club": "everton",
+   "leagueApps": 23,
+   "leagueGoals": 0,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 3, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bob-menham-1865",
+   "season": "1896-97",
+   "club": "everton",
+   "leagueApps": 18,
+   "leagueGoals": 0,
+   "cupApps": 5,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 5, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "john-cameron-1865-5",
+   "season": "1896-97",
+   "club": "everton",
+   "leagueApps": 15,
+   "leagueGoals": 5,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "abe-hartley-1865",
+   "season": "1896-97",
+   "club": "everton",
+   "leagueApps": 14,
+   "leagueGoals": 6,
+   "cupApps": 5,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 5, FA Cup goals 3.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "hugh-goldie-1865-3",
+   "season": "1896-97",
+   "club": "everton",
+   "leagueApps": 3,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "william-campbell-1865-3",
+   "season": "1896-97",
+   "club": "everton",
+   "leagueApps": 3,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "john-patrick-1865",
+   "season": "1896-97",
+   "club": "everton",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "george-molyneux-1865-2",
+   "season": "1896-97",
+   "club": "everton",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alf-schofield-1865",
+   "season": "1896-97",
+   "club": "everton",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "george-clawley-1865",
+   "season": "1896-97",
+   "club": "southampton",
+   "leagueApps": 20,
+   "leagueGoals": 0,
+   "cupApps": 7,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 7, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jack-farrell-1865-2",
+   "season": "1896-97",
+   "club": "southampton",
+   "leagueApps": 20,
+   "leagueGoals": 13,
+   "cupApps": 7,
+   "caps": null,
+   "honours": null,
+   "captain": true,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 7, FA Cup goals 7. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "samuel-meston-1865",
+   "season": "1896-97",
+   "club": "southampton",
+   "leagueApps": 19,
+   "leagueGoals": 4,
+   "cupApps": 7,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 7, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "joe-turner-1865-2",
+   "season": "1896-97",
+   "club": "southampton",
+   "leagueApps": 19,
+   "leagueGoals": 12,
+   "cupApps": 7,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 7, FA Cup goals 6. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alf-littlehales-1867",
+   "season": "1896-97",
+   "club": "southampton",
+   "leagueApps": 17,
+   "leagueGoals": 5,
+   "cupApps": 7,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 7, FA Cup goals 1. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "harry-haynes-1865",
+   "season": "1896-97",
+   "club": "southampton",
+   "leagueApps": 16,
+   "leagueGoals": 2,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 1, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "watty-keay-1865",
+   "season": "1896-97",
+   "club": "southampton",
+   "leagueApps": 16,
+   "leagueGoals": 5,
+   "cupApps": 7,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 7, FA Cup goals 1. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "willie-naughton-1870",
+   "season": "1896-97",
+   "club": "southampton",
+   "leagueApps": 16,
+   "leagueGoals": 6,
+   "cupApps": 6,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 6, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "john-hodgkinson-1871",
+   "season": "1896-97",
+   "club": "southampton",
+   "leagueApps": 13,
+   "leagueGoals": 1,
+   "cupApps": 7,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 7, FA Cup goals 1. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "donald-mckay-1875",
+   "season": "1896-97",
+   "club": "southampton",
+   "leagueApps": 8,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 0, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "william-ponting-1872",
+   "season": "1896-97",
+   "club": "southampton",
+   "leagueApps": 5,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 0, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "william-maxwell-1865-2",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 29,
+   "leagueGoals": 13,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 3.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "arthur-rowley-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 25,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alan-maxwell-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 23,
+   "leagueGoals": 3,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jimmy-grewer-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 22,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "peter-durber-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 17,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "davy-brodie-1863",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 17,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "zeke-johnston-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 16,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "freddie-johnson-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 14,
+   "leagueGoals": 3,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alf-wood-1865-2",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 12,
+   "leagueGoals": 4,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-eardley-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 10,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jimmy-hill-1865-2",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 10,
+   "leagueGoals": 6,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jim-hingerty-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 10,
+   "leagueGoals": 4,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 2.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "lucien-boullemier-1865-2",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 7,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "fred-latham-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 5,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "fred-sheldon-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 5,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "arthur-bentley-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 5,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bill-fearns-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 4,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bill-dickson-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 4,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-baird-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 3,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-heames-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 3,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "ted-mcdonald-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "albert-boardman-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jim-peacock-1865",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "samuel-woods-1865-2",
+   "season": "1896-97",
+   "club": "stoke",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "thomas-cleghorn-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 30,
+   "leagueGoals": 0,
+   "cupApps": 5,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 5, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "harry-storer-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 30,
+   "leagueGoals": 0,
+   "cupApps": 5,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 5, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "archie-goldie-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 28,
+   "leagueGoals": 0,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "frank-becton-1873",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 21,
+   "leagueGoals": 11,
+   "cupApps": 5,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 5, FA Cup goals 2.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-dunlop-1865-2",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 20,
+   "leagueGoals": 0,
+   "cupApps": 5,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 5, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "andrew-mccowie-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 19,
+   "leagueGoals": 6,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bobby-marshall-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 17,
+   "leagueGoals": 2,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "daniel-cunliffe-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 14,
+   "leagueGoals": 6,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 1.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "johnny-holmes-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 12,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "william-walker-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 12,
+   "leagueGoals": 2,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tom-wilkie-1865-2",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 10,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 1, FA Cup goals 1.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "abe-hartley-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 7,
+   "leagueGoals": 1,
+   "cupApps": 5,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 5, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "joe-lumsden-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 6,
+   "leagueGoals": 2,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "pat-finnerhan-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 5,
+   "leagueGoals": 1,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 3, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bill-goldie-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 4,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "hugh-morgan-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 4,
+   "leagueGoals": 2,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bobby-colvin-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 3,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tom-robertson-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 3,
+   "leagueGoals": 2,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "johnny-walker-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 3,
+   "leagueGoals": 2,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jack-cox-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 2,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bernard-battles-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "charlie-wilson-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "joe-murphy-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 30,
+   "leagueGoals": 1,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 3, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "zeke-johnston-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 22,
+   "leagueGoals": 0,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 3, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jimmy-hill-1865-2",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 21,
+   "leagueGoals": 5,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 3, FA Cup goals 2.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "william-maxwell-1865-2",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 21,
+   "leagueGoals": 11,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "harry-mellor-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 20,
+   "leagueGoals": 2,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 3, FA Cup goals 1.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alf-wood-1865-2",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 19,
+   "leagueGoals": 2,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "arthur-rowley-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 18,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "harry-pugh-1875",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 18,
+   "leagueGoals": 1,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "freddie-johnson-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 12,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "peter-durber-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 10,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jim-hingerty-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 10,
+   "leagueGoals": 2,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jimmy-grewer-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 9,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "edward-parsons-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 6,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tom-wilkes-1874",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 5,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jack-ponsonby-1865-2",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 5,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "tom-hill-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 5,
+   "leagueGoals": 2,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "fred-molyneux-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 5,
+   "leagueGoals": 2,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jimmy-mcgeachan-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 4,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alex-raisbeck-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 4,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jack-shaffery-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 4,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "fred-sheldon-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 3,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jack-kennedy-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897%E2%80%9398_Stoke_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "billy-dunlop-1865-2",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 34,
+   "leagueGoals": 0,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "alex-raisbeck-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 32,
+   "leagueGoals": 4,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "johnny-walker-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 27,
+   "leagueGoals": 10,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "rabbi-howell-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 26,
+   "leagueGoals": 0,
+   "cupApps": 2,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 2, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jack-cox-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 25,
+   "leagueGoals": 4,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 1.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bill-goldie-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 25,
+   "leagueGoals": 1,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "hugh-morgan-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 23,
+   "leagueGoals": 3,
+   "cupApps": 3,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 3, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "bill-perkins-1876",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 23,
+   "leagueGoals": 0,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "charlie-wilson-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 22,
+   "leagueGoals": 0,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "archie-goldie-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 21,
+   "leagueGoals": 0,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "john-hunter-1865-2",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 20,
+   "leagueGoals": 6,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 4, FA Cup goals 1.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "charlie-satterthwaite-1865-2",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 18,
+   "leagueGoals": 5,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "general-stevenson-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 13,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "sam-raybould-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 11,
+   "leagueGoals": 7,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "harry-storer-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 11,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "peter-kyle-1865-2",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 4,
+   "leagueGoals": 0,
+   "cupApps": 1,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 1, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "david-wilson-1865-4",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 2,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "abe-foxall-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "thomas-hunter-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'Division 1' columns; FA Cup apps 0, FA Cup goals 0.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Liverpool_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "peter-durber-1865",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 27,
+   "leagueGoals": 0,
+   "cupApps": 6,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 6, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "samuel-meston-1865",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 27,
+   "leagueGoals": 3,
+   "cupApps": 6,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 6, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jimmy-yates-1865-2",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 25,
+   "leagueGoals": 8,
+   "cupApps": 6,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 6, FA Cup goals 2. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "arthur-chadwick-1865-2",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 24,
+   "leagueGoals": 1,
+   "cupApps": 6,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 6, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "jack-farrell-1865-2",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 21,
+   "leagueGoals": 12,
+   "cupApps": 4,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 4, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "robert-petrie-1865",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 21,
+   "leagueGoals": 1,
+   "cupApps": 6,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 6, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "archie-turner-1877",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 20,
+   "leagueGoals": 7,
+   "cupApps": 6,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 6, FA Cup goals 3. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "donald-greenlees-1865",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 8,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 0, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "john-joyce-1877",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 7,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 0, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "harry-haynes-1865",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 4,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 0, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "sid-cavendish-1876",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 3,
+   "leagueGoals": 1,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 0, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "frank-englefield-1865",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 0, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "ernest-gill-1865",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 0, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  },
+  {
+   "person": "watty-keay-1865",
+   "season": "1899-1900",
+   "club": "southampton",
+   "leagueApps": 1,
+   "leagueGoals": 0,
+   "cupApps": 0,
+   "caps": null,
+   "honours": null,
+   "captain": false,
+   "notes": "Page's squad statistics table row, 'League (Southern League)' columns; FA Cup apps 0, FA Cup goals 0. Counts are the Southern League column (not a Football League row).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southampton_F.C._season (squad statistics table)"
+   ]
+  }
+ ]
+}
