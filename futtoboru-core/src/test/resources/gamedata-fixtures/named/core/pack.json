@@ -1,0 +1,18 @@
+{
+  "id": "core",
+  "name": "Research depth test pack",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1900-01"
+  ],
+  "files": [
+    "clubs.json",
+    "competitions.json",
+    "continents.json",
+    "countries.json",
+    "people.json",
+    "seasons/1900-01/season.json",
+    "seasons/1900-01/squads.json"
+  ]
+}

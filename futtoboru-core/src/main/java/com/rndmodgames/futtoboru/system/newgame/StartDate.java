@@ -75,6 +75,11 @@ public enum StartDate {
         return day.isAfter(seasonStart) ? day : seasonStart;
     }
 
+    /** FIX-START-REENTRY: the day the start runs the club up to (opening day or the pre-season month), from the calendar data */
+    public LocalDateTime target(LocalDateTime seasonStart, String country) {
+        return this == OPENING ? openingDay(seasonStart, country) : deskDay(seasonStart);
+    }
+
     /** POL-14: true when the season's data makes the opening day the default start (startAt "opening") */
     public static boolean opensAtOpening(com.rndmodgames.futtoboru.system.data.DataRecord season) {
         return season != null && season.has("startAt") && "opening".equals(season.str("startAt"));

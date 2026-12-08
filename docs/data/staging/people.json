@@ -247932,7 +247932,7 @@
     "sources": [
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
-    "notes": "Generated filler for derby-county 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 70.3 (START65-02)."
+    "notes": "Generated filler for derby-county 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 49.2 (START65-02)."
   },
   {
     "id": "george-henry-russell-1902",
@@ -589608,7 +589608,7 @@
     "sources": [
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
-    "notes": "Generated filler for rotherham-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 71.1 (START65-02)."
+    "notes": "Generated filler for rotherham-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 49.2 (START65-02)."
   },
   {
     "id": "roy-hunt-1937",

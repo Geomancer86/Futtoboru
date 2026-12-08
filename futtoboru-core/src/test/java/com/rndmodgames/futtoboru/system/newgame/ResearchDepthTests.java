@@ -35,6 +35,22 @@ class ResearchDepthTests {
     }
 
     @Test
+    void aSourcedManWithAPlaceholderBirthIsNamedButAGeneratedOneIsNot() {
+        GameData data = GameData.load(new GameData.ClasspathSource("gamedata-fixtures/named"));
+        assertEquals("", data.getReport().errorsText());
+        ResearchDepth.Counts c = ResearchDepth.of(data, "1900-01");
+        // Alpha: Ann + Eve (sourced, placeholder birth) = named; Beta: Carl + Fay (generated) = not; Delta: Fay = not
+        assertEquals(1, c.squadsNamed());
+        assertEquals(5, c.players());
+        assertEquals(3, c.playersSourced(), "Ann, Eve, Carl; the generated Fay is not");
+        assertEquals(1, c.birthsKnown(), "only Ann has a full date and a real confidence");
+        assertEquals(1, c.tops().size(), "the lowest level only");
+        assertEquals("Test League", c.tops().get(0).name());
+        assertEquals(3, c.tops().get(0).clubs());
+        assertEquals(1, c.tops().get(0).squadsNamed());
+    }
+
+    @Test
     void anUnknownSeasonHasNoRating() {
         GameData data = GameData.load(new GameData.ClasspathSource("gamedata-fixtures/research"));
         ResearchDepth.Counts none = ResearchDepth.of(data, "1999-00");

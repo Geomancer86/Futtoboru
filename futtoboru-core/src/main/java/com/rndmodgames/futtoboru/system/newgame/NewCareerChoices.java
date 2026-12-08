@@ -77,6 +77,18 @@ public final class NewCareerChoices {
         return this;
     }
 
+    /** FIX-START-HOLIDAY: told each day of the close season played before the desk day (not a choice: a listener) */
+    private StartProgress progress = StartProgress.NONE;
+
+    public StartProgress progress() {
+        return progress;
+    }
+
+    public NewCareerChoices progress(StartProgress listener) {
+        this.progress = listener != null ? listener : StartProgress.NONE;
+        return this;
+    }
+
     /** E06-PLUMB: true when the world plays its matches on the ECS engine ({@link WorldOptions#ECS_BY_DEFAULT}) */
     private boolean ecsEngine = WorldOptions.ECS_BY_DEFAULT;
 

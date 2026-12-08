@@ -14885,7 +14885,7 @@
     "sources": [
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
-    "notes": "Generated filler for derby-county 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 70.3 (START65-02)."
+    "notes": "Generated filler for derby-county 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 49.2 (START65-02)."
   },
   {
     "id": "george-herd-1936",
@@ -32429,7 +32429,7 @@
     "sources": [
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
-    "notes": "Generated filler for rotherham-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 71.1 (START65-02)."
+    "notes": "Generated filler for rotherham-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 49.2 (START65-02)."
   },
   {
     "id": "roy-hunt-1937",
@@ -45821,9 +45821,9 @@
     "notes": "Generated man for nl65-alnwick 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "hugh-grummitt-1943",
-    "firstName": "Hugh",
-    "lastName": "Grummitt",
+    "id": "jeff-greenhoff-1943",
+    "firstName": "Jeff",
+    "lastName": "Greenhoff",
     "born": "1943",
     "country": "england",
     "confidence": "placeholder",
@@ -49461,8 +49461,8 @@
     "notes": "Generated man for nl65-whitehaven 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "tommy-reynolds-1942",
-    "firstName": "Tommy",
+    "id": "gerry-reynolds-1942",
+    "firstName": "Gerry",
     "lastName": "Reynolds",
     "born": "1942",
     "country": "england",
@@ -55636,19 +55636,6 @@
     "notes": "Generated man for nl65-pontefract 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "dennis-gabriel-1943",
-    "firstName": "Dennis",
-    "lastName": "Gabriel",
-    "born": "1943",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-pontefract 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "maurice-parr-1937",
     "firstName": "Maurice",
     "lastName": "Parr",
@@ -55705,6 +55692,19 @@
     "firstName": "Colin",
     "lastName": "Megson",
     "born": "1937",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-pontefract 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "tommy-odonnell-1943",
+    "firstName": "Tommy",
+    "lastName": "O'Donnell",
+    "born": "1943",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -56091,19 +56091,6 @@
     "notes": "Generated man for nl65-skipton 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "gary-gabriel-1941",
-    "firstName": "Gary",
-    "lastName": "Gabriel",
-    "born": "1941",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-skipton 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "alan-atyeo-1934",
     "firstName": "Alan",
     "lastName": "Atyeo",
@@ -56225,6 +56212,19 @@
     "firstName": "Leonard",
     "lastName": "Tainton",
     "born": "1941",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-skipton 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ronnie-court-1942",
+    "firstName": "Ronnie",
+    "lastName": "Court",
+    "born": "1942",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -57001,9 +57001,9 @@
     "notes": "Generated man for nl65-frickley 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "danny-flowers-1946",
-    "firstName": "Danny",
-    "lastName": "Flowers",
+    "id": "denis-fisher-1946",
+    "firstName": "Denis",
+    "lastName": "Fisher",
     "born": "1946",
     "country": "england",
     "confidence": "placeholder",
@@ -57911,19 +57911,6 @@
     "notes": "Generated man for nl65-ilkeston 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "bob-gabriel-1941",
-    "firstName": "Bob",
-    "lastName": "Gabriel",
-    "born": "1941",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-ilkeston 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "norman-everitt-1941",
     "firstName": "Norman",
     "lastName": "Everitt",
@@ -58045,6 +58032,19 @@
     "firstName": "Charlie",
     "lastName": "Haynes",
     "born": "1934",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-ilkeston 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bobby-fairfax-1945",
+    "firstName": "Bobby",
+    "lastName": "Fairfax",
+    "born": "1945",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -61161,9 +61161,9 @@
     "notes": "Generated man for nl65-louth 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "johnny-elliott-1940",
+    "id": "johnny-ellam-1940",
     "firstName": "Johnny",
-    "lastName": "Elliott",
+    "lastName": "Ellam",
     "born": "1940",
     "country": "england",
     "confidence": "placeholder",
@@ -61681,9 +61681,9 @@
     "notes": "Generated man for nl65-nuneaton 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "brian-halliday-1940",
+    "id": "brian-grummitt-1940",
     "firstName": "Brian",
-    "lastName": "Halliday",
+    "lastName": "Grummitt",
     "born": "1940",
     "country": "england",
     "confidence": "placeholder",
@@ -63501,9 +63501,9 @@
     "notes": "Generated man for nl65-bromsgrove 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "fred-asprey-1942",
-    "firstName": "Fred",
-    "lastName": "Asprey",
+    "id": "dennis-arrowsmith-1942",
+    "firstName": "Dennis",
+    "lastName": "Arrowsmith",
     "born": "1942",
     "country": "england",
     "confidence": "placeholder",
@@ -65321,9 +65321,9 @@
     "notes": "Generated man for nl65-evesham 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "howard-hawley-1943",
-    "firstName": "Howard",
-    "lastName": "Hawley",
+    "id": "hugh-hateley-1943",
+    "firstName": "Hugh",
+    "lastName": "Hateley",
     "born": "1943",
     "country": "england",
     "confidence": "placeholder",
@@ -69572,19 +69572,6 @@
     "notes": "Generated man for nl65-aylesbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "graham-gabriel-1944",
-    "firstName": "Graham",
-    "lastName": "Gabriel",
-    "born": "1944",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-aylesbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "ernie-leach-1940",
     "firstName": "Ernie",
     "lastName": "Leach",
@@ -69744,6 +69731,19 @@
     "id": "bruce-thomson-1942",
     "firstName": "Bruce",
     "lastName": "Thomson",
+    "born": "1942",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-aylesbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "terry-ingle-1942",
+    "firstName": "Terry",
+    "lastName": "Ingle",
     "born": "1942",
     "country": "england",
     "confidence": "placeholder",
@@ -70781,9 +70781,9 @@
     "notes": "Generated man for nl65-banbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "tony-bloomfield-1943",
+    "id": "tony-bennett-1943",
     "firstName": "Tony",
-    "lastName": "Bloomfield",
+    "lastName": "Bennett",
     "born": "1943",
     "country": "england",
     "confidence": "placeholder",
@@ -73680,19 +73680,6 @@
     "notes": "Generated man for nl65-tonbridge 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "john-gabriel-1946",
-    "firstName": "John",
-    "lastName": "Gabriel",
-    "born": "1946",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-tonbridge 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "mike-lee-1947",
     "firstName": "Mike",
     "lastName": "Lee",
@@ -73904,6 +73891,19 @@
     "id": "david-waller-1942",
     "firstName": "David",
     "lastName": "Waller",
+    "born": "1942",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-tonbridge 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "david-chilton-1942",
+    "firstName": "David",
+    "lastName": "Chilton",
     "born": "1942",
     "country": "england",
     "confidence": "placeholder",
@@ -74421,9 +74421,9 @@
     "notes": "Generated man for nl65-margate 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "gordon-horsfield-1945",
+    "id": "gordon-horner-1945",
     "firstName": "Gordon",
-    "lastName": "Horsfield",
+    "lastName": "Horner",
     "born": "1945",
     "country": "england",
     "confidence": "placeholder",
@@ -74681,9 +74681,9 @@
     "notes": "Generated man for nl65-ramsgate 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "wally-paine-1937",
+    "id": "wally-peacock-1937",
     "firstName": "Wally",
-    "lastName": "Paine",
+    "lastName": "Peacock",
     "born": "1937",
     "country": "england",
     "confidence": "placeholder",
@@ -75110,19 +75110,6 @@
     "notes": "Generated man for nl65-canterbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "peter-gabriel-1945",
-    "firstName": "Peter",
-    "lastName": "Gabriel",
-    "born": "1945",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-canterbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "barry-callaghan-1941",
     "firstName": "Barry",
     "lastName": "Callaghan",
@@ -75205,6 +75192,19 @@
     "firstName": "Des",
     "lastName": "Leigh",
     "born": "1937",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-canterbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "dennis-taylor-1947",
+    "firstName": "Dennis",
+    "lastName": "Taylor",
+    "born": "1947",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -76462,19 +76462,6 @@
     "notes": "Generated man for nl65-worthing 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "john-gabriel-1940",
-    "firstName": "John",
-    "lastName": "Gabriel",
-    "born": "1940",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-worthing 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "howard-stainwright-1942",
     "firstName": "Howard",
     "lastName": "Stainwright",
@@ -76505,6 +76492,19 @@
     "firstName": "Alan",
     "lastName": "Mannion",
     "born": "1938",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-worthing 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "john-aspden-1937",
+    "firstName": "John",
+    "lastName": "Aspden",
+    "born": "1937",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -77281,9 +77281,9 @@
     "notes": "Generated man for nl65-redhill 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "reg-quigley-1933",
-    "firstName": "Reg",
-    "lastName": "Quigley",
+    "id": "maurice-quinn-1933",
+    "firstName": "Maurice",
+    "lastName": "Quinn",
     "born": "1933",
     "country": "england",
     "confidence": "placeholder",

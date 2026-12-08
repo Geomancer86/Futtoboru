@@ -1142,7 +1142,7 @@ public final class NewCareerBuilder {
             closeSeason = AugustStart.playCloseSeason(app, currentGame, start == StartDate.OPENING
                     ? StartDate.openingDay(startingSeason.getStartDate(),
                             choices.startingCountry() != null ? choices.startingCountry().getDataId() : null)
-                    : start.deskDay(startingSeason.getStartDate()));
+                    : start.deskDay(startingSeason.getStartDate()), choices.progress());
         }
 
         // Step 12c (DESK-PRESET, D57 Q-G2): the desk preset's standing policies for the starting club
