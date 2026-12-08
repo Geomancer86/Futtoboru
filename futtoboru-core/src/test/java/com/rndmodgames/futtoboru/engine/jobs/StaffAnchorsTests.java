@@ -141,4 +141,52 @@ class StaffAnchorsTests extends BaseTest {
         StaffAnchors.daily(game, NOW, List.of(anchor(ai, out)), people);
         assertEquals(other.getId(), ai.getStaffId(post.getId()));
     }
+
+    @Test
+    void aChairmanAnchorChangesTheCommitteePresidentOnItsDay() {
+        mode("historical");
+        Club c = ai;
+        if (c.getCommittee() == null) {
+            c.setCommittee(new com.rndmodgames.futtoboru.data.ClubCommittee());
+        }
+        com.rndmodgames.futtoboru.data.CommitteeMember pres = c.getCommittee()
+                .member(com.rndmodgames.futtoboru.data.CommitteeMember.PRESIDENT);
+        if (pres == null) {
+            pres = new com.rndmodgames.futtoboru.data.CommitteeMember();
+            pres.setRole(com.rndmodgames.futtoboru.data.CommitteeMember.PRESIDENT);
+            c.getCommittee().getMembers().add(pres);
+        }
+        pres.setName("Old");
+        pres.setLastname("Placeholder");
+        Anchor a = new Anchor("c", DAY, c.getDataId(), "chairman", null, null, "Sam Longson");
+        StaffAnchors.daily(game, NOW.minusDays(1), List.of(a), people);
+        assertEquals("Placeholder", pres.getLastname(), "not before its day");
+        StaffAnchors.daily(game, NOW, List.of(a), people);
+        assertEquals("Sam", pres.getName());
+        assertEquals("Longson", pres.getLastname());
+    }
+
+    /** every staff anchor of every shipped pack names a post StaffAnchors handles: a skipped anchor cannot hide */
+    @Test
+    void everyShippedStaffAnchorNamesAHandledPost() throws Exception {
+        java.nio.file.Path root = java.nio.file.Paths.get("src/main/resources/gamedata");
+        List<String> bad = new java.util.ArrayList<>();
+        int seen = 0;
+        try (java.util.stream.Stream<java.nio.file.Path> files = java.nio.file.Files.walk(root)) {
+            for (java.nio.file.Path f : (Iterable<java.nio.file.Path>) files
+                    .filter(f -> f.endsWith("staff/anchors.json"))::iterator) {
+                com.badlogic.gdx.utils.JsonValue arr = new com.badlogic.gdx.utils.JsonReader()
+                        .parse(new String(java.nio.file.Files.readAllBytes(f), java.nio.charset.StandardCharsets.UTF_8));
+                for (com.badlogic.gdx.utils.JsonValue r = arr.child; r != null; r = r.next) {
+                    seen++;
+                    String role = r.getString("role", null);
+                    if (!StaffAnchors.handles(role)) {
+                        bad.add(r.getString("id", "?") + " -> " + role);
+                    }
+                }
+            }
+        }
+        assertTrue(seen > 0, "found the anchor files");
+        assertTrue(bad.isEmpty(), "anchors naming a post StaffAnchors skips: " + bad);
+    }
 }

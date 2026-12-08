@@ -1571,9 +1571,15 @@ public class NewCareerScreen implements Screen {
         return shownDesk(choices, builder.startPost(choices));
     }
 
-    /** DESK-PRESET: a desk preset picked on the dial (its why line follows) */
+    /** FIX-DEV7: the presets the dial offers for the start rung (the manager's desk only on the manager rung) */
+    List<DeskPreset> offeredDesks() {
+        com.rndmodgames.futtoboru.engine.club.StartPost.Card post = builder.startPost(choices);
+        return DeskPreset.offered(post != null ? post.rung() : null);
+    }
+
+    /** DESK-PRESET: a desk preset picked on the dial, by its place among {@link #offeredDesks()} (its why line follows) */
     void pickDesk(int index) {
-        choices.deskPreset(DeskPreset.values()[index]);
+        choices.deskPreset(offeredDesks().get(index));
         if (deskWhy != null) {
             deskWhy.setText(text(choices.deskPreset().whyKey()));
         }
@@ -1809,13 +1815,13 @@ public class NewCareerScreen implements Screen {
 
         // DESK-PRESET (D57 Q-G2): who answers which desk from the first day; any desk can be taken back later
         content.add(caption("newcareer_desk")).padBottom(UiTheme.space("xs")).row();
-        DeskPreset[] desks = DeskPreset.values();
-        String[] deskLabels = new String[desks.length];
-        for (int i = 0; i < desks.length; i++) {
-            deskLabels[i] = text(desks[i].labelKey());
+        List<DeskPreset> desks = offeredDesks(); // FIX-DEV7: the manager's desk only on the manager rung
+        String[] deskLabels = new String[desks.size()];
+        for (int i = 0; i < deskLabels.length; i++) {
+            deskLabels[i] = text(desks.get(i).labelKey());
         }
         DeskPreset shown = shownDesk();
-        ShellChoice deskChoice = skin.segmented(deskLabels, shown.ordinal(), this::pickDesk);
+        ShellChoice deskChoice = skin.segmented(deskLabels, Math.max(0, desks.indexOf(shown)), this::pickDesk);
         deskChoice.setName("desk-dial");
         content.add(deskChoice).left().row();
         deskWhy = new WrapLabel(text(shown.whyKey()), skin.smallDimStyle);
