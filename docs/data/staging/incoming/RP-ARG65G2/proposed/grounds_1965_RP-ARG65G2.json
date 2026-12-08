@@ -1,0 +1,52 @@
+{
+  "_comment": "RP-ARG65G2: new facts only, on top of RP-ARG65G. Capacity is null everywhere: no fetchable non-Wikipedia page printed a capacity dated 1960-1970. Los Andes ground and Platense 1917-1971 use are the only real gains.",
+  "rows": [
+    {
+      "club": "club-atletico-los-andes",
+      "ground": "estadio-eduardo-gallardon",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": ["https://lomasconectado.com/?p=18124"],
+      "note": "Local news page (Lomas Conectado): inaugurated 28 Sep 1940 (printed). Not named Eduardo Gallardon until later (name year not on this page); 1965 use is implied by the 1940-on history, not stated for 1965. Page prints 'se inauguro con una capacidad para 38.000' (1940) and 'capacidad total de 38.000' now: not taken as a 1965 capacity (identical 1940 and current figures look unreliable). Works: 1950-51 main stand extended by 21 rows; local stand built in the period of the first promotion to Primera (1960, no exact year); 2007 south end. Floodlights: new system 2013 only. No record.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "platense",
+      "ground": "manuela-pedraza-y-cramer",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://www.lacapital.com.ar/c10190258",
+        "https://lanacion.com.ar/sociedad/disputa-en-nunez-un-club-espera-que-por-ley-le-devuelvan-un-predio-historico-nid11122024",
+        "https://www.tiempoar.com.ar/ta_article/los-dias-felices-de-platense-puntero-y-cerca-del-regreso-a-saavedra/"
+      ],
+      "note": "1965 ground confirmed in use: La Capital 'donde estuvo entre 1917 y 1971'; La Nacion: link to the Manuela Pedraza y Cramer plot began 1917 (land rented from Carlos Delcasse) and ended 1971 by eviction; Tiempo Argentino: 'el templo de madera en el que fue local hasta 1971'. NO stadium opening date and NO capacity on any of the three pages (1917 is the rental start, not a stated opening). No record, no floodlight year. Not searched: club official site, club history books.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "club-atletico-independiente",
+      "ground": "la-doble-visera-1928",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://www.c5n.com/deportes/la-historia-del-primer-estadio-cemento-argentina-que-ya-no-existe-mas-n202360",
+        "https://www.infobae.com/2006/12/09/290489-un-estadio-que-cumplio-su-ciclo-gloria-bien-roja/"
+      ],
+      "note": "Opened 4 Mar 1928 (C5N). C5N: main stand about 30,000 'estimated' and 'hasta 90.000' with side terraces: both undated, not a 1965 capacity (note only). Infobae (2006): known as Doble Visera 'tras las reconstrucciones que se le hicieron a comienzo de los anos 60' (no detail, no capacity). No lights year, no record.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "racing-club-avellaneda",
+      "ground": "estadio-presidente-peron",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": ["https://billiken.lat/mi-pais/estadio-presidente-peron-curiosidades-del-cilindro-de-avellaneda-casa-de-racing-club-que-hoy-cumple-75-anos-de-historia/"],
+      "note": "Billiken: 'mas de 50.000 espectadores' with no year: not used. No 1960s works or record on that page.",
+      "floodlightsFrom": null
+    }
+  ]
+}
