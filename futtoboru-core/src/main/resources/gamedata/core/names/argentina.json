@@ -101,7 +101,7 @@
       },
       {
         "decade": 1890,
-        "origin": "staging",
+        "origin": "packs+staging",
         "people": 43,
         "firstNames": {
           "Juan": 6,
@@ -181,7 +181,7 @@
       },
       {
         "decade": 1900,
-        "origin": "staging",
+        "origin": "packs+staging",
         "people": 77,
         "firstNames": {
           "Juan": 6,

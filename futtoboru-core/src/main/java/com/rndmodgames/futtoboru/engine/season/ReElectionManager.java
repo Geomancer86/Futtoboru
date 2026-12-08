@@ -667,12 +667,6 @@ public class ReElectionManager {
     }
 
     /**
-     * ALL-01c: the vote as it stands on the day of the meeting, after the earlier league's meeting moved clubs: a
-     * retiring member that has gone to another league is no longer up for re-election, an applicant now in a league
-     * withdraws (from a lower league only: a League applicant may come from the Alliance), the clubs the earlier
-     * league voted out apply, and a league with chairs puts every empty chair to the vote.
-     */
-    /**
      * FIX-PACK98-DIV1 (D31): an applicant that is already a member when the meeting sits is no candidate. The test
      * matches are played between the vote's opening and the meeting (which waits for them): a Second Division club
      * that applied and then went up by test match (Accrington, 1898) was elected again, filled one of the new places
@@ -688,6 +682,12 @@ public class ReElectionManager {
         });
     }
 
+    /**
+     * ALL-01c: the vote as it stands on the day of the meeting, after the earlier league's meeting moved clubs: a
+     * retiring member that has gone to another league is no longer up for re-election, an applicant now in a league
+     * withdraws (from a lower league only: a League applicant may come from the Alliance), the clubs the earlier
+     * league voted out apply, and a league with chairs puts every empty chair to the vote.
+     */
     void settleCandidates(League league, CompetitionEdition season, ReElection vote) {
         vote.getRetiringIds().removeIf(id -> {
             Club c = save().getClubById(id);
