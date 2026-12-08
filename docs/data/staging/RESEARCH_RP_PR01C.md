@@ -27,3 +27,8 @@
 - Fetched: es club pages Argentinos (no list rendered), Platense, Atlanta, Lanús, Ferro (no list), River (300000+, no list); en pages Argentinos, Banfield, Chacarita, Ferro, Atlanta (no list), Huracán (no list), Lanús (0-200000, no list); es Historia Huracán (no 1960s president), es Historia Newell's; primeradivision.com.ar Huracán; lapaginamillonaria 1960-1969 (no president named); EcuRed and es Wikipedia Liberti; anotandofutbol Huracán (visible part only).
 - Dead from PR01B, not touched: es Anexo Huracán/Atlanta, en River presidents list.
 - No Wikidata, no curl; nothing inferred. Output: proposed/presidents_1965_RP-PR01C.json (11 rows).
+
+## Fold (RP-PR01C, 2026-12-08)
+- `incoming/RP-PR01C/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/presidents_1965_RP-PR01C.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
