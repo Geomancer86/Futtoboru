@@ -16,15 +16,18 @@ import java.util.List;
 import java.util.Set;
 import java.util.stream.Stream;
 
+import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.officials.MatchOfficials;
 import com.rndmodgames.futtoboru.engine.officials.Official;
 import com.rndmodgames.futtoboru.engine.officials.OfficialsPool;
+import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
@@ -49,6 +52,17 @@ class ArgentinePressAndOfficialsTests {
     @BeforeAll
     static void load() {
         press = Press.from(GameData.loadDefault());
+        // batch 24: WeeklyPaper.pressOf filters by the current game's era (ENG65-AGENTS); a game an earlier test left
+        // in EraRules (an 1888 one) dropped the 1960s papers here, so these checks run with no current game
+        before = EraRules.currentGame();
+        EraRules.useGame(null);
+    }
+
+    static SaveGame before;
+
+    @AfterAll
+    static void restore() {
+        EraRules.useGame(before);
     }
 
     private static List<String> ids(Press p) {
