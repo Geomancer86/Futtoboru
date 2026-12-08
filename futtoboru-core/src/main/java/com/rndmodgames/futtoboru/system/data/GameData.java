@@ -1030,6 +1030,10 @@ public class GameData {
     private final List<String> streetLampWhere = new ArrayList<>();
     private com.rndmodgames.futtoboru.match.ecs.view.StreetLamps streetLamps =
             com.rndmodgames.futtoboru.match.ecs.view.StreetLamps.GAS_ONLY;
+    /** CAL-DATA: era/scoring.json of every pack in load order (null: none loaded, the shipped core file holds). */
+    private final List<String> scoringFiles = new ArrayList<>();
+    private final List<String> scoringWhere = new ArrayList<>();
+    private com.rndmodgames.futtoboru.engine.simulation.EraScoring.Table scoring;
     /** E-05: era/exhibitions.json of every pack in load order, parsed after them. */
     private final List<String> exhibitionFiles = new ArrayList<>();
     private final List<String> exhibitionWhere = new ArrayList<>();
@@ -1993,6 +1997,9 @@ public class GameData {
         } else if (f.equals("era/street_lamps.json")) {
             streetLampFiles.add(text);
             streetLampWhere.add(where);
+        } else if (f.equals("era/scoring.json")) {
+            scoringFiles.add(text);
+            scoringWhere.add(where);
         } else if (f.equals("era/occasions.json")) {
             galaFiles.add(text);
             galaWhere.add(where);
@@ -2004,7 +2011,8 @@ public class GameData {
             livingHistoryWhere = where;
         } else {
             report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
-                    + "era/exhibitions.json, era/occasions.json, era/bodies.json, era/livinghistory.json, era/street_lamps.json)");
+                    + "era/exhibitions.json, era/occasions.json, era/bodies.json, era/livinghistory.json, era/street_lamps.json, "
+                    + "era/scoring.json)");
         }
     }
 
@@ -2090,6 +2098,13 @@ public class GameData {
                 report.error(String.join(", ", streetLampWhere), "street lamps: " + e.getMessage());
             }
         }
+        if (!scoringFiles.isEmpty()) {
+            try {
+                scoring = com.rndmodgames.futtoboru.engine.simulation.EraScoring.parse(scoringFiles);
+            } catch (RuntimeException e) {
+                report.error(String.join(", ", scoringWhere), "era scoring: " + e.getMessage());
+            }
+        }
         if (eraBaseline == null) {
             if (!eraEvents.isEmpty()) {
                 report.error(eraEventsWhere.get(0), "era events without an era/baseline.json");
@@ -2158,6 +2173,11 @@ public class GameData {
     }
 
     /** E-02: the atmosphere era gate table; empty (every look off) when the data has none or it failed to load. */
+    /** CAL-DATA: the scoring rows by date and country of the loaded packs (null when none: the shipped file holds). */
+    public com.rndmodgames.futtoboru.engine.simulation.EraScoring.Table scoring() {
+        return scoring;
+    }
+
     /** VIEW-LAMPS-ERA: the street lamps by date of the loaded packs (gas only when none). */
     public com.rndmodgames.futtoboru.match.ecs.view.StreetLamps streetLamps() {
         return streetLamps;

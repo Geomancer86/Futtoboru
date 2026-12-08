@@ -297,6 +297,9 @@ SPECS = {
                   "power": ("str", False), "clubOps": ("list:era_club_op", False)},
     "era_club_op": {"op": ("enum:era_club_op", True), "club": ("ref:club", True), "rescue": ("obj:era_rescue", False)},
     "era_rescue": {"letter": ("str", True), "cost": ("num", True)},
+    "era_scoring": {"id": ("str", True), "from": ("str", True), "country": ("str", False), "goals": ("num", True),
+                    "homeAdvantage": ("num", True), "strengthExponent": ("num", True), "ecs": ("any", False),
+                    "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "note": ("str", False)},
     "era_street_lamp": {"id": ("str", True), "kind": ("str", True), "from": ("any", True), "to": ("any", False),
                         "rgb": ("str", True), "brightness": ("num", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", True), "note": ("str", False)},
@@ -3390,6 +3393,60 @@ def check_street_lamps(files: list, rep: Report):
                 rep.error(wa, f"street lamp rows overlap in time (also {wb})")
 
 
+def check_scoring(files: list, countries: set, rep: Report):
+    """CAL-DATA: era/scoring.json rows (the engines' scoring level by date and country): a `from` date yyyy-mm-dd, a
+    known country or none (the default), goals / homeAdvantage / strengthExponent above 0, `ecs` an object of
+    dotted tuning paths to numbers, a source unless estimate/placeholder, and no two rows of one country on one day.
+    EraScoring.parse repeats these checks."""
+    import re
+    seen: dict[str, str] = {}
+    starts: dict[tuple, str] = {}
+    for data, where in files:
+        rows = data.get("rows") if isinstance(data, dict) else None
+        if not isinstance(rows, list):
+            rep.error(where, "expected an object with a `rows` list")
+            continue
+        for i, row in enumerate(rows):
+            w = f"{where}.rows[{i}]" + (f" `{row['id']}`" if isinstance(row, dict) and isinstance(row.get("id"), str) else "")
+            check_record(row, "era_scoring", w, rep, [])
+            if not isinstance(row, dict):
+                continue
+            rid = row.get("id")
+            if isinstance(rid, str):
+                if rid.lower() in seen:
+                    rep.error(w, f"duplicate row id `{rid}` (also {seen[rid.lower()]})")
+                seen[rid.lower()] = w
+            frm = row.get("from")
+            if isinstance(frm, str):
+                try:
+                    date.fromisoformat(frm)
+                except ValueError:
+                    rep.error(f"{w}.from", "must be a date yyyy-mm-dd")
+                    frm = None
+            country = row.get("country")
+            if isinstance(country, str) and country not in countries:
+                rep.error(f"{w}.country", f"unknown country `{country}`")
+            for f in ("goals", "homeAdvantage", "strengthExponent"):
+                if is_num(row.get(f)) and not row[f] > 0:
+                    rep.error(f"{w}.{f}", "must be above 0")
+            ecs = row.get("ecs")
+            if ecs is not None:
+                if not isinstance(ecs, dict):
+                    rep.error(f"{w}.ecs", "must be an object of tuning paths to numbers")
+                else:
+                    for k, v in ecs.items():
+                        if not re.fullmatch(r"[a-z][A-Za-z]*[.][a-z][A-Za-z]*", k):
+                            rep.error(f"{w}.ecs", f"`{k}` is not a tuning path (group.name)")
+                        if not is_num(v):
+                            rep.error(f"{w}.ecs.{k}", "must be a number")
+            check_sourced(row, w, rep)
+            if isinstance(frm, str):
+                key = (frm, country)
+                if key in starts:
+                    rep.error(w, f"two scoring rows start on {frm} for {country or 'the default'} (also {starts[key]})")
+                starts[key] = w
+
+
 def check_bodies(data, where: str, rep: Report):
     """W-05: era/bodies.json: unique body ids that are era authorities, a meeting day MM-DD, a `from` date, a majority
     in (0.5, 1], members (id + weight above 0) or memberClubs, seats at least 1, a confidence and a source."""
@@ -5416,6 +5473,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     pyramid_files: list[tuple[list, str]] = []
     era_atmo: list[tuple[object, str]] = []
     era_lamps: list[tuple[object, str]] = []
+    era_scoring: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
     era_occ: list[tuple[object, str]] = []
     continental: list[tuple[dict, str]] = []  # CONT-01: (competition, where), checked against era bodies after
@@ -5491,6 +5549,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     era_atmo.append((data, where))
                 elif f == "era/street_lamps.json":
                     era_lamps.append((data, where))
+                elif f == "era/scoring.json":
+                    era_scoring.append((data, where))
                 elif f == "era/exhibitions.json":
                     era_exh.append((data, where))
                 elif f == "era/occasions.json":
@@ -5502,7 +5562,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     check_livinghistory(data, where, rep)
                 else:
                     rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json, exhibitions.json, "
-                                     "occasions.json, bodies.json, livinghistory.json, street_lamps.json)")
+                                     "occasions.json, bodies.json, livinghistory.json, street_lamps.json, "
+                                     "scoring.json)")
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
@@ -5649,6 +5710,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
     check_exhibitions(era_exh, rep, refs)
     check_street_lamps(era_lamps, rep)
+    check_scoring(era_scoring, set(ids["country"]), rep)
     check_occasions(era_occ, rep, refs)
 
     # aliases: an old id must be gone, its target must exist
