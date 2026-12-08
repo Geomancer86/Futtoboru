@@ -25,7 +25,7 @@ public final class CountryFacts {
 
     /** one country's facts (null fields: not given) */
     public record Facts(String language, String continent, Set<String> groups, String colonialOf, String association,
-            List<ExchangeControl> controls, String namePool) {
+            List<ExchangeControl> controls, String namePool, String poachedBy) {
     }
 
     /** a dated exchange control on money leaving the country: the wait in days and the permitting body (until inclusive) */
@@ -57,8 +57,17 @@ public final class CountryFacts {
     /** @return the facts, with the country whose name pool its men draw from ({@code namePool}; null = its own) */
     public static Facts of(String language, String continent, List<String> groups, String colonialOf,
             String association, List<ExchangeControl> controls, String namePool) {
+        return of(language, continent, groups, colonialOf, association, controls, namePool, null);
+    }
+
+    /**
+     * DC-05b: @return the facts, with the country whose professional clubs poach its men ({@code poachedBy}: the
+     *         Scots to England; null = none)
+     */
+    public static Facts of(String language, String continent, List<String> groups, String colonialOf,
+            String association, List<ExchangeControl> controls, String namePool, String poachedBy) {
         return new Facts(language, continent, groups == null ? Set.of() : Set.copyOf(groups), colonialOf, association,
-                controls == null ? List.of() : List.copyOf(controls), namePool);
+                controls == null ? List.of() : List.copyOf(controls), namePool, poachedBy);
     }
 
     /** @return one exchange control row from its fields (dates as ISO strings; until may be null) */
@@ -102,7 +111,7 @@ public final class CountryFacts {
                 }
                 out.put(id, of(v.getString("language", null), v.getString("continent", null), groups,
                         v.getString("colonialOf", null), v.getString("association", null), controls,
-                        v.getString("namePool", null)));
+                        v.getString("namePool", null), v.getString("poachedBy", null)));
             }
         } catch (IOException | RuntimeException e) {
             return out;
@@ -161,6 +170,39 @@ public final class CountryFacts {
     public static String namePoolOf(String country) {
         Facts f = get(country);
         return f != null && f.namePool() != null ? f.namePool() : country;
+    }
+
+    /**
+     * DC-05b: @return the country whose professional clubs poach men of {@code country} ({@code poachedBy}: the Scots
+     *         went south to England), or null
+     */
+    public static String poachedBy(String country) {
+        Facts f = get(country);
+        return f != null ? f.poachedBy() : null;
+    }
+
+    /** DC-05b: @return true for a country whose men another country's professional clubs poach (Scotland) */
+    public static boolean isPoachSource(String country) {
+        return poachedBy(country) != null;
+    }
+
+    /** DC-05b: @return true for a country whose professional clubs poach another country's men (England) */
+    public static boolean isPoacher(String country) {
+        return poachSourceOf(country) != null;
+    }
+
+    /** DC-05b: @return a country whose men {@code poacher}'s clubs poach (the first in id order), or null */
+    public static String poachSourceOf(String poacher) {
+        if (poacher == null) {
+            return null;
+        }
+        String out = null;
+        for (Map.Entry<String, Facts> e : all().entrySet()) {
+            if (poacher.equals(e.getValue().poachedBy()) && (out == null || e.getKey().compareTo(out) < 0)) {
+                out = e.getKey();
+            }
+        }
+        return out;
     }
 
     /** @return the country whose football association has that id, or null */

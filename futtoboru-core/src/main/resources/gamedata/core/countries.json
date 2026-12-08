@@ -1323,6 +1323,7 @@
     "name": "Scotland",
     "continent": "europe",
     "association": "sfa",
+    "poachedBy": "england",
     "groups": [
       "home-nations"
     ],

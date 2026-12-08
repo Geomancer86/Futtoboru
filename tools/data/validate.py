@@ -345,6 +345,8 @@ SPECS = {
                 "exchangeControls": ("list:country_exchange_control", False),
                 # the country whose name pool its men draw from (none of its own)
                 "namePool": ("ref:country", False),
+                # DC-05b: the country whose professional clubs poach its men (Scotland: England, the Scotch professors)
+                "poachedBy": ("ref:country", False),
                 # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
                 # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
                 "currencySymbol": ("str", False), "currencyCode": ("str", False),
@@ -967,6 +969,8 @@ SPECS.update({
     "pyramid": {"id": ("str", True), "name": ("str", False), "body": ("str", True), "country": ("ref:country", True),
                 "levels": ("list:pyramid_level", True), "links": ("list:pyramid_link", False),
                 "feeders": ("strs", False), "lapses": ("list:division_lapse", False),
+                # DC-05b: the game moves this pyramid's automatic up/down links itself, no votes (PyramidRollCall)
+                "autoExchanges": ("bool", False),
                 "sources": ("strs", True), "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
     "pyramid_level": {**_DATED, "level": ("int", True), "divisions": ("refs:competition", True),
                       "formedBy": ("obj:division_formation", False), "notes": ("str", False)},

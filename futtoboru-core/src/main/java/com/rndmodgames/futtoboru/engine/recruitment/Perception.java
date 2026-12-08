@@ -58,7 +58,15 @@ public final class Perception {
     static final double SIGMA_MAX = 20.0;
     public static final float MIN = StaffJudgement.MIN;
     public static final float MAX = StaffJudgement.MAX;
-    public static final String SCOTLAND = "scotland";
+
+    /**
+     * DC-05b (D80): a man of a country whose men another country's professional clubs poach ({@code poachedBy} in
+     * countries.json: the Scots), the men a "Scots" bias overrates.
+     */
+    public static boolean ofPoachedCountry(Person person) {
+        return person != null && person.getCountry() != null
+                && com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(person.getCountry().getDataId());
+    }
 
     /** The four judging groups of {@link StaffJudgement}. */
     public enum Group {
@@ -494,8 +502,7 @@ public final class Perception {
         List<Observers.Observer> observers = Observers.of(game, mine, root);
         String region = candidate != null ? candidate.getRegion() : regionOfPlayer(game, p);
         Person person = p.getPerson();
-        boolean scot = person != null && person.getCountry() != null
-                && SCOTLAND.equals(person.getCountry().getDataId());
+        boolean scot = ofPoachedCountry(person);
         List<ObserverView> views = new ArrayList<>();
         for (Observers.Observer o : observers) {
             float minutes = minutes(game, o, p, candidate);

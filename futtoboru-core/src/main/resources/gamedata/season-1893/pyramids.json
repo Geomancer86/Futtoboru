@@ -4,6 +4,7 @@
     "name": "Argentine Association Football League",
     "body": "argentine-association-football-league",
     "country": "argentina",
+    "autoExchanges": true,
     "levels": [
       {
         "from": "1893",

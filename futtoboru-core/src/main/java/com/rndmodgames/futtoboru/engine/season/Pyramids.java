@@ -23,7 +23,7 @@ public final class Pyramids {
     /** One pyramid's divisions by level, and its feeders. */
     record Pyramid(String id, Map<String, Integer> levels, List<String> tops, List<String> feeders,
             List<PyramidSeason.Link> links, Map<String, PyramidSeason.Formation> formations,
-            List<PyramidSeason.Lapse> lapses) {
+            List<PyramidSeason.Lapse> lapses, boolean autoExchanges) {
     }
 
     private static GameData cachedFor;
@@ -90,9 +90,19 @@ public final class Pyramids {
                 links.add(PyramidSeason.Link.parse(ln)); // C2-07
             }
             out.put(r.id(), new Pyramid(r.id(), levels, tops, feeders != null ? feeders : List.of(),
-                    List.copyOf(links), formations, List.copyOf(lapses)));
+                    List.copyOf(links), formations, List.copyOf(lapses),
+                    Boolean.TRUE.equals(r.bool("autoExchanges", false))));
         }
         return out;
+    }
+
+    /**
+     * DC-05b (D80): @return true when the game moves this pyramid's automatic relegation links itself, without the
+     *         body's votes ({@code autoExchanges} in pyramids.json: Argentina's AFA from 1967)
+     */
+    static boolean autoExchanges(String pyramidId) {
+        Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
+        return p != null && p.autoExchanges();
     }
 
     /** C2-09: the {@code formedBy} of the level record that lists this division, or null */

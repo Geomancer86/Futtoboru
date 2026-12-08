@@ -100,7 +100,6 @@ public final class CandidateSources {
     static final int NOT_RETAINED_AI_TAKES = 2;
     /** a club places one advert in a paper at a time: not again in the same paper within these days */
     public static final int ADVERT_GAP_DAYS = 14;
-    static final String SCOTLAND = "scotland";
     /** bundle key prefixes: an observer role ({@code perceive_role_trainer}) */
     static final String ROLE_KEY = "perceive_role_";
 
@@ -195,9 +194,9 @@ public final class CandidateSources {
             return own.dataId();
         }
         List<String> regions = new ArrayList<>();
-        boolean scottishClub = own != null && SCOTLAND.equals(own.country());
+        boolean scottishClub = own != null && com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(own.country());
         for (PoolRegion r : CandidatePools.regions(game)) { // ARG-POOL: the regions this career builds
-            boolean scottish = SCOTLAND.equals(r.country());
+            boolean scottish = com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(r.country()); // DC-05b: a poached country (Scotland)
             if (r != own && (v < LETTER_SCOTTISH ? scottish && !scottishClub : !scottish)) {
                 regions.add(r.dataId());
             }
@@ -494,8 +493,7 @@ public final class CandidateSources {
         float minutes = Math.max(Perception.minutes(game, o, p, c), Perception.HEARD_MINUTES);
         List<String> network = o.judgement().getNetwork();
         boolean local = c != null && c.getRegion() != null && !network.isEmpty() && c.getRegion().equals(network.get(0));
-        boolean scot = p.getPerson() != null && p.getPerson().getCountry() != null
-                && SCOTLAND.equals(p.getPerson().getCountry().getDataId());
+        boolean scot = Perception.ofPoachedCountry(p.getPerson());
         Map<Attr, Range> out = new LinkedHashMap<>();
         for (Attr a : Perception.ATTRIBUTES) {
             out.put(a, Perception.perceive(root, o, p, a, minutes, local, scot));
@@ -510,8 +508,8 @@ public final class CandidateSources {
             return;
         }
         PoolRegion own = CandidatePools.regionOf(game, club);
-        if (own != null && SCOTLAND.equals(own.country())) {
-            return; // the agents sell Scots to English clubs
+        if (own != null && com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(own.country())) {
+            return; // the agents sell Scots to English clubs (DC-05b: a poached country's clubs get none)
         }
         List<Agent> agents = agentsFor(game, club, now);
         if (agents.isEmpty()) {

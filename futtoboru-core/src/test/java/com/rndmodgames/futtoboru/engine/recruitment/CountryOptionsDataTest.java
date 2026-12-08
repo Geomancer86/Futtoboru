@@ -62,6 +62,30 @@ class CountryOptionsDataTest {
     }
 
     @Test
+    void poachedCountryFromDataAlone() {
+        // DC-05b: a fictional poacher and the country whose men its clubs poach (the Scotch professors' roles)
+        CountryFacts.install(Map.of(
+                "northland", CountryFacts.of("testish", "europe", null, null, "nfa", null, null, "southland"),
+                "southland", CountryFacts.of("testish", "europe", null, null, "sfa2", null, null),
+                "farland", CountryFacts.of("farish", "europe", null, null, null, null)));
+        assertTrue(ScotchProfessors.isScottishClub(club("northland")));
+        assertTrue(ScotchProfessors.isEnglishClub(club("southland")));
+        assertFalse(ScotchProfessors.isScottishClub(club("farland")));
+        assertFalse(ScotchProfessors.isEnglishClub(club("farland")));
+        assertEquals("northland", CountryFacts.poachSourceOf("southland"));
+        com.rndmodgames.futtoboru.data.Person man = new com.rndmodgames.futtoboru.data.Person();
+        man.setCountry(club("northland").getCountry());
+        assertTrue(Perception.ofPoachedCountry(man));
+        man.setCountry(club("southland").getCountry());
+        assertFalse(Perception.ofPoachedCountry(man));
+        // the real data: the Scots, poached by England
+        CountryFacts.install(null);
+        assertTrue(ScotchProfessors.isScottishClub(club("scotland")));
+        assertTrue(ScotchProfessors.isEnglishClub(club("england")));
+        assertFalse(ScotchProfessors.isEnglishClub(club("argentina")));
+    }
+
+    @Test
     void coreDataKeepsTheHomeNationsAndTheirRows() {
         assertFalse(TransferGates.crossBorder(club("england"), club("scotland")));
         assertTrue(TransferGates.crossBorder(club("england"), club("argentina")));

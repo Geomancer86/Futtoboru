@@ -175,7 +175,7 @@ public final class Signings {
             return 1.0;
         }
         double d = 1.0 + MOVE * w.home();
-        if (Registrations.isScottish(game, p) && (own == null || !"scotland".equals(own.country()))) {
+        if (Registrations.isScottish(game, p) && (own == null || !com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(own.country()))) {
             d += SCOT_SOUTH;
         }
         return d;

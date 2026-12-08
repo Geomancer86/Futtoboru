@@ -332,6 +332,8 @@ public class GameData {
                 // DC-05 (D80): language, groups (home-nations), colonialOf, association (CountryFacts)
                 "language", "str", "groups", "strs", "colonialOf", "ref:country", "association", "str",
                 "exchangeControls", "list:country_exchange_control", "namePool", "ref:country",
+                // DC-05b (D80): the country whose professional clubs poach its men (the Scotch professors)
+                "poachedBy", "ref:country",
                 // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
                 "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num",
                 // W65-01 (WORLD_1965 5.4): a dated state, its successors, names by date, its AI leagues' calendar
@@ -424,6 +426,8 @@ public class GameData {
         spec("pyramid", "id", "str!", "name", "str", "body", "str!", "country", "ref:country!",
                 "levels", "list:pyramid_level!", "links", "list:pyramid_link", "feeders", "strs",
                 "lapses", "list:division_lapse", "sources", "strs!",
+                // DC-05b: the game moves its auto relegation links itself, no votes (PyramidRollCall)
+                "autoExchanges", "bool",
                 "confidence", "enum:data_confidence!", "notes", "str");
         spec("pyramid_level", "from", "seasonkey!", "until", "seasonkey", "level", "int!",
                 "divisions", "refs:competition!", "formedBy", "obj:division_formation", "notes", "str");

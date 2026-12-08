@@ -1,6 +1,6 @@
 {
   "note": "DC-01 ratchet: per-file hardcode counts, may only go down. Lower with -Dhardcode.write=true.",
-  "total": 122,
+  "total": 112,
   "files": {
     "com/rndmodgames/futtoboru/data/Position.java": 1,
     "com/rndmodgames/futtoboru/engine/ScriptsManager.java": 2,
@@ -30,13 +30,9 @@
     "com/rndmodgames/futtoboru/engine/jobs/ClubStaffManager.java": 1,
     "com/rndmodgames/futtoboru/engine/jobs/Succession.java": 1,
     "com/rndmodgames/futtoboru/engine/recruitment/CandidatePools.java": 1,
-    "com/rndmodgames/futtoboru/engine/recruitment/CandidateSources.java": 1,
     "com/rndmodgames/futtoboru/engine/recruitment/CrossBorderFees.java": 1,
     "com/rndmodgames/futtoboru/engine/recruitment/OutlawLeagues.java": 4,
-    "com/rndmodgames/futtoboru/engine/recruitment/Perception.java": 1,
-    "com/rndmodgames/futtoboru/engine/recruitment/Registrations.java": 2,
-    "com/rndmodgames/futtoboru/engine/recruitment/ScotchProfessors.java": 3,
-    "com/rndmodgames/futtoboru/engine/recruitment/Signings.java": 1,
+    "com/rndmodgames/futtoboru/engine/recruitment/ScotchProfessors.java": 1,
     "com/rndmodgames/futtoboru/engine/recruitment/StaffRoles.java": 1,
     "com/rndmodgames/futtoboru/engine/recruitment/TransferGates.java": 1,
     "com/rndmodgames/futtoboru/engine/recruitment/TransferMarkets.java": 1,
@@ -44,7 +40,6 @@
     "com/rndmodgames/futtoboru/engine/season/ArgentineSplitYear.java": 2,
     "com/rndmodgames/futtoboru/engine/season/ExpansionCampaign.java": 1,
     "com/rndmodgames/futtoboru/engine/season/Leagues.java": 3,
-    "com/rndmodgames/futtoboru/engine/season/PyramidRollCall.java": 1,
     "com/rndmodgames/futtoboru/engine/season/ReElectionBallot.java": 1,
     "com/rndmodgames/futtoboru/engine/season/ReElectionManager.java": 3,
     "com/rndmodgames/futtoboru/engine/season/SecondDivision.java": 1,
@@ -70,7 +65,6 @@
     "com/rndmodgames/futtoboru/system/newgame/LeagueDetail.java": 1,
     "com/rndmodgames/futtoboru/system/newgame/WorldOptions.java": 1,
     "com/rndmodgames/futtoboru/system/save/SaveCodec.java": 1,
-    "com/rndmodgames/futtoboru/tables/authority/AuthorityOverview.java": 1,
-    "com/rndmodgames/futtoboru/tables/recruitment/CandidatesScreenTable.java": 2
+    "com/rndmodgames/futtoboru/tables/authority/AuthorityOverview.java": 1
   }
 }
