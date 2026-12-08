@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "description": "VIEW-STEAM: grounds beside a railway; the viewer draws the steam of a passing train over their skyline (era row train-steam). status: sourced or placeholder (D30). View only.",
+  "grounds": [
+    {
+      "ground": "alexandra-recreation-ground",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C. (the Alexandra Recreation Ground, Nantwich Road, near Crewe railway station)"
+    }
+  ]
+}
