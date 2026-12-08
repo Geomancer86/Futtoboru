@@ -87,6 +87,8 @@ class Pack98FollowOnTests extends BaseTest {
         assertEquals(12, two.getLeagueClubs().size());
         assertTrue(one.getLeagueClubs().stream().mapToInt(Club::getMatchesPlayed).sum() > 0, "its opening day was played");
         assertEquals(18, Leagues.byDataId(g, "football-league").getLeagueClubs().size());
-        assertEquals(18, Leagues.byDataId(g, "football-league-second").getLeagueClubs().size());
+        // the Second Division's 1898 intake is the simulated AGM vote of the running career (SEASON_PACKS design choice 3), not the real 18
+        int second = Leagues.byDataId(g, "football-league-second").getLeagueClubs().size();
+        assertTrue(second >= 16 && second <= 18, "Second Division after the 1898 AGM: " + second);
     }
 }
