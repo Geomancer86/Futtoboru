@@ -610,6 +610,21 @@ def test_er65_02_baseline_problems_taken_together():
     assert any("pointsDraw" in p for p in bp({**ok, "league.pointsDraw": 2}))
 
 
+def test_data_darkparams_baseline_checks():
+    bp = validate.era_baseline_problems
+    ok = {"rules.darkStartElevation": -6, "rules.darkFullElevation": -11, "rules.darkMaxHazard": 0.05,
+          "rules.darkKickOffHour": 15, "rules.kickOffCut1": 0.01, "rules.kickOffCut2": 0.1, "rules.kickOffCut3": 0.25,
+          "rules.kickOffCut4": 0.6, "rules.kickOffEarliest": 840, "rules.kickOffLatest": 930}
+    assert bp(ok) == []
+    assert any("darkFullElevation" in p for p in bp({**ok, "rules.darkFullElevation": -5}))
+    assert any("darkMaxHazard" in p for p in bp({**ok, "rules.darkMaxHazard": 2}))
+    assert any("kickOffCut" in p for p in bp({**ok, "rules.kickOffCut2": 0.5}))
+    assert any("kickOffLatest" in p for p in bp({**ok, "rules.kickOffEarliest": 960}))
+    assert any("darkKickOffHour" in p for p in bp({**ok, "rules.darkKickOffHour": 18}))
+    assert validate.era_value_problem("rules.kickOffAiMaxBand", 6)
+    assert validate.era_value_problem("rules.darkMaxVoids", 1.5)
+
+
 def test_er65_02_bad_baseline_value_and_bad_set_effect_are_errors(pack):
     edit(era(pack, "baseline.json"), lambda d: (d["parameters"]["rules"].update({"substituteReason": "TACTICAL",
                                                                                  "maxSubstitutes": 2}),

@@ -35,6 +35,11 @@ public final class PlayStateComponent implements Component, HashedComponent {
     /** Creation indices tracked by the offside snapshot (players are 0..21). */
     public static final int MAX_TRACKED = 32;
 
+    /**
+     * VIEW-DARKSTOP: the tick at which the referee abandons the match (a lamp failure or bad light), 0 = played out. Set
+     * once by the engine from its input; read by the viewer only; not hashed.
+     */
+    public long abandonAtTick;
     /** The laws system has set up the first kick-off. */
     public boolean started;
     /** {@link #STOPPED}, {@link #IN_PLAY} or {@link #FULL_TIME}. */

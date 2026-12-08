@@ -66,3 +66,21 @@ def test_same_full_date_and_club_links_in_squad_and_a_name_without_a_source_is_h
     assert [h[1] for h in rep["held"]] == ["Old Man"] and rep["retired"] == {}  # birth differs: held, not added
     sq = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))[0]
     assert len(sq["players"]) == 5
+
+
+def test_h08b_shape_bornsource_url_and_position_words(tmp_path):
+    """RP-H08b prints `bornSource` (URL + words) instead of `sources`, and words like 'right back' / 'inside left' / 'defender'."""
+    st = _mini(tmp_path, [])
+    _w(st / "proposed" / fs.FILES[3], {"batch": "RP-H08b", "clubs": [{"club": "club-x", "players": [
+        {"printed": "Jim Back", "id": "jim-back-club-x-u", "club": "club-x", "evidence": "line-up", "born": "1943-04-30",
+         "bornSource": "https://en.wikipedia.org/wiki/Jim_Back (infobox and lead agree)", "position": "right back"},
+        {"printed": "Ian Nobirth", "id": "ian-nobirth-club-x-u", "club": "club-x", "evidence": "line-up", "born": None, "position": None}]}]})
+    rep = fs.apply(st)
+    assert len(rep["added"]) == 2
+    people = {p["id"]: p for p in json.loads((st / "people.json").read_text(encoding="utf-8"))}
+    new = people["jim-back-1943"]
+    assert new["sources"] == ["https://en.wikipedia.org/wiki/Jim_Back"] and new["born"] == "1943-04-30"
+    assert fs.slot_band("right back") == ("full-back", "BACK") and fs.slot_band("inside left")[1] == "FORWARD"
+    assert fs.slot_band("defender") == (None, "BACK")
+    assert people["ian-nobirth-1865"]["sources"] == ["docs/data/staging/proposed/" + fs.FILES[3]]
+    assert fs.apply(st)["retired"] == {}

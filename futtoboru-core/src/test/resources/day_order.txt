@@ -51,6 +51,7 @@ detail.pending
 committee
 preseason
 money.redenominate
+money.events
 jobs.openings?
 money.monthReset?
 money.members?
@@ -88,6 +89,7 @@ fa-commission
 unrest
 wage.rush
 supporters.petitions
+darkgate.lapse
 messages.deliver
 messages.paper
 messages.replyMarks

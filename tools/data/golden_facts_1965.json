@@ -498,11 +498,13 @@
   },
   {
    "id": "M11",
-   "what": "Juan Jose Pizzuti manages Racing Club (from 1965 to 1969)",
-   "kind": "club_manager",
+   "what": "Pizzuti at Racing from 19 Sep 1965 (AFA DT)",
+   "kind": "staff_anchor",
    "club": "racing-club-avellaneda",
-   "person": "juan-jose-pizzuti-1911",
-   "source": "https://en.wikipedia.org/wiki/Juan_Jos%C3%A9_Pizzuti"
+   "date": "1965-09-19",
+   "first": "Juan José",
+   "last": "Pizzuti",
+   "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
   },
   {
    "id": "M12",
@@ -526,7 +528,7 @@
    "what": "Manuel Giudice manages Independiente (1963-1966)",
    "kind": "club_manager",
    "club": "club-atletico-independiente",
-   "person": "manuel-giudice-1919",
+   "person": "manuel-giudice-1917",
    "source": "https://en.wikipedia.org/wiki/Manuel_Gi%C3%BAdice"
   },
   {

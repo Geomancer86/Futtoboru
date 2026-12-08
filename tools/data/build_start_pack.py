@@ -904,7 +904,7 @@ def next_calendar_season(season: str, staging: Path, countries: list, comps: dic
 BUILT_FILE = re.compile(r"^(?:(?:clubs|grounds|people|competitions|ids|pack|aliases)\.json"
                         r"|text/[^/]+/history\.json"
                         r"|seasons/[^/]+/(?:season|history|squads|results|contracts|economy)\.json"
-                        r"|era/events\.json)$")
+                        r"|era/events\.json|economy/money_events\.json)$")
 
 
 # FOLD65: staging writes `-1865` into the id (and `1865` into born) of a man whose birth no source printed (the staging
@@ -1488,6 +1488,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             put(f"seasons/{s}/results.json", recs)
     if (sdir / "results.json").exists() and not results.get(season):
         put(f"seasons/{season}/results.json", _read(sdir / "results.json"))
+    money = _read(sdir / "money_events.json")  # WC66-AID: dated real club money (MONEY-EVENTS), staged per season
+    if money:
+        put("economy/money_events.json", money)
     era = league_era_events(staging, root, pack, season)
     if era:
         put("era/events.json", era)

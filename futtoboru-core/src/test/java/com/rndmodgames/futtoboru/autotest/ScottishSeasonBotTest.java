@@ -71,7 +71,13 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-DOUBLEREG re-pin (was 1f9dc767272d56b3/1435): batch 30/31 drift (INT-B rebuilt the 1889-90 pack's people and
     // squads, England's 1889-90 men move); FIX-DOUBLEREG acts on the Scottish founding day only (30 April 1890), after
     // this digest's last day
-    static final String ENGLAND_TO_FOUNDING = "52eb8200f37aa6b9/1430";
+    // FIX-UNPLAYED90 re-pin (was 52eb8200f37aa6b9/1430): batch 33 data drift (PACK-POS-CARRY rebuilt the 1889-90 pack's
+    // positions from --evidence, and the england/scotland name pools were rebuilt), so England's AI sides pick other
+    // elevens before May 1890; the run also reaches a League match stopped for bad light (Grimsby Town v Newcastle West
+    // End, 29 Nov 1890, voided and replayed 1 Dec) that GameInvariants now reads as rearranged, not left unplayed
+    // batch 33 develop merge re-pin (was 14b02f65e055f696/1433): B3's POL-KICKOFF-LIGHT (AI kick-off times from sunset and bad-light
+    // risk) and POL-DARKGATE (gate of a stopped match) change when matches kick off and which stop for darkness
+    static final String ENGLAND_TO_FOUNDING = "04b8f3a2b4fe90ef/1435";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -88,7 +94,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-SCOT88 re-pin (was 1125a86c76855ac9/320): the same cause (see ENGLAND_TO_FOUNDING)
     // FIX-DOUBLEREG re-pin (was 14de49d4b34f7363/320): the same drift (see ENGLAND_TO_FOUNDING), and on the founding
     // day Hearts no longer bring John Waterston and one more man St Bernard's registered at its 1889 arrival
-    static final String ENGLAND_FIXTURES_1890 = "3ca5aeee22d0f4f5/320";
+    // FIX-UNPLAYED90 re-pin (was 3ca5aeee22d0f4f5/320): the same batch 33 drift (see ENGLAND_TO_FOUNDING)
+    // batch 33 develop merge re-pin (was c37e62eefd8b45c8/320): B3's POL-KICKOFF-LIGHT (AI kick-off times from sunset and bad-light
+    // risk) and POL-DARKGATE (gate of a stopped match) change when matches kick off and which stop for darkness
+    static final String ENGLAND_FIXTURES_1890 = "853c22c81bf53350/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -105,7 +114,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-SCOTCUP-DAY (reported only; was 46877037d7a199b6/2448): the same cause (see ENGLAND_TO_FOUNDING)
     // FIX-SCOT88 (reported only; was f5ddd04812eaefd1/2452): the same cause (see ENGLAND_TO_FOUNDING)
     // FIX-DOUBLEREG (reported only; was 389177a331feb360/2453): the same causes (see ENGLAND_FIXTURES_1890)
-    static final String ENGLAND_TO_1891 = "ea7cf4bfc8c4d998/2448";
+    // FIX-UNPLAYED90 (reported only; was ea7cf4bfc8c4d998/2448): the same batch 33 drift
+    // batch 33 develop merge re-pin (was 4db3c0185e4c05a0/2455): B3's POL-KICKOFF-LIGHT (AI kick-off times from sunset and bad-light
+    // risk) and POL-DARKGATE (gate of a stopped match) change when matches kick off and which stop for darkness
+    static final String ENGLAND_TO_1891 = "d73c6359493d1dc3/2458";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
@@ -128,7 +140,11 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-DOUBLEREG re-pin (was ef134a2d6688e85e/35): the whole run moved (batch 30/31 drift, and Hearts enter on the
     // founding day without the two men St Bernard's already held, see ENGLAND_FIXTURES_1890): 34 ties, 3 replays,
     // Dykebar win
-    static final String SCOTTISH_CUP_1891 = "1c5e2941ffe2320c/34";
+    // FIX-UNPLAYED90 re-pin (was 1c5e2941ffe2320c/34): the whole run moved (batch 33 data drift, see
+    // ENGLAND_TO_FOUNDING; 1890-91's Scottish squads also took PACK-POS-CARRY's sourced positions and RAT-E1 ratings):
+    // 36 ties, 5 replays, Hurlford win
+    // batch 33 develop merge re-pin (was 0229e2df244d3c04/36): B3's POL-KICKOFF-LIGHT / POL-DARKGATE (see above)
+    static final String SCOTTISH_CUP_1891 = "ead4084bbeb2d5b9/38";
 
     @AfterAll
     static void finish() {

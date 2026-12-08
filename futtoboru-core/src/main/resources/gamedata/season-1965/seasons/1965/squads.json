@@ -110,9 +110,9 @@
     "ground": "club-atletico-independiente-ground",
     "currency": "ars-mn",
     "balance": 11635000,
-    "wageBill": 43631000,
+    "wageBill": 33935000,
     "socios": 58200,
-    "manager": "manuel-giudice-1919",
+    "manager": "manuel-giudice-1917",
     "president": "herminio-sande-1922",
     "fame": {
       "roberto-ferreiro-1935": {
@@ -520,9 +520,9 @@
     "ground": "banfield-athletic-club-ground",
     "currency": "ars-mn",
     "balance": 12179000,
-    "wageBill": 45669000,
+    "wageBill": 35520000,
     "socios": 60900,
-    "manager": "julio-cesar-caruso-1915",
+    "manager": "benicio-jose-acosta-u",
     "president": "fermin-ayala-1922",
     "fame": {
       "oscar-calics-1939": {
@@ -661,7 +661,7 @@
     "ground": "boca-juniors-ground",
     "currency": "ars-mn",
     "balance": 11646000,
-    "wageBill": 43672000,
+    "wageBill": 33967000,
     "socios": 58200,
     "manager": "aristobulo-deambrossi-1917",
     "president": "rodolfo-sued-1923",
@@ -932,7 +932,7 @@
     "balance": 6031000,
     "wageBill": 24124000,
     "socios": 25100,
-    "manager": "nestor-fabian-pereyra-1908",
+    "manager": "juan-jose-pizzuti-1927",
     "president": "bartolome-pellegrini-1900"
   },
   {
@@ -1119,7 +1119,7 @@
     "balance": 6367000,
     "wageBill": 25466000,
     "socios": 26500,
-    "manager": "vicente-ledesma-1918",
+    "manager": "luis-raul-cardoso-u",
     "president": "raul-alberto-costa-1901"
   },
   {
@@ -1299,9 +1299,9 @@
     "ground": "club-atletico-huracan-ground",
     "currency": "ars-mn",
     "balance": 11141000,
-    "wageBill": 41778000,
+    "wageBill": 32494000,
     "socios": 55700,
-    "manager": "ruben-pereyra-1923",
+    "manager": "ernesto-bernardo-cucchiaroni-u",
     "president": "atilio-barrionuevo-1912",
     "fame": {
       "hector-facundo-1937": {
@@ -1649,7 +1649,7 @@
     "ground": "estudiantes-la-plata-ground",
     "currency": "ars-mn",
     "balance": 13011000,
-    "wageBill": 48789000,
+    "wageBill": 37947000,
     "socios": 65100,
     "manager": "osvaldo-zubeldia-1926",
     "president": "mario-etchegaray-1919"
@@ -1851,7 +1851,7 @@
     "ground": "ferro-carril-oeste-ground",
     "currency": "ars-mn",
     "balance": 12913000,
-    "wageBill": 48422000,
+    "wageBill": 37662000,
     "socios": 64600,
     "manager": "pedro-dellacha-1924",
     "president": "aldo-palumbo-1921"
@@ -2025,7 +2025,7 @@
     "balance": 6570000,
     "wageBill": 26279000,
     "socios": 27400,
-    "manager": "jose-fontana-1911",
+    "manager": "alejandro-galan-u",
     "president": "anibal-ernesto-zarate-1901"
   },
   {
@@ -2230,9 +2230,9 @@
     "ground": "newells-old-boys-ground",
     "currency": "ars-mn",
     "balance": 12529000,
-    "wageBill": 46984000,
+    "wageBill": 36543000,
     "socios": 62600,
-    "manager": "ubaldo-ledesma-1914",
+    "manager": "geronimo-diaz-u",
     "president": "walter-castro-1912",
     "fame": {
       "raul-belen-1931": {
@@ -2428,9 +2428,9 @@
     "ground": "platense-ground",
     "currency": "ars-mn",
     "balance": 12263000,
-    "wageBill": 45985000,
+    "wageBill": 35766000,
     "socios": 61300,
-    "manager": "pascual-marino-1925",
+    "manager": "antonio-faldutti-u",
     "president": "juan-carlos-montenegro-1918"
   },
   {
@@ -2575,9 +2575,9 @@
     "ground": "racing-club-avellaneda-ground",
     "currency": "ars-mn",
     "balance": 12417000,
-    "wageBill": 46563000,
+    "wageBill": 36216000,
     "socios": 62100,
-    "manager": "gabriel-pontoni-1925",
+    "manager": "jose-garcia-perez-1921",
     "president": "santiago-saccol-1899",
     "fame": {
       "roberto-perfumo-1942": {
@@ -2742,7 +2742,7 @@
     "ground": "river-plate-buenos-aires-ground",
     "currency": "ars-mn",
     "balance": 12938000,
-    "wageBill": 48519000,
+    "wageBill": 37737000,
     "socios": 64700,
     "manager": "renato-cesarini-1916",
     "president": "atilio-sosa-1906",
@@ -2951,7 +2951,7 @@
     "ground": "rosario-central-ground",
     "currency": "ars-mn",
     "balance": 10979000,
-    "wageBill": 41170000,
+    "wageBill": 32021000,
     "socios": 54900,
     "manager": "jose-damico-1914",
     "president": "bernardo-roldan-1906",
@@ -3093,9 +3093,9 @@
     "ground": "san-lorenzo-de-almagro-ground",
     "currency": "ars-mn",
     "balance": 12333000,
-    "wageBill": 46251000,
+    "wageBill": 35973000,
     "socios": 61700,
-    "manager": "hector-morales-1913",
+    "manager": "nicolas-palma-u",
     "president": "ricardo-soriva-1922",
     "fame": {
       "raul-paez-1937": {
@@ -3282,7 +3282,7 @@
     "ground": "velez-sarsfield-ground",
     "currency": "ars-mn",
     "balance": 12950000,
-    "wageBill": 48564000,
+    "wageBill": 37772000,
     "socios": 64800,
     "manager": "jorge-ismael-ruiz-1911",
     "president": "jose-amalfitani-1909",
@@ -3512,7 +3512,7 @@
     "ground": "all-boys-ground",
     "currency": "ars-mn",
     "balance": 11615000,
-    "wageBill": 43556000,
+    "wageBill": 33877000,
     "socios": 58100,
     "manager": "roberto-caceres-1921",
     "president": "oscar-cuello-1899"
@@ -4572,7 +4572,7 @@
     "ground": "colon-santa-fe-ground",
     "currency": "ars-mn",
     "balance": 11798000,
-    "wageBill": 44243000,
+    "wageBill": 34411000,
     "socios": 59000,
     "manager": "jacinto-aguirre-1919",
     "president": "italo-pedro-gimenez-1903"
@@ -5223,7 +5223,7 @@
     "ground": "club-deportivo-moron-ground",
     "currency": "ars-mn",
     "balance": 13102000,
-    "wageBill": 49132000,
+    "wageBill": 38214000,
     "socios": 65500,
     "manager": "mario-alfredo-aranda-1908",
     "president": "hugo-armando-rivero-1903"
@@ -6308,7 +6308,7 @@
     "ground": "club-atletico-los-andes-ground",
     "currency": "ars-mn",
     "balance": 11490000,
-    "wageBill": 43087000,
+    "wageBill": 33512000,
     "socios": 57400,
     "manager": "hilario-vazquez-1927",
     "president": "nicolas-cisneros-1922"
@@ -6742,7 +6742,7 @@
     "ground": "quilmes-cricket-club-ground",
     "currency": "ars-mn",
     "balance": 12247000,
-    "wageBill": 45925000,
+    "wageBill": 35719000,
     "socios": 61200,
     "manager": "roque-moretti-1913",
     "president": "anibal-ernesto-iturralde-1903"
@@ -8685,7 +8685,7 @@
     "ground": "estudiantes-buenos-aires-ground",
     "currency": "ars-mn",
     "balance": 12993000,
-    "wageBill": 48723000,
+    "wageBill": 37896000,
     "socios": 65000,
     "manager": "fabian-perez-1910",
     "president": "ramon-gallo-1913"
@@ -14544,7 +14544,7 @@
     "ground": "general-mitre-sarandi-1965-ground",
     "currency": "ars-mn",
     "balance": 10963000,
-    "wageBill": 41111000,
+    "wageBill": 31975000,
     "socios": 54800,
     "manager": "pedro-pablo-crespo-1915",
     "president": "rodolfo-anselmo-nieva-1921"

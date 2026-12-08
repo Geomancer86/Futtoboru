@@ -106,7 +106,7 @@ final class MonthView {
         if (listMode) {
             left.add(list(cells, save, skin, onMatch)).growX().row();
         } else {
-            left.add(grid(cells, selected, skin, onDay, onMatch)).growX().row();
+            left.add(grid(cells, selected, skin, onDay, onMatch, save)).growX().row();
             left.add(legend()).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("sm")).row();
             VisLabel hint = new WrapLabel(text(hintKey), UiTheme.style("label.small"));
             hint.setColor(UiTheme.color("text.muted"));
@@ -162,6 +162,12 @@ final class MonthView {
      */
     static VisTable grid(List<CalendarData.Cell> cells, LocalDate selected, ShellSkin skin, Consumer<LocalDate> onDay,
             Consumer<Match> onMatch) {
+        return grid(cells, selected, skin, onDay, onMatch, null);
+    }
+
+    /** The month's grid; POL-KICKOFF-LIGHT: {@code save} (null: none) marks a fixture that runs into the dusk. */
+    static VisTable grid(List<CalendarData.Cell> cells, LocalDate selected, ShellSkin skin, Consumer<LocalDate> onDay,
+            Consumer<Match> onMatch, SaveGame save) {
         VisTable grid = new VisTable();
         grid.setName(GRID_NAME);
         grid.defaults().uniformX().expandX().fill().minWidth(UiTheme.space("none")).pad(UiTheme.space("xxs"));
@@ -175,14 +181,14 @@ final class MonthView {
                 grid.row();
             }
             // QOL2-U4: fixed row height: a cell shows at most ROWS compact lines, so the month always fits the panel
-            grid.add(dayCell(cells.get(i), selected, skin, onDay, onMatch)).top().left()
+            grid.add(dayCell(cells.get(i), selected, skin, onDay, onMatch, save)).top().left()
                     .height(UiTheme.size("calendar.day.h")).maxHeight(UiTheme.size("calendar.day.h"));
         }
         return grid;
     }
 
     private static VisTable dayCell(CalendarData.Cell cell, LocalDate selected, ShellSkin skin,
-            Consumer<LocalDate> onDay, Consumer<Match> onMatch) {
+            Consumer<LocalDate> onDay, Consumer<Match> onMatch, SaveGame save) {
         VisTable table = new VisTable();
         table.align(Align.topLeft);
         table.pad(UiTheme.space("xs"));
@@ -218,9 +224,24 @@ final class MonthView {
                 }
             }
         }
-        if (!tags.isEmpty()) {
-            table.add(FixtureTagBadge.badges(tags)).right().minWidth(UiTheme.space("none"))
-                    .prefWidth(UiTheme.space("none"));
+        // POL-KICKOFF-LIGHT: a fixture whose kick-off runs past sunset into a light the referee may stop for
+        String dusk = null;
+        for (CalendarData.Entry entry : cell.entries()) {
+            String why = lateLightTip(save, entry.match());
+            if (why != null) {
+                dusk = why;
+            }
+        }
+        if (!tags.isEmpty() || dusk != null) {
+            VisTable marks = new VisTable();
+            if (!tags.isEmpty()) {
+                marks.add(FixtureTagBadge.badges(tags)).right().minWidth(UiTheme.space("none"))
+                        .prefWidth(UiTheme.space("none"));
+            }
+            if (dusk != null) {
+                marks.add(lateLightMark(dusk)).right().padLeft(UiTheme.space("xxs"));
+            }
+            table.add(marks).right().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"));
         }
         // QOL2-U4: compact lines: fixtures one line each, every letter of the day folded into one small marker
         List<CalendarData.Entry> lines = new java.util.ArrayList<>();
@@ -431,8 +452,11 @@ final class MonthView {
         if ("schedule_rearranged".equals(key)) {
             boolean flood = Postponements.Cause.FLOOD.id.equals(match.getPostponedWhy());
             // W-10b: a match put off for a death at a club says so
+            // ENG-DARKSTOP: a meeting stopped for bad light is replayed
             String why = text(flood ? "schedule_why_flood"
-                    : "bereavement".equals(match.getPostponedWhy()) ? "schedule_why_bereavement" : "schedule_why_frost");
+                    : "bereavement".equals(match.getPostponedWhy()) ? "schedule_why_bereavement"
+                    : com.rndmodgames.futtoboru.engine.simulation.DarkStops.WHY.equals(match.getPostponedWhy())
+                            ? "schedule_why_darkness" : "schedule_why_frost");
             return FriendlyArranger.fill(text(key), GameFormat.mediumDate(match.getPostponedFrom().toLocalDate()), why);
         }
         return text(key);
@@ -571,6 +595,10 @@ final class MonthView {
         if (!tags.isEmpty()) {
             lines.add(FixtureTagBadge.badges(tags)).left().growX().minWidth(UiTheme.space("none")).row();
         }
+        String dusk = lateLightTip(save, entry.match()); // POL-KICKOFF-LIGHT
+        if (dusk != null) {
+            lines.add(lateLightMark(dusk)).left().row();
+        }
         String where = neutralGround(entry.match(), save);
         VisLabel state = new WrapLabel(where != null ? where : stateText(entry.match()), UiTheme.style("label.small"));
         state.setColor(UiTheme.color("text.secondary"));
@@ -588,6 +616,38 @@ final class MonthView {
             });
         }
         return row;
+    }
+
+    /** POL-KICKOFF-LIGHT: the name of the small "late light" mark on a day or a fixture row */
+    static final String LATE_LIGHT = "late-light";
+
+    /**
+     * POL-KICKOFF-LIGHT: the tooltip of a fixture's "late light" mark ("Late light: sunset 15:52; the light may fail
+     * (4 stars)"), or null when the fixture does not run into the dusk (or no save, played, an evening under lamps).
+     */
+    static String lateLightTip(SaveGame save, Match match) {
+        if (save == null || match == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.system.data.GameData data = com.rndmodgames.futtoboru.system.DatabaseLoader
+                .getInstance().getGameData();
+        com.rndmodgames.futtoboru.engine.grounds.KickOffLight.Reading r = com.rndmodgames.futtoboru.engine.grounds
+                .KickOffLight.of(data != null ? data.atmosphere() : null, save, match);
+        if (!com.rndmodgames.futtoboru.engine.grounds.KickOffLight.lateLight(r)) {
+            return null;
+        }
+        return LanguageModLoader.format("calendar_late_light_tip", com.rndmodgames.futtoboru.tables.recruitment
+                .PerceptionStars.withText(com.rndmodgames.futtoboru.engine.grounds.KickOffLight.line(r),
+                        com.rndmodgames.futtoboru.engine.grounds.KickOffLight.stars(r)));
+    }
+
+    /** POL-KICKOFF-LIGHT: the small "late light" word in the warning colour, its why on hover */
+    private static VisLabel lateLightMark(String tip) {
+        VisLabel mark = new WrapLabel(text("calendar_late_light"), UiTheme.style("label.small"));
+        mark.setName(LATE_LIGHT);
+        mark.setColor(UiTheme.color("state.warning"));
+        UiTooltips.tipText(mark, tip);
+        return mark;
     }
 
     /** P2-14: "v Bolton (at Kennington Oval)" for a cup tie at a neutral ground, else null */

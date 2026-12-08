@@ -1317,6 +1317,11 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(), newDate.toLocalDate(),
                 messageManager != null ? messageManager::deliverMessage : null));
 
+        // MONEY-EVENTS: a club's dated real grant or loan reaches its balance, and a loan its yearly repayment
+        step("money.events", () -> com.rndmodgames.futtoboru.engine.finances.MoneyEvents.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(),
+                messageManager != null ? messageManager::deliverMessage : null));
+
         // Update Job Openings (v1.0)
         if (gameInstance.getJobManager() != null) {
             step("jobs.openings", gameInstance.getJobManager()::updateJobOpenings);
@@ -1452,6 +1457,9 @@ public class FuttoboruGameEngine {
         // DEL-01a: Mondays, unhappy supporters petition the committee (AI clubs answer at once); old petitions lapse
         step("supporters.petitions", () -> com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // POL-DARKGATE: a stopped match's gate the secretary left unanswered: the committee's choice is taken
+        step("darkgate.lapse", () -> com.rndmodgames.futtoboru.engine.finances.DarkGates.daily(
+                gameInstance.getCurrentGame(), newDate));
 
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date

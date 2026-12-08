@@ -479,6 +479,8 @@ public final class PlayerBot {
                 }
             } else if (type.equals(com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.MSG_PETITION)) {
                 answerPetition(g, m); // DEL-01a: hear them, promise, or stand firm
+            } else if (type.equals(com.rndmodgames.futtoboru.engine.finances.DarkGates.MSG_LETTER)) {
+                answerDarkGate(g, m); // POL-DARKGATE: keep the gate, hand it back, or pass-out checks
             } else if (type.equals(com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.MSG_APPLICANTS)) {
                 engageTrainer(g); // TRN-01: engage one of the applicants
             } else if (type.startsWith("COMMITTEE_")) {
@@ -553,6 +555,24 @@ public final class PlayerBot {
                     engine().getMessageManager())) {
                 pulled("treatment");
             }
+        }
+    }
+
+    /** POL-DARKGATE, DarkGateLetterActions: the committee's choice, now and then a seeded other. */
+    void answerDarkGate(SaveGame g, Message m) {
+        Match match = com.rndmodgames.futtoboru.engine.finances.DarkGates.ofLetter(g, m);
+        Club home = match != null ? g.getClubById(match.getHomeClubId()) : null;
+        if (home == null || !match.getDarkGate().isOpen()) {
+            return;
+        }
+        var p = com.rndmodgames.futtoboru.engine.finances.DarkGates.advise(g, match, home);
+        RandomSource r = dice("darkgate:" + m.getId());
+        if (r.nextDouble() < strategy.leverChance) {
+            var all = com.rndmodgames.futtoboru.engine.finances.DarkGates.Policy.values();
+            p = all[r.nextInt(all.length)];
+        }
+        if (com.rndmodgames.futtoboru.engine.finances.DarkGates.choose(g, match, home, p, g.getGameDate(), false)) {
+            pulled("darkgate");
         }
     }
 

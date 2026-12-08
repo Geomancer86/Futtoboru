@@ -194,6 +194,15 @@ public class FriendlyArranger {
      * @return the proposed match, or null when {@link #check} refuses it
      */
     public Match propose(Club own, Club opponent, LocalDate date, boolean atHome) {
+        return propose(own, opponent, date, atHome, (java.time.LocalTime) null);
+    }
+
+    /**
+     * POL-KICKOFF-LIGHT: the same invitation at the kick-off the secretary picked ({@code kickOff}, one of
+     * {@link com.rndmodgames.futtoboru.engine.grounds.KickOffLight#CHOICES}); null or a lit weekday evening: the
+     * usual one.
+     */
+    public Match propose(Club own, Club opponent, LocalDate date, boolean atHome, java.time.LocalTime kickOff) {
         Reason reason = check(own, opponent, date);
         if (reason != Reason.NONE) {
             Log.info(Log.ENGINE_SCHEDULING, "FriendlyArranger", "Friendly not proposed: " + reason);
@@ -207,6 +216,10 @@ public class FriendlyArranger {
         match.setProposeDateTime(game().getGameDate());
         match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.Floodlights.kickOff(atHome ? own : opponent,
                 date)); // ECO-14: a lit ground's weekday friendly is an evening match
+        if (kickOff != null && com.rndmodgames.futtoboru.engine.grounds.KickOffLight.settable(atHome ? own : opponent,
+                date)) {
+            match.setMatchDateTime(date.atTime(kickOff)); // POL-KICKOFF-LIGHT: the secretary's time
+        }
         match.setIsProposed(true);
         match.setIsAccepted(false);
         // FC-01b: the manager's own offers carry terms too, from the visitors' figures (stream apart)
@@ -373,6 +386,9 @@ public class FriendlyArranger {
                 answerBy != null ? formatDate(answerBy.atStartOfDay()) : "")
                 + ExhibitionLetters.offerLine(DatabaseLoader.getInstance().getGameData(), match, from) // E-05 S11
                 + GalaArranger.offerLine(DatabaseLoader.getInstance().getGameData(), match, from) // GALA-01
+                + com.rndmodgames.futtoboru.engine.grounds.KickOffLight.letterLine( // POL-KICKOFF-LIGHT
+                        com.rndmodgames.futtoboru.engine.grounds.KickOffLight.of(FixtureOffers.atmosphere(), game(),
+                                match), match.getMatchDateTime())
                 + com.rndmodgames.futtoboru.engine.finances.GateBook.expectedLine(match)); // FC-01c
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -713,8 +729,8 @@ public class FriendlyArranger {
                 match.setHomeClubId(atHome ? own.getId() : opponent.getId());
                 match.setAwayClubId(atHome ? opponent.getId() : own.getId());
                 match.setProposeDateTime(g.getGameDate());
-                match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.Floodlights.kickOff(
-                        atHome ? own : opponent, day)); // ECO-14
+                match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.KickOffLight.aiKickOff(
+                        FixtureOffers.atmosphere(), atHome ? own : opponent, day)); // ECO-14, POL-KICKOFF-LIGHT
                 match.setIsProposed(false);
                 match.setIsAccepted(true);
                 com.rndmodgames.futtoboru.engine.finances.GateBook.fix(g, match); // FC-01c

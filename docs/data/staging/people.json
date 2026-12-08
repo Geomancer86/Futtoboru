@@ -11029,6 +11029,18 @@
     "notes": "R-178: birth 1938-03-07 from Wikidata Q4706422 (exact English label, footballer, club in his Wikidata club list matching: Dundee). Named in: press-1964-0425-scottish-cup-final-rangers-dundee. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
+    "id": "alan-cousin-1938-2",
+    "firstName": "Alan",
+    "lastName": "Cousin",
+    "born": "1938-03-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Cousin"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Alan Cousin' named for hibernian in 1965-66. Evidence: named in the hibernian line-up on londonhearts.com full match pages in: 1966-01-01, 1966-02-21; also a scorer on the Wikipedia 1965-66 Hibernian season page. born 1938-03-07 on his own article (https://en.wikipedia.org/wiki/Alan_Cousin). {SQ6566 hibernian Alan Cousin}"
+  },
+  {
     "id": "alan-cross-1944",
     "firstName": "Alan",
     "lastName": "Cross",
@@ -11400,6 +11412,18 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for york-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 14.8 (START65-02)."
+  },
+  {
+    "id": "alan-gordon-1865",
+    "firstName": "Alan",
+    "lastName": "Gordon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Alan Gordon' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-08-14, 1965-09-18, 1965-10-09. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 heart-of-midlothian Alan Gordon}"
   },
   {
     "id": "alan-gordon-1944",
@@ -21514,6 +21538,18 @@
     "notes": "R-344: named in the 2025-26 squad table of girona-fc (https://en.wikipedia.org/wiki/2025%E2%80%9326_Girona_FC_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read)."
   },
   {
+    "id": "alejandro-galan-u",
+    "firstName": "Alejandro",
+    "lastName": "Galán",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Alejandro \"Jim López\" Galán', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1907: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Gimnasia (La Plata)'s 1965 coach); the birth year 1907 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (alejandro-galan-1907 -> -u)."
+  },
+  {
     "id": "alejandro-garnacho-2004",
     "firstName": "Alejandro",
     "lastName": "Garnacho",
@@ -23779,19 +23815,6 @@
       "https://en.wikipedia.org/wiki/1994_Scottish_Cup_final"
     ],
     "notes": "R-225: Dundee United's right-back in the 1994 Scottish Cup final (staged R-225 event); the Wikidata query returned no match for the exact name within the window, so no birth: 1865 placeholder (Burnley precedent)."
-  },
-  {
-    "id": "alex-clunie-1932",
-    "firstName": "Alex",
-    "lastName": "Clunie",
-    "born": "1932-10-15",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
   },
   {
     "id": "alex-condie-1865",
@@ -27656,11 +27679,12 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Willoughby",
       "https://www.wikidata.org/wiki/Q4717993",
       "https://en.wikipedia.org/wiki/1963_Scottish_League_Cup_final",
       "https://en.wikipedia.org/wiki/1965_Scottish_League_Cup_final"
     ],
-    "notes": "R-178: birth 1944-09-17 from Wikidata Q4717993 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1963-1026-scottish-league-cup-final-rangers-morton; press-1965-1023-scottish-league-cup-final-celtic-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-178: birth 1944-09-17 from Wikidata Q4717993 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1963-1026-scottish-league-cup-final-rangers-morton; press-1965-1023-scottish-league-cup-final-celtic-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man alex-willoughby-1944-2 (placed at rangers in 1965-66): same name, same full birth date 1944-09-17. Birth source: https://en.wikipedia.org/wiki/Alex_Willoughby (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Alex Willoughby' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28, 1965-11-13, 1966-03-12; Rangers XI of the 1965 League Cup final (Wikipedia); his article season table: 34 apps, 12 goals in 1965-66. born 1944-09-17 on his own article (https://en.wikipedia.org/wiki/Alex_Willoughby). {SQ6566 rangers Alex Willoughby}"
   },
   {
     "id": "alex-wilson-1865",
@@ -51658,6 +51682,19 @@
     "notes": "R-377: named in the 2025-26 squad table of dynamo-kyiv (https://en.wikipedia.org/wiki/2025%E2%80%9326_FC_Dynamo_Kyiv_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this article title or exact English label had a club list holding the club (or two different births, or none). Country = the nation of the club (nationality not read)."
   },
   {
+    "id": "angel-tulio-zof-1928",
+    "firstName": "Ángel Tulio",
+    "lastName": "Zof",
+    "born": "1928-07-08",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://es.wikipedia.org/wiki/%C3%81ngel_Tulio_Zof"
+    ],
+    "notes": "Director tecnico of newells-old-boys from 13 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 13 de junio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1923: placeholder (D30). [RP-ARG65M2 Ángel Tulio Zof] VERIFY-STAFF65b: identity checked on his own es.wikipedia article https://es.wikipedia.org/wiki/%C3%81ngel_Tulio_Zof reached by a link; Ángel Tulio Zof, b. 1928-07-08 Rosario; the es article lists Newell's Old Boys (1965-67), debut 13 June 1965 (reached from the Newell's Anexo). Birth 1928-07-08 replaces the seeded placeholder; id year corrected from angel-tulio-zof-1923."
+  },
+  {
     "id": "angel-uribe-1937",
     "firstName": "Ángel",
     "lastName": "Uribe",
@@ -56089,6 +56126,18 @@
     "notes": "R-108: named in the es.wikipedia XI / league page for Real Unión 1924; Real Unión 1927 (as printed). No birth read (no unique Wikidata footballer match with his club): 1865 placeholder."
   },
   {
+    "id": "antonio-faldutti-u",
+    "firstName": "Antonio",
+    "lastName": "Faldutti",
+    "born": "1926",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of platense in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Antonio Faldutti', 18 de abril de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1926: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (the es Independiente Anexo prints a Faldutti for 1966-67 as a red link: no article); the birth year 1926 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (antonio-faldutti-1926 -> -u)."
+  },
+  {
     "id": "antonio-fayenz-1899",
     "firstName": "Antonio",
     "lastName": "Fayenz",
@@ -56525,6 +56574,18 @@
       "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup_squads"
     ],
     "notes": "R-112: 1930 World Cup squad of Peru (DF, club printed 'Tarapacá Ferroviario'). Birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "antonio-mario-imbelloni-u",
+    "firstName": "Antonio Mario",
+    "lastName": "Imbelloni",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-independiente from 25 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 25 de mayo de 1965 to 29 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1908: placeholder (D30). [RP-ARG65M2 Antonio Mario Imbelloni] VERIFY-STAFF65b: identity NOT confirmed (not on the es Independiente Anexo, no article reached); the birth year 1908 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (antonio-mario-imbelloni-1908 -> -u)."
   },
   {
     "id": "antonio-marques-sporting-1865",
@@ -59322,19 +59383,6 @@
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
     ],
     "notes": "Defender 4 apps 1891-92. Possibly archibald-ferguson-1863: not established. Ardwick season table (Wikipedia). Nationality guessed from the name where not sourced. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
-  },
-  {
-    "id": "archie-ford-1942",
-    "firstName": "Archie",
-    "lastName": "Ford",
-    "born": "1942-11-23",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
   },
   {
     "id": "archie-freebairn-1865",
@@ -77874,6 +77922,18 @@
     "notes": "R-211: birth 1959-06-12 from Wikidata Q817291 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
   },
   {
+    "id": "benicio-jose-acosta-u",
+    "firstName": "Benicio José",
+    "lastName": "Acosta",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of banfield-athletic-club in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Benicio José Acosta', 18 de abril de 1965 to 4 de julio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1914: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (the es 'Benicio Acosta' article lists Banfield 1960-62 and 1964, Chacarita 1963, Tigre in 1965: not Banfield or Chacarita in 1965, so not tied); the birth year 1914 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (benicio-jose-acosta-1914 -> -u)."
+  },
+  {
     "id": "benie-traore-fc-basel-1865",
     "firstName": "Bénie",
     "lastName": "Traoré",
@@ -84178,6 +84238,18 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=234"
     ],
     "notes": "R-171: birth 1938-03-23 from Wikidata Q828189 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1959-0527-netherlands-v-scotland; press-1959-0603-portugal-v-scotland; press-1959-1104-scotland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "bertie-auld-1938-2",
+    "firstName": "Bertie",
+    "lastName": "Auld",
+    "born": "1938-03-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bertie_Auld"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Bertie Auld' named for celtic in 1965-66. Evidence: named in the celtic line-up on londonhearts.com full match pages in: 1966-03-05; also in the Celtic XI of the 1966 Scottish Cup final replay (Wikipedia). born 1938-03-23 on his own article (https://en.wikipedia.org/wiki/Bertie_Auld). {SQ6566 celtic Bertie Auld}"
   },
   {
     "id": "bertie-black-1934",
@@ -101770,19 +101842,6 @@
     "notes": "Generated filler for wolverhampton-wanderers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 75.0 (START65-02)."
   },
   {
-    "id": "bob-martin-1935",
-    "firstName": "Bob",
-    "lastName": "Martin",
-    "born": "1935-06-16",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
-  },
-  {
     "id": "bob-mason-1865",
     "firstName": "Bob",
     "lastName": "Mason",
@@ -104121,19 +104180,6 @@
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at middlesbrough in 1929-30; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "bobby-bryceland-1933",
-    "firstName": "Bobby",
-    "lastName": "Bryceland",
-    "born": "1933-09-28",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
-  },
-  {
     "id": "bobby-burns-1865",
     "firstName": "Bobby",
     "lastName": "Burns",
@@ -104344,19 +104390,6 @@
     "notes": "R-261: 2006 FIFA World Cup squad of United States (shirt 15, MF; club Reading (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
   },
   {
-    "id": "bobby-cooke-1944",
-    "firstName": "Bobby",
-    "lastName": "Cooke",
-    "born": "1944-05-01",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
-  },
-  {
     "id": "bobby-corbett-1922",
     "firstName": "Bobby",
     "lastName": "Corbett",
@@ -104484,19 +104517,6 @@
     "notes": "Generated filler for bradford-park-avenue 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 18.0 (START65-02)."
   },
   {
-    "id": "bobby-darling-1946",
-    "firstName": "Bobby",
-    "lastName": "Darling",
-    "born": "1946-08-26",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
-  },
-  {
     "id": "bobby-davidson-1913",
     "firstName": "Bobby",
     "lastName": "Davidson",
@@ -104558,19 +104578,6 @@
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
     "notes": "SQ6566-DATA (RP-H08): 'Bobby Duncan' named for stirling-albion-fc in 1965-66. Evidence: named in the stirling-albion-fc line-up on londonhearts in: 1966-04-23. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 stirling-albion-fc Bobby Duncan}"
-  },
-  {
-    "id": "bobby-duncan-1943",
-    "firstName": "Bobby",
-    "lastName": "Duncan",
-    "born": "1943-04-28",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
   },
   {
     "id": "bobby-evans-1913",
@@ -105574,19 +105581,6 @@
       "https://en.wikipedia.org/wiki/1975_Football_League_Cup_final"
     ],
     "notes": "R-198: birth 1955-04-13 from Wikidata Q4935350 (exact English label, footballer, a club of the match in his Wikidata club list: Aston Villa 1974-75). Country is the nation of his club or national side (nationality not read). Seen at: Aston Villa 1974-75."
-  },
-  {
-    "id": "bobby-mcfadzean-1935",
-    "firstName": "Bobby",
-    "lastName": "McFadzean",
-    "born": "1935-09-12",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
   },
   {
     "id": "bobby-mcfarlane-doncaster-rovers-1865",
@@ -106806,10 +106800,12 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Watson_(footballer)",
       "https://www.wikidata.org/wiki/Q4935704",
-      "https://en.wikipedia.org/wiki/1966_Scottish_Cup_final"
+      "https://en.wikipedia.org/wiki/1966_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/Bobby_Watson_(footballer"
     ],
-    "notes": "R-178: birth 1946-05-15 from Wikidata Q4935704 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1966-0423-scottish-cup-final-rangers-celtic; press-1966-0427-scottish-cup-final-replay-rangers-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-178: birth 1946-05-15 from Wikidata Q4935704 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1966-0423-scottish-cup-final-rangers-celtic; press-1966-0427-scottish-cup-final-replay-rangers-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man bobby-watson-1946-2 (placed at rangers in 1965-66): same name, same full birth date 1946-05-15. Birth source: https://en.wikipedia.org/wiki/Bobby_Watson_(footballer) (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Bobby Watson' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28, 1965-11-13; Rangers XI of the 1966 Scottish Cup final and replay (Wikipedia). born 1946-05-15 on his own article (https://en.wikipedia.org/wiki/Bobby_Watson_(footballer). {SQ6566 rangers Bobby Watson}"
   },
   {
     "id": "bobby-weale-1903",
@@ -136795,6 +136791,18 @@
     "notes": "R-162: birth 1933-06-10, birthplace England from Wikidata Q5145147 (exact English label, footballer, club in his Wikidata club list)."
   },
   {
+    "id": "colin-grant-1865",
+    "firstName": "Colin",
+    "lastName": "Grant",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Colin Grant' named for hibernian in 1965-66. Evidence: named in the hibernian line-up on londonhearts.com full match pages in: 1966-02-21; also a scorer on the Wikipedia 1965-66 Hibernian season page (match table, 'Grant'). no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hibernian Colin Grant}"
+  },
+  {
     "id": "colin-green-1942",
     "firstName": "Colin",
     "lastName": "Green",
@@ -137453,6 +137461,18 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=290"
     ],
     "notes": "R-183: birth 1947-05-10 from Wikidata Q2481601 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1968-1016-denmark-v-scotland; press-1969-0503-wales-v-scotland; press-1969-0506-scotland-v-northern-ireland; press-1969-0921-republic-of-ireland-v-scotland; press-1970-0418-northern-ireland-v-scotland; press-1970-0422-scotland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "colin-stein-1947-2",
+    "firstName": "Colin",
+    "lastName": "Stein",
+    "born": "1947-05-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colin_Stein"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Colin Stein' named for hibernian in 1965-66. Evidence: scorer (linked) in the match table of the Wikipedia 1965-66 Hibernian season page. born 1947-05-10 on his own article (https://en.wikipedia.org/wiki/Colin_Stein). {SQ6566 hibernian Colin Stein}"
   },
   {
     "id": "colin-storey-1944",
@@ -153558,6 +153578,18 @@
     "notes": "R-211: birth 1960-08-06 from Wikidata Q552132 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85; Liverpool 1983-84."
   },
   {
+    "id": "david-hogg-1865",
+    "firstName": "David",
+    "lastName": "Hogg",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'David Hogg' named for hibernian in 1965-66. Evidence: named in the hibernian line-up on londonhearts.com full match pages in: 1966-01-01 (printed 'David Hogg'); also a scorer ('Hogg') on the Wikipedia 1965-66 Hibernian season page. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hibernian David Hogg}"
+  },
+  {
     "id": "david-holdsworth-1968",
     "firstName": "David",
     "lastName": "Holdsworth",
@@ -155804,6 +155836,7 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941)",
       "https://www.wikidata.org/wiki/Q5238733",
       "https://www.londonhearts.com/scotland/games/19631012.html",
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
@@ -155818,9 +155851,10 @@
       "https://en.wikipedia.org/wiki/1965_Scottish_League_Cup_final",
       "https://en.wikipedia.org/wiki/1966_Scottish_League_Cup_final",
       "https://en.wikipedia.org/wiki/1967_European_Cup_Winners%27_Cup_final",
-      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Rangers_F.C._season"
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941"
     ],
-    "notes": "R-178: birth 1941-03-11 from Wikidata Q5238733 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1963-0504-scottish-cup-final-rangers-celtic; press-1963-0515-scottish-cup-final-replay-rangers-celtic; press-1963-1012-northern-ireland-v-scotland; press-1963-1026-scottish-league-cup-final-rangers-morton; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). Merged duplicate dave-provan-1941. R-183: birth 1941-03-11 from Wikidata Q5238733 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1966-1029-scottish-league-cup-final-rangers-celtic; press-1967-0531-cup-winners-cup-final-bayern-munich-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-178: birth 1941-03-11 from Wikidata Q5238733 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1963-0504-scottish-cup-final-rangers-celtic; press-1963-0515-scottish-cup-final-replay-rangers-celtic; press-1963-1012-northern-ireland-v-scotland; press-1963-1026-scottish-league-cup-final-rangers-morton; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). Merged duplicate dave-provan-1941. R-183: birth 1941-03-11 from Wikidata Q5238733 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1966-1029-scottish-league-cup-final-rangers-celtic; press-1967-0531-cup-winners-cup-final-bayern-munich-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man dave-provan-1941 (placed at rangers in 1965-66): same name (names differ in print: 'Dave' / 'David', same surname), same full birth date 1941-03-11. Birth source: https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941) (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Dave Provan' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28, 1965-11-13, 1966-03-12; Rangers XI of the 1965 League Cup final and the 1966 Scottish Cup final (Wikipedia); therangersarchives.co.uk season summary 1965-66 names Davie Provan (33 league apps). born 1941-03-11 on his own article (https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941). {SQ6566 rangers Dave Provan}"
   },
   {
     "id": "david-pugh-1865",
@@ -158120,19 +158154,6 @@
     "notes": "R-598: birth 1906-01-09 from Wikidata (SPARQL, full p:P54/ps:P54 statement for tottenham-hotspur 1931-1934, exact name + club in his club list). Nationality defaults to England unless a page prints one."
   },
   {
-    "id": "davie-cooke-1944",
-    "firstName": "Davie",
-    "lastName": "Cooke",
-    "born": "1944-01-27",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
-  },
-  {
     "id": "davie-cooper-1956",
     "firstName": "Davie",
     "lastName": "Cooper",
@@ -158610,6 +158631,18 @@
       "https://en.wikipedia.org/wiki/Davie_Whiteford"
     ],
     "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "davie-wilson-1937",
+    "firstName": "Davie",
+    "lastName": "Wilson",
+    "born": "1937",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Davie Wilson' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28; Rangers XI of the 1965 League Cup final and the 1966 Scottish Cup final (Wikipedia). his article gives no single birth date (seen: 1937-01-10 (own article Davie_Wilson, infobox/lead/categories; the infobox adds that most sources give 1939, so not used)); year 1937 is a placeholder (D30). {SQ6566 rangers Davie Wilson}"
   },
   {
     "id": "davie-wilson-1939",
@@ -171001,19 +171034,6 @@
     "notes": "R-183: birth 1949-08-09 from Wikidata Q1647087 (exact English label, footballer, club in his Wikidata club list: Manchester United). Named in: press-1969-0921-republic-of-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
-    "id": "don-graham-1946",
-    "firstName": "Don",
-    "lastName": "Graham",
-    "born": "1946-10-26",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for celtic 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 95.3 (START65-02)."
-  },
-  {
     "id": "don-heath-1944",
     "firstName": "Don",
     "lastName": "Heath",
@@ -171139,6 +171159,18 @@
       "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
     ],
     "notes": "R-171: birth 1941-05-07 from Wikidata Q20712037 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "don-kerrigan-1941-2",
+    "firstName": "Don",
+    "lastName": "Kerrigan",
+    "born": "1941-05-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Kerrigan"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Don Kerrigan' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-11-13, 1966-01-01, 1966-01-29, 1966-02-21, 1966-03-05, 1966-03-12. born 1941-05-07 on his own article (https://en.wikipedia.org/wiki/Don_Kerrigan). {SQ6566 heart-of-midlothian Don Kerrigan}"
   },
   {
     "id": "don-lees-1873",
@@ -177546,19 +177578,6 @@
     "notes": "R-178: birth 1940-04-15 from Wikidata Q944634 (exact English label, footballer, club in his Wikidata club list matching: Chelsea). Named in: press-1965-0508-scotland-v-spain; press-1965-1002-northern-ireland-v-scotland; press-1965-1124-scotland-v-wales; press-1966-0618-scotland-v-portugal. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
-    "id": "eddie-mcgarr-1945",
-    "firstName": "Eddie",
-    "lastName": "McGarr",
-    "born": "1945-09-21",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
-  },
-  {
     "id": "eddie-mcgoldrick-1965",
     "firstName": "Eddie",
     "lastName": "McGoldrick",
@@ -177793,6 +177812,18 @@
       "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
     ],
     "notes": "R-304: birth 1999-05-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea and 1 other staged line-up(s)."
+  },
+  {
+    "id": "eddie-odonnell-1865",
+    "firstName": "Eddie",
+    "lastName": "O'Donnell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Eddie O'Donnell' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-11-13. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 heart-of-midlothian Eddie O'Donnell}"
   },
   {
     "id": "eddie-ohara-1935",
@@ -191212,6 +191243,18 @@
     "notes": "Birth not found (1865 placeholder, Burnley precedent). Italian FA president 1907-09."
   },
   {
+    "id": "emilio-baldonedo-u",
+    "firstName": "Emilio",
+    "lastName": "Baldonedo",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-huracan from 17 de octubre de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 17 de octubre de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1908: placeholder (D30). [RP-ARG65M2 Emilio Baldonedo] VERIFY-STAFF65b: identity NOT confirmed (es 'Emilio Baldonedo' (b. 1916-06-23) names Huracán only for youth divisions, no 1965 spell: not tied); the birth year 1908 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (emilio-baldonedo-1908 -> -u)."
+  },
+  {
     "id": "emilio-bartolo-firpo-1881",
     "firstName": "Emilio Bartolo",
     "lastName": "Firpo",
@@ -199202,6 +199245,18 @@
       "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
     ],
     "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Defensores de Belgrano'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "ernesto-bernardo-cucchiaroni-u",
+    "firstName": "Ernesto Bernardo",
+    "lastName": "Cucchiaroni",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-huracan in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Ernesto Bernardo Cucchiaroni', 18 de abril de 1965 to 10 de octubre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1915: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (es 'Ernesto Cucchiaroni' (b. 1927-11-16) lists no coaching spell or year: not tied (the staged footballer ernesto-cucchiaroni-1927 stays apart)); the birth year 1915 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (ernesto-bernardo-cucchiaroni-1915 -> -u)."
   },
   {
     "id": "ernesto-betancour-1865",
@@ -220624,19 +220679,6 @@
     "notes": "R-554: placed at royal-arsenal in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/arsenal-squad-191415/, https://www.bounder.friardale.co.uk/Results/1914.htm). Birth from Wikidata Q2903374: a full p:P54/ps:P54 statement whose club is royal-arsenal with a span covering 1914-15, label equal to the printed name. Nationality unsourced: England used as the staged default. Merged duplicate frank-bradshaw-1865. R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England). Merged duplicate frank-bradshaw-everton-1865. R-545: printed in the line-up(s) at everton in 1911-12 (https://www.lfchistory.net/games/3904). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "frank-brand-1933",
-    "firstName": "Frank",
-    "lastName": "Brand",
-    "born": "1933-01-20",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for celtic 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 95.3 (START65-02)."
-  },
-  {
     "id": "frank-branscombe-1865",
     "firstName": "Frank",
     "lastName": "Branscombe",
@@ -224591,6 +224633,18 @@
       "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
     ],
     "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Servette'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frank-sharp-1865",
+    "firstName": "Frank",
+    "lastName": "Sharp",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Frank Sharp' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-12-25. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 heart-of-midlothian Frank Sharp}"
   },
   {
     "id": "frank-sharp-1899",
@@ -237788,19 +237842,6 @@
     "notes": "R-343: first-team squad of 2025 printed on the season page (club atletico-mineiro), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (BRA)."
   },
   {
-    "id": "gabriel-pontoni-1925",
-    "firstName": "Gabriel",
-    "lastName": "Pontoni",
-    "born": "1925",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of racing-club-avellaneda 1965 (MGR65-DATA, D30): not a real man; RP-ARG65M prints several undated 1965 men for the club (conflict). Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "gabriel-popescu-1973",
     "firstName": "Gabriel",
     "lastName": "Popescu",
@@ -250588,19 +250629,6 @@
     "notes": "R-599: full name and a career span printed on a fetched Wikipedia list covering the season at bury; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "george-mccalliog-1944",
-    "firstName": "George",
-    "lastName": "McCalliog",
-    "born": "1944-09-06",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
-  },
-  {
     "id": "george-mccallum-1865",
     "firstName": "George",
     "lastName": "McCallum",
@@ -258966,6 +258994,18 @@
     "notes": "R-209: 1982 FIFA World Cup squad of Peru (shirt 7, FW, club UANL; birth date as printed on the squads page). Country = the national team."
   },
   {
+    "id": "geronimo-diaz-u",
+    "firstName": "Gerónimo",
+    "lastName": "Díaz",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of newells-old-boys in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Gerónimo Díaz', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1924: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (red link on the es Newell's Anexo: no article); the birth year 1924 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (geronimo-diaz-1924 -> -u)."
+  },
+  {
     "id": "geronimo-gando-1865",
     "firstName": "Gerónimo",
     "lastName": "Gando",
@@ -259267,19 +259307,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for bristol-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 82.8 (START65-02)."
-  },
-  {
-    "id": "gerry-ewing-1932",
-    "firstName": "Gerry",
-    "lastName": "Ewing",
-    "born": "1932-02-14",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
   },
   {
     "id": "gerry-fell-1898",
@@ -287926,19 +287953,6 @@
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (queens-park; 1911-12, 1912-13, 1913-14); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
   {
-    "id": "hector-morales-1913",
-    "firstName": "Héctor",
-    "lastName": "Morales",
-    "born": "1913",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of san-lorenzo-de-almagro 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "hector-moran-1962",
     "firstName": "Héctor",
     "lastName": "Morán",
@@ -297988,6 +298002,18 @@
       "https://en.wikipedia.org/wiki/Stockport_County_F.C."
     ],
     "notes": "Generated filler for stockport-county 1918-19 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
+  },
+  {
+    "id": "horacio-amable-torres-u",
+    "firstName": "Horacio Amable",
+    "lastName": "Torres",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata from 13 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 13 de junio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1917: placeholder (D30). [RP-ARG65M2 Horacio Amable Torres] VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Gimnasia (La Plata)'s 1965 coach); the birth year 1917 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (horacio-amable-torres-1917 -> -u)."
   },
   {
     "id": "horacio-avila-1944",
@@ -328440,19 +328466,6 @@
     "notes": "R-154: birth 1930-04-10, birthplace Dundee from Wikidata Q466728 (exact English label, footballer). Blackpool XI, 1951 FA Cup final."
   },
   {
-    "id": "jackie-napier-1942",
-    "firstName": "Jackie",
-    "lastName": "Napier",
-    "born": "1942-01-05",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
-  },
-  {
     "id": "jackie-neilson-1929",
     "firstName": "Jackie",
     "lastName": "Neilson",
@@ -353483,6 +353496,18 @@
     "notes": "R-178: birth 1943-04-30 from Wikidata Q719897 (exact English label, footballer, club in his Wikidata club list matching: Celtic). Named in: press-1966-0427-scottish-cup-final-replay-rangers-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
+    "id": "jim-craig-1943-2",
+    "firstName": "Jim",
+    "lastName": "Craig",
+    "born": "1943-04-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Jim Craig' named for celtic in 1965-66. Evidence: named in the celtic line-up on londonhearts.com full match pages in: 1966-01-29, 1966-03-09; also in the Celtic XI of the 1966 Scottish Cup final replay (Wikipedia 1966_Scottish_Cup_final). born 1943-04-30 on his own article (https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer). {SQ6566 celtic Jim Craig}"
+  },
+  {
     "id": "jim-craigie-1865",
     "firstName": "Jim",
     "lastName": "Craigie",
@@ -364491,6 +364516,18 @@
       "https://en.wikipedia.org/wiki/1898_FA_Cup_final"
     ],
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (newcastle-united, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: james-stevenson-1865, james-stevenson-1865-2. Country is the club's (not sourced; many of these men were Scots). Merged duplicate jimmy-stevenson-1865-2. R-65: name as printed on the 1898 FA Cup final page line-up; birth not given, placeholder 1865; nationality not given on the page, club country used. Unsure: same name staged at other clubs, not merged (james-stevenson-1865, james-stevenson-1865-2, jimmy-stevenson-1865, james-stevenson-1865-3)."
+  },
+  {
+    "id": "jimmy-stevenson-1865-2",
+    "firstName": "Jimmy",
+    "lastName": "Stevenson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Jimmy Stevenson' named for hibernian in 1965-66. Evidence: scorer ('Stevenson J. / Jimmy Stevenson', linked) in the match table of the Wikipedia 1965-66 Hibernian season page; his own article not identified (James Stevenson is a disambiguation page), so no birth. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hibernian Jimmy Stevenson}"
   },
   {
     "id": "jimmy-stevenson-south-shields-1865",
@@ -404520,6 +404557,18 @@
     "notes": "R-87: Printed in an es.wikipedia Copa XI (red link or no article); no birth read, 1865 placeholder. The 1917 page prints 'Juan Antonio Erice' (taken as the same Madrid defender)."
   },
   {
+    "id": "jose-antonio-morales-u",
+    "firstName": "José Antonio",
+    "lastName": "Morales",
+    "born": "1927",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of argentinos-juniors from 3 de octubre de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 3 de octubre de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1927: placeholder (D30). [RP-ARG65M2 José Antonio Morales] VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Argentinos Juniors' 1965 coach); the birth year 1927 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (jose-antonio-morales-1927 -> -u)."
+  },
+  {
     "id": "jose-antonio-redondo-1865",
     "firstName": "José Antonio",
     "lastName": "Redondo",
@@ -405565,6 +405614,18 @@
     "notes": "Director tecnico of rosario-central in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José D'Amico', 26/04/1964 to 20/06/1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Jos%C3%A9_D'Amico), which lists him as this club's coach in 1965; José D'Amico, born 11 March 1914, Buenos Aires. Id year corrected from the placeholder (jose-damico-1911)."
   },
   {
+    "id": "jose-damico-u",
+    "firstName": "José",
+    "lastName": "D'Amico",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of banfield-athletic-club from 18 de julio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 18 de julio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 José D'Amico] VERIFY-STAFF65b: identity NOT confirmed (es 'José D'Amico' (b. 1914-03-11) lists Rosario Central 1964 (to mid-1965) and Banfield in 1966, not Banfield in 1965: not tied to jose-damico-1914); the birth year 1919 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (jose-damico-1919 -> -u)."
+  },
+  {
     "id": "jose-daniel-carreno-1865",
     "firstName": "José Daniel",
     "lastName": "Carreño",
@@ -405959,19 +406020,6 @@
     "generated": true
   },
   {
-    "id": "jose-fontana-1911",
-    "firstName": "José",
-    "lastName": "Fontana",
-    "born": "1911",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of gimnasia-y-esgrima-la-plata 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "jose-fonte-1983",
     "firstName": "José",
     "lastName": "Fonte",
@@ -406083,9 +406131,11 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Garc%C3%ADa_P%C3%A9rez_(futbolista)",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+    "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia). VERIFY-STAFF65b: also the director tecnico printed by the AFA 1965 chronicle as 'José Manuel García Pérez' (RP-ARG65M2; es 'José García Pérez (futbolista)' (linked from the Racing Anexo for 1965; Racing player 1938-58, b. 1921-12-03) is the staged Racing man of the 1956 squad, same full date). [RP-ARG65M2 José Manuel García Pérez]"
   },
   {
     "id": "jose-garrahan-1865",
@@ -417292,6 +417342,18 @@
     "notes": "R-289: 2014 FIFA World Cup squad of Honduras (shirt 6, DF; club Wigan Athletic (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Wikipedia article title as printed: Juan Carlos García (Honduran footballer)."
   },
   {
+    "id": "juan-carlos-gimenez-u",
+    "firstName": "Juan Carlos",
+    "lastName": "Giménez",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of racing-club-avellaneda from 17 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 17 de junio de 1965 to 18 de julio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1912: placeholder (D30). [RP-ARG65M2 Juan Carlos Giménez] VERIFY-STAFF65b: identity NOT confirmed (red link on the es Racing Anexo: no article); the birth year 1912 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (juan-carlos-gimenez-1912 -> -u)."
+  },
+  {
     "id": "juan-carlos-girona-fc-1865",
     "firstName": "Juan",
     "lastName": "Carlos",
@@ -417484,14 +417546,16 @@
     "id": "juan-carlos-lorenzo-1922",
     "firstName": "Juan Carlos",
     "lastName": "Lorenzo",
-    "born": "1922",
+    "born": "1922-10-27",
     "country": "france",
     "confidence": "unverified",
     "sources": [
       "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1952-1953",
-      "https://www.wikidata.org/wiki/Q967859"
+      "https://www.wikidata.org/wiki/Q967859",
+      "https://es.wikipedia.org/wiki/Juan_Carlos_Lorenzo",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-160: in the XI printed for Nancy Coupe de France final 1953 (as printed; country is the country of his club career, nationality not read on the pages). Birth 1922 from Wikidata https://www.wikidata.org/wiki/Q967859 (SPARQL, label \"Juan Carlos Lorenzo\", footballer, his club list holds the club of the final); Wikidata gives two different days or a 1 January placeholder, so the year only is staged."
+    "notes": "R-160: in the XI printed for Nancy Coupe de France final 1953 (as printed; country is the country of his club career, nationality not read on the pages). Birth 1922 from Wikidata https://www.wikidata.org/wiki/Q967859 (SPARQL, label \"Juan Carlos Lorenzo\", footballer, his club list holds the club of the final); Wikidata gives two different days or a 1 January placeholder, so the year only is staged. VERIFY-STAFF65b: also the director tecnico printed by the AFA 1965 chronicle as 'Juan Carlos Lorenzo' (RP-ARG65M2; his es article (b. 1922-10-27) has the 1965 San Lorenzo row (20 matches) and FC Nancy 1952-54 as player; the staged record is the Nancy Coupe de France 1953 man, birth year 1922). [RP-ARG65M2 Juan Carlos Lorenzo]"
   },
   {
     "id": "juan-carlos-mamelli-1948",
@@ -418871,9 +418935,10 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Pizzuti"
+      "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Pizzuti",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-138: Banfield joint top scorer of the 1949 Primera (26 goals). Wikidata birth 1927-05-09; Banfield is in his club list."
+    "notes": "R-138: Banfield joint top scorer of the 1949 Primera (26 goals). Wikidata birth 1927-05-09; Banfield is in his club list. VERIFY-STAFF65b: also the director tecnico printed by the AFA 1965 chronicle as 'Juan José Pizzuti' (RP-ARG65M2; the SAME es article as the staged record (b. 1927-05-09): Chacarita 1964-65 ('a mediados de 1965 renunció'), Racing from September 1965). [RP-ARG65M2 Juan José Pizzuti]"
   },
   {
     "id": "juan-jose-rithner-1890",
@@ -422322,19 +422387,6 @@
       "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup_squads"
     ],
     "notes": "R-271: 2010 FIFA World Cup squad of Paraguay (shirt 5, DF; club Atlético Mineiro (BRA) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Same name as placeholder-birth id(s) julio-cesar-caceres-1865 (not merged here: birth year unknown there). Merged duplicate julio-cesar-caceres-1865. R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club). R-241: in the XI or bench printed for intercontinental-cup-2002-real-madrid-v-olimpia (2002-12-03) (Olimpia). Birth not sourced yet: placeholder; nationality not printed (country of his club). R-261: 2006 FIFA World Cup squad of Paraguay (shirt 5, DF; club River Plate (ARG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page)."
-  },
-  {
-    "id": "julio-cesar-caruso-1915",
-    "firstName": "Julio César",
-    "lastName": "Caruso",
-    "born": "1915",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of banfield-athletic-club 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "julio-cesar-colombo-1938",
@@ -461091,6 +461143,18 @@
     "notes": "R-170: 1959 South American Championship (Argentina) squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
+    "id": "luis-raul-cardoso-u",
+    "firstName": "Luis Raúl",
+    "lastName": "Cardoso",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-atlanta in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Luis Raúl Cardoso', 18 de abril de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1919: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Atlanta's 1965 coach); the birth year 1919 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (luis-raul-cardoso-1919 -> -u)."
+  },
+  {
     "id": "luis-regueiro-1908",
     "firstName": "Luis",
     "lastName": "Regueiro",
@@ -466913,16 +466977,17 @@
     "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Libertad'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
-    "id": "manuel-giudice-1919",
+    "id": "manuel-giudice-1917",
     "firstName": "Manuel",
     "lastName": "Giudice",
-    "born": "1919",
+    "born": "1917-12-10",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente",
+      "https://es.wikipedia.org/wiki/Manuel_G%C3%BAdice"
     ],
-    "notes": "Director tecnico of club-atletico-independiente at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente ('Manuel Giudice', 1963 to 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1919: placeholder (D30)."
+    "notes": "Director tecnico of club-atletico-independiente at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente ('Manuel Giudice', 1963 to 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1919: placeholder (D30). VERIFY-STAFF65b: identity checked on his own es.wikipedia article https://es.wikipedia.org/wiki/Manuel_G%C3%BAdice reached by a link; Manuel Giúdice, b. 1917-12-10 Córdoba; the es article lists him as Independiente's coach 1963-1966 (photo 'entrenador de Independiente en 1965'). Birth 1917-12-10 replaces the seeded placeholder; id year corrected from manuel-giudice-1919."
   },
   {
     "id": "manuel-gonzalez-1865",
@@ -492461,19 +492526,6 @@
     "notes": "R-575: full name as printed on a fetched page placing him at south-shields in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "mick-ring-1939",
-    "firstName": "Mick",
-    "lastName": "Ring",
-    "born": "1939-04-03",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
-  },
-  {
     "id": "mick-schmetgens-werder-bremen-1865",
     "firstName": "Mick",
     "lastName": "Schmetgens",
@@ -509460,19 +509512,6 @@
     "notes": "Generated filler for club-atletico-defensores-de-belgrano 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 51.9 (START65-02)."
   },
   {
-    "id": "nestor-fabian-pereyra-1908",
-    "firstName": "Néstor Fabián",
-    "lastName": "Pereyra",
-    "born": "1908",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of chacarita-juniors 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "nestor-fabian-sequeira-1945",
     "firstName": "Néstor Fabián",
     "lastName": "Sequeira",
@@ -512575,6 +512614,18 @@
       "https://en.wikipedia.org/wiki/1945_South_American_Championship_squads"
     ],
     "notes": "R-135: 1945 South American Championship squad of argentina (club printed 'Estudiantes (LP)'). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "nicolas-palma-u",
+    "firstName": "Nicolás",
+    "lastName": "Palma",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of san-lorenzo-de-almagro in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Nicolás Palma', 18 de abril de 1965 to 2 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1912: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (the es Anexo link 'Nicolás Palma' is another (Chilean) man, per RESEARCH_RP_ARG65M2); the birth year 1912 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (nicolas-palma-1912 -> -u)."
   },
   {
     "id": "nicolas-pareja-1984",
@@ -530269,19 +530320,6 @@
       "https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1906"
     ],
     "notes": "R-84: In an es.wikipedia Copa XI; no birth read, 1865 placeholder."
-  },
-  {
-    "id": "pascual-marino-1925",
-    "firstName": "Pascual",
-    "lastName": "Marino",
-    "born": "1925",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of platense 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "pascual-mena-1939",
@@ -555674,19 +555712,6 @@
     "notes": "Generated filler for afc-bournemouth 1938-39 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
   },
   {
-    "id": "ralph-thomson-1932",
-    "firstName": "Ralph",
-    "lastName": "Thomson",
-    "born": "1932-03-03",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
-  },
-  {
     "id": "ralph-toward-1865",
     "firstName": "Ralph",
     "lastName": "Toward",
@@ -570714,10 +570739,11 @@
     "country": "norway",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Roald_Jensen",
       "https://www.wikidata.org/wiki/Q2134508",
       "https://en.wikipedia.org/wiki/1968_Scottish_Cup_final"
     ],
-    "notes": "R-183: birth 1943-01-11 from Wikidata Q2134508 (exact English label, footballer, club in his Wikidata club list: Heart of Midlothian). Named in: press-1968-0427-scottish-cup-final-dunfermline-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-183: birth 1943-01-11 from Wikidata Q2134508 (exact English label, footballer, club in his Wikidata club list: Heart of Midlothian). Named in: press-1968-0427-scottish-cup-final-dunfermline-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man roald-jensen-1943-2 (placed at heart-of-midlothian in 1965-66): same name, same full birth date 1943-01-11. Birth source: https://en.wikipedia.org/wiki/Roald_Jensen (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Roald Jensen' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-08-14, 1965-08-28, 1965-10-09; his article career table lists 1965-66 with 9 apps, 0 goals. born 1943-01-11 on his own article (https://en.wikipedia.org/wiki/Roald_Jensen). {SQ6566 heart-of-midlothian Roald Jensen}"
   },
   {
     "id": "roaldo-viafara-1926",
@@ -579557,6 +579583,18 @@
       "https://www.wikidata.org/wiki/Q50365682"
     ],
     "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q50365682; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page."
+  },
+  {
+    "id": "roberto-resquin-u",
+    "firstName": "Roberto",
+    "lastName": "Resquín",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of san-lorenzo-de-almagro from 9 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 9 de mayo de 1965 to 27 de junio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 Roberto Resquín] VERIFY-STAFF65b: identity NOT confirmed (red link ('Roberto Resquin') on the es San Lorenzo Anexo: no article); the birth year 1919 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (roberto-resquin-1919 -> -u)."
   },
   {
     "id": "roberto-reynoso-1938",
@@ -589351,10 +589389,11 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Roy_Barry",
       "https://www.wikidata.org/wiki/Q7372550",
       "https://en.wikipedia.org/wiki/1962_Scottish_League_Cup_final"
     ],
-    "notes": "R-178: birth 1942-09-19 from Wikidata Q7372550 (exact English label, footballer, club in his Wikidata club list matching: Heart of Midlothian). Named in: press-1962-1027-scottish-league-cup-final-hearts-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-178: birth 1942-09-19 from Wikidata Q7372550 (exact English label, footballer, club in his Wikidata club list matching: Heart of Midlothian). Named in: press-1962-1027-scottish-league-cup-final-hearts-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man roy-barry-1942-2 (placed at heart-of-midlothian in 1965-66): same name, same full birth date 1942-09-19. Birth source: https://en.wikipedia.org/wiki/Roy_Barry (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Roy Barry' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-08-14, 1965-08-28, 1965-09-18, 1965-10-09, 1966-03-05, 1966-03-09, 1966-03-12. born 1942-09-19 on his own article (https://en.wikipedia.org/wiki/Roy_Barry). {SQ6566 heart-of-midlothian Roy Barry}"
   },
   {
     "id": "roy-bentley-1912",
@@ -591314,19 +591353,6 @@
       "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_squads"
     ],
     "notes": "R-220: 1990 FIFA World Cup squad of Uruguay (club Danubio (Uruguay); birth date as printed on the squads page, read through the fetch tool). Country = the national team."
-  },
-  {
-    "id": "ruben-pereyra-1923",
-    "firstName": "Rubén",
-    "lastName": "Pereyra",
-    "born": "1923",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-huracan 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "ruben-providence-2001",
@@ -637608,6 +637634,18 @@
     "notes": "R-183: birth 1946-10-05 from Wikidata Q2462026 (exact English label, footballer, club in his Wikidata club list: Hibernian). Named in: press-1969-0405-scottish-league-cup-final-hibernian-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
+    "id": "thomson-allan-1946-2",
+    "firstName": "Thomson",
+    "lastName": "Allan",
+    "born": "1946-10-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomson_Allan"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Thomson Allan' named for hibernian in 1965-66. Evidence: named in the hibernian line-up on londonhearts.com full match pages in: 1966-02-21. born 1946-10-05 on his own article (https://en.wikipedia.org/wiki/Thomson_Allan). {SQ6566 hibernian Thomson Allan}"
+  },
+  {
     "id": "thomson-sweenie-1941",
     "firstName": "Thomson",
     "lastName": "Sweenie",
@@ -637658,6 +637696,18 @@
       "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads"
     ],
     "notes": "R-297: 2018 FIFA World Cup squad of Belgium (shirt 16, MF; club Borussia Mönchengladbach (GER) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. R-310: 2022 FIFA World Cup squad of Belgium (shirt 16, MF; club Borussia Dortmund (GER) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (name+birth). Country in this record is as first staged."
+  },
+  {
+    "id": "thorolf-beck-1865",
+    "firstName": "Thorolf",
+    "lastName": "Beck",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Thorolf Beck' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-14. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 rangers Thorolf Beck}"
   },
   {
     "id": "thorsten-fink-1865",
@@ -652331,19 +652381,6 @@
     "notes": "R-580: full name as printed on a fetched page placing him at stockport-county in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "tommy-seith-1937",
-    "firstName": "Tommy",
-    "lastName": "Seith",
-    "born": "1937-07-23",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
-  },
-  {
     "id": "tommy-setford-royal-arsenal-1865",
     "firstName": "Tommy",
     "lastName": "Setford",
@@ -653004,19 +653041,6 @@
       "https://www.wikidata.org/wiki/Q16073484"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at sheffield-wednesday in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "tommy-wallace-1941",
-    "firstName": "Tommy",
-    "lastName": "Wallace",
-    "born": "1941-11-05",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
   },
   {
     "id": "tommy-walsh-bolton-wanderers-1865",
@@ -657486,19 +657510,6 @@
     "notes": "Generated filler for central-cordoba-rosario 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
   },
   {
-    "id": "ubaldo-ledesma-1914",
-    "firstName": "Ubaldo",
-    "lastName": "Ledesma",
-    "born": "1914",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of newells-old-boys 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "ubaldo-lucero-1939",
     "firstName": "Ubaldo",
     "lastName": "Lucero",
@@ -661420,6 +661431,18 @@
     "notes": "R-257: Independiente 1965 Copa Libertadores final (named in the XI and as scorer). Wikidata Q7925218: Vicente de la Mata b. 1944-07-02, club list holds Independiente (exact label; the 1918 man Q2706722 is a different man, vicente-de-la-mata-1918). ARG65-SQ-LINK: linked to his own article https://es.wikipedia.org/wiki/Vicente_de_la_Mata_(hijo) (same name, same full birth date 1944-07-02 on both, same 1965 club); AFA 1965 line-up PDF added; position from the article."
   },
   {
+    "id": "vicente-de-la-mata-u",
+    "firstName": "Vicente De la",
+    "lastName": "Mata",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-independiente from 18 de julio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 18 de julio de 1965 to 12 de septiembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1914: placeholder (D30). [RP-ARG65M2 Vicente De la Mata] VERIFY-STAFF65b: identity NOT confirmed (es 'Vicente de la Mata' (b. 1918-01-15, staged as vicente-de-la-mata-1918) lists Independiente staff roles without years and no 1965 coaching: not tied); the birth year 1914 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (vicente-de-la-mata-1914 -> -u)."
+  },
+  {
     "id": "vicente-del-bosque-1950",
     "firstName": "Vicente",
     "lastName": "del Bosque",
@@ -661625,19 +661648,6 @@
       "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
     ],
     "notes": "R-170: 1959 South American Championship (Ecuador, extra edition) squad of ecuador (club printed 'Barcelona'). Birth as printed on the squads page (en.wikipedia)."
-  },
-  {
-    "id": "vicente-ledesma-1918",
-    "firstName": "Vicente",
-    "lastName": "Ledesma",
-    "born": "1918",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-atlanta 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "vicente-ledesma-1937",
@@ -687965,19 +687975,6 @@
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at swansea-town in 1928-29; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "willie-boyle-1940",
-    "firstName": "Willie",
-    "lastName": "Boyle",
-    "born": "1940-06-21",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
-  },
-  {
     "id": "willie-brown-chelsea-1865",
     "firstName": "Willie",
     "lastName": "Brown",
@@ -692615,11 +692612,13 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Wilson_Wood_(footballer)",
       "https://www.wikidata.org/wiki/Q8023252",
       "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final",
-      "https://en.wikipedia.org/wiki/1965_Scottish_League_Cup_final"
+      "https://en.wikipedia.org/wiki/1965_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Wilson_Wood_(footballer"
     ],
-    "notes": "R-178: birth 1943-01-25 from Wikidata Q8023252 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1964-1024-scottish-league-cup-final-rangers-celtic; press-1965-1023-scottish-league-cup-final-celtic-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-178: birth 1943-01-25 from Wikidata Q8023252 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1964-1024-scottish-league-cup-final-rangers-celtic; press-1965-1023-scottish-league-cup-final-celtic-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man wilson-wood-1943-2 (placed at rangers in 1965-66): same name, same full birth date 1943-01-25. Birth source: https://en.wikipedia.org/wiki/Wilson_Wood_(footballer) (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Wilson Wood' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-14; Rangers XI of the 1965 League Cup final (Wikipedia). born 1943-01-25 on his own article (https://en.wikipedia.org/wiki/Wilson_Wood_(footballer). {SQ6566 rangers Wilson Wood}"
   },
   {
     "id": "wilson-wright-1890",

@@ -171,6 +171,7 @@ ERA_ATMO_EFFECTS = {
 INSTITUTION_TYPES = {"church", "cricket", "rugby", "old-boys", "pub", "brewery", "works", "railway", "school", "athletic"}
 LINK_RELATIONS = {"founded-by", "landlord", "patron", "absorbed", "meeting-place", "section-of", "works-team-of"}
 LINK_CHANNELS = {"ground", "members", "money", "standing", "jobs"}
+MONEY_EVENT_KINDS = {"grant", "loan", "other"}  # MONEY-EVENTS
 LINK_END_REASONS = {"lapsed", "quarrel", "unknown"}
 OFFICIAL_ROLES = {"referee", "umpire", "linesman"}  # REF-02: era-bound, see check_official_season
 OFFICIAL_COMPETITIONS = {"football-league", "fa-cup"}
@@ -213,6 +214,9 @@ ERA_COUNTS = {
     "rules.maxSubstitutes": (0, 11), "rules.substitutesNamed": (0, 11), "kit.substituteNumber": (0, 99),
     "league.loansPerSeason": (0, 50), "league.averageSeasons": (0, 10), "league.foreignOnField": (0, 11),
     "league.pointsWin": (1, 5), "league.pointsDraw": (0, 5),
+    # DATA-DARKPARAMS: the darkness stop and the kick-off light
+    "rules.darkMaxVoids": (0, 5), "rules.darkKickOffHour": (10, 20), "rules.kickOffAiMaxBand": (1, 5),
+    "rules.kickOffEarliest": (0, 1439), "rules.kickOffLatest": (0, 1439), "rules.kickOffStepMinutes": (1, 240),
 }
 ERA_MONTH_DAY_RE = re.compile(r"(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])")
 BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBundle_sp_la")
@@ -252,7 +256,7 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "weekday": WEEKDAYS, "cup_round": CUP_ROUNDS, "neutral_gate": NEUTRAL_GATES, "later_draws": LATER_DRAWS,
          "club_origin": CLUB_ORIGINS, "rating_role": RATING_ROLES, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
-         "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS,
+         "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS, "money_event_kind": MONEY_EVENT_KINDS,
          "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS, "currency_display": CURRENCY_DISPLAYS,
          "fx_pivot": FX_PIVOTS, "fx_regime": FX_REGIMES, "fx_market": FX_MARKETS,
          "official_role": OFFICIAL_ROLES, "official_competition": OFFICIAL_COMPETITIONS,
@@ -781,6 +785,13 @@ SPECS = {
     "member_club": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
                     "baseSocios": ("int", True), "duesPence": ("int", True), "duesTop": ("int", False),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # MONEY-EVENTS (FUT-05 G6): a dated real club money event (MoneyEvents): signed amount in the club's book money
+    "club_money_event": {"id": ("str", True), "club": ("ref:club", True), "date": ("date", True),
+                          "amount": ("num", True), "kind": ("enum:money_event_kind", True),
+                          "principal": ("num", False), "repaymentPerSeason": ("num", False),
+                          "years": ("int", False), "reason": ("str", False),
+                          "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                          "notes": ("str", False)},
     # ECO-12 (D73, ECONOMY_1965): a country's admission from a day in that day's money; `monthly` steps each month
     # toward the country's next record (AdmissionTables)
     "admission_price": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
@@ -1308,6 +1319,7 @@ PACK_FILES = {
     "finances/bank_rate.json": ("bank_rate", None),
     "finances/league_distributions.json": ("league_distribution", None),
     "finances/member_clubs.json": ("member_club", None),
+    "economy/money_events.json": ("club_money_event", None),
     "finances/admission.json": ("admission_price", None),
     "finances/gate_shares.json": ("gate_share", None),
     "transfers/markets.json": ("transfer_market", None),
@@ -1364,6 +1376,8 @@ SEASON_FILES = {
     "history.json": ("season_history", None),
     "contracts.json": ("contract_band", None),
     "economy.json": ("economy", None),
+    # WC66-AID: staging keeps a season's dated club money events here; the builder ships them as economy/money_events.json
+    "money_events.json": ("club_money_event", None),
 }
 
 
@@ -4510,6 +4524,23 @@ def era_baseline_problems(params: dict) -> list:
     win, draw = params.get("league.pointsWin"), params.get("league.pointsDraw")
     if is_number(win) and is_number(draw) and draw >= win:
         out.append(f"`league.pointsDraw` {draw} is not less than `league.pointsWin` {win}")
+    # DATA-DARKPARAMS: the light must darken from the start elevation to the full one, the hazard and the cuts are
+    # chances, the cuts rise, and the choices (earliest to latest) hold the usual hour
+    start, full = params.get("rules.darkStartElevation"), params.get("rules.darkFullElevation")
+    if is_number(start) and is_number(full) and not full < start:
+        out.append(f"`rules.darkFullElevation` {full} is not below `rules.darkStartElevation` {start}")
+    hazard = params.get("rules.darkMaxHazard")
+    if is_number(hazard) and not 0 <= hazard <= 1:
+        out.append(f"`rules.darkMaxHazard` {hazard} must be a chance from 0 to 1")
+    cuts = [params.get(f"rules.kickOffCut{i}") for i in range(1, 5)]
+    if all(is_number(c) for c in cuts) and not all(0 <= a < b <= 1 for a, b in zip(cuts, cuts[1:]))             or any(is_number(c) and not 0 <= c <= 1 for c in cuts):
+        out.append(f"`rules.kickOffCut1..4` {cuts} must rise within 0 to 1")
+    early, late = params.get("rules.kickOffEarliest"), params.get("rules.kickOffLatest")
+    hour = params.get("rules.darkKickOffHour")
+    if is_number(early) and is_number(late) and early > late:
+        out.append(f"`rules.kickOffEarliest` {early} is after `rules.kickOffLatest` {late}")
+    if is_number(early) and is_number(late) and is_number(hour) and not early <= hour * 60 <= late:
+        out.append(f"`rules.darkKickOffHour` {hour} is outside the kick-off choices {early} to {late} minutes")
     return out
 
 

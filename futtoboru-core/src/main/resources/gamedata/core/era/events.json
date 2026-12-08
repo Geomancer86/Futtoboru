@@ -72,6 +72,39 @@
     "notes": "placeholder (D30): game-design rule moved from code, not researched; authority unresearched (DC-AUTH-UNKNOWN: authority is `unknown`). DC-06r2: from the 1889-90 season a trial match draws a gate (1888 played it behind no turnstile, TS-02b); placeholder (D30) date, moved here from TrialMatches. Unscoped."
   },
   {
+    "id": "league-1889-abandoned-score-stands",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1889-06-01",
+    "effective": "1889-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.abandonedStandsFromMinute",
+        "op": "set",
+        "value": 70
+      }
+    ],
+    "message": {
+      "key": "era.league-1889-abandoned-score-stands",
+      "silent": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://github.com/Geomancer86/Futtoboru/blob/develop/docs/data/history/ERA_TIMELINE.md",
+      "https://www.footballsite.co.uk/DYK/DYK01-AbandonedMatches.htm",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_in_English_football"
+    ],
+    "notes": "ENG-DARKSTOP placeholder (D30): from the IFAB law of June 1889 the referee may stop a match for darkness (atmosphere row darkness-cue). The usual rule for an abandoned match is a replay (baseline rules.abandonedStandsFromMinute 0; every cup tie); the League's Management Committee could let the score stand when most of the time had been played. RES-DARKNESS (2026-12-08) found only case evidence, no written League rule: Walsall Town Swifts v Newcastle United, 29 Dec 1894 (Second Division), stopped in the 78th minute for fading light and the League let the score stand (footballsite.co.uk/DYK/DYK01-AbandonedMatches.htm, and the Football Programme Forum abandoned-games thread); Sheffield Wednesday v Aston Villa, 26 Nov 1898, stopped after 79 minutes at 3-1 for bad light and NOT left standing: the last 11 minutes were played at Hillsborough on 13 Mar 1899 (4-1; Wikipedia 1898-99 in English football credits the FA, footballsite credits the League). So a late stop was decided case by case, never a fixed minute, and 70 is a game-design midpoint between these, not a sourced number; 1892-93 FA Cup Gainsborough Trinity v Chesterfield was stopped for light after 115 minutes (cup ties are replayed). Still missing: the Management Committee minutes (Football League archive, Preston) for the per-case rule. Silent: never sent as news."
+  },
+  {
     "id": "ifab-1889-ball-weight",
     "kind": "ball",
     "authority": "ifab",

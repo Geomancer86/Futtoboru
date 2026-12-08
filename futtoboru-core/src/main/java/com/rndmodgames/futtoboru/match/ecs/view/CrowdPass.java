@@ -359,6 +359,7 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         s.homeGoals = view.homeGoals();
         s.awayGoals = view.awayGoals();
         s.fullTime = view.fullTime();
+        s.darkStop = view.darkStop();
         s.sinceWhistle = view.sinceWhistle();
         s.cupClimax = view.cupClimax();
         s.bigGoal = bigGoal(s);
