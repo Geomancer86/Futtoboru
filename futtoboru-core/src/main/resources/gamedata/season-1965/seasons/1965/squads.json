@@ -255,7 +255,7 @@
     "wageBill": 24651000,
     "socios": 25700,
     "manager": "lorenzo-longo-1922",
-    "president": "anibal-garcia-1919"
+    "president": "juan-bautista-molinari-1901"
   },
   {
     "club": "banfield-athletic-club",
@@ -371,7 +371,7 @@
     "wageBill": 35520000,
     "socios": 60900,
     "manager": "benicio-jose-acosta-u",
-    "president": "fermin-ayala-1922",
+    "president": "juan-carlos-fontela-1900",
     "fame": {
       "oscar-calics-1939": {
         "caps": 0,
@@ -689,7 +689,7 @@
     "wageBill": 24124000,
     "socios": 25100,
     "manager": "juan-jose-pizzuti-1927",
-    "president": "bartolome-pellegrini-1900"
+    "president": "pedro-m-belloni-1917"
   },
   {
     "club": "club-atletico-atlanta",
@@ -805,7 +805,7 @@
     "wageBill": 25466000,
     "socios": 26500,
     "manager": "luis-raul-cardoso-u",
-    "president": "raul-alberto-costa-1901"
+    "president": "leon-kolbowski-1900"
   },
   {
     "club": "club-atletico-huracan",
@@ -921,7 +921,7 @@
     "wageBill": 32494000,
     "socios": 55700,
     "manager": "ernesto-bernardo-cucchiaroni-u",
-    "president": "atilio-barrionuevo-1912",
+    "president": "carmelo-jose-marotta-1914",
     "fame": {
       "hector-facundo-1937": {
         "caps": 7,
@@ -1043,7 +1043,7 @@
     "wageBill": 21686000,
     "socios": 22600,
     "manager": "julio-areso-1917",
-    "president": "rodolfo-schmidt-1906",
+    "president": "antonio-rotili-1920",
     "fame": {
       "rolando-irusta-1938": {
         "caps": 0,
@@ -1180,23 +1180,23 @@
   {
     "club": "ferro-carril-oeste",
     "players": [
-      "julio-etchevest-u",
-      "sergio-de-gioia-u",
-      "hector-beron-u",
+      "julio-etchevest-1939",
+      "sergio-de-gioia-1937",
+      "hector-beron-1932",
       "antonio-hector-garabal-bogni-1934",
       "felipe-ribaudo-1940",
-      "alberto-mogaburu-u",
+      "alberto-mogaburu-1933",
       "miguel-angel-tojo-1943",
-      "eduardo-collado-u",
-      "jose-leonardi-u",
-      "juan-pastorini-u",
-      "roque-marapodi-u",
+      "eduardo-collado-1942",
+      "jose-leonardi-1939",
+      "juan-pastorini-1941",
+      "roque-marapodi-1929",
       "rodolfo-piazza-u",
-      "angel-marcos-u",
-      "ruben-fernandez-u",
-      "hector-luppo-u",
+      "angel-marcos-1943",
+      "ruben-fernandez-1940",
+      "hector-luppo-1944",
       "juan-orrego-u",
-      "carlos-m-rodriguez-u",
+      "carlos-m-rodriguez-1944",
       "hector-carrasco-u",
       "lionel-daversa-u",
       "jose-diaz-u"
@@ -1215,61 +1215,61 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Tojo"
       },
-      "julio-etchevest-u": {
+      "julio-etchevest-1939": {
+        "position": "centre-half",
+        "source": "https://laferropedia.com/persona/julio-alfredo-etchevest/"
+      },
+      "sergio-de-gioia-1937": {
+        "position": "full-back",
+        "source": "https://laferropedia.com/persona/sergio-de-gioia/"
+      },
+      "hector-beron-1932": {
+        "position": "half-back",
+        "source": "https://laferropedia.com/persona/hector-cochero-beron-jugador-ferro/"
+      },
+      "alberto-mogaburu-1933": {
+        "position": "centre-half",
+        "source": "https://laferropedia.com/persona/alberto-pedro-mogaburu/"
+      },
+      "eduardo-collado-1942": {
+        "position": "half-back",
+        "source": "https://laferropedia.com/persona/eduardo-collado-2/"
+      },
+      "jose-leonardi-1939": {
+        "position": "full-back",
+        "source": "https://laferropedia.com/persona/jose-bernabe-leonardi/"
+      },
+      "juan-pastorini-1941": {
+        "position": "forward",
+        "source": "https://laferropedia.com/persona/juan-andres-pastorini/"
+      },
+      "roque-marapodi-1929": {
         "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "sergio-de-gioia-u": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "hector-beron-u": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alberto-mogaburu-u": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "eduardo-collado-u": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jose-leonardi-u": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "juan-pastorini-u": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "roque-marapodi-u": {
-        "position": "left-wing",
-        "source": "placeholder"
+        "source": "https://laferropedia.com/persona/roque-saverio-marapodi/"
       },
       "rodolfo-piazza-u": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
       },
-      "angel-marcos-u": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ruben-fernandez-u": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "hector-luppo-u": {
+      "angel-marcos-1943": {
         "position": "right-wing",
-        "source": "placeholder"
+        "source": "https://laferropedia.com/persona/angel-alberto-marcos/"
+      },
+      "ruben-fernandez-1940": {
+        "position": "centre-forward",
+        "source": "https://laferropedia.com/persona/ruben-emilio-fernandez/"
+      },
+      "hector-luppo-1944": {
+        "position": "half-back",
+        "source": "https://laferropedia.com/persona/hector-luis-luppo/"
       },
       "juan-orrego-u": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "carlos-m-rodriguez-u": {
+      "carlos-m-rodriguez-1944": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://laferropedia.com/persona/carlos-manuel-rodriguez/"
       },
       "hector-carrasco-u": {
         "position": "centre-forward",
@@ -1291,7 +1291,7 @@
     "wageBill": 37662000,
     "socios": 64600,
     "manager": "pedro-dellacha-1924",
-    "president": "aldo-palumbo-1921"
+    "president": "santiago-leyden-1920"
   },
   {
     "club": "gimnasia-y-esgrima-la-plata",
@@ -1650,7 +1650,7 @@
     "wageBill": 35766000,
     "socios": 61300,
     "manager": "antonio-faldutti-u",
-    "president": "juan-carlos-montenegro-1918"
+    "president": "luis-julio-brennan-1909"
   },
   {
     "club": "racing-club-avellaneda",

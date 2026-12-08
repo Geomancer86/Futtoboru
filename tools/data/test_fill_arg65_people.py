@@ -120,7 +120,10 @@ REAL = {  # PR-01a: club -> the president of the staged RP-17c row whose printed
     "club-atletico-independiente": "Sande", "racing-club-avellaneda": "Saccol",
     "san-lorenzo-de-almagro": "Soriva", "velez-sarsfield": "Amalfitani", "colon-santa-fe": "Giménez",
     "boca-juniors": "Armando", "gimnasia-y-esgrima-la-plata": "Durán", "estudiantes-la-plata": "Mangano",
-    "rosario-central": "Boerio"}  # PR-01b rows (RP-PR01B); Newell's and River stay conflicts
+    "rosario-central": "Boerio",  # PR-01b rows (RP-PR01B); Newell's and River stay conflicts
+    "argentinos-juniors": "Molinari", "banfield-athletic-club": "Fontela", "chacarita-juniors": "Belloni",
+    "ferro-carril-oeste": "Leyden", "platense": "Brennan", "club-atletico-atlanta": "Kolbowski",
+    "club-atletico-huracan": "Marotta", "club-atletico-lanus": "Rotili"}  # PR-01c rows (RP-PR01C)
 
 
 def test_sourced_presidents_cover_1965_only():
@@ -145,10 +148,10 @@ def test_pack_primera_a_presidents_real_or_generated():
         assert p["id"] not in retired
         if c in REAL:
             real += 1
-            assert not p.get("generated") and p["lastName"] == REAL[c] and "wikipedia.org/wiki/" in p["sources"][0]
+            assert not p.get("generated") and p["lastName"] == REAL[c] and p["sources"][0].startswith("http")
         else:
             assert p["generated"] is True
-    assert real == 8  # Colon is outside Primera A
+    assert real == 16  # Colon is outside Primera A
     assert "alberto-j-armando-1900" in retired and "alberto-j-armando-1900" not in people
     numbers = list(ids["ids"]["person"].values())
     assert len(numbers) == len(set(numbers))
@@ -280,7 +283,7 @@ def test_real_staging_squads_stay_20_and_hold_the_confirmed_men():
     assert all(len(squads[c]["players"]) == 20 == len(set(squads[c]["players"])) for c in clubs)
     assert all(m in people for c in clubs for m in squads[c]["players"])
     rows = fp.sourced_squad_men()
-    assert len(rows) == 169
+    assert len(rows) == 187  # + the 18 RP-ARG65S6 rows (Ferro, Gironacci)
     rep = fp.apply_squad_men(write=False)
     assert rep["retired"] == {} and len(rep["held"]) == 1 and rep.get("upgraded") is None  # a second run changes nothing (Decaria upgraded: BIRTH65-ID)
     held = {(c, p) for c, p, _w in rep["held"]}

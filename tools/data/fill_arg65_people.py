@@ -203,7 +203,8 @@ def names_second_man(r: dict) -> bool:
 
 # PR-01b: a club whose printed rows name ONE man but a note names a second man with no role printed is decided by the PM:
 # Boca's Alberto J. Armando 1960-80 (three sources agree; the unlabelled "Zappino (1960-1973)" line prints no role).
-DECIDED_PRESIDENTS = {"boca-juniors": "alberto j. armando"}
+# PR-01c: Huracan's note names Luis Seijo 1961-1964 next to Marotta 1964-1967: a term ending in 1964 does not cover 1965 (PM decision).
+DECIDED_PRESIDENTS = {"boca-juniors": "alberto j. armando", "club-atletico-huracan": "carmelo josé marotta"}
 
 
 def sourced_presidents(proposed: Path = PROPOSED, clubs=None) -> tuple:
@@ -481,7 +482,7 @@ def _gen_man(rng, taken: set, pool: dict, notes: str, age: int) -> dict:
 # ARG65-SQ-DATA: the men of the RP-ARG65S line-ups confirmed on their own es.wikipedia article join the 1965 squads.
 AFA_PDF = "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
 SQUADS_65S = "squads_1965_RP-ARG65S.json"
-IDENTITY_FILES = tuple(f"identities_1965_RP-ARG65S{n}.json" for n in (2, 3, 4, 5))
+IDENTITY_FILES = tuple(f"identities_1965_RP-ARG65S{n}.json" for n in (2, 3, 4, 5, 6))
 SQ_TAG = "ARG65-SQ-DATA"
 GAME_DATA = fill_squad.CORE.parent
 BANDS_ORDER = ("GOAL", "BACK", "HALF", "FORWARD")
@@ -651,7 +652,7 @@ def _span_covers_1965(text) -> bool:
     ys = _years(text)
     if not ys or ys[0] > YEAR:
         return False
-    return ys[-1] >= YEAR or bool(re.search(r"(?:[-–]\s*[\"”')]*\s*$|actualidad|presente|present)", str(text or ""), re.I))
+    return ys[-1] >= YEAR or str(text or "").lstrip().lower().startswith(("campañas table: 1965", "campanas table: 1965")) or bool(re.search(r"(?:[-–]\s*[\"”')]*\s*$|actualidad|presente|present)", str(text or ""), re.I))
 
 
 def _same_printed_name(row: dict, p: dict) -> bool:
@@ -803,6 +804,24 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
                 if up[0]:
                     upgrade(r, twin, row)
                     cs["linked_in_squad"] += 1
+                    continue
+                if bad and LU_TAG in people[twin].get("notes", "") and _same_printed_name(r, people[twin]) \
+                        and _span_covers_1965(r.get("club_span_quoted")) and not r.get("birth_dates_seen") \
+                        and not _FULL_DATE.match(str(r.get("birth_date") or "")):
+                    # PR01C-S6-DATA: a line-up man whose own page ties him to the club in 1965 but prints no full birth keeps
+                    # his placeholder birth and id; the page joins his sources (never a name + year link: same printed name, same squad).
+                    ex = people[twin]
+                    ex["sources"] = list(ex["sources"]) + [u for u in (r["article_url"],) if u not in ex["sources"]]
+                    ex["notes"] = (ex.get("notes", "") + f" PR01C-S6-DATA: identity confirmed on his own page {r['article_url']} "
+                                   f"(full name '{r['full_name']}', club span quoted '{r.get('club_span_quoted')}'); the page prints no full birth date: "
+                                   f"birth stays the placeholder.").strip()
+                    by_url[_url_key(r["article_url"])] = twin
+                    slot = map_position(r["position"])
+                    if slot and twin not in row.setdefault("positions", {}):
+                        row["positions"][twin] = {"position": slot, "source": r["article_url"]}
+                    cs["linked_in_squad"] += 1
+                    rep["linked"].append((club, r["printed"], twin))
+                    rep.setdefault("relinked", []).append((club, r["printed"], twin, [r["article_url"]]))
                     continue
                 if bad:
                     if people[twin].get("confidence") == "placeholder" or not _FULL_DATE.match(str(people[twin].get("born"))):

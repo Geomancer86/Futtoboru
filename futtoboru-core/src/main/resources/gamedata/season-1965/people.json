@@ -301,16 +301,17 @@
     "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (argentinos-juniors, printed 'Alberto Mariotti', 14 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder alberto-mariotti-1865."
   },
   {
-    "id": "alberto-mogaburu-u",
+    "id": "alberto-mogaburu-1933",
     "firstName": "Alberto",
     "lastName": "Mogaburu",
-    "born": "1945-02-02",
+    "born": "1933-10-29",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/alberto-pedro-mogaburu/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Alberto Mogaburu', 29 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 12, 13, 14; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder alberto-mogaburu-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Alberto Mogaburu', 29 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 12, 13, 14; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 33 | 0'), the same printed name in that squad, not by a sourced birth on the old record; birth 1933-10-29 (one full date) from his own article https://laferropedia.com/persona/alberto-pedro-mogaburu/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "alberto-ojeda-1941",
@@ -701,19 +702,6 @@
     "notes": "Generated filler for club-almirante-brown 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 67.1 (START65-02)."
   },
   {
-    "id": "aldo-palumbo-1921",
-    "firstName": "Aldo",
-    "lastName": "Palumbo",
-    "born": "1921",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of ferro-carril-oeste 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "aldo-pedro-poy-1945",
     "firstName": "Aldo Pedro",
     "lastName": "Poy",
@@ -877,9 +865,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "http://almaleprosaensanmiguel.blogspot.com/2015/12/newells-listado-jugadores-1939-2015.html"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (newells-old-boys, printed 'Alfredo Gironacci', 30 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 9, 11, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder alfredo-gironacci-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (newells-old-boys, printed 'Alfredo Gironacci', 30 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 9, 11, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. PR01C-S6-DATA: identity confirmed on his own page http://almaleprosaensanmiguel.blogspot.com/2015/12/newells-listado-jugadores-1939-2015.html (full name 'Alfredo Gironacci', club span quoted 'Newell's player list row: 'GIRONACCI ALFREDO 167 1960 1966 ARQUERO' (matches, from, to)'); the page prints no full birth date: birth stays the placeholder. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder alfredo-gironacci-1865."
   },
   {
     "id": "alfredo-gonzalez-u",
@@ -1654,16 +1643,17 @@
     "notes": "Printed 'Angel Silva' in the AFA 1965 first-division line-ups of club-atletico-lanus (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/%C3%81ngel_Silva: full name as on the article 'Ángel Manuel Silva', born 1942-03-05 at San Martín, Buenos Aires, position as printed 'delantero', club span quoted 'Lanús: 1964-1970 (career table)'. Research note: printed Angel (no accent), article Ángel; URL from es Anexo list ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-lanus, printed 'Angel Silva', 20 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 8, 13, 14; RP-ARG65S)."
   },
   {
-    "id": "angel-marcos-u",
+    "id": "angel-marcos-1943",
     "firstName": "Angel",
     "lastName": "Marcos",
-    "born": "1940-06-16",
+    "born": "1943-04-07",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/angel-alberto-marcos/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Angel Marcos', 10 starts and 0 substitute appearances as printed; PDF pages 17, 19, 20, 22, 24, 28; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder angel-marcos-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Angel Marcos', 10 starts and 0 substitute appearances as printed; PDF pages 17, 19, 20, 22, 24, 28; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 11 | 2'), the same printed name in that squad, not by a sourced birth on the old record; birth 1943-04-07 (one full date) from his own article https://laferropedia.com/persona/angel-alberto-marcos/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "angel-martinez-1941",
@@ -2039,19 +2029,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated director tecnico of excursionistas-buenos-aires 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "anibal-garcia-1919",
-    "firstName": "Aníbal",
-    "lastName": "García",
-    "born": "1919",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of argentinos-juniors 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
     "generated": true
   },
   {
@@ -2571,6 +2548,18 @@
     "notes": "Printed 'Antonio Rosl' in the AFA 1965 first-division line-ups of gimnasia-y-esgrima-la-plata (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Antonio_Rosl: full name as on the article 'Antonio Rosl', born unset at La Plata, Buenos Aires, Argentina, position as printed 'defensor por izquierda', club span quoted 'Gimnasia y Esgrima La Plata \"1963-1967\" (and 1974-1976)'. The page gives no one birth date (seen: 1944-03-21; 1944-03-20); birth year 1944 is a placeholder (D30). Research note: birth date conflict inside the page: lead 21 March 1944, infobox 20 March 1944; neither set; full name: the article gives only Antonio Rosl; URL from es Gimnasia category ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (gimnasia-y-esgrima-la-plata, printed 'Antonio Rosl', 31 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S)."
   },
   {
+    "id": "antonio-rotili-1920",
+    "firstName": "Antonio",
+    "lastName": "Rotili",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Lanús"
+    ],
+    "notes": "President of the comision directiva of club-atletico-lanus at the 1965 start as printed by https://es.wikipedia.org/wiki/Club_Atlético_Lanús ('Antonio Rotili', 1964 to 1967); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1920: placeholder (D30). Source note: es club page Presidentes table row '1964/1967 | Antonio Rotili'; before '1958/1959 José Norberto Volante' (no rows for 1960-63), after '1967/1971 Bartolomé Chiappara'."
+  },
+  {
     "id": "antonio-sequeira-1945",
     "firstName": "Antonio",
     "lastName": "Sequeira",
@@ -2999,19 +2988,6 @@
     "notes": "Generated filler for general-mitre-sarandi-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 78.5 (START65-02)."
   },
   {
-    "id": "atilio-barrionuevo-1912",
-    "firstName": "Atilio",
-    "lastName": "Barrionuevo",
-    "born": "1912",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of club-atletico-huracan 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "atilio-coronel-1941",
     "firstName": "Atilio",
     "lastName": "Coronel",
@@ -3438,19 +3414,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-atletico-los-andes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 84.8 (START65-02)."
-  },
-  {
-    "id": "bartolome-pellegrini-1900",
-    "firstName": "Bartolomé",
-    "lastName": "Pellegrini",
-    "born": "1900",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of chacarita-juniors 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "bartolome-sosa-1914",
@@ -4251,16 +4214,17 @@
     "notes": "Printed 'Carlos Minoián' in the AFA 1965 first-division line-ups of gimnasia-y-esgrima-la-plata (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Carlos_Minoian: full name as on the article 'Carlos José Minoian', born 1939-04-21 at Berisso, Buenos Aires, position as printed 'arquero', club span quoted 'Gimnasia y Esgrima La Plata | Argentina | 1961-1965'. Article spelling: Carlos José Minoian. Research note: printed with accent Minoián, article spells Minoian; span ends 1965 ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (gimnasia-y-esgrima-la-plata, printed 'Carlos Minoián', 33 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S)."
   },
   {
-    "id": "carlos-m-rodriguez-u",
+    "id": "carlos-m-rodriguez-1944",
     "firstName": "Carlos M.",
     "lastName": "Rodríguez",
-    "born": "1939-08-24",
+    "born": "1944-01-31",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/carlos-manuel-rodriguez/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Carlos M. Rodríguez', 2 starts and 0 substitute appearances as printed; PDF pages 45, 46; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder carlos-m-rodriguez-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Carlos M. Rodríguez', 2 starts and 0 substitute appearances as printed; PDF pages 45, 46; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 2 | 0; debut 12 dic 1965; 'Llegó procedente de River''), the same printed name in that squad, not by a sourced birth on the old record; birth 1944-01-31 (one full date) from his own article https://laferropedia.com/persona/carlos-manuel-rodriguez/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "carlos-pachame-1944-2",
@@ -4313,6 +4277,18 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "Printed 'Carlos Griguol' in the AFA 1965 first-division line-ups of club-atletico-atlanta (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Carlos_Griguol: full name as on the article 'Carlos Timoteo Griguol', born unset at Las Palmas, Córdoba, position as printed 'volante (centrocampista defensivo)', club span quoted 'Atlanta 1957-1965 (infobox Como jugador)'. The page gives no one birth date (seen: 1934-09-04; 1936-09-04); birth year 1934 is a placeholder (D30). Research note: birth conflict inside the page: infobox/lead 4 September 1934 vs section text 4 September 1936; neither set; span ends 1965 ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-atlanta, printed 'Carlos Griguol', 30 starts and 0 substitute appearances as printed; PDF pages 6, 7, 11, 13, 14, 17; RP-ARG65S)."
+  },
+  {
+    "id": "carmelo-jose-marotta-1914",
+    "firstName": "Carmelo José",
+    "lastName": "Marotta",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://primeradivision.com.ar/club-atletico-huracan/"
+    ],
+    "notes": "President of the comision directiva of club-atletico-huracan at the 1965 start as printed by https://primeradivision.com.ar/club-atletico-huracan/ ('Carmelo José Marotta', 1964 to 1967); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1914: placeholder (D30). Source note: primeradivision.com.ar Lista histórica: '35.º | Carmelo José Marotta | 1964 – 1967 | Círculo Arriba Huracán'; 34.º Luis Seijo 1961-1964; 36.º Luis Seijo 1967-1973. A search snippet showed a Wikipedia mirror agreeing (not fetched, not counted). A snippet attributing 'Alfredo Obberti (1962-1965)' to a blog list could not be verified on the fetched part of that page and is NOT used."
   },
   {
     "id": "carmelo-simeone-1934",
@@ -5755,16 +5731,17 @@
     "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
   },
   {
-    "id": "eduardo-collado-u",
+    "id": "eduardo-collado-1942",
     "firstName": "Eduardo",
     "lastName": "Collado",
-    "born": "1940-10-22",
+    "born": "1942-07-31",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/eduardo-collado-2/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Eduardo Collado', 29 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder eduardo-collado-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Eduardo Collado', 29 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 32 | 0; debut 14 jun 1964'), the same printed name in that squad, not by a sourced birth on the old record; birth 1942-07-31 (one full date) from his own article https://laferropedia.com/persona/eduardo-collado-2/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "eduardo-cuello-1942",
@@ -7376,19 +7353,6 @@
     "notes": "Generated filler for club-atletico-union-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 58.2 (START65-02)."
   },
   {
-    "id": "fermin-ayala-1922",
-    "firstName": "Fermín",
-    "lastName": "Ayala",
-    "born": "1922",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of banfield-athletic-club 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "fermin-caceres-1942",
     "firstName": "Fermín",
     "lastName": "Cáceres",
@@ -8553,16 +8517,17 @@
     "notes": "Generated filler for club-atletico-tigre 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 40.5 (START65-02)."
   },
   {
-    "id": "hector-beron-u",
+    "id": "hector-beron-1932",
     "firstName": "Héctor",
     "lastName": "Berón",
-    "born": "1943-09-25",
+    "born": "1932-06-19",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/hector-cochero-beron-jugador-ferro/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Héctor Berón', 30 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder hector-beron-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Héctor Berón', 30 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 32 | 7'), the same printed name in that squad, not by a sourced birth on the old record; birth 1932-06-19 (one full date) from his own article https://laferropedia.com/persona/hector-cochero-beron-jugador-ferro/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "hector-carrasco-u",
@@ -8572,9 +8537,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/hector-roberto-carrasco/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Héctor Carrasco', 2 starts and 0 substitute appearances as printed; PDF pages 45, 46; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder hector-carrasco-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Héctor Carrasco', 2 starts and 0 substitute appearances as printed; PDF pages 45, 46; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. PR01C-S6-DATA: identity confirmed on his own page https://laferropedia.com/persona/hector-roberto-carrasco/ (full name 'Héctor Roberto Carrasco', club span quoted 'Campañas table: 1965 | Primera División | 2 | 0 (rows 1961-1966)'); the page prints no full birth date: birth stays the placeholder. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder hector-carrasco-1865."
   },
   {
     "id": "hector-cordero-u",
@@ -8888,16 +8854,17 @@
     "notes": "Generated filler for central-cordoba-rosario 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
   },
   {
-    "id": "hector-luppo-u",
+    "id": "hector-luppo-1944",
     "firstName": "Héctor",
     "lastName": "Luppo",
-    "born": "1943-02-03",
+    "born": "1944-04-01",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/hector-luis-luppo/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Héctor Luppo', 4 starts and 0 substitute appearances as printed; PDF pages 22, 40, 45, 46; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder hector-luppo-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Héctor Luppo', 4 starts and 0 substitute appearances as printed; PDF pages 22, 40, 45, 46; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 4 | 0'), the same printed name in that squad, not by a sourced birth on the old record; birth 1944-04-01 (one full date) from his own article https://laferropedia.com/persona/hector-luis-luppo/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "hector-moina-u",
@@ -11640,9 +11607,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/jose-diaz/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'José Díaz', 1 starts and 0 substitute appearances as printed; PDF pages 9; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder jose-diaz-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'José Díaz', 1 starts and 0 substitute appearances as printed; PDF pages 9; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. PR01C-S6-DATA: identity confirmed on his own page https://laferropedia.com/persona/jose-diaz/ (full name 'José Díaz', club span quoted 'Campañas table: 1965 | Primera División | 1 | 0 (also 1964); last match 9 mayo 1965 Ferro 0-Independiente 0'); the page prints no full birth date: birth stays the placeholder. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder jose-diaz-1865."
   },
   {
     "id": "jose-diez-u",
@@ -11709,16 +11677,17 @@
     "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia). VERIFY-STAFF65b: also the director tecnico printed by the AFA 1965 chronicle as 'José Manuel García Pérez' (RP-ARG65M2; es 'José García Pérez (futbolista)' (linked from the Racing Anexo for 1965; Racing player 1938-58, b. 1921-12-03) is the staged Racing man of the 1956 squad, same full date). [RP-ARG65M2 José Manuel García Pérez]"
   },
   {
-    "id": "jose-leonardi-u",
+    "id": "jose-leonardi-1939",
     "firstName": "José",
     "lastName": "Leonardi",
-    "born": "1941-10-15",
+    "born": "1939-06-11",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/jose-bernabe-leonardi/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'José Leonardi', 29 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 14, 17; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder jose-leonardi-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'José Leonardi', 29 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 14, 17; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 31 | 1'), the same printed name in that squad, not by a sourced birth on the old record; birth 1939-06-11 (one full date) from his own article https://laferropedia.com/persona/jose-bernabe-leonardi/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "jose-luis-cano-1942",
@@ -12173,6 +12142,18 @@
     "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (club-atletico-huracan, printed 'Juan Argañaraz', 10 starts and 0 substitute appearances as printed; PDF pages 3, 6, 7, 9, 12, 22; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder juan-arganaraz-1865."
   },
   {
+    "id": "juan-bautista-molinari-1901",
+    "firstName": "Juan Bautista",
+    "lastName": "Molinari",
+    "born": "1901",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentinos_Juniors"
+    ],
+    "notes": "President of the comision directiva of argentinos-juniors at the 1965 start as printed by https://en.wikipedia.org/wiki/Argentinos_Juniors ('Juan Bautista Molinari', 1962 to 1966); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1901: placeholder (D30). Source note: en Presidents bullet list: 'Juan Bautista Molinari (1962–66)'; neighbours 'Mario Fiore (1954–62)', 'Domingo Deker (1966–70)'. Years only."
+  },
+  {
     "id": "juan-caceres-1939",
     "firstName": "Juan",
     "lastName": "Cáceres",
@@ -12251,6 +12232,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for defensores-de-cambaceres-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 45.6 (START65-02)."
+  },
+  {
+    "id": "juan-carlos-fontela-1900",
+    "firstName": "Juan Carlos",
+    "lastName": "Fontela",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+    ],
+    "notes": "President of the comision directiva of banfield-athletic-club at the 1965 start as printed by https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield ('Juan Carlos Fontela', 1963 to 1965); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1900: placeholder (D30). Source note: en Presidents list: '1963–65: Juan Carlos Fontela'; next '1966–68: Valentín Suárez'. Term ends in 1965."
   },
   {
     "id": "juan-carlos-gallo-1941",
@@ -12386,19 +12379,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for juventud-unida-san-miguel-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 20.3 (START65-02)."
-  },
-  {
-    "id": "juan-carlos-montenegro-1918",
-    "firstName": "Juan Carlos",
-    "lastName": "Montenegro",
-    "born": "1918",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of platense 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "juan-carlos-murua-1935-2",
@@ -12658,21 +12638,23 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/juan-carlos-orrego/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Juan Orrego', 3 starts and 0 substitute appearances as printed; PDF pages 12, 13, 24; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder juan-orrego-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Juan Orrego', 3 starts and 0 substitute appearances as printed; PDF pages 12, 13, 24; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. PR01C-S6-DATA: identity confirmed on his own page https://laferropedia.com/persona/juan-carlos-orrego/ (full name 'Juan Carlos Orrego', club span quoted 'Campañas table: 1965 | Primera División | 3 | 0; debut 13 mayo 1965, last 4 jul 1965'); the page prints no full birth date: birth stays the placeholder. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder juan-orrego-1865."
   },
   {
-    "id": "juan-pastorini-u",
+    "id": "juan-pastorini-1941",
     "firstName": "Juan",
     "lastName": "Pastorini",
-    "born": "1939-10-07",
+    "born": "1941-08-20",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/juan-andres-pastorini/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Juan Pastorini', 23 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder juan-pastorini-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Juan Pastorini', 23 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 25 | 8'), the same printed name in that squad, not by a sourced birth on the old record; birth 1941-08-20 (one full date) from his own article https://laferropedia.com/persona/juan-andres-pastorini/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "juan-perez-1906",
@@ -13008,16 +12990,17 @@
     "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (velez-sarsfield, printed 'Julio Dalmao', 18 starts and 0 substitute appearances as printed; PDF pages 26, 27, 28, 30, 31, 32; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder julio-dalmao-1865."
   },
   {
-    "id": "julio-etchevest-u",
+    "id": "julio-etchevest-1939",
     "firstName": "Julio",
     "lastName": "Etchevest",
-    "born": "1943-07-15",
+    "born": "1939-07-13",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/julio-alfredo-etchevest/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Julio Etchevest', 32 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder julio-etchevest-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Julio Etchevest', 32 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 34 | 0; debut 28 oct 1962, last match 13 mar 1966'), the same printed name in that squad, not by a sourced birth on the old record; birth 1939-07-13 (one full date) from his own article https://laferropedia.com/persona/julio-alfredo-etchevest/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "julio-fabbri-1941",
@@ -13355,6 +13338,18 @@
     "generated": true
   },
   {
+    "id": "leon-kolbowski-1900",
+    "firstName": "León",
+    "lastName": "Kolbowski",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Atlanta"
+    ],
+    "notes": "President of the comision directiva of club-atletico-atlanta at the 1965 start as printed by https://es.wikipedia.org/wiki/Club_Atlético_Atlanta ('León Kolbowski', 1959 to 1968); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1900: placeholder (D30). Source note: es club page Presidentes bullet list: 'León Kolbowski (1959-1968)'; next 'Amadeo Altamura (1969-1971)'."
+  },
+  {
     "id": "leonardo-mansueto-u",
     "firstName": "Leonardo",
     "lastName": "Mansueto",
@@ -13543,9 +13538,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/lionel-osvaldo-daversa/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Lionel D'Aversa', 2 starts and 0 substitute appearances as printed; PDF pages ; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder lionel-daversa-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Lionel D'Aversa', 2 starts and 0 substitute appearances as printed; PDF pages ; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. PR01C-S6-DATA: identity confirmed on his own page https://laferropedia.com/persona/lionel-osvaldo-daversa/ (full name 'Lionel Osvaldo D'Aversa', club span quoted 'Campañas table: 1965 | Primera División | 2 | 0; debut 20 jun 1965, last 31 oct 1965'); the page prints no full birth date: birth stays the placeholder. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder lionel-daversa-1865."
   },
   {
     "id": "lorenzo-cabrera-1944",
@@ -13932,6 +13928,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
+  },
+  {
+    "id": "luis-julio-brennan-1909",
+    "firstName": "Luis Julio",
+    "lastName": "Brennan",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atlético_Platense"
+    ],
+    "notes": "President of the comision directiva of platense at the 1965 start as printed by https://es.wikipedia.org/wiki/Club_Atlético_Platense ('Luis Julio Brennan', 1960 to 1967); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1909: placeholder (D30). Source note: es club page Presidentes table: 'Luis Julio Brennan | 1960-1967' (also a 1956-1957 row); before 'Natalio Severino 1958-1960', after 'Arrigo Edgardo Razzeni 1967-1969'."
   },
   {
     "id": "luis-leeb-u",
@@ -18398,6 +18406,18 @@
     "notes": "Generated filler for central-cordoba-rosario 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
   },
   {
+    "id": "pedro-m-belloni-1917",
+    "firstName": "Pedro M.",
+    "lastName": "Belloni",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chacarita_Juniors"
+    ],
+    "notes": "President of the comision directiva of chacarita-juniors at the 1965 start as printed by https://en.wikipedia.org/wiki/Chacarita_Juniors ('Pedro M. Belloni', 1965 to 1966); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1917: placeholder (D30). Source note: en Presidents list: 'Pedro M. Belloni: 1965-1966'; before 'Julio López: 1959-1964', after 'Enrique Nader: 1967-1970'."
+  },
+  {
     "id": "pedro-morales-1942",
     "firstName": "Pedro",
     "lastName": "Morales",
@@ -19292,19 +19312,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for la-paternal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 17.7 (START65-02)."
-  },
-  {
-    "id": "raul-alberto-costa-1901",
-    "firstName": "Raúl Alberto",
-    "lastName": "Costa",
-    "born": "1901",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of club-atletico-atlanta 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "raul-alberto-greco-1938",
@@ -21097,9 +21104,10 @@
     "country": "argentina",
     "confidence": "placeholder",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/rodolfo-francisco-piazza/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Rodolfo Piazza', 14 starts and 1 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. Goalkeeper: page text: 'Expulsado Piazza, arquero suplente de Ferro'; Ferro's line-up prints 'A.S. Piazza'. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder rodolfo-piazza-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Rodolfo Piazza', 14 starts and 1 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. Goalkeeper: page text: 'Expulsado Piazza, arquero suplente de Ferro'; Ferro's line-up prints 'A.S. Piazza'. PR01C-S6-DATA: identity confirmed on his own page https://laferropedia.com/persona/rodolfo-francisco-piazza/ (full name 'Rodolfo Francisco Piazza', club span quoted 'Campañas table: 1965 | Primera División | 15 matches; 'reemplazó en el entretiempo a Roque Marapodi, frente a Gimnasia (La Plata)''); the page prints no full birth date: birth stays the placeholder. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder rodolfo-piazza-1865."
   },
   {
     "id": "rodolfo-sandoval-1937",
@@ -21113,19 +21121,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-deportivo-moron 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 87.3 (START65-02)."
-  },
-  {
-    "id": "rodolfo-schmidt-1906",
-    "firstName": "Rodolfo",
-    "lastName": "Schmidt",
-    "born": "1906",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of club-atletico-lanus 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "rodolfo-silva-1940",
@@ -21398,16 +21393,17 @@
     "notes": "Generated filler for club-atletico-san-telmo 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
   },
   {
-    "id": "roque-marapodi-u",
+    "id": "roque-marapodi-1929",
     "firstName": "Roque",
     "lastName": "Marapodi",
-    "born": "1938-07-03",
+    "born": "1929-06-18",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/roque-saverio-marapodi/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Roque Marapodi', 18 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder roque-marapodi-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Roque Marapodi', 18 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 20 | 0 | 16; last match 16 dic 1965 Ferro 2-Chacarita 1'), the same printed name in that squad, not by a sourced birth on the old record; birth 1929-06-18 (one full date) from his own article https://laferropedia.com/persona/roque-saverio-marapodi/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "roque-moretti-1913",
@@ -21688,16 +21684,17 @@
     "notes": "Generated filler for deportivo-espanol-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 55.7 (START65-02)."
   },
   {
-    "id": "ruben-fernandez-u",
+    "id": "ruben-fernandez-1940",
     "firstName": "Rubén",
     "lastName": "Fernández",
-    "born": "1941-06-17",
+    "born": "1940-07-21",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/ruben-emilio-fernandez/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Rubén Fernández', 9 starts and 0 substitute appearances as printed; PDF pages 24, 25, 36, 37, 38, 40; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder ruben-fernandez-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Rubén Fernández', 9 starts and 0 substitute appearances as printed; PDF pages 24, 25, 36, 37, 38, 40; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 9 | 3; 'En 1965 regresó a Ferro.''), the same printed name in that squad, not by a sourced birth on the old record; birth 1940-07-21 (one full date) from his own article https://laferropedia.com/persona/ruben-emilio-fernandez/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "ruben-fontana-1922",
@@ -21971,6 +21968,18 @@
     "notes": "Generated filler for club-el-porvenir 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 36.7 (START65-02)."
   },
   {
+    "id": "santiago-leyden-1920",
+    "firstName": "Santiago",
+    "lastName": "Leyden",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferro_Carril_Oeste"
+    ],
+    "notes": "President of the comision directiva of ferro-carril-oeste at the 1965 start as printed by https://en.wikipedia.org/wiki/Ferro_Carril_Oeste ('Santiago Leyden', 1964 to 1993); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1920: placeholder (D30). Source note: en running text (1980s section): 'Santiago Leyden was the president between 1964 and 1993.' No list on en page; es page read 100000-340119 with no Presidentes list rendered. en also names Atilio Renzi as a president in the 1950-1970 section with no years (not placed in 1965)."
+  },
+  {
     "id": "santiago-rico-u",
     "firstName": "Santiago",
     "lastName": "Rico",
@@ -22059,16 +22068,17 @@
     "generated": true
   },
   {
-    "id": "sergio-de-gioia-u",
+    "id": "sergio-de-gioia-1937",
     "firstName": "Sergio",
     "lastName": "De Gioia",
-    "born": "1942-10-16",
+    "born": "1937-12-23",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://laferropedia.com/persona/sergio-de-gioia/"
     ],
-    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Sergio De Gioia', 32 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder sergio-de-gioia-1865."
+    "notes": "ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (ferro-carril-oeste, printed 'Sergio De Gioia', 32 starts and 0 substitute appearances as printed; PDF pages 3, 5, 6, 9, 12, 13; RP-ARG65S). Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed. BIRTH65-ID: identity tied by two independent sourced records at the same club in 1965 (his record's own sources: https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf; the AFA 1965 line-ups + his article, club span quoted 'Campañas table: 1965 | Primera División | 34 | 0 (rows 1960-1966)'), the same printed name in that squad, not by a sourced birth on the old record; birth 1937-12-23 (one full date) from his own article https://laferropedia.com/persona/sergio-de-gioia/, unverified; replaces the placeholder '1865'."
   },
   {
     "id": "sergio-echeverria-1900",

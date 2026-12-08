@@ -1037,23 +1037,23 @@
   {
     "club": "ferro-carril-oeste",
     "players": [
-      "julio-etchevest-1865",
-      "sergio-de-gioia-1865",
-      "hector-beron-1865",
+      "julio-etchevest-1939",
+      "sergio-de-gioia-1937",
+      "hector-beron-1932",
       "antonio-hector-garabal-bogni-1934",
       "felipe-ribaudo-1940",
-      "alberto-mogaburu-1865",
+      "alberto-mogaburu-1933",
       "miguel-angel-tojo-1943",
-      "eduardo-collado-1865",
-      "jose-leonardi-1865",
-      "juan-pastorini-1865",
-      "roque-marapodi-1865",
+      "eduardo-collado-1942",
+      "jose-leonardi-1939",
+      "juan-pastorini-1941",
+      "roque-marapodi-1929",
       "rodolfo-piazza-1865",
-      "angel-marcos-1865",
-      "ruben-fernandez-1865",
-      "hector-luppo-1865",
+      "angel-marcos-1943",
+      "ruben-fernandez-1940",
+      "hector-luppo-1944",
       "juan-orrego-1865",
-      "carlos-m-rodriguez-1865",
+      "carlos-m-rodriguez-1944",
       "hector-carrasco-1865",
       "lionel-daversa-1865",
       "jose-diaz-1865"
@@ -1072,61 +1072,61 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Tojo"
       },
-      "julio-etchevest-1865": {
+      "julio-etchevest-1939": {
+        "position": "centre-half",
+        "source": "https://laferropedia.com/persona/julio-alfredo-etchevest/"
+      },
+      "sergio-de-gioia-1937": {
+        "position": "full-back",
+        "source": "https://laferropedia.com/persona/sergio-de-gioia/"
+      },
+      "hector-beron-1932": {
+        "position": "half-back",
+        "source": "https://laferropedia.com/persona/hector-cochero-beron-jugador-ferro/"
+      },
+      "alberto-mogaburu-1933": {
+        "position": "centre-half",
+        "source": "https://laferropedia.com/persona/alberto-pedro-mogaburu/"
+      },
+      "eduardo-collado-1942": {
+        "position": "half-back",
+        "source": "https://laferropedia.com/persona/eduardo-collado-2/"
+      },
+      "jose-leonardi-1939": {
+        "position": "full-back",
+        "source": "https://laferropedia.com/persona/jose-bernabe-leonardi/"
+      },
+      "juan-pastorini-1941": {
+        "position": "forward",
+        "source": "https://laferropedia.com/persona/juan-andres-pastorini/"
+      },
+      "roque-marapodi-1929": {
         "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "sergio-de-gioia-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "hector-beron-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alberto-mogaburu-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "eduardo-collado-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jose-leonardi-1865": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "juan-pastorini-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "roque-marapodi-1865": {
-        "position": "left-wing",
-        "source": "placeholder"
+        "source": "https://laferropedia.com/persona/roque-saverio-marapodi/"
       },
       "rodolfo-piazza-1865": {
         "position": "goalkeeper",
         "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
       },
-      "angel-marcos-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ruben-fernandez-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "hector-luppo-1865": {
+      "angel-marcos-1943": {
         "position": "right-wing",
-        "source": "placeholder"
+        "source": "https://laferropedia.com/persona/angel-alberto-marcos/"
+      },
+      "ruben-fernandez-1940": {
+        "position": "centre-forward",
+        "source": "https://laferropedia.com/persona/ruben-emilio-fernandez/"
+      },
+      "hector-luppo-1944": {
+        "position": "half-back",
+        "source": "https://laferropedia.com/persona/hector-luis-luppo/"
       },
       "juan-orrego-1865": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "carlos-m-rodriguez-1865": {
+      "carlos-m-rodriguez-1944": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://laferropedia.com/persona/carlos-manuel-rodriguez/"
       },
       "hector-carrasco-1865": {
         "position": "centre-forward",
