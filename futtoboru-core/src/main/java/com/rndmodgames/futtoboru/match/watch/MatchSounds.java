@@ -131,9 +131,14 @@ public final class MatchSounds {
     public static MatchSounds forMatch(int season, long viewSeed, boolean cupTie) {
         MatchSounds s = new MatchSounds(GameAudio.mixer(), AudioManifest.loadShipped(), CrowdEras.loadShipped(),
                 season, viewSeed, cupTie, System::currentTimeMillis);
-        Log.info(Log.UI_MATCH, "MatchSounds", "match sound on, season " + season + ", crowd era "
-                + s.crowd.era().id());
+        Log.info(Log.UI_MATCH, "MatchSounds", startLine(s.mixer.isMuted(), season, s.crowd.era().id()));
         return s;
+    }
+
+    /** FIX-POSTMATCH-SND-KITS: the start log says muted when the player's sound is off (it said "on" regardless). */
+    static String startLine(boolean muted, int season, String eraId) {
+        return "match sound " + (muted ? "muted (sound off in Settings)" : "on") + ", season " + season
+                + ", crowd era " + eraId;
     }
 
     /**

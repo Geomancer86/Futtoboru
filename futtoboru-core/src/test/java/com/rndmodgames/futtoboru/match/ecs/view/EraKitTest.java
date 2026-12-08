@@ -103,11 +103,11 @@ class EraKitTest {
         String season = MatchWatchView.kitSeason(LocalDateTime.of(1965, 5, 2, 15, 30));
         assertEquals("1964-65", season);
         KitColours.Resolution r = KitColours.resolve(INDEX, season, "river-plate-buenos-aires",
-                "brown-de-adrogue-1965");
+                "ipswich-town");
         assertEquals("1964-65", r.homeSeason(), "River's own 1960s sheet, not 1888-89");
         assertFalse(r.homePlain());
         assertEquals(0xE8E4D6, r.homeShirt(), "white, red sash");
-        assertTrue(r.awayPlain(), "Brown has no kit yet: plain kit labelled with the match's season");
+        assertTrue(r.awayPlain(), "A club with no kit yet: plain kit labelled with the match's season");
         assertTrue(r.describe().contains("plain kit " + season) && !r.describe().contains("1888-89"), r.describe());
         assertEquals(0xC8102E, KitColours.main(KitColours.shirt(INDEX.kit("1964-65", "river-plate-buenos-aires", 1))
                 .subList(1, 2)));
