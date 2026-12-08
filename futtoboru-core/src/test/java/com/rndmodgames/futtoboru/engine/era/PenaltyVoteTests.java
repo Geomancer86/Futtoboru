@@ -103,14 +103,14 @@ class PenaltyVoteTests {
         Inbox inbox = new Inbox();
         assertFalse(day(g, LocalDate.of(1891, 3, 1), inbox));
         assertTrue(inbox.got.isEmpty(), "no letter before spring");
-        day(g, PenaltyVote.LETTER, inbox);
+        day(g, PenaltyVote.letter(), inbox);
         assertEquals(1, inbox.got.size(), "the spring letter");
         Message m = inbox.got.get(0);
         assertEquals(PenaltyVote.MSG_LETTER, m.getMessageType());
         assertTrue(m.getPlainTextMessage().contains("Why it matters"), m.getPlainTextMessage());
         assertEquals(10, PenaltyVote.positions(g).size(), "every other club takes a position (D31)");
         assertFalse(ReplyMarks.answered(g, m), "the letter waits for a position");
-        day(g, PenaltyVote.LETTER.plusDays(1), inbox);
+        day(g, PenaltyVote.letter().plusDays(1), inbox);
         assertEquals(1, inbox.got.size(), "sent once");
         return inbox;
     }
@@ -122,7 +122,7 @@ class PenaltyVoteTests {
         PenaltyVote.choose(g, Delegate.Choice.FOR);
         assertTrue(ReplyMarks.answered(g, inbox.got.get(0)));
         assertEquals(Delegate.Choice.FOR, PenaltyVote.choice(g));
-        assertFalse(day(g, PenaltyVote.SPECIAL, inbox), "no special meeting in Historical");
+        assertFalse(day(g, PenaltyVote.special(), inbox), "no special meeting in Historical");
         assertNull(PenaltyVote.outcome(g));
         day(g, BOARD, inbox);
         assertEquals(PenaltyVote.Outcome.HISTORY, PenaltyVote.outcome(g));
@@ -142,7 +142,7 @@ class PenaltyVoteTests {
         Inbox inbox = letterArrives(g);
         clubs(g, 10);
         PenaltyVote.choose(g, Delegate.Choice.FOR);
-        assertTrue(day(g, PenaltyVote.SPECIAL, inbox), "the schedule changed");
+        assertTrue(day(g, PenaltyVote.special(), inbox), "the schedule changed");
         assertEquals(PenaltyVote.Outcome.PASSED_EARLY, PenaltyVote.outcome(g));
         assertEquals(LocalDate.of(1891, 4, 2), EraSchedule.dates(g).get(PenaltyVote.EVENT));
         EraRules.useGame(g);
@@ -157,7 +157,7 @@ class PenaltyVoteTests {
         letterArrives(g);
         clubs(g, 7);
         Inbox inbox = new Inbox();
-        assertFalse(day(g, PenaltyVote.SPECIAL, inbox), "not overwhelming: no special meeting");
+        assertFalse(day(g, PenaltyVote.special(), inbox), "not overwhelming: no special meeting");
         assertTrue(day(g, BOARD, inbox));
         assertEquals(PenaltyVote.Outcome.PASSED, PenaltyVote.outcome(g));
         assertEquals(LocalDate.of(1891, 9, 1), EraSchedule.dates(g).get(PenaltyVote.EVENT));
@@ -214,11 +214,11 @@ class PenaltyVoteTests {
     void noLetterInSandboxOrAfterTheKickIsLaw() {
         SaveGame sandbox = career(WorldMode.SANDBOX);
         Inbox inbox = new Inbox();
-        day(sandbox, PenaltyVote.LETTER, inbox);
+        day(sandbox, PenaltyVote.letter(), inbox);
         assertTrue(inbox.got.isEmpty(), "Sandbox has no meetings");
         SaveGame early = career(WorldMode.LIVING_HISTORY);
         EraSchedule.schedule(early, PenaltyVote.EVENT, LocalDate.of(1890, 9, 1));
-        day(early, PenaltyVote.LETTER, inbox);
+        day(early, PenaltyVote.letter(), inbox);
         assertTrue(inbox.got.isEmpty(), "already law in this world");
     }
 }

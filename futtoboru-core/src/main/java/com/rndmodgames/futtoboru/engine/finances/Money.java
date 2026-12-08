@@ -98,10 +98,8 @@ public final class Money {
         return format(amount == null ? null : new BigDecimal(amount.toString()));
     }
 
-    /** The pound's Decimal Day: 100 new pence from this day (used when no currency data is loaded) */
-    static final LocalDate DECIMAL_DAY = LocalDate.of(1971, 2, 15);
-    /** ECO-09: no pound display switch can fall before this (the data's is Decimal Day) */
-    private static final LocalDate DECIMAL_YEAR = LocalDate.of(1971, 1, 1);
+    /** DC-04a: the era flag of the pound's Decimal Day (100 new pence from its dated row; used with no currency data) */
+    static final String DECIMAL_POUNDS = "league.decimalPounds";
 
     /**
      * ECO-09: true from the pound's Decimal Day ({@code currencies.json} gbp display switch, 15 Feb 1971 without data):
@@ -109,12 +107,12 @@ public final class Money {
      * style holds. Display only, no amount changes.
      */
     public static boolean decimalPounds(LocalDate day) {
-        if (day == null || day.isBefore(DECIMAL_YEAR)) {
-            return false; // every label asks: no data lookup (nor a database load) for the £sd centuries
+        if (day == null) {
+            return false;
         }
         Currencies.Table table = Currencies.table();
         String display = table.get(Amount.GBP) != null ? table.display(Amount.GBP, day) : null;
-        return display != null ? Currencies.DECIMAL.equals(display) : !day.isBefore(DECIMAL_DAY);
+        return display != null ? Currencies.DECIMAL.equals(display) : com.rndmodgames.futtoboru.engine.era.EraRules.on(day, null, DECIMAL_POUNDS);
     }
 
     /** ECO-09: the game's day for {@link #decimalPounds}: the career game's date, else the books' day */
@@ -150,7 +148,7 @@ public final class Money {
         String id = amount.currency();
         Currencies.Money money = table == null ? null : table.get(id);
         String display = money != null ? table.display(id, day)
-                : Amount.GBP.equals(id) ? (day != null && !day.isBefore(DECIMAL_DAY) ? Currencies.DECIMAL : Currencies.SD)
+                : Amount.GBP.equals(id) ? (com.rndmodgames.futtoboru.engine.era.EraRules.on(day, null, DECIMAL_POUNDS) ? Currencies.DECIMAL : Currencies.SD)
                 : Currencies.DECIMAL;
         if (Amount.GBP.equals(id)) {
             if (Currencies.SD.equals(display)) {

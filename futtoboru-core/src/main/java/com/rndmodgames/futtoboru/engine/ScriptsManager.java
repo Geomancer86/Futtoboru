@@ -57,16 +57,14 @@ public class ScriptsManager {
         
     }
     
-    /** Before 1981 the League gave two points for a win (three from 1981-82, goal difference from 1976-77). */
-    static final int MODERN_POINTS_YEAR = com.rndmodgames.futtoboru.engine.era.TableRules.MODERN_POINTS_YEAR;
-
     /**
      * G-11 / START-89 / START-1892: a League's points and tie-break for a league competition's data id (era scope): the
      * era profile's for a historical start (2-1-0 and goal average in 1888-89 and 1889-90 alike), the modern defaults
      * otherwise or for a league whose competition is not in the data (D80 DC-03a2: no League assumed).
      */
     static com.rndmodgames.futtoboru.data.CompetitionRules rulesFor(java.time.LocalDateTime startDate, String scope) {
-        if (scope != null && startDate != null && startDate.getYear() < MODERN_POINTS_YEAR) {
+        if (scope != null && startDate != null && !com.rndmodgames.futtoboru.engine.era.EraRules.onFor(startDate.toLocalDate(), scope,
+                com.rndmodgames.futtoboru.engine.era.TableRules.MODERN_POINTS)) {
             Log.info(Log.ENGINE_SCRIPTS, "Assigned HISTORICAL competition rules to league (" + scope + ", "
                     + startDate.getYear() + ")");
             // C2-06: the competition's dated `table` block (era-led for the League), the era's rules without one

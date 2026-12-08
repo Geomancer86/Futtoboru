@@ -17,7 +17,7 @@ import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
  * the playing season, paid at the weekly wage. The retained list opens two weeks before the season end.
  *
  * Retain and transfer (a club keeps a man's registration after his engagement ends) starts in 1893-94: before it a
- * man not re-engaged is free to join anyone ({@link #RETAIN_AND_TRANSFER_FROM}, sourced in the same note, section 3).
+ * man not re-engaged is free to join anyone (era parameter {@code league.retainAndTransfer}, dated in core/era/events.json).
  *
  * <p>ARG-PLAY-1 (D43, docs/design/ARGENTINA_PLAYABLE.md): a career whose start season is a calendar-year season
  * (Argentina 1893) runs its engagements on the calendar year: season {@code S} (1893) ends on 31 December {@code S},
@@ -38,9 +38,6 @@ public final class ContractCalendar {
     /** Playing-season and close-season weeks of an engagement (35 + 17 = 52) */
     public static final int SEASON_WEEKS = 35;
     public static final int SUMMER_WEEKS = 17;
-    /** The first season of retain and transfer; not modelled yet (no season after 1888-89 has data) */
-    public static final int RETAIN_AND_TRANSFER_FROM = 1893;
-
     /** ARG-PLAY-1: a calendar-year engagement ends on 31 December */
     public static final MonthDay CALENDAR_YEAR_END = MonthDay.of(Month.DECEMBER, 31);
 

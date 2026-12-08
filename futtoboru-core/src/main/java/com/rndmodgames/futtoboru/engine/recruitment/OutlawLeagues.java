@@ -58,7 +58,7 @@ public final class OutlawLeagues {
 
     /** @return true when the club's body is outside FIFA on {@code day} (and FIFA exists) */
     public static boolean outsideFifa(Club club, LocalDate day) {
-        if (club == null || day == null || day.isBefore(TransferGates.FIFA_FROM)) {
+        if (club == null || day == null || !TransferGates.fifaExists(day)) {
             return false;
         }
         TransferMarkets.Market m = TransferMarkets.of(TransferMarkets.all(), ContractCalendar.countryOf(club), day);
