@@ -34,3 +34,8 @@ Pack season-1896-97, -1897-98 and -1899-1900 have no pack folder on this branch 
 - 1897-98 Stoke: Eccles, T. Robertson, Schofield. Liverpool: Bradshaw, Geary, Howell, McCartney, McQue, McQueen.
 - 1899-1900 Southampton: Crabbe, French, McLeod, Meechan, Milward, J. Robinson, V. Smith, H. Wood. Liverpool: Parkinson, T. Robertson.
 - Rows left out by choice: Southampton 1896-97 James McKie (the extract printed 6 League + 6 FA Cup = 12 total, implausible, not checked) and men on pages with no stats columns.
+
+## Fold (RP-RAT90, 2026-12-08)
+- `incoming/RP-RAT90/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/ratings_RP-RAT90.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
