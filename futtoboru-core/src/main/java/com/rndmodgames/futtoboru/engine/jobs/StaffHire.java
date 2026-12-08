@@ -83,7 +83,8 @@ public final class StaffHire {
             }
             int ask = s.getAsks().get(i);
             boolean agrees = agrees(game, club, ask);
-            String why = LanguageModLoader.format("staff_hire_why",
+            boolean modest = ask < TrainerHiring.askOf(club, man, post);
+            String why = LanguageModLoader.format(modest ? "staff_hire_why_modest" : "staff_hire_why",
                     LanguageModLoader.getValue(StaffPosts.skillKey(man, post)),
                     LanguageModLoader.getValue(EFFECT_PREFIX + post),
                     Money.format(Shortlists.pounds(ask)),

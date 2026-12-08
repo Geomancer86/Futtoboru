@@ -145,8 +145,9 @@ public class StaffScreenTable extends VisTable {
                         open.remove(post);
                         answers.remove(post);
                     } else {
-                        answers.put(post, LanguageModLoader.getValue(out.result() == TrainerHiring.Result.VOTED_DOWN
-                                ? "staff_hire_voted_down" : "staff_hire_gone"));
+                        answers.put(post, out.result() == TrainerHiring.Result.VOTED_DOWN
+                                ? TrainerHiring.refusalText(save, club, post, man.id(), out)
+                                : LanguageModLoader.getValue("staff_hire_gone"));
                     }
                     updateDynamicComponents();
                 }
