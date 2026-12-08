@@ -487,15 +487,17 @@ public final class AllianceFounding {
         league.setLevel(rule.level());
         league.setRules(CompetitionRules.createHistoricalRules());
         league.setLeagueClubs(new ArrayList<>());
-        if (fl != null) {
-            league.setCountry(fl.getCountry());
-        }
+        // DC-02: the league and its record carry their country explicitly (the League's, else its data's)
+        league.setCountry(fl != null && fl.getCountry() != null ? fl.getCountry()
+                : com.rndmodgames.futtoboru.engine.country.CountryContext.country(
+                        com.rndmodgames.futtoboru.engine.country.CountryContext.of(league)));
         if (Leagues.competitionOf(save, league) == null) {
             Competition record = new Competition();
             record.setId(save.getIdAllocator().nextId());
             record.setName(rule.name());
             record.setDataId(rule.dataId());
             record.setCompetitionType(Competition.COMPETITION_LEAGUE);
+            record.setCountryId(league.getCountry() != null ? league.getCountry().getId() : null);
             save.getAllLeagues().add(record);
         }
         int year = now.getYear();

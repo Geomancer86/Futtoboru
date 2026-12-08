@@ -122,7 +122,7 @@ class CeilingSaveTests {
         assertTrue(again.isLoaded(), again.toString());
         assertEquals(ceilings(game), ceilings(again.getGame()));
         assertEquals(saved, SaveCodec.encode(again.getGame(), "RG-3a", STAMP));
-        assertEquals(11, SaveCodec.SAVE_VERSION, "an optional field: no version bump");
+        assertEquals(13, SaveCodec.SAVE_VERSION, "an optional field: no version bump (v12 RG-4, v13 DC-02)");
     }
 
     @Test
