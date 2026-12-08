@@ -1,0 +1,52 @@
+{
+ "batch": "RP-CEL65",
+ "season": "1965-66",
+ "clubs": [
+  {
+   "club": "celtic",
+   "count": 3,
+   "players": [
+    {
+     "printed": "John Fallon",
+     "id": "john-fallon-celtic-u",
+     "club": "celtic",
+     "evidence": "era only, no 1965-66 match page fetched: his own Wikipedia article lists Celtic 1959-1971 (goalkeeper); the Celtic Star Fallon profile prints the same birth date",
+     "born": "1940-08-16",
+     "bornSource": "https://en.wikipedia.org/wiki/John_Fallon_(footballer) (infobox and lead agree; category 1940 births); also https://thecelticstar.com/john-fallons-celtic-story-the-original-holy-goalie/",
+     "position": "goalkeeper",
+     "positionSource": "https://en.wikipedia.org/wiki/John_Fallon_(footballer) infobox",
+     "overlapPack": [],
+     "overlapStaging": [
+      "john-fallon-1940"
+     ]
+    },
+    {
+     "printed": "Willie O'Neill",
+     "id": "willie-oneill-celtic-u",
+     "club": "celtic",
+     "evidence": "era only, no 1965-66 match page fetched: his own Wikipedia article lists Celtic 1961-1969 (full-back), and names the 1966 Scottish League Cup final (1966-67)",
+     "born": "1940-12-30",
+     "bornSource": "https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940) (infobox; lead/category not separately read)",
+     "position": "full-back",
+     "positionSource": "https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940) infobox",
+     "overlapPack": [],
+     "overlapStaging": [
+      "willie-oneill-1940"
+     ]
+    },
+    {
+     "printed": "John Divers",
+     "id": "john-divers-celtic-u",
+     "club": "celtic",
+     "evidence": "era only, weak: his own Wikipedia article (born 1940) lists Celtic 1956-1966 (infobox) but body text says he played for Celtic Nov 1957 to Sept 1965, and that he scored the first goal of the nine league titles away to Dundee United 'in 1965'; the article never names 1965-66",
+     "born": "1940-03-08",
+     "bornSource": "https://en.wikipedia.org/wiki/John_Divers_(footballer,_born_1940) (infobox and lead agree)",
+     "position": "inside left",
+     "positionSource": "https://en.wikipedia.org/wiki/John_Divers_(footballer,_born_1940) body text (infobox: inside forward)",
+     "overlapPack": [],
+     "overlapStaging": []
+    }
+   ]
+  }
+ ]
+}
