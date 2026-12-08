@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-ARG-MONEY + FIX-VIEW-CROWD + FIX-VIEW-BALL-LINES + FIX-CB65 + FIX-POSTMATCH-SND-KITS | WS | 2026-12-08 | D31 producer playtest of 2778c5b2 (River 1965): m$n money ~1000x, crowd/ground in the view, square ball + 2nd-half lines, no CBs, full time → Team Sheet, SND-OFF migration, Argentine kits |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | HON-a + POL-24 ("estimated" marks + Settings switch to hide them) | BOOK3PRO | `b3/HON-a` | 2026-12-08 |
