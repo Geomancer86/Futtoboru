@@ -708,6 +708,22 @@
       "note": "press photographers with plate cameras behind the goal lines, a flash when a goal goes in (magnesium before 1930, bulb after); the share is the era scale of their number. Year and curve placeholder (D30)"
     },
     {
+      "id": "press-bulb",
+      "effect": "press-bulb",
+      "from": "1930",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "the press photographers' flash is a bulb from here, magnesium powder before (the style of the press-photographers flash). Year placeholder (D30)"
+    },
+    {
       "id": "adverts",
       "effect": "adverts",
       "from": "1900",

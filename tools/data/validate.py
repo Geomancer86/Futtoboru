@@ -166,7 +166,7 @@ ERA_ATMO_EFFECTS = {
     "fog", "town-lamps", "pitch-lamps", "lamp-moths", "whitewashed-ball", "fireworks-display", "fireworks-squibs",
     "umpires-with-flags", "referee-linesmen", "reporter-pigeon", "wall-watchers", "women-in-crowd", "band",
     "goal-handshake", "darkness-cue", "goal-toss-paper", "flares-smoke-bombs", "glowing-insects",
-    "crowd-hats", "crowd-scarves", "crowd-rosettes", "bunting", "flags", "gala-track", "press-photographers", "adverts", "adverts-boards", "tv-gantry", "hawkers", "hawkers-cards", "hawkers-programmes", "hawkers-short-jackets"}
+    "crowd-hats", "crowd-scarves", "crowd-rosettes", "bunting", "flags", "gala-track", "press-photographers", "adverts", "adverts-boards", "tv-gantry", "hawkers", "hawkers-cards", "hawkers-programmes", "hawkers-short-jackets", "press-bulb"}
 # DATA-INST: what a club's founding body was, how a club is tied to it (or to a patron), what the tie gives, why it ended
 INSTITUTION_TYPES = {"church", "cricket", "rugby", "old-boys", "pub", "brewery", "works", "railway", "school", "athletic"}
 LINK_RELATIONS = {"founded-by", "landlord", "patron", "absorbed", "meeting-place", "section-of", "works-team-of"}

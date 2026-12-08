@@ -56,10 +56,8 @@ class SquibsTest {
     }
 
     @Test
-    void noExcursionBefore1893() {
-        LocalDate before = LocalDate.of(1892, 12, 31);
-        assertFalse(AwayExcursion.is(before, Match.CUP_MATCH, false, 300, true));
-        assertTrue(AwayExcursion.is(LocalDate.of(1893, 1, 1), Match.CUP_MATCH, false, 300, false));
+    void theRuleHasNoDateOfItsOwn() { // D80: the date gate is the fireworks-squibs era row
+        assertTrue(AwayExcursion.is(LocalDate.of(1888, 9, 8), Match.CUP_MATCH, false, 300, true));
         assertFalse(AwayExcursion.is(null, Match.CUP_MATCH, false, 300, false));
     }
 

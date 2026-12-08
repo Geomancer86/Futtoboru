@@ -74,11 +74,9 @@ class PressPhotographersTest {
     }
 
     @Test
-    void magnesiumBeforeAboutNineteenThirtyAndBulbAfter() {
-        assertEquals(PressPhotographers.Style.MAGNESIUM, PressPhotographers.styleOn(LocalDate.of(1905, 3, 1)));
-        assertEquals(PressPhotographers.Style.MAGNESIUM, PressPhotographers.styleOn(LocalDate.of(1929, 12, 31)));
-        assertEquals(PressPhotographers.Style.BULB, PressPhotographers.styleOn(LocalDate.of(1930, 1, 1)));
-        assertEquals(PressPhotographers.Style.BULB, PressPhotographers.styleOn(LocalDate.of(1965, 1, 1)));
+    void magnesiumUnlessTheBulbRowAllows() {
+        assertEquals(PressPhotographers.Style.MAGNESIUM, PressPhotographers.styleOf(false));
+        assertEquals(PressPhotographers.Style.BULB, PressPhotographers.styleOf(true));
         assertTrue(PressPhotographers.Style.BULB.reload() < PressPhotographers.Style.MAGNESIUM.reload());
     }
 

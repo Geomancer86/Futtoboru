@@ -26,8 +26,8 @@ public final class PressPhotographers {
 
     /** The photographers at one goal line at the very most (a final in the 1950s and on). placeholder (D30) */
     public static final int MAX_PER_END = 6;
-    /** The year the bulb replaces magnesium powder. placeholder (D30) */
-    public static final int BULB_FROM_YEAR = 1930;
+    /** The era row from which the bulb replaces magnesium powder (D80: the year is data). placeholder (D30) */
+    public static final String BULB_EFFECT = "press-bulb";
 
     /** The flash a camera takes. */
     public enum Style {
@@ -88,9 +88,9 @@ public final class PressPhotographers {
 
     // ---- the count rule ----------------------------------------------------------------------------------------------
 
-    /** The flash of a day: magnesium powder before {@link #BULB_FROM_YEAR}, a bulb from it. */
-    public static Style styleOn(LocalDate day) {
-        return day != null && day.getYear() >= BULB_FROM_YEAR ? Style.BULB : Style.MAGNESIUM;
+    /** The flash: a bulb where the {@code press-bulb} era row allows it, else magnesium powder. */
+    public static Style styleOf(boolean bulb) {
+        return bulb ? Style.BULB : Style.MAGNESIUM;
     }
 
     /**
@@ -132,7 +132,7 @@ public final class PressPhotographers {
         double share = AtmosphereEmitters.share(view, EFFECT);
         double fill = CrowdLayout.groundFill(view.crowdSize(), view.crowdCapacity());
         int n = perEnd(share, sizeFactor(fill, ctx.eventKinds()));
-        return n == 0 ? Plan.NONE : new Plan(n, styleOn(ctx.day()));
+        return n == 0 ? Plan.NONE : new Plan(n, styleOf(AtmosphereEmitters.allowed(view, BULB_EFFECT)));
     }
 
     // ---- places and timing (pure) ------------------------------------------------------------------------------------
