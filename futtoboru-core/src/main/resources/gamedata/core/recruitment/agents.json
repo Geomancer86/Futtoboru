@@ -7,6 +7,8 @@
     "feePence": 240,
     "names": 3,
     "inflate": 2,
+    "until": 1930,
+    "clubCountries": ["england", "wales", "ireland"],
     "confidence": "placeholder",
     "sources": ["https://en.wikipedia.org/wiki/Scotch_Professors"],
     "notes": "A fictional agent. English clubs used go-betweens to bring Scots south in the 1880s, a risk while the SFA banned professionals (until 1893). Name, fee per man, men offered and how far he talks them up (inflate, attribute points) are placeholders (D30 A3)."
@@ -19,6 +21,8 @@
     "feePence": 180,
     "names": 2,
     "inflate": 1,
+    "until": 1930,
+    "clubCountries": ["england", "wales", "ireland"],
     "confidence": "placeholder",
     "sources": ["https://en.wikipedia.org/wiki/Scotch_Professors"],
     "notes": "A fictional agent; values are placeholders (D30 A3)."
@@ -31,6 +35,8 @@
     "feePence": 120,
     "names": 2,
     "inflate": 2,
+    "until": 1930,
+    "clubCountries": ["england", "wales", "ireland"],
     "confidence": "placeholder",
     "sources": ["https://en.wikipedia.org/wiki/Scotch_Professors"],
     "notes": "A fictional agent; values are placeholders (D30 A3)."
@@ -43,6 +49,8 @@
     "feePence": 200,
     "names": 2,
     "inflate": 1,
+    "until": 1930,
+    "clubCountries": ["england", "wales", "ireland"],
     "confidence": "placeholder",
     "sources": ["https://en.wikipedia.org/wiki/Scotch_Professors"],
     "notes": "A fictional agent; values are placeholders (D30 A3)."

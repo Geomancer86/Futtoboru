@@ -5,7 +5,12 @@ import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.List;
 
 import com.badlogic.gdx.Game;
+import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.InputEvent;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.kotcrab.vis.ui.widget.VisSelectBox;
+import com.rndmodgames.futtoboru.tables.competitions.CompetitionsScreenTable;
+import com.rndmodgames.futtoboru.tables.competitions.ConfederationGroups;
 import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
@@ -37,12 +42,22 @@ public class HistoryScreenTable extends VisTable {
     private final VisTable content = new VisTable(true);
     private List<HistoryEntry> entries;
     private HistoryEntry selected;
+    private List<HistoryEntry> shown = java.util.List.of();
+    private VisTable detail;
+    private final VisScrollPane scroll;
+    private String countryFilter;
+    private HistoryProvider.Kind kindFilter = HistoryProvider.Kind.ALL;
+    private int tierFilter;
+    private java.util.Map<String, String> tiers = java.util.Map.of();
+    /** widget names (headless tests find the controls by them) */
+    public static final String DETAIL = "history_detail", COUNTRY_BOX = "history_country_box", VIEW_PREFIX = "history_view_",
+            KIND_PREFIX = "history_kind_", TIER_PREFIX = "history_tier_", GROUP_PREFIX = "history_group_";
     private MainMenuManager menuManager;
 
     public HistoryScreenTable(Game parent) {
         super(true);
         this.game = (Futtoboru) parent;
-        VisScrollPane scroll = UiScroll.vertical(content);
+        scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
         add(scroll).grow().fill();
     }
@@ -54,14 +69,15 @@ public class HistoryScreenTable extends VisTable {
     /** Reads the history again (a season may have finished) and shows it. */
     public void updateDynamicComponents() {
         entries = HistoryProvider.forGame(game.getSession().getGame(), game.getSession().database().getGameData());
+        tiers = ConfederationGroups.tiers(game.getSession().database().getGameData());
         if (selected == null || !entries.contains(selected)) {
-            selected = firstWithDetail();
+            selected = firstWithDetail(entries);
         }
         render();
     }
 
-    private HistoryEntry firstWithDetail() {
-        for (HistoryEntry e : entries) {
+    private static HistoryEntry firstWithDetail(List<HistoryEntry> list) {
+        for (HistoryEntry e : list) {
             if (!e.table.isEmpty() || !e.ties.isEmpty()) {
                 return e;
             }
@@ -93,51 +109,195 @@ public class HistoryScreenTable extends VisTable {
             return;
         }
 
-        addSeasonPages();
-        heading(LanguageModLoader.getValue("history_honours"));
-        VisTable honours = new VisTable(true);
-        honours.add(new WrapLabel(LanguageModLoader.getValue("history_season"))).width(UiTheme.size("col.mid")).left();
-        honours.add(new WrapLabel(LanguageModLoader.getValue("history_competition"))).width(UiTheme.size("col.wide")).left();
-        honours.add(new WrapLabel(LanguageModLoader.getValue("history_winner"))).width(UiTheme.size("col.club")).left();
-        honours.add(new WrapLabel(LanguageModLoader.getValue("history_runner_up"))).width(UiTheme.size("col.club")).left();
-        honours.add(new WrapLabel(LanguageModLoader.getValue("history_source"))).width(UiTheme.size("col.short")).left();
-        honours.add().row();
-        for (HistoryEntry e : HistoryProvider.winners(entries)) {
-            honours.add(new WrapLabel(e.season)).left();
-            honours.add(new WrapLabel(e.competition)).left();
-            VisLabel winner = new WrapLabel(e.winner);
-            if (e == selected) {
-                winner.setColor(UiTheme.color("state.winner"));
-            }
-            honours.add(winner).left();
-            honours.add(new WrapLabel(e.runnerUp != null ? e.runnerUp : "-")).left();
-            honours.add(new WrapLabel(sourceLabel(e))).left();
-            if (!e.table.isEmpty() || !e.ties.isEmpty()) {
-                VisTextButton view = new VisTextButton(LanguageModLoader.getValue("history_view"));
-                com.rndmodgames.futtoboru.ui.UiTooltips.tip(view, "tip_ux_history_view");
-                view.addListener(new ClickListener() {
-                    @Override
-                    public void clicked(InputEvent event, float x, float y) {
-                        selected = e;
-                        render();
-                    }
-                });
-                honours.add(view).left();
-            } else {
-                honours.add();
-            }
-            honours.row();
+        addFilters();
+        shown = HistoryProvider.filter(entries, countryFilter, kindFilter, tierFilter);
+        if (selected == null || !shown.contains(selected)) {
+            selected = firstWithDetail(shown);
         }
-        content.add(honours).left().pad(UiTheme.space("xs")).row();
-        addMeetings(); // LG-1892g
-
+        // FIX-HISTORY: the detail of the selected row sits above the list, so View shows it without hunting for it
         if (selected != null) {
-            content.addSeparator().pad(UiTheme.space("xs")).row();
-            heading(selected.season + " " + selected.competition + " - "
-                    + t(selected.cup ? "history_results" : "history_final_table") + " (" + sourceLabel(selected) + ")");
-            content.add(selected.cup ? ties(selected) : table(selected)).left().pad(UiTheme.space("xs")).row();
+            detail = new VisTable();
+            detail.setName(DETAIL);
+            detail.add(detailHeading(selected)).left().growX().row();
+            detail.add(selected.cup ? ties(selected) : table(selected)).left().pad(UiTheme.space("xs")).row();
+            com.rndmodgames.futtoboru.ui.UiFit.fit(detail); // the fixed columns give way in a 960x540 window
+            content.add(detail).left().growX().row();
             addOfficials(selected.season);
+            content.addSeparator().pad(UiTheme.space("xs")).row();
         }
+        heading(LanguageModLoader.getValue("history_honours"));
+        if (shown.isEmpty()) {
+            content.add(prose(t("history_filter_none"), "text.secondary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("xs")).row();
+        }
+        VisTable honours = new VisTable(true);
+        List<HistoryEntry> winners = HistoryProvider.winners(shown);
+        for (java.util.Map.Entry<String, List<HistoryEntry>> group : HistoryProvider.grouped(winners, homeCountry()).entrySet()) {
+            HistoryEntry first = group.getValue().get(0);
+            VisLabel country = new WrapLabel(first.country == null ? t("unknown") : first.countryName);
+            country.setName(GROUP_PREFIX + group.getKey());
+            country.setFontScale(UiTheme.fontScale("subheading"));
+            country.setColor(UiTheme.color("text.heading"));
+            VisTable line = new VisTable();
+            line.add(country).left().minWidth(WrapLabel.narrowest());
+            String ct = first.country == null ? null : tiers.get(first.country);
+            if (ct != null && ConfederationGroups.TIERS.contains(ct)) {
+                line.add(CompetitionsScreenTable.tierBadge(ct, group.getKey())).left().padLeft(UiTheme.space("xs"));
+            }
+            honours.add(line).colspan(6).left().padTop(UiTheme.space("md")).row();
+            honours.add(new WrapLabel(t("history_season"))).width(UiTheme.size("col.mid")).left();
+            honours.add(new WrapLabel(t("history_competition"))).width(wide()).left();
+            honours.add(new WrapLabel(t("history_winner"))).width(club()).left();
+            honours.add(new WrapLabel(t("history_runner_up"))).width(club()).left();
+            honours.add(new WrapLabel(t("history_source"))).width(source()).left();
+            honours.add().row();
+            for (HistoryEntry e : group.getValue()) {
+                boolean on = e == selected;
+                honours.add(mark(new WrapLabel(e.season), on)).left();
+                String comp = e.tier > 0 ? LanguageModLoader.format("history_competition_level", e.competition, e.tier)
+                        : e.competition;
+                honours.add(mark(new WrapLabel(comp), on)).left();
+                VisLabel winner = mark(new WrapLabel(e.winner), on);
+                honours.add(winner).left();
+                honours.add(mark(new WrapLabel(e.runnerUp != null ? e.runnerUp : "-"), on)).left();
+                honours.add(mark(new WrapLabel(sourceLabel(e)), on)).left();
+                if (!e.table.isEmpty() || !e.ties.isEmpty()) {
+                    VisTextButton view = new VisTextButton(t("history_view"));
+                    view.setName(VIEW_PREFIX + winners.indexOf(e));
+                    view.setDisabled(on);
+                    UiTooltips.tip(view, "tip_ux_history_view");
+                    view.addListener(new ChangeListener() {
+                        @Override
+                        public void changed(ChangeEvent event, Actor actor) {
+                            select(e);
+                        }
+                    });
+                    honours.add(view).left();
+                } else {
+                    honours.add();
+                }
+                honours.row();
+            }
+        }
+        com.rndmodgames.futtoboru.ui.UiFit.fit(honours);
+        content.add(honours).left().pad(UiTheme.space("xs")).row();
+        addSeasonPages();
+        addMeetings(); // LG-1892g
+    }
+
+    /** @return the entries the screen holds (the ones {@link #select} takes) */
+    public List<HistoryEntry> entries() {
+        return entries;
+    }
+
+    /** View: select the entry, draw it again and bring the detail into the viewport (FIX-HISTORY) */
+    public void select(HistoryEntry e) {
+        selected = e;
+        render();
+        scroll.layout();
+        scroll.setScrollY(0);
+        scroll.updateVisualScroll();
+    }
+
+    private VisLabel mark(VisLabel label, boolean on) {
+        if (on) {
+            label.setColor(UiTheme.color("state.winner"));
+        }
+        return label;
+    }
+
+    private Actor detailHeading(HistoryEntry e) {
+        VisLabel label = new WrapLabel(e.season + " " + e.competition + " - "
+                + t(e.cup ? "history_results" : "history_final_table") + " (" + sourceLabel(e) + ")");
+        label.setFontScale(UiTheme.fontScale("subheading"));
+        label.setColor(UiTheme.color("text.heading"));
+        label.setWrap(true);
+        VisTable box = new VisTable();
+        box.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                .padLeft(UiTheme.space("xs")).padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs"));
+        return box;
+    }
+
+    private String homeCountry() {
+        SaveGame save = game.getSession().getGame();
+        Club club = save != null ? save.getCurrentClub() : null;
+        return club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
+    }
+
+    /** the filter rows: country (the career's first), league or cup, league level */
+    private void addFilters() {
+        VisTable bar = new VisTable(true);
+        List<String> countries = HistoryProvider.countries(entries, homeCountry());
+        if (countries.size() > 1) {
+            List<String> names = new java.util.ArrayList<>();
+            names.add(t("history_filter_all_countries"));
+            for (String id : countries) {
+                for (HistoryEntry e : entries) {
+                    if (id.equals(e.country)) {
+                        names.add(e.countryName != null ? e.countryName : id);
+                        break;
+                    }
+                }
+            }
+            VisSelectBox<String> box = new VisSelectBox<>();
+            box.setName(COUNTRY_BOX);
+            box.setItems(names.toArray(new String[0]));
+            int at = countryFilter == null ? 0 : countries.indexOf(countryFilter) + 1;
+            box.setSelectedIndex(Math.max(0, at));
+            box.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    int i = box.getSelectedIndex();
+                    countryFilter = i <= 0 ? null : countries.get(i - 1);
+                    render();
+                }
+            });
+            bar.add(new WrapLabel(t("history_filter_country"))).left();
+            bar.add(box).left().minWidth(WrapLabel.narrowest()).row();
+        }
+        VisTable kinds = new VisTable(true);
+        kinds.add(new WrapLabel(t("history_filter_kind"))).left();
+        for (HistoryProvider.Kind k : HistoryProvider.Kind.values()) {
+            kinds.add(filterButton(kindLabel(k), KIND_PREFIX + k.name(),
+                    k == kindFilter, () -> kindFilter = k)).left();
+        }
+        bar.add(kinds).colspan(2).left().row();
+        List<Integer> levels = HistoryProvider.tiers(entries);
+        if (levels.size() > 1) {
+            VisTable tierRow = new VisTable(true);
+            tierRow.add(new WrapLabel(t("history_filter_tier"))).left();
+            tierRow.add(filterButton(t("history_tier_any"), TIER_PREFIX + 0, tierFilter == 0, () -> tierFilter = 0)).left();
+            for (int level : levels) {
+                tierRow.add(filterButton(String.valueOf(level), TIER_PREFIX + level, tierFilter == level,
+                        () -> tierFilter = level)).left();
+            }
+            bar.add(tierRow).colspan(2).left().row();
+        }
+        content.add(bar).left().pad(UiTheme.space("xs")).row();
+    }
+
+    private static String kindLabel(HistoryProvider.Kind k) {
+        switch (k) {
+        case LEAGUE:
+            return t("history_kind_league");
+        case CUP:
+            return t("history_kind_cup");
+        default:
+            return t("history_kind_all");
+        }
+    }
+
+    private VisTextButton filterButton(String label, String name, boolean current, Runnable set) {
+        VisTextButton b = new VisTextButton(label);
+        b.setName(name);
+        b.setDisabled(current);
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                set.run();
+                render();
+            }
+        });
+        return b;
     }
 
     /** REF-02 (D68): the real officials of the selected season as the papers printed them, read-only history (D17). */
@@ -236,6 +396,23 @@ public class HistoryScreenTable extends VisTable {
                 .padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
     }
 
+    /** FIX-HISTORY: column widths that sum to less than a 960x540 window's pane (the theme's widths, capped) */
+    private static float club() {
+        return Math.min(UiTheme.size("col.club"), 140f);
+    }
+
+    private static float wide() {
+        return Math.min(UiTheme.size("col.wide"), 130f);
+    }
+
+    private static float venue() {
+        return Math.min(UiTheme.size("col.wide"), 130f);
+    }
+
+    private static float source() {
+        return Math.max(UiTheme.size("col.short"), 80f);
+    }
+
     private static String sourceLabel(HistoryEntry e) {
         return t(e.source == HistoryEntry.Source.REFERENCE ? "history_source_reference" : "history_source_played");
     }
@@ -270,10 +447,10 @@ public class HistoryScreenTable extends VisTable {
         VisTable tbl = new VisTable(true);
         tbl.add(new WrapLabel(LanguageModLoader.getValue("history_round"))).width(UiTheme.size("col.short")).left();
         tbl.add(new WrapLabel(LanguageModLoader.getValue("history_date"))).width(UiTheme.size("col.mid")).left();
-        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_home"))).width(UiTheme.size("col.club")).left();
+        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_home"))).width(club()).left();
         tbl.add(new WrapLabel(LanguageModLoader.getValue("history_score"))).width(UiTheme.size("col.score"));
-        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_away"))).width(UiTheme.size("col.club")).left();
-        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_venue"))).width(UiTheme.size("col.wide")).left();
+        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_away"))).width(club()).left();
+        tbl.add(new WrapLabel(LanguageModLoader.getValue("history_venue"))).width(venue()).left();
         tbl.row();
         for (HistoryEntry.Tie tie : e.ties) {
             tbl.add(new WrapLabel(tie.round)).left();

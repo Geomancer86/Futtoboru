@@ -479,6 +479,13 @@ staging pack first, D42). The code keeps its own defaults (`codeDefaults()`) and
 season; a test pins the shipped values to those defaults. Validators: known group, id form, eras without overlap or
 gap from 1888 to 1891 (`VicesTuning`, `validate.py` `check_vice_tuning`).
 
+`health/treatments.json` (FIX-TREAT65, spec `treatment_option`, no runtime ids): the treatments of an injury letter by date:
+`option` (`REST`, `DOCTOR`, `PLAY`, `CORTISONE`, `OPERATION`; the saved choice names, never renamed), `from`..`to` (dates,
+no `to` = from then on), the words (`nameKey`, `whyKey`, `doneKey`, `doneWrongKey`, `whyRestKey`), optional numbers
+(`daysShare`, `wrongChance`, `wrongShare`, `feeKnock|Passenger|CarriedOff` in pence, `riskKnock|...`; absent = the tuned
+code default) and the injury filter (`kinds`, `kneeOnly`, `minBaseDays`). `Treatments.options(treatment)` is the filtered
+list the letter, the committee and the AI clubs use. All `placeholder` (D30). Validator: `check_treatment_options`.
+
 `training/tuning.json` (TR-1, spec `training_tuning`, no runtime ids): the same shape as `health/tuning.json` for the
 numbers of training: `group` (`venues`, `arrivals`, `methods`, `regime`, `fatigue`, `session-lead`, `profiles`), `key`,
 `value`, an optional `text` (a district id, where the value is only a marker), era `from`..`to`, `id` =

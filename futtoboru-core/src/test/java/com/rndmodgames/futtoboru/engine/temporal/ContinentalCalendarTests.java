@@ -212,6 +212,31 @@ class ContinentalCalendarTests {
         assertEquals(tieDay.withHour(15), other.getMatchDateTime(), "a game of clubs not in the tie stays");
     }
 
+    /**
+     * FIX-ROLL-TABLE (D31): an April league game re-fixed for a continental tie stays in the season it closes (it
+     * went to September 1967, the season prepared from 1 April, so the 1966-67 First Division never finished) and
+     * never goes back to a day already past.
+     */
+    @Test
+    void anAprilLeagueGameReFixedForATieStaysInTheSeasonItClosesAndInTheFuture() {
+        SaveGame game = game(4);
+        enter(game, "european-cup", LocalDate.of(1966, 9, 1), List.of(BOCA, RIVER));
+        ContinentalCalendar.Reservations r = ContinentalCalendar.reservations(game, data);
+        LocalDateTime tieDay = LocalDate.of(1967, 4, 12).atTime(19, 30);
+        game.setGameDate(LocalDateTime.of(1967, 4, 8, 0, 0));
+        Match tie = match(100L, BOCA, RIVER, tieDay, Match.CUP_MATCH);
+        tie.setCompetitionKind(CompetitionKind.CONTINENTAL);
+        Match league = match(101L, BOCA, 3L, tieDay.withHour(15), Match.LEAGUE_MATCH);
+        schedule(game, tie);
+        schedule(game, league);
+        assertEquals(List.of(league), ContinentalCalendar.refixClashes(game, tie, r));
+        LocalDate to = league.getMatchDateTime().toLocalDate();
+        LocalDate rollover = SeasonCalendar.forSeason(1966).rolloverDay();
+        assertTrue(to.isAfter(LocalDate.of(1967, 4, 8)), "never on a day already past: " + to);
+        assertTrue(to.isBefore(rollover), "inside the 1966-67 season (rollover " + rollover + "): " + to);
+        assertFalse(r.midweekBusy(BOCA, to), "never into another reserved midweek");
+    }
+
     @Test
     void theSchedulerStampsContinentalTiesAndTheTagFallsBackToTheCompetition() {
         Competition ec = new Competition();

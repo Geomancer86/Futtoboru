@@ -72,9 +72,9 @@ public final class TreatmentLetterActions {
                 Treatments.daysText(Treatments.daysLeft(tr, Treatments.Option.REST, today))));
         head.setFontScale(UiTheme.fontScale("heading"));
         box.add(head).left().colspan(5).row();
-        for (Treatments.Option o : Treatments.Option.values()) {
+        for (Treatments.Option o : Treatments.options(tr)) {
             Treatments.Effect e = Treatments.effect(tr, o);
-            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(Treatments.nameKey(o)));
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(Treatments.nameKey(tr, o)));
             b.setName(BUTTON_NAME + tr.getId() + ":" + o.name());
             b.addListener(new ChangeListener() {
                 @Override
@@ -104,7 +104,7 @@ public final class TreatmentLetterActions {
         // ROLL-FLOW: the long lines wrap (the committee's line ran past the inbox's right edge at 1280 wide)
         VisLabel committee = WrapLabel.wrapped(LanguageModLoader.format("treat_committee_line",
                 tr.getDecideBy() != null ? GameFormat.mediumDate(tr.getDecideBy().toLocalDate()) : "",
-                LanguageModLoader.getValue(Treatments.nameKey(advice.option())),
+                LanguageModLoader.getValue(Treatments.nameKey(tr, advice.option())),
                 LanguageModLoader.getValue(advice.whyKey())));
         committee.setColor(UiTheme.color("text.muted"));
         box.add(committee).left().colspan(5).row();

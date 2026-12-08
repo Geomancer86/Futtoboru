@@ -105,6 +105,7 @@ class ScottishStartLayoutTest extends BaseTest {
                 Group row = screen.stage().getRoot().findActor("season:" + SEASON);
                 assertNotNull(row, where + ": the 1890-91 row");
                 row.fire(new ChangeListener.ChangeEvent());
+                screen.finishLoading(); // FIX-LOADING: the rebuild runs behind an overlay
                 screen.buildStepNow(NewCareerScreen.SEASON, false);
                 fits(screen.stage(), size, where);
                 Group card = screen.stage().getRoot().findActor("season-details"); // FIX-SEASON-YEARS

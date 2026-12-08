@@ -72,6 +72,41 @@ final class Career1965 {
                 startContracts.put(c.getId(), contractIds(c));
             }
         }
+        dayOneLeagues();
+    }
+
+    /**
+     * FIX-START-LEAGUES (D31): on the first day every league script due by then has run, and a start after the
+     * founding years (1900 on: every league is older than its start season) has its leagues in the main authority
+     * with their fixtures; a 1965 Argentine career once had none until 17 April
+     */
+    private void dayOneLeagues() {
+        String where = "day 1 " + today();
+        int due = 0;
+        for (com.rndmodgames.futtoboru.data.scripts.BasicScript s : game.getGameScripts()) {
+            if (s.getScriptType() == com.rndmodgames.futtoboru.data.scripts.BasicScript.LEAGUE_CREATION_SCRIPT
+                    && !s.getExecutionTime().isAfter(game.getGameDate())) {
+                due++;
+                if (!s.getIsExecuted()) {
+                    problems.add(where + ": league script not run: " + s.getName());
+                }
+            }
+        }
+        int leagues = game.getMainAuthority() == null || game.getMainAuthority().getLeagues() == null ? 0
+                : game.getMainAuthority().getLeagues().size();
+        if (leagues < due || (today().getYear() >= 1900 && leagues == 0)) {
+            problems.add(where + ": " + leagues + " leagues in the main authority (" + due + " due)");
+        }
+        if (leagues > 0 && today().getYear() >= 1900) {
+            for (com.rndmodgames.futtoboru.data.League l : game.getMainAuthority().getLeagues()) {
+                boolean fixtures = l.getLeagueClubs() != null && l.getLeagueClubs().stream()
+                        .anyMatch(c -> c.getScheduledMatches().stream().anyMatch(
+                                m -> m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH));
+                if (!fixtures) {
+                    problems.add(where + ": " + l.getName() + " has no fixtures");
+                }
+            }
+        }
     }
 
     /** New Game's 1965-66 start, as Liverpool's manager on the instant result (the slice tests the club's systems) */
@@ -179,26 +214,42 @@ final class Career1965 {
         countPlayed();
     }
 
+    /**
+     * FIX-ARG-LONG: the competitions by id, read again whenever a played match names one not met yet (a cup the game
+     * creates later, the 1966 Copa Libertadores, was counted as "type-3-..." and the bot saw no Libertadores match)
+     */
+    private void mapCompetitions() {
+        List<Competition> all = new ArrayList<>(game.getAllLeagues());
+        all.addAll(game.getAllCups());
+        for (Competition c : all) {
+            competitionDataIds.put(c.getId(), c.getDataId());
+            for (CompetitionEdition e : c.getEditions()) {
+                competitionDataIds.put(e.getId(), c.getDataId());
+            }
+        }
+    }
+
+    private String competitionOf(Match m) {
+        String comp = m.getCompetitionEditionId() != null ? competitionDataIds.get(m.getCompetitionEditionId()) : null;
+        if (comp == null && m.getCompetitionId() != null) {
+            comp = competitionDataIds.get(m.getCompetitionId());
+        }
+        return comp;
+    }
+
     private void countPlayed() {
         if (competitionDataIds.isEmpty()) {
-            List<Competition> all = new ArrayList<>(game.getAllLeagues());
-            all.addAll(game.getAllCups());
-            for (Competition c : all) {
-                competitionDataIds.put(c.getId(), c.getDataId());
-                for (CompetitionEdition e : c.getEditions()) {
-                    competitionDataIds.put(e.getId(), c.getDataId());
-                }
-            }
+            mapCompetitions();
         }
         for (Club c : game.getAllClubs()) {
             for (Match m : c.getPlayedMatches()) {
                 if (!countedMatches.add(m.getId())) {
                     continue;
                 }
-                String comp = m.getCompetitionEditionId() != null ? competitionDataIds.get(m.getCompetitionEditionId())
-                        : null;
-                if (comp == null && m.getCompetitionId() != null) {
-                    comp = competitionDataIds.get(m.getCompetitionId());
+                String comp = competitionOf(m);
+                if (comp == null && (m.getCompetitionEditionId() != null || m.getCompetitionId() != null)) {
+                    mapCompetitions(); // a competition created since the map was read
+                    comp = competitionOf(m);
                 }
                 if (comp == null) {
                     comp = m.getMatchType() != null && m.getMatchType() == Match.FRIENDLY_MATCH ? "friendly"
@@ -287,9 +338,11 @@ final class Career1965 {
         }
         for (com.rndmodgames.futtoboru.data.League league : game.getMainAuthority().getLeagues()) {
             List<com.rndmodgames.futtoboru.data.LeagueStandingRow> rows = null;
+            String season = "";
             for (CompetitionEdition e : league.getEditions()) {
                 if (e.getFinalStandings() != null && !e.getFinalStandings().isEmpty()) {
                     rows = e.getFinalStandings();
+                    season = e.getStartDate() != null ? " " + e.getStartDate().getYear() : ""; // FIX-ROLL-TABLE
                 }
             }
             if (rows == null) {
@@ -302,11 +355,22 @@ final class Career1965 {
                 goals += r.getGoalsFor() == null ? 0 : r.getGoalsFor();
             }
             Club champion = game.getClubById(rows.get(0).getClubId());
-            out.add(String.format(java.util.Locale.ROOT, "%s: %s %s pts, %.2f goals/game (%d clubs)", league.getName(),
+            out.add(String.format(java.util.Locale.ROOT, "%s%s: %s %s pts, %.2f goals/game (%d clubs)", league.getName(),
+                    season,
                     champion == null ? "?" : champion.getName(), rows.get(0).getPoints(),
                     played == 0 ? 0.0 : 2.0 * goals / played, rows.size()));
         }
         return out;
+    }
+
+    /** FIX-ROLL-TABLE: the league's edition of the season starting in {@code startYear}, or null */
+    static CompetitionEdition edition(com.rndmodgames.futtoboru.data.League league, int startYear) {
+        for (CompetitionEdition e : league.getEditions()) {
+            if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == startYear) {
+                return e;
+            }
+        }
+        return null;
     }
 
     /** FIX-LONG1: the letters of the day the player lost his club (type and title), and his post's state */

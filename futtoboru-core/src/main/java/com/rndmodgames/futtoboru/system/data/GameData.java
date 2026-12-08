@@ -655,8 +655,8 @@ public class GameData {
                 "strs!", "clubs", "refs:club!", "size", "int!", "monthly", "int!", "sourceKinds", "enums:source_kind!",
                 "originClubs", "refs:origin-club", "localClubs", "strs!", "foreignBorn", "shares:country",
                 "upbringing", "obj:upbringing!", "people", "list:pool_person", "community", "ref:country",
-                "careerCountries", "refs:country", "confidence", "enum:data_confidence!", "sources", "strs!", "notes",
-                "str");
+                "careerCountries", "refs:country", "from", "int", "until", "int", "confidence", "enum:data_confidence!",
+                "sources", "strs!", "notes", "str");
         // R-05 (RECRUITMENT_AND_TRIALS.md 3.3): a paper to advertise in, an agent who sells names
         spec("newspaper", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "founded",
                 "int!", "costPence", "int!", "replies", "num!", "replyMinDays", "int!", "replyMaxDays", "int!",
@@ -670,8 +670,8 @@ public class GameData {
                 "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "country", "ref:country", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("agent", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "feePence",
-                "int!", "names", "int!", "inflate", "int!", "confidence", "enum:data_confidence!", "sources", "strs!",
-                "notes", "str");
+                "int!", "names", "int!", "inflate", "int!", "from", "int", "until", "int", "clubCountries",
+                "refs:country", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // G-09: a training session, an intensity, an era's default week, a special week away, a scalar rule
         spec("training_activity", "id", "str!", "group", "enum:training_group!", "attributes", "strs!", "condition",
                 "num!", "injury", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -721,6 +721,13 @@ public class GameData {
                 "share", "num!", "minDays", "int!", "maxDays", "int!", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         spec("influenza_arrival", "region", "str!", "date", "date!");
+        // FIX-TREAT65: a treatment option offered in a date range, with its words, numbers and injury filter
+        spec("treatment_option", "id", "str!", "option", "str!", "from", "date!", "to", "date", "nameKey", "str!",
+                "whyKey", "str!", "doneKey", "str!", "doneWrongKey", "str", "whyRestKey", "str", "daysShare", "num",
+                "wrongChance", "num", "wrongShare", "num", "feeKnock", "int", "feePassenger", "int", "feeCarriedOff",
+                "int", "riskKnock", "num", "riskPassenger", "num", "riskCarriedOff", "num", "kinds", "strs",
+                "kneeOnly", "bool", "minBaseDays", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
         // VH-2a (D30): one vice / illness / treatment tuning number for an era (season start years from..to)
         spec("vice_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "from", "int!", "to", "int",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -896,6 +903,7 @@ public class GameData {
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("health/tuning.json", new String[] { "vice_tuning", null });
+        PACK_FILES.put("health/treatments.json", new String[] { "treatment_option", null });
         PACK_FILES.put("career/difficulty.json", new String[] { "difficulty_mod", null });
         PACK_FILES.put("career/language_use.json", new String[] { "language_use", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
@@ -3080,6 +3088,10 @@ public class GameData {
             checkSourced(v, where);
             checkInfluenza(v, where);
             return;
+        case "treatment_option":
+            checkSourced(v, where);
+            checkTreatmentOption(v, where);
+            return;
         case "vice_tuning":
         case "training_tuning":
         case "stature_tuning":
@@ -3704,6 +3716,29 @@ public class GameData {
             String region = a.isObject() ? a.getString("region", null) : null;
             if (region != null && !regions.add(region)) {
                 report.error(where + ".arrivals", "region `" + region + "` arrives twice");
+            }
+        }
+    }
+
+    /** FIX-TREAT65: the option is a known one, `to` not before `from`, fees and risks in range (same as validate.py). */
+    private void checkTreatmentOption(JsonValue v, String where) {
+        String option = v.getString("option", "");
+        if (!java.util.Set.of("REST", "DOCTOR", "PLAY", "CORTISONE", "OPERATION").contains(option)) {
+            report.error(where, "option `" + option + "` is not a treatment");
+        }
+        String from = v.getString("from", "");
+        String to = v.getString("to", "");
+        if (!to.isEmpty() && to.compareTo(from) < 0) {
+            report.error(where, "`to` is before `from`");
+        }
+        for (String f : new String[] { "riskKnock", "riskPassenger", "riskCarriedOff", "wrongChance" }) {
+            if (v.has(f) && (v.getDouble(f, 0) < 0 || v.getDouble(f, 0) > 1)) {
+                report.error(where + "." + f, "must be from 0 to 1");
+            }
+        }
+        for (String f : new String[] { "feeKnock", "feePassenger", "feeCarriedOff", "minBaseDays" }) {
+            if (v.has(f) && v.getInt(f, 0) < 0) {
+                report.error(where + "." + f, "must not be negative");
             }
         }
     }

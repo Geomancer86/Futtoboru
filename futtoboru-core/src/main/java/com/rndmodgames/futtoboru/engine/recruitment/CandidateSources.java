@@ -6,9 +6,11 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Message;
@@ -511,8 +513,39 @@ public final class CandidateSources {
         if (own != null && SCOTLAND.equals(own.country())) {
             return; // the agents sell Scots to English clubs
         }
-        List<Agent> agents = new ArrayList<>(data().getAgents().values());
+        List<Agent> agents = agentsFor(game, club, now);
+        if (agents.isEmpty()) {
+            return;
+        }
         agentWrites(game, club, agents.get(rng.nextInt(agents.size())), now, rng);
+    }
+
+    /**
+     * FIX-ARG65-POOLS: the agents who write to this club now: in their era ({@code from}/{@code until}), serving the
+     * club's country ({@code clubCountries}; a club of no known country: its region's), and selling men of a region
+     * this career builds this season. The player's club and the AI clubs alike (D31).
+     */
+    public static List<Agent> agentsFor(SaveGame game, Club club, LocalDateTime now) {
+        List<Agent> out = new ArrayList<>();
+        if (data() == null || game == null || club == null || now == null) {
+            return out;
+        }
+        int season = CandidatePools.poolSeason(game, now.toLocalDate());
+        String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
+        PoolRegion own = CandidatePools.regionOf(club);
+        if (country == null && own != null) {
+            country = own.country();
+        }
+        Set<String> built = new HashSet<>();
+        for (PoolRegion r : CandidatePools.regions(game, season)) {
+            built.add(r.dataId());
+        }
+        for (Agent a : data().getAgents().values()) {
+            if (built.contains(a.region()) && a.writesTo(country, season)) {
+                out.add(a);
+            }
+        }
+        return out;
     }
 
     /**
@@ -562,9 +595,15 @@ public final class CandidateSources {
             }
             return entries;
         }
+        // FIX-ARG65-POOLS: an agent of the club's own country (a representante) writes as one, his fee in the club's money
+        PoolRegion from = data().getPools().get(agent.region());
+        boolean home = from != null && club.getCountry() != null && from.country().equals(club.getCountry().getDataId());
+        String fee = home ? com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club,
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, Shortlists.pounds(agent.feePence())))
+                : Money.format(Shortlists.pounds(agent.feePence()));
         post(game, club, now, MSG_AGENT, LanguageModLoader.format("recruit_agent_title", agent.name(), agent.place()),
-                LanguageModLoader.format("recruit_agent_body", entries.size(), regionName(agent.region()), Money.format(
-                        Shortlists.pounds(agent.feePence())), agent.name(), agent.place()),
+                LanguageModLoader.format(home ? "recruit_agent_body_home" : "recruit_agent_body", entries.size(),
+                        regionName(agent.region()), fee, agent.name(), agent.place()),
                 entries);
         return entries;
     }
