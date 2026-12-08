@@ -531,7 +531,7 @@
       {
         "decade": 1930,
         "origin": "packs+staging",
-        "people": 37,
+        "people": 38,
         "firstNames": {
           "Cliff": 3,
           "Colin": 3,
@@ -541,6 +541,7 @@
           "Brian": 2,
           "John": 2,
           "Len": 2,
+          "Phil": 2,
           "Vic": 2,
           "Alan": 1,
           "Bobby": 1,
@@ -551,7 +552,6 @@
           "Frank": 1,
           "George": 1,
           "Mal": 1,
-          "Phil": 1,
           "Roy": 1,
           "Stuart": 1,
           "Terry": 1,
@@ -564,6 +564,7 @@
           "Jones": 2,
           "Leek": 2,
           "Sear": 2,
+          "Woosnam": 2,
           "Allchurch": 1,
           "Crowe": 1,
           "Edwards": 1,
@@ -586,14 +587,13 @@
           "Vearncombe": 1,
           "Vernon": 1,
           "Weare": 1,
-          "Webster": 1,
-          "Woosnam": 1
+          "Webster": 1
         }
       },
       {
         "decade": 1940,
         "origin": "packs",
-        "people": 45,
+        "people": 44,
         "firstNames": {
           "Mike": 3,
           "Brian": 2,
@@ -623,7 +623,6 @@
           "Malcolm": 1,
           "Norman": 1,
           "Pat": 1,
-          "Phil": 1,
           "Reginald": 1,
           "Rod": 1,
           "Ronnie": 1,
@@ -671,8 +670,7 @@
           "Rodrigues": 1,
           "Sprake": 1,
           "Toshack": 1,
-          "Walley": 1,
-          "Woosnam": 1
+          "Walley": 1
         }
       },
       {

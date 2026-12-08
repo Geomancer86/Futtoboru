@@ -433,7 +433,7 @@
       {
         "decade": 1930,
         "origin": "packs+staging",
-        "people": 51,
+        "people": 50,
         "firstNames": {
           "Billy": 5,
           "Jimmy": 5,
@@ -460,7 +460,6 @@
           "Ian": 1,
           "Joe": 1,
           "Paddy": 1,
-          "Pat": 1,
           "Peter": 1,
           "Roy": 1,
           "Shay": 1,
@@ -484,7 +483,6 @@
           "Cummins": 1,
           "Cunningham": 1,
           "Dougan": 1,
-          "Dunne": 1,
           "Fagan": 1,
           "Foley": 1,
           "Forde": 1,
@@ -522,12 +520,12 @@
       {
         "decade": 1940,
         "origin": "packs+staging",
-        "people": 37,
+        "people": 38,
         "firstNames": {
           "Sammy": 4,
+          "Pat": 3,
           "David": 2,
           "Jimmy": 2,
-          "Pat": 2,
           "Al": 1,
           "Alex": 1,
           "Allan": 1,
@@ -558,6 +556,7 @@
         },
         "lastNames": {
           "Irvine": 3,
+          "Dunne": 2,
           "Best": 1,
           "Blair": 1,
           "Clements": 1,
@@ -565,7 +564,6 @@
           "Craig": 1,
           "Dempsey": 1,
           "Dickson": 1,
-          "Dunne": 1,
           "Elder": 1,
           "Finucane": 1,
           "Gallagher": 1,
