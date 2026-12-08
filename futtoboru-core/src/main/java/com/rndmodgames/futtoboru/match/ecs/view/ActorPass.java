@@ -1054,7 +1054,10 @@ public final class ActorPass extends EntitySystem implements DrawPass {
     private void ball(Batch batch, ViewArt art, ViewTransform t) {
         ViewCamera cam = view.viewCamera();
         ActorSprites.Pose p = pose(t, ids.get(t.entity), 0, cam.scale(t.y));
-        ActorSprites.Frame sprite = art.sprites().ball(p);
+        boolean white = view.eraLook().whiteBall(); // VIEW-65: the era rule allows a white ball
+        // FIX-VIEW-BALL-LINES: the white ball draws its repainted sheet too (it fell to the code-drawn piece, a square
+        // at small sizes); the code-drawn piece is the last resort when no sheet is loaded
+        ActorSprites.Frame sprite = white ? art.sprites().whiteBall(p) : art.sprites().ball(p);
         boolean large = AccessOptions.largeBall();
         boolean aids = view.quality().on(ShadowPass.BALL_AIDS_MODULE);
         double squash = aids ? view.ballAids().squash() : 0;
@@ -1064,8 +1067,7 @@ public final class ActorPass extends EntitySystem implements DrawPass {
         if (aids || large) {
             rim(batch, art, sx, sy, drawn, squash, large);
         }
-        boolean white = view.eraLook().whiteBall(); // VIEW-65: the era rule allows a white ball; the baked one is leather
-        if (sprite != null && !white) {
+        if (sprite != null) {
             drawFrame(batch, sprite, sx, sy, p.magnification);
             return;
         }

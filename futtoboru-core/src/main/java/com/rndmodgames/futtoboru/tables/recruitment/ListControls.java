@@ -31,15 +31,19 @@ public final class ListControls<C> {
 
     /** the line choices in the box, null = every line */
     private static final Position.Line[] LINES = { null, Position.Line.FORWARD, Position.Line.HALF,
-            Position.Line.BACK, Position.Line.GOAL };
+            Position.Line.BACK, Position.Line.GOAL, null };
     private static final String[] LINE_KEYS = { "candidates_filter_all", "candidates_filter_forward",
-            "candidates_filter_half", "candidates_filter_back", "candidates_filter_goal" };
+            "candidates_filter_half", "candidates_filter_back", "candidates_filter_goal",
+            "candidates_filter_centre_half" };
+    /** FIX-CB65: a choice that filters on one place instead of a line (the last box entry: the centre-halves) */
+    private static final Position[] PLACES = { null, null, null, null, null, Position.CENTRE_HALF };
 
     private final Predicate<C> naturalDescending;
     private final boolean favouredBox;
     private C column;
     private boolean descending;
     private Position.Line line;
+    private Position place;
     private boolean favouredOnly;
 
     /**
@@ -68,7 +72,7 @@ public final class ListControls<C> {
     }
 
     CandidateListData.Filter filter() {
-        return new CandidateListData.Filter(line, favouredOnly);
+        return new CandidateListData.Filter(line, favouredOnly, place);
     }
 
     /** @return the line filtered on, null = every line */
@@ -85,7 +89,7 @@ public final class ListControls<C> {
     }
 
     public boolean filtering() {
-        return line != null || favouredOnly;
+        return line != null || place != null || favouredOnly;
     }
 
     /** A column heading: a click sorts by it, a second click reverses. A null column is a plain heading. */
@@ -116,11 +120,14 @@ public final class ListControls<C> {
         int selected = 0;
         for (int i = 0; i < LINES.length; i++) {
             names.add(LanguageModLoader.getValue(LINE_KEYS[i]));
-            if (LINES[i] == line) {
+            if (LINES[i] == line && PLACES[i] == place) {
                 selected = i;
             }
         }
-        choice(bar, "candidates_filter_line", names, selected, i -> line = LINES[i], refresh);
+        choice(bar, "candidates_filter_line", names, selected, i -> {
+            line = LINES[i];
+            place = PLACES[i];
+        }, refresh);
         if (favouredBox) {
             check(bar, "candidates_filter_favoured", favouredOnly, on -> favouredOnly = on, refresh);
         }

@@ -423,6 +423,18 @@ public class FuttoboruGameEngine {
             return watched;
         }
 
+        /**
+         * FIX-VIEW-CROWD: the crowd the watched match is played before: a match shown again its recorded attendance,
+         * else the gate the result will record (never the tickets sold so far that sit on the match before kick-off).
+         */
+        public int gate() {
+            Integer recorded = prepared.match().getAttendance();
+            if (readOnly && recorded != null && recorded > 0) {
+                return recorded;
+            }
+            return simulator.gate(prepared);
+        }
+
         /** Writes the finished match's outcome on the match, the same step the unwatched result takes. */
         public void apply() {
             if (readOnly) {
@@ -1708,6 +1720,19 @@ public class FuttoboruGameEngine {
     }
     
     /**
+     * FIX-ARG-MONEY: the week's expense log line. The week and the balance are ledger figures, already in the club's
+     * book money ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), so they are written with
+     * {@code BookMoney.text}; {@link Money#format(BigDecimal)} reads engine pounds and turned an m$n figure into m$n a
+     * second time (River Plate's m$n 777,800 week read m$n 353 million, its m$n 12.9 million balance 5.9 billion).
+     */
+    static String expensesLine(Club club, BigDecimal week) {
+        return "Deducted weekly expenses: "
+                + com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, week) + " from " + club.getName()
+                + " (New balance: " + com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club,
+                        club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO) + ")";
+    }
+
+    /**
      * Calculate and deduct weekly expenses for all clubs (v1.0)
      * Expenses are calculated every 7 days and deducted from club balance
      */
@@ -1770,8 +1795,7 @@ public class FuttoboruGameEngine {
                 club.setSeasonExpenditure(club.getSeasonExpenditure().add(totalExpenses));
                 club.setMonthExpenditure(club.getMonthExpenditure().add(totalExpenses));
                 
-                Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "Deducted weekly expenses: " + Money.format(totalExpenses) + 
-                           " from " + club.getName() + " (New balance: " + Money.format(club.getClubBalance()) + ")");
+                Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", expensesLine(club, totalExpenses));
                 expensesCalculated++;
             }
             if (budgetManager != null) {

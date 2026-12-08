@@ -623,7 +623,7 @@ public class SettingsScreen implements Screen {
         row(pane, TODAY_VALUE, text("settings_today_value"), toggle(TODAY_VALUE), text("settings_today_value_help"));
         // ARG-PLAY-4: "(about £X)" under sums in a peso (non-£) career
         row(pane, POUND_LINE, text("settings_pound_line"), toggle(POUND_LINE), text("settings_pound_line_help"));
-        row(pane, RECORD_MARKS, text("settings_record_marks"), toggle(RECORD_MARKS), text("settings_record_marks_help"));
+        row(pane, RECORD_MARKS, text("settings_estimate_marks"), toggle(RECORD_MARKS), text("settings_estimate_marks_help")); // POL-24
         // QOL-INBOX: other grounds' results in one weekly "Back numbers" item, or one letter each as before
         row(pane, RESULTS_DIGEST, text("settings_results_digest"), toggle(RESULTS_DIGEST),
                 text("settings_results_digest_help"));

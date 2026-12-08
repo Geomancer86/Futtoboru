@@ -100,6 +100,31 @@ class MarksPassTest {
         assertTrue(skid && splash, "skid on the brake, splash on the charge");
     }
 
+    /**
+     * FIX-VIEW-BALL-LINES: at half time the simulation mirrors every man to his second-half spot in one tick. That jump
+     * is not a run: it must leave no splash and no studmark (read as a brake it was a skid tens of metres long, a line
+     * across the screen for ten match minutes), and the man's motion reads cleanly from his new spot.
+     */
+    @Test
+    void halfTimeChangeOfEndsLeavesNoMarkAcrossThePitch() {
+        frame.setWetness(PitchConditions.RAIN);
+        frame.setSurface(Surface.WET);
+        double x = -30;
+        for (int i = 0; i < 20; i++) { // a stroll, too slow to brake, turn or splash
+            step(x, 12);
+            x += 1.0 / 30;
+        }
+        assertEquals(0, marks.decals(), "a stroll leaves no decal");
+        x = -x; // the change of ends: (x, y) -> (-x, -y)
+        for (int i = 0; i < 20; i++) {
+            step(x, -12);
+            x -= 1.0 / 30;
+        }
+        assertEquals(0, marks.decals(), "the change of ends leaves no splash or studmark line");
+        assertTrue(MarksPass.teleport(60 * 30, 0) && !MarksPass.teleport(9, 0), "a sprint is a run, the mirror a jump");
+        assertEquals(0, MarksPass.brakeDrop(60 * 30, 0, 0, 0), "a jump is never read as a brake");
+    }
+
     @Test
     void sideMarksTakeTheSidesColourAndRingTheKeeper() {
         Entity away = w.spawn(SpawnRole.AWAY_PLAYER);

@@ -105,6 +105,30 @@ final class ClubFacts {
 
     /** the ground card as the secretary of {@code observer} knows it (how well he knows the ground sets the spread) */
     static VisTable stadiumCard(Club club, Club observer) {
+        return stadiumCard(club, observer, null);
+    }
+
+    /** HON-a: "estimated" beside a ground figure when the data says it is a game estimate (the switch is on) */
+    private static VisLabel groundMark(com.rndmodgames.futtoboru.system.data.GameData data, Stadium s, String field) {
+        return com.rndmodgames.futtoboru.ui.RecordMarks.groundEstimated(data, s, field,
+                com.rndmodgames.futtoboru.ui.RecordMarks.enabled())
+                        ? com.rndmodgames.futtoboru.ui.RecordMarks.estimated("record_estimated_ground_tip") : null;
+    }
+
+    /** a fact row of a plain value with an optional mark beside it */
+    private static void markedFact(VisTable card, String label, String value, VisLabel mark) {
+        if (mark == null) {
+            Cards.fact(card, label, value);
+        } else {
+            Cards.fact(card, label, com.rndmodgames.futtoboru.ui.RecordMarks.beside(new WrapLabel(value), mark));
+        }
+    }
+
+    /**
+     * the ground card as the secretary of {@code observer} knows it, with HON-a's quiet "estimated" marks read from
+     * the game {@code data} (null: no marks)
+     */
+    static VisTable stadiumCard(Club club, Club observer, com.rndmodgames.futtoboru.system.data.GameData data) {
         Stadium s = club.getStadium();
         if (s == null) {
             return null;
@@ -121,7 +145,8 @@ final class ClubFacts {
         Cards.fact(card, t("club_stadium"), s.getName());
         // STARS-04 (D46): capacity, pitch and accommodation as a word and stars (a figure only with "Show figures")
         if (s.getCapacity() != null) {
-            Cards.fact(card, t("club_capacity"), GroundRating.capacity(s, observer));
+            Cards.fact(card, t("club_capacity"), com.rndmodgames.futtoboru.ui.RecordMarks.beside(
+                    GroundRating.capacity(s, observer), groundMark(data, s, "capacity")));
         }
         Cards.fact(card, t("ground_pitch"), GroundRating.pitch(s, observer));
         String shape = PitchText.line(s); // PITCH-01a: the size and slope the match viewer draws
@@ -141,14 +166,28 @@ final class ClubFacts {
             Cards.fact(card, t("club_built_year"), s.getBuiltYear().toString());
         }
         if (s.getValue() != null && s.getValue().compareTo(BigDecimal.ZERO) > 0) {
-            Cards.fact(card, t("club_estimated_value"), Money.format(s.getValue()));
+            markedFact(card, t("club_estimated_value"), Money.format(s.getValue()), groundMark(data, s, "value"));
         }
         Cards.fact(card, t("club_ownership"), s.isOwned() ? t("club_owned") : t("club_rented"));
         if (s.isOwned() && s.getLandValue() != null && s.getLandValue().compareTo(BigDecimal.ZERO) > 0) {
-            Cards.fact(card, t("club_land_value"), Money.format(s.getLandValue()));
+            markedFact(card, t("club_land_value"), Money.format(s.getLandValue()), groundMark(data, s, "landValue"));
         }
         if (!s.isOwned() && s.getAnnualRent() != null && s.getAnnualRent().compareTo(BigDecimal.ZERO) > 0) {
-            Cards.fact(card, t("club_annual_rent"), LanguageModLoader.format("club_per_year", Money.format(s.getAnnualRent())));
+            markedFact(card, t("club_annual_rent"),
+                    LanguageModLoader.format("club_per_year", Money.format(s.getAnnualRent())),
+                    groundMark(data, s, "annualRent"));
+        }
+        // HON-a: the biggest crowd the ground held, where the data gives one, with its mark when it is an estimate
+        com.rndmodgames.futtoboru.system.data.DataRecord record = data == null || s.getDataId() == null ? null
+                : data.get(com.rndmodgames.futtoboru.system.data.GameData.GROUND, s.getDataId());
+        com.rndmodgames.futtoboru.engine.grounds.GroundHistory.RecordGate crowd =
+                com.rndmodgames.futtoboru.engine.grounds.GroundHistory.of(record).recordGate();
+        if (crowd != null) {
+            boolean estimated = com.rndmodgames.futtoboru.ui.RecordMarks.recordGateEstimated(data, s,
+                    com.rndmodgames.futtoboru.ui.RecordMarks.enabled());
+            markedFact(card, t("ground_record_gate"), LanguageModLoader.format("ground_record_gate_value",
+                    com.rndmodgames.localization.GameFormat.integer(crowd.attendance()), crowd.date()),
+                    estimated ? com.rndmodgames.futtoboru.ui.RecordMarks.estimated("record_estimated_ground_tip") : null);
         }
         if (s.isOwned()) {
             BigDecimal total = s.getTotalAssetValue();

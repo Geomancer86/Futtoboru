@@ -2030,6 +2030,8 @@ public class DatabaseLoader {
             moves.computeIfAbsent(m.person(), k -> new ArrayList<>()).add(m);
         }
         Map<String, Position> positions = data.squadPositions(sq);
+        java.util.Set<String> unsourcedIds = data.placeholderPositions(sq); // FIX-CB65
+        java.util.Set<Player> unsourced = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
         Map<String, GameData.SquadRating> ratings = "off".equals(System.getProperty("futtoboru.ratings"))
                 ? java.util.Collections.emptyMap() : data.squadRatings(sq);
         Map<String, GameData.Evidence> fameOf = data.squadFame(sq); // START65-15
@@ -2047,6 +2049,9 @@ public class DatabaseLoader {
             RandomSource playerRng = rng.fork("player:" + person.getId());
             new PlayerAttributeGenerator().generatePlayerAttributes(player, person, day, playerRng.fork("attributes"));
             player.setPosition(positions.get(personId));
+            if (unsourcedIds.contains(personId)) {
+                unsourced.add(player);
+            }
             GameData.SquadRating rating = ratings.get(personId);
             if (rating != null && rating.continuous()) {
                 DataRecord personRecord = data.get(GameData.PERSON, personId);
@@ -2068,7 +2073,16 @@ public class DatabaseLoader {
             out.add(player);
         }
         com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(out);
+        if (com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(year, countryOfClub(data, clubDataId))) {
+            com.rndmodgames.futtoboru.system.generators.PositionAssigner.modernBacks(out, unsourced); // FIX-CB65
+        }
         return out;
+    }
+
+    /** FIX-CB65: a club's country data id (null when unknown) */
+    private static String countryOfClub(GameData data, String clubDataId) {
+        DataRecord club = data.get(GameData.CLUB, clubDataId);
+        return club == null ? null : club.ref("country");
     }
 
     /** CLUB-ARRIVALS: the club's squad record in a season's squads.json, or null. */
@@ -2208,6 +2222,8 @@ public class DatabaseLoader {
 
             // Players (E-01: this season's position and any sourced dribbling come from the squad entry)
             Map<String, Position> positions = data.squadPositions(sq);
+            java.util.Set<String> unsourcedIds = data.placeholderPositions(sq); // FIX-CB65
+            java.util.Set<Player> unsourced = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
             Map<String, Integer> dribbling = data.squadDribbling(sq);
             Map<String, Integer> footballIq = data.squadFootballIq(sq); // FUT-03 IQ-03
             // RAT-01 (D39): a sourced rating tier and role notes set the man's attributes; no entry = generated ones.
@@ -2253,6 +2269,9 @@ public class DatabaseLoader {
                 }
                 Player player = createPlayer(person, club, start, dataIds, rng, startYear, band);
                 player.setPosition(positions.get(personId));
+                if (unsourcedIds.contains(personId)) {
+                    unsourced.add(player);
+                }
                 GameData.SquadRating rating = ratings.get(personId);
                 if (rating != null && rating.continuous()) {
                     // RAT-E4 (D62): scored from evidence, R drives the attributes (age step from a full birth date)
@@ -2289,6 +2308,10 @@ public class DatabaseLoader {
             // E-01b: a squad player without a positions entry (a validator warning) gets the slot the squad is
             // shortest of, so every squad can field a 2-3-5
             int filled = com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(club.getPlayers());
+            if (com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(startYear, clubRecord.ref("country"))) {
+                // FIX-CB65: a back four needs centre-halves; only a placeholder position moves
+                com.rndmodgames.futtoboru.system.generators.PositionAssigner.modernBacks(club.getPlayers(), unsourced);
+            }
             // RAT-02: an unrated man of a League squad takes the tier 2-3 band of his own line (his position is known now)
             for (Map.Entry<Player, String> e : placeholders.entrySet()) {
                 Player p = e.getKey();
