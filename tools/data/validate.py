@@ -483,6 +483,8 @@ SPECS = {
                "start": ("datetime", True), "sources": ("strs", True), "countries": ("refs:country", True),
                "editions": ("list:edition", True), "calendar": ("obj:calendar", False),
                "countryCalendars": ("list:calendar", False),
+               # DC-04b: a calendar-year start that ticks the other countries reads their companion seasons (was year >= 1946)
+               "companions": ("bool", False),
                # W65-11 (WORLD_1965 Q8): the world pack decides each country's tier (country id -> T1..T4)
                "countryTiers": ("countrytiers", False),
                # START-89b: men free on the start day (released at the retained lists)

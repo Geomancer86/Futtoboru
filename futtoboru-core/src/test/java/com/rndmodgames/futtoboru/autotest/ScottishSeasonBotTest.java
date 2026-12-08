@@ -58,10 +58,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // (run in a detached develop worktree); then FIX-SCOTREG on purpose: every club left under eleven men or without a
     // 2-3-5 engages local men at once (Signings.keepEleven), which English and Irish clubs short of a keeper or a line do
     // before May 1890 (Newcastle West End June 1889, Forest August 1889, Oldpark, Glentoran, Milford spring 1890)
-    // PACK-CHAIN re-pin (was 6fa0e2e83243fabe/1391): FIX-SOUTHERN-ROLL (the roll call moves the game's own club; a
-    // data-founded league waits for a season it takes a club from) with PACK-96/97 and FIX-SHORTLIST-ELEVEN on develop
-    // 41ad76b23: the Alliance and Southern-side roll calls move England's run before May 1890, on purpose
-    // FIX-L1892 re-pin (was e9d617d97c72d6ce/1396): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // FIX-LINDEBT3 re-pin (was 6fa0e2e83243fabe/1391; measured on develop with PACK-CHAIN), on purpose: an AI club on bare books scratches an away cup tie
+    // whose fare it cannot meet (CupScratch, walkover from the FA Cup of Feb 1889), a man engaged by keepEleven leaves
+    // every shortlist at once, and a points verdict stays on record a year: the run before May 1890 moves
+    // FIX-L1892 re-pin (was d9079ae8e862fb9e/1397): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
     // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
     static final String ENGLAND_TO_FOUNDING = "65bdba00dfdc75cd/1437";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
@@ -73,8 +73,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // means and squads before the 1890 elections and fixture draw differ (still 320 fixtures)
     // FIX-SCOTREG re-pin (was 0b7831521354db92/320): plain develop 3ea828f49 gives 807ecd977ff825ee/320 (drift, as
     // above); FIX-SCOTREG moves it on purpose with England's run before the 1890 elections (same cause)
-    // PACK-CHAIN re-pin (was 7e6ceeab2d7cc537/320): same cause; still 320 fixtures
-    // FIX-L1892 re-pin (was 3eb87ea169520064/320): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // FIX-LINDEBT3 re-pin (was 7e6ceeab2d7cc537/320): the same cause (see ENGLAND_TO_FOUNDING)
+    // FIX-L1892 re-pin (was c475319045276185/320): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
     // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
     static final String ENGLAND_FIXTURES_1890 = "7d90bcf163bb6859/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
@@ -87,8 +87,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // founding move. England to the founding and its 1890-91 fixtures stay bit-identical (asserted above)
     // SCOT-PLAY-2 sync (reported only): 5ed0bfc4f33d7662/2378 after the WS money merges (develop alone: a060c78f0dc1abc8/2390)
     // FIX-SCOTREG (reported only): edce86c55cf31e9c/2390 (plain develop 3ea828f49: 07c7f717c67a8fd3/2385)
-    // PACK-CHAIN (reported only): c45bd3e8192bc702/2393
-    // FIX-L1892 re-pin (was c45bd3e8192bc702/2393): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // FIX-LINDEBT3 (reported only): 420d4ff05859bd1d/2386 (cup scratches, see ENGLAND_TO_FOUNDING)
+    // FIX-L1892 re-pin (was 420d4ff05859bd1d/2386): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
     // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
     static final String ENGLAND_TO_1891 = "6af4d51746931722/2449";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
@@ -101,8 +101,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // fix, see ENGLAND_TO_FOUNDING; plain develop 3ea828f49 stops at the England asserts, its cup digest not reached),
     // and Scottish clubs short of a line now engage a local man (Greenock Morton July 1890, Linthouse, Raith Rovers):
     // 31 ties, 2 replays
-    // PACK-CHAIN re-pin (was 78c6af985972d1aa/31): the run moved before the founding (see ENGLAND_TO_FOUNDING): 34 ties
-    // FIX-L1892 re-pin (was 4cdcd9106b4ca818/34): the run moved before the founding (see ENGLAND_TO_FOUNDING): 36 ties
+    // FIX-LINDEBT3 re-pin (was 78c6af985972d1aa/31): the whole run moved before the founding (cup scratches, see
+    // ENGLAND_TO_FOUNDING), so every stream after it draws differently; 34 ties
+    // FIX-L1892 re-pin (was 85f8c86b0672ec21/34): the run moved before the founding (see ENGLAND_TO_FOUNDING): 36 ties
     static final String SCOTTISH_CUP_1891 = "e227761ed2c9bf33/36";
 
     @AfterAll

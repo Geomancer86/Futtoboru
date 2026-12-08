@@ -1259,6 +1259,12 @@ public class ContractManager {
                 p = localMan(g, club, season, locals++, day, root, door, line);
             }
             sign(g, club, p, band, season, start, root);
+            // FIX-LINDEBT3 (D31): engaged, he leaves every club's shortlist at once: keepEleven signs after the day's
+            // prune, and a listed free agent stayed listed while in a squad until the next morning
+            Long signedId = idOf(p);
+            if (signedId != null && g.getShortlist() != null) {
+                g.getShortlist().removeIf(e -> signedId.equals(e.getPlayer()));
+            }
             signed.add(p);
         }
         if (tookFree) {
@@ -1795,8 +1801,8 @@ public class ContractManager {
                 .toLocalDate()));
     }
 
-    /** FIX-ARG-LONG: the first season of the AFA's professional league (Liga Argentina de Football, 1931) */
-    public static final int AFA_PROFESSIONAL_FROM = 1931;
+    /** FIX-ARG-LONG: the era flag of the AFA's professional league (Liga Argentina de Football, 1931), dated in events.json (DC-04a) */
+    public static final String PROFESSIONAL_FLAG = "league.professionalLeague";
 
     /**
      * FIX-ARG-LONG (D31): true for an Argentine club from the professional era (1931 on): its engagements follow the
@@ -1806,8 +1812,8 @@ public class ContractManager {
      * The 1891 and 1893 careers (amateur, before 1931) and every other country are unchanged (placeholder, D30).
      */
     static boolean afaProfessional(Club club, int season) {
-        return club != null && club.getCountry() != null && "argentina".equals(club.getCountry().getDataId())
-                && season >= AFA_PROFESSIONAL_FROM;
+        return club != null && com.rndmodgames.futtoboru.engine.era.EraRules.on(java.time.LocalDate.ofYearDay(season, 1),
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), PROFESSIONAL_FLAG);
     }
 
     /**

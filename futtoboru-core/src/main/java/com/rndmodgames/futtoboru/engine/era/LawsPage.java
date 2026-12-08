@@ -24,7 +24,7 @@ public final class LawsPage {
             "goals", "restarts", "keeper", "substitutes", "ball", "time", "table");
 
     /** First day no source in the data tells about cards: before it the game states there were none (1888 to 1970). */
-    public static final LocalDate CARDS_UNKNOWN_FROM = LocalDate.of(1970, 7, 1);
+    public static final String CARDS_FLAG = "rules.cardsInLaws"; // DC-04a: dated in core/era/events.json (1970)
 
     /** One rule in words: its topic, the bundle key of the sentence and the figures it takes ({0}, {1}...). */
     public record Line(String topic, String key, List<Object> args) {
@@ -134,7 +134,7 @@ public final class LawsPage {
         out.add(new Line("officials", umpires ? "season_laws_officials_umpires" : "season_laws_officials_referee"));
         out.add(new Line("referee", refereeKey(r)));
         // discipline: no source tells about cards, and there were none, before the 1970s
-        if (day.isBefore(CARDS_UNKNOWN_FROM)) {
+        if (!yes(r, CARDS_FLAG)) {
             out.add(new Line("discipline", "season_laws_no_cards"));
         }
         // goals

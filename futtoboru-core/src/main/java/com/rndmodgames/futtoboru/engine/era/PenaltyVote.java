@@ -22,7 +22,7 @@ import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
- * VOTE-91: the June 1891 penalty-kick vote. In spring 1891 (the letter of {@link #LETTER}) the secretary may lobby
+ * VOTE-91: the June 1891 penalty-kick vote. In spring 1891 (the letter of {@link #letter()}) the secretary may lobby
  * For or Against William McCrum's penalty kick, put off by the Board in 1890 (RULE-90), at the League AGM and through
  * the club's delegate seat (GB-1, {@link Delegate}). The AI clubs take their positions the same day (D31): each
  * League club's stance is how hard its men were hurt (a club whose men were hacked wants the kick) and where it
@@ -31,7 +31,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * <li><b>Historical</b>: the Board adopts the kick on 2 June 1891 as history records (in force 1891-92); the
  * delegate's vote is minuted and judged like any ceremonial vote.</li>
  * <li><b>Living History</b>: the League's share for the kick (the player's word weighted by his Standing) plus a
- * draw decides it: at {@link #EARLY_LINE} a special meeting on {@link #SPECIAL} brings the kick in at once (the rest
+ * draw decides it: at {@link #EARLY_LINE} a special meeting on {@link #special()} brings the kick in at once (the rest
  * of 1890-91); at {@link #PASS_LINE} the June meeting adopts it for 1891-92; below it the Board puts it off another
  * year (1892-93). The result goes in the game's era schedule, so {@link EraRules} (and every match) reads it.</li>
  * </ul>
@@ -71,11 +71,24 @@ public final class PenaltyVote {
     }
 
     /** The spring letter (placeholder day, D30), the last day to answer and the Living special meeting. */
-    static final LocalDate LETTER = LocalDate.of(1891, 3, 2);
-    static final LocalDate REPLY_BY = LocalDate.of(1891, 3, 31);
-    static final LocalDate SPECIAL = LocalDate.of(1891, 4, 1);
-    /** The Board's 1891 meeting when the data has none (sourced: 2 June 1891). */
-    static final LocalDate BOARD_DEFAULT = LocalDate.of(1891, 6, 2);
+    /** DC-04a: these days are dated rows of core/era/events.json (effects none), read by id. */
+    static final String LETTER_ROW = "ifab-1891-penalty-vote-letter";
+    static final String REPLY_BY_ROW = "ifab-1891-penalty-vote-reply-by";
+    static final String SPECIAL_ROW = "ifab-1891-penalty-vote-special";
+    /** The Board's 1891 meeting when the data has none: the day its penalty-kick row was announced (2 June 1891). */
+    static final String BOARD_ROW = "ifab-1891-penalty-kick";
+
+    static LocalDate letter() {
+        return EraRules.eventDate(LETTER_ROW);
+    }
+
+    static LocalDate replyBy() {
+        return EraRules.eventDate(REPLY_BY_ROW);
+    }
+
+    static LocalDate special() {
+        return EraRules.eventDate(SPECIAL_ROW);
+    }
 
     /** Placeholders (D30): the papers' lean, a club's draw band, the Board's draw band and the lines. */
     static final double PRESS_LEAN = 0.10;
@@ -194,7 +207,7 @@ public final class PenaltyVote {
     /** The day the kick is in force for an outcome (the sourced day {@code effective} for a June pass). */
     static LocalDate inForce(Outcome o, LocalDate effective) {
         return switch (o) {
-            case PASSED_EARLY -> SPECIAL.plusDays(1);
+            case PASSED_EARLY -> special().plusDays(1);
             case FAILED -> effective.plusYears(1);
             default -> effective;
         };
@@ -214,7 +227,7 @@ public final class PenaltyVote {
             return false;
         }
         if (!sent(game)) {
-            if (!today.isBefore(LETTER) && !today.isAfter(REPLY_BY) && pending(game) && seated(game, data, today)) {
+            if (letter() != null && !today.isBefore(letter()) && !today.isAfter(replyBy()) && pending(game) && seated(game, data, today)) {
                 takePositions(game, today, root, data);
                 game.getDelegateBook().put(K_LETTER, today.toString());
                 deliver(messages, letter(game, today));
@@ -225,7 +238,7 @@ public final class PenaltyVote {
             return false;
         }
         boolean living = Meetings.living(game);
-        if (living && today.equals(SPECIAL)) {
+        if (living && today.equals(special())) {
             double score = score(game, root);
             if (decide(score) == Outcome.PASSED_EARLY) {
                 apply(game, today, Outcome.PASSED_EARLY, score, era, messages);
@@ -249,7 +262,7 @@ public final class PenaltyVote {
     static LocalDate board(LivingHistoryData data) {
         Body ifab = data == null ? null : data.body("ifab");
         LocalDate d = ifab == null ? null : ifab.meeting(1891);
-        return d == null ? BOARD_DEFAULT : d;
+        return d == null ? EraRules.eventAnnounced(BOARD_ROW) : d;
     }
 
     /** True when the kick is still to be decided: always in Historical 1890-91; pending in the Living schedule. */
@@ -378,9 +391,9 @@ public final class PenaltyVote {
                 text.append(" (").append(p.why()).append(')');
             }
         }
-        text.append("\n\n").append(LanguageModLoader.format("penalty_vote_ask", GameFormat.mediumDate(REPLY_BY)));
+        text.append("\n\n").append(LanguageModLoader.format("penalty_vote_ask", GameFormat.mediumDate(replyBy())));
         Message m = base(today, MSG_LETTER, LanguageModLoader.getValue("penalty_vote_title"), text.toString());
-        ReplyMarks.mark(m, REPLY_BY);
+        ReplyMarks.mark(m, replyBy());
         return m;
     }
 

@@ -292,7 +292,7 @@ public class ReElectionManager {
         if (own != null && own.getId().equals(vote.getOwnClubId())) {
             messages.deliverMessage(applyMessage(league, season, vote, own, now)); // ALL-01d
         }
-        if (own != null && startYear >= ReElectionBallot.FROM_SEASON_YEAR && Leagues.lists(league, own)
+        if (own != null && ReElectionBallot.sent(startYear, com.rndmodgames.futtoboru.engine.country.CountryContext.of(league)) && Leagues.lists(league, own)
                 && !vote.getRetiringIds().contains(own.getId()) && !vote.candidates().isEmpty()) {
             messages.deliverMessage(ballotMessage(league, season, vote)); // ER66-07: the member's vote
         }

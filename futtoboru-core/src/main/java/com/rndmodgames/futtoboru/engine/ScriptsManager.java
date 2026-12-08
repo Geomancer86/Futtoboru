@@ -57,21 +57,14 @@ public class ScriptsManager {
         
     }
     
-    /** Before 1981 the League gave two points for a win (three from 1981-82, goal difference from 1976-77). */
-    static final int MODERN_POINTS_YEAR = com.rndmodgames.futtoboru.engine.era.TableRules.MODERN_POINTS_YEAR;
-
     /**
-     * G-11 / START-89: a League's points and tie-break: the era profile's for a historical start (2-1-0 and goal
-     * average in 1888-89 and 1889-90 alike; it was only read for an 1888 start, so a 1889-90 career got 3-1-0), the
-     * modern defaults otherwise.
+     * G-11 / START-89 / START-1892: a League's points and tie-break for a league competition's data id (era scope): the
+     * era profile's for a historical start (2-1-0 and goal average in 1888-89 and 1889-90 alike), the modern defaults
+     * otherwise or for a league whose competition is not in the data (D80 DC-03a2: no League assumed).
      */
-    static com.rndmodgames.futtoboru.data.CompetitionRules rulesFor(java.time.LocalDateTime startDate) {
-        return rulesFor(startDate, "football-league");
-    }
-
-    /** START-1892: {@link #rulesFor(java.time.LocalDateTime)} for a league competition's data id (era scope). */
     static com.rndmodgames.futtoboru.data.CompetitionRules rulesFor(java.time.LocalDateTime startDate, String scope) {
-        if (startDate != null && startDate.getYear() < MODERN_POINTS_YEAR) {
+        if (scope != null && startDate != null && !com.rndmodgames.futtoboru.engine.era.EraRules.onFor(startDate.toLocalDate(), scope,
+                com.rndmodgames.futtoboru.engine.era.TableRules.MODERN_POINTS)) {
             Log.info(Log.ENGINE_SCRIPTS, "Assigned HISTORICAL competition rules to league (" + scope + ", "
                     + startDate.getYear() + ")");
             // C2-06: the competition's dated `table` block (era-led for the League), the era's rules without one
@@ -294,9 +287,10 @@ public class ScriptsManager {
         java.time.LocalDateTime startDate = seasonStartOf(script); // FIX-COMPANION-SEASON
         // START-1892: scoped to the league's own competition (the Second Division in an 1892-93 start)
         Long competitionId = (Long) script.getScriptValues().get(ScriptsLoader.LEAGUE_COMPETITION);
-        String scope = "football-league";
+        String scope = null; // D80 DC-03a2: the competition record's data id, never an assumed League
         for (Competition c : DatabaseLoader.getInstance().getCompetitions()) {
-            if (competitionId != null && competitionId.equals(c.getId()) && c.getDataId() != null) {
+            if (c.getDataId() != null && (competitionId != null && competitionId.equals(c.getId())
+                    || scope == null && competitionId == null && leagueName.equals(c.getName()))) {
                 scope = c.getDataId();
             }
         }

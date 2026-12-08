@@ -13,8 +13,14 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  */
 public final class ReElectionBallot {
 
-    /** The seasons from which the member's ballot letter is sent (the post-war League, ER66). */
-    public static final int FROM_SEASON_YEAR = 1946;
+    /** DC-04a: the era flag from whose dated row (1946 in England) the member's ballot letter is sent (ER66). */
+    public static final String BALLOT_FLAG = "league.membersBallot";
+
+    /** True when the season starting in {@code seasonYear} has the member's ballot in {@code country} (data id). */
+    public static boolean sent(int seasonYear, String country) {
+        return com.rndmodgames.futtoboru.engine.era.EraRules.on(java.time.LocalDate.ofYearDay(seasonYear, 1), country,
+                BALLOT_FLAG);
+    }
 
     private ReElectionBallot() {
     }
