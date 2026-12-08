@@ -1,4 +1,4 @@
-"""SQ6566-DATA (FUT-05 H-07/H-08, G4 "fewer strangers"): the men found by RP-H07, RP-H07b, RP-H08 and RP-H08b join their 1965-66 club squads.
+"""SQ6566-DATA (FUT-05 H-07/H-08, G4 "fewer strangers"): the men found by RP-H07, RP-H07b, RP-H08, RP-H08b and RP-CEL65 join their 1965-66 club squads.
 
     python tools/data/fill_sq6566_squads.py [--dry-run]
 
@@ -38,7 +38,7 @@ SEASON = "1965-66"
 TAG = "SQ6566-DATA"
 STAGING = fill_squad.STAGING
 FILES = ("squads_1965-66_RP-H07.json", "squads_1965-66_RP-H07b.json", "squads_1965-66_RP-H08.json",
-         "squads_1965-66_RP-H08b.json")
+         "squads_1965-66_RP-H08b.json", "squads_1965-66_RP-CEL65.json")
 _FULL = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # the game's position slot for the position words the three files print (an unmarked DF/MF/FW only fixes a band)
 _SLOT = {"gk": "goalkeeper", "lh": "half-back", "cf": "centre-forward", "forward": "forward", "goalkeeper": "goalkeeper"}
@@ -57,7 +57,7 @@ def slot_band(word) -> tuple:
         return None, None
     if t in _SLOT:
         slot = _SLOT[t]
-    elif "left back" in t or "full back" in t or "right back" in t:
+    elif "left back" in t or "full back" in t or "full-back" in t or "right back" in t:
         slot = "full-back"
     elif "inside left" in t:
         slot = "inside-left"
@@ -74,10 +74,14 @@ def slot_band(word) -> tuple:
     return slot, band
 
 
+skipped: list = []  # (club, printed, reason) of men a file marks "skip"
+
+
 def proposals(proposed: Path) -> list:
     """Every proposed man as one dict (club, printed, first, last, born, seen, position, sources, person_id, evidence, notes),
     men with an own-article birth first, then the rest, in file order (H07, H07b, H08, H08b)."""
     out = []
+    skipped.clear()
     for fi, f in enumerate(FILES):
         path = proposed / f
         if not path.exists():
@@ -89,7 +93,10 @@ def proposals(proposed: Path) -> list:
                     first, last = p["first"], p["last"]
                 else:
                     first, last = fa.split_name(re.sub(r"\s*\[[^\]]*\]\s*", " ", p["printed"]).strip())
-                srcs = p.get("sources") or re.findall(r"https?://[^\s)]+", p.get("bornSource") or "")[:1]  # H08b: bornSource prints the URL
+                srcs = p.get("sources") or re.findall(r"https?://\S+?\)?(?=\s|$|;)", p.get("bornSource") or "")[:1]  # H08b: bornSource prints the URL
+                if p.get("skip"):  # CEL65: a man the file lists but the PM rules out (reason printed)
+                    skipped.append((c["club"], p["printed"], p["skip"]))
+                    continue
                 out.append({"club": c["club"], "printed": p["printed"], "first": first, "last": last, "born": p.get("born"),
                             "seen": p.get("birth_dates_seen") or [], "position": p.get("position"),
                             "sources": srcs, "person_id": p.get("person_id"), "evidence": p.get("evidence", ""),
@@ -109,6 +116,10 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
     squads = st_read(sq_path)
     rows = {r["club"]: r for r in squads}
     clubs = {c["id"]: c for c in st_read(staging / "clubs.json")}
+    core = staging.parents[2] / "futtoboru-core" / "src" / "main" / "resources" / "gamedata" / "core" / "clubs.json"
+    if core.exists():  # CEL65: a club only in the core pack (Celtic) still gives its country and name
+        for c in st_read(core):
+            clubs.setdefault(c["id"], c)
     wpath = proposed / "withdrawn.json"
     wd = st_read(wpath) if wpath.exists() else {}
     taken = set(people) | other_ids | retired | set(wd.get("person") or {})
@@ -127,7 +138,9 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
     def sourced(row):
         return sum(1 for m in row["players"] if m in people and people[m].get("generated") is not True)
 
-    for r in proposals(proposed):
+    plist = proposals(proposed)
+    rep["held"].extend(skipped)
+    for r in plist:
         club = r["club"]
         row = rows.get(club)
         if row is None:
