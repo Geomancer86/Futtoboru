@@ -1916,23 +1916,6 @@
     "notes": "Birth date and club years from Wikidata Q6140138 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
   {
-    "id": "james-orr-1871",
-    "firstName": "James",
-    "lastName": "Orr",
-    "born": "1871-12",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
-      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
-      "https://www.londonhearts.com/scotland/games/18920326.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42"
-    ],
-    "notes": "Full name as sourced: James Orr. Clubs named in the cap sources: Kilmarnock. Scotland caps in the 1888-92 Home Championship (1): 26 Mar 1892 v Wales (6-1, Edinburgh). Debut for Scotland on 26 Mar 1892. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error)."
-  },
-  {
     "id": "james-russell-grimsby-town-1865",
     "firstName": "James",
     "lastName": "Russell",

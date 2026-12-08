@@ -1234,24 +1234,6 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Full-back; Burslem Port Vale 1893-94 (9 apps, 0 goals). Nationality as on the page. Merged duplicate george-eccles-1865. R-55: named in the squad table of the Wikipedia season page (apps/goals not staged); no birth source found, 1865 placeholder (Burnley precedent). George Samuel Eccles, full back (not the Stoke man jack-eccles-1865)."
   },
   {
-    "id": "george-bowman-1872",
-    "firstName": "George",
-    "lastName": "Bowman",
-    "born": "1872-06",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18920319.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html",
-      "https://londonhearts.com/scores/games/189309231.html",
-      "https://londonhearts.com/scores/games/189408181.html",
-      "https://en.wikipedia.org/wiki/George_Bowman_(footballer)"
-    ],
-    "notes": "Full name as sourced: George Alexander Bowman. Clubs named in the cap sources: Montrose. Scotland caps in the 1888-92 Home Championship (1): 19 Mar 1892 v Ireland (3-2, Belfast). Debut for Scotland on 19 Mar 1892. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error). Merged duplicate george-alexander-bowman-1865. R-34: named in the printed line-up of the London Hearts match page(s) cited (full name as printed). No birth year found, 1865 is a placeholder (Burnley precedent). Kept apart from any same-name man at another club (never merged by name alone)."
-  },
-  {
     "id": "george-campbell-1865",
     "firstName": "George",
     "lastName": "Campbell",

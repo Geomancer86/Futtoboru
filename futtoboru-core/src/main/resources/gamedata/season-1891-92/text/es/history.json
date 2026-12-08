@@ -1,5 +1,16 @@
 {
   "club": {
+    "broxburn-shamrock": {
+      "hook": "Un club minero de West Lothian que llevó al Hearts a un 5-4 en la Copa de 1891 y llegó a la semifinal de 1893.",
+      "history": [
+        "El Broxburn Shamrock se fundó en 1891 y alquiló Shamrock Park, en Pyothall Road, un campo estrecho. Vestía de verde y blanco y se le apodaba los Verdes y los Mineros.",
+        "Perdió 5-4 ante el Hearts en la Copa de Escocia el 19 de diciembre de 1891 y llegó a la semifinal en 1892-93, derrotado por 4-2 por el Queen's Park en Hampden Park. Tras la llegada del profesionalismo en 1893 los mejores jugadores se fueron y el club había desaparecido en 1898."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Broxburn_Shamrock_F.C.",
+        "https://londonhearts.com/scores/games/189112191.html"
+      ]
+    },
     "burton-swifts": {
       "hook": "El club de una ciudad cervecera de Staffordshire, quinto en la Alliance.",
       "history": [
@@ -32,6 +43,15 @@
         "https://en.wikipedia.org/wiki/Clyde_F.C.",
         "https://en.wikipedia.org/wiki/1890%E2%80%9391_Scottish_Football_League",
         "https://en.wikipedia.org/wiki/1891%E2%80%9392_Scottish_Football_League"
+      ]
+    },
+    "falkirk": {
+      "hook": "Los Bairns de Brockville",
+      "history": [
+        "El Falkirk se fundó en 1876 y se afilió a la federación escocesa en 1878. Pasó por Hope Street, Randyford Park y Blinkbonny Park antes de instalarse en Brockville Park a mediados de la década de 1880, y ganó la primera Stirlingshire Cup en 1883. Sus colores azul marino y blanco datan de 1882. Jock Drummond jugó con Escocia contra Irlanda en marzo de 1892 como hombre del Falkirk."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Falkirk_F.C."
       ]
     },
     "lancashire-fusiliers": {

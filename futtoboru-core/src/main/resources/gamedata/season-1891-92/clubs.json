@@ -10,6 +10,19 @@
     "notes": "Lancashire League member 1889-92 (tables in RESEARCH.md). Table-only record: nothing else read."
   },
   {
+    "id": "broxburn-shamrock",
+    "name": "Broxburn Shamrock",
+    "fullName": "Broxburn Shamrock Football Club",
+    "founded": 1891,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Broxburn_Shamrock_F.C.",
+      "https://londonhearts.com/scores/games/189112191.html"
+    ],
+    "notes": "R-40: founded 1891, dissolved 1898; green and white, nicknamed the Shamrock, the Greens and the Miners. Leased Shamrock Park on Pyothall Road, Broxburn, for 1891-92. Joined the Eastern Football Alliance in 1891 (unfinished). Lost 5-4 to Hearts in the Scottish Cup on 19 Dec 1891; Scottish Cup semi-finalists 1892-93 (4-2 to Queen's Park); won the Linlithgowshire Cup 1893-94; absorbed the local Broxburn club in 1894. First captain Peter Meechan; George Allan played for them before Liverpool and Celtic. Hearts played Broxburn Star (a different club) in the 1888 Scottish Cup, not staged."
+  },
+  {
     "id": "burton-swifts",
     "name": "Burton Swifts",
     "fullName": "Burton Swifts Football Club",
@@ -51,6 +64,20 @@
       "https://en.wikipedia.org/wiki/1912_Scottish_Cup_final"
     ],
     "notes": "Founded 1877 at Barrowfield on the Clyde, Glasgow as a private members' club with rowing and other sports. Declined the 1890 league invitation; joined for 1891-92 (8th, 20 points; first match 15 August 1891, 10-3 v Vale of Leven). | R-77: Division Two champions 1904-05, runners-up 1905-06, promoted 1906; Scottish Cup finalists 1910 (lost the second replay 1-2 to Dundee) and 1912 (0-2 v Celtic); third in Division One 1908-09 and 1911-12. | Colours 1877-1898 (R-456): white and blue (undated pattern), from SFA records quoted on the page"
+  },
+  {
+    "id": "falkirk",
+    "name": "Falkirk",
+    "fullName": "Falkirk Football Club",
+    "country": "scotland",
+    "founded": 1876,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Falkirk_F.C.",
+      "https://en.wikipedia.org/wiki/1913_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Scottish_Division_One"
+    ],
+    "notes": "R-38: founded 1876 (some sources 1877; the club uses 1876), joined the SFA in 1878. Grounds: Hope Street (first, later the Brockville site), Randyford Park from 1878, Blinkbonny Park 1881-83, Brockville Park from 1884 (the page also says 1885). First strip thin blue and white hoops, navy and white from 1882. Won the first Stirlingshire Cup (1883). Nickname The Bairns. Jock Drummond, capped v Ireland 19 Mar 1892, was a Falkirk man. | R-77: Division Two runners-up 1904-05 and promoted; second in Division One 1907-08 (51 points, 103 goals) and 1909-10 (52); Scottish Cup winners 1913 (2-0 v Raith Rovers at Celtic Park). Ground brockville-park."
   },
   {
     "id": "heanor-town",
@@ -160,32 +187,5 @@
       "https://en.wikipedia.org/wiki/The_Combination"
     ],
     "notes": "Founded 1874, the Drill Field, Northwich. Requested membership of The Combination 1888-89 (not in the playing list). First Cheshire Senior Cup 1880; Welsh Cup runners-up 1882 and 1889. February 1890 amalgamated with Hartford and Davenham United. Football League Second Division founder 1892."
-  },
-  {
-    "id": "broxburn-shamrock",
-    "name": "Broxburn Shamrock",
-    "fullName": "Broxburn Shamrock Football Club",
-    "founded": 1891,
-    "country": "scotland",
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Broxburn_Shamrock_F.C.",
-      "https://londonhearts.com/scores/games/189112191.html"
-    ],
-    "notes": "R-40: founded 1891, dissolved 1898; green and white, nicknamed the Shamrock, the Greens and the Miners. Leased Shamrock Park on Pyothall Road, Broxburn, for 1891-92. Joined the Eastern Football Alliance in 1891 (unfinished). Lost 5-4 to Hearts in the Scottish Cup on 19 Dec 1891; Scottish Cup semi-finalists 1892-93 (4-2 to Queen's Park); won the Linlithgowshire Cup 1893-94; absorbed the local Broxburn club in 1894. First captain Peter Meechan; George Allan played for them before Liverpool and Celtic. Hearts played Broxburn Star (a different club) in the 1888 Scottish Cup, not staged."
-  },
-  {
-    "id": "falkirk",
-    "name": "Falkirk",
-    "fullName": "Falkirk Football Club",
-    "country": "scotland",
-    "founded": 1876,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Falkirk_F.C.",
-      "https://en.wikipedia.org/wiki/1913_Scottish_Cup_final",
-      "https://en.wikipedia.org/wiki/1909%E2%80%9310_Scottish_Division_One"
-    ],
-    "notes": "R-38: founded 1876 (some sources 1877; the club uses 1876), joined the SFA in 1878. Grounds: Hope Street (first, later the Brockville site), Randyford Park from 1878, Blinkbonny Park 1881-83, Brockville Park from 1884 (the page also says 1885). First strip thin blue and white hoops, navy and white from 1882. Won the first Stirlingshire Cup (1883). Nickname The Bairns. Jock Drummond, capped v Ireland 19 Mar 1892, was a Falkirk man. | R-77: Division Two runners-up 1904-05 and promoted; second in Division One 1907-08 (51 points, 103 goals) and 1909-10 (52); Scottish Cup winners 1913 (2-0 v Raith Rovers at Celtic Park). Ground brockville-park."
   }
 ]

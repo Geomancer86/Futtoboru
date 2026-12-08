@@ -8,7 +8,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Football_League_test_matches"
     ],
-    "notes": "C2-18a: played by the pyramid's test-match link (england-fl 1892-93..1897-98, TestMatches), never opened by the cup engine (`pyramidStage`): before this an 1888 career got an empty 'test matches 1888' edition and a second FA Cup of 51 clubs in 1889-90.",
+    "notes": "RES-PACK-A: end-of-season matches 1893-1898 between the bottom First Division clubs and the top Second Division clubs: single pairs 1893-95, a four-club mini-league 1896 (8 matches), a four-club mini-league 1897 and 1898 (8 matches each). Withdrawn at the April/May 1898 annual meeting in favour of automatic promotion and relegation (history-agm-1898-end-of-test-matches). The page does not label home and away: CSV columns home_id/away_id follow the printed order. | C2-18a: played by the pyramid's test-match link (england-fl 1892-93..1897-98, TestMatches), never opened by the cup engine (`pyramidStage`): before this an 1888 career got an empty 'test matches 1888' edition and a second FA Cup of 51 clubs in 1889-90.",
     "pyramidStage": true
   },
   {
