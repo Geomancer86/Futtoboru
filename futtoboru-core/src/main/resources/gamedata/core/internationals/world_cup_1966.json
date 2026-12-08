@@ -1,0 +1,474 @@
+[
+  {
+    "id": "wc66-g1-england-v-uruguay",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "1",
+    "date": "1966-07-11",
+    "home": "england",
+    "away": "uruguay",
+    "venue": "Wembley Stadium, London",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g1-france-v-mexico",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "1",
+    "date": "1966-07-13",
+    "home": "france",
+    "away": "mexico",
+    "venue": "Wembley Stadium, London",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g1-uruguay-v-france",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "1",
+    "date": "1966-07-15",
+    "home": "uruguay",
+    "away": "france",
+    "venue": "White City Stadium, London",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g1-england-v-mexico",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "1",
+    "date": "1966-07-16",
+    "home": "england",
+    "away": "mexico",
+    "venue": "Wembley Stadium, London",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g1-mexico-v-uruguay",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "1",
+    "date": "1966-07-19",
+    "home": "mexico",
+    "away": "uruguay",
+    "venue": "Wembley Stadium, London",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g1-england-v-france",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "1",
+    "date": "1966-07-20",
+    "home": "england",
+    "away": "france",
+    "venue": "Wembley Stadium, London",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g2-west-germany-v-switzerland",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "2",
+    "date": "1966-07-12",
+    "home": "west-germany",
+    "away": "switzerland",
+    "venue": "Hillsborough, Sheffield",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g2-argentina-v-spain",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "2",
+    "date": "1966-07-12",
+    "home": "argentina",
+    "away": "spain",
+    "venue": "Villa Park, Birmingham",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g2-spain-v-switzerland",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "2",
+    "date": "1966-07-15",
+    "home": "spain",
+    "away": "switzerland",
+    "venue": "Villa Park, Birmingham",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g2-argentina-v-west-germany",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "2",
+    "date": "1966-07-15",
+    "home": "argentina",
+    "away": "west-germany",
+    "venue": "Villa Park, Birmingham",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g2-argentina-v-switzerland",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "2",
+    "date": "1966-07-19",
+    "home": "argentina",
+    "away": "switzerland",
+    "venue": "Hillsborough, Sheffield",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g2-west-germany-v-spain",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "2",
+    "date": "1966-07-20",
+    "home": "west-germany",
+    "away": "spain",
+    "venue": "Villa Park, Birmingham",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g3-brazil-v-bulgaria",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "3",
+    "date": "1966-07-12",
+    "home": "brazil",
+    "away": "bulgaria",
+    "venue": "Goodison Park, Liverpool",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g3-portugal-v-hungary",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "3",
+    "date": "1966-07-13",
+    "home": "portugal",
+    "away": "hungary",
+    "venue": "Old Trafford, Manchester",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g3-hungary-v-brazil",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "3",
+    "date": "1966-07-15",
+    "home": "hungary",
+    "away": "brazil",
+    "venue": "Goodison Park, Liverpool",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g3-portugal-v-bulgaria",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "3",
+    "date": "1966-07-16",
+    "home": "portugal",
+    "away": "bulgaria",
+    "venue": "Old Trafford, Manchester",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g3-portugal-v-brazil",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "3",
+    "date": "1966-07-19",
+    "home": "portugal",
+    "away": "brazil",
+    "venue": "Goodison Park, Liverpool",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g3-hungary-v-bulgaria",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "3",
+    "date": "1966-07-20",
+    "home": "hungary",
+    "away": "bulgaria",
+    "venue": "Old Trafford, Manchester",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g4-soviet-union-v-north-korea",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "4",
+    "date": "1966-07-12",
+    "home": "soviet-union",
+    "away": "north-korea",
+    "venue": "Ayresome Park, Middlesbrough",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g4-italy-v-chile",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "4",
+    "date": "1966-07-13",
+    "home": "italy",
+    "away": "chile",
+    "venue": "Roker Park, Sunderland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g4-chile-v-north-korea",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "4",
+    "date": "1966-07-15",
+    "home": "chile",
+    "away": "north-korea",
+    "venue": "Ayresome Park, Middlesbrough",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g4-soviet-union-v-italy",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "4",
+    "date": "1966-07-16",
+    "home": "soviet-union",
+    "away": "italy",
+    "venue": "Roker Park, Sunderland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g4-north-korea-v-italy",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "4",
+    "date": "1966-07-19",
+    "home": "north-korea",
+    "away": "italy",
+    "venue": "Ayresome Park, Middlesbrough",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-g4-soviet-union-v-chile",
+    "competition": "world-cup-1966",
+    "stage": "group",
+    "group": "4",
+    "date": "1966-07-20",
+    "home": "soviet-union",
+    "away": "chile",
+    "venue": "Roker Park, Sunderland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: group, pairing and venue as drawn; group 1 days from the Wikipedia 1966 FIFA World Cup page, the days of groups 2-4 from memory of the schedule, verify (D30)."
+  },
+  {
+    "id": "wc66-qf1",
+    "competition": "world-cup-1966",
+    "stage": "quarter-final",
+    "date": "1966-07-23",
+    "homeSlot": "1:1",
+    "awaySlot": "2:2",
+    "venue": "Wembley Stadium, London",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: winner of group X v runner-up of group Y; venue and day to verify (D30)."
+  },
+  {
+    "id": "wc66-qf2",
+    "competition": "world-cup-1966",
+    "stage": "quarter-final",
+    "date": "1966-07-23",
+    "homeSlot": "1:2",
+    "awaySlot": "2:1",
+    "venue": "Hillsborough, Sheffield",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: winner of group X v runner-up of group Y; venue and day to verify (D30)."
+  },
+  {
+    "id": "wc66-qf3",
+    "competition": "world-cup-1966",
+    "stage": "quarter-final",
+    "date": "1966-07-23",
+    "homeSlot": "1:3",
+    "awaySlot": "2:4",
+    "venue": "Goodison Park, Liverpool",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: winner of group X v runner-up of group Y; venue and day to verify (D30)."
+  },
+  {
+    "id": "wc66-qf4",
+    "competition": "world-cup-1966",
+    "stage": "quarter-final",
+    "date": "1966-07-23",
+    "homeSlot": "1:4",
+    "awaySlot": "2:3",
+    "venue": "Roker Park, Sunderland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: winner of group X v runner-up of group Y; venue and day to verify (D30)."
+  },
+  {
+    "id": "wc66-sf1",
+    "competition": "world-cup-1966",
+    "stage": "semi-final",
+    "date": "1966-07-26",
+    "homeSlot": "W:qf1",
+    "awaySlot": "W:qf3",
+    "venue": "Wembley Stadium, London",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: venue and day to verify (D30)."
+  },
+  {
+    "id": "wc66-sf2",
+    "competition": "world-cup-1966",
+    "stage": "semi-final",
+    "date": "1966-07-25",
+    "homeSlot": "W:qf2",
+    "awaySlot": "W:qf4",
+    "venue": "Goodison Park, Liverpool",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: venue and day to verify (D30)."
+  },
+  {
+    "id": "wc66-third",
+    "competition": "world-cup-1966",
+    "stage": "third-place",
+    "date": "1966-07-28",
+    "homeSlot": "L:sf1",
+    "awaySlot": "L:sf2",
+    "venue": "Wembley Stadium, London",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: Wembley (Wikipedia); the day to verify (D30)."
+  },
+  {
+    "id": "wc66-final",
+    "competition": "world-cup-1966",
+    "stage": "final",
+    "date": "1966-07-30",
+    "homeSlot": "W:sf1",
+    "awaySlot": "W:sf2",
+    "venue": "Wembley Stadium, London",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+    ],
+    "notes": "H-14a: 30 July 1966 at Wembley Stadium (Wikipedia). Level after extra time: a replay, then lots."
+  }
+]

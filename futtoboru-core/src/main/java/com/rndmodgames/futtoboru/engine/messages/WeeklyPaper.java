@@ -211,7 +211,14 @@ public final class WeeklyPaper {
     private static boolean due(SaveGame game, LocalDate monday) {
         return game != null && monday != null && monday.getDayOfWeek() == DayOfWeek.MONDAY
                 && game.getCurrentClub() != null
-                && (!ContractCalendar.isCloseSeason(monday) || trialPlayedIn(game, monday.minusDays(7), monday));
+                && (!ContractCalendar.isCloseSeason(monday) || trialPlayedIn(game, monday.minusDays(7), monday)
+                        || worldCupRound(game, monday.minusDays(7), monday));
+    }
+
+    /** H-14a: true when a round of the 1966 World Cup ended in [from, monday): the summer paper prints it. */
+    private static boolean worldCupRound(SaveGame game, LocalDate from, LocalDate monday) {
+        return com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.roundEndedIn(
+                game.getSeed() == null ? 0L : game.getSeed(), from, monday);
     }
 
     /** TS-02b: true when a trial match was played in [from, monday): the August paper then prints its lines. */
@@ -284,11 +291,15 @@ public final class WeeklyPaper {
         LocalDate from = monday.minusDays(7);
         List<String> trial = trialLines(from);
         if (ContractCalendar.isCloseSeason(monday)) { // TS-02b: the August trials are the whole of a summer number
-            if (trial.isEmpty()) {
+            boolean cup = worldCupRound(game, from, monday);
+            if (trial.isEmpty() && !cup) {
                 return null;
             }
             StringBuilder summer = new StringBuilder();
-            trialSection(summer, trial);
+            if (!trial.isEmpty()) {
+                trialSection(summer, trial);
+            }
+            worldCup(summer, from);
             return issue(summer.toString());
         }
         List<League> leagues = leaguesOf(own);
@@ -330,6 +341,7 @@ public final class WeeklyPaper {
         elsewhere(out, own, week, facts, from);
         authority(out, from);
         abroad(out, from);
+        worldCup(out, from);
         return issue(out.toString());
     }
 
@@ -1499,6 +1511,26 @@ public final class WeeklyPaper {
         }
         out.append('\n');
         section(out, "paper_abroad");
+        for (String line : lines) {
+            out.append(line).append('\n');
+        }
+    }
+
+    /** H-14a: the 1966 World Cup's round news (group tables, quarter-finals, semi-finals, the final). */
+    private void worldCup(StringBuilder out, LocalDate from) {
+        com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.Result cup =
+                com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.of(game.getSeed() == null ? 0L : game.getSeed());
+        List<String> lines = com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.weekLines(cup, from, monday,
+                id -> {
+                    com.rndmodgames.futtoboru.data.Country c = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance()
+                            .getCountryByDataId(id);
+                    return c != null && c.getCommonName() != null ? c.getCommonName() : id;
+                }, text);
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_wc");
         for (String line : lines) {
             out.append(line).append('\n');
         }
