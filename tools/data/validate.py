@@ -391,7 +391,11 @@ SPECS = {
     # RG-1a (D75, REGENS.md §6.1): names/<country>.json, built by tools/data/build_name_pools.py; first/last name counts
     # per birth decade (`origin` packs | staging | packs+staging) and the sourced full names a generator must re-draw
     "name_pool": {"country": ("ref:country", True), "generatedBy": ("str", True), "barRule": ("str", True),
-                  "decades": ("list:name_decade", True), "barred": ("strs", True), "notes": ("str", False)},
+                  "decades": ("list:name_decade", True), "barred": ("strs", True), "notes": ("str", False),
+                  # SUCC-12 (D83 Q-1): women's first names per birth decade 1850s-1960s, a source on each row
+                  "female": ("list:female_decade", False)},
+    "female_decade": {"decade": ("int", True), "source": ("str", True), "confidence": ("enum:confidence", True),
+                      "firstNames": ("weights", True)},
     "name_decade": {"decade": ("int", True), "origin": ("enum:name_origin", True), "people": ("int", True),
                     "firstNames": ("weights", True), "lastNames": ("weights", True)},
     "competition": {"id": ("str", True), "name": ("str", True), "longName": ("str", False),

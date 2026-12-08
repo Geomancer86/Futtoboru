@@ -485,6 +485,272 @@
       "Youssef Msakni",
       "Ziad Jaziri",
       "Zoubeir Baya"
+    ],
+    "female": [
+      {
+        "decade": 1850,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      },
+      {
+        "decade": 1860,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      },
+      {
+        "decade": 1870,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      },
+      {
+        "decade": 1880,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      },
+      {
+        "decade": 1890,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      },
+      {
+        "decade": 1900,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      },
+      {
+        "decade": 1910,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      },
+      {
+        "decade": 1920,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      },
+      {
+        "decade": 1930,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      },
+      {
+        "decade": 1940,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      },
+      {
+        "decade": 1950,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      },
+      {
+        "decade": 1960,
+        "source": "placeholder: French-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Marie": 15,
+          "Jeanne": 14,
+          "Marguerite": 13,
+          "Anne": 12,
+          "Louise": 11,
+          "Françoise": 10,
+          "Catherine": 9,
+          "Madeleine": 8,
+          "Suzanne": 7,
+          "Élisabeth": 6,
+          "Hélène": 5,
+          "Berthe": 4,
+          "Germaine": 3,
+          "Yvonne": 2,
+          "Jacqueline": 1
+        }
+      }
     ]
   }
 ]

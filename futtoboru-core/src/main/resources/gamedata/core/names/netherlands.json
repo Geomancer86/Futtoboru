@@ -1548,6 +1548,272 @@
       "Youri Regeer",
       "Zian Flemming",
       "Zépiqueno Redmond"
+    ],
+    "female": [
+      {
+        "decade": 1850,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      },
+      {
+        "decade": 1860,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      },
+      {
+        "decade": 1870,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      },
+      {
+        "decade": 1880,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      },
+      {
+        "decade": 1890,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      },
+      {
+        "decade": 1900,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      },
+      {
+        "decade": 1910,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      },
+      {
+        "decade": 1920,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      },
+      {
+        "decade": 1930,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      },
+      {
+        "decade": 1940,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      },
+      {
+        "decade": 1950,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      },
+      {
+        "decade": 1960,
+        "source": "placeholder: Dutch-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Johanna": 14,
+          "Anna": 13,
+          "Cornelia": 12,
+          "Elisabeth": 11,
+          "Catharina": 10,
+          "Wilhelmina": 9,
+          "Petronella": 8,
+          "Hendrika": 7,
+          "Adriana": 6,
+          "Jacoba": 5,
+          "Geertruida": 4,
+          "Margaretha": 3,
+          "Gerarda": 2,
+          "Aaltje": 1
+        }
+      }
     ]
   }
 ]

@@ -164,3 +164,22 @@ def test_shipped_pools_are_current_and_valid():
         assert data[0]["decades"] and data[0]["barred"]
     arg = json.loads((names / "argentina.json").read_text(encoding="utf-8"))[0]
     assert any(d["origin"].startswith("packs") for d in arg["decades"])  # the 1891/1893 packs
+
+
+def test_female_rows_source_each_decade_and_fill_from_the_nearest_as_placeholder():
+    """SUCC-12 (D83 Q-1, D30): 1850s-1960s rows, a source on each, an unlisted decade borrows the nearest."""
+    table = {"countries": ["x"], "source": "ONS", "decades": {"1900": ["Mary", "Alice"], "1930": ["Joan", "Jean"]}}
+    rows = bnp.female_rows(table)
+    assert [r["decade"] for r in rows] == list(range(1850, 1970, 10))
+    by = {r["decade"]: r for r in rows}
+    assert by[1900]["confidence"] == "unverified" and by[1900]["firstNames"] == {"Mary": 2, "Alice": 1}
+    assert by[1850]["confidence"] == "placeholder" and "1900s list stands in" in by[1850]["source"]
+    assert by[1910]["firstNames"] == {"Mary": 2, "Alice": 1}  # nearer 1900 than 1930
+    assert by[1920]["firstNames"] == {"Joan": 2, "Jean": 1}
+    stand_in = bnp.female_rows({"source": "placeholder: x", "decades": {"1900": ["Ana"]}})
+    assert all(r["confidence"] == "placeholder" for r in stand_in)
+    shipped = json.loads((bnp.GAMEDATA / "core" / "names" / "england.json").read_text(encoding="utf-8"))[0]
+    assert len(shipped["female"]) == 12 and all(r["source"] for r in shipped["female"])
+    rep = validate.Report()
+    validate.check_record(shipped, "name_pool", "england", rep, [])
+    assert not rep.errors, rep.errors

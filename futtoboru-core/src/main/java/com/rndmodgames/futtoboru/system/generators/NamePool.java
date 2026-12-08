@@ -34,6 +34,8 @@ public final class NamePool {
     private final String country;
     private final TreeMap<Integer, Decade> decades = new TreeMap<>();
     private final Set<String> barred = new HashSet<>();
+    /** SUCC-12: women's first names per birth decade (sourced or placeholder rows, see the record). */
+    private final TreeMap<Integer, Decade> femaleDecades = new TreeMap<>();
 
     /** One birth decade: names in file order (most common first) with running weight totals. */
     static final class Decade {
@@ -95,6 +97,10 @@ public final class NamePool {
         for (String b : r.strs("barred")) {
             pool.bar(b);
         }
+        JsonValue female = r.raw("female");
+        for (JsonValue d = female == null ? null : female.child; d != null; d = d.next) {
+            pool.addFemaleDecade(d.getInt("decade"), weights(d.get("firstNames")));
+        }
         return pool;
     }
 
@@ -112,6 +118,24 @@ public final class NamePool {
             decades.put(decade, new Decade(decade, people, first, last));
         }
         return this;
+    }
+
+    /** SUCC-12: adds (or replaces) a decade of women's first names; an empty map is ignored. */
+    public NamePool addFemaleDecade(int decade, Map<String, Integer> first) {
+        if (!first.isEmpty()) {
+            femaleDecades.put(decade, new Decade(decade, 0, first, first));
+        }
+        return this;
+    }
+
+    /** @return true when the pool holds women's first names */
+    public boolean hasFemale() {
+        return !femaleDecades.isEmpty();
+    }
+
+    /** @return the birth decades with women's first names, ascending */
+    public List<Integer> femaleDecades() {
+        return Collections.unmodifiableList(new ArrayList<>(femaleDecades.keySet()));
     }
 
     /** Bars a full name ("First Last"). */
@@ -190,6 +214,29 @@ public final class NamePool {
             first = Decade.pick(d.first, d.firstTotals, again);
             last = Decade.pick(d.last, d.lastTotals, again);
         }
+        return new String[] { first, last };
+    }
+
+    /**
+     * SUCC-12 (D83 Q-1): {first, last} for a woman born in {@code birthYear}: her first name from the nearest women's
+     * decade (the earlier on a tie), her last name from the men's pool of her birth decade (the surname is the
+     * family's). Two numbers from {@code rng}, as for a man. A man's barred full name is not a woman's, so no bar.
+     * Needs {@link #hasFemale()}.
+     */
+    public String[] drawFemale(int birthYear, RandomSource rng) {
+        if (femaleDecades.isEmpty()) {
+            throw new IllegalStateException("no women's names in pool " + country);
+        }
+        int own = Math.floorDiv(birthYear, 10) * 10;
+        Decade f = null;
+        for (Decade d : femaleDecades.values()) { // ascending: the earlier wins a tie
+            if (f == null || Math.abs(d.decade - own) < Math.abs(f.decade - own)) {
+                f = d;
+            }
+        }
+        Decade m = decades.get(decadeFor(birthYear));
+        String first = Decade.pick(f.first, f.firstTotals, rng);
+        String last = Decade.pick(m.last, m.lastTotals, rng);
         return new String[] { first, last };
     }
 }

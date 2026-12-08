@@ -717,6 +717,272 @@
       "Łukasz Skorupski",
       "Łukasz Teodorczyk",
       "Łukasz Załuska"
+    ],
+    "female": [
+      {
+        "decade": 1850,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      },
+      {
+        "decade": 1860,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      },
+      {
+        "decade": 1870,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      },
+      {
+        "decade": 1880,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      },
+      {
+        "decade": 1890,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      },
+      {
+        "decade": 1900,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      },
+      {
+        "decade": 1910,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      },
+      {
+        "decade": 1920,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      },
+      {
+        "decade": 1930,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      },
+      {
+        "decade": 1940,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      },
+      {
+        "decade": 1950,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      },
+      {
+        "decade": 1960,
+        "source": "placeholder: German-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Maria": 15,
+          "Anna": 14,
+          "Elisabeth": 13,
+          "Margarete": 12,
+          "Katharina": 11,
+          "Johanna": 10,
+          "Emma": 9,
+          "Frieda": 8,
+          "Martha": 7,
+          "Gertrud": 6,
+          "Helene": 5,
+          "Klara": 4,
+          "Marie": 3,
+          "Elise": 2,
+          "Luise": 1
+        }
+      }
     ]
   }
 ]

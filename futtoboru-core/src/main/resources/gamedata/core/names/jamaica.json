@@ -133,6 +133,272 @@
       "Walter Lawrence",
       "Walter Williams",
       "Warren Barrett"
+    ],
+    "female": [
+      {
+        "decade": 1850,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1860,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1870,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1880,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1890,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1900,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1910,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1920,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1930,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1940,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1950,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      },
+      {
+        "decade": 1960,
+        "source": "placeholder: English-language given names, no national list read",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Mary": 15,
+          "Margaret": 14,
+          "Elizabeth": 13,
+          "Annie": 12,
+          "Helen": 11,
+          "Catherine": 10,
+          "Florence": 9,
+          "Alice": 8,
+          "Jane": 7,
+          "Dorothy": 6,
+          "Edith": 5,
+          "Ethel": 4,
+          "Sarah": 3,
+          "Emily": 2,
+          "Ellen": 1
+        }
+      }
     ]
   }
 ]
