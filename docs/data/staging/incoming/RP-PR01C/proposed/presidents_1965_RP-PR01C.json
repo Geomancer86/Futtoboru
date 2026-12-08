@@ -1,0 +1,160 @@
+{
+  "_comment": "RP-PR01C: second pass for 1965 presidents of Primera A clubs not found in RP-PR01B. person is null everywhere. Years only as printed; never matched on name + year. Newell's and River keep conflicts.",
+  "rows": [
+    {
+      "club": "argentinos-juniors",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Juan Bautista Molinari",
+      "from": "1962",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Argentinos_Juniors"
+      ],
+      "confidence": "single-source",
+      "note": "en Presidents bullet list: 'Juan Bautista Molinari (1962–66)'; neighbours 'Mario Fiore (1954–62)', 'Domingo Deker (1966–70)'. Years only."
+    },
+    {
+      "club": "club-atletico-banfield",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Juan Carlos Fontela",
+      "from": "1963",
+      "to": "1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+      ],
+      "confidence": "single-source",
+      "note": "en Presidents list: '1963–65: Juan Carlos Fontela'; next '1966–68: Valentín Suárez'. Term ends in 1965."
+    },
+    {
+      "club": "chacarita-juniors",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Pedro M. Belloni",
+      "from": "1965",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Chacarita_Juniors"
+      ],
+      "confidence": "single-source",
+      "note": "en Presidents list: 'Pedro M. Belloni: 1965-1966'; before 'Julio López: 1959-1964', after 'Enrique Nader: 1967-1970'."
+    },
+    {
+      "club": "ferro-carril-oeste",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Santiago Leyden",
+      "from": "1964",
+      "to": "1993",
+      "source": [
+        "https://en.wikipedia.org/wiki/Ferro_Carril_Oeste"
+      ],
+      "confidence": "single-source",
+      "note": "en running text (1980s section): 'Santiago Leyden was the president between 1964 and 1993.' No list on en page; es page read 100000-340119 with no Presidentes list rendered. en also names Atilio Renzi as a president in the 1950-1970 section with no years (not placed in 1965)."
+    },
+    {
+      "club": "platense",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Luis Julio Brennan",
+      "from": "1960",
+      "to": "1967",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Atlético_Platense"
+      ],
+      "confidence": "single-source",
+      "note": "es club page Presidentes table: 'Luis Julio Brennan | 1960-1967' (also a 1956-1957 row); before 'Natalio Severino 1958-1960', after 'Arrigo Edgardo Razzeni 1967-1969'."
+    },
+    {
+      "club": "atlanta",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "León Kolbowski",
+      "from": "1959",
+      "to": "1968",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Atlético_Atlanta"
+      ],
+      "confidence": "single-source",
+      "note": "es club page Presidentes bullet list: 'León Kolbowski (1959-1968)'; next 'Amadeo Altamura (1969-1971)'."
+    },
+    {
+      "club": "huracan",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Carmelo José Marotta",
+      "from": "1964",
+      "to": "1967",
+      "source": [
+        "https://primeradivision.com.ar/club-atletico-huracan/"
+      ],
+      "confidence": "single-source",
+      "note": "primeradivision.com.ar Lista histórica: '35.º | Carmelo José Marotta | 1964 – 1967 | Círculo Arriba Huracán'; 34.º Luis Seijo 1961-1964; 36.º Luis Seijo 1967-1973. A search snippet showed a Wikipedia mirror agreeing (not fetched, not counted). A snippet attributing 'Alfredo Obberti (1962-1965)' to a blog list could not be verified on the fetched part of that page and is NOT used."
+    },
+    {
+      "club": "club-atletico-lanus",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Antonio Rotili",
+      "from": "1964",
+      "to": "1967",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Atlético_Lanús"
+      ],
+      "confidence": "single-source",
+      "note": "es club page Presidentes table row '1964/1967 | Antonio Rotili'; before '1958/1959 José Norberto Volante' (no rows for 1960-63), after '1967/1971 Bartolomé Chiappara'."
+    },
+    {
+      "club": "newells-old-boys",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Julio Cabaneras",
+      "from": "1963",
+      "to": "1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Historia_del_Club_Atlético_Newell's_Old_Boys"
+      ],
+      "confidence": "conflict-boundary",
+      "note": "es Historia page prints 'Julio Cabaneras (1963-1965)' (spelling differs from 'Cabanellas' in the es Presidentes list read in PR01B; both kept, not resolved). Years only; no handover date on any page fetched."
+    },
+    {
+      "club": "newells-old-boys",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Domingo Lucente",
+      "from": "1965",
+      "to": "1968",
+      "source": [
+        "https://es.wikipedia.org/wiki/Historia_del_Club_Atlético_Newell's_Old_Boys"
+      ],
+      "confidence": "conflict-boundary",
+      "note": "es Historia page prints 'Domingo Lucente (1965-1968)'. Both the 1963-65 man and Lucente include 1965; no fetched source gives the handover month. Decide nothing."
+    },
+    {
+      "club": "river-plate",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Antonio Vespucio Liberti",
+      "from": "1960",
+      "to": "1967",
+      "source": [
+        "https://es.wikipedia.org/wiki/Antonio_Vespucio_Liberti",
+        "https://lapaginamillonaria.com/river-plate/todos-los-presidentes-de-la-historia-de-river-stefano-di-carlo-el-proximo"
+      ],
+      "confidence": "conflict",
+      "note": "es Liberti infobox: '21º y 22º Presidente de River Plate | 1960-1967 | Predecesor Enrique Pardo | Sucesor Roberto Llauró', and a 1964 election won against Pardo; so es list entry 22 (1964-67, unnamed there) is Liberti per this page. lapaginamillonaria list agrees ('y 1960-1967'). Conflict kept: EcuRed prints 'Liberti fue presidente ... 1960/64, 1966/69' (gap 1964-66 unnamed); en text per PR01B '1960-64 and 1966-69'."
+    }
+  ]
+}
