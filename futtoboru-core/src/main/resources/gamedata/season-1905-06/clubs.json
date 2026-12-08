@@ -97,17 +97,6 @@
     "notes": "R-75: formed in 1903 (meetings called by James Whyte, sub-editor of the Bradford Observer, with FA representatives and officials at Manningham, a rugby league side); the Manningham club changed to association football at its 23rd annual meeting, four days after the meetings, and Bradford City took over Valley Parade and the claret and amber colours. Elected to the Football League Second Division in 1903 (in place of Doncaster Rovers) without having played a game. First manager Robert Campbell (appointed 20 June 1903); first League season 1903-04, 10th. No squad is staged here (the 1903-04 season is another batch). R-82: the 1903-04 squad is staged (20 men; manager Robert Campbell, captain Johnny McMillan, 10th with 31 points, first match 1 September 1903 at Grimsby, lost 0-2); 8th in 1904-05 (12-8-14, 45-49, 32 points); Peter O'Rourke became manager during 1904-05."
   },
   {
-    "id": "brentford",
-    "name": "Brentford",
-    "fullName": "Brentford F.C.",
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
-    ],
-    "notes": "R-63: table-only record. Joined Division Two London in 1898-99 (fourth); Division Two champions 1900-01 (14-2-0, 63-11) and promoted after the test matches."
-  },
-  {
     "id": "brighton-and-hove-albion",
     "name": "Brighton & Hove Albion",
     "fullName": "Brighton & Hove Albion Football Club",
@@ -261,17 +250,6 @@
       "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
     ],
     "notes": "R-76: the professional club was formed 10 Sep 1905 under Edmund Goodman (Sydney Bourne first chairman) on the Crystal Palace Company grounds in Sydenham (staged ground crystal-palace-ground); an unrelated amateur Crystal Palace FC dated from 1861. Southern League Division Two champions 1905-06 (19-4-1, 66-14, 42 points) and promoted; 1906-07 Division One 19th of 20 (not relegated); fourth in 1907-08. Beat holders Wolves in the 1909 FA Cup, the first non-League side to knock out the holders; left the Palace grounds in 1915 for Herne Hill and later The Nest in Croydon (about 1917-18). Football League 1920."
-  },
-  {
-    "id": "fulham",
-    "name": "Fulham",
-    "fullName": "Fulham F.C.",
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
-    ],
-    "notes": "R-63: table-only record. Joined Division Two London in 1898-99 (tenth); runners-up in 1899-1900 (lost the test match 1-5 to Thames Ironworks); fifth in 1900-01."
   },
   {
     "id": "hull-city",
@@ -479,32 +457,6 @@
       "https://en.wikipedia.org/wiki/1913%E2%80%9314_German_football_championship"
     ],
     "notes": "Traces its origin to SC Sportbrüder Leipzig (11 November 1893); VfB Leipzig formed 13 May 1896 from the football department of Allgemeiner Turnverein 1845 Leipzig. First German champion, 7-2 v DFC Prag at Altona on 31 May 1903; champion again 1906 (2-1 Pforzheim) and 1913 (3-1 Duisburger SV); finalist 1911 and 1914 (lost 2-3 a.e.t. to SpVgg Fürth). Men: Heinrich Riso, Karl Uhle, Camillo Ugi, Adalbert Friedrich, Johannes Schneider. Successor line: 1. FC Lokomotive Leipzig (VfB renamed 1991 from SC Leipzig, refounded 2003; 2018 merger claim). Pre-1914 grounds not on the page read."
-  },
-  {
-    "id": "watford",
-    "name": "Watford",
-    "fullName": "Watford F.C.",
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
-    ],
-    "notes": "R-63: table-only record. Division Two London 1898-99 (third, 14 wins in 22); Division Two champions 1899-1900 after beating Sheppey United 2-1 in the test match; Division One 1900-01 (14th, kept their place after a 0-0 test match)."
-  },
-  {
-    "id": "west-ham-united",
-    "name": "West Ham United",
-    "fullName": "West Ham United Football Club",
-    "country": "england",
-    "founded": 1895,
-    "origin": "works",
-    "sources": [
-      "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
-      "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground",
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
-      "https://en.wikipedia.org/wiki/Boleyn_Ground"
-    ],
-    "notes": "R-63: founded 1895 as Thames Ironworks F.C., the works team of the Thames Ironworks and Shipbuilding Company (Arnold Hills the owner, foreman Dave Taylor); announced June 1895. London League winners 1897; professional from 1898 on entering Southern League Division Two (London section champions 1898-99, 19-1-2, 39 points) and promoted. Hermit Road to 1896, then temporary land at Browning Road, East Ham; the Memorial Grounds opened 22 Jun 1897. Thames Ironworks disbanded June 1900 after disputes and relaunched as West Ham United on 5 Jul 1900 (Syd King manager). Sixth in Southern League Division One 1900-01. | R-80: Memorial Grounds (memorial-grounds-west-ham) until 1904, then the Boleyn Ground (boleyn-ground-upton-park), taken over from Old Castle Swifts; from about 1912 rented Green Street House and grounds from the Roman Catholic Church (citation needed on the page)."
   },
   {
     "id": "worcester-city",

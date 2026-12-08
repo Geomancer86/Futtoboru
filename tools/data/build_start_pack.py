@@ -860,6 +860,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if not (sdir / "season.json").exists():
         raise SystemExit(f"no staged season `{season}`")
     out = root / pack
+    # PACK-98: a start pack that gains an edition naming a club a later pack holds takes the record over, like a follow-on
+    extend_start = not follow_on and not only_country
     kept_ids = _read(out / "ids.json")
     old_manifest = _read(out / "pack.json") or {}  # ARG-PLAY-8b: its hand-written D61 fields survive the rebuild
     prev_generated = {r["id"].lower() for r in _read(out / "people.json") or []  # REBUILD65: the pack's own fillers
@@ -967,6 +969,12 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         for kind, recs in prev.items():  # START65-07: a record the pack held and staging lacks stays
             for rid, r in recs.items():
                 later.setdefault(kind, {}).setdefault(rid, (out, r))
+    if extend_start:
+        for p in later_packs(root, pack):  # PACK-98: what a later pack holds moves here when this start pack's editions name it
+            for kind, fname in promote_season.KIND_FILE.items():
+                for r in _read(p / fname) or []:
+                    if isinstance(r, dict) and r.get("id"):
+                        later.setdefault(kind, {}).setdefault(r["id"], (p, r))
     if follow_on:
         for p in later_packs(root, pack):
             for kind, fname in promote_season.KIND_FILE.items():
@@ -1079,6 +1087,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     on_start = registered(squads, start)
     taken = other_packs_people(root, pack) | {r["id"] for r in added["person"]}
     taken |= {r.get("id") for r in _read(staging / "people.json") or [] if isinstance(r, dict)}
+    # PACK-98: the free men the last build drew keep their ids (FIX-BUILD-CHURN), so a squad top-up never draws the same one
+    taken |= {i for i in prev_free_ids if isinstance(i, str)} | {i.lower() for i in prev_free_ids if isinstance(i, str)}
     # REBUILD65: a retired id (this pack's kept registry or any other pack's) is never drawn again for a generated man
     for reg_ in [kept_ids] + [_read(p_ / "ids.json") for p_ in root.iterdir() if p_.is_dir() and p_.name != pack]:
         if isinstance(reg_, dict):
@@ -1253,7 +1263,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     # translation rule wants every en entry translated)
     langs = sorted(p.name for p in (core / "text").iterdir() if p.is_dir())
     texts = {lang: _read(staging / "text" / lang / "history.json") or {} for lang in langs}
-    for p in reversed(later_packs(root, pack)) if follow_on else []:  # PACK-90: a moved record keeps its own text
+    for p in reversed(later_packs(root, pack)) if (follow_on or extend_start) else []:  # PACK-90: a moved record keeps its own text
         for lang in langs:
             ptext = _read(p / "text" / lang / "history.json") or {}
             for kind in ("club", "person"):
@@ -1326,8 +1336,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         manifest = {k: merged[k] for k in [*old, *merged] if k in merged and k != "files"} | {"files": manifest["files"]}
     _write(out / "pack.json", manifest)
     yielded = {}
-    if follow_on:
+    if follow_on or extend_start:
         yielded = yield_to(root, pack, moved)
+    if follow_on:
         for p in later_packs(root, pack):  # PACK-90: a later start pack that carried the season as history drops it
             m = _read(p / "pack.json")
             if season in (m.get("seasons") or []):
