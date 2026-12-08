@@ -551,7 +551,9 @@ public class GameData {
                 // GATE-SCOPE2: history-only season flag; data only, the game ignores it
                 "historyOnly", "bool",
                 // SCOT-PLAY-1: the only countries a career may start in on this start season (empty = any selected)
-                "startCountries", "refs:country");
+                "startCountries", "refs:country",
+                // POL-14: where a new career starts by default ("opening" = the first League day); data, not Java (D80)
+                "startAt", "str");
         spec("edition", "id", "str!", "competition", "ref:competition!", "name", "str!", "participants",
                 "refs:club!", "sources", "strs!", "notes", "str", "neutralVenues", "obj:neutral_venues",
                 "format", "obj:cup_format");

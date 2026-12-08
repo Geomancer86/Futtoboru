@@ -346,6 +346,24 @@ public final class NewCareerBuilder {
         return out;
     }
 
+    /** POL-14: true when the season's data (startAt "opening") starts a new career on the opening day by default */
+    public boolean opensAtOpening(Season season) {
+        GameData data = database().getGameData();
+        return season != null && season.getDataId() != null && data != null
+                && StartDate.opensAtOpening(data.get(GameData.SEASON, season.getDataId()));
+    }
+
+    /** POL-14: the starts the New Career step offers for a season, the default first */
+    public List<StartDate> startOptions(Season season) {
+        return opensAtOpening(season) ? List.of(StartDate.OPENING, StartDate.APRIL, StartDate.AUGUST)
+                : List.of(StartDate.APRIL, StartDate.AUGUST);
+    }
+
+    /** POL-14: the start a new career gets before the player touches the dial */
+    public StartDate defaultStart(Season season) {
+        return opensAtOpening(season) ? StartDate.OPENING : StartDate.DEFAULT;
+    }
+
     /**
      * SCOT-PLAY-1: the countries the start step offers as the starting one: the selected countries, only those of
      * {@link #startCountries} when the season names some (Scotland on the 1890-91 card).
@@ -1113,10 +1131,15 @@ public final class NewCareerBuilder {
         // Step 12b2 (START-AUG, D57 Q-G6): an August start plays the close season with the committee in charge of
         // the club (as the AI runs every club), then the career begins on 1 August; April changes nothing here
         AugustStart.Summary closeSeason = null;
-        if (choices.startDate() == StartDate.AUGUST) {
-            currentGame.getWorld().put(StartDate.WORLD_KEY, StartDate.AUGUST.id());
-            closeSeason = AugustStart.playCloseSeason(app, currentGame,
-                    StartDate.AUGUST.deskDay(startingSeason.getStartDate()));
+        // POL-14: the opening day only where the season's data says so (else the start day, as April)
+        StartDate start = choices.startDate() == StartDate.OPENING && !opensAtOpening(startingSeason)
+                ? StartDate.APRIL : choices.startDate();
+        if (start == StartDate.AUGUST || start == StartDate.OPENING) {
+            currentGame.getWorld().put(StartDate.WORLD_KEY, start.id());
+            closeSeason = AugustStart.playCloseSeason(app, currentGame, start == StartDate.OPENING
+                    ? StartDate.openingDay(startingSeason.getStartDate(),
+                            choices.startingCountry() != null ? choices.startingCountry().getDataId() : null)
+                    : start.deskDay(startingSeason.getStartDate()));
         }
 
         // Step 12c (DESK-PRESET, D57 Q-G2): the desk preset's standing policies for the starting club

@@ -15,6 +15,8 @@ import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
  */
 public enum StartDate {
 
+    /** POL-14: the first League day of the season (a season whose season.json says startAt "opening") */
+    OPENING("opening"),
     APRIL("april"),
     AUGUST("august");
 
@@ -50,12 +52,31 @@ public enum StartDate {
      * April; for August the 1st of August of the season's year at the same hour (never before the season's start).
      */
     public LocalDateTime deskDay(LocalDateTime seasonStart) {
-        if (this == APRIL || seasonStart == null) {
+        if (this == APRIL || this == OPENING || seasonStart == null) {
             return seasonStart;
         }
         // ARG-PLAY-2: the pre-season month (August; the month before the league on the calendar year, March 1893)
         LocalDateTime august = SeasonWindow.preseasonStart(SeasonWindow.yearOf(seasonStart, Month.APRIL))
                 .atTime(seasonStart.getHour(), seasonStart.getMinute());
         return august.isAfter(seasonStart) ? august : seasonStart;
+    }
+
+    /**
+     * POL-14: the opening day of the season for a career in {@code country} (the first League Saturday: 21 Aug 1965),
+     * at the season start's hour; never before the season's start.
+     */
+    public static LocalDateTime openingDay(LocalDateTime seasonStart, String country) {
+        if (seasonStart == null) {
+            return null;
+        }
+        LocalDateTime day = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
+                .forDate(seasonStart.toLocalDate(), country).leagueOpening()
+                .atTime(seasonStart.getHour(), seasonStart.getMinute());
+        return day.isAfter(seasonStart) ? day : seasonStart;
+    }
+
+    /** POL-14: true when the season's data makes the opening day the default start (startAt "opening") */
+    public static boolean opensAtOpening(com.rndmodgames.futtoboru.system.data.DataRecord season) {
+        return season != null && season.has("startAt") && "opening".equals(season.str("startAt"));
     }
 }

@@ -3,6 +3,7 @@
   "name": "1965 (Argentina)",
   "description": "The 1965 season in Argentina, January to December: a career may start here (PACK-AR93). Its league members, squads and money are the start state.",
   "start": "1965-01-01T04:00:00",
+  "startAt": "opening",
   "sources": [
     "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1965",
     "https://www.rsssf.org/tablesa/arg65.html",

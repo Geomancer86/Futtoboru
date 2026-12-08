@@ -3,6 +3,7 @@
   "name": "1965-66 Season",
   "description": "The 1965-66 season: a career may start here (START-89). Its League members, squads and money are the start state; the seasons before it are history.",
   "start": "1965-04-01T04:00:00",
+  "startAt": "opening",
   "sources": [
     "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
     "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup",

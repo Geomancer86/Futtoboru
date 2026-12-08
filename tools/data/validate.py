@@ -490,7 +490,9 @@ SPECS = {
                # GATE-SCOPE2: a season shipped as history only (no start, no play); data only, the game ignores it
                "historyOnly": ("bool", False),
                # SCOT-PLAY-1: the only countries a career may start in on this start season (none = any selected)
-               "startCountries": ("refs:country", False)},
+               "startCountries": ("refs:country", False),
+               # POL-14: where a new career starts by default: "opening" = the first League day (else the start day)
+               "startAt": ("str", False)},
     "edition": {"id": ("str", True), "competition": ("ref:competition", True),
                 "name": ("str", True), "participants": ("refs:club", True), "sources": ("strs", True),
                 "notes": ("str", False), "neutralVenues": ("obj:neutral_venues", False),

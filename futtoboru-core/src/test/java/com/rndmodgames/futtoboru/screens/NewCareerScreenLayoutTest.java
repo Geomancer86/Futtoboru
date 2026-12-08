@@ -510,9 +510,8 @@ class NewCareerScreenLayoutTest extends BaseTest {
         try {
             assertEquals(com.rndmodgames.futtoboru.system.newgame.StartDate.APRIL, screen.choices().startDate());
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
-                for (com.rndmodgames.futtoboru.system.newgame.StartDate s
-                        : com.rndmodgames.futtoboru.system.newgame.StartDate.values()) {
-                    screen.pickStart(s.ordinal());
+                for (com.rndmodgames.futtoboru.system.newgame.StartDate s : screen.startOptions()) {
+                    screen.pickStart(screen.startOptions().indexOf(s));
                     screen.buildStepNow(NewCareerScreen.START, false);
                     String where = size[0] + "x" + size[1] + " start " + s.id();
                     assertFits(screen.stage(), size, where, false);
@@ -530,8 +529,53 @@ class NewCareerScreenLayoutTest extends BaseTest {
                     assertEquals(s, screen.choices().startDate(), where);
                 }
             }
-            screen.pickStart(com.rndmodgames.futtoboru.system.newgame.StartDate.APRIL.ordinal());
+            screen.pickStart(screen.startOptions().indexOf(com.rndmodgames.futtoboru.system.newgame.StartDate.APRIL));
         } finally {
+            screen.dispose();
+        }
+    }
+
+    /**
+     * POL-14: a 1965-66 career defaults to the opening Saturday on the start step, April one click away; the dial and
+     * its why line fit at 960x540 and 1280x720; a season without the flag offers no opening choice.
+     */
+    @Test
+    void openingStartIsTheDefaultOf1965AndFits() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            int at = -1;
+            for (int i = 0; i < screen.seasonOptions().size(); i++) {
+                if ("1965-66".equals(screen.seasonOptions().get(i).season().getDataId())) {
+                    at = i;
+                }
+            }
+            assertTrue(at >= 0);
+            screen.pickSeasonAt(at);
+            for (int[] size : new int[][] { { 960, 540 }, { 1280, 720 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                screen.buildStepNow(NewCareerScreen.START, false);
+                String where = size[0] + "x" + size[1] + " 1965-66 start";
+                assertEquals(com.rndmodgames.futtoboru.system.newgame.StartDate.OPENING, screen.choices().startDate(), where);
+                assertEquals(com.rndmodgames.futtoboru.system.newgame.StartDate.OPENING, screen.startOptions().get(0), where);
+                assertFits(screen.stage(), size, where, false);
+                assertCardsInsideStep(screen.stage(), where);
+                Actor dial = screen.stage().getRoot().findActor("start-dial");
+                assertNotNull(dial, where);
+                Actor scroll = screen.stage().getRoot().findActor("step-scroll");
+                assertTrue(left(dial) + dial.getWidth() <= left(scroll) + scroll.getWidth() + EPS, where + ": dial too wide");
+                com.badlogic.gdx.scenes.scene2d.ui.Label why = screen.stage().getRoot().findActor("start-why");
+                assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue("newcareer_start_opening_why"),
+                        why.getText().toString(), where);
+            }
+            screen.pickStart(screen.startOptions().indexOf(com.rndmodgames.futtoboru.system.newgame.StartDate.APRIL));
+            screen.buildStepNow(NewCareerScreen.START, false);
+            assertEquals(com.rndmodgames.futtoboru.system.newgame.StartDate.APRIL, screen.choices().startDate(),
+                    "April stays picked");
+            screen.pickSeasonAt(0);
+            screen.buildStepNow(NewCareerScreen.START, false);
+            assertFalse(screen.startOptions().contains(com.rndmodgames.futtoboru.system.newgame.StartDate.OPENING));
+        } finally {
+            screen.pickSeasonAt(0);
             screen.dispose();
         }
     }
