@@ -168,6 +168,8 @@ class MatchWatchCaptureTest extends BaseTest {
                 mid = true;
                 frames(view, 10);
                 written.addAll(capture(view, stage, live, "2_mid_first_half", header));
+                sheetsFit(view, stage); // MATCH-UX-4: the live team sheets (key T) inside the window at every size
+                assertKeysOverlayFits(view, stage);
             }
             if (!goal && live.events().count(MatchEventType.GOAL) > 0) {
                 goal = true;
@@ -203,6 +205,65 @@ class MatchWatchCaptureTest extends BaseTest {
         for (String name : written) {
             assertTrue(Files.size(OUT.resolve(name)) > 0, name);
         }
+    }
+
+    /** MATCH-UX-4: the team sheets overlay opens, shows both XIs, and lies inside the window over the pitch at each size */
+    private static void sheetsFit(MatchWatchView view, Stage stage) throws ReflectiveOperationException {
+        view.toggleSheets();
+        assertTrue(view.sheetsShown(), "key T opens the team sheets");
+        Actor overlay = (Actor) field(view, "sheetsOverlay");
+        for (int[] size : SIZES) {
+            view.resize(size[0], size[1]);
+            view.render(0f);
+            view.render(0f);
+            String where = "team sheets at " + size[0] + "x" + size[1];
+            float w = stage.getWidth();
+            float colX = w - UiTheme.size("ticker.w");
+            Vector2 lo = overlay.localToStageCoordinates(new Vector2(0, 0));
+            assertTrue(overlay.getWidth() > 0 && overlay.getHeight() > 0, where + ": has a size");
+            assertTrue(lo.x >= -0.5f && lo.x + overlay.getWidth() <= colX + 0.5f
+                    && lo.y >= UiTheme.size("transport.h") - 0.5f
+                    && lo.y + overlay.getHeight() <= stage.getHeight() + 0.5f,
+                    where + ": outside the pitch area: " + lo + " " + overlay.getWidth() + "x" + overlay.getHeight()
+                            + " window " + w + "x" + stage.getHeight());
+            List<Label> names = new ArrayList<>();
+            labelsNamed(overlay, com.rndmodgames.futtoboru.match.watch.TeamSheetsOverlay.ROW_NAME, names);
+            assertTrue(names.size() >= 20, where + ": both XIs listed, rows " + names.size());
+        }
+        view.toggleSheets();
+        assertTrue(!view.sheetsShown(), "key T closes them again");
+    }
+
+    private static void labelsNamed(Actor a, String name, List<Label> out) {
+        if (a instanceof Label && name.equals(a.getName())) {
+            out.add((Label) a);
+        }
+        if (a instanceof Group) {
+            for (Actor c : ((Group) a).getChildren()) {
+                labelsNamed(c, name, out);
+            }
+        }
+    }
+
+    /** MATCH-UX-11: the keys overlay lies inside the window at every size, then closes */
+    private static void assertKeysOverlayFits(MatchWatchView view, Stage stage) throws ReflectiveOperationException {
+        for (int[] size : SIZES) {
+            view.resize(size[0], size[1]);
+            view.render(0f);
+            view.openKeys();
+            view.render(0f);
+            assertTrue(view.keysOverlayShown(), "the keys overlay opens at " + size[0] + "x" + size[1]);
+            Actor overlay = (Actor) field(view, "keysOverlay");
+            Vector2 lo = overlay.localToStageCoordinates(new Vector2(0, 0));
+            String where = "keys overlay " + size[0] + "x" + size[1] + " at " + lo + " " + overlay.getWidth() + "x"
+                    + overlay.getHeight();
+            assertTrue(lo.x >= -0.5f && lo.y >= -0.5f && lo.x + overlay.getWidth() <= stage.getWidth() + 0.5f
+                    && lo.y + overlay.getHeight() <= stage.getHeight() + 0.5f, where + " outside the window");
+            view.closeKeys();
+            assertTrue(!view.keysOverlayShown(), "the keys overlay closes");
+        }
+        view.resize(SIZES[0][0], SIZES[0][1]);
+        view.render(0f);
     }
 
     private static void frames(MatchWatchView view, int n) {

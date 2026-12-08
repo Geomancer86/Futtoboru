@@ -220,6 +220,10 @@ public final class MatchWatchView {
     /** C-14: view seconds of hold left after a goal (the picture stands still; the simulation is not touched) */
     private double holdLeft;
     private final VisTextButton statsButton;
+    /** MATCH-UX-4: the live team sheets over the pitch (key T) and the dock's button for them */
+    private final TeamSheetsOverlay sheetsOverlay = new TeamSheetsOverlay();
+    private final VisTextButton sheetsButton = new VisTextButton("");
+    private long sheetsShownAt = -1;
     /** WATCH-QOL: runs on to the next goal, disputed goal, injury, sending-off or penalty (key N) */
     private final VisTextButton nextButton = new VisTextButton("");
     /** WATCH-QOL: the stats panel shows each man's count instead of the sides' (key M) */
@@ -239,8 +243,9 @@ public final class MatchWatchView {
     private boolean statsTalks;
     /** WATCH-QOL: the engine this match is played on, under the clock */
     private final VisLabel engineNote = new WrapLabel();
-    /** WATCH-QOL: the keys, one line under the controls */
-    private final VisLabel keysHint = new WrapLabel();
+    /** MATCH-UX-11: the keys overlay ("?" or F1), built from {@link KeysOverlay#BINDINGS} */
+    private final VisTable keysOverlay = new VisTable();
+    private boolean pausedBeforeKeys;
     /** MD-02b: cycles the name labels (key L) */
     private final VisTextButton labelsButton = new VisTextButton("");
     /** MD-02c: the feed level buttons key / extended / full, in MatchEventLevel order */
@@ -490,6 +495,7 @@ public final class MatchWatchView {
         intro = buildIntro(game);
         statsPanel.setVisible(false);
         pauseMenu.setVisible(false);
+        keysOverlay.setVisible(false);
         frame.setVoiceWords(LanguageModLoader::getValue); // B-19 V5: the speech lines' words
         frame.setNames(new ActorLabels.Names() {
             private final String[] surnames = new String[32];
@@ -936,16 +942,6 @@ public final class MatchWatchView {
         return com.rndmodgames.futtoboru.ui.UiTooltips.tip(note, "watch_engine_tip");
     }
 
-    /** WATCH-QOL: the keys line under the controls, small and wrapped to the column */
-    static VisLabel dressKeysHint(VisLabel hint, String colour) {
-        hint.setText(LanguageModLoader.getValue("uxd9a_keys_hint"));
-        hint.setFontScale(UiTheme.fontScale("small"));
-        hint.setColor(UiTheme.color(colour));
-        hint.setWrap(true);
-        hint.setAlignment(Align.center);
-        return hint;
-    }
-
     /** WATCH-QOL: the tooltip key of each speed button (why pick it) */
     static String speedTipKey(double speed) {
         return speed >= 4 ? "watch_tip_speed_4" : speed >= 2 ? "watch_tip_speed_2" : "watch_tip_speed_1";
@@ -1257,9 +1253,14 @@ public final class MatchWatchView {
 
     /** TAC65-09: the surname of the manager's bench man at {@code place} (the frozen sheet's bench order). */
     private String benchName(int place) {
-        com.rndmodgames.futtoboru.data.TeamSheet sheet = managerSide == Team.HOME ? match.getHomeSheet()
+        return benchSurname(managerSide, place);
+    }
+
+    /** MATCH-UX-4: the surname of {@code side}'s bench man at {@code place} */
+    private String benchSurname(Team side, int place) {
+        com.rndmodgames.futtoboru.data.TeamSheet sheet = side == Team.HOME ? match.getHomeSheet()
                 : match.getAwaySheet();
-        Club club = managerSide == Team.HOME ? homeClub : awayClub;
+        Club club = side == Team.HOME ? homeClub : awayClub;
         java.util.List<Long> bench = sheet == null ? null : sheet.getBench();
         Long id = bench != null && place >= 0 && place < bench.size() ? bench.get(place) : null;
         if (id == null || club == null || club.getPlayers() == null) {
@@ -1329,6 +1330,14 @@ public final class MatchWatchView {
             }
         });
         fit(controls.add(tip(statsButton, "watch_tip_stats"))).colspan(4).growX().row();
+        sheetsButton.setText(LanguageModLoader.getValue("watch_sheets_button")); // MATCH-UX-4
+        sheetsButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                toggleSheets();
+            }
+        });
+        fit(controls.add(tip(sheetsButton, "watch_tip_sheets"))).colspan(4).growX().row();
         labelsButton.setText(labelsText(frame.labelMode()));
         labelsButton.addListener(new ChangeListener() {
             @Override
@@ -1353,9 +1362,6 @@ public final class MatchWatchView {
             }
         });
         fit(controls.add(tip(resultButton, "tip_ux_watch_result"))).colspan(4).growX().row();
-        // WATCH-QOL: the keys, so the speed and jump keys are found without the menu
-        dressKeysHint(keysHint, themedDock() ? "text.secondary" : "ticker.ink.soft");
-        fit(controls.add(keysHint)).colspan(4).growX().padTop(UiTheme.space("xxs"));
         return controls;
     }
 
@@ -1623,6 +1629,7 @@ public final class MatchWatchView {
         }
         skipIntro();
         pauseMenu.setVisible(false);
+        keysOverlay.setVisible(false);
         holdLeft = 0;
         skipOutro();
         skipHalfTime();
@@ -1647,7 +1654,7 @@ public final class MatchWatchView {
     /** WATCH-QOL: whether the jump to the next incident may start now */
     private boolean canJumpNow() {
         return NextIncident.canJump(intro.active(), skipping, over(), viewer.replaying(), playback.phase(),
-                statsPanel.isVisible() || pauseMenu.isVisible() || halfTimeActive() || outroActive());
+                statsPanel.isVisible() || pauseMenu.isVisible() || keysOverlay.isVisible() || halfTimeActive() || outroActive());
     }
 
     /**
@@ -1765,6 +1772,16 @@ public final class MatchWatchView {
                     skipHalfTime();
                     return true;
                 }
+                if (keysOverlay.isVisible()) { // MATCH-UX-11: Esc or F1 closes it, the other keys wait
+                    if (keycode == Input.Keys.ESCAPE || KeysOverlay.isToggleKey(keycode)) {
+                        closeKeys();
+                    }
+                    return true;
+                }
+                if (KeysOverlay.isToggleKey(keycode) && !over()) {
+                    openKeys();
+                    return true;
+                }
                 if (over()) {
                     return false;
                 }
@@ -1815,6 +1832,9 @@ public final class MatchWatchView {
                 case Input.Keys.S:
                     toggleStats();
                     return true;
+                case Input.Keys.T: // MATCH-UX-4: the live team sheets
+                    toggleSheets();
+                    return true;
                 case Input.Keys.M: // WATCH-QOL: the stats opened on each man's count
                     menView = true;
                     toggleStats();
@@ -1832,6 +1852,10 @@ public final class MatchWatchView {
                     panels.toggleMenu();
                     return true;
                 case Input.Keys.ESCAPE:
+                    if (sheetsOverlay.isVisible()) { // MATCH-UX-4
+                        toggleSheets();
+                        return true;
+                    }
                     if (viewer.replaying()) {
                         stopReplay();
                         return true;
@@ -1845,6 +1869,20 @@ public final class MatchWatchView {
                 default:
                     return false;
                 }
+            }
+
+            @Override
+            public boolean keyTyped(char character) {
+                if (!KeysOverlay.isToggleChar(character) || over() || shootoutActive() || outroActive()
+                        || halfTimeActive()) {
+                    return false;
+                }
+                if (keysOverlay.isVisible()) {
+                    closeKeys();
+                } else {
+                    openKeys();
+                }
+                return true;
             }
         });
         return in;
@@ -1940,7 +1978,9 @@ public final class MatchWatchView {
         layoutIntro();
         layoutShootout();
         layoutStats();
+        layoutSheets();
         layoutPauseMenu();
+        layoutKeys();
         layoutScoreboard();
         layoutPanels(delta);
         dressDock();
@@ -2611,6 +2651,64 @@ public final class MatchWatchView {
         pauseMenu.pack();
     }
 
+    // ---- MATCH-UX-11: the keys overlay ----------------------------------------------------------------------------
+
+    /** "?" or F1: the watch screen's keys in one list; the match pauses behind it. Not while the menu or the stats are up. */
+    public void openKeys() {
+        if (keysOverlay.isVisible() || pauseMenu.isVisible() || statsPanel.isVisible() || skipping || over()
+                || intro.active()) {
+            return;
+        }
+        pausedBeforeKeys = viewer.paused();
+        setPaused(true);
+        keysOverlay.clear();
+        keysOverlay.setBackground(tinted("ticker.paper"));
+        keysOverlay.pad(UiTheme.space("md"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue(KeysOverlay.TITLE_KEY));
+        title.setFontScale(UiTheme.fontScale("heading"));
+        title.setColor(UiTheme.color("ticker.ink"));
+        keysOverlay.add(rule()).colspan(2).growX().height(UiTheme.size("ticker.rule.heavy")).row();
+        keysOverlay.add(title).colspan(2).center().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
+        keysOverlay.add(rule()).colspan(2).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
+        for (KeysOverlay.Binding b : KeysOverlay.BINDINGS) {
+            VisLabel keys = new VisLabel(b.keys());
+            keys.setColor(UiTheme.color("ticker.ink"));
+            VisLabel words = new WrapLabel(LanguageModLoader.getValue(b.wordsKey()));
+            words.setColor(UiTheme.color("ticker.ink"));
+            keysOverlay.add(keys).left().padRight(UiTheme.space("md")).padBottom(UiTheme.space("xxs"));
+            keysOverlay.add(words).left().growX().padBottom(UiTheme.space("xxs")).row();
+        }
+        if (keysOverlay.getStage() == null) {
+            stage.addActor(keysOverlay);
+        }
+        keysOverlay.setVisible(true);
+        layoutKeys();
+    }
+
+    public void closeKeys() {
+        if (!keysOverlay.isVisible()) {
+            return;
+        }
+        keysOverlay.setVisible(false);
+        setPaused(pausedBeforeKeys);
+    }
+
+    public boolean keysOverlayShown() {
+        return keysOverlay.isVisible();
+    }
+
+    /** centred over the pitch like the menu */
+    private void layoutKeys() {
+        if (!keysOverlay.isVisible()) {
+            return;
+        }
+        keysOverlay.pack();
+        float[] at = PauseMenu.position(stage.getViewport().getWorldWidth(), stage.getViewport().getWorldHeight(),
+                UiTheme.size("ticker.w"), keysOverlay.getWidth(), keysOverlay.getHeight());
+        keysOverlay.setPosition(at[0], at[1]);
+        keysOverlay.toFront();
+    }
+
     /** Keeps the menu centred over the pitch. */
     private void layoutPauseMenu() {
         if (!pauseMenu.isVisible()) {
@@ -2637,6 +2735,66 @@ public final class MatchWatchView {
                     .height(h > maxH ? maxH : Math.min(maxH, h + (w > maxW ? bar : 0f)));
             statsPanel.invalidate(); // a cell's new size does not invalidate its table
         }
+    }
+
+    /** MATCH-UX-4: key T and the dock's button: the live team sheets over the pitch, on or off */
+    public void toggleSheets() {
+        if (sheetsOverlay.isVisible()) {
+            sheetsOverlay.setVisible(false);
+            return;
+        }
+        if (statsPanel.isVisible()) {
+            return; // the stats panel owns the pitch while it is up
+        }
+        if (sheetsOverlay.getStage() == null) {
+            stage.addActor(sheetsOverlay);
+        }
+        sheetsShownAt = -1;
+        sheetsOverlay.setVisible(true);
+        layoutSheets();
+    }
+
+    public boolean sheetsShown() {
+        return sheetsOverlay.isVisible();
+    }
+
+    private final java.util.Map<com.rndmodgames.futtoboru.data.Player, Double> sheetSpreads = new java.util.HashMap<>();
+
+    /** D46: the manager's doubt about the man at a place: none for his own men, the club's view of a stranger otherwise */
+    private double markSpread(boolean home, int slot) {
+        com.rndmodgames.futtoboru.data.Player p = playerOf.apply(MatchEvent.ref(home ? 0 : 1, slot));
+        if (p == null) {
+            return 0;
+        }
+        return sheetSpreads.computeIfAbsent(p, q -> {
+            com.rndmodgames.futtoboru.system.SaveGame save = gameRef.getCurrentGame();
+            return com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, q) ? 0.0
+                    : com.rndmodgames.futtoboru.tables.player.PlayerDetailData.markSpread(
+                            com.rndmodgames.futtoboru.engine.recruitment.Perception.report(save, q, gameRef.random()));
+        });
+    }
+
+    /** MATCH-UX-4: the sheets follow the match (a fresh read every ten match seconds), over the pitch above the transport bar */
+    private void layoutSheets() {
+        if (!sheetsOverlay.isVisible()) {
+            return;
+        }
+        if (statsPanel.isVisible()) {
+            sheetsOverlay.setVisible(false);
+            return;
+        }
+        long at = live.world().tickCount() / (10L * live.events().tickHz());
+        if (at != sheetsShownAt) {
+            sheetsShownAt = at;
+            sheetsOverlay.refresh(
+                    TeamSheetsOverlay.of(live, match, surnameOf,
+                            (home, place) -> benchSurname(home ? Team.HOME : Team.AWAY, place), this::markSpread),
+                    homeClub.getName(), awayClub.getName());
+        }
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        sheetsOverlay.layout(0f, TransportBar.height(), pitchWidth(worldW), worldH - TransportBar.height());
+        sheetsOverlay.toFront();
     }
 
     /** Keeps the panel centred over the pitch (left of the ticker column). */

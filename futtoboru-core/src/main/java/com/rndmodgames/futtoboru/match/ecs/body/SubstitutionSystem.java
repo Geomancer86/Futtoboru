@@ -496,6 +496,32 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
         return e != null ? e.getComponent(BenchComponent.class).benchIndex : -1;
     }
 
+    /**
+     * MATCH-UX-4, read only: the match reserve (1 fresh .. 0 spent) of the man now holding original slot {@code slot}
+     * (a substitute once he is on), -1 when there is no such man.
+     */
+    public double reserveOf(Team team, int slot) {
+        if (players == null) {
+            return -1;
+        }
+        int i = member(team, slot);
+        return i < 0 || players.athlete[i] == null ? -1 : players.athlete[i].reserve;
+    }
+
+    /** MATCH-UX-4, read only: the bench place of the substitute now playing in original slot {@code slot}, -1 when none. */
+    public int benchOn(Team team, int slot) {
+        if (bench == null) {
+            return -1;
+        }
+        for (int i = 0; i < bench.size(); i++) {
+            BenchComponent b = bench.get(i).getComponent(BenchComponent.class);
+            if (b.team == team && b.active && b.slot == slot) {
+                return b.benchIndex;
+            }
+        }
+        return -1;
+    }
+
     /** TAC65-09, read only: the original slots of {@code team}'s men on the field now (not replaced, not sent off). */
     public List<Integer> onField(Team team) {
         List<Integer> out = new ArrayList<>();
