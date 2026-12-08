@@ -25,3 +25,8 @@ Dead: `Willie_Maxwell_(footballer,_born_1876)` returned 404 (a guessed title, no
 
 ## Validate warnings (9, all kept)
 All nine are "`caps` is null in one evidence row and 0 in another": the same man-season has `caps: null` in `evidence_R-RAT90.json` (caps not read) and `caps: 0` here (page prints his first or only cap later): Allan 1895-96, Wheldon 1895-96, Hillman 1895-96, Storrier 1895-96 and 1896-97, Maxwell 1895-96 and 1896-97, Raisbeck 1897-98, Cunliffe 1897-98. Not a format issue: the RAT90 null means "not read", this 0 is a read value.
+
+## Fold (RP-CAPS90, 2026-12-08)
+- `incoming/RP-CAPS90/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/evidence_R-CAPS90.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
