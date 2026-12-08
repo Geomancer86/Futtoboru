@@ -62,12 +62,18 @@
       30,
       36
     ],
+    "leagueCrowdScale": 2.5,
+    "leagueCrowdPull": 0.857,
+    "leagueCrowdLevels": [
+      1.0,
+      1.0
+    ],
     "confidence": "placeholder",
     "sources": [
       "docs/data/history/GROUNDS_1888-89.md: 2d-4d admission at the smaller grounds found (2d once fenced; Burnley 4d)",
       "docs/data/history/clubs/south-shore.md: South Shore paid players half-a-crown a match"
     ],
-    "notes": "START65-09 (placeholder, D30): 1965-66 figures, unsourced (RP-31 not run). Pence. A non-League ground at 2s, friendlies 1s 6d, steps 1s 6d to 3s; members 200 pounds, a friendly's guarantee 100 pounds; a start balance of 2,000 pounds. Replaces the 1888-89 values carried over by START-89."
+    "notes": "START65-09 (placeholder, D30): 1965-66 figures, unsourced (RP-31 not run). Pence. A non-League ground at 2s, friendlies 1s 6d, steps 1s 6d to 3s; members 200 pounds, a friendly's guarantee 100 pounds; a start balance of 2,000 pounds. Replaces the 1888-89 values carried over by START-89. CAL-GATE65c (placeholder, D30): the League crowd curve of the 'league' row for the clubs of this row that play a League of their own, the Scottish League (both divisions), which are not on the 'league' row: leagueCrowdScale x members' money ^ leagueCrowdPull (the pull is the 'league' row's), levels 1 and 2 at 1.0. Scale fitted so the mean model/real crowd of the three printed 1965-66 Scottish League home averages (docs/data/attendance_1965-66.csv: Rangers 25,507, Hibernian 11,955, Kilmarnock 8,706) is about 1; Kilmarnock, with a 24,500 pound members' estimate, stays well above its printed 8,706. A game estimate, not a printed figure."
   },
   {
     "standing": "amateur",
