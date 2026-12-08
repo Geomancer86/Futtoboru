@@ -6,8 +6,8 @@ import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Competition;
-import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.temporal.CalendarRules;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
@@ -29,11 +29,7 @@ public final class NationalCups {
 
     /** The data id of the cup's country, or null */
     public static String countryOf(Competition cup) {
-        if (cup == null || cup.getCountryId() == null) {
-            return null;
-        }
-        Country c = DatabaseLoader.getInstance().getCountryById(cup.getCountryId());
-        return c != null ? c.getDataId() : null;
+        return CountryContext.of(cup); // DC-03c: the competition's own country, else its record's, else its authority's
     }
 
     /** True for a cup on its own country's calendar (the Scottish Cup); false for the FA Cup and the charity cups */
@@ -86,7 +82,7 @@ public final class NationalCups {
         return from == null || startYear >= from;
     }
 
-    /** The season (start year) a date belongs to for the cup: its country's for its own calendar, else England's */
+    /** The season (start year) a date belongs to for the cup: its country's for its own calendar, else England's (DC-03a) */
     public static int seasonOf(Competition cup, LocalDate date) {
         return ownCalendar(cup) ? SeasonCalendar.startYearOf(date, countryOf(cup))
                 : SeasonCalendar.defaultStartYearOf(date);

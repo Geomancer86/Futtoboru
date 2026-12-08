@@ -93,7 +93,7 @@ class ArgentinePressAndOfficialsTests {
         assertEquals("northern-football-gazette", press.forPlace("england", null).id());
         assertEquals("northern-football-gazette", press.forRegion(null).id(), "the old fallback stays first");
         for (Press.Paper p : press.forCountry("england").all()) {
-            assertFalse(p.hasCountry(), p.id());
+            assertEquals("england", p.country(), p.id()); // DC-03c: England names its country in the data
         }
         assertEquals(ENGLISH_PAPERS, ids(WeeklyPaper.pressOf(club(2, "england"), press)));
         assertEquals(ENGLISH_PAPERS, ids(WeeklyPaper.pressOf(club(3, null), press)));

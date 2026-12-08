@@ -84,18 +84,25 @@ public final class Press {
             List.of(), List.of(), List.of());
 
     private final Map<String, Paper> papers;
+    /** DC-03c: ids of the papers the data marks {@code default}: the press a country with no paper of its own reads */
+    private final java.util.Set<String> defaults;
 
-    private Press(Map<String, Paper> papers) {
+    private Press(Map<String, Paper> papers, java.util.Set<String> defaults) {
         this.papers = papers;
+        this.defaults = defaults;
     }
 
     /** A press with these papers (tests). */
     public static Press of(List<Paper> papers) {
+        return of(papers, java.util.Set.of());
+    }
+
+    private static Press of(List<Paper> papers, java.util.Set<String> defaults) {
         Map<String, Paper> map = new LinkedHashMap<>();
         for (Paper p : papers) {
             map.put(p.id(), p);
         }
-        return new Press(map);
+        return new Press(map, defaults);
     }
 
     /** A press with no paper of its own: every place reads the {@link #FALLBACK}. */
@@ -105,6 +112,7 @@ public final class Press {
 
     public static Press from(GameData data) {
         List<Paper> out = new ArrayList<>();
+        java.util.Set<String> defaults = new java.util.HashSet<>();
         for (DataRecord r : data.all(GameData.PRESS_PAPER)) {
             out.add(new Paper(r.id(), r.str("name"), r.str("tagline"), r.refs("regions"), r.str("tone"),
                     r.str("palette"), r.str("rule"), r.str("mastheadScale"), r.str("mastheadAlign"),
@@ -112,7 +120,14 @@ public final class Press {
                     r.integer("rumourAppetite"), r.strs("phrasesWin"), r.strs("phrasesDraw"), r.strs("phrasesLoss"),
                     r.strs("phrasesNeedleWin"), r.strs("phrasesNeedleLoss"), r.ref("country")));
         }
-        return of(out);
+        // DC-03c: the default press is the country of the file's first paper (England's, said in the data)
+        String first = out.isEmpty() || !out.get(0).hasCountry() ? null : out.get(0).country();
+        for (Paper p : out) {
+            if (first != null && first.equals(p.country())) {
+                defaults.add(p.id());
+            }
+        }
+        return of(out, defaults);
     }
 
     /** @return every paper, in file order (never empty: the fallback when the data has none) */
@@ -129,19 +144,19 @@ public final class Press {
     /**
      * ARG-PLAY-5: the press of a country: the papers whose data names that country ({@code country}, e.g. The Standard
      * and the Buenos Aires Herald for Argentina); a country with no paper of its own reads the default press (the
-     * papers with no country: England, and Scotland until it has its own).
+     * papers the data marks {@code default}, or that name no country: DC-03c, England's papers say so in the data).
      */
     public Press forCountry(String countryId) {
         List<Paper> own = new ArrayList<>();
         List<Paper> plain = new ArrayList<>();
         for (Paper p : papers.values()) {
-            if (!p.hasCountry()) {
-                plain.add(p);
-            } else if (p.country().equals(countryId)) {
+            if (p.hasCountry() && p.country().equals(countryId)) {
                 own.add(p);
+            } else if (!p.hasCountry() || defaults.contains(p.id())) {
+                plain.add(p);
             }
         }
-        return own.isEmpty() ? (plain.size() == papers.size() ? this : of(plain)) : of(own);
+        return own.isEmpty() ? (plain.size() == papers.size() ? this : of(plain, defaults)) : of(own, defaults);
     }
 
     /** ARG-PLAY-5: the paper of a place: {@link #forCountry} then {@link #forRegion} */

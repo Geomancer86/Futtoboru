@@ -50,6 +50,7 @@ class ScottishCupTests extends BaseTest {
 
     private static PlayerBot newGame() {
         PlayerBot.Strategy s = new PlayerBot.Strategy();
+        s.alsoCountries = java.util.List.of("scotland", "ireland"); // DC-03c: the career ticks them
         s.clubDataId = "nottingham-forest";
         return PlayerBot.newGame(1888L, s);
     }
