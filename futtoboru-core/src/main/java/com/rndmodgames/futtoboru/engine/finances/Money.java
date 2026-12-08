@@ -27,6 +27,12 @@ public final class Money {
     /**
      * The one place for money text, in the player's chosen format (CRAM-MONEY): pounds, shillings and pence by
      * default, decimal when chosen. Display only; the amount stays a decimal.
+     * <p>
+     * FIX-ARG-MONEY: {@code amount} is in <b>engine pounds</b> (rules, prices, a match's revenue, offers): a career in a
+     * country with its own money converts it at the day's rate. A club's ledger figure (balance, season totals,
+     * expense weeks, match incomes) and its contract terms are already in its book money: write those with
+     * {@link BookMoney#text(com.rndmodgames.futtoboru.data.Club, BigDecimal)} (or {@link BookMoney#careerText}), never
+     * here, or an m$n figure is turned into m$n twice (about 480 times too much).
      */
     public static String format(BigDecimal amount) {
         return GameFormat.money(amount);

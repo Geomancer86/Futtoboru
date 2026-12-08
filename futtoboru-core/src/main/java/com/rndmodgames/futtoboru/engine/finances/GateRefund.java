@@ -48,7 +48,7 @@ public final class GateRefund {
                 club.setSeasonIncome(club.getSeasonIncome().subtract(cash));
                 club.setMonthIncome(club.getMonthIncome().subtract(cash).max(BigDecimal.ZERO));
                 total = total.add(cash);
-                Log.info(Log.ENGINE_SCHEDULING, "GateRefund", club.getName() + " hand back " + Money.format(cash)
+                Log.info(Log.ENGINE_SCHEDULING, "GateRefund", club.getName() + " hand back " + BookMoney.text(club, cash)
                         + " taken for the called-off match " + match.getId());
             }
         }

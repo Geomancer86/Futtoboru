@@ -245,7 +245,7 @@ public final class CupScratch {
         m.setPriority(MessagePriority.URGENT);
         m.setTitle(LanguageModLoader.format("lindebt3_fare_title", name(home)));
         m.setPlainTextMessage(LanguageModLoader.format("lindebt3_fare_body", name(home),
-                GameFormat.money(fare), GameFormat.money(room(away).max(BigDecimal.ZERO))));
+                BookMoney.text(away, fare), BookMoney.text(away, room(away).max(BigDecimal.ZERO))));
         return m;
     }
 
