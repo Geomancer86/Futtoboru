@@ -560,7 +560,7 @@ SPECS = {
                      "firstDraw": ("obj:day_rule", True), "laterDraws": ("enum:later_draws", True),
                      "drawDaysAfterRound": ("int", False), "final": ("obj:day_rule", True),
                      "properFrom": ("monthday", True), "daysBetweenRounds": ("int", True),
-                     "earlyRoundsOn": ("enum:weekday", False), "maxEarlyRounds": ("int", False), "roundDays": ("monthdays", False), "groupDays": ("monthdays", False), "legPairs": ("monthdays", False), "tieDays": ("monthdays", False),
+                     "earlyRoundsOn": ("enum:weekday", False), "maxEarlyRounds": ("int", False), "roundDays": ("monthdays", False), "groupDays": ("monthdays", False), "legPairs": ("monthdays", False), "tieDays": ("monthdays", False), "roundDaysSource": ("str", False), "roundDaysConfidence": ("enum:confidence", False),
                      "sources": ("strs", True), "notes": ("str", False)},
     "day_rule": {"onOrAfter": ("monthday", False), "onOrBefore": ("monthday", False), "weekday": ("enum:weekday", True),
                  "confidence": ("enum:confidence", True), "source": ("str", False), "notes": ("str", False)},
