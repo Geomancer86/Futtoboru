@@ -158,6 +158,27 @@ class AiOffersTests extends BaseTest {
                 "the answer holds for its days only");
     }
 
+    /** GAPS-1: a youth-minded manager prefers the younger of two equal targets; a cautious one goes by id */
+    @Test
+    void aYouthMindedManagerPrefersTheYoungerOfTwoEqualTargets() {
+        Club everton = club("Everton");
+        Player old = man(everton, 12f, Position.INSIDE_LEFT);
+        Player young = man(everton, 12f, Position.INSIDE_LEFT);
+        old.getPerson().setBirthDate(LocalDateTime.of(1930, 1, 1, 0, 0));
+        young.getPerson().setBirthDate(LocalDateTime.of(1946, 1, 1, 0, 0));
+        Club leeds = leeds();
+        leeds.setBoard(new com.rndmodgames.futtoboru.data.BoardBook());
+        java.util.List<AiOffers.Target> ts = new ArrayList<>(java.util.List.of(
+                new AiOffers.Target(old, everton, AiOffers.Need.GAP, Position.INSIDE_LEFT, 0.5),
+                new AiOffers.Target(young, everton, AiOffers.Need.GAP, Position.INSIDE_LEFT, 0.5)));
+        leeds.getBoard().setManagerTrait("cautious");
+        AiOffers.rank(leeds, ts, NOW.toLocalDate());
+        assertEquals(old, ts.get(0).man(), "no lean: the lower id first");
+        leeds.getBoard().setManagerTrait(AiOffers.YOUTH_MINDED);
+        AiOffers.rank(leeds, ts, NOW.toLocalDate());
+        assertEquals(young, ts.get(0).man(), "a youth-minded manager takes the younger man");
+    }
+
     @Test
     void aBidBetweenAiClubsIsSettledAtOnceByTheSameHaggle() {
         Club arsenal = club("Arsenal");

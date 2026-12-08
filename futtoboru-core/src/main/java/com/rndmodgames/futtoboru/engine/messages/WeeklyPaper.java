@@ -328,6 +328,7 @@ public final class WeeklyPaper {
         gates(out, week);
         committee(out, own);
         elsewhere(out, own, week, facts, from);
+        transfers(out, from);
         authority(out, from);
         abroad(out, from);
         return issue(out.toString());
@@ -984,6 +985,66 @@ public final class WeeklyPaper {
         }
         out.append('\n');
         section(out, "paper_elsewhere");
+        for (String line : lines) {
+            out.append(line).append('\n');
+        }
+    }
+
+    /** GAPS-1: the most moves between two other clubs the paper prints in a week (placeholder, D30) */
+    public static final int TRANSFER_LINES = 3;
+
+    /**
+     * GAPS-1: the week's moves between two AI clubs (a historical anchor, an open bid, an AI offer: each is a
+     * registration with its old club), the biggest {@link #TRANSFER_LINES} by fee, then lowest man id, one section.
+     * The fee is told in the seller's money; a move with no fee names none. The player's own moves are in letters.
+     */
+    static List<String> transferLines(SaveGame game, LocalDate monday, Function<String, String> text) {
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK, Press.none()).transferLines(monday.minusDays(7));
+    }
+
+    private List<String> transferLines(LocalDate from) {
+        record Move(Registration r, int fee) {
+        }
+        List<Move> picked = new ArrayList<>();
+        for (Registration r : game.getRegistrations()) {
+            if (r == null || r.getFromClub() == null || r.getClub() == null || r.getPlayer() == null
+                    || !Registration.APPROVED.equals(r.getStatus()) || !inWeek(r.getApproval(), from)
+                    || isOwn(r.getClub()) || isOwn(r.getFromClub()) || game.getClubById(r.getClub()) == null
+                    || game.getClubById(r.getFromClub()) == null || playerName(r.getPlayer()) == null) {
+                continue;
+            }
+            int fee = 0;
+            for (com.rndmodgames.futtoboru.data.recruitment.Approach a : game.getApproaches()) {
+                if (a != null && a.getFeePence() != null && r.getPlayer().equals(a.getPlayer())
+                        && r.getClub().equals(a.getClub()) && r.getFromClub().equals(a.getOwnClub())) {
+                    fee = Math.max(fee, a.getFeePence());
+                }
+            }
+            picked.add(new Move(r, fee));
+        }
+        picked.sort(Comparator.comparingInt((Move m) -> -m.fee()).thenComparing(m -> m.r().getPlayer()));
+        List<String> out = new ArrayList<>();
+        for (int i = 0; i < picked.size() && i < TRANSFER_LINES; i++) {
+            Move m = picked.get(i);
+            Club to = game.getClubById(m.r().getClub());
+            Club sold = game.getClubById(m.r().getFromClub());
+            String who = playerName(m.r().getPlayer());
+            out.add(m.fee() > 0
+                    ? t("gaps1_paper_transfer_fee", who, sold.getName(), to.getName(),
+                            com.rndmodgames.futtoboru.engine.recruitment.TransferMoney.sellerText(to, sold, m.fee(),
+                                    m.r().getApproval().toLocalDate()))
+                    : t("gaps1_paper_transfer", who, sold.getName(), to.getName()));
+        }
+        return out;
+    }
+
+    private void transfers(StringBuilder out, LocalDate from) {
+        List<String> lines = transferLines(from);
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "gaps1_paper_transfers");
         for (String line : lines) {
             out.append(line).append('\n');
         }
