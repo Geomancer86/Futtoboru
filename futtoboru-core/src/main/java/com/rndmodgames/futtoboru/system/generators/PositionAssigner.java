@@ -156,29 +156,27 @@ public final class PositionAssigner {
     }
 
     /**
-     * FIX-CB65 (placeholder, D30): the sources of a modern squad say "defender" / "full-back" for every man of the back
-     * line, centre-backs included. On a modern sheet, every second such man (in squad order) takes the centre-half
-     * place, so a squad has centre-halves for a back four; at least two stay full backs when the squad has four or more.
-     * Men with a sourced centre-half place keep it; a squad that already has two centre-halves is left as it is.
+     * FIX-CB65 (placeholder, D30): on a modern sheet, a back whose position the data only fills in (source
+     * {@code placeholder}, see {@code GameData.placeholderPositions}) is a centre-half when his own attributes say so
+     * ({@link #modernBack}). A sourced position is never touched. At least two full backs stay in the squad; the men
+     * are taken in squad order.
      *
-     * @param positions the squad's positions by person id, in squad order (changed in place)
+     * @param squad    the club's men, attributes generated, positions set
+     * @param unsourced the men whose position is a placeholder (by identity)
      */
-    public static void modernBacks(Map<String, Position> positions) {
-        int centres = 0;
-        List<String> backs = new java.util.ArrayList<>();
-        for (Map.Entry<String, Position> e : positions.entrySet()) {
-            if (e.getValue() == Position.CENTRE_HALF) {
-                centres++;
-            } else if (e.getValue() == Position.FULL_BACK) {
-                backs.add(e.getKey());
+    public static void modernBacks(List<Player> squad, java.util.Set<Player> unsourced) {
+        int fullBacks = 0;
+        for (Player p : squad) {
+            fullBacks += p.getPosition() == Position.FULL_BACK ? 1 : 0;
+        }
+        for (Player p : squad) {
+            if (fullBacks <= 2) {
+                return;
             }
-        }
-        if (centres >= 2) {
-            return;
-        }
-        int convert = Math.min(backs.size() / 2, Math.max(0, backs.size() - 2));
-        for (int i = 1; i < backs.size() && convert > 0; i += 2, convert--) {
-            positions.put(backs.get(i), Position.CENTRE_HALF);
+            if (p.getPosition() == Position.FULL_BACK && unsourced.contains(p) && modernBack(p) == Position.CENTRE_HALF) {
+                p.setPosition(Position.CENTRE_HALF);
+                fullBacks--;
+            }
         }
     }
 
