@@ -40,3 +40,8 @@ Same first and last word within a club = one entry (most frequent form kept, oth
 
 ## Searched
 All 18 clubs: the AFA PDF. Also: es.wikipedia "Temporada 1965 del Club Atletico Boca Juniors" 404 (dead, not retried); es.wikipedia 1965 Primera page (top-scorers table only, not used); WebSearch for Boca, Racing, Independiente, San Lorenzo 1965 plantel found no season page. Not searched: club history sites, bdfa, el Grafico (403 earlier), birth dates (need linked player articles).
+
+## Fold (RP-ARG65S, 2026-12-08)
+- `incoming/RP-ARG65S/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/squads_1965_RP-ARG65S.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
