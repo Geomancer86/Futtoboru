@@ -4080,15 +4080,54 @@
     "message": {
       "key": "era.sfl-1971-goal-difference"
     },
-    "confidence": "placeholder",
+    "confidence": "verified",
     "activation": "E",
     "coded": true,
     "sources": [
       "https://londonhearts.com/scores/ltab/1972.html",
       "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_Division_One",
-      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_Division_One"
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Scottish_Premier_Division",
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Scottish_First_Division"
     ],
-    "notes": "goal average through at least 1975-76 (1973-74 D2 Berwick/Raith; 1975-76 First Division Falkirk/Airdrie, Wikipedia + RSSSF agree); first goal-difference season unknown (1976-77 onward undecided); outside the 1966-72 era"
+    "notes": "RUL-02: goal average through 1975-76 (1973-74 D2 Berwick/Raith; 1975-76 First Division Falkirk/Airdrie, Wikipedia + RSSSF agree); 1976-77 is the first goal-difference season (Wikipedia 1976-77 Premier Division and First Division: 'Rules for classification: points; goal difference; goals scored'); the id keeps its 1971 spelling"
+  },
+  {
+    "id": "fl-1976-goal-difference",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1976-08-14",
+    "effective": "1976-08-14",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league",
+        "football-league-second",
+        "football-league-third",
+        "football-league-fourth"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.tieBreak",
+        "op": "set",
+        "value": "GOAL_DIFFERENCE"
+      }
+    ],
+    "message": {
+      "key": "era.fl-1976-goal-difference"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975%E2%80%9376_Football_League_First_Division",
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Football_League_First_Division"
+    ],
+    "notes": "RUL-02: 1975-76 First Division 'Rules for classification: points; goal average; goals scored' (GAv column); 1976-77 'points; goal difference; goals scored' (GD column). Season-certain date: start of the 1976-77 season."
   },
   {
     "id": "figc-1980-reopen",
