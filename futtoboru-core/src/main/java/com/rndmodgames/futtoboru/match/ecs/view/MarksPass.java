@@ -310,6 +310,14 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         double vx = (t.currX() - t.prevX()) / ts;
         double vy = (t.currY() - t.prevY()) / ts;
         double speed = Math.hypot(vx, vy);
+        if (teleport(vx, vy)) {
+            // FIX-VIEW-BALL-LINES: the half-time change of ends (or a restart) moves a man across the pitch in one
+            // tick; read as running it left a studmark tens of metres long, a line across the screen for 10 minutes
+            lastVx[i] = 0;
+            lastVy[i] = 0;
+            lastTick[i] = t.tick();
+            return;
+        }
         double oldSpeed = Math.hypot(lastVx[i], lastVy[i]);
         boolean known = lastTick[i] >= 0 && t.tick() - lastTick[i] == 1;
         if (known) {
@@ -721,8 +729,22 @@ public final class MarksPass extends EntitySystem implements DrawPass {
         return ballLanded(x, y);
     }
 
+    /** Fastest a man really moves (m/s); a tick's move above it is a jump (half-time change of ends, a restart). */
+    static final double TELEPORT_SPEED = 15.0;
+
+    /**
+     * FIX-VIEW-BALL-LINES: whether a tick's velocity (m/s) is a jump, not a run: the half-time mirror, a restart or a
+     * man laid beyond the line. Readers of motion forget the man's last velocity instead of reading a brake or slide.
+     */
+    public static boolean teleport(double vx, double vy) {
+        return Math.hypot(vx, vy) > TELEPORT_SPEED;
+    }
+
     /** C-10: speed lost between two ticks (m/s) when it counts as a brake or slide, else 0; the brake detector of readMotion. */
     public static double brakeDrop(double oldVx, double oldVy, double vx, double vy) {
+        if (teleport(oldVx, oldVy) || teleport(vx, vy)) {
+            return 0;
+        }
         double oldSpeed = Math.hypot(oldVx, oldVy);
         double drop = oldSpeed - Math.hypot(vx, vy);
         return oldSpeed > TURN_MIN_SPEED && drop > BRAKE_DROP ? drop : 0;
