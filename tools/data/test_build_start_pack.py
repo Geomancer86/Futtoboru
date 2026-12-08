@@ -981,3 +981,29 @@ def test_a_start_mode_rebuild_of_a_follow_on_pack_is_refused(tmp_path):
     with pytest.raises(SystemExit) as e:
         bsp.build("1894-95", "season-1894-95", tmp_path, bsp.DEFAULT_STAGING, follow_on=False)
     assert "--follow-on" in str(e.value) and "season-1894-95" in str(e.value)
+
+
+def test_rename_log_aliases_read_the_pack_rows_only_and_chains_collapse(tmp_path):
+    """FIX-GEN-ALIAS: aliases.json is built from inputs (rename logs, dedupe rows), never from the pack's old file."""
+    d = tmp_path / "renames"
+    d.mkdir()
+    def tsv(*rows):
+        return "\n".join(["\t".join(("pack", "old id", "new id"))] + ["\t".join(r) for r in rows]) + "\n"
+
+    (d / "a.tsv").write_text(tsv(("season-x", "a-1865", "a-u"), ("season-y", "b-1865", "b-1940")), encoding="utf-8")
+    (d / "b.tsv").write_text(tsv(("season-x", "a-u", "a-1941")), encoding="utf-8")
+    log = bsp.rename_log_aliases(d, "season-x")
+    assert log == {"a-1865": "a-u", "a-u": "a-1941"}
+    assert bsp.collapse_chains(log, {"a-1941"}) == {"a-1865": "a-1941", "a-u": "a-1941"}
+    assert bsp.collapse_chains({"gone-1": "gone-2"}, {"a-1941"}) == {}  # target not loaded: stale, dropped
+    assert bsp.rename_log_aliases(tmp_path / "none", "season-x") == {}
+
+
+def test_reuse_generated_drops_the_second_namesake(tmp_path):
+    ppl = {"jim-kemp-1944": {"id": "jim-kemp-1944", "firstName": "Jim", "lastName": "Kemp", "country": "england"},
+           "jimmy-kemp-1942": {"id": "jimmy-kemp-1942", "firstName": "Jimmy", "lastName": "Kemp", "country": "england"},
+           "ron-pye-1943": {"id": "ron-pye-1943", "firstName": "Ron", "lastName": "Pye", "country": "england"}}
+    prev = [{"club": "c", "players": list(ppl)}]
+    out = bsp.reuse_generated("c", 3, {"players": []}, prev, ppl, set(ppl), set(), set(), pool_of=lambda c: {"decades": [
+        {"firstNames": {"Jim": 1, "Jimmy": 1, "Ron": 1}, "lastNames": {"Kemp": 1, "Pye": 1}}]})
+    assert out["players"] == ["jim-kemp-1944", "ron-pye-1943"]

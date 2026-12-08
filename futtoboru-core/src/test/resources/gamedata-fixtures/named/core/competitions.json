@@ -1,0 +1,20 @@
+[
+  {
+    "id": "test-league",
+    "name": "Test League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://example.org/league"
+    ],
+    "level": 1
+  },
+  {
+    "id": "test-second",
+    "name": "Test Second",
+    "type": "LEAGUE",
+    "level": 2,
+    "sources": [
+      "https://example.org/league"
+    ]
+  }
+]

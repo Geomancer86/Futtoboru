@@ -594,6 +594,25 @@
     "notes": "R-162: birth 1936-08-16, birthplace Rotherham from Wikidata Q1362455 (exact English label, footballer, club in his Wikidata club list)."
   },
   {
+    "id": "alan-jarvis-1943",
+    "firstName": "Alan",
+    "lastName": "Jarvis",
+    "born": "1943-08-04",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Jarvis",
+      "https://www.wikidata.org/wiki/Q24007311",
+      "https://www.londonhearts.com/scotland/games/19661022.html",
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=275",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
+    ],
+    "notes": "R-183: birth 1943-08-04 from Wikidata Q24007311 (exact English label, footballer, club in his Wikidata club list: Hull City). Named in: press-1966-1022-wales-v-scotland; press-1967-0412-northern-ireland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man alan-jarvis-1943-2 (placed at hull-city in 1965-66): same name, same full birth date 1943-08-04. Birth source: https://en.wikipedia.org/wiki/Alan_Jarvis (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H09): 'Alan Jarvis' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1943-08-04 on his own article (https://en.wikipedia.org/wiki/Alan_Jarvis). {SQ6566 hull-city Alan Jarvis}"
+  },
+  {
     "id": "alan-johnson-1947",
     "firstName": "Alan",
     "lastName": "Johnson",
@@ -836,19 +855,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for cowdenbeath 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 9.4 (START65-02)."
-  },
-  {
-    "id": "alan-nichols-1941",
-    "firstName": "Alan",
-    "lastName": "Nichols",
-    "born": "1941-09-01",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "alan-nichols-1947",
@@ -1228,6 +1234,18 @@
     "notes": "SQ6566-DATA (RP-H08): 'Alastair Murray Littlejohn' named for st-johnstone in 1965-66. Evidence: named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 st-johnstone Alastair Murray Littlejohn} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder alastair-murray-littlejohn-1865."
   },
   {
+    "id": "albert-alexander-jnr-1907",
+    "firstName": "Albert",
+    "lastName": "Alexander jnr",
+    "born": "1907",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://purelymancity.blogspot.com/2008/04/in-pictures-citys-chairmen-from-1894-to.html"
+    ],
+    "notes": "Chairman of ardwick at the 1965-66 start as printed by https://purelymancity.blogspot.com/2008/04/in-pictures-citys-chairmen-from-1894-to.html ('Albert Alexander jnr', 1965-04 to 1971); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1907: placeholder (D30)."
+  },
+  {
     "id": "albert-bennett-1944",
     "firstName": "Albert",
     "lastName": "Bennett",
@@ -1312,19 +1330,6 @@
       "https://en.wikipedia.org/wiki/Albert_McCann"
     ],
     "notes": "SQ6566-DATA (RP-H07b): 'Albert McCann' named for portsmouth in 1965-66. Evidence: career table: Portsmouth 1962-1974, 338 apps 85 goals; infobox = lead; category gives year 1941. born 1941-11-01 on his own article (https://en.wikipedia.org/wiki/Albert_McCann). {SQ6566 portsmouth Albert McCann}"
-  },
-  {
-    "id": "albert-porter-1904",
-    "firstName": "Albert",
-    "lastName": "Porter",
-    "born": "1904",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of liverpool 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "albert-scanlon-1935",
@@ -1583,16 +1588,17 @@
     "notes": "Generated filler for queen-of-the-south 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 21.1 (START65-02)."
   },
   {
-    "id": "alex-bryce-u",
+    "id": "alex-bryce-1944-2",
     "firstName": "Alex",
     "lastName": "Bryce",
-    "born": "1945-12-02",
+    "born": "1944-05-22",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Bryce_(footballer)",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Alex Bryce' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Alex Bryce} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder alex-bryce-1865."
+    "notes": "SQ6566-DATA (RP-H08): 'Alex Bryce' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Alex Bryce} ENG65D2: upgraded from the line-up record alex-bryce-1865: his own article https://en.wikipedia.org/wiki/Alex_Bryce_(footballer) prints born 1944-05-22 (infobox and lead agree) and he is in the clyde squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Clyde 1964-1966, 58 apps 12 goals (span covers 1965-66; no season breakdown)."
   },
   {
     "id": "alex-clark-u",
@@ -2241,16 +2247,19 @@
     "notes": "SQ6566-DATA (RP-H08): 'Allan King' named for hamilton-academical in 1965-66. Evidence: named in the hamilton-academical line-up on londonhearts in: 1966-01-08. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hamilton-academical Allan King} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder allan-king-1865."
   },
   {
-    "id": "allan-mcgraw-u",
+    "id": "allan-mcgraw-1939",
     "firstName": "Allan",
     "lastName": "McGraw",
-    "born": "1942-06-25",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1939-07-29",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Allan_McGraw",
+      "https://www.wikidata.org/wiki/Q4730841",
+      "https://en.wikipedia.org/wiki/1963_Scottish_League_Cup_final",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Allan McGraw' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1965-11-20, 1966-03-19. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Allan McGraw} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder allan-mcgraw-1865."
+    "notes": "R-178: birth 1939-07-29 from Wikidata Q4730841 (exact English label, footballer, club in his Wikidata club list matching: Greenock Morton). Named in: press-1963-1026-scottish-league-cup-final-rangers-morton. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man allan-mcgraw-1939-2 (placed at greenock-morton in 1965-66): same name, same full birth date 1939-07-29. Birth source: https://en.wikipedia.org/wiki/Allan_McGraw (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08): 'Allan McGraw' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1965-11-20, 1966-03-19. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Allan McGraw} ENG65D2: upgraded from the line-up record allan-mcgraw-1865: his own article https://en.wikipedia.org/wiki/Allan_McGraw prints born 1939-07-29 (infobox and lead agree) and he is in the greenock-morton squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Morton 1961-1966, 136 apps 117 goals (span covers 1965-66 by year range)."
   },
   {
     "id": "allan-paterson-1939",
@@ -2551,9 +2560,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Andy_Davidson_(footballer)"
+      "https://en.wikipedia.org/wiki/Andy_Davidson_(footballer)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1932-07-13, same 1965-66 club; position from the article."
   },
   {
     "id": "andy-haffey-1932",
@@ -2734,16 +2744,17 @@
     "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default. ENG65D1: upgraded from the line-up record andy-rankin-1865: his own article https://en.wikipedia.org/wiki/Andy_Rankin prints born 1944-05-11 (infobox and lead agree) and he is in the everton squad table of 1965-66; replaces the placeholder birth."
   },
   {
-    "id": "andy-roxburgh-u",
+    "id": "andy-roxburgh-1943",
     "firstName": "Andy",
     "lastName": "Roxburgh",
-    "born": "1942-12-02",
+    "born": "1943-08-05",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Roxburgh",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Andy Roxburgh' named for partick-thistle in 1965-66. Evidence: named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 partick-thistle Andy Roxburgh} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder andy-roxburgh-1865."
+    "notes": "SQ6566-DATA (RP-H08): 'Andy Roxburgh' named for partick-thistle in 1965-66. Evidence: named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 partick-thistle Andy Roxburgh} ENG65D2: upgraded from the line-up record andy-roxburgh-1865: his own article https://en.wikipedia.org/wiki/Andy_Roxburgh prints born 1943-08-05 (infobox and lead agree) and he is in the partick-thistle squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Partick Thistle 1965-1969, 49 apps 19 goals (text: joined after 1964-65 and stayed to end of 1968-69)."
   },
   {
     "id": "archie-allan-1940",
@@ -2759,29 +2770,17 @@
     "notes": "Generated filler for alloa-athletic 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 10.9 (START65-02)."
   },
   {
-    "id": "archie-gemmill-u",
+    "id": "archie-gemmill-1947-2",
     "firstName": "Archie",
     "lastName": "Gemmill",
-    "born": "1937-04-06",
+    "born": "1947-03-24",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Gemmill",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Archie Gemmill' named for st-mirren in 1965-66. Evidence: named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 st-mirren Archie Gemmill} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder archie-gemmill-1865."
-  },
-  {
-    "id": "archie-harris-1915",
-    "firstName": "Archie",
-    "lastName": "Harris",
-    "born": "1915",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of huddersfield-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
+    "notes": "SQ6566-DATA (RP-H08): 'Archie Gemmill' named for st-mirren in 1965-66. Evidence: named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 st-mirren Archie Gemmill} ENG65D2: upgraded from the line-up record archie-gemmill-1865: his own article https://en.wikipedia.org/wiki/Archie_Gemmill prints born 1947-03-24 (infobox and lead agree) and he is in the st-mirren squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table St Mirren 1964-1967, 65 apps 9 goals; text places him at St Mirren in early 1966 (broken ankle)."
   },
   {
     "id": "archie-higgins-1945",
@@ -3037,6 +3036,18 @@
       "https://en.wikipedia.org/wiki/List_of_Oxford_United_F.C._managers"
     ],
     "notes": "Manager of oxford-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Oxford_United_F.C._managers ('Arthur Turner', 1 January 1959 to 28 February 1969); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1912: placeholder (D30)."
+  },
+  {
+    "id": "arthur-wait-1895",
+    "firstName": "Arthur",
+    "lastName": "Wait",
+    "born": "1895",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Wait"
+    ],
+    "notes": "Chairman of crystal-palace at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Arthur_Wait ('Arthur Wait', 1958 to 1972); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1895: placeholder (D30)."
   },
   {
     "id": "barrie-hole-1942",
@@ -3572,19 +3583,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for forfar-athletic 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
-    "id": "bert-douglas-1935",
-    "firstName": "Bert",
-    "lastName": "Douglas",
-    "born": "1935-08-02",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "bert-doyle-1944",
@@ -4413,19 +4411,6 @@
     "notes": "Generated filler for brechin-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 3.1 (START65-02)."
   },
   {
-    "id": "billy-crisp-1895",
-    "firstName": "Billy",
-    "lastName": "Crisp",
-    "born": "1895",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of tottenham-hotspur 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "billy-cunningham-u",
     "firstName": "Billy",
     "lastName": "Cunningham",
@@ -4812,19 +4797,6 @@
     "notes": "Generated filler for albion-rovers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 12.9 (START65-02)."
   },
   {
-    "id": "billy-relph-1900",
-    "firstName": "Billy",
-    "lastName": "Relph",
-    "born": "1900",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of newcastle-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "billy-ritchie-1936",
     "firstName": "Billy",
     "lastName": "Ritchie",
@@ -4850,19 +4822,6 @@
       "https://en.wikipedia.org/wiki/Billy_Rudd"
     ],
     "notes": "RP-05b: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
-  },
-  {
-    "id": "billy-shelley-1897",
-    "firstName": "Billy",
-    "lastName": "Shelley",
-    "born": "1897",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of nottingham-forest 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "billy-shellito-1944",
@@ -4941,6 +4900,19 @@
     "notes": "Generated filler for hartlepools-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 18.0 (START65-02)."
   },
   {
+    "id": "billy-wilkinson-1943",
+    "firstName": "Billy",
+    "lastName": "Wilkinson",
+    "born": "1943-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Billy_Wilkinson_(English_footballer)"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Billy Wilkinson' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1943-03-24 on his own article (https://en.wikipedia.org/wiki/Billy_Wilkinson_(English_footballer)). {SQ6566 hull-city Billy Wilkinson}"
+  },
+  {
     "id": "billy-wilson-1946",
     "firstName": "Billy",
     "lastName": "Wilson",
@@ -4951,19 +4923,6 @@
       "https://www.statscrew.com/worldfootball/roster/t-BLARO297/y-1965"
     ],
     "notes": "RP-02: birth 1946-07-10 as printed by the StatsCrew 1965-66 Blackburn Rovers roster page (birthplace Seaton Delaval, England); name as printed there. Country is the birthplace country (nationality not read)."
-  },
-  {
-    "id": "billy-woodcock-1895",
-    "firstName": "Billy",
-    "lastName": "Woodcock",
-    "born": "1895",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of crystal-palace 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "billy-woodfield-1944",
@@ -5693,19 +5652,6 @@
     "notes": "R-809: name as printed in the squad list of the source page (playing for liverpool, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland). FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder bobby-graham-1865."
   },
   {
-    "id": "bobby-gray-1909",
-    "firstName": "Bobby",
-    "lastName": "Gray",
-    "born": "1909",
-    "country": "wales",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of cardiff-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the wales pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "bobby-gray-1934",
     "firstName": "Bobby",
     "lastName": "Gray",
@@ -6138,16 +6084,17 @@
     "notes": "Generated filler for middlesbrough 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 47.7 (START65-02)."
   },
   {
-    "id": "bobby-noble-u",
+    "id": "bobby-noble-1945",
     "firstName": "Bobby",
     "lastName": "Noble",
-    "born": "1939-10-18",
+    "born": "1945-12-18",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Noble_(footballer,_born_1945)",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder bobby-noble-1865."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D2: upgraded from the line-up record bobby-noble-1865: his own article https://en.wikipedia.org/wiki/Bobby_Noble_(footballer,_born_1945) prints born 1945-12-18 (infobox and lead agree) and he is in the newton-heath squad table of 1965-66; replaces the placeholder birth. Evidence: listed in the squad statistics table of en Wikipedia \"1965-66 Manchester United F.C. season\" (FB Bobby Noble, total 2 apps 0 goals, read from a summary of the table, not re-read verbatim); own article career row Manchester United 1962-1970, 31 league apps 0 goals, league debut 9 April 1966."
   },
   {
     "id": "bobby-owen-1947",
@@ -6258,19 +6205,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for southport-central 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 25.8 (START65-02)."
-  },
-  {
-    "id": "bobby-sewell-1933",
-    "firstName": "Bobby",
-    "lastName": "Sewell",
-    "born": "1933-04-24",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "bobby-shearer-1909",
@@ -7593,6 +7527,18 @@
     "notes": "Generated filler for burslem-port-vale 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 18.8 (START65-02)."
   },
   {
+    "id": "charles-b-forbes-1909",
+    "firstName": "Charles B.",
+    "lastName": "Forbes",
+    "born": "1909",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aberdeen_F.C._season"
+    ],
+    "notes": "Chairman of aberdeen at the 1965-66 start as printed by https://en.wikipedia.org/wiki/1965%E2%80%9366_Aberdeen_F.C._season ('Charles B. Forbes', term not printed); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1909: placeholder (D30)."
+  },
+  {
     "id": "charlie-aitken-1932",
     "firstName": "Charlie",
     "lastName": "Aitken",
@@ -7844,9 +7790,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Chris_Chilton"
+      "https://en.wikipedia.org/wiki/Chris_Chilton",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1943-06-25, same 1965-66 club; position from the article."
   },
   {
     "id": "chris-crowe-1939",
@@ -7951,6 +7898,19 @@
     "notes": "R-183: birth 1942-05-06 from Wikidata Q5108044 (exact English label, footballer, club in his Wikidata club list: Hibernian). Named in: press-1969-0405-scottish-league-cup-final-hibernian-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
+    "id": "chris-simpkin-1944",
+    "firstName": "Chris",
+    "lastName": "Simpkin",
+    "born": "1944-04-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Chris_Simpkin"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Chris Simpkin' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1944-04-24 on his own article (https://en.wikipedia.org/wiki/Chris_Simpkin). {SQ6566 hull-city Chris Simpkin}"
+  },
+  {
     "id": "chris-springett-1938",
     "firstName": "Chris",
     "lastName": "Springett",
@@ -7962,19 +7922,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for oldham-athletic 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 33.6 (START65-02)."
-  },
-  {
-    "id": "clem-pape-1899",
-    "firstName": "Clem",
-    "lastName": "Pape",
-    "born": "1899",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of northampton-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "cliff-anderson-1935",
@@ -8012,19 +7959,6 @@
       "https://www.wikidata.org/wiki/Q724985"
     ],
     "notes": "R-154: birth 1929-04-29, birthplace Oxford from Wikidata Q724985 (exact English label, footballer). Arsenal XI, 1952 FA Cup final."
-  },
-  {
-    "id": "cliff-hurst-1916",
-    "firstName": "Cliff",
-    "lastName": "Hurst",
-    "born": "1916",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of stoke 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "cliff-huxford-1937",
@@ -10375,16 +10309,17 @@
     "generated": true
   },
   {
-    "id": "david-white-u",
+    "id": "david-white-1933",
     "firstName": "David",
     "lastName": "White",
-    "born": "1938-10-05",
+    "born": "1933-08-23",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/David_White_(Scottish_footballer)",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'David [1933] White' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde David [1933] White} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder david-white-1865-2."
+    "notes": "SQ6566-DATA (RP-H08): 'David [1933] White' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde David [1933] White} ENG65D2: upgraded from the line-up record david-white-1865-2: his own article https://en.wikipedia.org/wiki/David_White_(Scottish_footballer) prints born 1933-08-23 (infobox and lead agree) and he is in the clyde squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Clyde 1957-1966, 223 apps 42 goals (span covers 1965-66 by year range; no season breakdown)."
   },
   {
     "id": "david-wilson-1944",
@@ -10786,9 +10721,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Dennis_Butler_(footballer,_born_1943)"
+      "https://en.wikipedia.org/wiki/Dennis_Butler_(footballer,_born_1943)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1943-03-07, same 1965-66 club; position from the article."
   },
   {
     "id": "dennis-chalmers-1938",
@@ -11232,19 +11168,6 @@
     "notes": "R-169: birth 1939-12-12, birthplace Durban from Wikidata Q5263469 (exact English label unless noted, footballer, club in his Wikidata club list). born in South Africa; staged england (the club side, as Eddie Stuart in R-162)."
   },
   {
-    "id": "des-newman-1935",
-    "firstName": "Des",
-    "lastName": "Newman",
-    "born": "1935-11-20",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
     "id": "dick-graham-1923",
     "firstName": "Dick",
     "lastName": "Graham",
@@ -11486,19 +11409,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for carlisle-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 61.7 (START65-02)."
-  },
-  {
-    "id": "don-byrne-1934",
-    "firstName": "Don",
-    "lastName": "Byrne",
-    "born": "1934-06-01",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "don-crowe-1933",
@@ -12343,6 +12253,18 @@
     "notes": "Generated filler for stranraer-fc 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 2.3 (START65-02)."
   },
   {
+    "id": "e-holland-hughes-1909",
+    "firstName": "E. Holland",
+    "lastName": "Hughes",
+    "born": "1909",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+    ],
+    "notes": "Chairman of everton at the 1965-66 start as printed by https://bluecorrespondent.co.uk/1965-66/july1965.html ('E. Holland Hughes', 1965-07 to ); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1909: placeholder (D30)."
+  },
+  {
     "id": "eamonn-rogers-1947",
     "firstName": "Eamonn",
     "lastName": "Rogers",
@@ -12629,16 +12551,17 @@
     "notes": "Generated filler for barnsley 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 14.1 (START65-02)."
   },
   {
-    "id": "eddie-presland-u",
+    "id": "eddie-presland-1943",
     "firstName": "Eddie",
     "lastName": "Presland",
-    "born": "1940-09-17",
+    "born": "1943-03-27",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Eddie_Presland",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder eddie-presland-1865."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D2: upgraded from the line-up record eddie-presland-1865: his own article https://en.wikipedia.org/wiki/Eddie_Presland prints born 1943-03-27 (infobox and lead agree) and he is in the west-ham-united squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table West Ham United 1960-1967, 6 apps (1) goal (span covers 1965-66; no season-specific stats; debut 27 February 1965); span evidence only, not proven to have played in 1965-66."
   },
   {
     "id": "eddie-robertson-1935",
@@ -13928,6 +13851,18 @@
     "notes": "SQ6566-DATA (RP-H07b): 'Fred Davies' named for wolverhampton-wanderers in 1965-66. Evidence: career table: Wolverhampton Wanderers 1961-1968, 156 apps; infobox = lead; category year 1939. born 1939-08-22 on his own article (https://en.wikipedia.org/wiki/Fred_Davies_(footballer,_born_1939)). {SQ6566 wolverhampton-wanderers Fred Davies}"
   },
   {
+    "id": "fred-dewey-1909",
+    "firstName": "Fred",
+    "lastName": "Dewey",
+    "born": "1909",
+    "country": "wales",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season"
+    ],
+    "notes": "Chairman of cardiff-city at the 1965-66 start as printed by https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season ('Fred Dewey', term not printed); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1909: placeholder (D30)."
+  },
+  {
     "id": "fred-else-1933",
     "firstName": "Fred",
     "lastName": "Else",
@@ -14053,19 +13988,6 @@
     "notes": "Generated filler for clapton-orient 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 31.2 (START65-02)."
   },
   {
-    "id": "fred-lees-1896",
-    "firstName": "Fred",
-    "lastName": "Lees",
-    "born": "1896",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of leeds-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "fred-osborne-1940",
     "firstName": "Fred",
     "lastName": "Osborne",
@@ -14143,17 +14065,16 @@
     "notes": "Generated filler for bolton-wanderers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 56.2 (START65-02)."
   },
   {
-    "id": "freddie-carter-1911",
-    "firstName": "Freddie",
-    "lastName": "Carter",
-    "born": "1911",
+    "id": "fred-wale-1895",
+    "firstName": "Fred",
+    "lastName": "Wale",
+    "born": "1895",
     "country": "england",
     "confidence": "placeholder",
     "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+      "https://tottenhamhotspur.com/news-archive-1/manager-list"
     ],
-    "notes": "Generated chairman of ipswich-town 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
+    "notes": "Chairman of tottenham-hotspur at the 1965-66 start as printed by https://tottenhamhotspur.com/news-archive-1/manager-list ('Fred Wale', 1961-10 to 1969-10); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1895: placeholder (D30)."
   },
   {
     "id": "freddie-cox-1921",
@@ -14217,6 +14138,30 @@
       "https://en.wikipedia.org/wiki/Freddie_Sharpe"
     ],
     "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at norwich-city in 1965-66 by the club years printed on List_of_Norwich_City_F.C._players (1963-1969). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "g-f-sisson-1897",
+    "firstName": "G F",
+    "lastName": "Sisson",
+    "born": "1897",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://thecityground.com/chairmen.php"
+    ],
+    "notes": "Chairman of nottingham-forest at the 1965-66 start as printed by https://thecityground.com/chairmen.php ('G F Sisson', 1963 to 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1897: placeholder (D30)."
+  },
+  {
+    "id": "g-taylor-1916",
+    "firstName": "G.",
+    "lastName": "Taylor",
+    "born": "1916",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "Chairman of stoke at the 1965-66 start as printed by https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season ('Mr G. Taylor', term not printed); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1916: placeholder (D30)."
   },
   {
     "id": "gary-cargill-1946",
@@ -14546,6 +14491,18 @@
     "notes": "Generated filler for barnsley 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 14.1 (START65-02)."
   },
   {
+    "id": "geoffrey-watling-1896",
+    "firstName": "Geoffrey",
+    "lastName": "Watling",
+    "born": "1896",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Geoffrey_Watling"
+    ],
+    "notes": "Chairman of norwich-city at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Geoffrey_Watling ('Geoffrey Watling', 1957 to 1973); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1896: placeholder (D30)."
+  },
+  {
     "id": "george-ainsley-1910",
     "firstName": "George",
     "lastName": "Ainsley",
@@ -14764,19 +14721,6 @@
     "notes": "Manager of raith-rovers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Raith_Rovers_F.C. ('George Farm', 1964 to 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1925: placeholder (D30)."
   },
   {
-    "id": "george-forster-1909",
-    "firstName": "George",
-    "lastName": "Forster",
-    "born": "1909",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of everton 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "george-forsyth-1933",
     "firstName": "George",
     "lastName": "Forsyth",
@@ -14876,7 +14820,7 @@
     "sources": [
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
-    "notes": "Generated filler for derby-county 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 70.3 (START65-02)."
+    "notes": "Generated filler for derby-county 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 49.2 (START65-02)."
   },
   {
     "id": "george-herd-1936",
@@ -14939,19 +14883,6 @@
       "https://en.wikipedia.org/wiki/George_Hudson_(footballer)"
     ],
     "notes": "RP-04b: name, birth date as printed on his own Wikipedia article; placed at coventry-city in 1965-66 by the club years printed on List_of_Coventry_City_F.C._players (1962–1966). Country is the nation of his club (nationality not read)."
-  },
-  {
-    "id": "george-hughes-1901",
-    "firstName": "George",
-    "lastName": "Hughes",
-    "born": "1901",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of sunderland 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "george-johnston-1943",
@@ -15234,32 +15165,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for clapton-orient 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 31.2 (START65-02)."
-  },
-  {
-    "id": "george-potts-1912",
-    "firstName": "George",
-    "lastName": "Potts",
-    "born": "1912",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of charlton-athletic 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "george-preston-1909",
-    "firstName": "George",
-    "lastName": "Preston",
-    "born": "1909",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of aberdeen 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "george-pringle-1907",
@@ -15718,6 +15623,19 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for doncaster-rovers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 44.5 (START65-02)."
+  },
+  {
+    "id": "gerry-summers-1933",
+    "firstName": "Gerry",
+    "lastName": "Summers",
+    "born": "1933-10-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Gerry_Summers"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Gerry Summers' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1933-10-04 on his own article (https://en.wikipedia.org/wiki/Gerry_Summers). {SQ6566 hull-city Gerry Summers}"
   },
   {
     "id": "gerry-upton-1938",
@@ -16355,19 +16273,6 @@
     "notes": "RP-05c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
   },
   {
-    "id": "graham-harvey-1945",
-    "firstName": "Graham",
-    "lastName": "Harvey",
-    "born": "1945-03-10",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
     "id": "graham-leggat-1934",
     "firstName": "Graham",
     "lastName": "Leggat",
@@ -16430,6 +16335,19 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
     "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales). ENG65D1: upgraded from the line-up record graham-moore-1865: his own article https://en.wikipedia.org/wiki/Graham_Moore_(footballer) prints born 1941-03-07 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
+  },
+  {
+    "id": "graham-muir-1945",
+    "firstName": "Graham",
+    "lastName": "Muir",
+    "born": "1945-10-09",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
+    ],
+    "notes": "Generated filler for everton 1965-66 (FIX-GABRIEL, tools/data/fill_sq6566_squads.py: refills the slot of a merged twin): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 89.1 (START65-02)."
   },
   {
     "id": "graham-neale-1938",
@@ -16775,16 +16693,17 @@
     "notes": "Generated filler for queen-of-the-south 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 21.1 (START65-02)."
   },
   {
-    "id": "harry-glasgow-u",
+    "id": "harry-glasgow-1939",
     "firstName": "Harry",
     "lastName": "Glasgow",
-    "born": "1938-07-07",
+    "born": "1939-06-20",
     "country": "scotland",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Glasgow",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Harry Glasgow' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Harry Glasgow} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder harry-glasgow-1865."
+    "notes": "SQ6566-DATA (RP-H08): 'Harry Glasgow' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Harry Glasgow} ENG65D2: upgraded from the line-up record harry-glasgow-1865: his own article https://en.wikipedia.org/wiki/Harry_Glasgow prints born 1939-06-20 (infobox and lead agree) and he is in the clyde squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Clyde 1963-1972, 222 apps 9 goals (span covers 1965-66; no season breakdown)."
   },
   {
     "id": "harry-gregg-1932",
@@ -16911,6 +16830,18 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
     ],
     "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder harry-redknapp-1865."
+  },
+  {
+    "id": "harry-reynolds-1896",
+    "firstName": "Harry",
+    "lastName": "Reynolds",
+    "born": "1896",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.mightyleeds.co.uk/chairmen.htm"
+    ],
+    "notes": "Chairman of leeds-united at the 1965-66 start as printed by http://www.mightyleeds.co.uk/chairmen.htm ('Harry Reynolds', 1961 to 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1896: placeholder (D30)."
   },
   {
     "id": "harry-strong-1932",
@@ -17277,9 +17208,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Ian_Butler_(footballer)"
+      "https://en.wikipedia.org/wiki/Ian_Butler_(footballer)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1944-02-01, same 1965-66 club; position from the article."
   },
   {
     "id": "ian-buxton-1938",
@@ -17976,6 +17908,18 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=207"
     ],
     "notes": "R-158: birth 1929-10-16, birthplace Swansea from Wikidata Q944231 (exact English label, footballer, club in his Wikidata club list or flagged); named in: austria-v-wales 1954-05-09; france-v-wales 1953-05-14; northern-ireland-v-wales 1951-03-07; northern-ireland-v-wales 1953-04-15; press-1950-1115-england-v-wales; press-1951-1020-wales-v-england ...."
+  },
+  {
+    "id": "j-johnston-grant-1900",
+    "firstName": "J.",
+    "lastName": "Johnston-Grant",
+    "born": "1900",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dundee_United_F.C._season"
+    ],
+    "notes": "Chairman of dundee-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/1965%E2%80%9366_Dundee_United_F.C._season ('J. Johnston-Grant', term not printed); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1900: placeholder (D30)."
   },
   {
     "id": "jack-bannister-1942",
@@ -18937,16 +18881,19 @@
     "notes": "Generated filler for montrose 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.0 (START65-02)."
   },
   {
-    "id": "jim-clunie-u",
+    "id": "jim-clunie-1933",
     "firstName": "Jim",
     "lastName": "Clunie",
-    "born": "1938-01-16",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1933-09-04",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Clunie",
+      "https://www.wikidata.org/wiki/Q177315",
+      "https://en.wikipedia.org/wiki/1954_Scottish_Cup_final",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Jim Clunie' named for st-mirren in 1965-66. Evidence: named in the st-mirren line-up on londonhearts in: 1966-04-30. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 st-mirren Jim Clunie} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder jim-clunie-1865."
+    "notes": "R-158: birth 1933-09-04, birthplace Kirkcaldy from Wikidata Q177315 (exact English label, footballer, club in his Wikidata club list or flagged); named in: 1954-0424-scottish-cup-final-celtic-aberdeen. DEDUPE-XSEASON: merged the same man jim-clunie-1933-2 (placed at st-mirren in 1965-66): same name, same full birth date 1933-09-04. Birth source: https://en.wikipedia.org/wiki/Jim_Clunie (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08): 'Jim Clunie' named for st-mirren in 1965-66. Evidence: named in the st-mirren line-up on londonhearts in: 1966-04-30. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 st-mirren Jim Clunie} ENG65D2: upgraded from the line-up record jim-clunie-1865: his own article https://en.wikipedia.org/wiki/Jim_Clunie prints born 1933-09-04 (infobox and lead agree) and he is in the st-mirren squad table of 1965-66; replaces the placeholder birth. Evidence: own article infobox row St Mirren 1965-1966: 14 apps 1 goal (after a Bury spell in 1965)."
   },
   {
     "id": "jim-cormack-1942",
@@ -19178,20 +19125,6 @@
       "https://www.wikidata.org/wiki/Q8995251"
     ],
     "notes": "R-182: birth 1937-11-23, birthplace Clitheroe from Wikidata Q8995251 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
-  },
-  {
-    "id": "jim-gabriel-1940",
-    "firstName": "Jim",
-    "lastName": "Gabriel",
-    "born": "1940-10-10",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.londonhearts.com/scotland/games/19601022.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
-      "https://www.wikidata.org/wiki/Q676161"
-    ],
-    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Everton). Named in: press-1960-1022-wales-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
     "id": "jim-gardner-1947",
@@ -20055,16 +19988,20 @@
     "notes": "RP-05b: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
   },
   {
-    "id": "jimmy-gabriel-u",
+    "id": "jimmy-gabriel-1940",
     "firstName": "Jimmy",
     "lastName": "Gabriel",
-    "born": "1942-09-10",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1940-10-10",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "http://www.evertonresults.com/196566summary.htm"
+      "https://en.wikipedia.org/wiki/Jimmy_Gabriel",
+      "http://www.evertonresults.com/196566summary.htm",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
+      "https://www.wikidata.org/wiki/Q676161"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default. FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder jimmy-gabriel-1865."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default. FIX-GABRIEL: same man as jim-gabriel-1865 (Jim Gabriel (Wikidata Q676161, born 1940-10-10, Dundee; Everton, Southampton, Scotland) and the squad-table Jimmy Gabriel are one man: the Everton wing-half of the 1966 FA Cup final; his own article prints born 1940-10-10 (ENG65D2).) The record jim-gabriel-1865 is merged into this one. ENG65D2: upgraded from the line-up record jimmy-gabriel-1865: his own article https://en.wikipedia.org/wiki/Jimmy_Gabriel prints born 1940-10-10 (infobox and lead agree) and he is in the everton squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Everton 1960-1967 (256 apps, (33) goals; span covers 1965-66; honours list FA Cup \"1965-66\"; article prose gives 304 games/37 goals, table and text disagree); no 1965-66 season figures printed."
   },
   {
     "id": "jimmy-gillies-1912",
@@ -20736,19 +20673,6 @@
     "notes": "R-178: birth 1942-04-20 from Wikidata Q6201594 (exact English label, footballer, club in his Wikidata club list matching: Greenock Morton). Named in: press-1963-1026-scottish-league-cup-final-rangers-morton. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
-    "id": "jimmy-woodcock-1896",
-    "firstName": "Jimmy",
-    "lastName": "Woodcock",
-    "born": "1896",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of norwich-city 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "jock-stein-1929",
     "firstName": "Jock",
     "lastName": "Stein",
@@ -20992,9 +20916,10 @@
     "country": "scotland",
     "confidence": "placeholder",
     "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Gilroy",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Joe Gilroy' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Joe Gilroy} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder joe-gilroy-1865."
+    "notes": "SQ6566-DATA (RP-H08): 'Joe Gilroy' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Joe Gilroy} ENG65D2: own article https://en.wikipedia.org/wiki/Joe_Gilroy places him in the clyde squad of 1965-66 but prints two birth dates (1940-10-19; 1941-10-19): the birth stays the placeholder (D30); source and position added. Evidence: own article career table Clyde 1964-1967, 106 apps 44 goals (span covers 1965-66). FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder joe-gilroy-1865."
   },
   {
     "id": "joe-greaves-1937",
@@ -21010,16 +20935,17 @@
     "notes": "Generated filler for barnsley 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 14.1 (START65-02)."
   },
   {
-    "id": "joe-harper-u",
+    "id": "joe-harper-1948-2",
     "firstName": "Joe",
     "lastName": "Harper",
-    "born": "1941-06-09",
+    "born": "1948-01-11",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Harper_(footballer)",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Joe Harper' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1966-03-19. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Joe Harper} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder joe-harper-1865."
+    "notes": "SQ6566-DATA (RP-H08): 'Joe Harper' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1966-03-19. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Joe Harper} ENG65D2: upgraded from the line-up record joe-harper-1865: his own article https://en.wikipedia.org/wiki/Joe_Harper_(footballer) prints born 1948-01-11 (infobox and lead agree) and he is in the greenock-morton squad table of 1965-66; replaces the placeholder birth. Evidence: own article season table Morton 1965-66: 12 apps 6 goals (league; division not listed)."
   },
   {
     "id": "joe-harvey-1912",
@@ -21057,19 +20983,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for notts-county 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 29.7 (START65-02)."
-  },
-  {
-    "id": "joe-huxford-1938",
-    "firstName": "Joe",
-    "lastName": "Huxford",
-    "born": "1938-04-19",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "joe-jacques-1944",
@@ -21620,6 +21533,18 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
     "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder john-clarke-northampton-town-1865."
+  },
+  {
+    "id": "john-cobbold-1911",
+    "firstName": "John",
+    "lastName": "Cobbold",
+    "born": "1911",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cobbold_(businessman)"
+    ],
+    "notes": "Chairman of ipswich-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/John_Cobbold_(businessman) ('John Cobbold', 1957 to 1976); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1911: placeholder (D30)."
   },
   {
     "id": "john-coddington-1937",
@@ -22416,6 +22341,18 @@
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
     "notes": "SQ6566-DATA (RP-H08): 'John Lambie' named for falkirk in 1965-66. Evidence: named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 falkirk John Lambie} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder john-lambie-1865-2."
+  },
+  {
+    "id": "john-lawrence-1899",
+    "firstName": "John",
+    "lastName": "Lawrence",
+    "born": "1899",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._chairmen"
+    ],
+    "notes": "Chairman of rangers at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Rangers_F.C._chairmen ('John Lawrence', 1963-02-12 to 1973-06-19); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1899: placeholder (D30)."
   },
   {
     "id": "john-linnell-u",
@@ -23281,19 +23218,6 @@
       "https://www.wikidata.org/wiki/Q6261295"
     ],
     "notes": "R-182: birth 1943-06-14, birthplace Wroughton from Wikidata Q6261295 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
-  },
-  {
-    "id": "john-vowden-1940",
-    "firstName": "John",
-    "lastName": "Vowden",
-    "born": "1940-01-18",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "john-widdowson-1944",
@@ -24212,19 +24136,6 @@
     "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at charlton-athletic in 1965-66 by the club years printed on List_of_Charlton_Athletic_F.C._players (1962-1979). Country is the nation of his club (nationality not read)."
   },
   {
-    "id": "keith-punton-1934",
-    "firstName": "Keith",
-    "lastName": "Punton",
-    "born": "1934-02-01",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
     "id": "keith-ripley-1935",
     "firstName": "Keith",
     "lastName": "Ripley",
@@ -24445,9 +24356,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Ken_Houghton"
+      "https://en.wikipedia.org/wiki/Ken_Houghton",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1939-10-18, same 1965-66 club; position from the article."
   },
   {
     "id": "ken-howe-1935",
@@ -24634,9 +24546,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Ken_Wagstaff"
+      "https://en.wikipedia.org/wiki/Ken_Wagstaff",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1942-11-24, same 1965-66 club; position from the article."
   },
   {
     "id": "ken-williams-1934",
@@ -25238,6 +25151,18 @@
     "notes": "Generated filler for new-brompton 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 54.7 (START65-02)."
   },
   {
+    "id": "len-sharpe-1932",
+    "firstName": "Len",
+    "lastName": "Sharpe",
+    "born": "1932-11-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Len Sharpe' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1932-11-29 on his own article (https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season). {SQ6566 hull-city Len Sharpe}"
+  },
+  {
     "id": "len-weare-1934",
     "firstName": "Len",
     "lastName": "Weare",
@@ -25261,19 +25186,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for swansea-town 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's wales pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 39.8 (START65-02)."
-  },
-  {
-    "id": "leonard-byrom-1941",
-    "firstName": "Leonard",
-    "lastName": "Byrom",
-    "born": "1941-05-12",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "leonard-coates-1942",
@@ -25371,9 +25283,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Les_Collinson"
+      "https://en.wikipedia.org/wiki/Les_Collinson",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1935-12-02, same 1965-66 club; position from the article."
   },
   {
     "id": "les-colman-1935",
@@ -25538,6 +25451,18 @@
       "https://en.wikipedia.org/wiki/Lindsay_Parsons"
     ],
     "notes": "RP-05b: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "lord-westwood-william-westwood-2nd-baron-westwood-1900",
+    "firstName": "Lord Westwood (William Westwood, 2nd Baron",
+    "lastName": "Westwood)",
+    "born": "1900",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Westwood,_2nd_Baron_Westwood"
+    ],
+    "notes": "Chairman of newcastle-united at the 1965-66 start as printed by https://en.wikipedia.org/wiki/William_Westwood,_2nd_Baron_Westwood ('Lord Westwood (William Westwood, 2nd Baron Westwood)', 1963 to 1978-01); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1900: placeholder (D30)."
   },
   {
     "id": "lou-peters-1944",
@@ -26222,6 +26147,19 @@
     "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record maurice-setters-1865: his own article https://en.wikipedia.org/wiki/Maurice_Setters prints born 1936-12-16 (infobox and lead agree) and he is in the stoke squad table of 1965-66; replaces the placeholder birth."
   },
   {
+    "id": "maurice-swan-1938",
+    "firstName": "Maurice",
+    "lastName": "Swan",
+    "born": "1938-09-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Maurice_Swan"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Maurice Swan' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1938-09-27 on his own article (https://en.wikipedia.org/wiki/Maurice_Swan). {SQ6566 hull-city Maurice Swan}"
+  },
+  {
     "id": "maurice-sweenie-1941",
     "firstName": "Maurice",
     "lastName": "Sweenie",
@@ -26409,6 +26347,18 @@
     "notes": "Generated filler for barnsley 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 14.1 (START65-02)."
   },
   {
+    "id": "michael-gliksten-1912",
+    "firstName": "Michael",
+    "lastName": "Gliksten",
+    "born": "1912",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "http://addickschampionshipdiary.blogspot.com/2009/02/michael-gliksten.html"
+    ],
+    "notes": "Chairman of charlton-athletic at the 1965-66 start as printed by http://addickschampionshipdiary.blogspot.com/2009/02/michael-gliksten.html ('Michael Gliksten', 1962 to 1982); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1912: placeholder (D30)."
+  },
+  {
     "id": "michael-mcvitie-u",
     "firstName": "Michael",
     "lastName": "McVitie",
@@ -26470,6 +26420,19 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for aldershot 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 15.6 (START65-02)."
+  },
+  {
+    "id": "mick-brown-1939",
+    "firstName": "Mick",
+    "lastName": "Brown",
+    "born": "1939-07-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Mick_Brown_(footballer)"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Mick Brown' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1939-07-11 on his own article (https://en.wikipedia.org/wiki/Mick_Brown_(footballer)). {SQ6566 hull-city Mick Brown}"
   },
   {
     "id": "mick-buxton-1943",
@@ -26887,19 +26850,6 @@
     "notes": "Generated filler for lincoln-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 7.8 (START65-02)."
   },
   {
-    "id": "mike-clish-1942",
-    "firstName": "Mike",
-    "lastName": "Clish",
-    "born": "1942-04-22",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
     "id": "mike-collins-1946",
     "firstName": "Mike",
     "lastName": "Collins",
@@ -27205,6 +27155,19 @@
     "notes": "Generated filler for scunthorpe-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 57.0 (START65-02)."
   },
   {
+    "id": "mike-milner-1939",
+    "firstName": "Mike",
+    "lastName": "Milner",
+    "born": "1939-09-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Mike_Milner"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Mike Milner' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1939-09-21 on his own article (https://en.wikipedia.org/wiki/Mike_Milner). {SQ6566 hull-city Mike Milner}"
+  },
+  {
     "id": "mike-o-grady-1942",
     "firstName": "Mike",
     "lastName": "O'Grady",
@@ -27354,6 +27317,18 @@
       "https://www.wikidata.org/wiki/Q6849086"
     ],
     "notes": "R-175: birth 1944-11-29, birthplace Gunnislake from Wikidata Q6849086 (exact English label unless noted, footballer, club in his Wikidata club list)."
+  },
+  {
+    "id": "mike-williams-1944",
+    "firstName": "Mike",
+    "lastName": "Williams",
+    "born": "1944-10-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Mike Williams' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1944-10-23 on his own article (https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season). {SQ6566 hull-city Mike Williams}"
   },
   {
     "id": "millar-hay-1946",
@@ -27540,19 +27515,6 @@
     "notes": "Generated filler for norwich-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 67.2 (START65-02)."
   },
   {
-    "id": "nobby-kinsella-1947",
-    "firstName": "Nobby",
-    "lastName": "Kinsella",
-    "born": "1947-01-13",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
     "id": "nobby-lawton-1940",
     "firstName": "Nobby",
     "lastName": "Lawton",
@@ -27637,6 +27599,19 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
     "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales). FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder norman-coe-1865."
+  },
+  {
+    "id": "norman-corner-1943",
+    "firstName": "Norman",
+    "lastName": "Corner",
+    "born": "1943-02-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Norman_Corner"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Norman Corner' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1943-02-16 on his own article (https://en.wikipedia.org/wiki/Norman_Corner). {SQ6566 hull-city Norman Corner}"
   },
   {
     "id": "norman-gall-1942",
@@ -27809,6 +27784,19 @@
       "https://www.londonhearts.com/scotland/games/19620502.html"
     ],
     "notes": "R-171: birth 1939-02-19 from Wikidata Q961378 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1961-0422-scottish-cup-final-dunfermline-celtic; press-1961-0426-scottish-cup-final-replay-dunfermline-celtic; press-1961-1007-northern-ireland-v-scotland; press-1961-1108-scotland-v-wales; press-1962-0502-scotland-v-uruguay. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "paddy-greenwood-1946",
+    "firstName": "Paddy",
+    "lastName": "Greenwood",
+    "born": "1946-10-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Paddy_Greenwood"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Paddy Greenwood' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1946-10-17 on his own article (https://en.wikipedia.org/wiki/Paddy_Greenwood). {SQ6566 hull-city Paddy Greenwood}"
   },
   {
     "id": "paddy-kerr-1939",
@@ -29536,16 +29524,17 @@
     "notes": "Generated filler for bradford-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 11.7 (START65-02)."
   },
   {
-    "id": "preben-arentoft-u",
+    "id": "preben-arentoft-1942-2",
     "firstName": "Preben",
     "lastName": "Arentoft",
-    "born": "1937-01-07",
+    "born": "1942-11-01",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Preben_Arentoft",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Preben Arentoft' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1965-11-20. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Preben Arentoft} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder preben-arentoft-1865."
+    "notes": "SQ6566-DATA (RP-H08): 'Preben Arentoft' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1965-11-20. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Preben Arentoft} ENG65D2: upgraded from the line-up record preben-arentoft-1865: his own article https://en.wikipedia.org/wiki/Preben_Arentoft prints born 1942-11-01 (infobox and lead agree) and he is in the greenock-morton squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Greenock Morton 1965-1969, 104 apps (12) goals (span starts 1965; exact joining date not pinned)."
   },
   {
     "id": "quinton-wilson-1946",
@@ -29943,6 +29932,19 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for coventry-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 77.3 (START65-02)."
+  },
+  {
+    "id": "ray-henderson-1937",
+    "firstName": "Ray",
+    "lastName": "Henderson",
+    "born": "1937-03-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Ray_Henderson_(footballer)"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Ray Henderson' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1937-03-31 on his own article (https://en.wikipedia.org/wiki/Ray_Henderson_(footballer)). {SQ6566 hull-city Ray Henderson}"
   },
   {
     "id": "ray-hunt-1937",
@@ -31113,6 +31115,18 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for chester 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 32.8 (START65-02)."
+  },
+  {
+    "id": "roger-b-kaye-1915",
+    "firstName": "Roger B.",
+    "lastName": "Kaye",
+    "born": "1915",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season"
+    ],
+    "notes": "Chairman of huddersfield-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season ('Roger B. Kaye', term not printed); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1915: placeholder (D30)."
   },
   {
     "id": "roger-barron-u",
@@ -32410,7 +32424,7 @@
     "sources": [
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
-    "notes": "Generated filler for rotherham-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 71.1 (START65-02)."
+    "notes": "Generated filler for rotherham-united 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 49.2 (START65-02)."
   },
   {
     "id": "roy-hunt-1937",
@@ -32552,19 +32566,6 @@
     "notes": "Generated filler for southport-central 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 25.8 (START65-02)."
   },
   {
-    "id": "roy-phillips-1941",
-    "firstName": "Roy",
-    "lastName": "Phillips",
-    "born": "1941-07-20",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
     "id": "roy-sinclair-1944",
     "firstName": "Roy",
     "lastName": "Sinclair",
@@ -32695,6 +32696,18 @@
     "notes": "SQ6566-DATA (RP-H08): 'Sam Hastings' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Sam Hastings} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder sam-hastings-1865."
   },
   {
+    "id": "sam-longson-1895",
+    "firstName": "Sam",
+    "lastName": "Longson",
+    "born": "1895",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sam_Longson"
+    ],
+    "notes": "Chairman of derby-county from 1965-12-03 as printed by https://en.wikipedia.org/wiki/Sam_Longson ('Sam Longson'); a new person by name as printed, never matched on name + year; not the chairman at the 1965-66 start (the club's staff anchor puts him in on that day). Birth year estimated 1895: placeholder (D30) (START65-04)."
+  },
+  {
     "id": "sam-mcpherson-1902",
     "firstName": "Sam",
     "lastName": "McPherson",
@@ -32705,19 +32718,6 @@
       "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
     ],
     "notes": "Generated chairman of raith-rovers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "sam-nibloe-1900",
-    "firstName": "Sam",
-    "lastName": "Nibloe",
-    "born": "1900",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of dundee-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
     "generated": true
   },
   {
@@ -32994,6 +32994,18 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-183: birth 1937-05-06 from Wikidata Q1336611 (exact English label, footballer, club in his Wikidata club list: Manchester United). Named in: press-1969-0921-republic-of-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). R-182: birth 1937-05-06, birthplace Manchester from Wikidata Q1336611 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read). R-184: birth from Wikidata (exact label, footballer, club list checked: Manchester United). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, second leg."
+  },
+  {
+    "id": "sidney-cecil-reakes-1904",
+    "firstName": "Sidney Cecil",
+    "lastName": "Reakes",
+    "born": "1904",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://playupliverpool.com/1980/01/01/all-lfc-chairmen/"
+    ],
+    "notes": "Chairman of liverpool at the 1965-66 start as printed by https://playupliverpool.com/1980/01/01/all-lfc-chairmen/ ('Sidney Cecil Reakes', 1964-06 to 1967); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1904: placeholder (D30)."
   },
   {
     "id": "sidney-turner-1897",
@@ -33555,6 +33567,18 @@
     "notes": "R-158: birth 1930-07-09, birthplace Wrexham from Wikidata Q2480212 (exact English label, footballer, club in his Wikidata club list or flagged); named in: austria-v-wales 1954-05-09; press-1954-1110-england-v-wales."
   },
   {
+    "id": "syd-collings-1901",
+    "firstName": "Syd",
+    "lastName": "Collings",
+    "born": "1901",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://safcstats.co.uk/chairmen"
+    ],
+    "notes": "Chairman of sunderland at the 1965-66 start as printed by https://safcstats.co.uk/chairmen ('Syd Collings', 1957 to 1969); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1901: placeholder (D30)."
+  },
+  {
     "id": "syd-fairfax-1942",
     "firstName": "Syd",
     "lastName": "Fairfax",
@@ -33605,6 +33629,18 @@
     "notes": "Manager of southampton at the 1965-66 start as printed by https://en.wikipedia.org/wiki/List_of_Southampton_F.C._managers ('Ted Bates', September 1955 to November 1973); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1910: placeholder (D30)."
   },
   {
+    "id": "ted-buller-1899",
+    "firstName": "Ted",
+    "lastName": "Buller",
+    "born": "1899",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "Chairman of northampton-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season ('Ted Buller', term not printed); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1899: placeholder (D30)."
+  },
+  {
     "id": "ted-fenton-1928",
     "firstName": "Ted",
     "lastName": "Fenton",
@@ -33627,19 +33663,6 @@
       "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
     ],
     "notes": "Generated chairman of scunthorpe-united 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "teddy-foxall-1907",
-    "firstName": "Teddy",
-    "lastName": "Foxall",
-    "born": "1907",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of ardwick 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
     "generated": true
   },
   {
@@ -33843,6 +33866,19 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for exeter-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 28.9 (START65-02)."
+  },
+  {
+    "id": "terry-heath-1943",
+    "firstName": "Terry",
+    "lastName": "Heath",
+    "born": "1943-11-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Terry_Heath"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Terry Heath' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1943-11-17 on his own article (https://en.wikipedia.org/wiki/Terry_Heath). {SQ6566 hull-city Terry Heath}"
   },
   {
     "id": "terry-hennessey-1942",
@@ -34298,19 +34334,6 @@
     "notes": "RP-05c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
   },
   {
-    "id": "tom-henderson-1899",
-    "firstName": "Tom",
-    "lastName": "Henderson",
-    "born": "1899",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of rangers 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "tom-johnston-1910",
     "firstName": "Tom",
     "lastName": "Johnston",
@@ -34537,16 +34560,17 @@
     "notes": "RP-07: name, birth date and hometown (Motherwell, Scotland) as printed on the StatsCrew 1965-66 roster page of the club (a database page, not his own article). Country is the nation of his club (nationality not read)."
   },
   {
-    "id": "tommy-gibb-u",
+    "id": "tommy-gibb-1944-2",
     "firstName": "Tommy",
     "lastName": "Gibb",
-    "born": "1938-11-04",
+    "born": "1944-12-13",
     "country": "england",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Gibb",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Tommy Gibb' named for partick-thistle in 1965-66. Evidence: named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 partick-thistle Tommy Gibb} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder tommy-gibb-1865."
+    "notes": "SQ6566-DATA (RP-H08): 'Tommy Gibb' named for partick-thistle in 1965-66. Evidence: named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 partick-thistle Tommy Gibb} ENG65D2: upgraded from the line-up record tommy-gibb-1865: his own article https://en.wikipedia.org/wiki/Tommy_Gibb prints born 1944-12-13 (infobox and lead agree) and he is in the partick-thistle squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Partick Thistle 1963-1968, 111 apps 18 goals (span covers 1965-66; no season breakdown)."
   },
   {
     "id": "tommy-gillies-1916",
@@ -36842,7 +36866,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Halifax_Town_A.F.C."
     ],
-    "notes": "Manager of halifax-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Halifax_Town_A.F.C. ('Willie Watson', 1964 to None); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1928: placeholder (D30)."
+    "notes": "Manager of halifax-town at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Halifax_Town_A.F.C. ('Willie Watson', 1964 to ); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1928: placeholder (D30)."
   },
   {
     "id": "willie-whiteford-1943",
@@ -45736,19 +45760,6 @@
     "notes": "Generated man for nl65-alnwick 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "peter-ford-1945",
-    "firstName": "Peter",
-    "lastName": "Ford",
-    "born": "1945",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-alnwick 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "dave-presland-1941",
     "firstName": "Dave",
     "lastName": "Presland",
@@ -45805,6 +45816,19 @@
     "firstName": "Alan",
     "lastName": "Rioch",
     "born": "1945",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-alnwick 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jeff-greenhoff-1943",
+    "firstName": "Jeff",
+    "lastName": "Greenhoff",
+    "born": "1943",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -48635,19 +48659,6 @@
     "notes": "Generated man for nl65-spennymoor 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "bruce-martin-1943",
-    "firstName": "Bruce",
-    "lastName": "Martin",
-    "born": "1943",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-spennymoor 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "terry-thwaites-1944",
     "firstName": "Terry",
     "lastName": "Thwaites",
@@ -48664,6 +48675,19 @@
     "id": "roger-heyes-1938",
     "firstName": "Roger",
     "lastName": "Heyes",
+    "born": "1938",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-spennymoor 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bryn-connor-1938",
+    "firstName": "Bryn",
+    "lastName": "Connor",
     "born": "1938",
     "country": "england",
     "confidence": "placeholder",
@@ -49389,19 +49413,6 @@
     "notes": "Generated man for nl65-whitehaven 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "cyril-taylor-1943",
-    "firstName": "Cyril",
-    "lastName": "Taylor",
-    "born": "1943",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-whitehaven 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "dennis-britt-1940",
     "firstName": "Dennis",
     "lastName": "Britt",
@@ -49445,6 +49456,19 @@
     "firstName": "Colin",
     "lastName": "Hore",
     "born": "1944",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-whitehaven 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "gerry-reynolds-1942",
+    "firstName": "Gerry",
+    "lastName": "Reynolds",
+    "born": "1942",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -55616,19 +55640,6 @@
     "notes": "Generated man for nl65-pontefract 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "dennis-gabriel-1943",
-    "firstName": "Dennis",
-    "lastName": "Gabriel",
-    "born": "1943",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-pontefract 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "maurice-parr-1937",
     "firstName": "Maurice",
     "lastName": "Parr",
@@ -55685,6 +55696,19 @@
     "firstName": "Colin",
     "lastName": "Megson",
     "born": "1937",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-pontefract 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "tommy-odonnell-1943",
+    "firstName": "Tommy",
+    "lastName": "O'Donnell",
+    "born": "1943",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -56071,19 +56095,6 @@
     "notes": "Generated man for nl65-skipton 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "gary-gabriel-1941",
-    "firstName": "Gary",
-    "lastName": "Gabriel",
-    "born": "1941",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-skipton 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "alan-atyeo-1934",
     "firstName": "Alan",
     "lastName": "Atyeo",
@@ -56205,6 +56216,19 @@
     "firstName": "Leonard",
     "lastName": "Tainton",
     "born": "1941",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-skipton 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ronnie-court-1942",
+    "firstName": "Ronnie",
+    "lastName": "Court",
+    "born": "1942",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -56916,19 +56940,6 @@
     "notes": "Generated man for nl65-frickley 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "chris-presland-1945",
-    "firstName": "Chris",
-    "lastName": "Presland",
-    "born": "1945",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-frickley 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "alan-hindley-1944",
     "firstName": "Alan",
     "lastName": "Hindley",
@@ -56985,6 +56996,19 @@
     "firstName": "Gary",
     "lastName": "Hurst",
     "born": "1944",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-frickley 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "denis-fisher-1946",
+    "firstName": "Denis",
+    "lastName": "Fisher",
+    "born": "1946",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -57891,19 +57915,6 @@
     "notes": "Generated man for nl65-ilkeston 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "bob-gabriel-1941",
-    "firstName": "Bob",
-    "lastName": "Gabriel",
-    "born": "1941",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-ilkeston 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "norman-everitt-1941",
     "firstName": "Norman",
     "lastName": "Everitt",
@@ -58025,6 +58036,19 @@
     "firstName": "Charlie",
     "lastName": "Haynes",
     "born": "1934",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-ilkeston 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bobby-fairfax-1945",
+    "firstName": "Bobby",
+    "lastName": "Fairfax",
+    "born": "1945",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -61115,19 +61139,6 @@
     "notes": "Generated man for nl65-louth 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "micky-butler-1942",
-    "firstName": "Micky",
-    "lastName": "Butler",
-    "born": "1942",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-louth 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "ken-northcott-1937",
     "firstName": "Ken",
     "lastName": "Northcott",
@@ -61145,6 +61156,19 @@
     "firstName": "Peter",
     "lastName": "Winfield",
     "born": "1942",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-louth 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "johnny-ellam-1940",
+    "firstName": "Johnny",
+    "lastName": "Ellam",
+    "born": "1940",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -61583,19 +61607,6 @@
     "notes": "Generated man for nl65-nuneaton 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "billy-aspden-1937",
-    "firstName": "Billy",
-    "lastName": "Aspden",
-    "born": "1937",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-nuneaton 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "winston-sissons-1945",
     "firstName": "Winston",
     "lastName": "Sissons",
@@ -61665,6 +61676,19 @@
     "firstName": "Derek",
     "lastName": "Hill",
     "born": "1943",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-nuneaton 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "brian-grummitt-1940",
+    "firstName": "Brian",
+    "lastName": "Grummitt",
+    "born": "1940",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -63429,19 +63453,6 @@
     "notes": "Generated man for nl65-bromsgrove 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "mick-bloomfield-1942",
-    "firstName": "Mick",
-    "lastName": "Bloomfield",
-    "born": "1942",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-bromsgrove 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "colin-lee-1945",
     "firstName": "Colin",
     "lastName": "Lee",
@@ -63485,6 +63496,19 @@
     "firstName": "Bobby",
     "lastName": "Gregson",
     "born": "1937",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-bromsgrove 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "dennis-arrowsmith-1942",
+    "firstName": "Dennis",
+    "lastName": "Arrowsmith",
+    "born": "1942",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -65275,19 +65299,6 @@
     "notes": "Generated man for nl65-evesham 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "don-oneill-1944",
-    "firstName": "Don",
-    "lastName": "O'Neill",
-    "born": "1944",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-evesham 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "brian-riddick-1943",
     "firstName": "Brian",
     "lastName": "Riddick",
@@ -65305,6 +65316,19 @@
     "firstName": "Graham",
     "lastName": "Heslop",
     "born": "1947",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-evesham 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hugh-hateley-1943",
+    "firstName": "Hugh",
+    "lastName": "Hateley",
+    "born": "1943",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -66510,19 +66534,6 @@
     "notes": "Generated man for nl65-lowestoft 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "keith-gall-1942",
-    "firstName": "Keith",
-    "lastName": "Gall",
-    "born": "1942",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-lowestoft 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "micky-gilliver-1945",
     "firstName": "Micky",
     "lastName": "Gilliver",
@@ -66605,6 +66616,19 @@
     "firstName": "John",
     "lastName": "Mitchinson",
     "born": "1941",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-lowestoft 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "john-eastham-1939",
+    "firstName": "John",
+    "lastName": "Eastham",
+    "born": "1939",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -69552,19 +69576,6 @@
     "notes": "Generated man for nl65-aylesbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "graham-gabriel-1944",
-    "firstName": "Graham",
-    "lastName": "Gabriel",
-    "born": "1944",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-aylesbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "ernie-leach-1940",
     "firstName": "Ernie",
     "lastName": "Leach",
@@ -69695,19 +69706,6 @@
     "notes": "Generated man for nl65-aylesbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "ernie-leach-1942",
-    "firstName": "Ernie",
-    "lastName": "Leach",
-    "born": "1942",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-aylesbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "john-heslop-1945",
     "firstName": "John",
     "lastName": "Heslop",
@@ -69725,6 +69723,32 @@
     "firstName": "Doug",
     "lastName": "Angus",
     "born": "1935",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-aylesbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bruce-thomson-1942",
+    "firstName": "Bruce",
+    "lastName": "Thomson",
+    "born": "1942",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-aylesbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "terry-ingle-1942",
+    "firstName": "Terry",
+    "lastName": "Ingle",
+    "born": "1942",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -70683,19 +70707,6 @@
     "notes": "Generated man for nl65-banbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "colin-kendall-1944",
-    "firstName": "Colin",
-    "lastName": "Kendall",
-    "born": "1944",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-banbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "jeff-lea-1944",
     "firstName": "Jeff",
     "lastName": "Lea",
@@ -70765,6 +70776,19 @@
     "firstName": "Danny",
     "lastName": "Sleeuwenhoek",
     "born": "1940",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-banbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "tony-bennett-1943",
+    "firstName": "Tony",
+    "lastName": "Bennett",
+    "born": "1943",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -71255,19 +71279,6 @@
     "notes": "Generated man for nl65-newbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "mike-brown-1943",
-    "firstName": "Mike",
-    "lastName": "Brown",
-    "born": "1943",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-newbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "alan-fenton-1940",
     "firstName": "Alan",
     "lastName": "Fenton",
@@ -71285,6 +71296,19 @@
     "firstName": "Laurie",
     "lastName": "Chivers",
     "born": "1943",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-newbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "albert-parry-1939",
+    "firstName": "Albert",
+    "lastName": "Parry",
+    "born": "1939",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -73660,19 +73684,6 @@
     "notes": "Generated man for nl65-tonbridge 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "john-gabriel-1946",
-    "firstName": "John",
-    "lastName": "Gabriel",
-    "born": "1946",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-tonbridge 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "mike-lee-1947",
     "firstName": "Mike",
     "lastName": "Lee",
@@ -73881,10 +73892,23 @@
     "notes": "Generated man for nl65-tonbridge 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "steve-mcarthur-1944",
-    "firstName": "Steve",
-    "lastName": "McArthur",
-    "born": "1944",
+    "id": "david-waller-1942",
+    "firstName": "David",
+    "lastName": "Waller",
+    "born": "1942",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-tonbridge 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "david-chilton-1942",
+    "firstName": "David",
+    "lastName": "Chilton",
+    "born": "1942",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -74349,19 +74373,6 @@
     "notes": "Generated man for nl65-margate 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "jim-kemp-1942",
-    "firstName": "Jim",
-    "lastName": "Kemp",
-    "born": "1942",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-margate 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "fred-rooks-1942",
     "firstName": "Fred",
     "lastName": "Rooks",
@@ -74405,6 +74416,19 @@
     "firstName": "Terry",
     "lastName": "Linnell",
     "born": "1939",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-margate 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "gordon-horner-1945",
+    "firstName": "Gordon",
+    "lastName": "Horner",
+    "born": "1945",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -74596,19 +74620,6 @@
     "notes": "Generated man for nl65-ramsgate 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "joe-hateley-1937",
-    "firstName": "Joe",
-    "lastName": "Hateley",
-    "born": "1937",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-ramsgate 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "ron-stringer-1945",
     "firstName": "Ron",
     "lastName": "Stringer",
@@ -74665,6 +74676,19 @@
     "firstName": "Len",
     "lastName": "Martin",
     "born": "1943",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-ramsgate 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "wally-peacock-1937",
+    "firstName": "Wally",
+    "lastName": "Peacock",
+    "born": "1937",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -75090,19 +75114,6 @@
     "notes": "Generated man for nl65-canterbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "peter-gabriel-1945",
-    "firstName": "Peter",
-    "lastName": "Gabriel",
-    "born": "1945",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-canterbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "barry-callaghan-1941",
     "firstName": "Barry",
     "lastName": "Callaghan",
@@ -75185,6 +75196,19 @@
     "firstName": "Des",
     "lastName": "Leigh",
     "born": "1937",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-canterbury 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "dennis-taylor-1947",
+    "firstName": "Dennis",
+    "lastName": "Taylor",
+    "born": "1947",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -76442,19 +76466,6 @@
     "notes": "Generated man for nl65-worthing 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "john-gabriel-1940",
-    "firstName": "John",
-    "lastName": "Gabriel",
-    "born": "1940",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-worthing 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "howard-stainwright-1942",
     "firstName": "Howard",
     "lastName": "Stainwright",
@@ -76485,6 +76496,19 @@
     "firstName": "Alan",
     "lastName": "Mannion",
     "born": "1938",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-worthing 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "john-aspden-1937",
+    "firstName": "John",
+    "lastName": "Aspden",
+    "born": "1937",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -77170,19 +77194,6 @@
     "notes": "Generated man for nl65-redhill 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "danny-buxton-1942",
-    "firstName": "Danny",
-    "lastName": "Buxton",
-    "born": "1942",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
-    ],
-    "notes": "Generated man for nl65-redhill 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "terry-downsborough-1941",
     "firstName": "Terry",
     "lastName": "Downsborough",
@@ -77265,6 +77276,19 @@
     "firstName": "Frank",
     "lastName": "Piper",
     "born": "1945",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
+    ],
+    "notes": "Generated man for nl65-redhill 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "maurice-quinn-1933",
+    "firstName": "Maurice",
+    "lastName": "Quinn",
+    "born": "1933",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -78743,19 +78767,6 @@
     "notes": "Generated man for peebles-rovers-1965 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "pat-herriot-1939",
-    "firstName": "Pat",
-    "lastName": "Herriot",
-    "born": "1939",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
-    ],
-    "notes": "Generated man for peebles-rovers-1965 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "tommy-johnston-1943",
     "firstName": "Tommy",
     "lastName": "Johnston",
@@ -78824,6 +78835,19 @@
     "id": "charlie-young-1941",
     "firstName": "Charlie",
     "lastName": "Young",
+    "born": "1941",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup"
+    ],
+    "notes": "Generated man for peebles-rovers-1965 1965-66 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "willie-edwards-1941",
+    "firstName": "Willie",
+    "lastName": "Edwards",
     "born": "1941",
     "country": "scotland",
     "confidence": "placeholder",

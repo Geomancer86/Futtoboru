@@ -92,6 +92,32 @@ def test_idempotent_and_deterministic(tmp_path):
     assert before == (STG / "proposed" / fp.SETUP).read_text(encoding="utf-8")
 
 
+def test_h06_everton_hughes_derby_placeholder_with_longson_anchor():
+    """H06-DATA: Everton's chairman on 21 Aug 1965 is Hughes (later start beats Moores' 1961-73 row); Derby has no man
+    for Aug-Dec 1965, so a labelled placeholder, and Longson (3 Dec 1965) comes in by a staff anchor."""
+    setup, people = _state()
+    ev = setup["everton"]
+    assert ev["chairmanSource"]["kind"] == "sourced" and people[ev["chairman"]]["lastName"] == "Hughes"
+    assert "Moores" in ev["chairmanSource"]["caveat"]
+    dc = setup["derby-county"]
+    assert dc["chairmanSource"]["kind"] == "generated" and people[dc["chairman"]]["generated"] is True
+    assert dc["chairmanSource"]["laterChairman"]["name"] == "Sam Longson"
+    anchors = _read(fp.fill_squad.CORE.parent / "season-1965-66" / "staff" / "anchors.json")
+    a = [x for x in anchors if x["club"] == "derby-county"][0]
+    assert a["date"] == "1965-12-03" and a["outgoing"] == dc["chairman"] and a["incoming"] in people
+    assert people[a["incoming"]]["lastName"] == "Longson" and "generated" not in people[a["incoming"]]
+    # a row naming no term is tied to the season by its article; a surname suffix stays in the surname
+    assert "season article" in setup["stoke"]["chairmanSource"]["termNote"]
+    assert fp.split_name("Albert Alexander jnr") == ("Albert", "Alexander jnr") and fp.split_name("Mr G. Taylor") == ("G.", "Taylor")
+    assert "DECIDED_CHAIRMEN" in ev["chairmanSource"]["caveat"] and ev["chairmanSource"]["decided"]
+    assert set(fp.DECIDED_CHAIRMEN) == {"everton"}
+    rows = [{"name": "Moores", "from": "1961", "to": "1973"}, {"name": "E. Holland Hughes", "from": "1965-07", "to": ""}]
+    assert fp.pick(rows, "everton", True)[0]["name"] == "E. Holland Hughes"
+    # no general "later start wins": a two-row conflict at a club not on the list stays unset (placeholder)
+    assert fp.pick(rows, "some-other-club", True) == (None, None)
+    assert fp.pick(rows) == (None, None)  # MGR-DECIDED: managers follow the same rule
+
+
 def test_sourced_chairmen_rp17d_e_replace_generated():
     """FOLD65: the chairmen_*.json rows (RP-17d/e) name staged men by id; they are the clubs' chairmen, not generated."""
     setup, people = _state()
@@ -104,3 +130,14 @@ def test_sourced_chairmen_rp17d_e_replace_generated():
     # RP-17c's presidente and missed-manager rows are not chairmen
     assert setup["grimsby-town"]["chairmanSource"]["kind"] == "generated"
     assert fp.parse_range("1965-06") == (date(1965, 6, 1), date(1965, 6, 30))
+
+
+def test_mgr_decided_two_different_men_in_post_stay_unset():
+    """MGR-DECIDED: two different managers both proven in post on 21 Aug 1965 set NEITHER; the same man printed
+    twice is no conflict; DECIDED_MANAGERS starts empty."""
+    row = lambda n, f, t: {"nameAsPrinted": n, "from": f, "to": t}  # noqa: E731
+    two = [row("A", "1 July 1964", "1 June 1966"), row("B", "1 January 1965", "1 June 1967")]
+    assert fp.pick(two, "nowhere") == (None, None) and len(fp.conflicting(two)) == 2
+    same = [row("A", "1 July 1964", "1 June 1966"), row("A", "1 January 1965", "1 June 1967")]
+    assert fp.pick(same, "nowhere")[0]["nameAsPrinted"] == "A"
+    assert fp.DECIDED_MANAGERS == {}

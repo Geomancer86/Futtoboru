@@ -186,6 +186,10 @@ public final class IndexActorSprites implements ActorSprites {
             for (String kind : new String[] { "officials", "people", "ball", "crowd", "touchline", HawkerArt.KIND }) {
                 byKind.computeIfAbsent(kind, k -> new Loaded[3])[s] = load(atlas, index.ofKind(kind, s));
             }
+            // FIX-VIEW-BALL-LINES: the white ball of the era rule is the ball sheet repainted white, so it keeps the
+            // sheet's round frames and roll instead of the code-drawn piece (a filled square at the small sizes)
+            byKind.computeIfAbsent(WHITE_BALL_KIND, k -> new Loaded[3])[s] = load(atlas, index.ofKind("ball", s), -1,
+                    true);
         }
         SpriteIndex.Sheet homeKit = index.kit(homeSeason, homeClub, 1);
         SpriteIndex.Sheet awayKit = awaySheet(1);
@@ -262,6 +266,46 @@ public final class IndexActorSprites implements ActorSprites {
         return load(atlas, sheet, -1);
     }
 
+    private Loaded load(RuntimeAtlas atlas, SpriteIndex.Sheet sheet, int neutral) {
+        return load(atlas, sheet, neutral, false);
+    }
+
+    /** Sheet kind of the white ball (the ball sheet repainted by {@link #whiteLeather}). */
+    public static final String WHITE_BALL_KIND = "ball-white";
+
+    /**
+     * FIX-VIEW-BALL-LINES: one ball-sheet pixel (RGBA8888) repainted for the white ball: the leather's light and shade
+     * become a white ramp (the darker wet frames a greyer white), transparency kept. placeholder look (D30)
+     */
+    static int whiteLeather(int rgba) {
+        int a = rgba & 0xFF;
+        if (a == 0) {
+            return rgba;
+        }
+        int r = rgba >>> 24;
+        int g = rgba >>> 16 & 0xFF;
+        int b = rgba >>> 8 & 0xFF;
+        double lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255.0;
+        double k = 0.42 + 0.58 * Math.min(1, lum / 0.55);
+        int wr = (int) Math.round(248 * k);
+        int wg = (int) Math.round(246 * k);
+        int wb = (int) Math.round(238 * k);
+        return wr << 24 | wg << 16 | wb << 8 | a;
+    }
+
+    private static void paintWhite(Pixmap pixmap) {
+        pixmap.setBlending(Pixmap.Blending.None);
+        for (int y = 0; y < pixmap.getHeight(); y++) {
+            for (int x = 0; x < pixmap.getWidth(); x++) {
+                int px = pixmap.getPixel(x, y);
+                int out = whiteLeather(px);
+                if (out != px) {
+                    pixmap.drawPixel(x, y, out);
+                }
+            }
+        }
+    }
+
     /** The away side's sheet at a scale: its change kit when the clash rule chose it, else its own. */
     SpriteIndex.Sheet awaySheet(int scale) {
         if (kits.awayChange() == KitColours.Change.CHANGE_KIT) {
@@ -287,8 +331,11 @@ public final class IndexActorSprites implements ActorSprites {
         }
     }
 
-    /** @param neutral the shirt colour to recolour the sheet's shirt to, -1 to keep it */
-    private Loaded load(RuntimeAtlas atlas, SpriteIndex.Sheet sheet, int neutral) {
+    /**
+     * @param neutral the shirt colour to recolour the sheet's shirt to, -1 to keep it
+     * @param white   repaint the sheet as the white ball ({@link #whiteLeather})
+     */
+    private Loaded load(RuntimeAtlas atlas, SpriteIndex.Sheet sheet, int neutral, boolean white) {
         if (sheet == null) {
             return null;
         }
@@ -297,6 +344,9 @@ public final class IndexActorSprites implements ActorSprites {
         try {
             if (neutral >= 0) {
                 recolour(pixmap, sheet.colours(), neutral);
+            }
+            if (white) {
+                paintWhite(pixmap);
             }
             SpriteIndex.Layout layout = index.layout(sheet.layout());
             Loaded out = new Loaded(sheet.scale());
@@ -563,7 +613,16 @@ public final class IndexActorSprites implements ActorSprites {
 
     @Override
     public Frame ball(Pose p) {
-        Loaded[] set = byKind.get("ball");
+        return ball(p, "ball");
+    }
+
+    @Override
+    public Frame whiteBall(Pose p) {
+        return ball(p, WHITE_BALL_KIND);
+    }
+
+    private Frame ball(Pose p, String kind) {
+        Loaded[] set = byKind.get(kind);
         if (!loaded || set == null || set[1] == null) {
             return null;
         }

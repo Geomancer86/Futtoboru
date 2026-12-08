@@ -120,7 +120,8 @@ public final class DarkStops {
      */
     public static int decide(AtmosphereEra era, Match match, Club home, boolean neutral, Stadium ground,
             RandomSource rng) {
-        if (match == null || home == null || match.getMatchDateTime() == null || match.getExhibition() != null) {
+        if (match == null || home == null || match.getMatchDateTime() == null || match.getExhibition() != null
+                || match.isContinental()) { // FIX-CONTSLICE: a European tie is a floodlit night (19:30), never stopped for dusk
             return 0;
         }
         LocalDate day = match.getMatchDateTime().toLocalDate();

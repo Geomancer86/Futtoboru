@@ -201,13 +201,19 @@ def names_second_man(r: dict) -> bool:
     return False
 
 
+# PR-01b: a club whose printed rows name ONE man but a note names a second man with no role printed is decided by the PM:
+# Boca's Alberto J. Armando 1960-80 (three sources agree; the unlabelled "Zappino (1960-1973)" line prints no role).
+# PR-01c: Huracan's note names Luis Seijo 1961-1964 next to Marotta 1964-1967: a term ending in 1964 does not cover 1965 (PM decision).
+DECIDED_PRESIDENTS = {"boca-juniors": "alberto j. armando", "club-atletico-huracan": "carmelo josé marotta"}
+
+
 def sourced_presidents(proposed: Path = PROPOSED, clubs=None) -> tuple:
     """PR-01a: (club -> the staged `presidente` row whose printed years cover 1965, conflicts: club -> its rows).
     A row covers 1965 only when its printed `from` is <= 1965 AND its printed `to` is >= 1965: a start year with no end
     year does not cover. Two covering rows naming different men disagree, and so does a row whose note names a second man for an overlapping
     term: none is taken, the club is listed."""
     found = {}
-    for path in sorted(proposed.glob("chairmen_*.json")):
+    for path in sorted([*proposed.glob("chairmen_*.json"), *proposed.glob("presidents_1965_*.json")]):
         for r in _read(path)["rows"]:
             c = r.get("club")
             if (clubs is not None and c not in clubs) or r.get("role") != "presidente" or not r.get("name"):
@@ -218,10 +224,13 @@ def sourced_presidents(proposed: Path = PROPOSED, clubs=None) -> tuple:
             found.setdefault(c, []).append(r)
     out, conflicts = {}, {}
     for c, rows in found.items():
-        if len({r["name"].strip().lower() for r in rows}) > 1 or any(names_second_man(r) for r in rows):
-            conflicts[c] = rows
+        names = {r["name"].strip().lower() for r in rows}
+        decided = len(names) == 1 and DECIDED_PRESIDENTS.get(c) in names
+        if len(names) > 1 or any(r.get("confidence") == "conflict" for r in rows) or (
+                not decided and any(names_second_man(r) for r in rows)):
+            conflicts[c] = rows  # a row the research itself marks "conflict" (River: Liberti) is never taken
         else:
-            out[c] = rows[0]
+            out[c] = max(rows, key=lambda r: len(r.get("source") or []))
     return out, conflicts
 
 
@@ -235,6 +244,9 @@ def apply_presidents(staging: Path = STAGING, write: bool = True) -> dict:
     core_people = fill_squad.CORE / "people.json"
     if core_people.exists():
         taken |= {p["id"] for p in _read(core_people)}
+    reg = fill_squad.CORE.parent / "season-1965" / "ids.json"  # a retired number's id is never reused (append-only)
+    if reg.exists():
+        taken |= set((_read(reg).get("retired") or {}).get("person") or [])
     setup_path = staging / "proposed" / SETUP
     setup = _read(setup_path)
     sourced, conflicts = sourced_presidents(staging / "proposed", {r["club"] for r in setup})
@@ -470,7 +482,7 @@ def _gen_man(rng, taken: set, pool: dict, notes: str, age: int) -> dict:
 # ARG65-SQ-DATA: the men of the RP-ARG65S line-ups confirmed on their own es.wikipedia article join the 1965 squads.
 AFA_PDF = "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
 SQUADS_65S = "squads_1965_RP-ARG65S.json"
-IDENTITY_FILES = tuple(f"identities_1965_RP-ARG65S{n}.json" for n in (2, 3, 4, 5))
+IDENTITY_FILES = tuple(f"identities_1965_RP-ARG65S{n}.json" for n in (2, 3, 4, 5, 6))
 SQ_TAG = "ARG65-SQ-DATA"
 GAME_DATA = fill_squad.CORE.parent
 BANDS_ORDER = ("GOAL", "BACK", "HALF", "FORWARD")
@@ -640,7 +652,7 @@ def _span_covers_1965(text) -> bool:
     ys = _years(text)
     if not ys or ys[0] > YEAR:
         return False
-    return ys[-1] >= YEAR or bool(re.search(r"(?:[-–]\s*[\"”')]*\s*$|actualidad|presente|present)", str(text or ""), re.I))
+    return ys[-1] >= YEAR or str(text or "").lstrip().lower().startswith(("campañas table: 1965", "campanas table: 1965")) or bool(re.search(r"(?:[-–]\s*[\"”')]*\s*$|actualidad|presente|present)", str(text or ""), re.I))
 
 
 def _same_printed_name(row: dict, p: dict) -> bool:
@@ -793,6 +805,24 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
                     upgrade(r, twin, row)
                     cs["linked_in_squad"] += 1
                     continue
+                if bad and LU_TAG in people[twin].get("notes", "") and _same_printed_name(r, people[twin]) \
+                        and _span_covers_1965(r.get("club_span_quoted")) and not r.get("birth_dates_seen") \
+                        and not _FULL_DATE.match(str(r.get("birth_date") or "")):
+                    # PR01C-S6-DATA: a line-up man whose own page ties him to the club in 1965 but prints no full birth keeps
+                    # his placeholder birth and id; the page joins his sources (never a name + year link: same printed name, same squad).
+                    ex = people[twin]
+                    ex["sources"] = list(ex["sources"]) + [u for u in (r["article_url"],) if u not in ex["sources"]]
+                    ex["notes"] = (ex.get("notes", "") + f" PR01C-S6-DATA: identity confirmed on his own page {r['article_url']} "
+                                   f"(full name '{r['full_name']}', club span quoted '{r.get('club_span_quoted')}'); the page prints no full birth date: "
+                                   f"birth stays the placeholder.").strip()
+                    by_url[_url_key(r["article_url"])] = twin
+                    slot = map_position(r["position"])
+                    if slot and twin not in row.setdefault("positions", {}):
+                        row["positions"][twin] = {"position": slot, "source": r["article_url"]}
+                    cs["linked_in_squad"] += 1
+                    rep["linked"].append((club, r["printed"], twin))
+                    rep.setdefault("relinked", []).append((club, r["printed"], twin, [r["article_url"]]))
+                    continue
                 if bad:
                     if people[twin].get("confidence") == "placeholder" or not _FULL_DATE.match(str(people[twin].get("born"))):
                         rep.setdefault("near_miss", []).append((club, r["printed"], twin, up[1] or bad))
@@ -931,9 +961,13 @@ def apply_dupe_links(staging: Path = STAGING, write: bool = True) -> list:
 
 GROUNDS_65G ="grounds_1965_RP-ARG65G.json"
 # RP-ARG65G: a club's ground named as the source prints it for 1965 (not a later name): River's "Monumental" (1938), Independiente's
-# "La Doble Visera" (the 1928 ground). Boca's page prints only its present name (Alberto J. Armando, 1986) and Racing's no 1965 name
-# (El Cilindro is not printed): those stay the generated "<club> ground" until a source names them.
-GROUND_NAMES_65 = {"river-plate-buenos-aires": "Monumental", "club-atletico-independiente": "La Doble Visera"}
+# "La Doble Visera" (the 1928 ground). PR-01b: Boca's 1965 name "Estadio de Boca Juniors" (en infobox 1940-86; Camilo Cichero from
+# 1986, Alberto J. Armando from 2000), "La Bombonera" a note; its row is RP-PR01B's. Racing's no 1965 name (El Cilindro is not
+# printed): stays the generated "<club> ground" until a source names it.
+GROUND_NAMES_65 = {"river-plate-buenos-aires": "Monumental", "club-atletico-independiente": "La Doble Visera",
+                   "boca-juniors": "Estadio de Boca Juniors"}
+GROUNDS_PR01B = "grounds_1965_RP-PR01B.json"
+GROUND_ROW_PR01B = {"boca-juniors"}  # clubs whose ground row is RP-PR01B's, not RP-ARG65G's
 
 
 def apply_ground_names(staging: Path = STAGING, write: bool = True) -> dict:
@@ -941,6 +975,9 @@ def apply_ground_names(staging: Path = STAGING, write: bool = True) -> dict:
     sources). Capacity stays the band placeholder (no 1965 figure printed). A second run changes nothing."""
     path = staging / "proposed" / GROUNDS_65G
     rows = {r["club"]: r for r in _read(path)["rows"]} if path.exists() else {}
+    p2 = staging / "proposed" / GROUNDS_PR01B
+    if p2.exists():
+        rows.update({r["club"]: r for r in _read(p2)["rows"] if r["club"] in GROUND_ROW_PR01B})
     setup = {r["club"]: r for r in _read(staging / "proposed" / SETUP)}
     grounds = _read(staging / "grounds.json")
     by_id = {g["id"]: g for g in grounds}
@@ -953,6 +990,9 @@ def apply_ground_names(staging: Path = STAGING, write: bool = True) -> dict:
         g["sources"] = list(g.get("sources") or []) + [s for s in row["sources"] if s not in (g.get("sources") or [])]
         g["notes"] = (g.get("notes", "") + f" ARG65-SQ-DATA: named '{name}' as the RP-ARG65G source prints the ground for 1965; "
                       f"capacity stays the band placeholder (no 1965 figure printed).").strip()
+        if club == "boca-juniors":
+            g["notes"] += (" PR-01b: official name in 1965 was 'Estadio de Boca Juniors' (en infobox 1940-86; 'Camilo Cichero' from 1986, "
+                           "'Alberto J. Armando' from 27 Dec 2000); known as 'La Bombonera'. No capacity printed for 1960-70; placeholder.")
         changed[club] = name
     if write and changed:
         st.write(staging / "grounds.json", grounds)
@@ -1254,6 +1294,192 @@ def apply_manager_identities(staging: Path = STAGING, write: bool = True, anchor
     return {"done": [(o, n) for o, n in mapping.items()]}
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# ARG65-LINEUP-DATA (producer, playtest 8 Dec): every man printed in the AFA 1965 1a Division line-ups (RP-ARG65S `players`)
+# is a sourced man of his club's 1965 squad. A man already there (an overlap id, his identity row's article in a squad record's
+# sources, or a squad record whose whole name is his printed name) gets the chronicle in his sources; any other man is a NEW
+# line-up record (the staging `-1865` placeholder id and birth, FOLD65 renames and dates it in the pack) replacing ONE generated
+# filler of his club, most starts first. Never a second record of a squad man, never a man in two squads, never a name link.
+LU_TAG = "ARG65-LINEUP-DATA"
+_PARTICLES = {"de", "da", "di", "del", "la", "las", "los", "san", "van", "von"}
+# The page text: "Expulsado Piazza, arquero suplente de Ferro" and Ferro's line-up prints "A.S. Piazza"; Ferro's one Piazza of the
+# line-ups is Rodolfo Piazza. Every other A.S. name stays undecided (WS PM rule: never infer a position).
+AS_GOALKEEPERS = {("ferro-carril-oeste", "Rodolfo Piazza"): "page text: 'Expulsado Piazza, arquero suplente de Ferro'; Ferro's line-up prints 'A.S. Piazza'"}
+
+
+def lineup_name(p: dict) -> tuple:
+    """(firstName, lastName) of a line-up row: its own `first`/`last`; else the printed form, the surname from the first
+    particle (De Gioia, De la Mata, San Lorenzo) or the last word; a printed '(h)' (hijo) is no part of the name."""
+    if p.get("first") and p.get("last"):
+        return p["first"], p["last"]
+    toks = _tokens(p["printed"])
+    for i in range(1, len(toks) - 1):
+        if toks[i].lower() in _PARTICLES:
+            return " ".join(toks[:i]), " ".join(toks[i:])
+    return " ".join(toks[:-1]), toks[-1]
+
+
+def lineup_men(proposed: Path = PROPOSED) -> list:
+    """(club, row) of every RP-ARG65S line-up man, most starts first (then sub apps, then club and printed name)."""
+    path = proposed / SQUADS_65S
+    if not path.exists():
+        return []
+    out = [(c["club"], p) for c in _read(path).get("clubs") or [] for p in c.get("players") or []]
+    out.sort(key=lambda x: (-int(x[1].get("starting_xi") or 0), -int(x[1].get("marked_substitute") or 0), x[0], x[1]["printed"]))
+    return out
+
+
+def _full(p: dict) -> str:
+    return _plain(f"{p.get('firstName', '')} {p.get('lastName', '')}")
+
+
+def _printed_forms(p: dict) -> set:
+    return {_plain(" ".join(_tokens(x))) for x in [p["printed"], *(p.get("other_printed_forms") or [])]}
+
+
+def _lu_note(club: str, p: dict) -> str:
+    pages = ", ".join(map(str, p.get("source_pages_pdf") or []))
+    return (f"{LU_TAG}: named in the AFA 1965 1a División line-ups ({club}, printed '{p['printed']}', {p.get('starting_xi', 0)} starts "
+            f"and {p.get('marked_substitute', 0)} substitute appearances as printed; PDF pages {pages}; RP-ARG65S).")
+
+
+def apply_lineup_men(staging: Path = STAGING, write: bool = True) -> dict:
+    proposed = staging / "proposed"
+    people, other_ids, retired = _known_people(staging)
+    sq_path = staging / "seasons" / SEASON / "squads.json"
+    squads = _read(sq_path)
+    rows = {r["club"]: r for r in squads}
+    wpath = proposed / "withdrawn.json"
+    wd = _read(wpath) if wpath.exists() else {}
+    taken = set(people) | other_ids | retired | set(wd.get("person") or {})
+    overlaps = _overlaps(proposed)
+    ident = {}
+    for f in IDENTITY_FILES:
+        if (proposed / f).exists():
+            for r in _read(proposed / f)["identities"]:
+                if r.get("article_url"):
+                    ident[(r["club"], r["printed"])] = _url_key(r["article_url"])
+    men = [(c, p) for c, p in lineup_men(proposed) if c in rows]
+    by_form = {}  # printed form -> the clubs whose line-ups print it (one man is never in two squads)
+    for c, p in men:
+        for f in _printed_forms(p):
+            by_form.setdefault(f, []).append((c, p))
+    rep = {"clubs": {}, "added": [], "upgraded": [], "held": [], "retired": {}, "goalkeepers": []}
+
+    def real(row):
+        return sum(1 for m in row["players"] if m in people and people[m].get("generated") is not True and people[m].get("sources"))
+
+    def births(row):
+        return sum(1 for m in row["players"] if m in people and people[m].get("generated") is not True
+                   and _FULL_DATE.match(str(people[m].get("born"))) and people[m].get("confidence") != "placeholder")
+
+    for c in {c for c, _p in men}:
+        rep["clubs"][c] = {"before": real(rows[c]), "births_before": births(rows[c]), "added": 0, "upgraded": 0, "held": 0}
+    changed = False
+    for club, p in men:
+        row, cs = rows[club], rep["clubs"][club]
+        squad = [m for m in row["players"] if m in people and people[m].get("generated") is not True]
+        forms = _printed_forms(p)
+        gk = AS_GOALKEEPERS.get((club, p["printed"]))
+
+        def hold(why):
+            cs["held"] += 1
+            rep["held"].append((club, p["printed"], why))
+
+        me = None
+        ov = overlaps.get((p["printed"], club))
+        if ov in squad:
+            me = ov
+        if me is None and (club, p["printed"]) in ident:
+            me = next((m for m in squad if ident[(club, p["printed"])] in {_url_key(s) for s in people[m].get("sources") or []}), None)
+        if me is None:
+            me = next((m for m in squad if _full(people[m]) in forms), None)
+        if me is not None:
+            ex = people[me]
+            if AFA_PDF not in ex.get("sources", []) or LU_TAG not in ex.get("notes", ""):
+                ex["sources"] = list(ex.get("sources") or []) + ([AFA_PDF] if AFA_PDF not in (ex.get("sources") or []) else [])
+                if LU_TAG not in ex.get("notes", ""):
+                    ex["notes"] = (ex.get("notes", "") + " " + _lu_note(club, p)).strip()
+                cs["upgraded"] += 1
+                rep["upgraded"].append((club, p["printed"], me))
+                changed = True
+            if gk and row.get("positions", {}).get(me, {}).get("position") != "goalkeeper":
+                row.setdefault("positions", {})[me] = {"position": "goalkeeper", "source": AFA_PDF}
+                rep["goalkeepers"].append((club, p["printed"], me))
+                changed = True
+            continue
+        twin = _same_man_in_squad(p, squad, people) or next(
+            (_same_man_in_squad({"printed": f}, squad, people) for f in p.get("other_printed_forms") or []
+             if _same_man_in_squad({"printed": f}, squad, people)), None)
+        if twin:
+            hold(f"a man of the squad, {twin}, has his first name and surname but not his whole printed name: no source ties "
+                 f"them, never a second record")
+            continue
+        elsewhere = sorted({c for f in forms for c, _q in by_form.get(f, []) if c != club})
+        if elsewhere:
+            best = max(((c, q) for f in forms for c, q in by_form.get(f, [])),
+                       key=lambda x: (int(x[1].get("starting_xi") or 0), int(x[1].get("marked_substitute") or 0), x[0] == club))
+            if best[0] != club:
+                hold(f"the same printed name is in the line-ups of {', '.join(elsewhere)} (more starts there): one man is never in "
+                     f"two squads and no source ties the two (or tells them apart); undecided")
+                continue
+        other = sorted({r["club"] for r in squads if r["club"] != club for m in r["players"]
+                        if m in people and people[m].get("generated") is not True and _full(people[m]) in forms})
+        if other:
+            hold(f"a man of the same whole name is in the 1965 squad of {', '.join(other)}: a different record (never linked by "
+                 f"name), but one man is never in two squads; undecided")
+            continue
+        fillers = [m for m in row["players"] if people.get(m, {}).get("generated") is True]
+        if not fillers:
+            hold("no generated filler left to replace")
+            continue
+        pos = row.setdefault("positions", {})
+        gone = next((m for m in fillers if pos.get(m, {}).get("position") == "goalkeeper"), fillers[0]) if gk else fillers[0]
+        first, last = lineup_name(p)
+        base = f"{fill_arg65.slug(first)}-{fill_arg65.slug(last)}-1865"
+        pid, n = base, 2
+        while pid in taken:
+            pid, n = f"{base}-{n}", n + 1
+        taken.add(pid)
+        note = (_lu_note(club, p) + " Birth unprinted: year 1865 is the staging placeholder (the pack build renames the id and "
+                "generates a placeholder date, FOLD65, D30). Position as the replaced generated slot unless printed.")
+        if gk:
+            note += f" Goalkeeper: {gk}."
+        people[pid] = {"id": pid, "firstName": first, "lastName": last, "born": "1865", "country": "argentina",
+                       "confidence": "placeholder", "sources": [AFA_PDF], "notes": note}
+        row["players"][row["players"].index(gone)] = pid
+        slot = pos.pop(gone, None)
+        (row.get("ratings") or {}).pop(gone, None)
+        if gk:
+            pos[pid] = {"position": "goalkeeper", "source": AFA_PDF}
+            rep["goalkeepers"].append((club, p["printed"], pid))
+        elif slot:
+            pos[pid] = slot
+        people.pop(gone, None)
+        wd.setdefault("person", {})[gone] = f"{club} generated filler replaced by {pid}, a man of the AFA 1965 line-ups ({LU_TAG})"
+        rep["retired"][gone] = pid
+        rep["added"].append((club, p["printed"], pid))
+        cs["added"] += 1
+        changed = True
+    for c, cs in rep["clubs"].items():
+        cs["after"], cs["births_after"] = real(rows[c]), births(rows[c])
+        if cs["added"] and LU_TAG not in rows[c].get("notes", ""):
+            rows[c]["notes"] = (rows[c].get("notes", "") + f" {LU_TAG}: the men of the AFA 1965 1a División line-ups replace "
+                                f"generated fillers, most starts first (RP-ARG65S).").strip()
+    as_men = []
+    path = proposed / SQUADS_65S
+    if path.exists():
+        for c in _read(path).get("clubs") or []:
+            for a in c.get("as_field_only") or []:
+                as_men.append((c["club"], a["printed"], a.get("as_field_count")))
+    rep["as_undecided"] = as_men
+    if write and changed:
+        st.write_people(staging / "people.json", list(people.values()))
+        st.write(sq_path, squads)
+        st.write(wpath, wd)
+    return rep
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--dry-run", action="store_true")
@@ -1270,6 +1496,15 @@ def main(argv=None) -> int:
     sm = apply_squad_men(write=not a.dry_run)
     print(f"ARG65-SQ-LINK dupes merged: {apply_dupe_links(write=not a.dry_run)}")
     print(f"ground names (RP-ARG65G): {apply_ground_names(write=not a.dry_run)}")
+    lu = apply_lineup_men(write=not a.dry_run)
+    print(f"{LU_TAG}: {len(lu['added'])} new line-up men, {len(lu['upgraded'])} squad men given the chronicle, "
+          f"{len(lu['held'])} held; goalkeepers (A.S.): {lu['goalkeepers']}")
+    for c, pr, why in lu["held"]:
+        print(f"  held {c}: {pr}: {why}")
+    for c, cs in sorted(lu["clubs"].items()):
+        print(f"  {c}: real {cs['before']} -> {cs['after']}, full births {cs['births_before']} -> {cs['births_after']} "
+              f"(+{cs['added']} new, {cs['upgraded']} upgraded, held {cs['held']})")
+    print(f"  A.S. undecided ({len(lu['as_undecided'])}): " + "; ".join(f"{c}: {pr} ({n})" for c, pr, n in lu["as_undecided"]))
     import dedupe_same_man  # noqa: E402  ARG-DEDUPE65: the same-man rules run after every fill, so a re-fill keeps the links
     dd = dedupe_same_man.apply(STAGING, write=not a.dry_run)
     print(f"ARG-DEDUPE65: {len(dd['linked'])} same-man links, {len(dd['near'])} near-misses")

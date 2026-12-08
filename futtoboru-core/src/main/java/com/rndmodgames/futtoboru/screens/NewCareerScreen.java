@@ -59,6 +59,7 @@ import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
 import com.rndmodgames.futtoboru.system.newgame.RegenShare;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
+import com.rndmodgames.futtoboru.system.newgame.StartProgress;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
@@ -489,13 +490,16 @@ public class NewCareerScreen implements Screen {
                 if (!where.isEmpty()) {
                     Label country = new WrapLabel(where, skin.smallAccentStyle);
                     country.setName("season-country");
+                    country.setWrap(true);
                     line.add(country).growX().left().minWidth(WrapLabel.narrowest()).row();
                 }
                 Label name = new WrapLabel(option.name(), skin.textStyle);
                 name.setName("season-name");
+                name.setWrap(true);
                 line.add(name).growX().left().minWidth(WrapLabel.narrowest()).row();
                 Label sub = new WrapLabel(rowLine(option), skin.smallDimStyle);
                 sub.setName("season-row-line");
+                sub.setWrap(true); // the League / Starts line wraps inside its card
                 line.add(sub).growX().left().minWidth(WrapLabel.narrowest()).row();
                 card.add(line).growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xs")).row();
             }
@@ -582,6 +586,15 @@ public class NewCareerScreen implements Screen {
                 why.setName("research-why");
                 why.setWrap(true);
                 into.add(why).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+                // FIX-NAMED-COUNT: the top division apart, so the background lower divisions don't hide it
+                for (ResearchDepth.Top top : research.tops()) {
+                    Label topLine = new WrapLabel(LanguageModLoader.format("research_depth_top", top.name(),
+                            Integer.toString(top.squadsNamed()), Integer.toString(top.clubs())),
+                            skin.smallDimStyle);
+                    topLine.setName("research-top");
+                    topLine.setWrap(true);
+                    into.add(topLine).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+                }
             }
         }
         // START-1892: what the League looks like when the career begins (divisions and clubs, from the data)
@@ -1558,9 +1571,15 @@ public class NewCareerScreen implements Screen {
         return shownDesk(choices, builder.startPost(choices));
     }
 
-    /** DESK-PRESET: a desk preset picked on the dial (its why line follows) */
+    /** FIX-DEV7: the presets the dial offers for the start rung (the manager's desk only on the manager rung) */
+    List<DeskPreset> offeredDesks() {
+        com.rndmodgames.futtoboru.engine.club.StartPost.Card post = builder.startPost(choices);
+        return DeskPreset.offered(post != null ? post.rung() : null);
+    }
+
+    /** DESK-PRESET: a desk preset picked on the dial, by its place among {@link #offeredDesks()} (its why line follows) */
     void pickDesk(int index) {
-        choices.deskPreset(DeskPreset.values()[index]);
+        choices.deskPreset(offeredDesks().get(index));
         if (deskWhy != null) {
             deskWhy.setText(text(choices.deskPreset().whyKey()));
         }
@@ -1796,13 +1815,13 @@ public class NewCareerScreen implements Screen {
 
         // DESK-PRESET (D57 Q-G2): who answers which desk from the first day; any desk can be taken back later
         content.add(caption("newcareer_desk")).padBottom(UiTheme.space("xs")).row();
-        DeskPreset[] desks = DeskPreset.values();
-        String[] deskLabels = new String[desks.length];
-        for (int i = 0; i < desks.length; i++) {
-            deskLabels[i] = text(desks[i].labelKey());
+        List<DeskPreset> desks = offeredDesks(); // FIX-DEV7: the manager's desk only on the manager rung
+        String[] deskLabels = new String[desks.size()];
+        for (int i = 0; i < deskLabels.length; i++) {
+            deskLabels[i] = text(desks.get(i).labelKey());
         }
         DeskPreset shown = shownDesk();
-        ShellChoice deskChoice = skin.segmented(deskLabels, shown.ordinal(), this::pickDesk);
+        ShellChoice deskChoice = skin.segmented(deskLabels, Math.max(0, desks.indexOf(shown)), this::pickDesk);
         deskChoice.setName("desk-dial");
         content.add(deskChoice).left().row();
         deskWhy = new WrapLabel(text(shown.whyKey()), skin.smallDimStyle);
@@ -2223,6 +2242,11 @@ public class NewCareerScreen implements Screen {
 
     /** Back: the step before; the main menu from the first */
     void back() {
+        if (starting) {
+            startCancelled = true; // FIX-START-HOLIDAY: Back/Esc while the start runs: the career begins on the day reached
+            footerError.setText(text("newcareer_start_cancelling"));
+            return;
+        }
         if (step == SEASON) {
             leave(Futtoboru.MENU_SCREEN);
         } else {
@@ -2278,6 +2302,9 @@ public class NewCareerScreen implements Screen {
         if (!NewCareerBuilder.hasClub(choices.profession()) || unattached) {
             choices.club(null);
         }
+        if (!startGuard.tryBegin()) {
+            return; // FIX-START-REENTRY: a build is running; a second press must not start another
+        }
         Log.info(Log.UI_MENU, "NewCareerScreen", "=== START CAREER ===");
         if (!startPicked) {
             choices.startDate(builder.defaultStart(choices.season()));
@@ -2294,6 +2321,7 @@ public class NewCareerScreen implements Screen {
         } catch (RuntimeException e) {
             // the window stays open; the log has the details
             Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", e);
+            startGuard.finish();
             footerError.setText(text("newcareer_start_failed"));
             return;
         }
@@ -2301,6 +2329,9 @@ public class NewCareerScreen implements Screen {
         game.getSession().navigation().reset();
         game.changeScreen(Futtoboru.GAME_SCREEN);
     }
+
+    /** FIX-START-REENTRY: one start at a time; released on failure (a success leaves the screen) */
+    private final StartGuard startGuard = new StartGuard();
 
     /** START-AUG: the committee's close season takes some seconds: played off the render thread, the screen says so */
     private boolean starting = false;
@@ -2318,11 +2349,26 @@ public class NewCareerScreen implements Screen {
             return;
         }
         starting = true;
-        String workingKey = "newcareer_start_working";
-        if (choices.startDate() == StartDate.OPENING) {
-            workingKey = "newcareer_start_working_opening";
-        }
-        footerError.setText(text(workingKey));
+        startCancelled = false;
+        String working = workingLine(choices.startDate(),
+                choices.club() != null ? choices.club().getName() : null, workingTarget());
+        footerError.setText(working);
+        choices.progress(new StartProgress() { // FIX-START-HOLIDAY: "Day 31 of 107: 31 Jan 1965" as the days run
+            @Override
+            public void day(int done, int total, java.time.LocalDate date) {
+                String line = progressLine(working, done, total, date);
+                Gdx.app.postRunnable(() -> {
+                    if (starting && !startCancelled) {
+                        footerError.setText(line);
+                    }
+                });
+            }
+
+            @Override
+            public boolean cancelled() {
+                return startCancelled;
+            }
+        });
         Thread worker = new Thread(() -> {
             RuntimeException failure = null;
             try {
@@ -2335,6 +2381,7 @@ public class NewCareerScreen implements Screen {
                 starting = false;
                 if (failed != null) {
                     Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", failed);
+                    startGuard.finish();
                     footerError.setText(text("newcareer_start_failed"));
                     return;
                 }
@@ -2345,6 +2392,35 @@ public class NewCareerScreen implements Screen {
         }, "august-start");
         worker.setDaemon(true);
         worker.start();
+    }
+
+    /** FIX-START-HOLIDAY: set by Back/Esc while the start runs (read by the worker before each day) */
+    private volatile boolean startCancelled = false;
+
+    /** FIX-START-HOLIDAY: the status line with the day count ("... Day 31 of 107: 31 Jan 1965") */
+    static String progressLine(String working, int done, int total, java.time.LocalDate date) {
+        return working + " " + LanguageModLoader.format("newcareer_start_progress", done, total,
+                date != null ? GameFormat.mediumDate(date) : "");
+    }
+
+    /** FIX-START-REENTRY: the day the running start takes the club to, from the country's calendar data */
+    private java.time.LocalDate workingTarget() {
+        if (choices.season() == null || choices.season().getStartDate() == null) {
+            return null;
+        }
+        java.time.LocalDateTime day = choices.startDate().target(choices.season().getStartDate(),
+                choices.startingCountry() != null ? choices.startingCountry().getDataId() : null);
+        return day != null ? day.toLocalDate() : null;
+    }
+
+    /** FIX-START-REENTRY: the status line while the start runs: what is running, for which club, up to which day */
+    static String workingLine(StartDate start, String club, java.time.LocalDate target) {
+        String date = target != null ? GameFormat.mediumDate(target) : "";
+        String base = start == StartDate.OPENING ? "newcareer_start_run_opening" : "newcareer_start_run_desk";
+        if (club == null || club.isEmpty()) {
+            return LanguageModLoader.format(base + "_world", date);
+        }
+        return LanguageModLoader.format(base, club, date);
     }
 
     private void leave(final int screen) {

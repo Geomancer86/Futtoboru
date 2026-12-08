@@ -70,6 +70,20 @@ public enum DeskPreset {
         return com.rndmodgames.futtoboru.engine.club.ClubRoles.MANAGER.equals(rung) ? MANAGER : DEFAULT;
     }
 
+    /**
+     * FIX-DEV7: the presets New Career offers for a start on {@code rung}: the manager's desk only to a club on the
+     * manager rung (no manager's post, and no such word, in a secretary's career of 1888).
+     */
+    public static java.util.List<DeskPreset> offered(String rung) {
+        java.util.List<DeskPreset> out = new java.util.ArrayList<>();
+        for (DeskPreset p : values()) {
+            if (p != MANAGER || forRung(rung) == MANAGER) {
+                out.add(p);
+            }
+        }
+        return out;
+    }
+
     /** the key of the chosen preset in {@link SaveGame#getWorld()} */
     public static final String WORLD_KEY = "deskPreset";
 

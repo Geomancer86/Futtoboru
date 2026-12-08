@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.engine.tactics.TacticEra;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.RegenProfile;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
@@ -223,7 +224,7 @@ public final class Regens {
             player.setPerson(person);
             new PlayerAttributeGenerator().generatePlayerAttributes(player, person, now, fork.fork("attributes"));
             rederive(player);
-            player.setPosition(PositionAssigner.forGenerated(player));
+            player.setPosition(PositionAssigner.forGenerated(player, TacticEra.modernSheet(season, country)));
             become(player, regen, season, now.getYear());
             scaleToAge(player, age);
             Boy boy = new Boy();

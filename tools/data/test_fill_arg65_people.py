@@ -118,12 +118,18 @@ def test_bands_order_money_and_idempotent():
 PACK = HERE.parent.parent / "futtoboru-core" / "src" / "main" / "resources" / "gamedata" / "season-1965"
 REAL = {  # PR-01a: club -> the president of the staged RP-17c row whose printed years cover 1965
     "club-atletico-independiente": "Sande", "racing-club-avellaneda": "Saccol",
-    "san-lorenzo-de-almagro": "Soriva", "velez-sarsfield": "Amalfitani", "colon-santa-fe": "Giménez"}
+    "san-lorenzo-de-almagro": "Soriva", "velez-sarsfield": "Amalfitani", "colon-santa-fe": "Giménez",
+    "boca-juniors": "Armando", "gimnasia-y-esgrima-la-plata": "Durán", "estudiantes-la-plata": "Mangano",
+    "rosario-central": "Boerio",  # PR-01b rows (RP-PR01B); Newell's and River stay conflicts
+    "argentinos-juniors": "Molinari", "banfield-athletic-club": "Fontela", "chacarita-juniors": "Belloni",
+    "ferro-carril-oeste": "Leyden", "platense": "Brennan", "club-atletico-atlanta": "Kolbowski",
+    "club-atletico-huracan": "Marotta", "club-atletico-lanus": "Rotili"}  # PR-01c rows (RP-PR01C)
 
 
 def test_sourced_presidents_cover_1965_only():
     rows, conflicts = fp.sourced_presidents()
-    assert {c: r["name"].split()[-1] for c, r in rows.items()} == REAL and set(conflicts) == {"boca-juniors"}  # one man printed, a second named for the same term
+    assert {c: r["name"].split()[-1] for c, r in rows.items()} == REAL and set(conflicts) == {"newells-old-boys", "river-plate-buenos-aires"}  # Newell's: two men share 1965; River: a row marked "conflict"
+    assert rows["boca-juniors"]["name"] == "Alberto J. Armando" and len(rows["boca-juniors"]["source"]) == 3  # decided, the 3-source row
     # a start year with no end year does not cover; a 1966-only row is no evidence for 1965
     assert "river-plate-buenos-aires" not in rows
 
@@ -142,10 +148,10 @@ def test_pack_primera_a_presidents_real_or_generated():
         assert p["id"] not in retired
         if c in REAL:
             real += 1
-            assert not p.get("generated") and p["lastName"] == REAL[c] and "es.wikipedia.org/wiki/Anexo:Presidentes" in p["sources"][0]
+            assert not p.get("generated") and p["lastName"] == REAL[c] and p["sources"][0].startswith("http")
         else:
             assert p["generated"] is True
-    assert real == 4  # Colon is outside Primera A
+    assert real == 16  # Colon is outside Primera A
     assert "alberto-j-armando-1900" in retired and "alberto-j-armando-1900" not in people
     numbers = list(ids["ids"]["person"].values())
     assert len(numbers) == len(set(numbers))
@@ -153,6 +159,16 @@ def test_pack_primera_a_presidents_real_or_generated():
     for old in ("teodoro-martinez-1920", "jose-luis-palacios-1902", "jorge-contreras-1921", "gerardo-marino-1914",
                 "hector-hugo-duarte-1919", "pedro-pablo-gimenez-1916"):
         assert old in retired and old in ids["ids"]["person"] and old not in people
+
+
+def test_pr01b_boca_ground_name_and_river_not_liberti():
+    grounds = {g["id"]: g for g in _read(PACK / "grounds.json")}
+    assert grounds["boca-juniors-ground"]["name"] == "Estadio de Boca Juniors"
+    assert "La Bombonera" in grounds["boca-juniors-ground"]["notes"] and "placeholder" in grounds["boca-juniors-ground"]["notes"]
+    people = {p["id"]: p for p in _read(PACK / "people.json")}
+    squads = {s["club"]: s for s in _read(PACK / "seasons" / "1965" / "squads.json")}
+    assert people[squads["river-plate-buenos-aires"]["president"]]["generated"] is True
+    assert people[squads["newells-old-boys"]["president"]]["generated"] is True
 
 
 def test_a_note_naming_a_second_man_for_an_overlapping_term_is_a_conflict():
@@ -267,7 +283,7 @@ def test_real_staging_squads_stay_20_and_hold_the_confirmed_men():
     assert all(len(squads[c]["players"]) == 20 == len(set(squads[c]["players"])) for c in clubs)
     assert all(m in people for c in clubs for m in squads[c]["players"])
     rows = fp.sourced_squad_men()
-    assert len(rows) == 169
+    assert len(rows) == 187  # + the 18 RP-ARG65S6 rows (Ferro, Gironacci)
     rep = fp.apply_squad_men(write=False)
     assert rep["retired"] == {} and len(rep["held"]) == 1 and rep.get("upgraded") is None  # a second run changes nothing (Decaria upgraded: BIRTH65-ID)
     held = {(c, p) for c, p, _w in rep["held"]}
@@ -277,7 +293,8 @@ def test_real_staging_squads_stay_20_and_hold_the_confirmed_men():
             ex = fp._overlaps(fp.PROPOSED).get((r["printed"], r["club"]))  # linked by an exact overlap id: in the squad already
             assert fp._url_key(r["article_url"]) in urls or ex in squads[r["club"]]["players"], r["printed"]
     assert "luis-artime-1938" in squads["river-plate-buenos-aires"]["players"]
-    assert "righi" not in json.dumps(people).lower()
+    righi = [p for p in people.values() if "righi" in p["id"]]  # ARG65-LINEUP-DATA: a line-up man, never an identity-row man
+    assert all(fp.LU_TAG in p["notes"] and fp.SQ_TAG not in p["notes"] for p in righi)
     grounds = {g["id"]: g["name"] for g in _read(STG / "grounds.json")}
     assert grounds["river-plate-buenos-aires-ground"] == "Monumental" and grounds["club-atletico-independiente-ground"] == "La Doble Visera"
 
@@ -454,3 +471,71 @@ def test_verify_staff65b_manager_identities():
     used = {a[k] for a in anchors for k in ("outgoing", "incoming")} | {r["manager"] for r in setup.values()}
     assert used <= set(pack) | set(people)
     assert fp.apply_manager_identities(write=False)["done"] == []  # a second run changes nothing
+
+
+def _lineup(tmp_path, players, fillers, lineup, extra_people=()):
+    """`_mini` plus RP-ARG65S line-up rows for club-x."""
+    st = _mini(tmp_path, players, fillers, [], (), extra_people)
+    (st / "proposed" / "squads_1965_RP-ARG65S.json").write_text(json.dumps(
+        {"overlaps": [], "clubs": [{"club": "club-x", "players": lineup, "as_field_only": []}]}), encoding="utf-8")
+    return st
+
+
+def _lu(printed, starts, subs=0):
+    first, last = printed.rsplit(" ", 1)
+    return {"printed": printed, "club": "club-x", "starting_xi": starts, "marked_substitute": subs, "other_printed_forms": [],
+            "source_pages_pdf": [3, 4], "born": None, "first": first, "last": last}
+
+
+def test_lineup_man_replaces_one_filler_most_starts_first(tmp_path):
+    fillers = [("aa-aa-1", "goalkeeper"), ("bb-bb-2", "half-back")]
+    st = _lineup(tmp_path, ["old-man-1"], fillers, [_lu("Pepe Few", 2), _lu("Tito Many", 30), _lu("Ana Mid", 10)])
+    rep = fp.apply_lineup_men(st)
+    sq = _read(st / "seasons" / "1965" / "squads.json")[0]
+    assert len(sq["players"]) == 3  # squad size unchanged; one filler per man, the most-used men first
+    assert [x[2] for x in rep["added"]] == ["tito-many-1865", "ana-mid-1865"] and rep["held"][0][1] == "Pepe Few"
+    assert sq["players"] == ["old-man-1", "tito-many-1865", "ana-mid-1865"]
+    assert sq["positions"]["tito-many-1865"]["position"] == "goalkeeper"  # the generated slot stays: never inferred
+    assert "aa-aa-1" not in sq["ratings"] and "aa-aa-1" in _read(st / "proposed" / "withdrawn.json")["person"]
+    p = next(p for p in _read(st / "people.json") if p["id"] == "tito-many-1865")
+    assert p["born"] == "1865" and p["confidence"] == "placeholder" and p["sources"] == [fp.AFA_PDF]
+    assert fp.LU_TAG in p["notes"] and "30 starts" in p["notes"] and "pages 3, 4" in p["notes"]
+    assert rep["clubs"]["club-x"]["before"] == 1 and rep["clubs"]["club-x"]["after"] == 3
+    again = fp.apply_lineup_men(st)  # a second run changes nothing
+    assert again["added"] == [] and again["upgraded"] == [] and again["retired"] == {}
+
+
+def test_lineup_existing_same_club_record_is_upgraded_not_duplicated(tmp_path):
+    man = {"id": "tito-ruiz-1940", "firstName": "Tito", "lastName": "Ruiz", "born": "1940-01-01", "country": "argentina",
+           "confidence": "unverified", "sources": ["https://example.org/tito"], "notes": "x"}
+    twin = {"id": "juan-carlos-guzman-1941", "firstName": "Juan Carlos", "lastName": "Guzman", "born": "1941",
+            "country": "argentina", "confidence": "unverified", "sources": ["https://example.org/g"]}
+    other = {"id": "beto-lopez-1938", "firstName": "Beto", "lastName": "Lopez", "born": "1938", "country": "argentina",
+             "confidence": "unverified", "sources": ["https://example.org/b"]}  # same name, NOT in any 1965 squad
+    st = _lineup(tmp_path, [], [("aa-aa-1", "goalkeeper"), ("bb-bb-2", "forward")],
+                 [_lu("Tito Ruiz", 20), _lu("Juan Guzman", 15), _lu("Beto Lopez", 5)], extra_people=[man, twin, other])
+    sq_path = st / "seasons" / "1965" / "squads.json"
+    sq = _read(sq_path)
+    sq[0]["players"] = ["tito-ruiz-1940", "juan-carlos-guzman-1941"] + sq[0]["players"]
+    sq_path.write_text(json.dumps(sq), encoding="utf-8")
+    rep = fp.apply_lineup_men(st)
+    people = {p["id"]: p for p in _read(st / "people.json")}
+    assert [x[2] for x in rep["upgraded"]] == ["tito-ruiz-1940"]
+    assert people["tito-ruiz-1940"]["sources"] == ["https://example.org/tito", fp.AFA_PDF]
+    assert fp.LU_TAG in people["tito-ruiz-1940"]["notes"]
+    assert not any(i.startswith("tito-ruiz-1865") for i in people)  # never a second record of a squad man
+    assert rep["held"][0][1] == "Juan Guzman"  # first name + surname of a squad man, not his whole name: held, not added
+    assert [x[2] for x in rep["added"]] == ["beto-lopez-1865"]  # a same-name record outside the squads is a different record
+    assert _read(sq_path)[0]["players"].count("tito-ruiz-1940") == 1
+
+
+def test_lineup_real_staging_squads():
+    """The real 1965 Primera A: every squad still 20, no man in two squads, and a second run changes nothing."""
+    squads = _read(STG / "seasons" / "1965" / "squads.json")
+    seen = [m for r in squads for m in r["players"]]
+    assert len(seen) == len(set(seen))
+    rep = fp.apply_lineup_men(write=False)
+    assert rep["added"] == [] and rep["upgraded"] == [] and len(rep["clubs"]) == 18
+    assert all(len({r["club"]: r for r in squads}[c]["players"]) == 20 for c in rep["clubs"])
+    assert all(cs["after"] >= 16 for cs in rep["clubs"].values())
+    assert rep["goalkeepers"] == [] and len(rep["as_undecided"]) == 32

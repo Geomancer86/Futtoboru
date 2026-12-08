@@ -12,13 +12,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "albert-porter-1904",
+    "chairman": "sidney-cecil-reakes-1904",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1964-06",
+      "to": "1967",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://playupliverpool.com/1980/01/01/all-lfc-chairmen/"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -41,13 +43,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "fred-lees-1896",
+    "chairman": "harry-reynolds-1896",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1961",
+      "to": "1967",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "http://www.mightyleeds.co.uk/chairmen.htm"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -221,13 +225,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "billy-crisp-1895",
+    "chairman": "fred-wale-1895",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1961-10",
+      "to": "1969-10",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://tottenhamhotspur.com/news-archive-1/manager-list"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -279,13 +285,16 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "cliff-hurst-1916",
+    "chairman": "g-taylor-1916",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "",
+      "to": "",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+      ],
+      "confidence": "single-source",
+      "termNote": "term not printed; named in the 1965-66 season article"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -308,13 +317,27 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "george-forster-1909",
+    "chairman": "e-holland-hughes-1909",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965-07",
+      "to": "",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
+      ],
+      "confidence": "single-source",
+      "decided": "dated contemporary Liverpool Echo report (July 1965) + toffeeweb's chairmen list agree; the 1961-73 span is coarse",
+      "conflictRows": [
+        {
+          "name": "John Moores",
+          "from": "1961",
+          "to": "1973",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Liverpool_F.C."
+          ]
+        }
+      ],
+      "caveat": "name as printed only. Liverpool Echo 30 Jul 1965 and toffeeweb (Jul 1965 to Jun 1968) agree. Conflicts with the Liverpool F.C. article (Moores chairman 1961-73); the 1961-73 span is coarse; chosen by name in DECIDED_CHAIRMEN (WS PM, H06-DATA)"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -428,13 +451,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "billy-relph-1900",
+    "chairman": "lord-westwood-william-westwood-2nd-baron-westwood-1900",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1978-01",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/William_Westwood,_2nd_Baron_Westwood"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -517,13 +542,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "billy-shelley-1897",
+    "chairman": "g-f-sisson-1897",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1966",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://thecityground.com/chairmen.php"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -546,13 +573,16 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "george-hughes-1901",
+    "chairman": "syd-collings-1901",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1957",
+      "to": "1969",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://safcstats.co.uk/chairmen"
+      ],
+      "confidence": "single-source",
+      "caveat": "start 1957 (safcstats) vs 1960 (Echo, search summary): both cover 21 Aug 1965, so no conflict"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -606,13 +636,16 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "clem-pape-1899",
+    "chairman": "ted-buller-1899",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "",
+      "to": "",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      ],
+      "confidence": "single-source",
+      "termNote": "term not printed; named in the 1965-66 season article"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -662,13 +695,16 @@
         "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
       ]
     },
-    "chairman": "teddy-foxall-1907",
+    "chairman": "albert-alexander-jnr-1907",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965-04",
+      "to": "1971",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://purelymancity.blogspot.com/2008/04/in-pictures-citys-chairmen-from-1894-to.html"
+      ],
+      "confidence": "low",
+      "caveat": "unverified: one fan blog (purelymancity.blogspot.com)"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -749,13 +785,16 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "archie-harris-1915",
+    "chairman": "roger-b-kaye-1915",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "",
+      "to": "",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season"
+      ],
+      "confidence": "single-source",
+      "termNote": "term not printed; named in the 1965-66 season article"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -871,7 +910,14 @@
       "confidence": "placeholder",
       "sources": [
         "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+      ],
+      "laterChairman": {
+        "from": "1965-12-03",
+        "name": "Sam Longson",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Sam_Longson"
+        ]
+      }
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -952,13 +998,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "billy-woodcock-1895",
+    "chairman": "arthur-wait-1895",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1958",
+      "to": "1972",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/Arthur_Wait"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -1010,13 +1058,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "jimmy-woodcock-1896",
+    "chairman": "geoffrey-watling-1896",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1957",
+      "to": "1973",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/Geoffrey_Watling"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -1068,13 +1118,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "freddie-carter-1911",
+    "chairman": "john-cobbold-1911",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1957",
+      "to": "1976",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/John_Cobbold_(businessman)"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -1097,13 +1149,16 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "george-potts-1912",
+    "chairman": "michael-gliksten-1912",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1962",
+      "to": "1982",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "http://addickschampionshipdiary.blogspot.com/2009/02/michael-gliksten.html"
+      ],
+      "confidence": "low",
+      "caveat": "unverified: one fan blog (addickschampionshipdiary)"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -1213,13 +1268,16 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "bobby-gray-1909",
+    "chairman": "fred-dewey-1909",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "",
+      "to": "",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season"
+      ],
+      "confidence": "single-source",
+      "termNote": "term not printed; named in the 1965-66 season article"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -2682,13 +2740,16 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "george-preston-1909",
+    "chairman": "charles-b-forbes-1909",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "",
+      "to": "",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aberdeen_F.C._season"
+      ],
+      "confidence": "single-source",
+      "termNote": "term not printed; named in the 1965-66 season article"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -2800,13 +2861,16 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "sam-nibloe-1900",
+    "chairman": "j-johnston-grant-1900",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "",
+      "to": "",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dundee_United_F.C._season"
+      ],
+      "confidence": "single-source",
+      "termNote": "term not printed; named in the 1965-66 season article"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -3090,13 +3154,15 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "tom-henderson-1899",
+    "chairman": "john-lawrence-1899",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1963-02-12",
+      "to": "1973-06-19",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._chairmen"
+      ],
+      "confidence": "single-source"
     },
     "managerPost": "manager",
     "confidence": "placeholder",

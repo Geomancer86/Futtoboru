@@ -227,7 +227,8 @@ public class FuttoboruGameEngine {
         if (action != CONTINUE_GAME_ACTION) {
             com.rndmodgames.futtoboru.data.Message call = openGroundCall();
             return call != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, call)
-                    : AutoAdvanceStop.of(AutoAdvanceStop.Kind.MATCH_DAY);
+                    : AutoAdvanceStop.matchDay(gameInstance.getCurrentGame().getGameDate() != null
+                            ? gameInstance.getCurrentGame().getGameDate().toLocalDate() : null);
         }
         com.rndmodgames.futtoboru.data.Message reply = null;
         AutoAdvanceStop important = null;
@@ -421,6 +422,18 @@ public class FuttoboruGameEngine {
 
         public WatchedMatch watched() {
             return watched;
+        }
+
+        /**
+         * FIX-VIEW-CROWD: the crowd the watched match is played before: a match shown again its recorded attendance,
+         * else the gate the result will record (never the tickets sold so far that sit on the match before kick-off).
+         */
+        public int gate() {
+            Integer recorded = prepared.match().getAttendance();
+            if (readOnly && recorded != null && recorded > 0) {
+                return recorded;
+            }
+            return simulator.gate(prepared);
         }
 
         /** Writes the finished match's outcome on the match, the same step the unwatched result takes. */
@@ -1384,6 +1397,9 @@ public class FuttoboruGameEngine {
         // RG-8: Mondays, hype claims ("the next X") re-read, grown, faded or settled; every club's voices may raise new ones
         // RG-9: the club's own staff write when they raise "the next X" about one of its young men (same step)
         step("regen.hype", () -> {
+            if (gameInstance.getCurrentGame().isCommitteeInCharge()) {
+                return; // FIX-START-HOLIDAY (D31): no talk of young men before the desk day (a minute of a 1965 start)
+            }
             com.rndmodgames.futtoboru.engine.regen.Hype.weekly(gameInstance.getCurrentGame(), newDate,
                     gameInstance.random());
             com.rndmodgames.futtoboru.engine.regen.HypeLetters.weekly(gameInstance.getCurrentGame(), newDate,
@@ -1623,6 +1639,9 @@ public class FuttoboruGameEngine {
             return;
         }
         
+        if (gameInstance.getCurrentGame().isCommitteeInCharge()) {
+            return; // FIX-START-HOLIDAY (D31): before the desk day the men keep their start ratings (no daily drift)
+        }
         Log.debug(Log.ENGINE_GAME, "FuttoboruGameEngine", "Updating player attributes daily...");
         
         int playersUpdated = 0;
@@ -1702,6 +1721,19 @@ public class FuttoboruGameEngine {
     }
     
     /**
+     * FIX-ARG-MONEY: the week's expense log line. The week and the balance are ledger figures, already in the club's
+     * book money ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), so they are written with
+     * {@code BookMoney.text}; {@link Money#format(BigDecimal)} reads engine pounds and turned an m$n figure into m$n a
+     * second time (River Plate's m$n 777,800 week read m$n 353 million, its m$n 12.9 million balance 5.9 billion).
+     */
+    static String expensesLine(Club club, BigDecimal week) {
+        return "Deducted weekly expenses: "
+                + com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, week) + " from " + club.getName()
+                + " (New balance: " + com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club,
+                        club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO) + ")";
+    }
+
+    /**
      * Calculate and deduct weekly expenses for all clubs (v1.0)
      * Expenses are calculated every 7 days and deducted from club balance
      */
@@ -1764,8 +1796,7 @@ public class FuttoboruGameEngine {
                 club.setSeasonExpenditure(club.getSeasonExpenditure().add(totalExpenses));
                 club.setMonthExpenditure(club.getMonthExpenditure().add(totalExpenses));
                 
-                Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "Deducted weekly expenses: " + Money.format(totalExpenses) + 
-                           " from " + club.getName() + " (New balance: " + Money.format(club.getClubBalance()) + ")");
+                Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", expensesLine(club, totalExpenses));
                 expensesCalculated++;
             }
             if (budgetManager != null) {
@@ -2104,8 +2135,11 @@ public class FuttoboruGameEngine {
         if (!matchesToSimulate.isEmpty() && com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS
                 .equals(simulator.engine().id())) {
             for (Match match : matchesToSimulate) {
-                if (com.rndmodgames.futtoboru.engine.foreign.QuickLeagues.playsQuick(game, match)) {
-                    day.quick.add(match); // LD-04: a quick league's AI match, on the instant result
+                if (game.isCommitteeInCharge() || com.rndmodgames.futtoboru.engine.foreign.QuickLeagues.playsQuick(game, match)) {
+                    // LD-04: a quick league's AI match, on the instant result; FIX-START-HOLIDAY (D31): so is every
+                    // match of a new career's close season before the desk day (AugustStart: the committee runs the
+                    // club, nobody watches; a 1965 April of world friendlies on the ECS engine took minutes)
+                    day.quick.add(match);
                     continue;
                 }
                 MatchSimulator.Prepared p = resultRecorder().isPlayable(match) ? simulator.prepare(match) : null;

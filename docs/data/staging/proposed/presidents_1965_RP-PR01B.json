@@ -1,0 +1,107 @@
+{
+  "_comment": "RP-PR01B: presidents covering 1965 for Primera A clubs not already staged in chairmen_RP-17c (Independiente Sande, Racing Saccol, San Lorenzo Soriva, Velez Amalfitani stand as there). person is null everywhere (no birth dates). Years only as printed; never matched on name + year. Not found (pages without a fetchable list or truncated): see RESEARCH.md.",
+  "rows": [
+    {
+      "club": "boca-juniors",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Alberto J. Armando",
+      "from": "1960",
+      "to": "1980",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Boca_Juniors_chairmen",
+        "https://en.wikipedia.org/wiki/Alberto_Armando",
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors"
+      ],
+      "confidence": "three-pages-agree",
+      "note": "Conflict RP-17c/PR-01a decided for Armando: en list prints one row covering 1965, 'Alberto J. Armando 1960-1980'; en bio prints terms 1954-1955 and 1960-1980; es list row 25 prints 1960-1980 (titles 1962/64/65 under his row). Miguel Zappino appears on the es list only as a line '(1960-1973)' under Armando's row with no role printed, and on no other fetched page (a web search found no page naming him): so no source prints Zappino as president. Decision rests on the printed rows, no inference about Zappino's role."
+    },
+    {
+      "club": "gimnasia-y-esgrima-la-plata",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Laureano Durán",
+      "from": "1957",
+      "to": "1967",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Gimnasia_y_Esgrima_La_Plata",
+        "https://en.wikipedia.org/wiki/Presidents_of_Club_de_Gimnasia_y_Esgrima_La_Plata"
+      ],
+      "confidence": "two-source",
+      "note": "es list and en list both print no. 50 'Dr. Laureano Durán' 1957 to 1967 (en is probably built from the same list; counted as two pages). Next row 51 Pedro Osvaldo Enrique Soria 1967-1968."
+    },
+    {
+      "club": "estudiantes-la-plata",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Mariano Mangano",
+      "from": "1960",
+      "to": "1970",
+      "source": [
+        "https://es.wikipedia.org/wiki/Presidentes_del_Club_Estudiantes_de_La_Plata"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia list row 'Mariano Mangano | 1960-1970'; years only, no month."
+    },
+    {
+      "club": "rosario-central",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Adolfo Boerio",
+      "from": "1965",
+      "to": "1968",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Rosario_Central"
+      ],
+      "confidence": "single-source",
+      "note": "es list: chronology 'Adolfo Boerio 1965/1968' but the name-by-name line prints 'Mandato: 1963-1968'; election table prints 1965 Boerio 61% v Federico Flynn 39%; Flynn's chronology row is 1951/1963 (name line 1951-1963); the page's own biography text is inconsistent on whether Boerio won in 1963 or 1965. Kept as printed in the chronology; the 1963 start is a page conflict. No president listed for 1964 in the chronology."
+    },
+    {
+      "club": "newells-old-boys",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Julio Cabanellas",
+      "from": "1963",
+      "to": "1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atlético_Newell's_Old_Boys"
+      ],
+      "confidence": "single-source",
+      "note": "Single es list. CONFLICT-BY-BOUNDARY: rows 'Julio Cabanellas 1963-1965' and 'Domingo Lucente 1965-1968' both include 1965; years only, so no source decides who held the post in 1965. Not decided."
+    },
+    {
+      "club": "newells-old-boys",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Domingo Lucente",
+      "from": "1965",
+      "to": "1968",
+      "source": [
+        "https://es.wikipedia.org/wiki/Presidentes_del_Club_Atlético_Newell's_Old_Boys"
+      ],
+      "confidence": "single-source",
+      "note": "See Cabanellas row: both printed ranges include 1965; not decided."
+    },
+    {
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Antonio Vespucio Liberti",
+      "from": "1960",
+      "to": "1967",
+      "source": [
+        "https://lapaginamillonaria.com/riverplate/Los-24-presidentes-de-River-20171217-0002.html",
+        "https://en.wikipedia.org/wiki/Antonio_Liberti"
+      ],
+      "confidence": "conflict",
+      "note": "CONFLICT kept, nothing decided. lapaginamillonaria list prints '1960-67 Antonio Vespucio Liberti' (then '1967 Roberto Llauro'); en bio infobox prints 'Years active 1933-35, 1938-40, 1943-52, 1960-67' but its own text says '1960-64, and finally 1966-69'. The es Wikipedia list prints 21 Liberti 1960-1964, then entry 22 for 1964-1967 with no name (RP-17c), then 23 Roberto Llauro 1967-68. So 1965 is either Liberti (two pages) or an unnamed entry 22 (es list)."
+    }
+  ]
+}

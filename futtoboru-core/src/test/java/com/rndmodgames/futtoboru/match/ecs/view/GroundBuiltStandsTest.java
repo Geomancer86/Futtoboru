@@ -91,6 +91,40 @@ class GroundBuiltStandsTest {
         assertEquals(4, bare.sections().size());
     }
 
+    /** FIX-VIEW-CROWD: a ground with no descriptor is drawn to its size: a 60,000 bowl is not a 5,000 field. */
+    @Test
+    void aGeneratedGroundGrowsWithItsCapacity() {
+        assertNull(GroundStands.forMatch(false, null, id -> null, ground("no-such-ground", 3000)),
+                "a small ground keeps the generic crowd");
+        Layout mid = GroundStands.forMatch(false, null, id -> null, ground("no-such-ground", 20_000));
+        Layout bowl = GroundStands.forMatch(false, null, id -> null, ground("no-such-ground", 60_500));
+        Layout small = GroundStands.generatedFor(ground("no-such-ground", 3000));
+        assertNotNull(mid);
+        assertNotNull(bowl);
+        assertEquals(1.0, sum(mid), 1e-9);
+        assertEquals(1.0, sum(bowl), 1e-9);
+        assertTrue(small.structures(Side.FAR).isEmpty());
+        assertEquals(Kind.GRANDSTAND, mid.structures(Side.FAR).get(0).kind);
+        for (Side end : new Side[] { Side.LEFT, Side.RIGHT }) {
+            assertEquals(Kind.STAND, bowl.structures(end).get(0).kind, "a bowl has stands behind the goals");
+        }
+        assertTrue(bowl.structures(Side.FAR).get(0).length > mid.structures(Side.FAR).get(0).length);
+        assertTrue(rowsOf(bowl, Side.FAR) > rowsOf(mid, Side.FAR), "deeper far side");
+        assertTrue(rowsOf(mid, Side.FAR) > rowsOf(small, Side.FAR));
+        assertTrue(rowsOf(bowl, Side.LEFT) > rowsOf(small, Side.LEFT), "deeper ends");
+        assertEquals(1, bowl.structures(Side.NEAR).get(0).depth, 1e-9, "the near line stays thin over the play");
+    }
+
+    private static int rowsOf(Layout l, Side side) {
+        int rows = 0;
+        for (Section s : l.sections()) {
+            if (s.side == side) {
+                rows = Math.max(rows, s.maxRows());
+            }
+        }
+        return rows;
+    }
+
     @Test
     void anAiClubsGroundReadsTheSameWay() {
         Stadium ai = ground("anfield", 20000 + 200, new GroundBuilt(GroundWorks.PRESS, "FAR", 1890, 200));

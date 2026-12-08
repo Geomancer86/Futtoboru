@@ -112,6 +112,23 @@ public class DarkStopsTests extends BaseTest {
     }
 
     @Test
+    void aEuropeanTieIsAFloodlitNightNeverStoppedForDusk() {
+        // FIX-CONTSLICE: the 19:30 tie of an unlit ground in April was stopped and replayed the next day
+        EngineTestWorld world = new EngineTestWorld(application, 2);
+        Match tie = fixture(world.club(0), world.club(1), DEC_1889.atTime(16, 0));
+        int before = 0;
+        int after = 0;
+        for (int i = 0; i < 100; i++) {
+            tie.setCompetitionKind(null);
+            before += DarkStops.decide(era(), tie, world.club(0), false, null, RandomSource.seeded(i)) > 0 ? 1 : 0;
+            tie.setCompetitionKind(com.rndmodgames.futtoboru.data.CompetitionKind.CONTINENTAL);
+            after += DarkStops.decide(era(), tie, world.club(0), false, null, RandomSource.seeded(i)) > 0 ? 1 : 0;
+        }
+        assertTrue(before > 50, "the same fixture is mostly stopped as a domestic one: " + before);
+        assertEquals(0, after, "a continental tie is never stopped for dusk");
+    }
+
+    @Test
     void theSameSeedStopsAtTheSameMinuteInBothEngines() {
         EngineTestWorld world = new EngineTestWorld(application, 2);
         Match match = world.leagueMatch(world.club(0), world.club(1));

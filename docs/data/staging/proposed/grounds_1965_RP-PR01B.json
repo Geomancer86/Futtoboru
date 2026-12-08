@@ -1,0 +1,42 @@
+{
+  "_comment": "RP-PR01B: stadium name/capacity for 1965 for three Primera A clubs where a new source type was read (see RESEARCH.md for every club searched). capacity null where no year-dated figure was printed.",
+  "rows": [
+    {
+      "club": "boca-juniors",
+      "ground": "estadio-alberto-j-armando",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/La_Bombonera",
+        "https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-la-bombonera"
+      ],
+      "note": "NAME for 1965: en infobox prints 'Estadio de Boca Juniors' for 1940-1986, then 'Estadio Camilo Cichero' 1986-2000, renamed Alberto J. Armando on 27 Dec 2000 (en text). City page (GCBA, 2013) prints 'Recien en 1986, La Bombonera tuvo un nombre oficial: Camilo Cichero', replaced 27 Dec 2000 by Alberto J. Armando: so the 1965 ground had no official name beyond 'Estadio de Boca Juniors' / La Bombonera, and 'Alberto J. Armando' is wrong for 1965. Capacity: none printed for 1950-1975 (en: second tier 1941, third tier completed 1953, no figures; GCBA '49.000' undated). 1996 aim 57,500. The ground slug is kept from RP-ARG65G; a 1965 name slug is a pack decision.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "racing-club-avellaneda",
+      "ground": "estadio-presidente-peron",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/El_Cilindro"
+      ],
+      "note": "NAME for 1965: not found. en page prints 'Presidente Peron' as the name given at the 1946-50 construction and no later name or renaming for 1955-1975 (no 1955 renaming printed). No capacity dated 1950-1975: only undated 'original capacity of 120,000' and approved 50,880 now; about 120,000 attendance on 1 Nov 1967 (match, not a capacity). Page-level search only; elgrafico/stadiumdb/racingclub.com.ar were dead and not retried.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "river-plate-buenos-aires",
+      "ground": "estadio-monumental-antonio-vespucio-liberti",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://www.cronista.com/informacion-gral/la-historia-de-la-cancha-de-river-como-era-el-estadio-monumental-60-anos-atras"
+      ],
+      "note": "Cronista (3 Sep 2024) prints 'con una capacidad para 68.000 espectadores para ese entonces' for the article's 'hace 60 anos' (about 1964) but states no year, so capacity stays null (the year would be inferred). A photo caption dates an image 1962. Name: the Liberti name came 'desde fines de 1979' (search summary of a Liberti page, not fetched here): not used; 1965 name not confirmed on a fetched page.",
+      "floodlightsFrom": null
+    }
+  ]
+}

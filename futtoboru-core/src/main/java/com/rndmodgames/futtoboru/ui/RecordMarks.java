@@ -3,10 +3,12 @@ package com.rndmodgames.futtoboru.ui;
 import java.util.Collection;
 import java.util.function.Predicate;
 
+import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Stadium;
-import com.rndmodgames.futtoboru.engine.grounds.GroundHistory;
+import com.rndmodgames.futtoboru.engine.grounds.GroundEstimates;
 import com.rndmodgames.futtoboru.system.GameOptions;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
@@ -89,21 +91,38 @@ public final class RecordMarks {
 
     /** @return true when the ground's capacity rests on a placeholder or estimate (or on no record at all) */
     public static boolean capacityEstimated(GameData data, Stadium ground, boolean enabled) {
+        return groundEstimated(data, ground, GroundEstimates.CAPACITY, enabled);
+    }
+
+    /** HON-a: @return true when the ground's {@code field} (capacity, value, landValue, annualRent) is a game estimate */
+    public static boolean groundEstimated(GameData data, Stadium ground, String field, boolean enabled) {
         if (!enabled || data == null || ground == null || ground.getDataId() == null) {
             return false;
         }
-        DataRecord record = data.get(GameData.GROUND, ground.getDataId());
-        if (record == null) {
-            return false;
+        return GroundEstimates.estimated(data.get(GameData.GROUND, ground.getDataId()), field,
+                GroundEstimates.startYear(data));
+    }
+
+    /** HON-a: @return true when the ground's record gate in the data is an estimate */
+    public static boolean recordGateEstimated(GameData data, Stadium ground, boolean enabled) {
+        return enabled && data != null && ground != null && ground.getDataId() != null
+                && GroundEstimates.recordGateEstimated(data.get(GameData.GROUND, ground.getDataId()));
+    }
+
+    /** HON-a: @return the muted "estimated" label with the reason {@code whyKey} on hover */
+    public static VisLabel estimated(String whyKey) {
+        return muted("record_estimated", ESTIMATED_NAME, whyKey);
+    }
+
+    /** HON-a: @return {@code value} with the {@code mark} beside it (just {@code value} when the mark is null) */
+    public static Actor beside(Actor value, VisLabel mark) {
+        if (mark == null) {
+            return value;
         }
-        if (record.integer("capacity") == null && GroundHistory.of(record).steps().isEmpty()) {
-            return true; // the default ground capacity (placeholder, D30) stands in
-        }
-        String confidence = null;
-        for (GroundHistory.Step s : GroundHistory.of(record).steps()) {
-            confidence = s.confidence(); // the latest step (the start season's, as a career starts there)
-        }
-        return Provenance.GUESS.equals(confidence) || "estimate".equals(confidence);
+        VisTable row = new VisTable();
+        row.add(value).left();
+        row.add(mark).padLeft(UiTheme.space("xs")).left();
+        return row;
     }
 
     /** @return the muted "estimated" label */

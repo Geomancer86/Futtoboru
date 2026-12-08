@@ -54,9 +54,13 @@ public final class NewCareerChoices {
         return deskPresetPicked;
     }
 
-    /** POL-18: the preset the career starts on: the picked one, else the one of the start rung */
+    /**
+     * POL-18: the preset the career starts on: the picked one, else the one of the start rung. FIX-DEV7: a pick the
+     * rung does not offer (the manager's desk, then a secretary's start) falls back to the rung's own.
+     */
     public com.rndmodgames.futtoboru.engine.inbox.DeskPreset deskPresetFor(String rung) {
-        return deskPresetPicked ? deskPreset : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.forRung(rung);
+        return deskPresetPicked && com.rndmodgames.futtoboru.engine.inbox.DeskPreset.offered(rung).contains(deskPreset)
+                ? deskPreset : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.forRung(rung);
     }
 
     public NewCareerChoices deskPreset(com.rndmodgames.futtoboru.engine.inbox.DeskPreset preset) {
@@ -74,6 +78,18 @@ public final class NewCareerChoices {
 
     public NewCareerChoices startDate(StartDate start) {
         this.startDate = start != null ? start : StartDate.DEFAULT;
+        return this;
+    }
+
+    /** FIX-START-HOLIDAY: told each day of the close season played before the desk day (not a choice: a listener) */
+    private StartProgress progress = StartProgress.NONE;
+
+    public StartProgress progress() {
+        return progress;
+    }
+
+    public NewCareerChoices progress(StartProgress listener) {
+        this.progress = listener != null ? listener : StartProgress.NONE;
         return this;
     }
 

@@ -104,6 +104,7 @@ class Carry90RolloverTests extends BaseTest {
         built(null);
         PlayerBot.Strategy s = new PlayerBot.Strategy();
         s.clubDataId = "preston-north-end";
+        s.alsoCountries = List.of("ireland"); // DC-03c: a league founds only for a ticked country
         SaveGame g = PlayerBot.newGame(1888L, s).game();
         DatabaseLoader db = DatabaseLoader.getInstance();
         LocalDateTime founded = LocalDateTime.of(1890, 3, 14, 0, 0);

@@ -480,6 +480,8 @@ SPECS = {
                "capacity": ("int", False), "value": ("num", False), "description": ("str", False),
                "landValue": ("num", False), "ownedByClub": ("bool", False), "annualRent": ("num", False),
                "sources": ("strs", True), "notes": ("str", False),
+               # HON-a (D82 Q-7): the figures that are game estimates (capacity, value, landValue, annualRent)
+               "estimates": ("strs", False),
                # GRD-01 (D61 F4): a ground through time (DATA_MODEL.md "Grounds through time"); all optional
                "capacityHistory": ("list:ground_capacity", False), "works": ("list:ground_work", False),
                "recordGate": ("obj:ground_record", False), "closed": ("obj:ground_closed", False),

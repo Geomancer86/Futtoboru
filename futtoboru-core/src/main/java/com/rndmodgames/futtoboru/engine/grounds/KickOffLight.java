@@ -96,7 +96,7 @@ public final class KickOffLight {
     /** The light of an unplayed fixture at its ground; null for a played one or an exhibition night. */
     public static Reading of(AtmosphereEra era, SaveGame game, Match match) {
         if (game == null || match == null || Boolean.TRUE.equals(match.getIsPlayed()) || match.getExhibition() != null
-                || match.getHomeClubId() == null) {
+                || match.isContinental() || match.getHomeClubId() == null) {
             return null;
         }
         Club home = game.getClubById(match.getHomeClubId());

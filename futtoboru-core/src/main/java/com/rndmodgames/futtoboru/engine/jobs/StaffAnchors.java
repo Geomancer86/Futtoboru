@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
@@ -43,7 +44,25 @@ public final class StaffAnchors {
             String incomingName) {
     }
 
+    /** Posts that are the club's committee president rather than a staff profession (the role names a data file may use). */
+    private static final java.util.Set<String> CHAIRMAN_ROLES = java.util.Set.of("chairman", "president");
+
     private StaffAnchors() {
+    }
+
+    /** @return true when the post is the club's chairman/president (the committee's president, not a staff profession) */
+    public static boolean isChairmanRole(String role) {
+        return role != null && CHAIRMAN_ROLES.contains(role);
+    }
+
+    /** @return true when an anchor naming this post does something: a chairman post, or a known profession */
+    public static boolean handles(String role) {
+        if (isChairmanRole(role)) {
+            return true;
+        }
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        Profession p = role == null || db == null ? null : db.getProfessionByDataId(role);
+        return p != null;
     }
 
     /** The day's anchors, before the day's matches (a Historical career only). */
@@ -88,6 +107,10 @@ public final class StaffAnchors {
                 continue;
             }
             Club club = club(game, a.club());
+            if (isChairmanRole(a.role())) {
+                chairman(game, club, a, people, now);
+                continue;
+            }
             Profession post = db.getProfessionByDataId(a.role());
             Person in = a.incoming() == null ? null : people.apply(a.incoming());
             String why = club == null ? "the club is not in this save"
@@ -129,6 +152,44 @@ public final class StaffAnchors {
             Log.info(Log.ENGINE_JOBS, "StaffAnchors", "anchor " + a.id() + ": " + club.getName() + " " + a.role() + " "
                     + (holder != null ? name(holder) : "(vacant)") + " to " + name(in));
             news(game, now, post, club, holder, in);
+        }
+    }
+
+    /**
+     * A chairman/president anchor: on its day the club's committee president becomes the incoming man (his person
+     * record when the data has it, else the name on the anchor). The player's club too: a board changes its chairman
+     * without the manager's say. Nothing else about the committee changes.
+     */
+    private static void chairman(SaveGame game, Club club, Anchor a, Function<String, Person> people, LocalDateTime now) {
+        CommitteeMember president = club == null || club.getCommittee() == null ? null
+                : club.getCommittee().member(CommitteeMember.PRESIDENT);
+        Person in = a.incoming() == null ? null : people.apply(a.incoming());
+        String first = in != null ? in.getName() : null;
+        String last = in != null ? in.getLastname() : null;
+        if (last == null && a.incomingName() != null) {
+            String n = a.incomingName().trim();
+            int cut = n.lastIndexOf(' ');
+            first = cut < 0 ? null : n.substring(0, cut);
+            last = cut < 0 ? n : n.substring(cut + 1);
+        }
+        String why = club == null ? "the club is not in this save"
+                : president == null ? "the club has no committee president" : last == null ? "no incoming name" : null;
+        if (why != null) {
+            Log.info(Log.ENGINE_JOBS, "StaffAnchors", "anchor " + a.id() + " skipped: " + why);
+            return;
+        }
+        String before = president.getFullName();
+        president.setName(first);
+        president.setLastname(last);
+        if (in != null && in.getBirthDate() != null) {
+            president.setBirthYear(in.getBirthDate().getYear());
+        }
+        Log.info(Log.ENGINE_JOBS, "StaffAnchors", "anchor " + a.id() + ": " + club.getName() + " " + a.role() + " "
+                + before + " to " + president.getFullName());
+        if (game.getCurrentClub() != null && club != game.getCurrentClub()) {
+            add(game, now, LanguageModLoader.getValue("staff_anchor_title"), LanguageModLoader.format(
+                    "staff_anchor_changed", club.getName(), LanguageModLoader.getValue("committee_role_president"),
+                    before, president.getFullName()));
         }
     }
 

@@ -579,12 +579,15 @@ public final class MatchWatchView {
         }
     }
 
-    /** MATCH-UX-9: the gate on record, else the gate model's expected figure (what the result will be near), never the stale input. */
+    /**
+     * MATCH-UX-9, FIX-VIEW-CROWD: the gate the result records (a match shown again: its recorded attendance), never the
+     * tickets sold so far that sit on the match before kick-off.
+     */
     private int expectedGate(com.rndmodgames.futtoboru.system.SaveGame currentGame) {
-        if (match.getAttendance() != null && match.getAttendance() > 0) {
-            return match.getAttendance();
+        int n = session.gate();
+        if (n <= 0) {
+            n = com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.expectedGate(currentGame, match, homeClub);
         }
-        int n = com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.expectedGate(currentGame, match, homeClub);
         return n > 0 ? n : CrowdSystem.DEFAULT_ATTENDANCE;
     }
 

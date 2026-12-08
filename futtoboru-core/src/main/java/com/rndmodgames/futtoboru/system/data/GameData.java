@@ -542,6 +542,8 @@ public class GameData {
         spec("ground", "id", "str!", "name", "str!", "opened", "int", "capacity", "int", "value", "num",
                 "description", "str", "landValue", "num", "ownedByClub", "bool", "annualRent", "num",
                 "sources", "strs!", "notes", "str",
+                // HON-a (D82 Q-7): the figures that are game estimates (capacity, value, landValue, annualRent)
+                "estimates", "strs",
                 // GRD-01 (D61 F4): a ground through time (docs/DATA_MODEL.md); all optional
                 "capacityHistory", "list:ground_capacity", "works", "list:ground_work", "recordGate", "obj:ground_record",
                 "closed", "obj:ground_closed", "floodlights", "obj:ground_floodlights");
@@ -1013,6 +1015,8 @@ public class GameData {
 
     /** Every record read, in load order (live or not). */
     private final List<DataRecord> loaded = new ArrayList<>();
+    /** FIX-START-HOLIDAY: {@link #loaded} by kind, in load order ({@link #all} ran over every record on each call). */
+    private final Map<String, List<DataRecord>> loadedByKind = new HashMap<>();
     /** kind -> lower-case id -> live record. */
     private final Map<String, Map<String, DataRecord>> ids = new HashMap<>();
     /** kind -> lower-case id -> where, of every record read (broken ones too), to report duplicates. */
@@ -1159,8 +1163,8 @@ public class GameData {
     /** @return the live records of a kind (e.g. {@link #CLUB}) in load order */
     public List<DataRecord> all(String kind) {
         List<DataRecord> out = new ArrayList<>();
-        for (DataRecord r : loaded) {
-            if (r.live && kind.equals(r.kind) && (r.parent == null || r.parent.live)) {
+        for (DataRecord r : loadedByKind.getOrDefault(kind, Collections.emptyList())) {
+            if (r.live && (r.parent == null || r.parent.live)) {
                 out.add(r);
             }
         }
@@ -1286,6 +1290,18 @@ public class GameData {
             }
             out.put(person, best);
             held.merge(best, 1, Integer::sum);
+        }
+        return out;
+    }
+
+    /** FIX-CB65: the men (canonical person ids) whose squad position is a {@code placeholder}, not a sourced word */
+    public java.util.Set<String> placeholderPositions(DataRecord squad) {
+        java.util.Set<String> out = new java.util.HashSet<>();
+        for (Map.Entry<String, JsonValue> e : squadTable(squad, "positions").entrySet()) {
+            String person = resolve(PERSON, e.getKey());
+            if (person != null && "placeholder".equals(e.getValue().getString("source", null))) {
+                out.add(person);
+            }
         }
         return out;
     }
@@ -2354,6 +2370,9 @@ public class GameData {
     /** Checks a record and registers it (a broken record is reported and left out). */
     private void addRecord(DataRecord r) {
         loaded.add(r);
+        if (r.kind != null) {
+            loadedByKind.computeIfAbsent(r.kind, k -> new ArrayList<>()).add(r);
+        }
         boolean ok = checkRecord(r.json, r.spec, r.where, r);
         String rid = r.kind != null && r.json.isObject() ? r.json.getString("id", null) : null;
         if (rid != null) {

@@ -124,6 +124,17 @@ class MatchSightTest {
         assertTrue(s.foggy() && !s.darkZones().isEmpty());
     }
 
+    /** FIX-CONTSLICE-b: a European tie at 19:30 is a floodlit night, however unlit the ground; the domestic one dusks. */
+    @Test
+    void aContinentalTieHasNoDuskWindow() {
+        LocalDateTime april = LocalDateTime.of(1966, 4, 13, 19, 30);
+        MatchFixture domestic = fixture(april, CLEAR, null);
+        assertTrue(input(domestic).sight().dusky(), "the same evening fixture, domestic, runs into the dusk");
+        Sight tie = input(domestic.withContinental(true)).sight();
+        assertFalse(tie.dusky(), tie.toString());
+        assertTrue(tie.clear(), "fog and lamps are read as before");
+    }
+
     /**
      * ENG-SIGHT-c: a late kick-off in midwinter runs into the gloom (the darkness stop's own light); the sides read it
      * from its minute (perception does not: dusk alone leaves sight clear). An autumn afternoon ends in the light, and a

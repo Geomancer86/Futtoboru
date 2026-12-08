@@ -483,14 +483,23 @@ class NewCareerScreenLayoutTest extends BaseTest {
                     new com.rndmodgames.futtoboru.engine.club.StartPost.Card("manager", "Manager", "")));
             assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY, NewCareerScreen.shownDesk(
                     screen.choices(), new com.rndmodgames.futtoboru.engine.club.StartPost.Card("secretary", "Secretary", "")));
+            // FIX-DEV7: the manager's desk is offered on the manager rung only; a stale pick falls back to the rung's
+            assertFalse(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.offered("secretary").contains(manager));
+            assertTrue(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.offered("manager").contains(manager));
+            assertFalse(screen.offeredDesks().contains(manager), "the 1888-89 default start is a secretary's");
+            screen.choices().deskPreset(manager);
+            assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY, NewCareerScreen.shownDesk(
+                    screen.choices(), new com.rndmodgames.futtoboru.engine.club.StartPost.Card("secretary", "Secretary", "")));
+            screen.choices().deskPreset(null);
             screen.buildStepNow(NewCareerScreen.START, false);
             assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue(
                     com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY.whyKey()),
                     ((com.badlogic.gdx.scenes.scene2d.ui.Label) screen.stage().getRoot().findActor("desk-why")).getText().toString());
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
-                for (com.rndmodgames.futtoboru.engine.inbox.DeskPreset p
-                        : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.values()) {
-                    screen.pickDesk(p.ordinal());
+                List<com.rndmodgames.futtoboru.engine.inbox.DeskPreset> offered = screen.offeredDesks();
+                for (int i = 0; i < offered.size(); i++) {
+                    com.rndmodgames.futtoboru.engine.inbox.DeskPreset p = offered.get(i);
+                    screen.pickDesk(i);
                     screen.buildStepNow(NewCareerScreen.START, false);
                     String where = size[0] + "x" + size[1] + " desk " + p.id();
                     assertFits(screen.stage(), size, where, false);

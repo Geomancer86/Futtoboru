@@ -62,7 +62,9 @@ public class PeriodWordsGuardTest {
             "player_sub_", "SUB-06: a man's substitute appearances, shown only when he has any (1965-66 on)",
             "mgr12_", "MGR-12: the Argentine entrenador lever and the comision, not in an English 1888-1900 career",
             "staff_posts_", "MGR-09: names the later posts to say that no club keeps them yet (true in 1888)",
-            "tip_shape_", "TAC65-02: the 1958-70 shapes, offered (and shown) only from 1958 (TacticWords hides them)");
+            "tip_shape_", "TAC65-02: the 1958-70 shapes, offered (and shown) only from 1958 (TacticWords hides them)",
+            "watch_sub_count", "MATCH-UX-5: the Substitute button's count and why, hidden when the side has no bench (before 1965)",
+            "view_subs_caption", "VIEW-SUBS: the viewer's caption of a substitution, which no match before 1965 has");
 
     /** A key that may keep a banned word, and why. */
     private static final Map<String, String> EXCEPTIONS = Map.ofEntries(
@@ -106,7 +108,9 @@ public class PeriodWordsGuardTest {
             Map.entry("watch_sub_why_no_substitutes", "TAC65-09: the Substitute button's why line, hidden before 1965"),
             Map.entry("tac_counter_shape_fourtwofour", "TAC65-03: a 1958-70 shape step, hidden before 1958 (TacticWords)"),
             Map.entry("tac_does_shape_fourfourtwo", "TAC65-03: a 1958-70 shape step, hidden before 1958 (TacticWords)"),
-            Map.entry("tac_does_shape_catenaccio", "TAC65-03: a 1958-70 shape step, hidden before 1958 (TacticWords)"));
+            Map.entry("tac_does_shape_catenaccio", "TAC65-03: a 1958-70 shape step, hidden before 1958 (TacticWords)"),
+            Map.entry("stats_subs", "INST-PAR: the stats row shows only once a substitute came on (MatchStats.shown, 1965 on)"),
+            Map.entry("newcareer_desk_manager", "FIX-DEV7: offered only to a start on the manager rung (DeskPreset.offered)"));
 
     private static final Pattern ERA_YEAR = Pattern.compile("^era\\.[a-z]+-(\\d{4})-");
 

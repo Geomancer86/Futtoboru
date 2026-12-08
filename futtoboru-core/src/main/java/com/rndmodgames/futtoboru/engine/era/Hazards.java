@@ -32,7 +32,6 @@ import com.rndmodgames.futtoboru.engine.season.Ageing;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
 import com.rndmodgames.futtoboru.engine.finances.BudgetManager;
-import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.officials.Official;
 import com.rndmodgames.futtoboru.engine.officials.OfficialsPool;
 import com.rndmodgames.futtoboru.engine.temporal.Postponements;
@@ -492,7 +491,7 @@ public final class Hazards {
                     club.getCommittee().getMembers().remove(t);
                 }
             }
-            v.append(";lost=").append(Money.format(lost).replaceAll("[;=]", " "));
+            v.append(";lost=").append(com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, lost).replaceAll("[;=]", " "));
         }
         default -> {
         }

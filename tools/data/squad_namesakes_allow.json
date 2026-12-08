@@ -1,0 +1,16 @@
+{
+  "pairs": [],
+  "pending": [
+    {
+      "ids": [
+        "andy-bowman-1934",
+        "andrew-bowman-u"
+      ],
+      "why": "unresolved: Andy Bowman (Wikidata) vs Andrew Bowman (H08 line-up, Hamilton 1965-66): no source ties or separates them; not merged (no name matching), kept visible here",
+      "sources": [
+        "https://www.wikidata.org/wiki/Q4760453",
+        "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+      ]
+    }
+  ]
+}

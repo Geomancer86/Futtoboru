@@ -13,6 +13,7 @@ import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.badlogic.gdx.scenes.scene2d.utils.ClickListener;
 import com.badlogic.gdx.utils.Timer;
 import com.kotcrab.vis.ui.widget.BusyBar;
+import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisSelectBox;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
@@ -334,6 +335,22 @@ public class MainGameMenuTable extends VisTable {
 
         //
         add(rightMenu).expandX().right();
+
+        // POL-26: why Continue stopped, one line under the bar's right half; a click opens its item
+        row();
+        stopLine.setAlignment(com.badlogic.gdx.utils.Align.right);
+        stopLine.setEllipsis(true);
+        stopLine.setColor(UiTheme.color("state.warning"));
+        stopLine.setName("stop-line");
+        stopLine.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                openStopItem();
+            }
+        });
+        stopCell = add(stopLine).colspan(2).growX().minWidth(com.badlogic.gdx.scenes.scene2d.ui.Value.zero).right()
+                .height(com.badlogic.gdx.scenes.scene2d.ui.Value.zero);
+        stopLine.setVisible(false);
 
         // U-20h: the ranks of the bar's buttons (the walker gives every other widget the theme)
         dateTimeWidget.dress(skin);
@@ -664,6 +681,7 @@ public class MainGameMenuTable extends VisTable {
         // get next action from game engine
         refreshFacts(); // DESK-02: a day, a match or a draw may change the balance or the next fixture
         refreshOwnerLine(); // MGR-03: a day may bring his club to a new rung
+        refreshStopLine(); // POL-26
         int nextGameAction = ((Futtoboru)(game)).getGameEngine().getNextGameAction();
         
         Log.info(Log.UI_MENU, "SETTING NEXT GAME ACTION BUTTON: " + nextGameAction);
@@ -1269,9 +1287,22 @@ public class MainGameMenuTable extends VisTable {
         if (!beginBusy()) {
             return;
         }
+        clearStopLine();
         continueGameButton.setDisabled(true);
         startFailsafeTimer();
-        continueGame();
+        // POL-26: a single day that brings something new says so too (a letter to answer, the match day), no toast
+        final java.util.Set<Object> before = ((Futtoboru) game).getGameEngine().attentionSnapshot();
+        continueGame(() -> {
+            try {
+                AutoAdvanceStop stop = ((Futtoboru) game).getGameEngine().autoAdvanceStopReason(before);
+                if (stop != null) {
+                    setStopLine(stop);
+                }
+            } catch (RuntimeException e) {
+                Log.warn(Log.UI_MENU, "MainGameMenuTable", "stop line: " + e.getMessage());
+            }
+            return false;
+        });
     }
 
     /**
@@ -1396,6 +1427,7 @@ public class MainGameMenuTable extends VisTable {
         autoAdvancing = true;
         autoStopRequested = false;
         autoDays = 0;
+        clearStopLine();
         autoBaseline = ((Futtoboru) game).getGameEngine().attentionSnapshot();
         com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
         awayStart = save != null && save.getGameDate() != null ? AwaySummary.start(save) : null; // DESK-01c
@@ -1457,17 +1489,107 @@ public class MainGameMenuTable extends VisTable {
         } else if (toaster != null) {
             toaster.accept(stop.text());
         }
-        if (stop.kind() == AutoAdvanceStop.Kind.REPLY_NEEDED && stop.letter() != null && mainMenuManager != null) {
-            mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
-            Timer.schedule(new Timer.Task() { // after the inbox has been shown, as the draw letter does
-                @Override
-                public void run() {
-                    com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inbox = mainMenuManager.getInboxScreenTable();
-                    if (inbox != null) {
-                        inbox.selectMessage(stop.letter());
-                    }
+        setStopLine(stop); // POL-26: the reason stays on the bar, one click from its item
+        if (stop.kind() == AutoAdvanceStop.Kind.REPLY_NEEDED && stop.letter() != null) {
+            openLetter(stop.letter());
+        }
+    }
+
+    /** the inbox with {@code letter} selected */
+    private void openLetter(com.rndmodgames.futtoboru.data.Message letter) {
+        if (mainMenuManager == null) {
+            return;
+        }
+        mainMenuManager.setActiveMainScreen(GameScreenId.INBOX);
+        Timer.schedule(new Timer.Task() { // after the inbox has been shown, as the draw letter does
+            @Override
+            public void run() {
+                com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inbox = mainMenuManager.getInboxScreenTable();
+                if (inbox != null) {
+                    inbox.selectMessage(letter);
                 }
-            }, 0.1f);
+            }
+        }, 0.1f);
+    }
+
+    // ---------------------------------------------------------------------------- POL-26: the stop line
+
+    /** the line under the bar's buttons: why Continue stopped; a click opens the item (hidden when empty) */
+    private final VisLabel stopLine = new VisLabel();
+    private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisLabel> stopCell;
+    private AutoAdvanceStop shownStop;
+
+    /** POL-26: shows why Continue stopped, in the stop's words, as a line that opens its item. */
+    public void setStopLine(AutoAdvanceStop stop) {
+        if (stop == null || stop.kind() == AutoAdvanceStop.Kind.PLAYER || stop.kind() == AutoAdvanceStop.Kind.DAY_CAP) {
+            clearStopLine();
+            return;
+        }
+        shownStop = stop;
+        stopLine.setText(stop.text());
+        stopLine.setVisible(true);
+        stopCell.height(com.badlogic.gdx.scenes.scene2d.ui.Value.prefHeight);
+        invalidateHierarchy();
+    }
+
+    /** POL-26: the stop line goes (a new run starts, or the item was dealt with). */
+    public void clearStopLine() {
+        shownStop = null;
+        stopLine.setText("");
+        stopLine.setVisible(false);
+        if (stopCell != null) {
+            stopCell.height(com.badlogic.gdx.scenes.scene2d.ui.Value.zero);
+        }
+        invalidateHierarchy();
+    }
+
+    /** the stop line's words, or null when none shows (tests) */
+    public String stopLineText() {
+        return shownStop == null ? null : stopLine.getText().toString();
+    }
+
+    /** the stop line actor (tests) */
+    public Actor stopLineActor() {
+        return stopLine;
+    }
+
+    /** POL-26: a click on the stop line: the letter in the inbox, the match preview, the draw. */
+    public void openStopItem() {
+        AutoAdvanceStop stop = shownStop;
+        if (stop == null || busy.busy() || autoAdvancing || mainMenuManager == null) {
+            return;
+        }
+        if (stop.letter() != null) {
+            openLetter(stop.letter());
+        } else if (stop.kind() == AutoAdvanceStop.Kind.MATCH_DAY) {
+            matchPreview();
+        } else if (stop.kind() == AutoAdvanceStop.Kind.DRAW) {
+            pressPrimary();
+        }
+    }
+
+    /** the line goes once what it names is dealt with: an answered or read letter, a draw seen, a match played */
+    private void refreshStopLine() {
+        if (shownStop == null) {
+            return;
+        }
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Message letter = shownStop.letter();
+        boolean over;
+        if (save == null) {
+            over = true;
+        } else if (letter != null) {
+            over = Boolean.TRUE.equals(letter.getIsDeleted()) || (shownStop.kind() == AutoAdvanceStop.Kind.REPLY_NEEDED
+                    ? save.getGameDate() == null || !com.rndmodgames.futtoboru.engine.messages.ReplyMarks.awaiting(save,
+                            letter, save.getGameDate().toLocalDate())
+                    : Boolean.TRUE.equals(letter.getIsRead()));
+        } else {
+            int next = ((Futtoboru) game).getGameEngine().getNextGameAction();
+            over = shownStop.kind() == AutoAdvanceStop.Kind.DRAW ? next != FuttoboruGameEngine.DRAW_ACTION
+                    : shownStop.kind() == AutoAdvanceStop.Kind.MATCH_DAY && next == FuttoboruGameEngine.CONTINUE_GAME_ACTION;
+        }
+        if (over) {
+            clearStopLine();
         }
     }
 
