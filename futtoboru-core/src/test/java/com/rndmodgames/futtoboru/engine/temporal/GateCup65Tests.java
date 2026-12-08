@@ -99,13 +99,21 @@ class GateCup65Tests extends BaseTest {
         match.setMatchType(Match.CUP_MATCH);
         match.setMatchDateTime(LocalDateTime.of(1965, 6, 6, 15, 0));
         BigDecimal gate = new BigDecimal("10");
-        assertEquals(gate, new MatchScheduler(application).bookGateShares(match, home, away, gate),
-                "Argentina has no cup rule: the home club keeps the gate");
-        Match league = world.leagueMatch(home, away);
-        league.setMatchDateTime(LocalDateTime.of(1965, 6, 13, 15, 0));
-        new MatchScheduler(application).bookGateShares(league, home, away, gate);
-        assertEquals(0, new BigDecimal("11.45").compareTo(entry(home, league).getLeagueLevy()),
-                "levy in m$n (10% of 10 pounds)");
+        // FX-ARG (D82): the m$n table has rows from 1881, so the books convert at the match's 1965 rate (m$n 172 per
+        // US$ x US$ 2.80 per pound = 481.6, fx-ars-mn-1965-01-01), not the 1888 default day's era 11.45
+        java.time.LocalDate before = com.rndmodgames.futtoboru.engine.finances.BookMoney.day();
+        com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(java.time.LocalDate.of(1965, 6, 6));
+        try {
+            assertEquals(gate, new MatchScheduler(application).bookGateShares(match, home, away, gate),
+                    "Argentina has no cup rule: the home club keeps the gate");
+            Match league = world.leagueMatch(home, away);
+            league.setMatchDateTime(LocalDateTime.of(1965, 6, 13, 15, 0));
+            new MatchScheduler(application).bookGateShares(league, home, away, gate);
+            assertEquals(0, new BigDecimal("481.60").compareTo(entry(home, league).getLeagueLevy()),
+                    "levy in m$n (10% of 10 pounds, at the 1965 rate)");
+        } finally {
+            com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(before);
+        }
     }
 
     @Test

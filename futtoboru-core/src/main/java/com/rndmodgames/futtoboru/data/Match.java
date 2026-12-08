@@ -284,6 +284,9 @@ public class Match implements Serializable {
     /** ENG-DARKSTOP: the score ("2-1", home first) when the last void meeting was stopped; null: none. */
     private String darkVoidScore;
 
+    /** POL-DARKGATE: the stopped meeting's gate and the home club's choice about it; null: none. */
+    private DarkGate darkGate;
+
     /**
      * POST-01: the day the fixture was first fixed for, when a frozen or flooded ground postponed it (the match date
      * is then the rearranged day); null: never postponed, an older save.
@@ -1096,6 +1099,14 @@ public class Match implements Serializable {
 
     public void setDarkVoidScore(String darkVoidScore) {
         this.darkVoidScore = darkVoidScore;
+    }
+
+    public DarkGate getDarkGate() {
+        return darkGate;
+    }
+
+    public void setDarkGate(DarkGate darkGate) {
+        this.darkGate = darkGate;
     }
 
     public LocalDateTime getPostponedFrom() {

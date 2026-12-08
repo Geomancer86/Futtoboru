@@ -283,6 +283,8 @@ public class MatchScheduler {
                 
                 // WEATHER-01: a ground the secretary chose to play on while frozen or sodden keeps some of the crowd away
                 attendanceMultiplier *= GroundCalls.crowdFactor(scheduled);
+                // POL-KICKOFF-LIGHT: an earlier friendly kick-off beats the dusk but the works are not out
+                attendanceMultiplier *= com.rndmodgames.futtoboru.engine.grounds.KickOffLight.crowdFactor(scheduled);
 
                 int maxPerDay = (int)(baseMaxPerDay * attendanceMultiplier);
                 
@@ -327,13 +329,15 @@ public class MatchScheduler {
                  *          were open and the limits aren set in stone (standing people)
                  */
                 // GATE-02: the season-ticket holders would have bought on these days; they come free on the day
-                int holders = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(club, scheduled);
+                // POL-DARKGATE: the stopped meeting's crowd come back to its replay on their pass-out checks, free
+                int holders = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(club, scheduled)
+                        + com.rndmodgames.futtoboru.engine.finances.DarkGates.checksAt(club, scheduled);
                 if (holders > 0) {
                     randomTickets = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.payingToday(randomTickets,
                             holders, daysUntilMatch);
                     if (daysUntilMatch == 0) {
-                        scheduled.setAttendance(Math.min(ground.getCapacity(), scheduled.getAttendance() + holders));
-                        randomTickets = Math.max(0, Math.min(randomTickets, ground.getCapacity() - scheduled.getAttendance()));
+                        scheduled.setAttendance(Math.min(capacity, scheduled.getAttendance() + holders));
+                        randomTickets = Math.max(0, Math.min(randomTickets, capacity - scheduled.getAttendance()));
                     }
                 }
                 scheduled.setAttendance(scheduled.getAttendance() + randomTickets);

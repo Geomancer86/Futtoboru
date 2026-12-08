@@ -158,9 +158,19 @@ class AdmissionTablesTests extends BaseTest {
         away.setClubBalance(BigDecimal.ZERO);
         Match match = world.leagueMatch(home, away);
         match.setMatchDateTime(LocalDateTime.of(1965, 6, 6, 15, 0));
-        BigDecimal kept = new MatchScheduler(application).bookGateShares(match, home, away, new BigDecimal("10"));
+        // FX-ARG (D82): the books convert at the game's day, and the m$n table now has rows from 1881, so the day is
+        // the match's 1965 (m$n 172 per US$ x US$ 2.80 per pound = 481.6, exchange_rates.json fx-ars-mn-1965-01-01),
+        // no longer the 1888 default day that read the era 11.45
+        LocalDate before = BookMoney.day();
+        BookMoney.useDay(LocalDate.of(1965, 6, 6));
+        BigDecimal kept;
+        try {
+            kept = new MatchScheduler(application).bookGateShares(match, home, away, new BigDecimal("10"));
+        } finally {
+            BookMoney.useDay(before);
+        }
         assertEquals(0, new BigDecimal("9").compareTo(kept));
-        assertEquals(0, new BigDecimal("11.45").compareTo(entry(home, match).getLeagueLevy()), "£1 = m$n 11.45");
+        assertEquals(0, new BigDecimal("481.60").compareTo(entry(home, match).getLeagueLevy()), "£1 = m$n 481.60 in 1965");
         assertEquals(0, BigDecimal.ZERO.compareTo(away.getClubBalance()));
     }
 
