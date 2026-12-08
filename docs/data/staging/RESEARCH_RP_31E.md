@@ -29,3 +29,8 @@ Chester Report: Ball 100,000 (Everton, 1966), England 95,000 (Spurs), Stepney 52
 
 ## Dead this pass
 Papers Past (search hits only, not fetched), Southport Central (redirect not followed), bluecorrespondent 1966 pages (404), wolvescompletehistory (listed dead, snippet only).
+
+## Fold (RP-31e, 2026-12-07)
+- `incoming/RP-31e/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/economy_1965_RP-31e.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
