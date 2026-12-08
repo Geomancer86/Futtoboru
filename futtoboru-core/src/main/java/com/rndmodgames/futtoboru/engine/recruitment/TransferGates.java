@@ -4,8 +4,6 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import java.util.Map;
-import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Country;
@@ -13,6 +11,7 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.PersonBar;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.country.CountryFacts;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.system.data.EraProfile;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -42,24 +41,18 @@ public final class TransferGates {
     public static final String CLEARANCE = "clearance";
     public static final String ENTRY = "entry";
 
-    /** the home nations: one market, and men of one count as their own in another ({@code home-nations}) */
-    static final Set<String> HOME_NATIONS = Set.of("england", "scotland", "wales", "ireland");
-    /** men of a body's colonies it counts as its own ({@code colonial}); placeholder lists (D30, verify) */
-    static final Map<String, Set<String>> COLONIES = Map.of(
-            "portugal", Set.of("angola", "mozambique", "cape-verde", "guinea-bissau", "sao-tome-and-principe"),
-            "france", Set.of("algeria", "morocco", "tunisia", "senegal", "mali", "ivory-coast", "cameroon",
-                    "madagascar", "guinea"));
-    /** the country a body's bar closes (a body not listed, and FIFA, closes every country) */
-    static final Map<String, String> BAR_COUNTRY = Map.of(PersonBar.BODY_SFA, "scotland");
+    /**
+     * DC-05 (D80): the countries.json group of the home nations: one market, and men of one count as their own in
+     * another ({@code home-nations}). Men of a body's colonies count as its own ({@code colonial}: the colony's
+     * {@code colonialOf}, placeholder lists, D30, verify); a bar closes the country whose {@code association} is the
+     * bar's body (a body no country names, and FIFA, closes every country). All read through {@link CountryFacts}.
+     */
+    static final String HOME_NATIONS = "home-nations";
     static final String BODY_FIFA = "fifa";
     /** FIFA's founding (21 May 1904): international clearance from here; placeholder for each body's entry (verify) */
     static final LocalDate FIFA_FROM = LocalDate.of(1904, 5, 21);
 
     static final String KEY = "trf10_";
-    /** the countries whose body has its own name in the bundle ({@code trf10_body_<country>}); others read "the X association" */
-    static final Set<String> NAMED_BODIES = Set.of("england", "scotland", "wales", "ireland", "argentina", "italy",
-            "spain", "west-germany", "france", "netherlands", "portugal", "soviet-union", "yugoslavia", "colombia",
-            "uruguay", "brazil", "mexico", "hungary");
 
     /** One gate's answer: passed or not, and its why line. */
     public record Gate(String gate, boolean passed, String why) {
@@ -144,7 +137,7 @@ public final class TransferGates {
         if (x == null || y == null || x.equals(y)) {
             return false;
         }
-        return !(HOME_NATIONS.contains(x) && HOME_NATIONS.contains(y));
+        return !CountryFacts.bothIn(x, y, HOME_NATIONS);
     }
 
     // ------------------------------------------------------------------------------------------------ the gates
@@ -168,7 +161,7 @@ public final class TransferGates {
             LocalDate day) {
         String y = ContractCalendar.countryOf(to);
         for (PersonBar b : Bars.inForce(man, day)) {
-            String closes = BAR_COUNTRY.get(b.getBody());
+            String closes = CountryFacts.countryOfAssociation(b.getBody());
             if (BODY_FIFA.equals(b.getBody()) || closes == null || closes.equals(y)) {
                 return new Gate(CLEARANCE, false, LanguageModLoader.format(KEY + "clearance_bar", Bars.whyLine(b)));
             }
@@ -283,7 +276,7 @@ public final class TransferGates {
                 }
                 break;
             case "home-nations":
-                if (HOME_NATIONS.contains(country) && HOME_NATIONS.contains(nat)) {
+                if (CountryFacts.bothIn(country, nat, HOME_NATIONS)) {
                     return true;
                 }
                 break;
@@ -293,7 +286,7 @@ public final class TransferGates {
                 }
                 break;
             case "colonial":
-                if (COLONIES.getOrDefault(country, Set.of()).contains(nat)) {
+                if (country.equals(CountryFacts.colonialOf(nat))) {
                     return true;
                 }
                 break;
@@ -326,7 +319,8 @@ public final class TransferGates {
     static String body(Club club, LocalDate day) {
         String country = ContractCalendar.countryOf(club);
         String named;
-        if (country != null && NAMED_BODIES.contains(country)) {
+        // DC-05 (D80): a body has its own name when the bundle holds trf10_body_<country>; else "the X association"
+        if (country != null && LanguageModLoader.hasValue(KEY + "body_" + country)) {
             named = LanguageModLoader.getValue(KEY + "body_" + country);
         } else {
             Country c = club != null ? club.getCountry() : null;

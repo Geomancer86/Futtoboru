@@ -176,13 +176,24 @@ public final class Treatments {
         return t != null && t.getHurtOn() != null ? t.getHurtOn().toLocalDate() : null;
     }
 
+    /** DC-05: the country of the man's club (a treatment's {@code countries} scope), or null when unknown */
+    static String countryOf(Treatment t) {
+        if (t == null || t.getClubId() == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.system.DatabaseLoader loader = com.rndmodgames.futtoboru.system.DatabaseLoader
+                .getInstance();
+        Club club = loader != null ? loader.getClubById(t.getClubId()) : null;
+        return club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
+    }
+
     /** @return the options a man hurt like this may be given, in letter order (the era's set, the injury's filter) */
     public static List<Option> options(Treatment t) {
         InjuryKind kind = t.getKindEnum();
         int base = t.getBaseDays() != null ? t.getBaseDays() : 0;
         boolean knee = isKnee(t);
         List<Option> out = new ArrayList<>();
-        for (TreatmentOptions.Spec s : TreatmentOptions.on(dayOf(t))) {
+        for (TreatmentOptions.Spec s : TreatmentOptions.on(dayOf(t), countryOf(t))) {
             if (s.offeredFor(kind, knee, base) && !out.contains(s.option())) {
                 out.add(s.option());
             }
@@ -217,7 +228,7 @@ public final class Treatments {
 
     /** @return the era's words and numbers of {@code option} for this man */
     static TreatmentOptions.Spec spec(Treatment t, Option option) {
-        return TreatmentOptions.specFor(option, dayOf(t));
+        return TreatmentOptions.specFor(option, dayOf(t), countryOf(t));
     }
 
     public static Effect effect(Treatment t, Option option) {

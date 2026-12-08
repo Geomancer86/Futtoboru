@@ -12,7 +12,8 @@
   {
     "id": "algeria",
     "name": "Algeria",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "france"
   },
   {
     "id": "andorra",
@@ -22,7 +23,8 @@
   {
     "id": "angola",
     "name": "Angola",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "portugal"
   },
   {
     "id": "antigua-and-barbuda",
@@ -33,6 +35,7 @@
     "id": "argentina",
     "name": "Argentina",
     "continent": "south-america",
+    "language": "spanish",
     "selectableByDefault": true,
     "southernHemisphere": true,
     "currencySymbol": "$",
@@ -69,6 +72,15 @@
         ],
         "notes": "founding member"
       }
+    ],
+    "exchangeControls": [
+      {
+        "from": "1931-10-10",
+        "days": 30,
+        "body": "argentina",
+        "confidence": "placeholder",
+        "notes": "DC-05 (was CrossBorderFees.CONTROLS, D30): exchange control from October 1931"
+      }
     ]
   },
   {
@@ -85,7 +97,8 @@
   {
     "id": "austria",
     "name": "Austria",
-    "continent": "europe"
+    "continent": "europe",
+    "language": "german"
   },
   {
     "id": "azerbaijan",
@@ -168,6 +181,7 @@
     "id": "brazil",
     "name": "Brazil",
     "continent": "south-america",
+    "language": "portuguese",
     "southernHemisphere": true,
     "currencies": [
       {
@@ -193,6 +207,15 @@
           "https://en.wikipedia.org/wiki/CONMEBOL"
         ],
         "notes": "founding member"
+      }
+    ],
+    "exchangeControls": [
+      {
+        "from": "1953-01-01",
+        "days": 30,
+        "body": "brazil",
+        "confidence": "placeholder",
+        "notes": "DC-05 (was CrossBorderFees.CONTROLS, D30): exchange control from 1953"
       }
     ]
   },
@@ -224,7 +247,8 @@
   {
     "id": "cameroon",
     "name": "Cameroon",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "france"
   },
   {
     "id": "canada",
@@ -234,7 +258,8 @@
   {
     "id": "cape-verde",
     "name": "Cape Verde",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "portugal"
   },
   {
     "id": "central-african-republic",
@@ -250,6 +275,7 @@
     "id": "chile",
     "name": "Chile",
     "continent": "south-america",
+    "language": "spanish",
     "southernHemisphere": true,
     "memberships": [
       {
@@ -272,6 +298,7 @@
     "id": "colombia",
     "name": "Colombia",
     "continent": "south-america",
+    "language": "spanish",
     "memberships": [
       {
         "body": "conmebol",
@@ -421,7 +448,8 @@
   {
     "id": "denmark",
     "name": "Denmark",
-    "continent": "europe"
+    "continent": "europe",
+    "language": "danish"
   },
   {
     "id": "djibouti",
@@ -472,6 +500,10 @@
     "id": "england",
     "name": "England",
     "continent": "europe",
+    "groups": [
+      "home-nations"
+    ],
+    "language": "english",
     "friendlyReach": "british-isles",
     "currencies": [
       {
@@ -517,6 +549,16 @@
         ],
         "notes": "founding member"
       }
+    ],
+    "exchangeControls": [
+      {
+        "from": "1947-10-01",
+        "until": "1979-10-23",
+        "days": 14,
+        "body": "uk",
+        "confidence": "placeholder",
+        "notes": "DC-05 (was CrossBorderFees.CONTROLS, D30 placeholder; ECONOMY_1965 2.6 to verify): UK Exchange Control Act 1947 to its abolition (24 Oct 1979)"
+      }
     ]
   },
   {
@@ -560,6 +602,7 @@
     "id": "france",
     "name": "France",
     "continent": "europe",
+    "language": "french",
     "currencies": [
       {
         "currency": "frf-old",
@@ -606,6 +649,7 @@
     "id": "germany",
     "name": "Germany",
     "continent": "europe",
+    "language": "german",
     "currencies": [
       {
         "currency": "dem",
@@ -666,12 +710,14 @@
   {
     "id": "guinea",
     "name": "Guinea",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "france"
   },
   {
     "id": "guinea-bissau",
     "name": "Guinea-Bissau",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "portugal"
   },
   {
     "id": "guyana",
@@ -691,7 +737,8 @@
   {
     "id": "hungary",
     "name": "Hungary",
-    "continent": "europe"
+    "continent": "europe",
+    "language": "hungarian"
   },
   {
     "id": "iceland",
@@ -722,6 +769,10 @@
     "id": "ireland",
     "name": "Ireland",
     "continent": "europe",
+    "groups": [
+      "home-nations"
+    ],
+    "language": "english",
     "friendlyReach": "british-isles",
     "nameHistory": [
       {
@@ -784,6 +835,7 @@
     "id": "italy",
     "name": "Italy",
     "continent": "europe",
+    "language": "italian",
     "currencies": [
       {
         "currency": "itl"
@@ -812,7 +864,8 @@
   {
     "id": "ivory-coast",
     "name": "Ivory Coast",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "france"
   },
   {
     "id": "jamaica",
@@ -919,6 +972,7 @@
     "id": "madagascar",
     "name": "Madagascar",
     "continent": "africa",
+    "colonialOf": "france",
     "southernHemisphere": true
   },
   {
@@ -940,7 +994,8 @@
   {
     "id": "mali",
     "name": "Mali",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "france"
   },
   {
     "id": "malta",
@@ -966,6 +1021,7 @@
     "id": "mexico",
     "name": "Mexico",
     "continent": "north-america",
+    "language": "spanish",
     "memberships": [
       {
         "body": "concacaf",
@@ -1006,12 +1062,14 @@
   {
     "id": "morocco",
     "name": "Morocco",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "france"
   },
   {
     "id": "mozambique",
     "name": "Mozambique",
     "continent": "africa",
+    "colonialOf": "portugal",
     "southernHemisphere": true
   },
   {
@@ -1039,6 +1097,7 @@
     "id": "netherlands",
     "name": "Netherlands",
     "continent": "europe",
+    "language": "dutch",
     "currencies": [
       {
         "currency": "nlg"
@@ -1095,7 +1154,8 @@
   {
     "id": "norway",
     "name": "Norway",
-    "continent": "europe"
+    "continent": "europe",
+    "language": "norwegian"
   },
   {
     "id": "oman",
@@ -1131,6 +1191,7 @@
     "id": "paraguay",
     "name": "Paraguay",
     "continent": "south-america",
+    "language": "spanish",
     "southernHemisphere": true,
     "memberships": [
       {
@@ -1147,6 +1208,7 @@
     "id": "peru",
     "name": "Peru",
     "continent": "south-america",
+    "language": "spanish",
     "memberships": [
       {
         "body": "conmebol",
@@ -1172,6 +1234,7 @@
     "id": "portugal",
     "name": "Portugal",
     "continent": "europe",
+    "language": "portuguese",
     "currencies": [
       {
         "currency": "pte",
@@ -1246,7 +1309,8 @@
   {
     "id": "sao-tome-and-principe",
     "name": "Sao Tome and Principe",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "portugal"
   },
   {
     "id": "saudi-arabia",
@@ -1257,6 +1321,11 @@
     "id": "scotland",
     "name": "Scotland",
     "continent": "europe",
+    "association": "sfa",
+    "groups": [
+      "home-nations"
+    ],
+    "language": "english",
     "friendlyReach": "british-isles",
     "currencies": [
       {
@@ -1301,12 +1370,23 @@
         ],
         "notes": "founding member"
       }
+    ],
+    "exchangeControls": [
+      {
+        "from": "1947-10-01",
+        "until": "1979-10-23",
+        "days": 14,
+        "body": "uk",
+        "confidence": "placeholder",
+        "notes": "DC-05 (was CrossBorderFees.CONTROLS, D30 placeholder; ECONOMY_1965 2.6 to verify): UK Exchange Control Act 1947 to its abolition (24 Oct 1979)"
+      }
     ]
   },
   {
     "id": "senegal",
     "name": "Senegal",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "france"
   },
   {
     "id": "serbia",
@@ -1364,6 +1444,7 @@
     "name": "Soviet Union",
     "formalName": "Union of Soviet Socialist Republics",
     "continent": "europe",
+    "language": "russian",
     "from": "1922-12-30",
     "until": "1991-12-26",
     "successors": [
@@ -1395,6 +1476,7 @@
     "id": "spain",
     "name": "Spain",
     "continent": "europe",
+    "language": "spanish",
     "currencies": [
       {
         "currency": "esp"
@@ -1419,6 +1501,15 @@
         ],
         "notes": "founding member"
       }
+    ],
+    "exchangeControls": [
+      {
+        "from": "1939-04-01",
+        "days": 21,
+        "body": "spain",
+        "confidence": "placeholder",
+        "notes": "DC-05 (was CrossBorderFees.CONTROLS, D30): exchange control from 1939"
+      }
     ]
   },
   {
@@ -1439,12 +1530,14 @@
   {
     "id": "sweden",
     "name": "Sweden",
-    "continent": "europe"
+    "continent": "europe",
+    "language": "swedish"
   },
   {
     "id": "switzerland",
     "name": "Switzerland",
-    "continent": "europe"
+    "continent": "europe",
+    "language": "german"
   },
   {
     "id": "syria",
@@ -1499,7 +1592,8 @@
   {
     "id": "tunisia",
     "name": "Tunisia",
-    "continent": "africa"
+    "continent": "africa",
+    "colonialOf": "france"
   },
   {
     "id": "turkey",
@@ -1545,6 +1639,7 @@
     "id": "uruguay",
     "name": "Uruguay",
     "continent": "south-america",
+    "language": "spanish",
     "southernHemisphere": true,
     "friendlyReach": "river-plate",
     "memberships": [
@@ -1599,6 +1694,10 @@
     "id": "wales",
     "name": "Wales",
     "continent": "europe",
+    "groups": [
+      "home-nations"
+    ],
+    "language": "english",
     "friendlyReach": "british-isles",
     "currencies": [
       {
@@ -1643,6 +1742,16 @@
         ],
         "notes": "founding member"
       }
+    ],
+    "exchangeControls": [
+      {
+        "from": "1947-10-01",
+        "until": "1979-10-23",
+        "days": 14,
+        "body": "uk",
+        "confidence": "placeholder",
+        "notes": "DC-05 (was CrossBorderFees.CONTROLS, D30 placeholder; ECONOMY_1965 2.6 to verify): UK Exchange Control Act 1947 to its abolition (24 Oct 1979)"
+      }
     ]
   },
   {
@@ -1650,6 +1759,7 @@
     "name": "West Germany",
     "formalName": "Federal Republic of Germany",
     "continent": "europe",
+    "language": "german",
     "from": "1949-05-23",
     "until": "1990-10-02",
     "successors": [
@@ -1694,6 +1804,7 @@
     "id": "yugoslavia",
     "name": "Yugoslavia",
     "continent": "europe",
+    "language": "serbo-croatian",
     "from": "1918-12-01",
     "until": "1992-04-27",
     "successors": [

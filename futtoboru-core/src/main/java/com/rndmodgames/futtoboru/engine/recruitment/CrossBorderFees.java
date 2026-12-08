@@ -13,6 +13,7 @@ import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.recruitment.Approach;
 import com.rndmodgames.futtoboru.data.recruitment.FeeInstalment;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.country.CountryFacts;
 import com.rndmodgames.futtoboru.engine.finances.Amount;
 import com.rndmodgames.futtoboru.engine.finances.BookMoney;
 import com.rndmodgames.futtoboru.engine.finances.FxRates;
@@ -29,7 +30,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * pay day ({@link FxRates}), with the same memo line on both ledgers naming both amounts and the rate's day; so a
  * devaluation between instalments changes what lands (the "devaluation windfall"). From {@link #INSTALMENTS_FROM} a
  * large fee is paid in two halves; where the paying club's country keeps exchange control each payment waits for the
- * central bank's permission ({@link #CONTROLS}). All rules and numbers are placeholders (D30).
+ * central bank's permission (the country's {@code exchangeControls}). All rules and numbers are placeholders (D30).
  * <p>
  * A fee in one money never comes here (byte for byte as before). AI clubs and the player's go the same way
  * ({@link Poaching#move}, D31).
@@ -48,24 +49,12 @@ public final class CrossBorderFees {
     static final String KEY = "eco10_";
 
     /**
-     * Exchange control on money leaving a country: the paying club waits {@code days} for permission. Placeholder dates
-     * and delays (D30; ECONOMY_1965 2.6, to verify): UK Exchange Control Act 1947 to its abolition in 1979; Argentina
-     * from October 1931; Spain from 1939; Brazil from 1953.
+     * Exchange control on money leaving a country: the paying club waits {@code days} for permission. DC-05 (D80): the
+     * dated rows are the country's {@code exchangeControls} in countries.json (placeholders, D30; ECONOMY_1965 2.6, to
+     * verify), read through {@link CountryFacts}; a country without rows keeps none.
      */
     record Control(String country, LocalDate from, LocalDate to, int days, String body) {
-
-        boolean covers(String c, LocalDate day) {
-            return country.equals(c) && !day.isBefore(from) && (to == null || day.isBefore(to));
-        }
     }
-
-    static final List<Control> CONTROLS = List.of(
-            new Control("england", LocalDate.of(1947, 10, 1), LocalDate.of(1979, 10, 24), 14, "uk"),
-            new Control("scotland", LocalDate.of(1947, 10, 1), LocalDate.of(1979, 10, 24), 14, "uk"),
-            new Control("wales", LocalDate.of(1947, 10, 1), LocalDate.of(1979, 10, 24), 14, "uk"),
-            new Control("argentina", LocalDate.of(1931, 10, 10), null, 30, "argentina"),
-            new Control("spain", LocalDate.of(1939, 4, 1), null, 21, "spain"),
-            new Control("brazil", LocalDate.of(1953, 1, 1), null, 30, "brazil"));
 
     private CrossBorderFees() {
     }
@@ -76,12 +65,8 @@ public final class CrossBorderFees {
         if (country == null || day == null) {
             return null;
         }
-        for (Control c : CONTROLS) {
-            if (c.covers(country, day)) {
-                return c;
-            }
-        }
-        return null;
+        CountryFacts.ExchangeControl c = CountryFacts.exchangeControl(country, day);
+        return c == null ? null : new Control(country, c.from(), c.until(), c.days(), c.body());
     }
 
     /** @return the days a payment by {@code payer} abroad waits for permission on {@code day} (0 for none) */

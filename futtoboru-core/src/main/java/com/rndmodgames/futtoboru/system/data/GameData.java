@@ -329,6 +329,9 @@ public class GameData {
                 "selectableByDefault", "bool", "southernHemisphere", "bool",
                 // FIX-ARG-MATCHDAY: countries of one group play friendlies with each other (FriendlyReach)
                 "friendlyReach", "str",
+                // DC-05 (D80): language, groups (home-nations), colonialOf, association (CountryFacts)
+                "language", "str", "groups", "strs", "colonialOf", "ref:country", "association", "str",
+                "exchangeControls", "list:country_exchange_control",
                 // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
                 "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num",
                 // W65-01 (WORLD_1965 5.4): a dated state, its successors, names by date, its AI leagues' calendar
@@ -347,6 +350,10 @@ public class GameData {
         // link, the founding day and that spells don't overlap)
         spec("country_membership", "body", "str!", "from", "date!", "until", "date", "confidence", "enum:confidence",
                 "sources", "strs!", "notes", "str");
+        // DC-05 (D80): a dated exchange control on money leaving the country (CrossBorderFees): the wait in days and
+        // the body whose permission it is (bundle eco10_control_<body>); until inclusive
+        spec("country_exchange_control", "from", "date!", "until", "date", "days", "int!", "body", "str!",
+                "confidence", "enum:confidence", "sources", "strs", "notes", "str");
         spec("country_currency", "currency", "ref:currency!", "from", "date", "until", "date", "notes", "str");
         // ECO-01: a money; a redenomination converts `ratio` old units into one of `to` on its day (same as validate.py)
         spec("currency", "id", "str!", "name", "str!", "symbol", "str!", "code", "str", "minorUnits", "int!",
@@ -728,7 +735,9 @@ public class GameData {
                 "wrongChance", "num", "wrongShare", "num", "feeKnock", "int", "feePassenger", "int", "feeCarriedOff",
                 "int", "riskKnock", "num", "riskPassenger", "num", "riskCarriedOff", "num", "kinds", "strs",
                 "kneeOnly", "bool", "minBaseDays", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
-                "notes", "str");
+                "notes", "str",
+                // DC-05 (D80): the clubs' countries it is offered to (none = every country)
+                "countries", "refs:country");
         // VH-2a (D30): one vice / illness / treatment tuning number for an era (season start years from..to)
         spec("vice_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "from", "int!", "to", "int",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");

@@ -338,6 +338,11 @@ SPECS = {
                 "southernHemisphere": ("bool", False),
                 # FIX-ARG-MATCHDAY: clubs of countries in one group are within reach of a friendly (FriendlyReach)
                 "friendlyReach": ("str", False),
+                # DC-05 (D80): option facts as data: the national language (ForeignAnswer), groups such as
+                # `home-nations` (one market, TransferGates), the colonial body and the association's id (a bar)
+                "language": ("str", False), "groups": ("strs", False), "colonialOf": ("ref:country", False),
+                "association": ("str", False),
+                "exchangeControls": ("list:country_exchange_control", False),
                 # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
                 # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
                 "currencySymbol": ("str", False), "currencyCode": ("str", False),
@@ -356,6 +361,10 @@ SPECS = {
     # W65-01: one dated name of a country (in force from `from`, to `until` inclusive, else to the next entry)
     "country_name": {"from": ("date", True), "until": ("date", False), "name": ("str", True)},
     # W65-03: one spell of the country's association in a governing body (from..until inclusive; no until = still in)
+    # DC-05 (D80): a dated exchange control on money leaving the country (CrossBorderFees); until inclusive
+    "country_exchange_control": {"from": ("date", True), "until": ("date", False), "days": ("int", True),
+                                 "body": ("str", True), "confidence": ("enum:confidence", False),
+                                 "sources": ("strs", False), "notes": ("str", False)},
     "country_membership": {"body": ("str", True), "from": ("date", True), "until": ("date", False),
                            "confidence": ("enum:confidence", False), "sources": ("strs", True), "notes": ("str", False)},
     "country_currency": {"currency": ("ref:currency", True), "from": ("date", False), "until": ("date", False),
@@ -823,6 +832,8 @@ SPECS = {
                          "feePassenger": ("int", False), "feeCarriedOff": ("int", False), "riskKnock": ("num", False),
                          "riskPassenger": ("num", False), "riskCarriedOff": ("num", False), "kinds": ("strs", False),
                          "kneeOnly": ("bool", False), "minBaseDays": ("int", False),
+                         # DC-05 (D80): the clubs' countries it is offered to (none = every country)
+                         "countries": ("refs:country", False),
                          "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                          "notes": ("str", False)},
     # VH-2a (D30): one vice / illness / treatment tuning number for an era (season start years `from`..`to`)
