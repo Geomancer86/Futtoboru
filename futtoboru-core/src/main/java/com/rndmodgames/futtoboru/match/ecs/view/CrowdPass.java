@@ -820,7 +820,10 @@ public class CrowdPass extends EntitySystem implements DrawPass {
         float x = SpriteScale.snap(sx, mag);
         float y = SpriteScale.snap(sy, mag);
         float top = y + body;
-        if (CrowdLook.pick(seed, i, CrowdLook.SALT_HAT) >= look.hatShare()) {
+        boolean hatless = CrowdLook.pick(seed, i, CrowdLook.SALT_HAT) >= look.hatShare();
+        if (look.woman(seed, i, stands[i])) {
+            woman(batch, white, look, i, hatless, x, y, top, body, k);
+        } else if (hatless) {
             ViewColors.set(batch, HAIR[looks[i] % HAIR.length], 1f);
             batch.draw(white, x - 1.5f * k, top - 1.5f * k, 3 * k, 2 * k);
         }
@@ -849,6 +852,31 @@ public class CrowdPass extends EntitySystem implements DrawPass {
             batch.draw(white, x + 2 * k, top - k, k, 3 * k);
             ViewColors.set(batch, RATTLE_BLADE, 1f);
             batch.draw(white, x + (swing ? 1 : 2) * k, top + 2 * k, 3 * k, k);
+        }
+        ViewColors.white(batch);
+    }
+
+    /** VIEW-WOMEN: skirt and hat tones (dark wool, plum, bottle green, slate). */
+    private static final int[] SKIRTS = { 0x2E2A30, 0x4A2E3E, 0x2C4034, 0x3C4658 };
+    private static final int[] BONNETS = { 0x2A2018, 0x5A3A4A, 0x6A5A40, 0xC8BCA0 };
+
+    /**
+     * VIEW-WOMEN: a woman on the far bank, drawn over her sheet figure: a long skirt that flares to the ground (it
+     * shortens as the era's hats go), and a hat with a wide brim when the era still wears one, else bare hair.
+     */
+    private void woman(Batch batch, TextureRegion white, CrowdLook look, int i, boolean hatless, float x, float y,
+            float top, float body, float k) {
+        float len = (float) look.skirtLength() * body;
+        ViewColors.set(batch, SKIRTS[looks[i] % SKIRTS.length], 1f);
+        batch.draw(white, x - 2f * k, y, 4 * k, len * 0.5f);
+        batch.draw(white, x - 1.5f * k, y + len * 0.5f, 3 * k, len * 0.5f);
+        if (hatless) {
+            ViewColors.set(batch, HAIR[looks[i] % HAIR.length], 1f);
+            batch.draw(white, x - 1.5f * k, top - 1.5f * k, 3 * k, 2 * k);
+        } else {
+            ViewColors.set(batch, BONNETS[(looks[i] / 2) % BONNETS.length], 1f);
+            batch.draw(white, x - 2.5f * k, top - k, 5 * k, k);
+            batch.draw(white, x - 1.5f * k, top, 3 * k, k);
         }
         ViewColors.white(batch);
     }

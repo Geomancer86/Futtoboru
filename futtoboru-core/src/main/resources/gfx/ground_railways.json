@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "description": "VIEW-STEAM: grounds beside a railway; the viewer draws the steam of a passing train over their skyline (era row train-steam). from/to: optional inclusive years the line and ground allow. status: sourced or placeholder (D30). View only.",
+  "grounds": [
+    {
+      "ground": "alexandra-recreation-ground",
+      "status": "sourced",
+      "source": "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C. (the Alexandra Recreation Ground, Nantwich Road, near Crewe railway station)"
+    },
+    {
+      "ground": "hyde-road",
+      "status": "sourced",
+      "from": 1894,
+      "source": "https://en.wikipedia.org/wiki/Hyde_Road_(stadium) (Layout: a railway line to the neighbouring Galloway boilerworks ran between the terrace and the pitch, 1894 map)"
+    },
+    {
+      "ground": "burnden-park",
+      "status": "placeholder",
+      "from": 1895,
+      "source": "https://en.wikipedia.org/wiki/Burnden_Park (a railway embankment at Burnden Park is only named in the 1962 film A Kind of Loving; no period source yet; Bolton's ground 1895-1997)",
+      "note": "Downgraded by RES-ATMOS: the only source is a 1962 film; find a 1890s map or railway-history source."
+    },
+    {
+      "ground": "victoria-ground",
+      "status": "placeholder",
+      "source": "https://en.wikipedia.org/wiki/Victoria_Ground",
+      "note": "Stoke's ground 1878-1997 sat by Stoke station and the North Staffordshire line. RES-ATMOS: the Wikipedia article for the ground does not mention a railway; the Railway Stand is said to be named after Stoke station (footballgroundguide.com, weak). Still needs an OS map or railway-history source."
+    },
+    {
+      "ground": "baseball-ground-derby",
+      "status": "placeholder",
+      "from": 1890,
+      "source": "https://en.wikipedia.org/wiki/Baseball_Ground",
+      "note": "Derby's ground sat among Midland Railway lines and works. RES-ATMOS: the Wikipedia article and the Ramsline Halt page only give a 1990 halt on the Derby-Birmingham line; no 1890s source. Needs an OS map."
+    },
+    {
+      "ground": "hampden-park-1884",
+      "status": "placeholder",
+      "from": 1886,
+      "to": 1903,
+      "source": "https://en.wikipedia.org/wiki/Hampden_Park (second ground, opened 1884, beside the Cathcart District Railway that displaced the first ground)",
+      "note": "The Cathcart District Railway opened to Mount Florida on 1 March 1886 and carried football traffic from Hampden from the start (https://en.wikipedia.org/wiki/Cathcart_District_Railway; railscot.co.uk); that the line ran beside the 1884 ground, not just near it, is not stated. Needs a map source."
+    },
+    {
+      "ground": "tynecastle-park",
+      "status": "placeholder",
+      "from": 1886,
+      "source": "https://en.wikipedia.org/wiki/Tynecastle_Park",
+      "note": "Gorgie ground; the Edinburgh Suburban and Southside Junction Railway opened Gorgie station on 1 December 1884 (https://en.wikipedia.org/wiki/Gorgie_East_railway_station). The Tynecastle Park article only mentions ash from the Haymarket yards in 1926-30, and a former railway embankment beside the stadium is named by blog.historicenvironment.scot; that a line ran beside the 1886 ground is not stated."
+    },
+    {
+      "ground": "bank-street-clayton",
+      "status": "sourced",
+      "from": 1893,
+      "source": "https://en.wikipedia.org/wiki/Bank_Street_(stadium) (the ground was on Bank Street in Clayton, between the railway line and the Albion Chemical works; Newton Heath ground 1893-1910)"
+    },
+    {
+      "ground": "north-road",
+      "status": "sourced",
+      "from": 1878,
+      "to": 1893,
+      "source": "https://en.wikipedia.org/wiki/North_Road_(stadium) (next to the railway line operated by the L&YR and the wagon works; the ground was often clouded in a thick mist of steam from passing trains)"
+    }
+  ]
+}

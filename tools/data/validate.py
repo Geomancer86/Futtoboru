@@ -166,7 +166,7 @@ ERA_ATMO_EFFECTS = {
     "fog", "town-lamps", "pitch-lamps", "lamp-moths", "whitewashed-ball", "fireworks-display", "fireworks-squibs",
     "umpires-with-flags", "referee-linesmen", "reporter-pigeon", "wall-watchers", "women-in-crowd", "band",
     "goal-handshake", "darkness-cue", "goal-toss-paper", "flares-smoke-bombs", "glowing-insects",
-    "crowd-hats", "crowd-scarves", "crowd-rosettes", "bunting", "flags", "gala-track"}
+    "crowd-hats", "crowd-scarves", "crowd-rosettes", "bunting", "flags", "gala-track", "press-photographers", "adverts", "adverts-boards", "tv-gantry", "hawkers", "hawkers-cards", "hawkers-programmes", "hawkers-short-jackets", "press-bulb"}
 # DATA-INST: what a club's founding body was, how a club is tied to it (or to a patron), what the tie gives, why it ended
 INSTITUTION_TYPES = {"church", "cricket", "rugby", "old-boys", "pub", "brewery", "works", "railway", "school", "athletic"}
 LINK_RELATIONS = {"founded-by", "landlord", "patron", "absorbed", "meeting-place", "section-of", "works-team-of"}
@@ -3499,6 +3499,108 @@ def check_scoring(files: list, countries: set, competitions: set, rep: Report):
                 if key in starts:
                     rep.error(w, f"two scoring rows start on {frm} for {country or 'the default'} (also {starts[key]})")
                 starts[key] = w
+ADVERT_STYLES = {"painted", "enamel"}
+ADVERT_SITES = {"roof", "fascia", "hoarding"}
+ADVERT_ENAMEL_FROM = 1925  # brighter enamel signs: 1930s on (placeholder, D30)
+# real company and product names that must never appear (the repo is public, trademarks): a made-up brand never matches
+ADVERT_REAL_NAMES = {
+    "pears", "bovril", "cadbury", "cadburys", "fry", "frys", "rowntree", "rowntrees", "lipton", "horlicks", "oxo",
+    "hovis", "bisto", "guinness", "bass", "whitbread", "watneys", "courage", "worthington", "gillette", "wilkinson",
+    "castrol", "shell", "esso", "bp", "mobil", "texaco", "wills", "players", "woodbine", "woodbines", "capstan",
+    "craven", "embassy", "benson", "hedges", "camel", "marlboro", "raleigh",
+    "humber", "rudge", "sunlight", "lux", "persil", "lifebuoy", "wrights", "ovaltine", "typhoo", "lyons", "kelloggs",
+    "coca", "cola", "pepsi", "tizer", "lucozade", "brylcreem", "bovril", "marmite", "bisto", "schweppes", "carling",
+    "stella", "kestrel", "fosters", "tennents", "heineken", "carlsberg", "budweiser", "boddingtons", "newcastle",
+    "dunhill", "ronson", "sturmey",
+}
+
+
+def check_adverts(data, where: str, atmo_files: list, rep: Report):
+    """VIEW-ADVERTS: gfx/adverts.json: made-up brands only, every brand inside its era window (not before the `adverts`
+    atmosphere row's first year, inside its product's window, enamel signs only from 1925), a style, sites, an RRGGBB
+    colour set, slogans, no real company name, and every brand id unique."""
+    if not isinstance(data, dict) or not isinstance(data.get("brands"), list) or not isinstance(data.get("products"), dict):
+        rep.error(where, "expected an object with `products` and a `brands` list")
+        return
+    first = data.get("firstYear")
+    if not is_int(first):
+        rep.error(where, "`firstYear` must be a year")
+        return
+    for adata, awhere in atmo_files:
+        for r in (adata.get("rows") if isinstance(adata, dict) else None) or []:
+            if isinstance(r, dict) and r.get("effect") == "adverts":
+                b = atmo_bound(r.get("from"), False)
+                if b is not None and b.year != first:
+                    rep.error(awhere, f"the `adverts` row starts in {b.year} but {where} firstYear is {first}")
+            if isinstance(r, dict) and r.get("effect") == "adverts-boards":
+                # VIEW-ADVERTS-2: pitch-side boards: not before the stand signs, placeholder, and a hoarding brand must
+                # hang in the row's first year or the boards would be bare
+                b = atmo_bound(r.get("from"), False)
+                if b is None:
+                    rep.error(awhere, "the `adverts-boards` row needs a `from` date")
+                    continue
+                if b.year < first:
+                    rep.error(awhere, f"the `adverts-boards` row starts in {b.year}, before the first advert year {first}")
+                if r.get("confidence") != "placeholder":
+                    rep.error(awhere, "the `adverts-boards` row must be `placeholder` (D30)")
+                if not any(isinstance(br, dict) and "hoarding" in (br.get("sites") or []) and is_int(br.get("from"))
+                           and br["from"] <= b.year and (br.get("to") is None or br["to"] > b.year)
+                           for br in data.get("brands", [])):
+                    rep.error(awhere, f"no hoarding brand covers {b.year}, the first year of the `adverts-boards` row")
+    products = data["products"]
+    for name, p in products.items():
+        if not isinstance(p, dict) or not is_int(p.get("from")) or (p.get("to") is not None and not is_int(p.get("to"))):
+            rep.error(f"{where}.products.{name}", "expected {from: year, to: year or null}")
+    seen: set = set()
+    for i, b in enumerate(data["brands"]):
+        w = f"{where}.brands[{i}]" + (f" `{b['id']}`" if isinstance(b, dict) and isinstance(b.get("id"), str) else "")
+        if not isinstance(b, dict):
+            rep.error(w, "expected an object")
+            continue
+        bid = b.get("id")
+        if not isinstance(bid, str) or re.fullmatch(r"[a-z0-9-]+", bid) is None:
+            rep.error(w, "`id` must be lower-case letters, digits and dashes")
+        elif bid in seen:
+            rep.error(w, f"duplicate brand id `{bid}`")
+        else:
+            seen.add(bid)
+        if not isinstance(b.get("name"), str) or not b["name"].strip():
+            rep.error(w, "`name` is missing")
+        else:
+            for word in re.findall(r"[a-z]+", b["name"].lower().replace("'s", "")):
+                if word in ADVERT_REAL_NAMES:
+                    rep.error(f"{w}.name", f"`{word}` is a real company or product name: made-up brands only")
+        for k in ("bg", "fg", "trim"):
+            if not isinstance(b.get(k), str) or not re.fullmatch(r"[0-9A-Fa-f]{6}", b[k]):
+                rep.error(f"{w}.{k}", "must be six hex digits RRGGBB")
+        if b.get("style") not in ADVERT_STYLES:
+            rep.error(f"{w}.style", f"must be one of {sorted(ADVERT_STYLES)}")
+        sites = b.get("sites")
+        if not isinstance(sites, list) or not sites or any(s not in ADVERT_SITES for s in sites):
+            rep.error(f"{w}.sites", f"a non-empty list from {sorted(ADVERT_SITES)}")
+        sl = b.get("slogans")
+        if not isinstance(sl, list) or not sl or any(not isinstance(s, str) or not s.strip() for s in sl):
+            rep.error(f"{w}.slogans", "a non-empty list of strings")
+        if b.get("status") != "placeholder":
+            rep.error(f"{w}.status", "must be `placeholder` (D30)")
+        frm, to = b.get("from"), b.get("to")
+        if not is_int(frm) or (to is not None and not is_int(to)):
+            rep.error(w, "`from` must be a year and `to` a year or null")
+            continue
+        if frm < first:
+            rep.error(w, f"from {frm} is before the first advert year {first} (no adverts in 1888)")
+        if to is not None and to < frm:
+            rep.error(w, f"`to` {to} is before `from` {frm}")
+        prod = products.get(b.get("product"))
+        if not isinstance(prod, dict) or not is_int(prod.get("from")):
+            rep.error(f"{w}.product", f"unknown product `{b.get('product')}`")
+        else:
+            if frm < prod["from"]:
+                rep.error(w, f"{b.get('product')} signs start {frm}, before the product's window opens ({prod['from']})")
+            if prod.get("to") is not None and (to is None or to > prod["to"]):
+                rep.error(w, f"runs past the product's window (to {prod['to']})")
+        if b.get("style") == "enamel" and frm < ADVERT_ENAMEL_FROM:
+            rep.error(w, f"enamel signs start in {ADVERT_ENAMEL_FROM}, not {frm}")
 
 
 def check_bodies(data, where: str, rep: Report):
@@ -5813,6 +5915,9 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_exhibitions(era_exh, rep, refs)
     check_street_lamps(era_lamps, rep)
     check_scoring(era_scoring, set(ids["country"]), set(ids["competition"]), rep)
+    adverts_file = Path(root).resolve().parent / "gfx" / "adverts.json"
+    if adverts_file.is_file() and era_atmo:  # VIEW-ADVERTS: the viewer data sits beside the gamedata folder
+        check_adverts(json.loads(adverts_file.read_text(encoding="utf-8")), "gfx/adverts.json", era_atmo, rep)
     check_occasions(era_occ, rep, refs)
 
     # aliases: an old id must be gone, its target must exist

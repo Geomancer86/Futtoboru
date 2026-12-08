@@ -27,6 +27,14 @@ public final class ActorLabels {
             return null;
         }
 
+        /**
+         * VIEW-SUBS: the surname of the man on bench place {@code place} (the team sheet's bench order) of a side, for
+         * the substitution caption; null (the default) when unknown: the caption then names only the man going off.
+         */
+        default String benchSurname(int team, int place) {
+            return null;
+        }
+
         /** ECS-REF-NAMES: what he is, for the man under the pointer ("Referee", "Umpire, Preston"); null for none. */
         default String officialRole(int official) {
             return null;

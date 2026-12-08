@@ -43,6 +43,7 @@ import com.rndmodgames.futtoboru.match.ecs.view.LightPass;
 import com.rndmodgames.futtoboru.match.ecs.view.PostPass;
 import com.rndmodgames.futtoboru.match.ecs.view.PylonPass;
 import com.rndmodgames.futtoboru.match.ecs.view.SkylinePass;
+import com.rndmodgames.futtoboru.match.ecs.view.PitchBoards;
 import com.rndmodgames.futtoboru.match.ecs.view.StandsPass;
 import com.rndmodgames.futtoboru.match.ecs.view.TouchlinePass;
 import com.rndmodgames.futtoboru.match.ecs.view.SoundCuePass;
@@ -162,6 +163,9 @@ public final class MatchSystems {
         world.addDrawPass(new SkylinePass(frame));
         world.addDrawPass(new PitchPass(frame));
         world.addDrawPass(new MarksPass(frame, interpolation));
+        com.rndmodgames.futtoboru.match.ecs.view.Papelitos papelitos = com.rndmodgames.futtoboru.match.ecs.view.Papelitos.create();
+        world.addDrawPass(new com.rndmodgames.futtoboru.match.ecs.view.PapelitosPass.Ground(frame, papelitos)); // VIEW-PAPELITOS
+        world.addDrawPass(new com.rndmodgames.futtoboru.match.ecs.view.PapelitosPass.Air(frame, papelitos));
         world.addDrawPass(new CloudPass(frame));
         world.addDrawPass(new ShadowPass(frame, interpolation));
         world.addDrawPass(new TouchlinePass.Buildings(frame));
@@ -169,10 +173,12 @@ public final class MatchSystems {
         frame.setCrowd(world.engine().getSystem(CrowdSystem.class));
         frame.setVoices(world.engine().getSystem(com.rndmodgames.futtoboru.match.ecs.voice.VoiceSystem.class)); // B-19
         world.addDrawPass(new CrowdPass(frame));
+        world.addDrawPass(new PitchBoards(frame)); // VIEW-ADVERTS-2: far side and ends
         world.addDrawPass(new TouchlinePass(frame));
         world.addDrawPass(new StandsPass.Front(frame));
         ActorPass actors = world.addDrawPass(new ActorPass(frame, interpolation));
         world.addDrawPass(new OverheadPass(frame, actors));
+        world.addDrawPass(new PitchBoards.Near(frame)); // VIEW-ADVERTS-2: near side
         world.addDrawPass(new PylonPass(frame)); // VIEW-NIGHT: the pylons of a ground with the floodlight flag
         world.addDrawPass(new LabelPass(frame, interpolation));
         world.addDrawPass(new StandsPass.Near(frame));
