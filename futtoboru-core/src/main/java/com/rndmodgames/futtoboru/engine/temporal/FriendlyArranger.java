@@ -189,7 +189,7 @@ public class FriendlyArranger {
         match.setIsProposed(true);
         match.setIsAccepted(false);
         // FC-01b: the manager's own offers carry terms too, from the visitors' figures (stream apart)
-        match.setFriendlyTerms(FixtureOffers.termsFor(game(), atHome ? opponent : own, date,
+        match.setFriendlyTerms(FixtureOffers.termsFor(game(), atHome ? opponent : own, atHome ? own : opponent, date,
                 Futtoboru.randomOf(app).fork(FixtureOffers.streamName(own, date))));
         com.rndmodgames.futtoboru.engine.finances.GateBook.fix(game(), match); // FC-01c
         own.getProposedMatches().add(match);

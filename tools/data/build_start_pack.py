@@ -687,7 +687,7 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> None:
 SETUP_FILES = {"1965": ["club_setup_ARG65-03.json"],
                # START65-07: managers + chairmen (START65-04) and money in pounds (START65-06), merged by club
                "1965-66": ["club_setup_START65-04.json", "club_setup_START65-06.json"]}
-SETUP_FIELDS = ("currency", "balance", "wageBill", "subscriptions", "socios")  # ECO65-PH2: members' money
+SETUP_FIELDS = ("currency", "balance", "wageBill", "subscriptions", "foreignGuarantee", "socios")  # ECO65-PH2: members' money
 
 
 def setup_money_note(row: dict) -> str:
@@ -704,6 +704,11 @@ def setup_money_note(row: dict) -> str:
     ss = row.get("subscriptionsSource")
     members = (f"; {one('members money', row['subscriptions'], ss)}"
                if isinstance(ss, dict) and row.get("subscriptions") is not None else "")  # ECO65-PH2
+    fs = row.get("foreignGuaranteeSource")  # ECO65-PH3: shillings, one() prints pounds
+    if isinstance(fs, dict) and row.get("foreignGuarantee") is not None:
+        pounds = row["foreignGuarantee"] / 20
+        members += (f"; foreign visitor's friendly guarantee {pounds:g} gbp is "
+                    + ("sourced" if fs.get("kind") == "sourced" else "a placeholder (D30)") + f" ({fs.get('note')})")
     if not (isinstance(bs, dict) and isinstance(ws, dict) and (bs.get("note") or ws.get("note") or "sourced" in (bs.get("kind"), ws.get("kind")))):
         if members:
             return (f"ARG65-04: balance {row['balance']} {cur} and the two posts are generated placeholders (D30) unless the "

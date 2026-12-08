@@ -587,7 +587,7 @@ public class GameData {
                 "notes", "str");
         // E-01 positions / dribbling: keyed by a person id of `players` (checked in checkSquadRoles)
         spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "currency", "ref:currency",
-                "manager", "ref:person", "president", "ref:person", "wageBill", "num", "subscriptions", "num", "socios", "int", "players", "refs:person!",
+                "manager", "ref:person", "president", "ref:person", "wageBill", "num", "subscriptions", "num", "foreignGuarantee", "num", "socios", "int", "players", "refs:person!",
                 "notes", "str", "moves", "list:squad_move", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
                 "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq", "fame", "map:squad_fame");
         spec("squad_rating", "tier", "int", "R", "num", "confidence", "num", "roles", "enums:rating_role!", "source",
@@ -620,7 +620,7 @@ public class GameData {
         spec("economy", "standing", "enum:club_standing!", "startingBalance", "num!", "leagueAdmissionPence", "num!",
                 "cupAdmissionPence", "num!", "friendlyAdmissionPence", "num!", "friendlyCrowd", "num!",
                 "friendlyCrowdMax", "int!", "subscriptions", "num!", "overheads", "num!", "friendlyChance", "num!",
-                "friendlyGuarantee", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
+                "friendlyGuarantee", "num", "domesticGuaranteeShare", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
                 "startSeasons", "strs", "hiddenStart", "bool", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
@@ -2931,7 +2931,7 @@ public class GameData {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is negative");
             }
         }
-        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare" }) {
+        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare", "domesticGuaranteeShare" }) {
             JsonValue v = b.get(f);
             if (v != null && v.isNumber() && (v.asDouble() < 0 || v.asDouble() > 1)) {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is outside 0-1");

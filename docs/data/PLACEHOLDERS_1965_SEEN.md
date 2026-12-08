@@ -6,15 +6,15 @@ Visibility: **A** the secretary reads the number on screen; **B** a rule or rate
 
 Rows are ranked by visibility, then by area (money first). Research (RP-31) should take the A rows from the top.
 
-## A shown on screen (38 rows, 384 records)
+## A shown on screen (38 rows, 405 records)
 
 | Area | File | Field | Current value | n | Note |
 |---|---|---|---|---:|---|
-| economy | `season-1965-66/seasons/1965-66/economy.json` | friendlyGuarantee (league) | 500 | 1 | guarantee a visiting club asks for a friendly (shown in the offer) |
 | economy | `season-1965-66/seasons/1965-66/economy.json` | friendlyAdmissionPence (league) | 36 | 1 | friendly price (shown on the fixture gate) |
 | economy | `season-1965-66/seasons/1965-66/squads.json` | balance (per club) | 41200..98800 gbp | 22 | opening bank balance of 22 of the 22 Div 1 clubs is a generated placeholder (D30) |
 | economy | `season-1965-66/seasons/1965-66/squads.json` | wageBill (per club) | 43300..97200 gbp | 21 | yearly wage bill (pounds; Div 1 centred on the Everton 1964-65 accounts); StartingTerms.fitToBill scales every man's wage to it, so it sets all contract figures |
 | economy | `season-1965-66/seasons/1965-66/squads.json` | subscriptions (per club) | 44400..99600 gbp | 21 | season-ticket and members' money a year, a line of the ledger (estimates between the Everton 1964-65 and Port Vale 1965-66 anchors) |
+| economy | `season-1965-66/seasons/1965-66/squads.json` | foreignGuarantee (per club) | 1076..1076 gbp | 22 | guarantee a foreign visiting side takes for a friendly (shown in the offer); Exeter City's printed 650 pounds (Division 3, 1965) scaled by division, an estimate for every Div 1 club |
 | economy | `core/finances/rules.json` | secretary-wage | secretary-wage=1.5 | 1 | the secretary's own pay, shown on his contract and the ledger |
 | economy | `core/finances/rules.json` | expense bands (kit, trainer, groundsman, medical, insurance, training, entertainment, admin) | kit-min=0.025, kit-max=0.06, trainer-min=1, trainer-max=2 ... | 16 | min/max shares and wages of the monthly ledger lines (gbp, scaled by the price index) |
 | economy | `core/finances/rules.json` | overdraft limits | overdraft-margin=1, overdraft-ground-share=0.1, overdraft-guarantee-le | 5 | how far the bank lets the club go below zero; shown in the finance screen |
@@ -49,7 +49,7 @@ Rows are ranked by visibility, then by area (money first). Research (RP-31) shou
 | career | `core/career/difficulty.json` | all rows in force | 11 rows | 11 | Easy/Normal/Hard modifiers: the difficulty choice on New Game |
 | career | `core/career/backgrounds.json` | all rows in force | 5 rows | 5 | the secretary's background: starting skill, committee and press numbers |
 
-## B drives a shown number (49 rows, 669 records)
+## B drives a shown number (50 rows, 670 records)
 
 | Area | File | Field | Current value | n | Note |
 |---|---|---|---|---:|---|
@@ -58,6 +58,7 @@ Rows are ranked by visibility, then by area (money first). Research (RP-31) shou
 | economy | `season-1965-66/seasons/1965-66/economy.json` | friendlyCrowd (league) | 0.3 | 1 | crowd as a share of capacity at a friendly |
 | economy | `season-1965-66/seasons/1965-66/economy.json` | friendlyCrowdMax (league) | 20000 | 1 | cap on a friendly crowd |
 | economy | `season-1965-66/seasons/1965-66/economy.json` | overheads (league) | 1.0 | 1 | ground-and-office overhead factor of the ledger |
+| economy | `season-1965-66/seasons/1965-66/economy.json` | domesticGuaranteeShare (league) | 0.1 | 1 | share of a foreign visitor's guarantee a home-nations visitor takes (ECO65-PH3) |
 | economy | `core/finances/gate_shares.json` | gate-share-england-1946-08-01 | visitors 0.2, levy 0.04 | 1 | split of a league gate between home and visitors (MatchScheduler) |
 | economy | `core/finances/league_distributions.json` | total, members | 3 rows | 3 | league pool shared out (pools, TV) at the season's end |
 | economy | `core/finances/bank_rate.json` | bank-rate-1965-06-03 | 6% | 1 | Bank Rate: overdraft and loan interest on the balance sheet |

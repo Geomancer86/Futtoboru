@@ -28,6 +28,8 @@ def test_rows_ranked_and_short():
     assert not any("economy.json" in f and "subscriptions" in n for f, n in fields)
     assert any("squads.json" in f and n == "subscriptions (per club)" for f, n in fields)
     assert not any("contracts.json" in f and "WageMax" in n for f, n in fields)
-    assert any("economy.json" in f and "friendlyGuarantee" in n for f, n in fields)
+    # ECO65-PH3: the friendly guarantee is the home club's own now (squads.json foreignGuarantee), not the one league row
+    assert not any("economy.json" in f and "friendlyGuarantee" in n for f, n in fields)
+    assert any("squads.json" in f and n == "foreignGuarantee (per club)" for f, n in fields)
     assert any(r["field"] == "secretary-wage" for r in rows)
 
