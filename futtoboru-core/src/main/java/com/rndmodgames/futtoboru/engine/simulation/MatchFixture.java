@@ -39,12 +39,13 @@ import com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding;
  * @param awayUnderstanding TAC-08: the away side's
  * @param exhibition    ENG-SIGHT-a: the lamp plan of an exhibition night ({@code Match.getExhibition()}), null for any
  *                      other match; the ECS engine reads the unlit patches of the ground from it (zero effect for now)
+ * @param continental   FIX-CONTSLICE-b: a continental tie, a floodlit night: no dusk falls on it ({@link MatchSight})
  */
 public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
         boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
         List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition,
         int abandonAtMinute, boolean anachronism, String venue, SideUnderstanding homeUnderstanding,
-        SideUnderstanding awayUnderstanding, ExhibitionPlan exhibition) {
+        SideUnderstanding awayUnderstanding, ExhibitionPlan exhibition, boolean continental) {
 
     public MatchFixture {
         if (matchKey == null || home == null || away == null || weather == null || homeSheet == null
@@ -63,14 +64,32 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
             SideUnderstanding awayUnderstanding) {
         this(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries, awayInjuries,
                 injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism, venue, homeUnderstanding,
-                awayUnderstanding, null);
+                awayUnderstanding, null, false);
+    }
+
+    /** ENG-SIGHT-a: with the exhibition night's lamp plan, not a continental tie. */
+    public MatchFixture(String matchKey, Club home, Club away, LocalDateTime kickOff, MatchWeather weather,
+            boolean neutral, TeamSheet homeSheet, TeamSheet awaySheet, List<MatchInjury> homeInjuries,
+            List<MatchInjury> awayInjuries, InjuryRules injuryRules, String engineSnapshot, String competition,
+            int abandonAtMinute, boolean anachronism, String venue, SideUnderstanding homeUnderstanding,
+            SideUnderstanding awayUnderstanding, ExhibitionPlan exhibition) {
+        this(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries, awayInjuries,
+                injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism, venue, homeUnderstanding,
+                awayUnderstanding, exhibition, false);
+    }
+
+    /** FIX-CONTSLICE-b: the same fixture as a continental tie (a floodlit night, no dusk). */
+    public MatchFixture withContinental(boolean on) {
+        return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
+                awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism, venue,
+                homeUnderstanding, awayUnderstanding, exhibition, on);
     }
 
     /** ENG-SIGHT-a: the same fixture with the exhibition night's lamp plan (null: not an exhibition). */
     public MatchFixture withExhibition(ExhibitionPlan plan) {
         return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
                 awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism, venue,
-                homeUnderstanding, awayUnderstanding, plan);
+                homeUnderstanding, awayUnderstanding, plan, continental);
     }
 
     /** PITCH-01b: at {@code venue}, without understanding readings (TAC-08: both engines as before). */
@@ -86,7 +105,7 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
     public MatchFixture withUnderstanding(SideUnderstanding home, SideUnderstanding away) {
         return new MatchFixture(matchKey, this.home, this.away, kickOff, weather, neutral, homeSheet, awaySheet,
                 homeInjuries, awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism,
-                venue, home, away, exhibition);
+                venue, home, away, exhibition, continental);
     }
 
     /** TAC-08: the readings of the side whose frozen sheet is {@code sheet} (null: none, or not one of the two). */
@@ -116,14 +135,14 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
     public MatchFixture withAnachronism(boolean on) {
         return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
                 awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, on, venue,
-                homeUnderstanding, awayUnderstanding, exhibition);
+                homeUnderstanding, awayUnderstanding, exhibition, continental);
     }
 
     /** PITCH-01b: the same fixture at the neutral ground {@code venueId} (null: the home club's ground). */
     public MatchFixture withVenue(String venueId) {
         return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
                 awayInjuries, injuryRules, engineSnapshot, competition, abandonAtMinute, anachronism, venueId,
-                homeUnderstanding, awayUnderstanding, exhibition);
+                homeUnderstanding, awayUnderstanding, exhibition, continental);
     }
 
     /** Not abandoned. */
@@ -138,7 +157,7 @@ public record MatchFixture(String matchKey, Club home, Club away, LocalDateTime 
     public MatchFixture withAbandon(int minute) {
         return new MatchFixture(matchKey, home, away, kickOff, weather, neutral, homeSheet, awaySheet, homeInjuries,
                 awayInjuries, injuryRules, engineSnapshot, competition, minute, anachronism, venue,
-                homeUnderstanding, awayUnderstanding, exhibition);
+                homeUnderstanding, awayUnderstanding, exhibition, continental);
     }
 
     /** Without a competition (a friendly's clock). */
