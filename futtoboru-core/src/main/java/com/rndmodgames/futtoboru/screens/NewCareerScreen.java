@@ -1559,7 +1559,8 @@ public class NewCareerScreen implements Screen {
 
     /** START-AUG (D57 Q-G6): the start picked (1 April or August), its why line follows */
     void pickStart(int index) {
-        choices.startDate(StartDate.values()[index]);
+        startPicked = true;
+        choices.startDate(startOptions().get(index));
         if (startWhy != null) {
             startWhy.setText(text(choices.startDate().whyKey()));
         }
@@ -1802,12 +1803,17 @@ public class NewCareerScreen implements Screen {
 
         // START-AUG (D57 Q-G6): start on 1 April (the whole close season) or in August (the committee did it)
         content.add(caption("newcareer_start_when")).padBottom(UiTheme.space("xs")).row();
-        StartDate[] starts = StartDate.values();
-        String[] startLabels = new String[starts.length];
-        for (int i = 0; i < starts.length; i++) {
-            startLabels[i] = text(starts[i].labelKey());
+        List<StartDate> starts = startOptions();
+        if (!startPicked) { // POL-14: a season's data may make the opening day the default start
+            choices.startDate(builder.defaultStart(choices.season()));
+        } else if (!starts.contains(choices.startDate())) {
+            choices.startDate(StartDate.DEFAULT);
         }
-        ShellChoice startChoice = skin.segmented(startLabels, choices.startDate().ordinal(), this::pickStart);
+        String[] startLabels = new String[starts.size()];
+        for (int i = 0; i < startLabels.length; i++) {
+            startLabels[i] = text(starts.get(i).labelKey());
+        }
+        ShellChoice startChoice = skin.segmented(startLabels, starts.indexOf(choices.startDate()), this::pickStart);
         startChoice.setName("start-dial");
         content.add(startChoice).left().row();
         startWhy = new WrapLabel(text(choices.startDate().whyKey()), skin.smallDimStyle);
@@ -2263,7 +2269,13 @@ public class NewCareerScreen implements Screen {
             choices.club(null);
         }
         Log.info(Log.UI_MENU, "NewCareerScreen", "=== START CAREER ===");
-        if (choices.startDate() == StartDate.AUGUST) {
+        if (!startPicked) {
+            choices.startDate(builder.defaultStart(choices.season()));
+        }
+        if (choices.startDate() == StartDate.OPENING && !builder.opensAtOpening(choices.season())) {
+            choices.startDate(StartDate.APRIL); // POL-14: a season picked after the dial was left alone
+        }
+        if (choices.startDate() != StartDate.APRIL) {
             startInAugust();
             return;
         }
@@ -2283,12 +2295,24 @@ public class NewCareerScreen implements Screen {
     /** START-AUG: the committee's close season takes some seconds: played off the render thread, the screen says so */
     private boolean starting = false;
 
+    /** POL-14: true once the player touched the start dial (until then the season's own default start holds) */
+    private boolean startPicked = false;
+
+    /** POL-14: the starts the dial offers for the picked season, the default first */
+    List<StartDate> startOptions() {
+        return builder.startOptions(choices.season());
+    }
+
     private void startInAugust() {
         if (starting) {
             return;
         }
         starting = true;
-        footerError.setText(text("newcareer_start_working"));
+        String workingKey = "newcareer_start_working";
+        if (choices.startDate() == StartDate.OPENING) {
+            workingKey = "newcareer_start_working_opening";
+        }
+        footerError.setText(text(workingKey));
         Thread worker = new Thread(() -> {
             RuntimeException failure = null;
             try {
