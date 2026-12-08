@@ -321,12 +321,23 @@
     "chairmanSource": {
       "kind": "sourced",
       "from": "1965-07",
-      "to": "1968-06",
+      "to": "",
       "sources": [
-        "https://www.toffeeweb.com/club/business/chairmen/"
+        "https://bluecorrespondent.co.uk/1965-66/july1965.html"
       ],
-      "confidence": "medium",
-      "caveat": "name as printed only; conflicts with the Liverpool F.C. article (Moores 1961-73); the later start decides (WS PM, H06-DATA)"
+      "confidence": "single-source",
+      "decided": "dated contemporary Liverpool Echo report (July 1965) + toffeeweb's chairmen list agree; the 1961-73 span is coarse",
+      "conflictRows": [
+        {
+          "name": "John Moores",
+          "from": "1961",
+          "to": "1973",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Liverpool_F.C."
+          ]
+        }
+      ],
+      "caveat": "name as printed only. Liverpool Echo 30 Jul 1965 and toffeeweb (Jul 1965 to Jun 1968) agree. Conflicts with the Liverpool F.C. article (Moores chairman 1961-73); the 1961-73 span is coarse; chosen by name in DECIDED_CHAIRMEN (WS PM, H06-DATA)"
     },
     "managerPost": "manager",
     "confidence": "placeholder",

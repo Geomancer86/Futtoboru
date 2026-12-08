@@ -141,7 +141,7 @@
       ],
       "confidence": "medium",
       "note": "ToffeeWeb: 'E. Holland Hughes / Jul 1965 - Jun 1968', then 'Jack Sharp Jun 1968 - Aug 1970', 'George Watts Aug 1970 - Aug 1972', 'Sir John Moores Aug 1972 - Aug 1973'. Agrees with RP-H06 bluecorrespondent row (Echo 30 Jul 1965). Conflict with the Liverpool F.C. article kept; nothing decided.",
-      "caveat": "name as printed only; conflicts with the Liverpool F.C. article (Moores 1961-73); the later start decides (WS PM, H06-DATA)"
+      "caveat": "name as printed only; conflicts with the Liverpool F.C. article (Moores 1961-73); the 1961-73 span is coarse; chosen by name in DECIDED_CHAIRMEN (WS PM, H06-DATA)"
     }
   ]
 }

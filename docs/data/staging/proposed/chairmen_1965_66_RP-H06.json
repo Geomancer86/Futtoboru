@@ -28,7 +28,7 @@
       ],
       "confidence": "single-source",
       "note": "Liverpool Echo 30 July 1965 as reproduced there: directors 'elected Mr. E. Holland Hughes as chairman to succeed Mr. John Moores'; Moores told the AGM 'he was resigning as chairman'. No end date printed. CONFLICT kept: see next row.",
-      "caveat": "name as printed only. Liverpool Echo 30 Jul 1965 and toffeeweb (Jul 1965 to Jun 1968) agree. Conflicts with the Liverpool F.C. article (Moores chairman 1961-73); the later start decides (WS PM, H06-DATA)"
+      "caveat": "name as printed only. Liverpool Echo 30 Jul 1965 and toffeeweb (Jul 1965 to Jun 1968) agree. Conflicts with the Liverpool F.C. article (Moores chairman 1961-73); the 1961-73 span is coarse; chosen by name in DECIDED_CHAIRMEN (WS PM, H06-DATA)"
     },
     {
       "club": "everton",

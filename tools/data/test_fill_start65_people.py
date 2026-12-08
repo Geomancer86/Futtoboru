@@ -109,7 +109,13 @@ def test_h06_everton_hughes_derby_placeholder_with_longson_anchor():
     # a row naming no term is tied to the season by its article; a surname suffix stays in the surname
     assert "season article" in setup["stoke"]["chairmanSource"]["termNote"]
     assert fp.split_name("Albert Alexander jnr") == ("Albert", "Alexander jnr") and fp.split_name("Mr G. Taylor") == ("G.", "Taylor")
-    assert fp.pick([{"name": "Moores", "from": "1961", "to": "1973"}, {"name": "Hughes", "from": "1965-07", "to": ""}])[0]["name"] == "Hughes"
+    assert "DECIDED_CHAIRMEN" in ev["chairmanSource"]["caveat"] and ev["chairmanSource"]["decided"]
+    assert set(fp.DECIDED_CHAIRMEN) == {"everton"}
+    rows = [{"name": "Moores", "from": "1961", "to": "1973"}, {"name": "E. Holland Hughes", "from": "1965-07", "to": ""}]
+    assert fp.pick(rows, "everton", True)[0]["name"] == "E. Holland Hughes"
+    # no general "later start wins": a two-row conflict at a club not on the list stays unset (placeholder)
+    assert fp.pick(rows, "some-other-club", True) == (None, None)
+    assert fp.pick(rows)[0]["name"] == "E. Holland Hughes"  # managers keep the old last-row pick
 
 
 def test_sourced_chairmen_rp17d_e_replace_generated():
