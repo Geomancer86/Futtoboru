@@ -94,6 +94,11 @@ public final class AmateurismoMarron {
     static final int OPEN_PER_CLUB = 2;
     /** settled AI-only cases are forgotten this many days after their inquiry (or their making) */
     static final int PRUNE_DAYS = 120;
+    /**
+     * FIX-CAMBUSLANG: a points verdict is kept this long, past the end of any league season running on its day (a
+     * season lasts under a year; a Scottish table of 1890-91 still runs in May 1891, after the 1 May rollover)
+     */
+    static final int POINTS_KEEP_DAYS = 400;
     /** what the paper says of a case at most each week */
     public static final int PAPER_LINES = 2;
 
@@ -328,8 +333,19 @@ public final class AmateurismoMarron {
         game.getUnderTheTable().removeIf(c -> !c.isOpen() && (c.getInquiry() == null || c.getVerdict() != null)
                 && !(c.isCoach() && UnderTheTable.GIVEN.equals(c.getStatus()))
                 && c.getMade() != null && last(c).plusDays(PRUNE_DAYS).isBefore(day)
+                && !standsInTable(c, day)
                 && !Shortlists.isHuman(game, game.getClubById(c.getClub()))
                 && !Shortlists.isHuman(game, game.getClubById(c.getOtherClub())));
+    }
+
+    /**
+     * FIX-CAMBUSLANG (D31): a points verdict is the record of the points the body took off a club's table, so it is
+     * kept until the league season it was ruled in is surely over ({@link #POINTS_KEEP_DAYS}); pruning it after
+     * {@link #PRUNE_DAYS} left an AI club's table two points below its matches with no sanction on record
+     * (Cambuslang, Scottish League 1890-91, seed 1888).
+     */
+    static boolean standsInTable(UnderTheTable c, LocalDate day) {
+        return UnderTheTable.POINTS.equals(c.getVerdict()) && !last(c).plusDays(POINTS_KEEP_DAYS).isBefore(day);
     }
 
     private static LocalDate last(UnderTheTable c) {

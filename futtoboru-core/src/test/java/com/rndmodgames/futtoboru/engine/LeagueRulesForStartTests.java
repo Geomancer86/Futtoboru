@@ -16,7 +16,7 @@ class LeagueRulesForStartTests extends BaseTest {
     void historicalStartsGiveTwoPointsForAWin() {
         for (LocalDateTime start : new LocalDateTime[] { LocalDateTime.of(1888, 4, 1, 0, 0),
                 LocalDateTime.of(1889, 4, 1, 0, 0) }) {
-            CompetitionRules rules = ScriptsManager.rulesFor(start);
+            CompetitionRules rules = ScriptsManager.rulesFor(start, "football-league");
             assertEquals(2, rules.getPointsForWin(), "win, start " + start);
             assertEquals(1, rules.getPointsForDraw(), "draw, start " + start);
             assertEquals(0, rules.getPointsForLoss(), "loss, start " + start);
@@ -25,6 +25,11 @@ class LeagueRulesForStartTests extends BaseTest {
 
     @Test
     void aModernStartKeepsThreePoints() {
-        assertEquals(3, ScriptsManager.rulesFor(LocalDateTime.of(2026, 7, 1, 0, 0)).getPointsForWin());
+        assertEquals(3, ScriptsManager.rulesFor(LocalDateTime.of(2026, 7, 1, 0, 0), "football-league").getPointsForWin());
+    }
+
+    @Test
+    void noCompetitionInTheDataAssumesNoLeagueRules() {
+        assertEquals(3, ScriptsManager.rulesFor(LocalDateTime.of(1888, 4, 1, 0, 0), null).getPointsForWin());
     }
 }

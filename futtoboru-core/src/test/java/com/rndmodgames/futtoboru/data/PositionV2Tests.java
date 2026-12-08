@@ -78,8 +78,8 @@ class PositionV2Tests {
     @Test
     void aWingHalfIsMidfieldFrom1965() {
         assertEquals("position_wing_half", Position.WING_HALF.labelKey(SEASON_1888));
-        assertEquals("position_wing_half", Position.WING_HALF.labelKey(Position.MODERN_WORDS_FROM.minusDays(1)));
-        assertEquals("position_wing_half_modern", Position.WING_HALF.labelKey(Position.MODERN_WORDS_FROM));
+        assertEquals("position_wing_half", Position.WING_HALF.labelKey(Position.modernWordsFrom().minusDays(1)));
+        assertEquals("position_wing_half_modern", Position.WING_HALF.labelKey(Position.modernWordsFrom()));
         assertEquals("position_wing_half_modern", Position.WING_HALF.labelKey(SEASON_1965));
         assertEquals("position_wing_half", Position.WING_HALF.labelKey(null));
         assertEquals("position_half_back", Position.HALF_BACK.labelKey(SEASON_1965));

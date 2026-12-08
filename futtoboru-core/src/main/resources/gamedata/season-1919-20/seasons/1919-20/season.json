@@ -172,6 +172,7 @@
   ],
   "calendar": {
     "league": {
+      "founding": "04-17",
       "opens": {
         "onOrAfter": "08-30",
         "weekday": "saturday",

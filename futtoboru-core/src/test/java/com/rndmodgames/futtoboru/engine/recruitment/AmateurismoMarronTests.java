@@ -226,6 +226,39 @@ class AmateurismoMarronTests extends BaseTest {
         assertEquals(Set.of(UnderTheTable.FINE, UnderTheTable.POINTS, UnderTheTable.BAN), verdicts);
     }
 
+    /**
+     * FIX-CAMBUSLANG (D31): an AI club's points verdict stays on record while the table it docked runs (to the end of
+     * its season); a fine of the same age is pruned after PRUNE_DAYS as before.
+     */
+    @Test
+    void aPointsVerdictStaysOnRecordToTheEndOfItsSeason() {
+        Club human = club(1, "scotland", 14, 10f);
+        Club cambuslang = club(2, "scotland", 14, 12f);
+        Club renton = club(3, "scotland", 14, 12f);
+        SaveGame g = game(human, cambuslang, renton);
+        LocalDateTime ruled = LocalDateTime.of(1890, 9, 6, 0, 0); // 1890-91
+        UnderTheTable points = new UnderTheTable(cambuslang.getId(), renton.getId(), 301L, UnderTheTable.LURE,
+                UnderTheTable.MONEY, 100, ruled.minusDays(20));
+        points.setStatus(UnderTheTable.JOINED);
+        points.setInquiry(ruled);
+        points.setVerdict(UnderTheTable.POINTS);
+        UnderTheTable fine = new UnderTheTable(renton.getId(), cambuslang.getId(), 201L, UnderTheTable.LURE,
+                UnderTheTable.MONEY, 100, ruled.minusDays(20));
+        fine.setStatus(UnderTheTable.JOINED);
+        fine.setInquiry(ruled);
+        fine.setVerdict(UnderTheTable.FINE);
+        g.getUnderTheTable().add(points);
+        g.getUnderTheTable().add(fine);
+        RandomSource root = RandomSource.seeded(1L);
+        AmateurismoMarron.daily(g, LocalDateTime.of(1891, 3, 10, 4, 0), root); // a Tuesday, past PRUNE_DAYS
+        assertTrue(g.getUnderTheTable().contains(points), "the points off stand in the 1890-91 table");
+        assertFalse(g.getUnderTheTable().contains(fine), "an old fine is pruned");
+        AmateurismoMarron.daily(g, LocalDateTime.of(1891, 5, 5, 4, 0), root); // the Scottish table runs into May
+        assertTrue(g.getUnderTheTable().contains(points), "kept past the 1 May rollover while the table may run");
+        AmateurismoMarron.daily(g, LocalDateTime.of(1891, 10, 14, 4, 0), root); // 1891-92 under way
+        assertFalse(g.getUnderTheTable().contains(points), "pruned once its season is surely over");
+    }
+
     @Test
     void aHumanClubIsWarnedAndMayKeepItsMan() {
         Club lomas = club(1, "argentina", 14, 10f);

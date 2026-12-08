@@ -826,6 +826,7 @@
   ],
   "calendar": {
     "league": {
+      "founding": "04-17",
       "opens": {
         "onOrAfter": "08-21",
         "weekday": "saturday",
@@ -998,6 +999,7 @@
       "country": "scotland",
       "rollover": "06-01",
       "league": {
+        "founding": "04-17",
         "opens": {
           "onOrAfter": "08-28",
           "weekday": "saturday",

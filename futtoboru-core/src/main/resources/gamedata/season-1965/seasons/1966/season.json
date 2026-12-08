@@ -10,11 +10,13 @@
   "countries": [
     "argentina"
   ],
+  "companions": true,
   "countryCalendars": [
     {
       "country": "argentina",
       "inverted": true,
       "league": {
+        "founding": "04-17",
         "opens": {
           "onOrAfter": "03-06",
           "weekday": "sunday",

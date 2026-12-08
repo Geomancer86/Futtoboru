@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| RUL-01 / GP-03a / POL-14 (D82 Council FUT-05: substitute scope for League Cup + Scottish Div Two/League Cup; chief scout orders + opponent report; 1965 opening-Saturday start default) (WS lanes) | WORKSTATION | `ws/RUL-01`, `ws/GP-03a`, `ws/POL-14` | 2026-12-08 |
 | DC-03a2 (D80: England explicit calendar, per-season founding day, cup calendars as data, ScriptsManager/ExhibitionArranger/Climate) (WS lane) | WORKSTATION | `ws/DC-03a2` | 2026-12-08 |
 | DC-04a / DC-04b (D80: era constants -> dated per-country rows via EraRules.on(date, country): laws/tables/money/contracts; recruitment/grounds/training/tactics/scoring) (WS lanes) | WORKSTATION | `ws/DC-04a`, `ws/DC-04b` | 2026-12-07 |
 | ER66-06c / ECO65-PH2 / FIX-POOL-1865 + ARG-NAMEPOOL-91 / FIX-ARG65-POOLS / WAGE-NOCAP (research PM slots) | WORKSTATION | `ws/ER66-06c`, `ws/ECO65-PH2`, `ws/FIX-POOL-1865`, `ws/FIX-ARG65-POOLS` | 2026-12-07 |
