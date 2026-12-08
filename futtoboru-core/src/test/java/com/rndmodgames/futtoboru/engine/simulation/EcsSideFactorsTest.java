@@ -36,8 +36,9 @@ class EcsSideFactorsTest extends BaseTest {
     /** Score, snapshot and stats of the settled match below, played on develop before ENG-SIDE (ecs-0.43). */
     // PASS-WHY (stats T3: long balls counted apart) moved only the stats hash; score and engine snapshot unchanged
     // INST-PAR (D31): the stats line is T4 now (substitutes used appended); stats hash only, score and snapshot unchanged
-    // ENG-SIGHT-b (ecs-0.53): the day's mist now dims far men (snapshot unchanged; score and stats re-pinned)
-    static final String GOLDEN_SETTLED = "RE-MEASURE";
+    // ENG-SIGHT-b (ecs-0.53): the day's mist now dims far men (snapshot unchanged; score 0-0 -> 0-2)
+    // ENG-BATCH (ecs-0.54): measured on the merged tree, ENG-SIGHT-b's score with INST-PAR's T4 stats line (ENG-SPIRITS moves nothing at level)
+    static final String GOLDEN_SETTLED = "0-2|-1121301959|584087617";
 
     @Test
     void aSettledManIsReturnedAsHeIs() {
