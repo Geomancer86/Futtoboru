@@ -2971,10 +2971,13 @@ def check_press_papers(data, where: str, rep: Report):
                 for p in v:
                     if isinstance(p, str) and re.search(r"\{(?![0-3]\})", p):
                         rep.error(f"{w}.{k}", f"`{p}`: only {{0}}..{{3}} may be used")
-    if isinstance(data, list) and data and fallbacks != 1 and not where.startswith("season-"):  # a season pack adds regional papers to the core fallback (ENG65-AGENTS)
+    # DC-03c: England's papers name their country; the default press is the first paper's country (own check below);
+    # a season pack adds regional papers to the core fallback (ENG65-AGENTS)
+    pack_extra = where.startswith("season-")  # its papers join a press whose own paper the core gives
+    if isinstance(data, list) and data and fallbacks != 1 and not pack_extra             and not (isinstance(data[0], dict) and data[0].get("country")):
         rep.error(where, f"exactly one paper must have no `regions` (the fallback), found {fallbacks}")
     for country, n in own.items():
-        if n < 1:
+        if n < 1 and not pack_extra:
             rep.error(where, f"the press of `{country}` needs a paper with no `regions` (its own paper)")
 
 
