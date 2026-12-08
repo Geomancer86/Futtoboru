@@ -49,7 +49,7 @@ public final class MoneyEvents {
                 BigDecimal principal = r.decimal("principal");
                 BigDecimal perSeason = r.decimal("repaymentPerSeason");
                 Integer years = r.integer("years");
-                out.add(new Row(r.id(), r.ref("club"), LocalDate.parse(r.str("date")), r.decimal("amount"),
+                out.add(new Row(r.str("id", null), r.ref("club"), LocalDate.parse(r.str("date")), r.decimal("amount"),
                         r.str("kind", "other"), principal, perSeason, years != null ? years : 0, r.str("reason", null),
                         r.str("confidence", "placeholder")));
             }
