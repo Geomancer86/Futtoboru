@@ -316,6 +316,10 @@ public class NewCareerScreen implements Screen {
             choices.startingCountry(starting.get(0));
         }
         fitClub();
+        // FIX-OWNER-AGE: the birth years follow the season chosen (null while the constructor picks the first)
+        if (birthDate != null) {
+            birthDate.setCareerStartYear(careerStartYear());
+        }
     }
 
     /** W65-02: the country's name on the start day (Northern Ireland in 1965, Ireland in 1888) */

@@ -379,6 +379,7 @@ public class SaveLoadSystem {
         if (result.isLoaded()) {
             result.getGame().setSaveName(pending.name);
             result.getGame().setIsSaved(true);
+            OwnerAge.repairOnLoad(result.getGame()); // FIX-OWNER-AGE: saves made with an out-of-era profile
         }
         for (String problem : result.getProblems()) {
             Log.warn(Log.SYSTEM_INIT, "SaveLoadSystem",
