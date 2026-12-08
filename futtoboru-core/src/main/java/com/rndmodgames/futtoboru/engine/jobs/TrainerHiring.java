@@ -253,6 +253,42 @@ public final class TrainerHiring {
     }
 
     /**
+     * STAFF-HIRE (D31): the secretary asks round the district for a post now: the applicants are drawn today, with no
+     * advert's cost and no wait (the advert path stays for those who want it). With no search open and the post empty,
+     * a search is opened; an advert already placed is answered early. The same applicants, asks and vote as the
+     * advert's path ({@link #engage}).
+     *
+     * @return the post's open search with its applicants in, or null when the post is held, engaged or unknown
+     */
+    public static TrainerSearch shortlistNow(SaveGame game, Club club, String post, LocalDateTime today,
+            RandomSource root) {
+        if (game == null || club == null || today == null || post == null || root == null || postOf(post) == null) {
+            return null;
+        }
+        TrainerSearch s = searchOf(game, club, post);
+        if (s == null && holderOf(game, club, post) == null) {
+            s = new TrainerSearch(club.getId(), today, today.plusDays(SEARCH_DAYS));
+            s.setPost(post);
+            game.getTrainerSearches().add(s);
+        }
+        if (s == null || s.getEngaged() != null) {
+            return null;
+        }
+        if (s.getAdvertised() == null) {
+            s.setAdvertised(today);
+            LocalDateTime closes = today.plusDays(SEARCH_DAYS);
+            if (s.getCloses() == null || closes.isAfter(s.getCloses())) {
+                s.setCloses(closes);
+            }
+        }
+        if (!s.isApplicantsIn()) {
+            s.setApplicantsDue(today);
+            drawApplicants(game, club, s, today, root);
+        }
+        return s;
+    }
+
+    /**
      * The secretary asks the committee to engage an applicant at his asking wage: the committee votes it
      * ({@link Committee#approveWage}, no dice). A man the committee would not pay stays voted down.
      */

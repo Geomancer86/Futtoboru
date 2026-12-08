@@ -87,6 +87,14 @@ public final class ManagerWeek {
             out.add(new Line("request", LanguageModLoader.format(KEY + (requests == 1 ? "request_one" : "request_many"),
                     String.valueOf(requests)), GameScreenId.INBOX, false));
         }
+        java.util.List<String> empty = new ArrayList<>(); // STAFF-HIRE: an empty post, a short list one click away
+        for (String post : com.rndmodgames.futtoboru.engine.jobs.StaffHire.emptyPosts(game, club)) {
+            empty.add(com.rndmodgames.futtoboru.engine.jobs.StaffPosts.label(game, club, post));
+        }
+        if (!empty.isEmpty()) {
+            out.add(new Line("staff", LanguageModLoader.format("staff_hire_week", String.valueOf(empty.size()),
+                    String.join(", ", empty)), GameScreenId.STAFF, false));
+        }
         com.rndmodgames.futtoboru.data.BoardBook board = club.getBoard(); // GP-09b: the chairman's open ask
         if (board != null && board.getOpenAsk() != null) {
             String by = board.getAskReplyBy() != null

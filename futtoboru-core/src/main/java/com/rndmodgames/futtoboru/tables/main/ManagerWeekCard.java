@@ -43,7 +43,9 @@ public final class ManagerWeekCard extends VisTable {
             what.setWrap(true);
             what.setColor(UiTheme.color(line.urgent() ? "state.warning" : "text.primary"));
             rows.add(what).growX().left();
-            VisTextButton go = new VisTextButton(LanguageModLoader.getValue("gp06_open"));
+            String label = "staff".equals(line.kind()) ? "staff_hire_button" : "gp06_open";
+            VisTextButton go = new VisTextButton(LanguageModLoader.getValue(label));
+            go.setName(NAME + "-" + line.kind());
             go.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
