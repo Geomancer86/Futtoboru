@@ -1555,8 +1555,6 @@ public class DatabaseLoader {
         }
     }
 
-    /** FIX-ARG65-WORLD (placeholder, D30): companion seasons are read for calendar-year starts from this year on */
-    private static final int COMPANION_FROM_YEAR = 1946;
     /** FIX-ARG65-WORLD: a companion season starts within this many days of the career's start */
     private static final long COMPANION_REACH_DAYS = 366;
 
@@ -1569,7 +1567,7 @@ public class DatabaseLoader {
      */
     private void loadCompanions(GameData data, Season start, IdAllocator dataIds, RandomSource rng) {
         DataRecord startRecord = data.get(GameData.SEASON, start.getDataId());
-        if (startRecord == null || start.getStartDate().getYear() < COMPANION_FROM_YEAR
+        if (startRecord == null || !startRecord.bool("companions", false)
                 || !isCalendarYearRecord(startRecord)) {
             return;
         }

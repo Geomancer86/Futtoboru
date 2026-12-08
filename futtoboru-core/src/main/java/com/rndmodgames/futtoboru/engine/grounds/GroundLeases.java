@@ -49,7 +49,9 @@ public final class GroundLeases {
     public static final double FRIEND_ASKS = 0.6;
     /** 1891: the Everton landlord's demand, the share of the rent asked over it (a placeholder hook, no history forced) */
     public static final String DISPUTE_CLUB = "everton";
-    public static final int DISPUTE_YEAR = 1891;
+    public static int disputeYear() {
+        return com.rndmodgames.futtoboru.engine.era.EraRules.on(null, null).getInt("league.groundDisputeYear");
+    }
     public static final double DISPUTE_RISE = 0.5;
     /** the freehold costs this many years of the rent (placeholder) */
     public static final int FREEHOLD_YEARS = 20;
@@ -180,7 +182,7 @@ public final class GroundLeases {
         } else if (lease.getLeverage() < 0) {
             rise *= 1.5;
         }
-        if (DISPUTE_CLUB.equals(club.getDataId()) && now.getYear() == DISPUTE_YEAR) {
+        if (DISPUTE_CLUB.equals(club.getDataId()) && now.getYear() == disputeYear()) {
             rise = Math.max(rise, DISPUTE_RISE);
         }
         return rise;
@@ -195,7 +197,7 @@ public final class GroundLeases {
             asked = rent.add(BigDecimal.ONE); // never a rise of nothing
         }
         String why;
-        if (DISPUTE_CLUB.equals(club.getDataId()) && now.getYear() == DISPUTE_YEAR) {
+        if (DISPUTE_CLUB.equals(club.getDataId()) && now.getYear() == disputeYear()) {
             why = "ground_rent_why_dispute";
         } else if (lease.getLeverage() > 0) {
             why = "ground_rent_why_found";

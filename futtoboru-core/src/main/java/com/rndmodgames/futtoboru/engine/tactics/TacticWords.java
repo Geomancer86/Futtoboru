@@ -29,7 +29,9 @@ public final class TacticWords {
     public static final String MODERN = "_modern";
 
     /** placeholder (D30, until RP-40): a gate on or after this season start belongs to the modern book. */
-    public static final int MODERN_FROM = 1958;
+    public static int modernFrom() {
+        return com.rndmodgames.futtoboru.engine.era.EraRules.on(null, null).getInt("league.modernBookFromSeason");
+    }
 
     private TacticWords() {
     }
@@ -67,7 +69,7 @@ public final class TacticWords {
 
     /**
      * True when the sheet shows {@code step}: it is the step the tactic holds, the anachronism option is on, or its gate
-     * belongs to this book (a modern-only step, first season {@link #MODERN_FROM} or later, in the modern book; an
+     * belongs to this book (a modern-only step, first season {@link #modernFrom} or later, in the modern book; an
      * old-only step, last season before it, in the old one; an ungated step in both).
      */
     public static boolean shown(Step step, boolean modern, String country, boolean anachronism, boolean held) {
@@ -75,8 +77,8 @@ public final class TacticWords {
             return true;
         }
         Integer from = step.fromSeason(country);
-        boolean modernOnly = from != null && from >= MODERN_FROM;
-        boolean oldOnly = step.untilSeason() != null && step.untilSeason() < MODERN_FROM;
+        boolean modernOnly = from != null && from >= modernFrom();
+        boolean oldOnly = step.untilSeason() != null && step.untilSeason() < modernFrom();
         return modern ? !oldOnly : !modernOnly;
     }
 

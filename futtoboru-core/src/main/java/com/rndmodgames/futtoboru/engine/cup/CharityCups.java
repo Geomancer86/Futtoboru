@@ -117,17 +117,13 @@ public final class CharityCups {
         }
     }
 
-    /** FIX-COMPANION-SEASON: DatabaseLoader reads companion seasons for starts from this year on */
-    private static final int COMPANION_FROM_YEAR = 1946;
-
     /**
      * FIX-COMPANION-SEASON: true while the country of the cup's clubs has not yet joined the career (a ticked country
      * on another calendar joins on its own season's start: England and Scotland on 1 April 1965 in an Argentina 1965
      * start). Every other career: false.
      */
     static boolean beforeCountryJoins(SaveGame game, Def def, LocalDate today) {
-        if (game.getGameStartDate() == null || game.getGameStartDate().getYear() < COMPANION_FROM_YEAR
-                || !today.isBefore(game.getGameStartDate().toLocalDate().plusYears(1))) {
+        if (game.getGameStartDate() == null || !today.isBefore(game.getGameStartDate().toLocalDate().plusYears(1))) {
             return false; // companion seasons are read from 1946 and start within a year of the career
         }
         com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance();
