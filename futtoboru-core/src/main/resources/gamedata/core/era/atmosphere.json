@@ -697,6 +697,54 @@
       "confidence": "placeholder",
       "sources": [],
       "note": "hurdles and lane pegs by the track edge on an athletic sports or cycling meeting gala. Placeholder (D30)"
+    },
+    {
+      "id": "hawkers",
+      "effect": "hawkers",
+      "from": "1888-04-01",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "hawkers with a tray or basket of pies and drinks work the terraces before the start and at the interval, few in play. Generic wares, no brands. Research pending, Scotland has no row until sourced. Placeholder (D30)"
+    },
+    {
+      "id": "hawkers-cards",
+      "effect": "hawkers-cards",
+      "from": "1890",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "a boy sells match cards (a penny sheet of the teams). Start year is a guess, research pending. Placeholder (D30)"
+    },
+    {
+      "id": "hawkers-programmes",
+      "effect": "hawkers-programmes",
+      "from": "1900",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "a vendor sells printed programmes. Start year is a guess, research pending. Placeholder (D30)"
     }
   ]
 }

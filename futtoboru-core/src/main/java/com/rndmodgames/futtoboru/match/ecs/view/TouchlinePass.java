@@ -39,6 +39,8 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
     static final double PEOPLE_M = 1.1;
     /** The constable and the telegraph boy walk on the bank side of the rope. */
     static final double BANK_PATH_M = 2.35;
+    /** VIEW-HAWKERS: the pale coat tint of a vendor. placeholder (D30) */
+    static final int HAWKER_COAT = 0xE4E0D2;
     static final double CONSTABLE_MPS = 1.1;
     static final double BOY_MPS = 5.0;
     /** Telegraph boy: seconds idle at the press table, then at the pole. */
@@ -139,6 +141,7 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
             trackRelease(t);
             List<TouchlineLife.Figure> life = TouchlineLife.figures(plan(), view.vfxSeed(), hl, hw, fill(), t);
             life(batch, art.white(), life, true, t);
+            hawkers(batch, art.white(), hl, hw, t);
             // bank side of the rope first (further away), then the rope, then the people at it
             double boyX = boyX(t, tableX + 1.5, poleX);
             boolean boyRuns = boyRunning(t, tableX + 1.5, poleX);
@@ -356,6 +359,46 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
                 continue;
             }
             person(batch, white, f.kind().person, f.x(), f.y(), f.z(), f.moving(), f.dir(), t, f.kind().tint);
+        }
+    }
+
+    /** VIEW-HAWKERS: the phase the vendors read: the breaks (before the start, the interval) are busy, the whistle ends it. */
+    HawkerLife.Phase hawkerPhase() {
+        if (view.fullTime()) {
+            return HawkerLife.Phase.OVER;
+        }
+        boolean intro = view.intro() != null && view.intro().active();
+        boolean half = view.halfTime() != null && view.halfTime().active();
+        return intro || half ? HawkerLife.Phase.BREAK : HawkerLife.Phase.PLAY;
+    }
+
+    /** VIEW-HAWKERS: what the era table and the quality cap allow (default deny: no context, nobody). */
+    HawkerLife.Plan hawkerPlan() {
+        if (view.atmosphere() == null) {
+            return HawkerLife.Plan.NONE;
+        }
+        return new HawkerLife.Plan(AtmosphereEmitters.allowed(view, "hawkers"),
+                AtmosphereEmitters.allowed(view, "hawkers-cards"),
+                AtmosphereEmitters.allowed(view, "hawkers-programmes"),
+                Math.min(HawkerLife.MAX, Math.round(view.quality().knob(MODULE, "figures"))));
+    }
+
+    /** The vendors on the far terrace: a figure in a pale coat with a tray of his ware at his chest (placeholder art). */
+    private void hawkers(Batch batch, TextureRegion white, double hl, double hw, double t) {
+        HawkerLife.Plan plan = hawkerPlan();
+        if (plan == HawkerLife.Plan.NONE) {
+            return;
+        }
+        ViewCamera cam = view.viewCamera();
+        int mag = cam.magnification();
+        for (HawkerLife.Hawker h : HawkerLife.figures(plan, hawkerPhase(), view.vfxSeed(), hl, hw, fill(), t)) {
+            person(batch, white, BOY, h.x(), h.y(), h.z(), true, h.dir(), t, HAWKER_COAT);
+            float k = SpriteScale.texel(SpriteScale.choose(cam.scale(h.y()), mag, 1, cam.pixelsPerMetre())) / (float) mag;
+            ViewColors.set(batch, h.ware().tint, 1f);
+            batch.draw(white, SpriteScale.snap(cam.screenX(h.x(), h.y()), mag) - 3 * k,
+                    SpriteScale.snap(cam.screenY(h.y(), h.z() + 0.8), mag), 6 * k, 2 * k);
+            ViewColors.white(batch);
+            pieces++;
         }
     }
 

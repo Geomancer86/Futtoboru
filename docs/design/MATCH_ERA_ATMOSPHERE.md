@@ -95,7 +95,7 @@ several kinds (an exhibition that is also a `friendly`): the resolver tries the 
 `goal-toss-hats`, `goal-toss-sticks`, `goal-toss-handkerchiefs`, `crowd-favours`, `crowd-rattles`, `crowd-bugles`,
 `pipe-haze`, `cigarette-embers`, `cigars-stand`, `match-flares`, `breath-vapour`, `chimney-smoke`, `train-steam`, `fog`,
 `town-lamps`, `pitch-lamps`, `lamp-moths`, `whitewashed-ball`, `fireworks-display`, `fireworks-squibs`, `umpires-with-flags`,
-`referee-linesmen`, `reporter-pigeon`, `wall-watchers`, `women-in-crowd`, `band`, `goal-handshake`, `darkness-cue`, and (VIEW-CROWD65) `crowd-hats`, `crowd-scarves`, `crowd-rosettes`, and (GALA-02, rows on `event: gala`) `bunting`, `flags`, `gala-track`: placeholder share curves for the props on the crowd
+`referee-linesmen`, `reporter-pigeon`, `wall-watchers`, `women-in-crowd`, `band`, `goal-handshake`, `darkness-cue`, and (VIEW-CROWD65) `crowd-hats`, `crowd-scarves`, `crowd-rosettes`, and (GALA-02, rows on `event: gala`) `bunting`, `flags`, `gala-track`, and (VIEW-HAWKERS) `hawkers`, `hawkers-cards`, `hawkers-programmes`: vendors walking the far terrace aisles (pies and drinks, match cards, programmes; generic wares, no brands; busy before the start and at the interval, thin in play, gone at full time; `HawkerLife`, drawn by `TouchlinePass`): placeholder share curves for the props on the crowd
 (hats thin out, scarves and rosettes grow; the `crowd-rattles` rarity sets how many of an end wave one at a goal).
 `goal-toss-paper`, `flares-smoke-bombs`, `glowing-insects` are **named in the catalogue with no active row**, so a later
 decade or region can add one deliberately and a test can assert "no England row for these" (4.7).
@@ -147,6 +147,9 @@ the game starts". Region is `england` throughout.
 | `women-in-crowd` | 1888-04-01 | - | any | share 0.05-0.10, stand-weighted | medium | Lewis estimate |
 | `band` | 1888-04-01 | - | `ground-opening`, `gala`, `cup-tie-big` | rare | high | Castle Ground 1889; Goodison 1892 |
 | `goal-handshake` | 1888-04-01 | - | any | common | low | restrained celebrations (D-08) |
+| `hawkers` | 1888-04-01 | - | any | common, England only | placeholder | pies and drinks sold on the terraces; research pending, no Scotland row until sourced |
+| `hawkers-cards` | 1890 | - | any | common, England only | placeholder | match cards; start year a guess, research pending |
+| `hawkers-programmes` | 1900 | - | any | common, England only | placeholder | printed programmes; start year a guess, research pending |
 
 **No row, so never in England 1888-1900:** `goal-toss-paper`, `flares-smoke-bombs`, `glowing-insects`, `crowd-bugles`,
 `pitch-lamps` for any event but `exhibition`, `fireworks-display` for any event but `ground-opening` or `gala`.
