@@ -12,4 +12,3 @@ G15 | Racing Club ground is named "Racing Club ground" (generic), not El Cilindr
 Q09 | Billy Bremner is a right-wing in the Leeds 1965-66 squad (placeholder position); he was a midfielder
 Q12 | Ray Wilson is a half-back in the Everton 1965-66 squad (placeholder position); he was a left-back
 M11 | Racing 1965 manager is a generated man: RP-ARG65M prints several undated 1965 men for Racing (MGR65-DATA conflict), so Pizzuti (1965-69) is not placed
-M13 | Boca 1965 manager is Deambrossi (RP-ARG65M, in post at the 1965 start, MGR65-DATA); the fact expects Nestor Rossi (1965-66): dates to reconcile

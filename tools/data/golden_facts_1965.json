@@ -450,7 +450,7 @@
    "id": "P11",
    "what": "Luis Artime is at River Plate in 1965 (es article: River Plate 1962-1965; Independiente from 1966)",
    "kind": "person_club",
-   "person": "luis-artime-1938-2",
+   "person": "luis-artime-1938",
    "club": "river-plate-buenos-aires",
    "source": "https://en.wikipedia.org/wiki/Luis_Artime"
   },
@@ -514,10 +514,11 @@
   },
   {
    "id": "M13",
-   "what": "Nestor Rossi manages Boca Juniors (1965-66)",
+   "what": "Deambrossi in post at the 1965 start; Rossi takes over 18 Apr 1965 (staff anchor)",
    "kind": "club_manager",
    "club": "boca-juniors",
-   "person": "nestor-rossi-1911",
+   "person": "aristobulo-deambrossi-1917",
+   "takes_over": {"person": "nestor-rossi-1925", "date": "1965-04-18"},
    "source": "https://en.wikipedia.org/wiki/N%C3%A9stor_Rossi"
   },
   {

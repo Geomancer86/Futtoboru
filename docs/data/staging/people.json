@@ -179492,9 +179492,11 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
+      "https://es.wikipedia.org/wiki/Edgardo_Andrada",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. ARG65-SQ-LINK: linked to his own article https://es.wikipedia.org/wiki/Edgardo_Andrada (same name, same full birth date 1939-01-02 on both, same 1965 club); AFA 1965 line-up PDF added; position from the article."
   },
   {
     "id": "edgardo-petrovic-1945",
@@ -417585,9 +417587,11 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
+      "https://es.wikipedia.org/wiki/Juan_Lallana",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Argentinos Juniors'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Argentinos Juniors'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. ARG65-SQ-LINK: linked to his own article https://es.wikipedia.org/wiki/Juan_Lallana (same name, same full birth date 1938-12-24 on both, same 1965 club); AFA 1965 line-up PDF added; position from the article."
   },
   {
     "id": "juan-carlos-leiva-1933",
@@ -417896,9 +417900,11 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
       "https://es.wikipedia.org/wiki/Juan_Carlos_Sarnari",
       "https://query.wikidata.org/",
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+      "https://es.wikipedia.org/wiki/Juan_Sarnari",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; birth from Wikidata (his club list holds River Plate). R-179: 1966 World Cup squad of Argentina (shirt 17), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, first leg; birth from Wikidata (his club list holds River Plate). R-179: 1966 World Cup squad of Argentina (shirt 17), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. ARG65-SQ-LINK: linked to his own article https://es.wikipedia.org/wiki/Juan_Sarnari (same name, same full birth date 1942-01-22 on both, same 1965 club); AFA 1965 line-up PDF added; position from the article."
   },
   {
     "id": "juan-carlos-sconfianza-1943",
@@ -459106,22 +459112,11 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads"
-    ],
-    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 19), club as printed 'Independiente'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
-  },
-  {
-    "id": "luis-artime-1938-2",
-    "firstName": "Luis",
-    "lastName": "Artime",
-    "born": "1938-12-02",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
       "https://es.wikipedia.org/wiki/Luis_Artime",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Printed 'Luis Artime' in the AFA 1965 first-division line-ups of river-plate-buenos-aires (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Luis_Artime: full name as on the article 'Luis Artime', born 1938-12-02 at Palmira, Mendoza, position as printed 'delantero', club span quoted 'River Plate: transferred 1962; stats cover 1962-1965; Independiente from 1966'. Research note: span from text and stats table, not infobox rows"
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 19), club as printed 'Independiente'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. ARG65-SQ-LINK: merged duplicate luis-artime-1938-2 (his own article, the AFA 1965 River Plate line-up; same name and same full birth date 1938-12-02). Printed 'Luis Artime' in the AFA 1965 first-division line-ups of river-plate-buenos-aires (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Luis_Artime: full name as on the article 'Luis Artime', born 1938-12-02 at Palmira, Mendoza, position as printed 'delantero', club span quoted 'River Plate: transferred 1962; stats cover 1962-1965; Independiente from 1966'. Research note: span from text and stats table, not infobox rows"
   },
   {
     "id": "luis-astorquia-1865",
@@ -523569,9 +523564,11 @@
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
       "https://en.wikipedia.org/wiki/1966_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
+      "https://es.wikipedia.org/wiki/Oscar_Mas",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 21), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate oscar-mas-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, play-off; no birth printed on the pages read (placeholder)."
+    "notes": "R-179: 1966 World Cup squad of Argentina (shirt 21), club as printed 'River Plate'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate oscar-mas-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1966 final, play-off; no birth printed on the pages read (placeholder). ARG65-SQ-LINK: linked to his own article https://es.wikipedia.org/wiki/Oscar_Mas (same name, same full birth date 1946-10-29 on both, same 1965 club); AFA 1965 line-up PDF added; position from the article."
   },
   {
     "id": "oscar-massei-1934",
@@ -523805,9 +523802,11 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
+      "https://es.wikipedia.org/wiki/Oscar_Mart%C3%ADn",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. ARG65-SQ-LINK: linked to his own article https://es.wikipedia.org/wiki/Oscar_Mart%C3%ADn (same name, same full birth date 1934-06-23 on both, same 1965 club); AFA 1965 line-up PDF added; position from the article."
   },
   {
     "id": "oscar-ramirez-1964",
@@ -582473,9 +582472,11 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Copa_Intercontinental_1960",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1957_South_American_Championship_squads",
+      "https://es.wikipedia.org/wiki/Rogelio_Dom%C3%ADnguez",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-170: in the XI printed for the 1960 Intercontinental Cup (ic60-rma); country is the country of his club career, nationality not read on the pages. Birth from Wikidata (query.wikidata.org, exact label + footballer). Merged duplicate rogelio-antonio-dominguez-1931. R-164: 1957 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+    "notes": "R-170: in the XI printed for the 1960 Intercontinental Cup (ic60-rma); country is the country of his club career, nationality not read on the pages. Birth from Wikidata (query.wikidata.org, exact label + footballer). Merged duplicate rogelio-antonio-dominguez-1931. R-164: 1957 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia). ARG65-SQ-LINK: linked to his own article https://es.wikipedia.org/wiki/Rogelio_Dom%C3%ADnguez (same name, same full birth date 1931-03-09 on both, same 1965 club); AFA 1965 line-up PDF added; position from the article."
   },
   {
     "id": "rogelio-etcheverry-1865",
@@ -661679,9 +661680,11 @@
     "sources": [
       "https://www.wikidata.org/wiki/Q7925218",
       "https://query.wikidata.org/sparql",
-      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals"
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
+      "https://es.wikipedia.org/wiki/Vicente_de_la_Mata_(hijo)",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-257: Independiente 1965 Copa Libertadores final (named in the XI and as scorer). Wikidata Q7925218: Vicente de la Mata b. 1944-07-02, club list holds Independiente (exact label; the 1918 man Q2706722 is a different man, vicente-de-la-mata-1918)."
+    "notes": "R-257: Independiente 1965 Copa Libertadores final (named in the XI and as scorer). Wikidata Q7925218: Vicente de la Mata b. 1944-07-02, club list holds Independiente (exact label; the 1918 man Q2706722 is a different man, vicente-de-la-mata-1918). ARG65-SQ-LINK: linked to his own article https://es.wikipedia.org/wiki/Vicente_de_la_Mata_(hijo) (same name, same full birth date 1944-07-02 on both, same 1965 club); AFA 1965 line-up PDF added; position from the article."
   },
   {
     "id": "vicente-del-bosque-1950",

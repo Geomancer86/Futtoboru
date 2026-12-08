@@ -582,6 +582,26 @@ def _same_man_in_squad(row: dict, squad: list, people: dict):
     return None
 
 
+_FULL_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+
+
+def link_conflict(row: dict, existing: dict):
+    """ARG65-SQ-LINK: why an identity row may NOT be linked to the same-named man already in the club's 1965 squad (None = link).
+    (a) the names match (the caller found him by first + surname word); (b) the existing birth is a FULL date equal to the
+    article's full date (a row with conflicting `birth_dates_seen` has none); (c) the existing birth is itself sourced: confidence
+    not placeholder/generated, with a source; (d) same 1965 club (the man is in this club's squad)."""
+    if row.get("birth_dates_seen") or not _FULL_DATE.match(str(row.get("birth_date") or "")):
+        seen = f" (seen: {'; '.join(map(str, row['birth_dates_seen']))})" if row.get("birth_dates_seen") else ""
+        return "the article gives no single full birth date" + seen
+    if not _FULL_DATE.match(str(existing.get("born") or "")):
+        return f"existing record's birth '{existing.get('born')}' is not a full date"
+    if existing["born"] != row["birth_date"]:
+        return f"existing birth {existing['born']} differs from the article's {row['birth_date']}"
+    if existing.get("confidence") in ("placeholder", "generated") or existing.get("generated") is True or not existing.get("sources"):
+        return "existing record's birth is not sourced"
+    return None
+
+
 def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
     """ARG65-SQ-DATA: each man of `sourced_squad_men` joins the staged 1965 squad of his club, replacing ONE generated
     filler of that club (one in his position band when the club has one; else the band with most fillers left; the first
@@ -642,7 +662,21 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
         if link is None:
             twin = _same_man_in_squad(r, row["players"], people)
             if twin:
-                hold(f"same-named man {twin} already in the squad, no shared source")
+                bad = link_conflict(r, people[twin])
+                if bad:
+                    hold(f"same-named man {twin} already in the squad, no shared source ({bad})")
+                    continue
+                ex = people[twin]
+                ex["sources"] = list(ex["sources"]) + [u for u in (r["article_url"], AFA_PDF) if u not in ex["sources"]]
+                ex["notes"] = (ex.get("notes", "") + f" ARG65-SQ-LINK: linked to his own article {r['article_url']} (same name, same full "
+                               f"birth date {r['birth_date']} on both, same 1965 club); AFA 1965 line-up PDF added; position from the article.").strip()
+                by_url[_url_key(r["article_url"])] = twin
+                slot = map_position(r["position"])
+                if slot:
+                    row.setdefault("positions", {})[twin] = {"position": slot, "source": r["article_url"]}
+                cs["linked_in_squad"] += 1
+                rep["linked"].append((club, r["printed"], twin))
+                rep.setdefault("relinked", []).append((club, r["printed"], twin, [r["article_url"], AFA_PDF]))
                 continue
         pos = row.setdefault("positions", {})
         fillers = [m for m in row["players"] if people.get(m, {}).get("generated") is True]
@@ -708,14 +742,57 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
         if cs["added"] + cs["linked_added"] and SQ_TAG not in rows[c].get("notes", ""):
             rows[c]["notes"] = (rows[c].get("notes", "") + f" {SQ_TAG}: men of the AFA 1965 line-ups confirmed on their own "
                                 f"article replace generated fillers (RP-ARG65S2-S5).").strip()
-    if write and (rep["retired"] or rep.get("positioned")):
+    if write and (rep["retired"] or rep.get("positioned") or rep.get("relinked")):
         st.write_people(staging / "people.json", list(people.values()))
         st.write(sq_path, squads)
         st.write(wpath, wd)
     return rep
 
 
-GROUNDS_65G = "grounds_1965_RP-ARG65G.json"
+# ARG65-SQ-LINK: (kept id, dropped id): the dropped record (made by ARG65-SQ-DATA from the man's own article) is the same man as a
+# staged record of another pack's start (same name, the SAME FULL birth date, both sourced): merged, the drop aliased by the build.
+DUPE_LINKS = [("luis-artime-1938", "luis-artime-1938-2")]
+
+
+def apply_dupe_links(staging: Path = STAGING, write: bool = True) -> list:
+    """Merge each DUPE_LINKS drop into its keep (kept id in the squad, positions and ratings re-keyed, drop's sources and note
+    folded in, drop removed from staging people) and record the merge as an applied row of proposed/dedupe.json (the pack
+    build turns it into an alias that keeps the drop's number). Needs the full birth dates to be equal. A second run changes nothing."""
+    people = _read(staging / "people.json")
+    by_id = {p["id"]: p for p in people}
+    sq_path = staging / "seasons" / SEASON / "squads.json"
+    squads = _read(sq_path)
+    dpath = staging / "proposed" / "dedupe.json"
+    entries = _read(dpath)
+    done = []
+    for keep, drop in DUPE_LINKS:
+        if drop not in by_id or keep not in by_id:
+            continue
+        k, d = by_id[keep], by_id.pop(drop)
+        if not (_FULL_DATE.match(str(k.get("born"))) and k["born"] == d.get("born")) or "placeholder" in (k.get("confidence"), d.get("confidence")):
+            raise SystemExit(f"{keep} / {drop}: not the same full birth date, both sourced: no merge")
+        for s in d.get("sources", []):
+            if s not in k["sources"]:
+                k["sources"].append(s)
+        k["notes"] = (k.get("notes", "") + f" ARG65-SQ-LINK: merged duplicate {drop} (his own article, the AFA 1965 River Plate line-up; "
+                      f"same name and same full birth date {k['born']}). {d.get('notes', '')}").strip()
+        for sq in squads:
+            sq["players"] = list(dict.fromkeys(keep if m == drop else m for m in sq["players"]))
+            for key in ("positions", "ratings"):
+                if drop in (sq.get(key) or {}):
+                    sq[key][keep] = sq[key].pop(drop)
+        entries.append({"keep": keep, "drop": drop, "confidence": "certain", "sources": d.get("sources", []),
+                        "notes": f"ARG65-SQ-LINK: same man, same full birth date {k['born']}; the article record merged into the older one.",
+                        "applied": True})
+        done.append((keep, drop))
+    if write and done:
+        st.write_people(staging / "people.json", [by_id[p["id"]] for p in people if p["id"] in by_id])
+        st.write(sq_path, squads)
+        st.write(dpath, entries)
+    return done
+
+
+GROUNDS_65G ="grounds_1965_RP-ARG65G.json"
 # RP-ARG65G: a club's ground named as the source prints it for 1965 (not a later name): River's "Monumental" (1938), Independiente's
 # "La Doble Visera" (the 1928 ground). Boca's page prints only its present name (Alberto J. Armando, 1986) and Racing's no 1965 name
 # (El Cilindro is not printed): those stay the generated "<club> ground" until a source names them.
@@ -755,8 +832,11 @@ def main(argv=None) -> int:
     mg = apply_managers(write=not a.dry_run)
     print(f"MGR65-DATA: {len(mg['changed'])} managers changed ({', '.join(mg['changed'])}); conflicts: {sorted(mg['conflicts'])}")
     sm = apply_squad_men(write=not a.dry_run)
+    print(f"ARG65-SQ-LINK dupes merged: {apply_dupe_links(write=not a.dry_run)}")
     print(f"ground names (RP-ARG65G): {apply_ground_names(write=not a.dry_run)}")
     print(f"{SQ_TAG}: {len(sm['added'])} new men, {len(sm['linked'])} linked, {len(sm['retired'])} fillers retired, {len(sm['held'])} held")
+    for c, p, tw, srcs in sm.get("relinked", []):
+        print(f"  linked {c}: {p} -> {tw} (+ {' + '.join(srcs)})")
     for c, why in ((c, f"{p}: {w}") for c, p, w in sm["held"]):
         print(f"  held {c}: {why}")
     for c, cs in sorted(sm["clubs"].items()):

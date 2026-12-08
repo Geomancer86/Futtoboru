@@ -88,6 +88,10 @@
       "mario-rodriguez-1937": {
         "position": "centre-forward",
         "source": "https://es.wikipedia.org/wiki/Mario_Rodr%C3%ADguez_Varela"
+      },
+      "vicente-de-la-mata-1944": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Vicente_de_la_Mata_(hijo)"
       }
     },
     "ratings": {},
@@ -2344,6 +2348,10 @@
       "jose-pastoriza-1942": {
         "position": "half-back",
         "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Pastoriza"
+      },
+      "oscar-raimundo-martin-1934": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/Oscar_Mart%C3%ADn"
       }
     },
     "ratings": {
@@ -2398,7 +2406,7 @@
       "roberto-matosas-postiglione-1940",
       "ramiro-pizarro-1944",
       "luis-alberto-cubilla-almeida-1940",
-      "luis-artime-1938-2",
+      "luis-artime-1938",
       "mario-alfredo-soler-1937",
       "armando-jose-bruno-1940",
       "orlando-colombo-1937",
@@ -2438,10 +2446,6 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Luis_Cubilla"
       },
-      "luis-artime-1938-2": {
-        "position": "forward",
-        "source": "https://es.wikipedia.org/wiki/Luis_Artime"
-      },
       "jose-ramos-delgado-1935": {
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Ramos_Delgado"
@@ -2473,6 +2477,22 @@
       "jose-varacka-1932": {
         "position": "half-back",
         "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Varacka"
+      },
+      "oscar-mas-1946": {
+        "position": "left-wing",
+        "source": "https://es.wikipedia.org/wiki/Oscar_Mas"
+      },
+      "juan-carlos-sarnari-1942": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Juan_Sarnari"
+      },
+      "juan-carlos-lallana-1938": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Juan_Lallana"
+      },
+      "luis-artime-1938": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Luis_Artime"
       }
     },
     "ratings": {
@@ -2610,6 +2630,10 @@
       "miguel-angel-raimondo-1943-2": {
         "position": "half-back",
         "source": "https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Raimondo"
+      },
+      "edgardo-norberto-andrada-1939": {
+        "position": "goalkeeper",
+        "source": "https://es.wikipedia.org/wiki/Edgardo_Andrada"
       }
     },
     "ratings": {
@@ -2864,6 +2888,10 @@
       "iselino-santos-ovejero-maya-1945": {
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Iselín_Santos_Ovejero"
+      },
+      "rogelio-dominguez-1931": {
+        "position": "goalkeeper",
+        "source": "https://es.wikipedia.org/wiki/Rogelio_Dom%C3%ADnguez"
       }
     },
     "ratings": {

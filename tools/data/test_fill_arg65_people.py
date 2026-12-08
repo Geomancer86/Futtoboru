@@ -266,14 +266,38 @@ def test_real_staging_squads_stay_20_and_hold_the_confirmed_men():
     rows = fp.sourced_squad_men()
     assert len(rows) == 169
     rep = fp.apply_squad_men(write=False)
-    assert rep["retired"] == {} and len(rep["held"]) == 9  # a second run changes nothing
+    assert rep["retired"] == {} and len(rep["held"]) == 2  # a second run changes nothing
     held = {(c, p) for c, p, _w in rep["held"]}
     for r in rows:
         if (r["club"], r["printed"]) not in held:
             urls = {fp._url_key(s) for m in squads[r["club"]]["players"] for s in people[m].get("sources", [])}
             ex = fp._overlaps(fp.PROPOSED).get((r["printed"], r["club"]))  # linked by an exact overlap id: in the squad already
             assert fp._url_key(r["article_url"]) in urls or ex in squads[r["club"]]["players"], r["printed"]
-    assert "luis-artime-1938-2" in squads["river-plate-buenos-aires"]["players"]
+    assert "luis-artime-1938" in squads["river-plate-buenos-aires"]["players"]
     assert "righi" not in json.dumps(people).lower()
     grounds = {g["id"]: g["name"] for g in _read(STG / "grounds.json")}
     assert grounds["river-plate-buenos-aires-ground"] == "Monumental" and grounds["club-atletico-independiente-ground"] == "La Doble Visera"
+
+
+def test_link_conflict_conditions():
+    """ARG65-SQ-LINK: a held man is linked only on a full date equal on both sides, the existing birth itself sourced."""
+    row = {"birth_date": "1946-10-29", "birth_dates_seen": None}
+    ex = {"born": "1946-10-29", "confidence": "unverified", "sources": ["https://x"]}
+    assert fp.link_conflict(row, ex) is None
+    assert "full birth date" in fp.link_conflict({**row, "birth_dates_seen": ["1938-10-22", "1938-11-05"]}, ex)
+    assert "full birth date" in fp.link_conflict({"birth_date": None, "birth_dates_seen": None}, ex)
+    assert "differs" in fp.link_conflict(row, {**ex, "born": "1946-10-30"})
+    assert "not a full date" in fp.link_conflict(row, {**ex, "born": "1946"})
+    assert "not sourced" in fp.link_conflict(row, {**ex, "confidence": "placeholder"})
+    assert "not sourced" in fp.link_conflict(row, {**ex, "sources": []})
+
+
+def test_squad_link_results():
+    rep = fp.apply_squad_men(write=False)
+    assert {p for _c, p, _w in rep["held"]} == {"César Menotti", "Raúl Decaría"}
+    linked = {t for _c, _p, t in rep["linked"]}
+    assert {"oscar-mas-1946", "juan-carlos-sarnari-1942", "vicente-de-la-mata-1944"} <= linked
+    people = {p["id"]: p for p in _read(STG / "people.json")}
+    assert fp.AFA_PDF in people["oscar-mas-1946"]["sources"]
+    assert "https://es.wikipedia.org/wiki/Oscar_Mas" in people["oscar-mas-1946"]["sources"]
+    assert "luis-artime-1938-2" not in people and fp.apply_dupe_links(write=False) == []
