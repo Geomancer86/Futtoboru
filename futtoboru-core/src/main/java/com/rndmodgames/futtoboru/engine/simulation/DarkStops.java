@@ -25,12 +25,12 @@ import com.rndmodgames.localization.LanguageModLoader;
 /**
  * ENG-DARKSTOP: the referee may stop a match when the light fails. From the IFAB law of 1889 (the {@code darkness-cue}
  * row of {@code era/atmosphere.json}, read for the home club's country; default deny), a match that runs past sunset
- * by more than the civil dusk ({@link #START_ELEVATION}) may be called off: each minute in the gloom the referee stops
+ * by more than the civil dusk ({@link DarkParams#startElevation}) may be called off: each minute in the gloom the referee stops
  * it with a chance rising with the darkness ({@link #hazard}). Before the law play just goes on in the gloom. The sun is
  * the viewer's ({@link LightGrade}: date, clock and the ground's latitude from {@link GroundLocations}); a side that came
  * in late (TRAVEL-01, {@link Match#getAwayLateMinutes()}) kicked off late by that much. A match kicked off in the dark
  * (an evening under lamps), an exhibition, a floodlit ground with its lights allowed, or a fixture already voided
- * {@link #MAX_VOIDS} times is never stopped.
+ * {@link DarkParams#maxVoids} times is never stopped.
  *
  * <p>The stop minute is decided before the match on its own stream ({@code darkstop:<match key>}), so the instant
  * result and the ECS engine stop at the same minute for the same seed (the ECS engine plays to it, the instant result
@@ -49,55 +49,49 @@ public final class DarkStops {
     public static final String EFFECT = "darkness-cue";
     /** The competition's rule: a match stopped at this minute or later keeps its score; 0 = always replayed. */
     public static final String STANDS_PARAM = "rules.abandonedStandsFromMinute";
-    /** Sun elevation (degrees) below which the referee looks at the light: sunset plus the civil dusk. placeholder */
-    static final double START_ELEVATION = -6;
-    /** Sun elevation (degrees) at which the gloom is full. placeholder (D30) */
-    static final double FULL_ELEVATION = -11;
-    /** The chance per minute of a stop in full gloom. placeholder (D30) */
-    static final double MAX_HAZARD = 0.05;
+    // DATA-DARKPARAMS: the elevations, the hazard, the voids and the default kick-off hour are era data (DarkParams).
     /** The minutes the referee may stop at (a full match). */
     static final int LAST_MINUTE = 90;
-    /** A fixture voided this many times is seen through (the replay is not stopped again). placeholder (D30) */
-    static final int MAX_VOIDS = 1;
 
     private DarkStops() {
     }
 
     /** The gloom 0 (light enough) .. 1 (full) at a sun elevation, linear between the two limits. */
-    public static double gloom(double elevation) {
-        double t = (START_ELEVATION - elevation) / (START_ELEVATION - FULL_ELEVATION);
+    public static double gloom(double elevation, DarkParams p) {
+        double t = (p.startElevation() - elevation) / (p.startElevation() - p.fullElevation());
         return t <= 0 ? 0 : (t >= 1 ? 1 : t);
     }
 
     /** The chance the referee stops the match in a minute played at this sun elevation: rises as the gloom squared. */
-    public static double hazard(double elevation) {
-        double g = gloom(elevation);
-        return MAX_HAZARD * g * g;
+    public static double hazard(double elevation, DarkParams p) {
+        double g = gloom(elevation, p);
+        return p.maxHazard() * g * g;
     }
 
     /**
      * The minute the referee stops the match for the light, 0 when it is played out. Pure: reads only its arguments and
      * draws from {@code rng} once per minute played in the gloom (no draw at all on a match that ends in the light).
      *
-     * @param kickOff     the fixture's kick-off (a date-only fixture kicks off at {@link LightGrade#DEFAULT_KICK_OFF_HOUR})
+     * @param kickOff     the fixture's kick-off (a date-only fixture kicks off at {@link DarkParams#kickOffHour})
+     * @param p           the era's numbers of the light
      * @param lateMinutes how late the play began (a side came in late), 0 on time
      * @param latitude    degrees north of the ground; NaN for {@link LightGrade#DEFAULT_LATITUDE}
      * @param longitude   degrees east of the ground; NaN for {@link LightGrade#DEFAULT_LONGITUDE}
      */
     public static int stopMinute(LocalDateTime kickOff, int lateMinutes, double latitude, double longitude,
-            RandomSource rng) {
+            RandomSource rng, DarkParams p) {
         if (kickOff == null || rng == null) {
             return 0;
         }
-        LocalDateTime start = startOf(kickOff, lateMinutes);
-        if (LightGrade.elevationAt(start, 0, latitude, longitude) <= START_ELEVATION) {
+        LocalDateTime start = startOf(kickOff, lateMinutes, p);
+        if (LightGrade.elevationAt(start, 0, latitude, longitude) <= p.startElevation()) {
             return 0; // kicked off in the dark: an evening under lamps, not this law
         }
-        if (LightGrade.elevationAt(start, LAST_MINUTE * 60.0, latitude, longitude) > START_ELEVATION) {
+        if (LightGrade.elevationAt(start, LAST_MINUTE * 60.0, latitude, longitude) > p.startElevation()) {
             return 0; // over before the light goes
         }
         for (int minute = 1; minute <= LAST_MINUTE; minute++) {
-            double h = hazard(LightGrade.elevationAt(start, minute * 60.0, latitude, longitude));
+            double h = hazard(LightGrade.elevationAt(start, minute * 60.0, latitude, longitude), p);
             if (h > 0 && rng.nextDouble() < h) {
                 return minute;
             }
@@ -106,9 +100,9 @@ public final class DarkStops {
     }
 
     /** The moment play began: the fixture's kick-off (15:00 for a date-only one) plus the minutes it began late. */
-    static LocalDateTime startOf(LocalDateTime kickOff, int lateMinutes) {
+    static LocalDateTime startOf(LocalDateTime kickOff, int lateMinutes, DarkParams p) {
         LocalDateTime start = kickOff.getHour() == 0 && kickOff.getMinute() == 0
-                ? kickOff.toLocalDate().atTime(LightGrade.DEFAULT_KICK_OFF_HOUR, 0) : kickOff;
+                ? kickOff.toLocalDate().atTime(p.kickOffHour(), 0) : kickOff;
         return start.plusMinutes(Math.max(0, lateMinutes));
     }
 
@@ -126,11 +120,14 @@ public final class DarkStops {
      */
     public static int decide(AtmosphereEra era, Match match, Club home, boolean neutral, Stadium ground,
             RandomSource rng) {
-        if (match == null || home == null || match.getMatchDateTime() == null || match.getExhibition() != null
-                || voids(match) >= MAX_VOIDS) {
+        if (match == null || home == null || match.getMatchDateTime() == null || match.getExhibition() != null) {
             return 0;
         }
         LocalDate day = match.getMatchDateTime().toLocalDate();
+        DarkParams p = DarkParams.at(home, day);
+        if (voids(match) >= p.maxVoids()) {
+            return 0;
+        }
         if (!mayStop(era, day, home, neutral)) {
             return 0;
         }
@@ -139,7 +136,7 @@ public final class DarkStops {
             return 0;
         }
         int late = match.getAwayLateMinutes() != null ? match.getAwayLateMinutes() : 0;
-        return stopMinute(match.getMatchDateTime(), late, place[0], place[1], rng);
+        return stopMinute(match.getMatchDateTime(), late, place[0], place[1], rng, p);
     }
 
     /**
@@ -173,18 +170,19 @@ public final class DarkStops {
      * very minutes and hazards {@link #stopMinute} draws on (one minus the chance every minute in the gloom passes):
      * 0 for a match kicked off in the dark or over before the light goes. No draw.
      */
-    public static double stopChance(LocalDateTime kickOff, int lateMinutes, double latitude, double longitude) {
+    public static double stopChance(LocalDateTime kickOff, int lateMinutes, double latitude, double longitude,
+            DarkParams p) {
         if (kickOff == null) {
             return 0;
         }
-        LocalDateTime start = startOf(kickOff, lateMinutes);
-        if (LightGrade.elevationAt(start, 0, latitude, longitude) <= START_ELEVATION
-                || LightGrade.elevationAt(start, LAST_MINUTE * 60.0, latitude, longitude) > START_ELEVATION) {
+        LocalDateTime start = startOf(kickOff, lateMinutes, p);
+        if (LightGrade.elevationAt(start, 0, latitude, longitude) <= p.startElevation()
+                || LightGrade.elevationAt(start, LAST_MINUTE * 60.0, latitude, longitude) > p.startElevation()) {
             return 0;
         }
         double through = 1;
         for (int minute = 1; minute <= LAST_MINUTE; minute++) {
-            through *= 1 - hazard(LightGrade.elevationAt(start, minute * 60.0, latitude, longitude));
+            through *= 1 - hazard(LightGrade.elevationAt(start, minute * 60.0, latitude, longitude), p);
         }
         return 1 - through;
     }

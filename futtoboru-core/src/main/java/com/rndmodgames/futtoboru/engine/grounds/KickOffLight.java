@@ -3,11 +3,12 @@ package com.rndmodgames.futtoboru.engine.grounds;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.LocalTime;
-import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Stadium;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
+import com.rndmodgames.futtoboru.engine.simulation.DarkParams;
 import com.rndmodgames.futtoboru.engine.simulation.DarkStops;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
 import com.rndmodgames.futtoboru.match.ecs.view.AtmosphereEra;
@@ -17,28 +18,18 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * POL-KICKOFF-LIGHT: the secretary's kick-off and the light. From the 1889 law the referee may stop a match for
  * darkness ({@link DarkStops}); a late kick-off in midwinter is the risk. This reads that risk before the match, from
  * DarkStops' own maths and gates (never a second model): the ground's sunset and the chance the referee stops a match
- * kicked off at a time ({@link DarkStops#stopChance}), as five words with 1-5 stars (D46, cut by {@link #CUTS}).
+ * kicked off at a time ({@link DarkStops#stopChance}), as five words with 1-5 stars (D46, cut by {@link DarkParams#cuts}).
  *
- * <p>An afternoon friendly's kick-off is the host's to set among {@link #CHOICES}: earlier beats the dusk but the
+ * <p>An afternoon friendly's kick-off is the host's to set among {@link DarkParams#choices}: earlier beats the dusk but the
  * works are not out, so fewer pay at the gate; later brings more of them in (the gate factor {@link #crowdFactor},
  * placeholder D30). AI hosts choose by the same rule (D31, {@link #aiKickOff}): the time with the best gate whose light
  * should hold. A side that comes in late (TRAVEL-01) is not foreseen: it can still run the match into the dark.
  */
 public final class KickOffLight {
 
-    /** The afternoon kick-offs a host may pick; the usual one is {@link FriendlyArranger#KICK_OFF_HOUR}. placeholder */
-    public static final List<LocalTime> CHOICES = List.of(LocalTime.of(14, 0), LocalTime.of(14, 30),
-            LocalTime.of(FriendlyArranger.KICK_OFF_HOUR, 0), LocalTime.of(15, 30));
+    // DATA-DARKPARAMS: the choices, the gate steps, the cuts and the AI's worst word are era data (DarkParams).
     /** The usual afternoon kick-off. */
     public static final LocalTime USUAL = LocalTime.of(FriendlyArranger.KICK_OFF_HOUR, 0);
-    /** The gate lost per half hour earlier than the usual: the works are not out. placeholder (D30) */
-    static final double EARLY_GATE_PER_HALF_HOUR = 0.10;
-    /** The gate won per half hour later than the usual: more of the works are in. placeholder (D30) */
-    static final double LATE_GATE_PER_HALF_HOUR = 0.05;
-    /** The four cuts of the stop chance between the five words (holds / should hold / doubtful / may fail / fails). */
-    public static final double[] CUTS = { 0.01, 0.10, 0.25, 0.60 };
-    /** The worst word an AI host accepts: the light should hold. placeholder (D30) */
-    static final int AI_MAX_BAND = 2;
     /** The words of the five bands (1..5). */
     static final String[] WORD_KEYS = { "kickoff_light_word_1", "kickoff_light_word_2", "kickoff_light_word_3",
             "kickoff_light_word_4", "kickoff_light_word_5" };
@@ -62,9 +53,9 @@ public final class KickOffLight {
     }
 
     /** @return the band (1..5) of a stop chance */
-    public static int band(double chance) {
+    public static int band(double chance, DarkParams p) {
         int band = 1;
-        for (double c : CUTS) {
+        for (double c : p.cuts()) {
             if (chance >= c) {
                 band++;
             }
@@ -92,8 +83,9 @@ public final class KickOffLight {
             return null; // an evening match: kicked off after dark
         }
         boolean law = DarkStops.mayStop(era, day, home, neutral);
-        double chance = law ? DarkStops.stopChance(kickOff, 0, place[0], place[1]) : 0;
-        return new Reading(sunset, law, chance, band(chance));
+        DarkParams p = DarkParams.at(home, day);
+        double chance = law ? DarkStops.stopChance(kickOff, 0, place[0], place[1], p) : 0;
+        return new Reading(sunset, law, chance, band(chance, p));
     }
 
     /** The light of a kick-off at {@code home}'s own ground. */
@@ -175,12 +167,12 @@ public final class KickOffLight {
     }
 
     /** The gate factor of an afternoon kick-off at {@code time}: below 1 earlier than the usual, above it later. */
-    public static double gateFactor(LocalTime time) {
+    public static double gateFactor(LocalTime time, DarkParams p) {
         if (time == null) {
             return 1.0;
         }
         int half = halfHoursFromUsual(time);
-        return half < 0 ? Math.max(0.1, 1 + half * EARLY_GATE_PER_HALF_HOUR) : 1 + half * LATE_GATE_PER_HALF_HOUR;
+        return half < 0 ? Math.max(0.1, 1 + half * p.earlyGate()) : 1 + half * p.lateGate();
     }
 
     /**
@@ -193,29 +185,32 @@ public final class KickOffLight {
             return 1.0;
         }
         LocalTime t = match.getMatchDateTime().toLocalTime();
-        if (!CHOICES.contains(t)) {
+        DarkParams p = DarkParams.on(match.getMatchDateTime().toLocalDate(),
+                EraRules.homeCountryOf(EraRules.currentGame(), match));
+        if (!p.choices().contains(t)) {
             return 1.0;
         }
-        return gateFactor(t);
+        return gateFactor(t, p);
     }
 
     /**
      * The AI host's kick-off for a friendly at {@code home} on {@code day} (D31): a lit weekday evening stays at its
-     * lights; else of {@link #CHOICES} the one with the best gate whose light should hold (no worse than
-     * {@link #AI_MAX_BAND}), and when none holds the earliest.
+     * lights; else of {@link DarkParams#choices} the one with the best gate whose light should hold (no worse than
+     * {@link DarkParams#aiMaxBand}), and when none holds the earliest.
      */
     public static LocalDateTime aiKickOff(AtmosphereEra era, Club home, LocalDate day) {
         if (!settable(home, day)) {
             return Floodlights.kickOff(home, day);
         }
+        DarkParams p = DarkParams.at(home, day);
         LocalTime best = null;
-        for (LocalTime t : CHOICES) {
+        for (LocalTime t : p.choices()) {
             Reading r = read(era, home, day.atTime(t));
             int band = r != null ? r.band() : 1;
-            if (band <= AI_MAX_BAND && (best == null || gateFactor(t) > gateFactor(best))) {
+            if (band <= p.aiMaxBand() && (best == null || gateFactor(t, p) > gateFactor(best, p))) {
                 best = t;
             }
         }
-        return day.atTime(best != null ? best : CHOICES.get(0));
+        return day.atTime(best != null ? best : p.choices().get(0));
     }
 }

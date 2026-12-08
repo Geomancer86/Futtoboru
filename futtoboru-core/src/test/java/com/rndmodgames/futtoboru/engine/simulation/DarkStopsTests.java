@@ -47,7 +47,7 @@ public class DarkStopsTests extends BaseTest {
         RandomSource root = RandomSource.seeded(11);
         int stops = 0;
         for (int i = 0; i < n; i++) {
-            stops += DarkStops.stopMinute(kickOff, late, Double.NaN, Double.NaN, root.fork("s" + i)) > 0 ? 1 : 0;
+            stops += DarkStops.stopMinute(kickOff, late, Double.NaN, Double.NaN, root.fork("s" + i), params()) > 0 ? 1 : 0;
         }
         return stops;
     }
@@ -96,9 +96,9 @@ public class DarkStopsTests extends BaseTest {
 
     @Test
     void theChanceRisesWithTheDarkness() {
-        assertEquals(0, DarkStops.hazard(-5), 0, "light enough until the civil dusk is over");
-        assertEquals(DarkStops.MAX_HAZARD, DarkStops.hazard(-12), 1e-12, "full gloom");
-        assertTrue(DarkStops.hazard(-7) < DarkStops.hazard(-9) && DarkStops.hazard(-9) < DarkStops.hazard(-10.5));
+        assertEquals(0, DarkStops.hazard(-5, params()), 0, "light enough until the civil dusk is over");
+        assertEquals(params().maxHazard(), DarkStops.hazard(-12, params()), 1e-12, "full gloom");
+        assertTrue(DarkStops.hazard(-7, params()) < DarkStops.hazard(-9, params()) && DarkStops.hazard(-9, params()) < DarkStops.hazard(-10.5, params()));
 
         int onTime = stops(DEC_1889.atTime(15, 0), 0, 2000);
         int halfHourLate = stops(DEC_1889.atTime(15, 0), 30, 2000);
@@ -243,5 +243,36 @@ public class DarkStopsTests extends BaseTest {
         m.setAbandonedAtMinute(minute);
         m.setAbandonedWhy(DarkStops.WHY);
         return m;
+    }
+
+    private static DarkParams params() {
+        return DarkParams.on(DEC_1889, null);
+    }
+
+    /** DATA-DARKPARAMS: the era parameters of the light, put another way, change what the stop does. */
+    private static DarkParams changed(String param, double value) {
+        return DarkParams.of(EraRules.on(DEC_1889, null).with(java.util.Map.of(param, value), "test"));
+    }
+
+    @Test
+    void theNumbersAreEraDataAndAChangedParamChangesTheStop() {
+        DarkParams p = params();
+        assertEquals(-6, p.startElevation(), 0);
+        assertEquals(-11, p.fullElevation(), 0);
+        assertEquals(0.05, p.maxHazard(), 0);
+        assertEquals(1, p.maxVoids());
+        assertEquals(15, p.kickOffHour());
+        assertEquals(0.5, DarkStops.hazard(-12, changed(DarkParams.MAX_HAZARD, 0.5)), 1e-12, "full gloom");
+        assertEquals(0, DarkStops.hazard(-7, changed(DarkParams.START_ELEVATION, -8)), 0, "the dusk starts later");
+        assertTrue(DarkStops.hazard(-7, p) > 0);
+        assertTrue(DarkStops.hazard(-10, changed(DarkParams.FULL_ELEVATION, -20)) < DarkStops.hazard(-10, p),
+                "the gloom is full only deeper in the night");
+        LocalDateTime dateOnly = DEC_1889.atStartOfDay();
+        assertEquals(15, DarkStops.startOf(dateOnly, 0, p).getHour());
+        assertEquals(13, DarkStops.startOf(dateOnly, 0, changed(DarkParams.KICK_OFF_HOUR, 13)).getHour(),
+                "a date-only fixture kicks off at the era's hour");
+        assertTrue(stops(DEC_1889.atTime(15, 0), 60, 300) > 200);
+        assertEquals(0, DarkStops.stopMinute(DEC_1889.atTime(15, 0), 60, Double.NaN, Double.NaN,
+                RandomSource.seeded(1), changed(DarkParams.MAX_HAZARD, 0)), "no hazard, no stop");
     }
 }

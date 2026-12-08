@@ -79,6 +79,8 @@ public class ArrangeFriendlyTable extends VisTable {
             UiTheme.style("button.primary"));
     /** POL-KICKOFF-LIGHT: the afternoon kick-off ({@link KickOffLight#CHOICES}), the light at the ground and the why */
     private final VisSelectBox<String> kickOffBox = new VisSelectBox<>();
+    /** DATA-DARKPARAMS: the afternoon kick-offs the box lists, from the era data of the club's country. */
+    private List<LocalTime> kickOffChoices = List.of();
     private final VisTable lightRow = new VisTable();
     private final VisLabel lightLabel = new WrapLabel("", UiTheme.style("label.small"));
     private final VisLabel kickOffWhy = new WrapLabel("", UiTheme.style("label.small"));
@@ -160,14 +162,15 @@ public class ArrangeFriendlyTable extends VisTable {
         this.add(opponentSelectBox).growX().minWidth(UiTheme.space("none"));
 
         // POL-KICKOFF-LIGHT: the kick-off the secretary sets, the sunset and the light's risk, and the gate's trade-off
-        String[] times = new String[KickOffLight.CHOICES.size()];
+        kickOffChoices = com.rndmodgames.futtoboru.engine.simulation.DarkParams.at(currentClub, null).choices();
+        String[] times = new String[kickOffChoices.size()];
         for (int i = 0; i < times.length; i++) {
-            LocalTime t = KickOffLight.CHOICES.get(i);
+            LocalTime t = kickOffChoices.get(i);
             String shown = com.rndmodgames.localization.GameFormat.time(t);
             times[i] = t.equals(KickOffLight.USUAL) ? LanguageModLoader.format("kickoff_time_usual", shown) : shown;
         }
         kickOffBox.setItems(times);
-        kickOffBox.setSelectedIndex(KickOffLight.CHOICES.indexOf(KickOffLight.USUAL));
+        kickOffBox.setSelectedIndex(kickOffChoices.indexOf(KickOffLight.USUAL));
         kickOffBox.setName("friendly-kickoff");
         this.row();
         this.add(fieldLabel("kickoff_time_label")).left().minWidth(UiTheme.size("col.number"));
@@ -322,7 +325,7 @@ public class ArrangeFriendlyTable extends VisTable {
             return null;
         }
         int i = kickOffBox.getSelectedIndex();
-        return i >= 0 && i < KickOffLight.CHOICES.size() ? KickOffLight.CHOICES.get(i) : KickOffLight.USUAL;
+        return i >= 0 && i < kickOffChoices.size() ? kickOffChoices.get(i) : KickOffLight.USUAL;
     }
 
     /**
@@ -352,13 +355,14 @@ public class ArrangeFriendlyTable extends VisTable {
                 lightRow.add(stars).left().padLeft(UiTheme.space("sm"));
             }
         }
-        kickOffWhy.setText(time == null ? "" : kickOffWhy(time));
+        kickOffWhy.setText(time == null ? "" : kickOffWhy(time,
+                com.rndmodgames.futtoboru.engine.simulation.DarkParams.at(host(), selectedDate.toLocalDate())));
         invalidateHierarchy();
     }
 
     /** The trade-off of a kick-off: the gate it loses or wins against the usual one, and why. */
-    static String kickOffWhy(LocalTime time) {
-        long percent = Math.round(Math.abs(KickOffLight.gateFactor(time) - 1) * 100);
+    static String kickOffWhy(LocalTime time, com.rndmodgames.futtoboru.engine.simulation.DarkParams p) {
+        long percent = Math.round(Math.abs(KickOffLight.gateFactor(time, p) - 1) * 100);
         if (time.isBefore(KickOffLight.USUAL)) {
             return LanguageModLoader.format("kickoff_time_why_early", com.rndmodgames.localization.GameFormat.integer(
                     percent));
@@ -610,8 +614,8 @@ public class ArrangeFriendlyTable extends VisTable {
         LocalDateTime when = home != null ? Floodlights.kickOff(home, day)
                 : day.atTime(FriendlyArranger.KICK_OFF_HOUR, 0);
         int picked = kickOffBox.getSelectedIndex();
-        if (KickOffLight.settable(home, day) && picked >= 0 && picked < KickOffLight.CHOICES.size()) {
-            when = day.atTime(KickOffLight.CHOICES.get(picked)); // POL-KICKOFF-LIGHT: the secretary's time
+        if (KickOffLight.settable(home, day) && picked >= 0 && picked < kickOffChoices.size()) {
+            when = day.atTime(kickOffChoices.get(picked)); // POL-KICKOFF-LIGHT: the secretary's time
         }
         return FriendlyArranger.fill(text("friendly_date_kickoff"), FriendlyArranger.formatDate(when),
                 com.rndmodgames.localization.GameFormat.time(when));
