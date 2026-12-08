@@ -48,6 +48,9 @@ public final class EraEventScheduler {
             if (start != null && e.announced().isBefore(start)) {
                 continue; // history before the game began: folded into the baseline, not sent
             }
+            if (e.silent()) {
+                continue; // DC-06w2: an engine-only row (a placeholder era boundary) is never news
+            }
             Message m = build(e, today);
             messages.deliverMessage(m);
             out.add(m);

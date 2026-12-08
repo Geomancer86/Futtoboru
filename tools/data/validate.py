@@ -331,7 +331,9 @@ SPECS = {
     "era_adoption": {"seasons": ("int", True), "from": ("num", False)},
     "era_message": {"key": ("str", True), "args": ("strs", False), "category": ("enum:era_category", False),
                     "priority": ("enum:era_priority", False), "mandatory": ("bool", False),
-                    "newsOnly": ("bool", False)},
+                    "newsOnly": ("bool", False),
+                    # DC-06w2: an engine-only row (a placeholder era boundary): never an inbox message
+                    "silent": ("bool", False)},
     "continent": {"id": ("str", True), "name": ("str", True)},
     "country": {"id": ("str", True), "name": ("str", True), "formalName": ("str", False),
                 "continent": ("ref:continent", True), "selectableByDefault": ("bool", False),

@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.engine.season;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
 import java.util.List;
@@ -47,7 +48,9 @@ class LegacyPyramidDataTests {
 
     @Test
     void dribblingGameEndsWithTheEraEvent() {
-        assertEquals(1900, EraProfile.loadDefault().events().stream()
-                .filter(e -> e.id().equals("press-1900-combination-play")).findFirst().orElseThrow().effective().getYear());
+        EraProfile.Event e = EraProfile.loadDefault().events().stream()
+                .filter(x -> x.id().equals("press-1900-combination-play")).findFirst().orElseThrow();
+        assertEquals(1900, e.effective().getYear());
+        assertTrue(e.silent(), "an engine-only boundary: never news (EraEventScheduler skips it)");
     }
 }

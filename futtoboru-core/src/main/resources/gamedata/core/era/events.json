@@ -1082,7 +1082,7 @@
     "effects": [],
     "message": {
       "key": "era.press-1900-combination-play",
-      "newsOnly": true
+      "silent": true
     },
     "confidence": "placeholder",
     "activation": "T",
@@ -1091,7 +1091,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Combination_game"
     ],
-    "notes": "DC-06w2 (D80, D30 placeholder): the end of the dribbling game's era, read by the match stats' pass line (MatchStatsTable.passWhyLine, PASS-WHY: seasons before this year get the dribbling line). Combination play had spread by 1900; no single sourced date. Changes no parameter."
+    "notes": "DC-06w2 (D80, D30 placeholder): the end of the dribbling game's era, read by the match stats' pass line (MatchStatsTable.passWhyLine, PASS-WHY: seasons before this year get the dribbling line). Combination play had spread by 1900; no single sourced date. Changes no parameter; silent: never sent as news."
   },
   {
     "id": "league-1901-maximum-wage",
