@@ -48,8 +48,9 @@ public final class MatchSight {
 
     /**
      * The unlit patches of an exhibition night: the grid cells whose centre no burning lamp reaches (its
-     * {@link ExhibitionLamps.Spec#reach}), from kick-off with every lamp lit, and from a PARTIAL failure's minute for
-     * the cells only its dark lamps lit. Cells next to each other along a row are merged into one rectangle. A FLICKER
+     * {@link ExhibitionLamps.Spec#sightReach}, ENG-SIGHT-b), from kick-off with every lamp lit, and from a PARTIAL
+     * failure's minute for the cells only its dark lamps lit. Cells next to each other along a row are merged into one
+     * rectangle. A FLICKER
      * changes nothing (the lamps steady); a TOTAL ends the match ({@code abandonAtMinute}).
      */
     static List<Sight.DarkZone> darkZones(ExhibitionPlan plan, double halfLength, double halfWidth) {
@@ -69,7 +70,7 @@ public final class MatchSight {
         int rows = Math.max(1, (int) Math.ceil(2 * halfWidth / CELL_M));
         double cw = 2 * halfLength / cols;
         double rh = 2 * halfWidth / rows;
-        double reach = lamps.spec().reach();
+        double reach = lamps.spec().sightReach(); // ENG-SIGHT-b: not the drawn pool (reach)
         for (int r = 0; r < rows; r++) {
             double y0 = -halfWidth + r * rh;
             int runFrom = -1;
