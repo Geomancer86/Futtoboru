@@ -35,7 +35,11 @@ class ScotlandStartEnglandUnchangedTest extends BaseTest {
     // chairman's casting vote, so some tied wage votes now carry (AI clubs alike): intended rule change, reseeds play
     // GALA-01 (D31): develop itself already gave c50f591424ad03e7/127/127 here (checked with this lane stashed, and with the gala
     // AI chance at 0 and at the shipped 0.04: the same); the stale pin is re-pinned, the gala data moves nothing in this run
-    static final String PLAYED_DIGEST = "c50f591424ad03e7/127/127";
+    // FIX-SCOT88 (D31) re-pin (was c50f591424ad03e7/127/127): this run ticks no other country, so no Scottish coupling can
+    // move it: develop drift only. Develop 3ce6e7ccc already gave 22a627c0e6a83b95/128/128 (moved after DC-04a 31f4b1c97);
+    // batch 29's GAPS-1 merge (a3e62de02: youth-minded managers lean young in AiOffers, AI-to-AI transfers, H-10a/GP-02
+    // with it) gives a70ddaf2ba87a011/129/129 (bisected on first-parent develop); start and fixtures digests unchanged
+    static final String PLAYED_DIGEST = "a70ddaf2ba87a011/129/129";
     static final String FIXTURES_DIGEST = "a556eb7bf3c3a148/132";
 
     @AfterAll
