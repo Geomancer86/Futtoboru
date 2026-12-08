@@ -26,3 +26,8 @@ Argentinos, San Lorenzo, Vélez, Estudiantes, Rosario Central, River, Huracán, 
 
 ## Counts (new this batch)
 ferro-carril-oeste 17, newells-old-boys 1, all others 0. Total 18.
+
+## Fold (RP-ARG65S6, 2026-12-08)
+- `incoming/RP-ARG65S6/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/identities_1965_RP-ARG65S6.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
