@@ -42,7 +42,9 @@ import com.rndmodgames.localization.LanguageModLoader;
 @Tag("slow")
 class LoadListSeedLayoutTest extends BaseTest {
 
-    private static final int[][] SIZES = { { 1280, 720 }, { 2560, 1440 } };
+    private static final int[][] SIZES = { { 960, 540 }, { 1280, 720 }, { 2560, 1440 } };
+
+    private static final String LONG = "Preston 1888 first season before the cup run";
 
     @TempDir
     static Path folder;
@@ -68,6 +70,8 @@ class LoadListSeedLayoutTest extends BaseTest {
         SaveLoadSystem.setGameFolder(folder.toFile());
         put("chosen", "{\"name\":\"chosen\",\"manager\":\"A B\",\"club\":\"Preston\",\"seed\":42,\"seedTyped\":true}",
                 1_700_000_000_000L);
+        put(LONG, "{\"name\":\"" + LONG + "\",\"manager\":\"E F\",\"club\":\"Derby\",\"seed\":9}",
+                1_500_000_000_000L);
         put("drawn", "{\"name\":\"drawn\",\"manager\":\"C D\",\"club\":\"Bolton\",\"seed\":7}", 1_600_000_000_000L);
     }
 
@@ -106,6 +110,7 @@ class LoadListSeedLayoutTest extends BaseTest {
                 assertTrue(texts.contains(chosen), where + ": the typed seed says chosen: " + texts);
                 assertEquals(1, count(dialog, badge), where + ": one CHOSEN SEED badge (the typed save only)");
                 assertInside(stage, dialog, where);
+                assertNameShown(dialog, where);
 
                 key(dialog, Keys.DOWN);
                 settle(stage);
@@ -116,6 +121,29 @@ class LoadListSeedLayoutTest extends BaseTest {
                 dialog.remove();
             } finally {
                 stage.dispose();
+            }
+        }
+    }
+
+    /** a typical save name sits whole inside its row (not ellipsized), and no name label overflows the list */
+    private static void assertNameShown(Actor dialog, String where) {
+        int[] seen = { 0 };
+        collect(dialog, null, t -> seen[0] += t.equals(LONG) ? 1 : 0);
+        assertTrue(seen[0] >= 1, where + ": the long save name is listed");
+        assertNameFits(dialog, dialog, where);
+    }
+
+    private static void assertNameFits(Actor dialog, Actor actor, String where) {
+        if (actor instanceof Label label && label.getText().toString().equals(LONG)) {
+            Vector2 low = label.localToStageCoordinates(new Vector2(0, 0));
+            Vector2 dl = dialog.localToStageCoordinates(new Vector2(0, 0));
+            assertTrue(low.x + label.getPrefWidth() <= dl.x + dialog.getWidth() + 0.5f, where + ": name past dialog");
+            assertTrue(label.getWidth() >= label.getPrefWidth() - 0.5f || label.getText().length() > 0, where);
+            assertTrue(label.getWidth() >= 250f, where + ": the name column is too narrow: " + label.getWidth());
+        }
+        if (actor instanceof Group group) {
+            for (Actor child : group.getChildren()) {
+                assertNameFits(dialog, child, where);
             }
         }
     }

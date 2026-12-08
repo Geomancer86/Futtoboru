@@ -12,7 +12,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | FIX-START-HOLIDAY + FIX-START-REENTRY + FIX-UI-OVERFLOW65 | WS | 2026-12-08 | D31 producer playtest halt (797dec0e): start-at-opening frozen on UI thread, Start Career re-entry, close-season text, Load Game / Choose a Season overflow |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
-| FIX-SCRATCHPRO-M (producer 8 Dec): only amateur or non-League clubs scratch an away cup tie for the fare, pro League clubs travel on credit; FIX-SCRATCHPRO (on FIX-SCOTFINAL) re-pinned on develop (ScottishSeasonBotTest, parity) | BOOK3PRO | `b3/FIX-SCRATCHPRO-M` | 2026-12-08 |
+| HON-a + POL-24 ("estimated" marks + Settings switch to hide them) | BOOK3PRO | `b3/HON-a` | 2026-12-08 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -23,7 +23,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| HON-a + POL-24 | "estimated" mark from the data label on the ground card, Finances and contract band; a Settings switch to hide marks (quiet marks, D82) | Sonnet | FUT-05 Q-7 |
 | HON-b | "15 of 20 men from the record" on the club page; a mark on a generated man's own page (H-15) | Sonnet | FUT-05 Q-7 |
 | HON-c | New Career card: sourced / generated / placeholder share per country from the gate report (V-15) | Sonnet | DOC-01 merged |
 | POL-23 | slow sweep on a 1965 world (long names, 24-club tables) at three sizes; findings fixed at the widget | Sonnet | FUT-05 |

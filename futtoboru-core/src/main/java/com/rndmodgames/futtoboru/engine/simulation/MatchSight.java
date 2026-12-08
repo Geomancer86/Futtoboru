@@ -104,6 +104,23 @@ public final class MatchSight {
         return new Sight(visibility, zones);
     }
 
+    /**
+     * ORD-FOG: how murky the day's fog makes it, 0..1, as the sides read it ({@code SightAdaptation}'s fog murk with
+     * the engine's numbers): 0 on a clear day or in a thin mist. What the forecast tells the secretaries. Pure.
+     */
+    public static double fogMurk(MatchWeather weather) {
+        Sight s = of(weather, null, FORECAST_PITCH_M, FORECAST_PITCH_M);
+        if (!com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.applies(s)) {
+            return 0;
+        }
+        return new com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation(s,
+                new com.rndmodgames.futtoboru.match.ecs.ai.AiParams(), FORECAST_PITCH_M / 2, FORECAST_PITCH_M / 2)
+                .murk(0);
+    }
+
+    /** ORD-FOG: any pitch size will do for the fog alone (it has no unlit patches). */
+    private static final double FORECAST_PITCH_M = 100;
+
     /** How far a man sees in the day's fog, metres; infinite with no fog. */
     static double visibility(MatchWeather weather) {
         double fog = weather == null ? 0 : ViewWeather.fog(weather.wetness(), weather.surface());

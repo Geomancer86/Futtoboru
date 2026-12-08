@@ -801,6 +801,9 @@ public class GameData {
         // TRAVEL-01 (D30): one match-travel tuning number for an era
         spec("travel_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "from", "int!", "to", "int",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ORD-FOG (D30): one number of the orders to the captain (the murk order)
+        spec("orders_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "from", "int!", "to", "int",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CALL-UP (D44): an international match day; a capped man is called away from his club that day
         spec("international_match", "id", "str!", "date", "date!", "home", "ref:country!", "away", "ref:country!",
                 "venue", "str!", "competition", "str!",
@@ -973,6 +976,7 @@ public class GameData {
         PACK_FILES.put("cups/charity_tuning.json", new String[] { "charity_tuning", null });
         PACK_FILES.put("training/tuning.json", new String[] { "training_tuning", null });
         PACK_FILES.put("travel/tuning.json", new String[] { "travel_tuning", null });
+        PACK_FILES.put("orders/tuning.json", new String[] { "orders_tuning", null }); // ORD-FOG
         PACK_FILES.put("internationals/home_championship.json", new String[] { "international_match", null });
         // NAT-01: data only, nothing reads them yet (NAT-02/NAT-03 do)
         PACK_FILES.put("internationals/competitions.json", new String[] { "international_competition", null });
@@ -3185,6 +3189,7 @@ public class GameData {
         case "career_background":
         case "charity_tuning":
         case "travel_tuning":
+        case "orders_tuning":
             checkSourced(v, where);
             if (v.has("to") && v.getInt("to", 0) < v.getInt("from", 0)) {
                 report.error(where, "`to` is before `from`");
