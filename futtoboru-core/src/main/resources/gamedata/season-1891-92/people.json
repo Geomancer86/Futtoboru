@@ -1120,25 +1120,6 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent). Named on the cited line-up pages; first name as printed there. Seen in: st-mirren 1891-92."
   },
   {
-    "id": "harry-hammond-1868",
-    "firstName": "Harry",
-    "lastName": "Hammond",
-    "born": "1868",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://www.wikidata.org/wiki/Q5669429",
-      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season",
-      "https://en.wikipedia.org/wiki/Harry_Hammond_(footballer)",
-      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18890413.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
-    ],
-    "notes": "R-405: Wikidata P54 member-of statement places him at sheffield-united with a start year of 1893 or earlier and no end before 1894 (year-level spans). Name as the Wikidata English label. Merged duplicate harry-hammond-1865. Named on the season page; no birth year found, estimated. Born Chorlton-cum-Hardy, Manchester. Walter Henry Hammond (1868-1921); year only; outside left, Everton 1889-90 (1 League app), later Sheffield United. | id year is a placeholder (id never changes). | was: Named on the season page; no birth year found, estimated. | R-11: England caps in the 1888-92 Home Championship (1): 13 Apr 1889 v Scotland (2-3, London). Debut for England on 13 Apr 1889."
-  },
-  {
     "id": "harry-marshall-1865",
     "firstName": "Harry",
     "lastName": "Marshall",

@@ -267,6 +267,30 @@ def held_to_keep(held: dict, ids_doc, elsewhere: dict) -> list:
             if rid in (numbered.get(kind) or {}) and rid not in (elsewhere.get(kind) or set())]
 
 
+def dedupe_aliases(staging: Path, ids_doc, loaded: set, prev_aliases: dict) -> dict:
+    """FIX-OLDPACKS (D31): {old id: kept id} for each man the pack numbered that staging's dedupe.json later merged into
+    another id (chains followed) now loaded in some pack: the old id becomes an alias (DATA_MODEL "Renaming": it keeps
+    its number), so the rebuild neither refuses him as a sourced man who left nor ships two records of one man
+    (1889-90: arthur-worrall-1865-2 -> arthur-worrall-1869, R-726/PM scan dedupes). The pack's own earlier aliases stay."""
+    out = dict(prev_aliases or {})
+    numbered = (((ids_doc or {}).get("ids") or {}).get("person") or {}) if isinstance(ids_doc, dict) else {}
+    pairs = {}
+    for d in _read(staging / "proposed" / "dedupe.json") or []:
+        if not isinstance(d, dict) or d.get("mode") == "remove-squad-entries-only":
+            continue
+        if d.get("keep") and d.get("drop") and d["keep"] != d["drop"]:
+            pairs[d["drop"]] = d["keep"]
+    for old in numbered:
+        if old in loaded or old in out or old not in pairs:
+            continue
+        k, seen = pairs[old], 0
+        while k not in loaded and k in pairs and seen < 16:
+            k, seen = pairs[k], seen + 1
+        if k in loaded and k != old:
+            out[old] = k
+    return out
+
+
 def free_agents(season: str, league: set, taken: set, root: Path, staging: Path, prev: list | None = None) -> list:
     """START-89b: the men released at the season's retained lists, free on the start day: generated (D65), from the
     pool region of each League club (core `recruitment/pools.json`: its birth area and the game's name pool), ages
@@ -677,16 +701,19 @@ HELD = {"1891-92": ("joe-lofthouse-1864", "george-haworth-1863", "john-mclellan-
                     "john-stevenson-1862")}
 
 
-def carry_unowned(season_rec: dict, prev: dict | None) -> None:
+def carry_unowned(season_rec: dict, prev: dict | None) -> set:
     """SCO-CUP2: a rebuilt follow-on pack keeps what staging does not own. An edition of a competition that has no
     edition in the staged season (the Scottish Cup, added by hand to the pack), and the cups a country calendar lists
-    for a competition the staged calendar does not list, carry over from the pack's previous season.json."""
+    for a competition the staged calendar does not list, carry over from the pack's previous season.json. Returns the
+    ids of the carried editions (FIX-OLDPACKS: they bring in no staged squad the pack did not hold)."""
     if not isinstance(prev, dict):
-        return
+        return set()
     staged = {e.get("competition") for e in season_rec.get("editions") or []}
+    carried = set()
     for e in prev.get("editions") or []:
         if e.get("competition") not in staged:
             season_rec.setdefault("editions", []).append(e)
+            carried.add(e.get("id"))
     # START65-07: an edition the pack holds with a wider field than staging (FA Cup 1965-66: round 1 and 2 clubs, C2-18)
     # keeps that field
     held = {e.get("id"): e for e in prev.get("editions") or []}
@@ -709,6 +736,7 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> None:
                 sc["cups"] = (sc.get("cups") or []) + extra
                 if pc.get("notes"):
                     sc["notes"] = pc["notes"]
+    return carried
 
 
 # ARG65-04: a start season's club setup (director tecnico, comision president, balance in the country's money, wage
@@ -771,6 +799,37 @@ def narrow_to_country(season_rec: dict, country, squads: list, comps: dict) -> l
         season_rec["countryTiers"] = {k: v for k, v in season_rec["countryTiers"].items() if k in countries}
     clubs = {c for ed in keep for c in ed.get("participants") or []}
     return [sq for sq in squads if sq["club"] in clubs]
+
+
+def keep_held_countries(rec: dict, held, comps: dict, clubs: dict | None = None) -> set:
+    """FIX-OLDPACKS (D31): a default rebuild (no --country) keeps the countries the pack's season held; a country staging
+    added later (R-834's Mexico league in 1903-04..1919-20) enters only by an explicit --country, never silently. Drops
+    that country's editions, calendars and tiers from `rec` (in place); returns the clubs only the dropped editions
+    named (their staged squads stay out). An edition's country is its competition's, else its clubs' (the staged Mexican
+    league record names no country)."""
+    held = [c for c in held or [] if isinstance(c, str)]
+    if not held or not set(rec.get("countries") or []) - set(held):
+        return set()
+    keep, drop = [], []
+    for ed in rec.get("editions", []):
+        country = (comps.get(str(ed.get("competition"))) or {}).get("country")
+        if country is None:
+            found = {(clubs or {}).get(c, {}).get("country") for c in ed.get("participants") or []} - {None}
+            country = None if not found or found & set(held) else sorted(found)[0]
+        (keep if country is None or country in held else drop).append(ed)
+    rec["editions"] = keep
+    rec["countries"] = [c for c in rec.get("countries") or [] if c in held]
+    if "countryCalendars" in rec:
+        rec["countryCalendars"] = [c for c in rec["countryCalendars"] if c.get("country") in held]
+        if not rec["countryCalendars"]:
+            rec.pop("countryCalendars")
+    if isinstance(rec.get("countryTiers"), dict):
+        rec["countryTiers"] = {k: v for k, v in rec["countryTiers"].items() if k in held}
+    gone_src = {s for ed in drop for s in ed.get("sources") or []} - {s for ed in keep for s in ed.get("sources") or []}
+    if gone_src and isinstance(rec.get("sources"), list):
+        rec["sources"] = [s for s in rec["sources"] if s not in gone_src]
+    kept = {c for ed in keep for c in ed.get("participants") or []}
+    return {c for ed in drop for c in ed.get("participants") or []} - kept
 
 
 def next_calendar_season(season: str, staging: Path, countries: list, comps: dict) -> dict | None:
@@ -916,6 +975,14 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     prev_grounds = {r["id"]: r for r in _read(out / "grounds.json") or [] if isinstance(r, dict) and r.get("id")}
     prev_free_ids = (_read(out / "seasons" / season / "season.json") or {}).get("freeAgents") or []
     prev_season = _read(out / "seasons" / season / "season.json") if keep_prev else None
+    held_countries = None if only_country else (_read(out / "seasons" / season / "season.json") or {}).get("countries")
+    country_comps, country_clubs = {}, {}
+    if held_countries:
+        for p_ in [staging] + [q for q in root.iterdir() if q.is_dir()]:
+            country_comps.update({r["id"]: r for r in _read(p_ / "competitions.json") or []
+                                  if isinstance(r, dict) and r.get("id")})
+            country_clubs.update({r["id"]: r for r in _read(p_ / "clubs.json") or []
+                                  if isinstance(r, dict) and r.get("id")})
     carried = carried_files(out) if out.exists() else {}
     prev_hand = hand_fields(out)
     prev_alias_doc = (_read(out / "aliases.json") or {}) if out.exists() else {}
@@ -967,7 +1034,11 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                             "proper (80 clubs); the qualifying field is generated (`qualifyingEntry`, placeholder, D30).")
     if only_country and is_calendar(season):  # ARG65-04: the card reads "1965 (Argentina)" (START_1965 section 2)
         season_rec["name"] = f"{season} ({country})"
-    carry_unowned(season_rec, prev_season)
+    carried_eds = carry_unowned(season_rec, prev_season)
+    left_out = keep_held_countries(season_rec, held_countries, country_comps, country_clubs)
+    if left_out:
+        squads = [sq for sq in squads if sq.get("club") not in left_out]
+        print(f"note: staged countries not in the pack left out (--country to add them): {len(left_out)} clubs")
     start = datetime.date.fromisoformat(season_rec["start"][:10])
     # records the season needs that no other loaded pack has, from staging (promote_season's rule)
     have = {k: set() for k in promote_season.KIND_FILE}
@@ -982,6 +1053,13 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         with __import__("tempfile").TemporaryDirectory() as tmp:
             _write(Path(tmp) / "squads.json", squads)
             _write(Path(tmp) / "season.json", season_rec)
+            need = promote_season._needs(Path(tmp))
+    elif left_out:  # FIX-OLDPACKS: the needs of the season without the left-out countries
+        with __import__("tempfile").TemporaryDirectory() as tmp:
+            _write(Path(tmp) / "squads.json", squads)
+            _write(Path(tmp) / "season.json", season_rec)
+            if (sdir / "history.json").exists():
+                shutil.copy(sdir / "history.json", Path(tmp) / "history.json")
             need = promote_season._needs(Path(tmp))
     later = {}  # PACK-90: kind -> id -> (pack, record) of the records later packs hold
     if not follow_on:
@@ -1005,7 +1083,12 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             for rid, r in recs.items():
                 later.setdefault(kind, {}).setdefault(rid, (out, r))
         dropped = sorted({sq["club"] for sq in squads})
-        squads = follow_squads(squads, season_rec.get("editions", []), have["club"],
+        # FIX-OLDPACKS (D31): on a rebuild, neither a hand-carried edition (SCO-CUP2's Scottish Cup in 1890-91) nor a
+        # club an earlier pack came to hold later (PACK-89 moved the Scottish clubs into core) pulls in a staged row the
+        # pack did not hold: R-29/R-38's cap-list rows for Moffat and Mossend Swifts name Hearts men (two squads, no moves)
+        held_rows = {sq.get("club") for sq in prev_squads}
+        squads = follow_squads(squads, [e for e in season_rec.get("editions", []) if e.get("id") not in carried_eds],
+                               (have["club"] & held_rows) if prev_squads else have["club"],
                                {k: v[1] for k, v in later.get("club", {}).items()}, staged_clubs)
         dropped = sorted(set(dropped) - {sq["club"] for sq in squads})
         if dropped:
@@ -1025,6 +1108,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     for hs in history_seasons(season, root, pack, staging) if history else []:
         hdir = staging / "seasons" / hs
         hrec = _read(hdir / "season.json")
+        keep_held_countries(hrec, held_countries, country_comps, country_clubs)  # FIX-OLDPACKS: no silent new country in history
         hrec["description"] = (f"The {hs} season, history for a career that starts in {season} (PACK-92): its "
                                f"editions and real results are reference only (D17).")
         for k in ("calendar", "scripts"):  # history seasons give no rules: careers keep the calendars they had
@@ -1231,7 +1315,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     ground_of = {sq.get("ground"): sq["club"] for sq in squads if sq.get("ground")}
     for g in added["ground"]:
         if g.get("capacity") is None:
-            if is_calendar(season):  # PACK-AR93: a small amateur ground by the D67 era baseline, seeded by ground
+            held_cap = (prev_grounds.get(g["id"]) or {}).get("capacity")
+            if held_cap is not None:  # FIX-OLDPACKS (D31): the pack's last placeholder stays (a moved-in 1892-93 copy's
+                g["capacity"] = held_cap  # League 10,000 at Hyde Road was redrawn to 3,000 on a 1890-91 rebuild)
+            elif is_calendar(season):  # PACK-AR93: a small amateur ground by the D67 era baseline, seeded by ground
                 g["capacity"] = gen_fill.capacity_for(g["id"], season, size="small")[0]
             else:
                 g["capacity"] = LEAGUE_CAPACITY if ground_of.get(g["id"]) in league else OTHER_CAPACITY
@@ -1339,8 +1426,16 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if era:
         put("era/events.json", era)
     rename_in_files(out, files, renames)
-    if renames or any(prev_alias_doc.get(k) for k in validate.KINDS):
+    loaded = {renames.get(r["id"], r["id"]) for r in people}
+    other_aliased = set()
+    for q in root.iterdir():
+        if q.is_dir() and q.name != pack:
+            loaded |= {r.get("id") for r in _read(q / "people.json") or [] if isinstance(r, dict)}
+            other_aliased |= set(((_read(q / "aliases.json") or {}).get("person") or {}))
+    merged = {o: n for o, n in dedupe_aliases(staging, kept_ids, loaded, {}).items() if o not in other_aliased}
+    if renames or merged or any(prev_alias_doc.get(k) for k in validate.KINDS):
         aliases = {k: dict(prev_alias_doc.get(k) or {}) for k in validate.KINDS}
+        aliases["person"].update(merged)
         aliases["person"].update(renames)
         aliases["person"] = dict(sorted(aliases["person"].items()))
         put("aliases.json", aliases)
@@ -1360,6 +1455,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if follow_on:
         manifest["name"] = f"Season {season} (follow-on season)"
         manifest["startSeasons"] = []
+        if old_manifest.get("startSeasons"):  # FIX-OLDPACKS: a hand-made start of a follow-on pack (SCOT-PLAY-1) stays
+            manifest["name"] = old_manifest.get("name") or manifest["name"]
+            manifest["startSeasons"] = list(old_manifest["startSeasons"])
     old = old_manifest
     keep = {k: old[k] for k in ("level", "squadTarget", "sources", "notes") if k in old and k not in manifest}
     if keep:
@@ -1570,6 +1668,13 @@ def _inherit(core: Path, season: str, name: str) -> list:
     raise SystemExit(f"no earlier season has {name}")
 
 
+def was_follow_on(out: Path) -> bool:
+    """FIX-OLDPACKS (D31): a pack built `--follow-on` (PACK-90: its manifest name says so) rebuilds as one without the
+    flag; built as a start pack, season-1890-91 (follow-on, later a Scottish start by hand) lost its hand-added Scottish
+    Cup and pulled in every staged squad."""
+    return "follow-on" in str((_read(out / "pack.json") or {}).get("name") or "")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--season", required=True)
@@ -1595,7 +1700,8 @@ def main(argv=None) -> int:
         for e in rep.errors[:40]:
             print("ERROR", e)
         return 1 if rep.errors else 0
-    res = build_atomic(a.season, a.pack or f"season-{a.season}", a.root, a.staging, follow_on=a.follow_on,
+    pack = a.pack or f"season-{a.season}"
+    res = build_atomic(a.season, pack, a.root, a.staging, follow_on=a.follow_on or was_follow_on(a.root / pack),
                 evidence=True if a.evidence else None, only_country=a.country, history=not a.no_history)
     print(f"pack season-{a.season}: " + ", ".join(f"{v} {k}" for k, v in res.items()))
     rep = validate.validate(a.root)
