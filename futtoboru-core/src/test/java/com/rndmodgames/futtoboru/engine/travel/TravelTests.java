@@ -170,6 +170,21 @@ class TravelTests {
         assertNull(m.getAwayTravelPence());
     }
 
+    /**
+     * FIX-PINS41 (D31): the fare's record names its match, so a journey whose match is later stopped for bad light and
+     * voided (the void clears the match's travel) still reads as that match's fare in the books.
+     */
+    @Test
+    void theFareRecordIsTaggedWithItsMatch() {
+        Club home = club(1, "vincent-square", "0");
+        Club away = club(2, "deepdale", "1000");
+        Match m = match(home, away);
+        m.setId(4242L);
+        assertNotNull(Travel.atKickOff(R, m, false, home, away, men(11), RandomSource.seeded(7).fork("travel:x"), DAY));
+        assertEquals("TRAVEL:4242", away.getExpensesHistory().get(0).getTag());
+        assertEquals(Travel.TAG, Travel.tagOf(null));
+    }
+
     @Test
     void homeAndNeutralMatchesAreUntouched() {
         Club home = club(1, "vincent-square", "1000");

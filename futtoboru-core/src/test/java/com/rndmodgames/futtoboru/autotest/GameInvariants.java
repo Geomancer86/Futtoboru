@@ -690,6 +690,12 @@ public final class GameInvariants {
                 }
                 // FIX-UNPLAYED90: the journey to a match stopped for bad light and voided was made and paid on its
                 // first day; the void clears the match's travel (DarkStops.clearPlay), the replay books its own
+                // FIX-PINS41: a voided match may have been put off before it was stopped (postponedFrom keeps the
+                // first day, not the voided one): its fare is tied to it by the record's tag (Travel.tagOf)
+                if (c.getId().equals(m.getAwayClubId()) && m.getDarkVoids() != null && m.getDarkVoids() > 0
+                        && com.rndmodgames.futtoboru.engine.travel.Travel.tagOf(m).equals(e.getTag())) {
+                    return true;
+                }
                 if (c.getId().equals(m.getAwayClubId()) && m.getDarkVoids() != null && m.getDarkVoids() > 0
                         && m.getPostponedFrom() != null
                         && m.getPostponedFrom().toLocalDate().equals(e.getPeriodStart().toLocalDate())) {

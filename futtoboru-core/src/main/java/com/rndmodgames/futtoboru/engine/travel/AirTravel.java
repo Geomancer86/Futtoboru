@@ -173,7 +173,7 @@ public final class AirTravel {
                 Fatigue.add(p, t.fatigueAdd());
             }
         }
-        Travel.book(away, cost, now);
+        Travel.book(away, cost, now, match);
         match.setAwayTravel(d.code());
         match.setAwayTravelPence(cost);
         match.setAwayLateMinutes(0);
