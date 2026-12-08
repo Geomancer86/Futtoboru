@@ -145,7 +145,7 @@
     },
     "ratings": {
       "gordon-west-1943": {
-        "R": 0.3942,
+        "R": 0.3998,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:gordon-west-1943:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -156,7 +156,7 @@
         }
       },
       "tommy-wright-1944": {
-        "R": 0.5202,
+        "R": 0.522,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-wright-1944:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -167,7 +167,7 @@
         }
       },
       "ray-wilson-1934": {
-        "R": 0.5202,
+        "R": 0.7973,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ray-wilson-1934:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Ray_Wilson_(English_footballer)",
@@ -179,7 +179,7 @@
         }
       },
       "brian-labone-1940": {
-        "R": 0.7997,
+        "R": 0.7998,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:brian-labone-1940:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -190,7 +190,7 @@
         }
       },
       "brian-harris-1935": {
-        "R": 0.8544,
+        "R": 0.8498,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:brian-harris-1935:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -215,7 +215,7 @@
         }
       },
       "alex-young-1937": {
-        "R": 0.7229,
+        "R": 0.722,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alex-young-1937:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Alex_Young_(footballer,_born_1937)",
@@ -233,7 +233,7 @@
         }
       },
       "colin-harvey-1944": {
-        "R": 0.8325,
+        "R": 0.8331,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:colin-harvey-1944:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -244,7 +244,7 @@
         }
       },
       "derek-temple-1938": {
-        "R": 0.8764,
+        "R": 0.8776,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:derek-temple-1938:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -255,7 +255,7 @@
         }
       },
       "fred-pickering-u": {
-        "R": 0.8873,
+        "R": 0.8887,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
@@ -268,7 +268,7 @@
         }
       },
       "jimmy-gabriel-u": {
-        "R": 0.6572,
+        "R": 0.6553,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-gabriel-1865:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -279,7 +279,7 @@
         }
       },
       "john-hurst-1947": {
-        "R": 0.5586,
+        "R": 0.5553,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-hurst-1947:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -290,7 +290,7 @@
         }
       },
       "sandy-brown-everton-u": {
-        "R": 0.3832,
+        "R": 0.3887,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:sandy-brown-everton-1865:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -301,7 +301,7 @@
         }
       },
       "johnny-morrissey-1940": {
-        "R": 0.5038,
+        "R": 0.5109,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:johnny-morrissey-1940:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -312,7 +312,7 @@
         }
       },
       "andy-rankin-u": {
-        "R": 0.3299,
+        "R": 0.3347,
         "confidence": 0.72,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:andy-rankin-1865:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -323,7 +323,7 @@
         }
       },
       "geoff-barnett-u": {
-        "R": 0.3299,
+        "R": 0.3347,
         "confidence": 0.72,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:geoff-barnett-1865:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -334,7 +334,7 @@
         }
       },
       "dennis-stevens-u": {
-        "R": 0.3739,
+        "R": 0.3794,
         "confidence": 0.48,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:dennis-stevens-1865:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -345,7 +345,7 @@
         }
       },
       "jimmy-husband-1947": {
-        "R": 0.3999,
+        "R": 0.4059,
         "confidence": 0.32,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-husband-1947:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -356,7 +356,7 @@
         }
       },
       "gerry-humphreys-u": {
-        "R": 0.4347,
+        "R": 0.4413,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:gerry-humphreys-1865:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -367,7 +367,7 @@
         }
       },
       "joe-royle-1949": {
-        "R": 0.4347,
+        "R": 0.4413,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-royle-1949:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -378,7 +378,7 @@
         }
       },
       "stuart-shaw-u": {
-        "R": 0.4347,
+        "R": 0.4413,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:stuart-shaw-1865:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -389,7 +389,7 @@
         }
       },
       "derek-smith-u": {
-        "R": 0.4347,
+        "R": 0.4413,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:derek-smith-1865:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -400,7 +400,7 @@
         }
       },
       "gerry-glover-u": {
-        "R": 0.4347,
+        "R": 0.4413,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:gerry-glover-1865:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -411,7 +411,7 @@
         }
       },
       "frank-darcy-u": {
-        "R": 0.457,
+        "R": 0.464,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-darcy-1865:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -422,7 +422,7 @@
         }
       },
       "george-heslop-u": {
-        "R": 0.457,
+        "R": 0.464,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-heslop-1865:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
@@ -691,7 +691,7 @@
         }
       },
       "chris-lawler-1943": {
-        "R": 0.7847,
+        "R": 0.7816,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:chris-lawler-1943:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table)",
@@ -702,7 +702,7 @@
         }
       },
       "ron-yeats-1937": {
-        "R": 0.7683,
+        "R": 0.765,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ron-yeats-1937:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Ron_Yeats",
@@ -718,7 +718,7 @@
         }
       },
       "gerry-byrne-1938": {
-        "R": 0.7354,
+        "R": 0.7094,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:gerry-byrne-1938:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Gerry_Byrne_(footballer,_born_1938)",
@@ -734,7 +734,7 @@
         }
       },
       "tommy-smith-1945": {
-        "R": 0.8012,
+        "R": 0.7983,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-smith-1945:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table)",
@@ -745,7 +745,7 @@
         }
       },
       "ian-callaghan-1942": {
-        "R": 0.856,
+        "R": 0.8483,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ian-callaghan-1942:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table); RG-2 caps/honours: https://en.wikipedia.org/wiki/Ian_Callaghan",
@@ -761,7 +761,7 @@
         }
       },
       "gordon-milne-1937": {
-        "R": 0.7245,
+        "R": 0.7316,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:gordon-milne-1937:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table)",
@@ -772,7 +772,7 @@
         }
       },
       "willie-stevenson-1939": {
-        "R": 0.8121,
+        "R": 0.8094,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:willie-stevenson-1939:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table)",
@@ -783,7 +783,7 @@
         }
       },
       "peter-thompson-1942": {
-        "R": 0.7847,
+        "R": 0.7816,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:peter-thompson-1942:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season (squad statistics table)",
@@ -1018,7 +1018,7 @@
         }
       },
       "dave-bacuzzi-1940": {
-        "R": 0.313,
+        "R": 0.3175,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:dave-bacuzzi-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
@@ -1029,7 +1029,7 @@
         }
       },
       "david-connor-u": {
-        "R": 0.6636,
+        "R": 0.673,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-connor-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
@@ -1040,7 +1040,7 @@
         }
       },
       "mike-doyle-1946": {
-        "R": 0.5979,
+        "R": 0.6286,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:mike-doyle-1946:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
@@ -1051,7 +1051,7 @@
         }
       },
       "george-heslop-1940": {
-        "R": 0.4116,
+        "R": 0.423,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-heslop-1940:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
@@ -1062,7 +1062,7 @@
         }
       },
       "glyn-pardoe-1946": {
-        "R": 0.8828,
+        "R": 0.8841,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:glyn-pardoe-1946:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
@@ -1073,7 +1073,7 @@
         }
       },
       "cliff-sear-1936": {
-        "R": 0.4445,
+        "R": 0.4508,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:cliff-sear-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
@@ -1084,7 +1084,7 @@
         }
       },
       "roy-cheetham-1939": {
-        "R": 0.3239,
+        "R": 0.3286,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:roy-cheetham-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
@@ -1095,7 +1095,7 @@
         }
       },
       "stan-horne-1944": {
-        "R": 0.3568,
+        "R": 0.3619,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:stan-horne-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
@@ -1106,7 +1106,7 @@
         }
       },
       "bobby-kennedy-ardwick-1937": {
-        "R": 0.565,
+        "R": 0.5619,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bobby-kennedy-ardwick-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
@@ -1117,7 +1117,7 @@
         }
       },
       "alan-oakes-1942": {
-        "R": 0.7952,
+        "R": 0.8008,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alan-oakes-1942:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
@@ -1209,7 +1209,7 @@
         }
       },
       "vic-gomersall-1942": {
-        "R": 0.3826,
+        "R": 0.3887,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:vic-gomersall-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
@@ -1337,7 +1337,7 @@
     },
     "ratings": {
       "denis-atkins-1938": {
-        "R": 0.6343,
+        "R": 0.6191,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:denis-atkins-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1348,7 +1348,7 @@
         }
       },
       "chris-cattlin-1946": {
-        "R": 0.4239,
+        "R": 0.4218,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:chris-cattlin-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1359,7 +1359,7 @@
         }
       },
       "john-coddington-1937": {
-        "R": 0.6178,
+        "R": 0.6024,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-coddington-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1370,7 +1370,7 @@
         }
       },
       "peter-dinsdale-1938": {
-        "R": 0.3438,
+        "R": 0.3469,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:peter-dinsdale-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1394,7 +1394,7 @@
         }
       },
       "david-joy-1943": {
-        "R": 0.4239,
+        "R": 0.4218,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-joy-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1405,7 +1405,7 @@
         }
       },
       "billy-legg-1948": {
-        "R": 0.4239,
+        "R": 0.4218,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-legg-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1427,7 +1427,7 @@
         }
       },
       "billy-lynn-1947": {
-        "R": 0.3916,
+        "R": 0.3904,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-lynn-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1449,7 +1449,7 @@
         }
       },
       "kevin-mchale-1939": {
-        "R": 0.837,
+        "R": 0.8413,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:kevin-mchale-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1460,7 +1460,7 @@
         }
       },
       "bob-mcnab-huddersfield-town-1943": {
-        "R": 0.6343,
+        "R": 0.6191,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-mcnab-huddersfield-town-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1471,7 +1471,7 @@
         }
       },
       "mick-meagan-huddersfield-town-1934": {
-        "R": 0.3986,
+        "R": 0.4024,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:mick-meagan-huddersfield-town-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1482,7 +1482,7 @@
         }
       },
       "jimmy-nicholson-huddersfield-town-1943": {
-        "R": 0.8589,
+        "R": 0.858,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-nicholson-huddersfield-town-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1493,7 +1493,7 @@
         }
       },
       "michael-ogrady-u": {
-        "R": 0.4863,
+        "R": 0.4913,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:michael-ogrady-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1515,7 +1515,7 @@
         }
       },
       "johnny-quigley-huddersfield-town-1935": {
-        "R": 0.7055,
+        "R": 0.7024,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:johnny-quigley-huddersfield-town-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1526,7 +1526,7 @@
         }
       },
       "steve-smith-huddersfield-town-u": {
-        "R": 0.4425,
+        "R": 0.4469,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:steve-smith-huddersfield-town-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1548,7 +1548,7 @@
         }
       },
       "ray-veall-1943": {
-        "R": 0.4096,
+        "R": 0.4136,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ray-veall-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)",
@@ -1703,7 +1703,7 @@
         }
       },
       "cammie-fraser-1941": {
-        "R": 0.7767,
+        "R": 0.7033,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:cammie-fraser-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)",
@@ -1714,7 +1714,7 @@
         }
       },
       "colin-green-1942": {
-        "R": 0.2567,
+        "R": 0.2306,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:colin-green-1942:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)",
@@ -1725,7 +1725,7 @@
         }
       },
       "ray-martin-1945": {
-        "R": 0.7767,
+        "R": 0.7033,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ray-martin-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)",
@@ -2060,7 +2060,7 @@
         }
       },
       "shay-brennan-1937": {
-        "R": 0.4967,
+        "R": 0.4548,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:shay-brennan-1937:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season (squad statistics table)",
@@ -2071,7 +2071,7 @@
         }
       },
       "noel-cantwell-1932": {
-        "R": 0.4167,
+        "R": 0.3821,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:noel-cantwell-1932:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season (squad statistics table)",
@@ -2082,7 +2082,7 @@
         }
       },
       "tony-dunne-1941": {
-        "R": 0.8967,
+        "R": 0.8912,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tony-dunne-1941:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season (squad statistics table)",
@@ -2093,7 +2093,7 @@
         }
       },
       "bobby-noble-u": {
-        "R": 0.406,
+        "R": 0.3831,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bobby-noble-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season (squad statistics table)",
@@ -2446,7 +2446,7 @@
         }
       },
       "tony-allen-1939": {
-        "R": 0.345,
+        "R": 0.3482,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tony-allen-1939:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2457,7 +2457,7 @@
         }
       },
       "bill-asprey-u": {
-        "R": 0.3584,
+        "R": 0.3568,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-asprey-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2468,7 +2468,7 @@
         }
       },
       "bill-bentley-u": {
-        "R": 0.3335,
+        "R": 0.3334,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-bentley-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2479,7 +2479,7 @@
         }
       },
       "mike-bernard-1948": {
-        "R": 0.4133,
+        "R": 0.4114,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:mike-bernard-1948:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2490,7 +2490,7 @@
         }
       },
       "alan-bloor-1943": {
-        "R": 0.5532,
+        "R": 0.5482,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alan-bloor-1943:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2501,7 +2501,7 @@
         }
       },
       "george-kinnell-u": {
-        "R": 0.5313,
+        "R": 0.526,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-kinnell-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2512,7 +2512,7 @@
         }
       },
       "eric-skeels-u": {
-        "R": 0.586,
+        "R": 0.5704,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:eric-skeels-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2523,7 +2523,7 @@
         }
       },
       "gerry-bridgwood-u": {
-        "R": 0.4655,
+        "R": 0.4704,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:gerry-bridgwood-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2534,7 +2534,7 @@
         }
       },
       "john-flowers-u": {
-        "R": 0.3574,
+        "R": 0.3564,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-flowers-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2545,7 +2545,7 @@
         }
       },
       "calvin-palmer-u": {
-        "R": 0.5751,
+        "R": 0.5815,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:calvin-palmer-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2556,7 +2556,7 @@
         }
       },
       "alan-philpott-u": {
-        "R": 0.3584,
+        "R": 0.3568,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alan-philpott-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2567,7 +2567,7 @@
         }
       },
       "maurice-setters-u": {
-        "R": 0.6518,
+        "R": 0.6482,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:maurice-setters-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2578,7 +2578,7 @@
         }
       },
       "john-woodward-u": {
-        "R": 0.3248,
+        "R": 0.3253,
         "confidence": 0.48,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-woodward-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season (squad statistics table)",
@@ -2858,7 +2858,7 @@
         }
       },
       "vic-cockcroft-u": {
-        "R": 0.295,
+        "R": 0.2655,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:vic-cockcroft-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season (squad statistics table)",
@@ -2869,7 +2869,7 @@
         }
       },
       "mike-everitt-u": {
-        "R": 0.615,
+        "R": 0.5564,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:mike-everitt-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season (squad statistics table)",
@@ -2880,7 +2880,7 @@
         }
       },
       "theo-foley-u": {
-        "R": 0.535,
+        "R": 0.4836,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:theo-foley-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season (squad statistics table)",
@@ -2891,7 +2891,7 @@
         }
       },
       "john-mackin-u": {
-        "R": 0.149,
+        "R": 0.1316,
         "confidence": 0.72,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-mackin-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season (squad statistics table)",
