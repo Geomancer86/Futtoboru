@@ -109,6 +109,7 @@ public final class UnrestRequests {
         }
         for (Club club : ContractManager.uniqueClubs(game)) {
             weekly(game, club, today, root, messages);
+            TransferRequests.weekly(game, club, today, root, messages); // GP-02: the man who asks to be sold
         }
     }
 
@@ -144,7 +145,7 @@ public final class UnrestRequests {
         return made;
     }
 
-    private static boolean mayWrite(SaveGame game, Club club, Player p, LocalDateTime today) {
+    static boolean mayWrite(SaveGame game, Club club, Player p, LocalDateTime today) {
         if (p.getAwayUntil() != null || club.getPlayers().size() <= MidSeasonRelease.MIN_MEN
                 || club.getContractForPlayer(p.getId()) == null) {
             return false;
@@ -165,12 +166,18 @@ public final class UnrestRequests {
      */
     public static UnrestRequest raise(SaveGame game, Club club, Player p, String kind, LocalDateTime today,
             RandomSource root, MessageManager messages) {
+        return raise(game, club, p, kind, null, today, root, messages);
+    }
+
+    /** As {@link #raise} with his reason given (null: worked out from his spirits' movers). */
+    static UnrestRequest raise(SaveGame game, Club club, Player p, String kind, String reason, LocalDateTime today,
+            RandomSource root, MessageManager messages) {
         UnrestRequest r = new UnrestRequest();
         r.setId(nextId(game));
         r.setClubId(club.getId());
         r.setPlayerId(p.getId());
         r.setKind(kind);
-        r.setReason(reasonOf(game, club, p, today));
+        r.setReason(reason != null ? reason : reasonOf(game, club, p, today));
         r.setRaisedOn(today);
         game.getUnrestRequests().add(r);
         if (TeamSheets.isManaged(club, game)) {
@@ -277,6 +284,9 @@ public final class UnrestRequests {
         if (p == null || club == null) {
             return Answer.VOID;
         }
+        if (UnrestRequest.TRANSFER.equals(r.getKind())) {
+            return TransferRequests.advise(game, club, p); // GP-02: one rule
+        }
         if (refuse < AI_REFUSE) {
             return Answer.REFUSE;
         }
@@ -325,6 +335,9 @@ public final class UnrestRequests {
             return null;
         }
         boolean human = TeamSheets.isManaged(club, game);
+        if (UnrestRequest.TRANSFER.equals(r.getKind())) {
+            return TransferRequests.answer(game, r, club, p, a, today, human); // GP-02: list him or refuse
+        }
         String failed = null;
         switch (a) {
             case RELEASE -> failed = MidSeasonRelease.whyNot(club, p) != null ? MidSeasonRelease.whyNot(club, p)
@@ -412,6 +425,7 @@ public final class UnrestRequests {
             case WAGE -> "unrest_reason_wage";
             case LEFT_OUT -> "unrest_reason_left_out";
             case BROKEN_PROMISE -> "unrest_reason_broken_promise";
+            case TransferRequests.BIGGER_CLUB -> "gp02_reason_bigger_club";
             case RESULTS -> "unrest_reason_results";
             default -> "unrest_reason_general";
         });
@@ -426,7 +440,10 @@ public final class UnrestRequests {
         m.setMessageType(MSG_REQUEST);
         m.setPriority(MessagePriority.NORMAL);
         String reason = reasonText(r.getReason());
-        if (UnrestRequest.HOME.equals(r.getKind())) {
+        if (UnrestRequest.TRANSFER.equals(r.getKind())) {
+            m.setTitle(LanguageModLoader.format("gp02_title", name));
+            m.setPlainTextMessage(LanguageModLoader.format("gp02_text", name, reason));
+        } else if (UnrestRequest.HOME.equals(r.getKind())) {
             m.setTitle(LanguageModLoader.format("unrest_title_home", name));
             m.setPlainTextMessage(LanguageModLoader.format("unrest_text_home", name, reason));
         } else {
