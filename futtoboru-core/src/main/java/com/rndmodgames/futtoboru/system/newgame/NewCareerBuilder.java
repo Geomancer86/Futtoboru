@@ -942,6 +942,9 @@ public final class NewCareerBuilder {
         SaveGame currentGame = new SaveGame();
         app.setCurrentGame(currentGame);
         currentGame.setOwner(choices.manager());
+        // FIX-OWNER-AGE: a profile made for an earlier start season gets an age that fits this one
+        com.rndmodgames.futtoboru.system.OwnerAge.fitForStart(choices.manager(),
+                startingSeason != null ? startingSeason.getStartDate() : null);
 
         DatabaseLoader database = database();
 
