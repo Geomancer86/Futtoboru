@@ -329,6 +329,13 @@ public class GameData {
                 "selectableByDefault", "bool", "southernHemisphere", "bool",
                 // FIX-ARG-MATCHDAY: countries of one group play friendlies with each other (FriendlyReach)
                 "friendlyReach", "str",
+                // DC-05 (D80): language, groups (home-nations), colonialOf, association (CountryFacts)
+                "language", "str", "groups", "strs", "colonialOf", "ref:country", "association", "str",
+                "exchangeControls", "list:country_exchange_control",
+                // DC-05b (D80): the country whose professional clubs poach its men (the Scotch professors)
+                "poachedBy", "ref:country",
+                // DC-06r: the day the poachers' clubs are pointed at its men (ScotchProfessors' letter)
+                "poachPointerFrom", "date",
                 // ENG65-POOLS (D80): a country with no name pool of its own whose men take another's (CandidatePools)
                 "namesFrom", "ref:country",
                 // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
@@ -349,6 +356,10 @@ public class GameData {
         // link, the founding day and that spells don't overlap)
         spec("country_membership", "body", "str!", "from", "date!", "until", "date", "confidence", "enum:confidence",
                 "sources", "strs!", "notes", "str");
+        // DC-05 (D80): a dated exchange control on money leaving the country (CrossBorderFees): the wait in days and
+        // the body whose permission it is (bundle eco10_control_<body>); until inclusive
+        spec("country_exchange_control", "from", "date!", "until", "date", "days", "int!", "body", "str!",
+                "confidence", "enum:confidence", "sources", "strs", "notes", "str");
         spec("country_currency", "currency", "ref:currency!", "from", "date", "until", "date", "notes", "str");
         // ECO-01: a money; a redenomination converts `ratio` old units into one of `to` on its day (same as validate.py)
         spec("currency", "id", "str!", "name", "str!", "symbol", "str!", "code", "str", "minorUnits", "int!",
@@ -735,7 +746,9 @@ public class GameData {
                 "wrongChance", "num", "wrongShare", "num", "feeKnock", "int", "feePassenger", "int", "feeCarriedOff",
                 "int", "riskKnock", "num", "riskPassenger", "num", "riskCarriedOff", "num", "kinds", "strs",
                 "kneeOnly", "bool", "minBaseDays", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
-                "notes", "str");
+                "notes", "str",
+                // DC-05 (D80): the clubs' countries it is offered to (none = every country)
+                "countries", "refs:country");
         // VH-2a (D30): one vice / illness / treatment tuning number for an era (season start years from..to)
         spec("vice_tuning", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "from", "int!", "to", "int",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -801,6 +814,10 @@ public class GameData {
         // ECO-13 (D73): a League's season-end share-out (pools money 1959-60 on, TV 1964-65 on), equal per member club
         spec("league_distribution", "id", "str!", "body", "str!", "kind", "str!", "season", "int!", "total", "num!",
                 "members", "int", "competitions", "strs!", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
+        // DC-06r (D80): a member-club country row (MemberClubs): from this day its clubs count socios
+        spec("member_club", "id", "str!", "country", "ref:country!", "from", "date!", "baseSocios", "int!",
+                "duesPence", "int!", "duesTop", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
         // ECO-12 (D73, ECONOMY_1965): a country's dated admission (AdmissionTables); `monthly` steps toward the next
         spec("admission_price", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
@@ -905,6 +922,7 @@ public class GameData {
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
         PACK_FILES.put("finances/league_distributions.json", new String[] { "league_distribution", null });
+        PACK_FILES.put("finances/member_clubs.json", new String[] { "member_club", null });
         PACK_FILES.put("finances/admission.json", new String[] { "admission_price", null });
         PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
         PACK_FILES.put("transfers/anchors.json", new String[] { "transfer_anchor", null });

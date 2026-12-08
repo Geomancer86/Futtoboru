@@ -1,0 +1,9 @@
+[
+  {"id": "member-clubs-argentina-1891", "country": "argentina", "from": "1891-01-01", "baseSocios": 120, "duesPence": 24, "confidence": "placeholder", "sources": [], "notes": "DC-06r (was MemberClubs.ROWS): Argentina's member clubs (comision directiva elected by the socios); base socios at stature 50, dues in 1888 pence a month at the price level (placeholder, D30)."},
+  {"id": "member-clubs-argentina-1930", "country": "argentina", "from": "1930-01-01", "baseSocios": 4000, "duesPence": 12, "confidence": "placeholder", "sources": [], "notes": "DC-06r: placeholder (D30), counts and dues to verify."},
+  {"id": "member-clubs-argentina-1950", "country": "argentina", "from": "1950-01-01", "baseSocios": 15000, "duesPence": 12, "confidence": "placeholder", "sources": [], "notes": "DC-06r: placeholder (D30), counts and dues to verify."},
+  {"id": "member-clubs-argentina-1965", "country": "argentina", "from": "1965-01-01", "baseSocios": 30000, "duesPence": 0, "duesTop": 100, "confidence": "placeholder", "sources": [], "notes": "DC-06r / ARG65-08: duesTop states a Primera A club's monthly due in the club's own money (m$n), by stature band (placeholder, D30)."},
+  {"id": "member-clubs-spain-1902", "country": "spain", "from": "1902-01-01", "baseSocios": 800, "duesPence": 24, "confidence": "placeholder", "sources": [], "notes": "DC-06r: placeholder (D30), counts and dues to verify."},
+  {"id": "member-clubs-portugal-1910", "country": "portugal", "from": "1910-01-01", "baseSocios": 600, "duesPence": 24, "confidence": "placeholder", "sources": [], "notes": "DC-06r: placeholder (D30), counts and dues to verify."},
+  {"id": "member-clubs-west-germany-1949", "country": "west-germany", "from": "1949-05-23", "baseSocios": 1500, "duesPence": 24, "confidence": "placeholder", "sources": [], "notes": "DC-06r: placeholder (D30), counts and dues to verify."}
+]

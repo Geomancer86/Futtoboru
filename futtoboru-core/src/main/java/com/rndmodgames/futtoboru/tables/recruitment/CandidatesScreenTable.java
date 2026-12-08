@@ -272,7 +272,7 @@ public class CandidatesScreenTable extends VisTable {
             this.add(marron).left().padBottom(UiTheme.space("sm")).row();
         }
         // SCOT-PRO: with a Scottish region, an English club may lure a man of a Scottish club south (before 1893)
-        if ("scotland".equals(region.country())) {
+        if (com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(region.country())) { // DC-05b: a poached country
             VisTable scots = ScotchProfessorsCard.card(save, currentClub, save.getGameDate(),
                     Futtoboru.randomOf(game), this::updateDynamicComponents);
             if (scots != null) {
@@ -282,7 +282,7 @@ public class CandidatesScreenTable extends VisTable {
             // SCOT-PRO2: elsewhere, a one-line pointer north (English club, before 1893) with a button to Scotland
             String north = null;
             for (PoolRegion r : regions) {
-                if (north == null && "scotland".equals(r.country())) {
+                if (north == null && com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(r.country())) {
                     north = r.dataId();
                 }
             }

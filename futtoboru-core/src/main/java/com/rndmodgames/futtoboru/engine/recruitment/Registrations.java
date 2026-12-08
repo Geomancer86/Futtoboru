@@ -116,15 +116,14 @@ public final class Registrations {
         return region != null && own.dataId().equals(region.dataId());
     }
 
-    /** @return true for a man of a Scottish pool region, or Scottish-born */
+    /** @return true for a man of a Scottish pool region, or Scottish-born (DC-05b: a poached country, countries.json poachedBy) */
     public static boolean isScottish(SaveGame game, Player p) {
         Candidate c = p != null ? Perception.candidateOf(game, p) : null;
         RecruitmentData d = data();
         if (c != null && d != null && c.getRegion() != null && d.getPools().get(c.getRegion()) != null) {
-            return "scotland".equals(d.getPools().get(c.getRegion()).country());
+            return com.rndmodgames.futtoboru.engine.country.CountryFacts.isPoachSource(d.getPools().get(c.getRegion()).country());
         }
-        return p != null && p.getPerson() != null && p.getPerson().getCountry() != null
-                && "scotland".equals(p.getPerson().getCountry().getDataId());
+        return p != null && Perception.ofPoachedCountry(p.getPerson());
     }
 
     /**

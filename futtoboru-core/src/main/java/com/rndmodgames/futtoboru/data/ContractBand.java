@@ -155,6 +155,19 @@ public class ContractBand {
         return defaults().get(0);
     }
 
+    /** DC-05 (D80): true when one of {@code bands} carries {@code country} (that country's own band rows) */
+    public static boolean carries(List<ContractBand> bands, String country) {
+        if (bands == null || country == null) {
+            return false;
+        }
+        for (ContractBand b : bands) {
+            if (country.equals(b.country)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     private static List<ContractBand> countryFree(List<ContractBand> bands) {
         List<ContractBand> out = new ArrayList<>();
         for (ContractBand b : bands) {

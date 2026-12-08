@@ -157,8 +157,7 @@ public final class ClubJudges {
         String region = candidate != null ? candidate.getRegion()
                 : game != null ? Perception.regionOfPlayer(game, p) : null;
         Person person = p.getPerson();
-        boolean scot = person != null && person.getCountry() != null
-                && Perception.SCOTLAND.equals(person.getCountry().getDataId());
+        boolean scot = Perception.ofPoachedCountry(person);
         List<Map<Attr, Range>> views = new ArrayList<>();
         List<Float> minutes = new ArrayList<>();
         for (Observers.Observer o : observers) {

@@ -2,7 +2,6 @@ package com.rndmodgames.futtoboru.engine.recruitment;
 
 import java.time.LocalDate;
 import java.util.Locale;
-import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Country;
@@ -10,6 +9,7 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.language.LanguageSkill;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.country.CountryFacts;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -38,23 +38,6 @@ public final class ForeignAnswer {
     /** speaking at this level or better counts as having the language (2 basic) */
     static final int SPEAKS = 2;
 
-    /** the national language of each market's country: placeholder (D30); languages.json lists only a few */
-    static final Map<String, String> LANGUAGE_OF = Map.ofEntries(Map.entry("england", "english"),
-            Map.entry("scotland", "english"), Map.entry("wales", "english"), Map.entry("ireland", "english"),
-            Map.entry("italy", "italian"), Map.entry("spain", "spanish"), Map.entry("argentina", "spanish"),
-            Map.entry("uruguay", "spanish"), Map.entry("colombia", "spanish"), Map.entry("mexico", "spanish"),
-            Map.entry("chile", "spanish"), Map.entry("paraguay", "spanish"), Map.entry("peru", "spanish"),
-            Map.entry("brazil", "portuguese"), Map.entry("portugal", "portuguese"), Map.entry("france", "french"),
-            Map.entry("west-germany", "german"), Map.entry("germany", "german"), Map.entry("austria", "german"),
-            Map.entry("switzerland", "german"), Map.entry("netherlands", "dutch"), Map.entry("hungary", "hungarian"),
-            Map.entry("yugoslavia", "serbo-croatian"), Map.entry("soviet-union", "russian"),
-            Map.entry("sweden", "swedish"), Map.entry("denmark", "danish"), Map.entry("norway", "norwegian"));
-    /** the continent of each market's country when the country carries none: placeholder (D30) */
-    static final Map<String, String> CONTINENT_OF = Map.ofEntries(Map.entry("argentina", "south-america"),
-            Map.entry("uruguay", "south-america"), Map.entry("brazil", "south-america"),
-            Map.entry("colombia", "south-america"), Map.entry("chile", "south-america"),
-            Map.entry("paraguay", "south-america"), Map.entry("peru", "south-america"),
-            Map.entry("mexico", "north-america"), Map.entry("united-states", "north-america"));
     static final String EUROPE = "europe";
 
     static final String KEY = "trf11_";
@@ -90,7 +73,8 @@ public final class ForeignAnswer {
         double ratio = offeredPence / (double) Math.max(12, keepPence);
         String to = ContractCalendar.countryOf(buyer);
         String home = homeCountry(man, own);
-        String language = to != null ? LANGUAGE_OF.get(to) : null;
+        // DC-05 (D80): the buyer country's language from countries.json (no list in the code)
+        String language = CountryFacts.language(to);
         boolean speaks = language == null || speaks(man, language, to, home);
         boolean near = continent(to, buyer) == null || continent(to, buyer).equals(continent(home, own));
         // TRF-14: while his union is on strike (Argentina 1948) an offer from abroad is the more welcome
@@ -143,15 +127,15 @@ public final class ForeignAnswer {
                 return false; // his languages are known, and this is not one of them
             }
         }
-        return home != null && language.equals(LANGUAGE_OF.get(home));
+        return home != null && language.equals(CountryFacts.language(home));
     }
 
-    /** @return the continent of a country: the placeholder list, else the country's own, else Europe */
+    /** @return the continent of a country: its countries.json record (DC-05), else the club's country's, else Europe */
     static String continent(String country, Club club) {
         if (country == null) {
             return null;
         }
-        String listed = CONTINENT_OF.get(country);
+        String listed = CountryFacts.continent(country);
         if (listed != null) {
             return listed;
         }

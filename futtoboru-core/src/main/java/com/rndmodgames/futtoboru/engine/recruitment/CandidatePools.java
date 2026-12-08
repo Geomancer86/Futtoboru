@@ -63,8 +63,6 @@ public final class CandidatePools {
 
     /** The youngest man a pool holds (D28 Q9: the youngest sourced debut, R§5.3). */
     public static final int MIN_AGE = 17;
-    /** The country of a game with no countries chosen. */
-    static final String ENGLAND = "england";
     /** A foreign-born man came over as a child (age 0..12) this often, else as a man (placeholder). */
     static final double ARRIVED_AS_CHILD = 0.7;
     static final int CHILD_MAX_AGE = 12;
@@ -223,7 +221,10 @@ public final class CandidatePools {
         return out;
     }
 
-    /** The data ids of the career's countries; none chosen: England (the 1888-89 game, old saves). */
+    /**
+     * The data ids of the career's countries; none chosen: the data's default country (DC-06r, D80: the
+     * {@code default} market row, England's in the shipped data: the 1888-89 game, old saves).
+     */
     static Set<String> careerCountries(SaveGame game) {
         Set<String> countries = new HashSet<>();
         if (game != null && game.getSelectedCountries() != null) {
@@ -234,7 +235,10 @@ public final class CandidatePools {
             }
         }
         if (countries.isEmpty()) {
-            countries.add(ENGLAND);
+            String fallback = com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault();
+            if (fallback != null) {
+                countries.add(fallback);
+            }
         }
         return countries;
     }

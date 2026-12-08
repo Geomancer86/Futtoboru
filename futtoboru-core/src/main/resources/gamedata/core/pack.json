@@ -60,6 +60,7 @@
     "finances/rules.json",
     "finances/bank_rate.json",
     "finances/league_distributions.json",
+    "finances/member_clubs.json",
     "finances/admission.json",
     "finances/gate_shares.json",
     "grounds.json",

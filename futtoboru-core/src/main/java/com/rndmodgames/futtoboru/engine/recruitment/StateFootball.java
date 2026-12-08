@@ -158,7 +158,8 @@ public final class StateFootball {
         String home = nationality(person);
         String abroad = ContractCalendar.countryOf(to);
         if (home == null || abroad == null || home.equals(abroad)
-                || TransferGates.HOME_NATIONS.contains(home) && TransferGates.HOME_NATIONS.contains(abroad)) {
+                || com.rndmodgames.futtoboru.engine.country.CountryFacts.bothIn(home, abroad,
+                        TransferGates.HOME_NATIONS)) {
             return false;
         }
         TransferMarkets.Market m = TransferMarkets.of(TransferMarkets.all(), home, day);

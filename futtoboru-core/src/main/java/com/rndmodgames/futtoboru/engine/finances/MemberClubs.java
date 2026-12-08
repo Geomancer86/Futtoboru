@@ -26,7 +26,7 @@ import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
  * ECO-15 (D73, docs/design/ECONOMY_1965.md §5 "Socio dues", "Directors' loans", "Elections"): who owns a club and
  * what that brings in, booked once a month on the 1st for every club, the player's and the AI's alike (D31).
  * <ul>
- * <li><b>Member clubs</b> (a country row of {@link #ROWS} in force, the club not a board): Argentina's comision
+ * <li><b>Member clubs</b> (a country row of {@link #rows()} in force, the club not a board): Argentina's comision
  * directiva clubs first ({@link CommitteeBodies#kindOf}), then Spain, Portugal and West Germany. The socios drift
  * towards what the club's stature draws and swing with the last month's results; their dues ({@code socios x dues})
  * reach the club's book money as a ledger line ({@link ClubMembership#getDues()}, Finances "Socio dues"). An election
@@ -60,15 +60,13 @@ public final class MemberClubs {
     /** the stature cuts of the dues bands: top, upper, middle, lower */
     static final double[] DUES_BAND_CUTS = { 70, 50, 30 };
 
-    /** placeholder rows (D30): Argentina first, then Spain, Portugal and West Germany (counts and dues to verify) */
-    public static final List<Row> ROWS = List.of(
-            new Row("argentina", LocalDate.of(1891, 1, 1), 120, 24, "placeholder"),
-            new Row("argentina", LocalDate.of(1930, 1, 1), 4000, 12, "placeholder"),
-            new Row("argentina", LocalDate.of(1950, 1, 1), 15000, 12, "placeholder"),
-            new Row("argentina", LocalDate.of(1965, 1, 1), 30000, 0, "placeholder", 100),
-            new Row("spain", LocalDate.of(1902, 1, 1), 800, 24, "placeholder"),
-            new Row("portugal", LocalDate.of(1910, 1, 1), 600, 24, "placeholder"),
-            new Row("west-germany", LocalDate.of(1949, 5, 23), 1500, 24, "placeholder"));
+    /** DC-06r (D80): the member-club rows are data (spec {@code member_club}), in file order per country */
+    static final String SPEC = "member_club";
+    static final String RESOURCE = "gamedata/core/finances/member_clubs.json";
+
+    private static com.rndmodgames.futtoboru.system.data.GameData cachedFor;
+    private static List<Row> cached;
+    private static List<Row> shipped;
 
     /** the fewest socios a member club keeps */
     static final int MIN_SOCIOS = 20;
@@ -95,13 +93,63 @@ public final class MemberClubs {
 
     // -------------------------------------------------------------------------------------------- who is what
 
+    /**
+     * DC-06r (D80): the member-club country rows (placeholders, D30) of the loaded game data, else the shipped
+     * {@code finances/member_clubs.json}; a new country gets member clubs from a row alone.
+     */
+    public static synchronized List<Row> rows() {
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.loadedOrNull();
+        com.rndmodgames.futtoboru.system.data.GameData data = db != null ? db.getGameData() : null;
+        if (data != null) {
+            if (data != cachedFor) {
+                List<Row> out = new ArrayList<>();
+                for (com.rndmodgames.futtoboru.system.data.DataRecord r : data.records(SPEC, null)) {
+                    out.add(read(r::raw));
+                }
+                cached = List.copyOf(out);
+                cachedFor = data;
+            }
+            if (!cached.isEmpty()) {
+                return cached;
+            }
+        }
+        if (shipped == null) {
+            shipped = readShipped();
+        }
+        return shipped;
+    }
+
+    static Row read(java.util.function.Function<String, com.badlogic.gdx.utils.JsonValue> f) {
+        com.badlogic.gdx.utils.JsonValue top = f.apply("duesTop");
+        return new Row(f.apply("country").asString(), LocalDate.parse(f.apply("from").asString()),
+                f.apply("baseSocios").asInt(), f.apply("duesPence").asInt(), f.apply("confidence").asString(),
+                top != null ? top.asInt() : 0);
+    }
+
+    private static List<Row> readShipped() {
+        List<Row> out = new ArrayList<>();
+        try (java.io.InputStream in = MemberClubs.class.getClassLoader().getResourceAsStream(RESOURCE)) {
+            if (in == null) {
+                return List.of();
+            }
+            com.badlogic.gdx.utils.JsonValue root = new com.badlogic.gdx.utils.JsonReader()
+                    .parse(new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8));
+            for (com.badlogic.gdx.utils.JsonValue v = root.child; v != null; v = v.next) {
+                out.add(read(v::get));
+            }
+        } catch (java.io.IOException e) {
+            return List.of();
+        }
+        return List.copyOf(out);
+    }
+
     /** @return the member row in force for the country on the day, or null */
     public static Row row(String country, LocalDate day) {
         Row found = null;
         if (country == null || day == null) {
             return null;
         }
-        for (Row r : ROWS) {
+        for (Row r : rows()) {
             if (r.country().equals(country) && !day.isBefore(r.from())) {
                 found = r;
             }
