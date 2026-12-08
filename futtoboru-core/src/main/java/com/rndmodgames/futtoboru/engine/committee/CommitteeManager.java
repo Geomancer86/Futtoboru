@@ -500,7 +500,16 @@ public final class CommitteeManager {
 
     /** ALL-01e: true for a league below the Football League (the Alliance) */
     static boolean isAllianceLeague(SaveGame game, League league) {
-        return league != null && !com.rndmodgames.futtoboru.engine.season.Leagues.isTopOf(game, league, com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid());
+        if (league == null) {
+            return false;
+        }
+        // L6-AUDIT: another country's divisions are no Alliance (a pyramid of their own); only the legacy pyramid and
+        // the leagues outside every pyramid are measured against the League
+        String pyramid = com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOf(game, league);
+        if (pyramid != null && !pyramid.equals(com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid())) {
+            return false;
+        }
+        return !com.rndmodgames.futtoboru.engine.season.Leagues.isTopOf(game, league, com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid());
     }
 
     /** @return 1 for the biggest club of {@code members} by {@link #size}, and so on */
