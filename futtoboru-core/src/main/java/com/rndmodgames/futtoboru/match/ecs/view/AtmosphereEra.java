@@ -32,7 +32,7 @@ public final class AtmosphereEra {
             "lamp-moths", "whitewashed-ball", "fireworks-display", "fireworks-squibs", "umpires-with-flags",
             "referee-linesmen", "reporter-pigeon", "wall-watchers", "women-in-crowd", "band", "goal-handshake",
             "darkness-cue", "goal-toss-paper", "flares-smoke-bombs", "glowing-insects", "crowd-hats", "crowd-scarves",
-            "crowd-rosettes", "bunting", "flags", "gala-track");
+            "crowd-rosettes", "bunting", "flags", "gala-track", "adverts");
 
     /** The event kinds of a fixture (1.3). */
     public static final Set<String> EVENTS = Set.of("league", "cup", "friendly", "cup-tie-big", "exhibition",

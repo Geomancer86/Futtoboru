@@ -696,6 +696,35 @@
       "confidence": "placeholder",
       "sources": [],
       "note": "hurdles and lane pegs by the track edge on an athletic sports or cycling meeting gala. Placeholder (D30)"
+    },
+    {
+      "id": "adverts",
+      "effect": "adverts",
+      "from": "1900",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": [
+        [
+          1900,
+          0.3
+        ],
+        [
+          1930,
+          0.6
+        ],
+        [
+          1960,
+          1
+        ]
+      ],
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "VIEW-ADVERTS: painted signs on stand roofs and fascias, hoardings on end walls and terrace backs, made-up brands only (gfx/adverts.json); share = how many of a ground's sign places are filled. None in 1888. Placeholder (D30)"
     }
   ]
 }
