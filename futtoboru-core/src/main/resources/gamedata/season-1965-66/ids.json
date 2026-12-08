@@ -3,7 +3,7 @@
     860000,
     869999
   ],
-  "next": 868902,
+  "next": 868904,
   "ids": {
     "continent": {},
     "country": {},
@@ -8859,7 +8859,9 @@
       "roy-barry-1942": 868898,
       "thomson-allan-1946-2": 868899,
       "thorolf-beck-u": 868900,
-      "wilson-wood-1943": 868901
+      "wilson-wood-1943": 868901,
+      "john-fallon-1940-2": 868902,
+      "willie-oneill-1940-2": 868903
     },
     "region": {},
     "season": {
@@ -9949,6 +9951,7 @@
       "ian-baxter-1932",
       "ian-bowman-1935",
       "ian-boyce-1941",
+      "ian-brand-1935",
       "ian-bryceland-1935",
       "ian-bryceland-1937",
       "ian-dwight-1939",
@@ -10303,6 +10306,7 @@
       "josiah-cook-1917",
       "kai-ford-1946",
       "kai-lennox-1942",
+      "kai-smith-1943",
       "keith-callaghan-1940",
       "keith-craven-1946",
       "keith-cumbes-1941",

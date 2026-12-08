@@ -61,7 +61,8 @@ def test_other_record_with_a_different_club_is_not_linked(tmp_path):
 
 
 def test_other_record_standing_in_any_squad_is_not_linked_even_at_the_same_club(tmp_path):
-    st = _staging(tmp_path, _base(), {"1960-61": [{"club": "dundee", "players": ["bob-cox-1934"]}]})
+    # rule 1 only: the squad is 30 years away, so rule 2 (within 10 years) does not link either
+    st = _staging(tmp_path, _base(), {"1930-31": [{"club": "dundee", "players": ["bob-cox-1934"]}]})
     assert dm.apply(st)["linked"] == []
 
 
@@ -166,3 +167,68 @@ def test_shipped_dedupe_rows_have_no_duplicate_keys():
         assert len(keys) == len(set(keys)), f"duplicate keys in one dedupe row: {keys}"
         return dict(pairs)
     json.loads((dm.STAGING / "proposed" / "dedupe.json").read_text(encoding="utf-8"), object_pairs_hook=hook)
+
+
+# ---- DEDUPE-XSEASON: rule 2 (the other record HAS a club) ----
+ART = "https://en.wikipedia.org/wiki/Bob_Cox"
+OLD = "club in his Wikidata club list matching: Dundee."
+
+
+def _x(tmp_path, old_kw=None, old_squads=None, extra=None):
+    """Squad man bob-cox-1934-2 at dundee 1965-66 (own article); old record bob-cox-1934 stands at dundee in 1960-61."""
+    people = [_p("bob-cox-1934-2", "Bob", "Cox", "1934-01-24", "", sources=(ART,)),
+              _p("bob-cox-1934", "Bob", "Cox", "1934-01-24", OLD, sources=("https://www.wikidata.org/wiki/Q1",), **(old_kw or {}))] + (extra or [])
+    return _staging(tmp_path, people, old_squads if old_squads is not None else {"1960-61": [{"club": "dundee", "players": ["bob-cox-1934"]}]})
+
+
+def test_rule2_links_a_man_whose_old_record_stands_at_the_same_club(tmp_path):
+    st = _x(tmp_path)
+    rep = dm.apply(st)
+    assert rep["linked"] == [("bob-cox-1934", "bob-cox-1934-2")]
+    sq = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))[0]
+    assert sq["players"] == ["bob-cox-1934", "filler-1940"] and "bob-cox-1934" in sq["ratings"]
+    row = json.loads((st / "proposed" / "dedupe.json").read_text(encoding="utf-8"))[-1]
+    assert row["applied"] and "DEDUPE-XSEASON rule 2" in row["notes"] and row["sources"] == [ART, "https://www.wikidata.org/wiki/Q1"]
+    k = {p["id"]: p for p in json.loads((st / "people.json").read_text(encoding="utf-8"))}["bob-cox-1934"]
+    assert k["sources"][0] == ART and "legacy provenance" in k["notes"]
+    assert dm.apply(st)["linked"] == []
+
+
+def test_rule2_more_than_ten_years_away_is_a_near_miss(tmp_path):
+    rep = dm.apply(_x(tmp_path, old_squads={"1954-55": [{"club": "dundee", "players": ["bob-cox-1934"]}]}))
+    assert rep["linked"] == [] and any("(1)" in n[2] and "10 years" in n[2] for n in rep["near"])
+
+
+def test_rule2_a_different_club_in_an_overlapping_season_is_a_near_miss(tmp_path):
+    rep = dm.apply(_x(tmp_path, old_squads={"1960-61": [{"club": "dundee", "players": ["bob-cox-1934"]}],
+                                            "1965": [{"club": "rangers", "players": ["bob-cox-1934"]}]}))
+    assert rep["linked"] == [] and any("(4)" in n[2] and "rangers 1965" in n[2] for n in rep["near"])
+    # a different club in a NON-overlapping season is fine
+    ok = dm.apply(_x(tmp_path / "b", old_squads={"1960-61": [{"club": "dundee", "players": ["bob-cox-1934"]}],
+                                                 "1962-63": [{"club": "rangers", "players": ["bob-cox-1934"]}]}))
+    assert ok["linked"] == [("bob-cox-1934", "bob-cox-1934-2")]
+
+
+def test_rule2_two_candidates_are_not_linked(tmp_path):
+    other = _p("bob-cox-1934-3", "Bob", "Cox", "1934-01-24", OLD)
+    rep = dm.apply(_x(tmp_path, extra=[other], old_squads={"1960-61": [{"club": "dundee", "players": ["bob-cox-1934", "bob-cox-1934-3"]}]}))
+    assert rep["linked"] == [] and any("(3)" in n[2] for n in rep["near"])
+
+
+def test_rule2_a_wikidata_only_birth_of_the_squad_man_is_not_linked(tmp_path):
+    st = _x(tmp_path)
+    people = json.loads((st / "people.json").read_text(encoding="utf-8"))
+    people[0]["sources"] = ["https://www.wikidata.org/wiki/Q9"]
+    _w(st / "people.json", people)
+    rep = dm.apply(st)
+    assert rep["linked"] == [] and any("(2)" in n[2] and "article" in n[2] for n in rep["near"])
+
+
+def test_rule2_season_1965_pairs_are_listed_not_applied(tmp_path):
+    st = _x(tmp_path)
+    _w(st / "seasons" / "1965" / "squads.json", [{"club": "dundee", "players": ["bob-cox-1934-2"]}])
+    _w(st / "seasons" / "1965-66" / "squads.json", [{"club": "dundee", "players": ["filler-1940"]}])
+    before = (st / "people.json").read_text(encoding="utf-8")
+    rep = dm.apply(st)
+    assert rep["linked"] == [] and rep["listed"] == [("bob-cox-1934", "bob-cox-1934-2", "same")]
+    assert (st / "people.json").read_text(encoding="utf-8") == before
