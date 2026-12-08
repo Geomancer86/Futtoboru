@@ -3005,6 +3005,147 @@
         "position": "inside-left",
         "source": "placeholder"
       }
+    },
+    "ratings": {
+      "walter-bowman-1865": {
+        "R": 0.105,
+        "confidence": 0.7,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-bowman-1865:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 10,
+          "leagueGoals": 0
+        }
+      },
+      "frank-dyer-1865": {
+        "R": 0.3093,
+        "confidence": 0.7,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-dyer-1865:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 12,
+          "leagueGoals": 2
+        }
+      },
+      "pat-finnerhan-1872": {
+        "R": 0.805,
+        "confidence": 0.7,
+        "roles": [
+          "prolific-scorer",
+          "tireless-runner"
+        ],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:pat-finnerhan-1872:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 30,
+          "leagueGoals": 15
+        }
+      },
+      "robert-jones-1865": {
+        "R": 0.2093,
+        "confidence": 0.7,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-jones-1865:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 18,
+          "leagueGoals": 0
+        }
+      },
+      "tommy-little-1865": {
+        "R": 0.4658,
+        "confidence": 0.49,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-little-1865:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 7,
+          "leagueGoals": 3
+        }
+      },
+      "wally-mcreddie-1871": {
+        "R": 0.8093,
+        "confidence": 0.7,
+        "roles": [
+          "prolific-scorer"
+        ],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:wally-mcreddie-1871:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 20,
+          "leagueGoals": 9
+        }
+      },
+      "billy-meredith-1874": {
+        "R": 0.455,
+        "confidence": 0.7,
+        "roles": [
+          "prolific-scorer"
+        ],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-meredith-1874:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 18,
+          "leagueGoals": 12
+        }
+      },
+      "joseph-nash-1865": {
+        "R": 0.4093,
+        "confidence": 0.7,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joseph-nash-1865:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 17,
+          "leagueGoals": 1
+        }
+      },
+      "david-robson-1865": {
+        "R": 0.455,
+        "confidence": 0.7,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-robson-1865:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 17,
+          "leagueGoals": 0
+        }
+      },
+      "alexander-rowan-1865": {
+        "R": 0.455,
+        "confidence": 0.7,
+        "roles": [
+          "prolific-scorer"
+        ],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alexander-rowan-1865:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 24,
+          "leagueGoals": 12
+        }
+      },
+      "john-walker-1865-5": {
+        "R": 0.6093,
+        "confidence": 0.7,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-walker-1865-5:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 19,
+          "leagueGoals": 1
+        }
+      },
+      "alec-wallace-1865": {
+        "R": 0.2113,
+        "confidence": 0.42,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alec-wallace-1865:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 6,
+          "leagueGoals": 1
+        }
+      },
+      "charlie-williams-1873": {
+        "R": 0.455,
+        "confidence": 0.7,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-williams-1873:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Manchester_City_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 23,
+          "leagueGoals": 0
+        }
+      }
     }
   },
   {
@@ -3108,6 +3249,19 @@
       "robert-willis-1865": {
         "position": "full-back",
         "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "john-mcnee-1865": {
+        "R": 0.7557,
+        "confidence": 0.8,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-mcnee-1865:1894-95, https://en.wikipedia.org/wiki/1894%E2%80%9395_Newcastle_United_F.C._season (appearances and goals table)",
+        "evidence": {
+          "leagueApps": 21,
+          "leagueGoals": 4,
+          "cupApps": 2
+        }
       }
     }
   },

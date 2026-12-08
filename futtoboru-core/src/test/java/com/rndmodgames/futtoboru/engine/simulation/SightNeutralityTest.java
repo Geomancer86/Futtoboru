@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.engine.simulation;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -25,9 +26,11 @@ import com.rndmodgames.futtoboru.match.ecs.UniformPitch;
 import com.rndmodgames.futtoboru.match.ecs.ai.PerceptionSystem;
 
 /**
- * ENG-SIGHT-a neutrality: the same seed and input with the day's sight set (thick fog, an exhibition night's unlit
- * patches and a partial lamp failure) and with it absent play byte-identical event logs, the same final state hash and
- * the same forked streams in the same order: sight draws nothing and moves nothing while its weight is 0.
+ * ENG-SIGHT-a/b neutrality: the same seed and input with the day's sight set at weight 0 through the seam
+ * ({@link Sight#withWeight}: thick fog, an exhibition night's unlit patches and a partial lamp failure) and with it
+ * absent play byte-identical event logs, the same final state hash and the same forked streams in the same order:
+ * sight draws nothing and moves nothing at weight 0. At the weight in play (ENG-SIGHT-b) the same day plays another
+ * match, with the same streams forked in the same order (sight still draws nothing).
  */
 @Tag("slow")
 class SightNeutralityTest {
@@ -52,11 +55,13 @@ class SightNeutralityTest {
     }
 
     @Test
-    void sightSetOrAbsentPlaysTheSameMatch() {
+    void sightAtWeightZeroOrAbsentPlaysTheSameMatch() {
         ExhibitionPlan plan = new ExhibitionPlan("wells-light", 8, 800);
         plan.setFailure(ExhibitionPlan.Failure.PARTIAL, 12, 0b101);
-        Sight sight = MatchSight.of(new MatchWeather(Surface.WET, PitchConditions.RAIN), plan, 100, 64);
-        assertTrue(sight.foggy() && !sight.darkZones().isEmpty(), "the test plays a foggy night under lamps");
+        Sight inPlay = MatchSight.of(new MatchWeather(Surface.WET, PitchConditions.RAIN), plan, 100, 64);
+        assertTrue(inPlay.foggy() && !inPlay.darkZones().isEmpty(), "the test plays a foggy night under lamps");
+        assertTrue(inPlay.weight() > 0, "the game's sight is on (ENG-SIGHT-b)");
+        Sight sight = inPlay.withWeight(0);
 
         EcsMatchInput absent = new EcsMatchInput("sight", new UniformPitch(Surface.WET, PitchConditions.RAIN), 0.0,
                 25);
@@ -74,5 +79,9 @@ class SightNeutralityTest {
         assertEquals(without.result().stats(), with.result().stats());
         assertFalse(without.forks().isEmpty());
         assertEquals(without.forks(), with.forks(), "the same streams forked in the same order");
+
+        Run on = play(absent.withSight(inPlay));
+        assertNotEquals(without.result().finalStateHash(), on.result().finalStateHash(), "in play it bites");
+        assertEquals(without.forks(), on.forks(), "sight draws nothing: the same streams in the same order");
     }
 }
