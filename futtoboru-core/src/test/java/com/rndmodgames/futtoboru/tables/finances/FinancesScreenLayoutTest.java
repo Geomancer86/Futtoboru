@@ -221,6 +221,46 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
     }
 
+    /**
+     * MONEY-EVENTS-b, at 960x540 and 1280x720: a club with a grant and a loan (a fictional row, as Everton's after a
+     * 1966 date would be) shows "Grants and one-off money", "Loan still owed" and "Loan repaid", and they fit.
+     */
+    @Test
+    void aGrantAndALoanShowTheirLinesAndFit() {
+        Club club = world.club(0);
+        LocalDateTime day = LocalDateTime.of(1888, 10, 1, 0, 0);
+        com.rndmodgames.futtoboru.finances.Budget budget = new com.rndmodgames.futtoboru.finances.Budget();
+        budget.setSeason(1888);
+        budget.setFacilityLimit(new BigDecimal("600"));
+        club.setBudget(budget);
+        club.getMoneyEvents().add(new com.rndmodgames.futtoboru.data.ClubMoneyEntry("t-grant", day, "grant",
+                new BigDecimal("250"), "towards the works"));
+        com.rndmodgames.futtoboru.data.ClubMoneyEntry loan = new com.rndmodgames.futtoboru.data.ClubMoneyEntry("t-loan",
+                day, "loan", new BigDecimal("300"), "a loan for the stand");
+        loan.setOwed(new BigDecimal("200"));
+        loan.setPerSeason(new BigDecimal("100"));
+        club.getMoneyEvents().add(loan);
+        club.getMoneyEvents().add(new com.rndmodgames.futtoboru.data.ClubMoneyEntry("t-loan", day.plusDays(2),
+                "repayment", new BigDecimal("-100"), "a loan for the stand"));
+        for (float[] size : new float[][] { { 960, 540, 1 }, { 1280, 720, 1 } }) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                assertNotNull(screen.findActor(FinancesScreenTable.MONEY_EVENT_ROW), where + ": grants line");
+                assertNotNull(screen.findActor(FinancesScreenTable.MONEY_EVENT_LOAN_ROW), where + ": loan owed line");
+                assertNotNull(screen.findActor(FinancesScreenTable.MONEY_EVENT_REPAID_ROW), where + ": repaid line");
+                String all = text(screen);
+                assertTrue(all.contains("Grants and one-off money"), where);
+                assertTrue(all.contains("Loan still owed"), where);
+                assertTrue(all.contains("Loan repaid"), where);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     private static Object defaultOf(Class<?> type) {
         if (type == boolean.class) {
             return false;

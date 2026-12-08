@@ -131,6 +131,8 @@ public final class MoneyEvents {
             club.getMoneyEvents().add(new ClubMoneyEntry(loan.getEventId(), day.atStartOfDay(), "repayment", pay.negate(),
                     loan.getReason()));
             move(club, pay.negate());
+            club.setSeasonExpenditure(club.getSeasonExpenditure().add(pay)); // MONEY-EVENTS-b: an expense line
+            club.setMonthExpenditure(club.getMonthExpenditure().add(pay));
             n++;
         }
         return n;
@@ -188,6 +190,47 @@ public final class MoneyEvents {
             }
         }
         return sum;
+    }
+
+    /** what is still to come for a club by a day: events on their dates and loan repayments on their anniversaries */
+    public record Ahead(BigDecimal events, int eventCount, BigDecimal repayments, int repaymentCount) {
+    }
+
+    /** @return the club's known future money events and due repayments after {@code today} up to {@code end} (book money) */
+    public static Ahead ahead(Club club, List<Row> rows, LocalDate today, LocalDate end) {
+        BigDecimal events = BigDecimal.ZERO;
+        int eventCount = 0;
+        for (Row r : rows) {
+            if (r.club() != null && r.club().equals(club.getDataId()) && r.date().isAfter(today)
+                    && !r.date().isAfter(end) && r.amount() != null && r.amount().signum() != 0
+                    && !booked(club, r.id(), r.date())) {
+                events = events.add(r.amount());
+                eventCount++;
+            }
+        }
+        BigDecimal repayments = BigDecimal.ZERO;
+        int repaymentCount = 0;
+        for (ClubMoneyEntry loan : club.getMoneyEvents()) {
+            if (!loan.isOpenLoan() || loan.getDay() == null) {
+                continue;
+            }
+            LocalDate taken = loan.getDay().toLocalDate();
+            BigDecimal left = loan.getOwed();
+            for (int year = Math.max(today.getYear(), taken.getYear() + 1); year <= end.getYear() && left.signum() > 0;
+                    year++) {
+                LocalDate due = taken.getMonthValue() == 2 && taken.getDayOfMonth() == 29 && !java.time.Year.isLeap(year)
+                        ? LocalDate.of(year, 2, 28) : LocalDate.of(year, taken.getMonth(), taken.getDayOfMonth());
+                if (due.isAfter(today) && !due.isAfter(end)) {
+                    BigDecimal pay = loan.getPerSeason().min(left);
+                    if (pay.signum() > 0) {
+                        repayments = repayments.add(pay);
+                        repaymentCount++;
+                        left = left.subtract(pay);
+                    }
+                }
+            }
+        }
+        return new Ahead(events, eventCount, repayments, repaymentCount);
     }
 
     /** @return what the club's money-event loans still owe, book money */

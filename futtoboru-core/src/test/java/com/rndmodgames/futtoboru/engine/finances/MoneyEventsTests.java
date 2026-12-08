@@ -100,4 +100,36 @@ class MoneyEventsTests extends BaseTest {
 
         assertTrue(new Club().getMoneyEvents().isEmpty(), "a club with no ledger reads as empty");
     }
+
+    @Test
+    void aRepaymentIsAnExpenseAndTheForecastShowsWhatIsToCome() {
+        LocalDate day = LocalDate.of(1966, 8, 4);
+        mine.setSeasonExpenditure(BigDecimal.ZERO);
+        mine.setMonthExpenditure(BigDecimal.ZERO);
+        List<MoneyEvents.Row> rows = List.of(row("t-loan3", mine, day, "300", "loan", "100", 3),
+                row("t-later", mine, LocalDate.of(1967, 2, 1), "50", "grant", null, 0));
+        MoneyEvents.daily(game, day, rows, null);
+        assertEquals(0, BigDecimal.ZERO.compareTo(mine.getSeasonExpenditure()), "the loan itself is no expense");
+        MoneyEvents.daily(game, LocalDate.of(1967, 8, 4), rows, null);
+        assertEquals(0, new BigDecimal("100").compareTo(mine.getSeasonExpenditure()));
+        assertEquals(0, new BigDecimal("100").compareTo(mine.getMonthExpenditure()));
+
+        MoneyEvents.Ahead ahead = MoneyEvents.ahead(mine, rows, LocalDate.of(1967, 9, 1), LocalDate.of(1968, 8, 30));
+        assertEquals(1, ahead.repaymentCount());
+        assertEquals(0, new BigDecimal("100").compareTo(ahead.repayments()));
+        assertEquals(0, ahead.eventCount(), "the 1967 grant day is past");
+        MoneyEvents.Ahead early = MoneyEvents.ahead(mine, rows, LocalDate.of(1966, 9, 1), LocalDate.of(1967, 6, 30));
+        assertEquals(1, early.eventCount());
+        assertEquals(0, new BigDecimal("50").compareTo(early.events()));
+
+        SeasonForecast.Inputs in = new SeasonForecast.Inputs(new BigDecimal("1000"), 10, 0, null, null, null,
+                BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, 0, BigDecimal.ZERO, 0, 0, null);
+        SeasonForecast.Forecast f = SeasonForecast.compute(in, BigDecimal::toPlainString, ahead);
+        assertEquals(1, f.lines().size());
+        assertEquals(SeasonForecast.LOAN_DUE, f.lines().get(0).id());
+        assertEquals(0, new BigDecimal("900").compareTo(f.endBalance()));
+        SeasonForecast.Forecast g = SeasonForecast.compute(in, BigDecimal::toPlainString, early);
+        assertEquals(SeasonForecast.MONEY_EVENT, g.lines().get(0).id());
+        assertEquals(0, new BigDecimal("1050").compareTo(g.endBalance()));
+    }
 }
