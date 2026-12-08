@@ -1176,7 +1176,7 @@ public class ContractManager {
             ClubJudges judges = ClubJudges.of(g, club, random());
             for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
                 Position.Line line = shortLine(club.getPlayers());
-                Player p = bestFreeAgent(g, line, club, releasedBy, judges);
+                Player p = bestFreeAgent(g, line, club, releasedBy, judges, day);
                 if (p != null) {
                     removeSame(g.getFreeAgents(), p);
                 } else {
@@ -1258,7 +1258,7 @@ public class ContractManager {
         for (int guard = 0; guard < MAX_SIGNINGS && (club.getPlayers().size() < minimum
                 || !PositionAssigner.canFieldTwoThreeFive(club.getPlayers())); guard++) {
             Position.Line line = shortLine(club.getPlayers());
-            Player p = bestFreeAgent(g, line, club, none, judges);
+            Player p = bestFreeAgent(g, line, club, none, judges, day);
             if (p != null) {
                 removeSame(g.getFreeAgents(), p);
                 tookFree = true;
@@ -1358,7 +1358,7 @@ public class ContractManager {
         Regens.Door door = Regens.Door.of(g); // RG-6: the player's club's local men may be regens as the others' (D31)
         for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
             Position.Line line = shortLine(club.getPlayers());
-            Player p = bestFreeAgent(g, line, club, releasedBy, judges);
+            Player p = bestFreeAgent(g, line, club, releasedBy, judges, day);
             if (p != null) {
                 removeSame(g.getFreeAgents(), p);
             } else {
@@ -1443,6 +1443,10 @@ public class ContractManager {
             }
             if (p == null) {
                 continue; // another club engaged him meanwhile
+            }
+            LocalDate today = g.getGameDate() != null ? g.getGameDate().toLocalDate() : start.toLocalDate();
+            if (com.rndmodgames.futtoboru.engine.recruitment.Registrations.heldByRegistration(g, p, club, today)) {
+                continue; // FIX-REG-GAP (D31): registered elsewhere since the proposal, he moves only with consent
             }
             removeSame(g.getFreeAgents(), p);
             sign(g, club, p, band, proposal.getSeason(), start, root);
@@ -1557,12 +1561,15 @@ public class ContractManager {
      * line when null; null when there is none
      */
     private static Player bestFreeAgent(SaveGame g, Position.Line line, Club club,
-            java.util.Map<Player, Club> releasedBy, ClubJudges judges) {
+            java.util.Map<Player, Club> releasedBy, ClubJudges judges, LocalDate day) {
         Player best = null;
         for (Player p : g.getFreeAgents()) {
             if (p == null || p.getPerson() == null || releasedBy.get(p) == club || (line != null
                     && (p.getPosition() == null || p.getPosition().getLine() != line))) {
                 continue;
+            }
+            if (com.rndmodgames.futtoboru.engine.recruitment.Registrations.heldByRegistration(g, p, club, day)) {
+                continue; // FIX-REG-GAP (D31): registered with another club this season, he moves only with consent
             }
             // G-02: a fit man before one still out injured, then the best, then the lowest id
             boolean fit = Availability.isAvailable(p);

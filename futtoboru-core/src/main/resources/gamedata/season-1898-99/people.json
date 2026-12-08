@@ -4988,9 +4988,9 @@
     "notes": "Generated man for sheffield-united 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "franz-drapella-1870",
-    "firstName": "Franz",
-    "lastName": "Drapella",
+    "id": "josef-hultel-1870",
+    "firstName": "Josef",
+    "lastName": "Hültel",
     "born": "1870",
     "country": "austria",
     "confidence": "placeholder",
@@ -5001,9 +5001,9 @@
     "notes": "Generated man for first-vienna-fc 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "karl-krampf-1877",
-    "firstName": "Karl",
-    "lastName": "Krampf",
+    "id": "hugo-muller-1877",
+    "firstName": "Hugo",
+    "lastName": "Müller",
     "born": "1877",
     "country": "austria",
     "confidence": "placeholder",
@@ -5300,9 +5300,9 @@
     "notes": "Generated man for wolverhampton-wanderers 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "sydney-smith-1870",
-    "firstName": "Sydney",
-    "lastName": "Smith",
+    "id": "matthew-jackson-1870",
+    "firstName": "Matthew",
+    "lastName": "Jackson",
     "born": "1870",
     "country": "england",
     "confidence": "placeholder",
@@ -5313,10 +5313,10 @@
     "notes": "Generated man for sheffield-wednesday 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "matthew-jackson-1870",
-    "firstName": "Matthew",
-    "lastName": "Jackson",
-    "born": "1870",
+    "id": "joe-wilcox-1875",
+    "firstName": "Joe",
+    "lastName": "Wilcox",
+    "born": "1875",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -7107,19 +7107,6 @@
     "notes": "Generated man for heanor-town 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "sydney-wright-1870",
-    "firstName": "Sydney",
-    "lastName": "Wright",
-    "born": "1870",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gillingham_F.C."
-    ],
-    "notes": "Generated man for new-brompton 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "josiah-parker-1877",
     "firstName": "Josiah",
     "lastName": "Parker",
@@ -7150,19 +7137,6 @@
     "firstName": "Benjamin",
     "lastName": "Griffiths",
     "born": "1869",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gillingham_F.C."
-    ],
-    "notes": "Generated man for new-brompton 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "sydney-king-1870",
-    "firstName": "Sydney",
-    "lastName": "King",
-    "born": "1870",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -7254,6 +7228,32 @@
     "firstName": "Ralph",
     "lastName": "Cairns",
     "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "Generated man for new-brompton 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bill-morgan-1873",
+    "firstName": "Bill",
+    "lastName": "Morgan",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "Generated man for new-brompton 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "harry-lees-1877",
+    "firstName": "Harry",
+    "lastName": "Lees",
+    "born": "1877",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -8693,19 +8693,6 @@
     "notes": "Generated man for sheppey-united 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "george-eaton-1866",
-    "firstName": "George",
-    "lastName": "Eaton",
-    "born": "1866",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
-    ],
-    "notes": "Generated man for sheppey-united 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "teddy-taylor-1873",
     "firstName": "Teddy",
     "lastName": "Taylor",
@@ -8814,6 +8801,19 @@
     "firstName": "Charlie",
     "lastName": "Cunliffe",
     "born": "1877",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "Generated man for sheppey-united 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "harry-richards-1878",
+    "firstName": "Harry",
+    "lastName": "Richards",
+    "born": "1878",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -9967,19 +9967,6 @@
     "notes": "Generated man for chesham-town 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "will-shenton-1868",
-    "firstName": "Will",
-    "lastName": "Shenton",
-    "born": "1868",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
-    ],
-    "notes": "Generated man for chesham-town 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "abraham-milward-1876",
     "firstName": "Abraham",
     "lastName": "Milward",
@@ -10062,6 +10049,19 @@
     "firstName": "Walter",
     "lastName": "Williamson",
     "born": "1876",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "Generated man for chesham-town 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edwin-delves-1877",
+    "firstName": "Edwin",
+    "lastName": "Delves",
+    "born": "1877",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -10448,19 +10448,6 @@
     "notes": "Generated man for fulham 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "harry-waterhouse-1868",
-    "firstName": "Harry",
-    "lastName": "Waterhouse",
-    "born": "1868",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
-    ],
-    "notes": "Generated man for fulham 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "john-farrell-1872",
     "firstName": "John",
     "lastName": "Farrell",
@@ -10530,6 +10517,19 @@
     "firstName": "Edwin",
     "lastName": "Murphy",
     "born": "1874",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for fulham 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "albert-gaudie-1870",
+    "firstName": "Albert",
+    "lastName": "Gaudie",
+    "born": "1870",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -10849,6 +10849,942 @@
       "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
     ],
     "notes": "Generated man for maidenhead 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "peter-watson-1877",
+    "firstName": "Peter",
+    "lastName": "Watson",
+    "born": "1877",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "billy-wigmore-1878",
+    "firstName": "Billy",
+    "lastName": "Wigmore",
+    "born": "1878",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "harry-spilsbury-1873",
+    "firstName": "Harry",
+    "lastName": "Spilsbury",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "harry-parsons-1871",
+    "firstName": "Harry",
+    "lastName": "Parsons",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "fred-izon-1876",
+    "firstName": "Fred",
+    "lastName": "Izon",
+    "born": "1876",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jack-hood-1871",
+    "firstName": "Jack",
+    "lastName": "Hood",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bob-nock-1873",
+    "firstName": "Bob",
+    "lastName": "Nock",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enoch-pedley-1868",
+    "firstName": "Enoch",
+    "lastName": "Pedley",
+    "born": "1868",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ezra-whitehead-1866",
+    "firstName": "Ezra",
+    "lastName": "Whitehead",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "robert-deakin-1872",
+    "firstName": "Robert",
+    "lastName": "Deakin",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joseph-kingsley-1876",
+    "firstName": "Joseph",
+    "lastName": "Kingsley",
+    "born": "1876",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "billy-evans-1871",
+    "firstName": "Billy",
+    "lastName": "Evans",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for cowes 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jackery-richardson-1870",
+    "firstName": "Jackery",
+    "lastName": "Richardson",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jack-caldwell-1871",
+    "firstName": "Jack",
+    "lastName": "Caldwell",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "robert-pimlott-1875",
+    "firstName": "Robert",
+    "lastName": "Pimlott",
+    "born": "1875",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joseph-athersmith-1870",
+    "firstName": "Joseph",
+    "lastName": "Athersmith",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ralph-williamson-1876",
+    "firstName": "Ralph",
+    "lastName": "Williamson",
+    "born": "1876",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "fred-mainman-1872",
+    "firstName": "Fred",
+    "lastName": "Mainman",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jack-carnelly-1870",
+    "firstName": "Jack",
+    "lastName": "Carnelly",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "billy-whittaker-1871",
+    "firstName": "Billy",
+    "lastName": "Whittaker",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bob-spiksley-1877",
+    "firstName": "Bob",
+    "lastName": "Spiksley",
+    "born": "1877",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joe-wood-1877",
+    "firstName": "Joe",
+    "lastName": "Wood",
+    "born": "1877",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "fred-settle-1879",
+    "firstName": "Fred",
+    "lastName": "Settle",
+    "born": "1879",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "victor-bach-1871",
+    "firstName": "Victor",
+    "lastName": "Bach",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for ryde 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "abraham-mountain-1873",
+    "firstName": "Abraham",
+    "lastName": "Mountain",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "arthur-lees-1874",
+    "firstName": "Arthur",
+    "lastName": "Lees",
+    "born": "1874",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "harry-garraty-1872",
+    "firstName": "Harry",
+    "lastName": "Garraty",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hamlet-rothwell-1873",
+    "firstName": "Hamlet",
+    "lastName": "Rothwell",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ted-stothert-1870",
+    "firstName": "Ted",
+    "lastName": "Stothert",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "george-watson-1869",
+    "firstName": "George",
+    "lastName": "Watson",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alexander-dale-1876",
+    "firstName": "Alexander",
+    "lastName": "Dale",
+    "born": "1876",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "walter-leake-1875",
+    "firstName": "Walter",
+    "lastName": "Leake",
+    "born": "1875",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "billy-jefferson-1880",
+    "firstName": "Billy",
+    "lastName": "Jefferson",
+    "born": "1880",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "arthur-halsall-1871",
+    "firstName": "Arthur",
+    "lastName": "Halsall",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "charlie-brawn-1878",
+    "firstName": "Charlie",
+    "lastName": "Brawn",
+    "born": "1878",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jimmy-beckett-1867",
+    "firstName": "Jimmy",
+    "lastName": "Beckett",
+    "born": "1867",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "Generated man for freemantle 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "archie-fisher-1877",
+    "firstName": "Archie",
+    "lastName": "Fisher",
+    "born": "1877",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ben-hislop-1872",
+    "firstName": "Ben",
+    "lastName": "Hislop",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "billy-cox-1874",
+    "firstName": "Billy",
+    "lastName": "Cox",
+    "born": "1874",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "walter-cunliffe-1872",
+    "firstName": "Walter",
+    "lastName": "Cunliffe",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "john-davis-1870",
+    "firstName": "John",
+    "lastName": "Davis",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "robert-collinson-1873",
+    "firstName": "Robert",
+    "lastName": "Collinson",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joseph-hyslop-1870",
+    "firstName": "Joseph",
+    "lastName": "Hyslop",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jim-sharp-1871",
+    "firstName": "Jim",
+    "lastName": "Sharp",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "percy-griffin-1877",
+    "firstName": "Percy",
+    "lastName": "Griffin",
+    "born": "1877",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "shirley-balmer-1880",
+    "firstName": "Shirley",
+    "lastName": "Balmer",
+    "born": "1880",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "david-rhodes-1880",
+    "firstName": "David",
+    "lastName": "Rhodes",
+    "born": "1880",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "sandy-cooper-1869",
+    "firstName": "Sandy",
+    "lastName": "Cooper",
+    "born": "1869",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for sandown-bay 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "billy-hollands-1877",
+    "firstName": "Billy",
+    "lastName": "Hollands",
+    "born": "1877",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "george-griffiths-1880",
+    "firstName": "George",
+    "lastName": "Griffiths",
+    "born": "1880",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "billy-allan-1866",
+    "firstName": "Billy",
+    "lastName": "Allan",
+    "born": "1866",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bernard-davies-1871",
+    "firstName": "Bernard",
+    "lastName": "Davies",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "harry-kingsley-1878",
+    "firstName": "Harry",
+    "lastName": "Kingsley",
+    "born": "1878",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "george-waterson-1877",
+    "firstName": "George",
+    "lastName": "Waterson",
+    "born": "1877",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "john-satterthwaite-1874",
+    "firstName": "John",
+    "lastName": "Satterthwaite",
+    "born": "1874",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "charlie-collinson-1873",
+    "firstName": "Charlie",
+    "lastName": "Collinson",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "george-mcmain-1871",
+    "firstName": "George",
+    "lastName": "McMain",
+    "born": "1871",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "james-fall-1878",
+    "firstName": "James",
+    "lastName": "Fall",
+    "born": "1878",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jack-thacker-1872",
+    "firstName": "Jack",
+    "lastName": "Thacker",
+    "born": "1872",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "james-palmer-1880",
+    "firstName": "James",
+    "lastName": "Palmer",
+    "born": "1880",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for eastleigh-athletic 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "elijah-mason-1877",
+    "firstName": "Elijah",
+    "lastName": "Mason",
+    "born": "1877",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "stephen-henderson-1873",
+    "firstName": "Stephen",
+    "lastName": "Henderson",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jackie-preston-1880",
+    "firstName": "Jackie",
+    "lastName": "Preston",
+    "born": "1880",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "arthur-mcconnell-1870",
+    "firstName": "Arthur",
+    "lastName": "McConnell",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "general-turner-1874",
+    "firstName": "General",
+    "lastName": "Turner",
+    "born": "1874",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joe-munro-1870",
+    "firstName": "Joe",
+    "lastName": "Munro",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joseph-higgins-1876",
+    "firstName": "Joseph",
+    "lastName": "Higgins",
+    "born": "1876",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "fred-raby-1878",
+    "firstName": "Fred",
+    "lastName": "Raby",
+    "born": "1878",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "herve-thacker-1870",
+    "firstName": "Herve",
+    "lastName": "Thacker",
+    "born": "1870",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "charlie-peacock-1878",
+    "firstName": "Charlie",
+    "lastName": "Peacock",
+    "born": "1878",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joe-bissett-1880",
+    "firstName": "Joe",
+    "lastName": "Bissett",
+    "born": "1880",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "leon-capes-1874",
+    "firstName": "Leon",
+    "lastName": "Capes",
+    "born": "1874",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for andover 1898-99 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "wilson-williams-1871",

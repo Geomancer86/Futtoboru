@@ -39,6 +39,25 @@ public final class LeagueTableData {
         return goalsAgainst == 0 ? Double.NaN : (double) goalsFor / goalsAgainst;
     }
 
+    /** RS-01: one regional section's table: its printed name and rows (positions within the section). */
+    public record Section(String name, List<Row> rows) {
+    }
+
+    /**
+     * RS-01: the tables of a division in sections on {@code now}, one per section in data order; empty when the
+     * division is one table.
+     */
+    public static List<Section> sections(League league, Club own, java.time.LocalDateTime now) {
+        List<Section> out = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.CupSection s
+                : com.rndmodgames.futtoboru.engine.season.LeagueSections.sections(league, now)) {
+            League part = com.rndmodgames.futtoboru.engine.season.LeagueSections.part(league,
+                    com.rndmodgames.futtoboru.engine.season.LeagueSections.clubsOf(league, s));
+            out.add(new Section(s.getName(), rows(part, own)));
+        }
+        return out;
+    }
+
     /** The table of {@code league}; {@code own} (may be null) is the player's club, flagged in its row. */
     public static List<Row> rows(League league, Club own) {
         List<Row> out = new ArrayList<>();

@@ -61,7 +61,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-LINDEBT3 re-pin (was 6fa0e2e83243fabe/1391; measured on develop with PACK-CHAIN), on purpose: an AI club on bare books scratches an away cup tie
     // whose fare it cannot meet (CupScratch, walkover from the FA Cup of Feb 1889), a man engaged by keepEleven leaves
     // every shortlist at once, and a points verdict stays on record a year: the run before May 1890 moves
-    static final String ENGLAND_TO_FOUNDING = "d9079ae8e862fb9e/1397";
+    // FIX-L1892 re-pin (was d9079ae8e862fb9e/1397): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
+    // FIX-SCOTCUP-DAY re-pin (was b1d6ea629040697d/1420): moved by FIX-SECTION-VOTE (RS-01 sections, the next season waits for a vote above that may take its clubs, the one Leagues.leave path) and FIX-REG-GAP (no man registered elsewhere this season is signed; famous-friendly guarantee refunds), merged with FIX-L1892 + FIX-SCOTCUP-DAY
+    static final String ENGLAND_TO_FOUNDING = "fac9b9c8a07f7d60/1430";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -72,7 +75,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-SCOTREG re-pin (was 0b7831521354db92/320): plain develop 3ea828f49 gives 807ecd977ff825ee/320 (drift, as
     // above); FIX-SCOTREG moves it on purpose with England's run before the 1890 elections (same cause)
     // FIX-LINDEBT3 re-pin (was 7e6ceeab2d7cc537/320): the same cause (see ENGLAND_TO_FOUNDING)
-    static final String ENGLAND_FIXTURES_1890 = "c475319045276185/320";
+    // FIX-L1892 re-pin (was c475319045276185/320): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
+    // FIX-SCOTCUP-DAY re-pin (was 5a51fef7e34ae051/320): the same cause (see ENGLAND_TO_FOUNDING)
+    static final String ENGLAND_FIXTURES_1890 = "1125a86c76855ac9/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -84,7 +90,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // SCOT-PLAY-2 sync (reported only): 5ed0bfc4f33d7662/2378 after the WS money merges (develop alone: a060c78f0dc1abc8/2390)
     // FIX-SCOTREG (reported only): edce86c55cf31e9c/2390 (plain develop 3ea828f49: 07c7f717c67a8fd3/2385)
     // FIX-LINDEBT3 (reported only): 420d4ff05859bd1d/2386 (cup scratches, see ENGLAND_TO_FOUNDING)
-    static final String ENGLAND_TO_1891 = "420d4ff05859bd1d/2386";
+    // FIX-L1892 re-pin (was 420d4ff05859bd1d/2386): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
+    // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
+    // FIX-SCOTCUP-DAY (reported only; was 46877037d7a199b6/2448): the same cause (see ENGLAND_TO_FOUNDING)
+    static final String ENGLAND_TO_1891 = "f5ddd04812eaefd1/2452";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
@@ -97,7 +106,12 @@ class ScottishSeasonBotTest extends BaseTest {
     // 31 ties, 2 replays
     // FIX-LINDEBT3 re-pin (was 78c6af985972d1aa/31): the whole run moved before the founding (cup scratches, see
     // ENGLAND_TO_FOUNDING), so every stream after it draws differently; 34 ties
-    static final String SCOTTISH_CUP_1891 = "85f8c86b0672ec21/34";
+    // FIX-L1892 re-pin (was 85f8c86b0672ec21/34): the run moved before the founding (see ENGLAND_TO_FOUNDING): 36 ties
+    // FIX-SCOTCUP-DAY re-pin (was e227761ed2c9bf33/36, measured on the tree before develop 71689fd20 was merged in):
+    // on the merged tree the Scottish run drew other ties (f9d5abd9fd8a8bb1/39, Cowlairs; that final, fixed for 7 Feb
+    // 1891, was put off by a flooded ground, POST-01, to Monday 9 Feb); then FIX-SECTION-VOTE and FIX-REG-GAP moved
+    // the whole run (see ENGLAND_TO_FOUNDING): 34 ties, 3 replays, Mossend Swifts win
+    static final String SCOTTISH_CUP_1891 = "955d045a8f8b9bd3/34";
 
     @AfterAll
     static void finish() {
@@ -108,6 +122,8 @@ class ScottishSeasonBotTest extends BaseTest {
     void theScottishLeaguePlaysItsFirstSeasonAndEnglandIsUnchanged() {
         GameplayRun.Plan p = GameplayRun.Plan.of(1888L);
         p.strategy.clubDataId = "nottingham-forest";
+        // FIX-L1892: DC-03c founds only the ticked countries' leagues; this run plays the British game it had before
+        p.strategy.alsoCountries = java.util.List.of("scotland", "ireland");
         p.until = LocalDate.of(1891, 6, 5);
         LocalDate[] founded = new LocalDate[1];
         LocalDate[] nextSeason = new LocalDate[1];
@@ -231,13 +247,21 @@ class ScottishSeasonBotTest extends BaseTest {
                 assertTrue(replayed, "a drawn tie is replayed: " + m.getBracketPath());
             }
         }
+        // FIX-SCOTCUP-DAY: the calendar names the day the final is fixed for; the weather may still put it off (POST-01,
+        // every match alike: in this run Cowlairs' ground flooded on 7 Feb 1891 and the final was played on Monday
+        // 9 Feb), so the check reads the day it was fixed for and allows only a frost or flood call-off after it
         LocalDate finalDay = null;
         for (Match m : ties.values()) {
             if (m.getRound() == finalRound && !(m.getBracketPath() != null && m.getBracketPath().endsWith("R"))) {
-                finalDay = m.getMatchDateTime().toLocalDate();
+                java.time.LocalDateTime fixed = m.getPostponedFrom() != null ? m.getPostponedFrom() : m.getMatchDateTime();
+                finalDay = fixed.toLocalDate();
+                if (m.getPostponedFrom() != null) {
+                    assertTrue("frost".equals(m.getPostponedWhy()) || "flood".equals(m.getPostponedWhy()),
+                            "the final was put off only by the weather: " + m.getPostponedWhy());
+                }
             }
         }
-        assertEquals(LocalDate.of(1891, 2, 7), finalDay, "the final on Scotland's calendar day");
+        assertEquals(LocalDate.of(1891, 2, 7), finalDay, "the final fixed for Scotland's calendar day");
         String scottishCup = EnglandDigest.sha(scottishCupLines(g, ties.values()));
         Log.info(Log.ENGINE_GAME, "SCO-CUP 1890-91: " + ties.size() + " ties, " + replays + " replays, won by "
                 + g.getClubById(sc90.getChampionsId()).getName() + "; digest " + scottishCup);

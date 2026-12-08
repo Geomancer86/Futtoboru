@@ -195,6 +195,8 @@ public class GameData {
         ENUMS.put("club_standing", new TreeSet<>(Arrays.asList("league", "other", "amateur")));
         // R-02 / R-11a (same lists as tools/data/validate.py)
         ENUMS.put("injury_kind", new TreeSet<>(Arrays.asList("knock", "passenger", "carried-off")));
+        // RS-01: a division in sections: the section winners play off, or each section's winner is its own
+        ENUMS.put("section_champion", new TreeSet<>(Arrays.asList("play-off", "sections")));
         // G-10: the fan-love meter's rules (same list as tools/data/validate.py)
         ENUMS.put("fan_rule_kind", new TreeSet<>(Arrays.asList("appearance", "goal", "derby-goal", "cup-tie-won",
                 "cup-final-won", "absence", "band", "hysteresis", "legend-damping", "jitter")));
@@ -574,7 +576,12 @@ public class GameData {
                 "startAt", "str");
         spec("edition", "id", "str!", "competition", "ref:competition!", "name", "str!", "participants",
                 "refs:club!", "sources", "strs!", "notes", "str", "neutralVenues", "obj:neutral_venues",
-                "format", "obj:cup_format");
+                "format", "obj:cup_format",
+                // RS-01: a division in regional sections and how its champion is decided (engine/season/LeagueSections)
+                "sections", "list:league_section", "sectionOutcome", "obj:section_outcome");
+        spec("league_section", "id", "str!", "name", "str!", "clubs", "refs:club!", "notes", "str");
+        spec("section_outcome", "champion", "enum:section_champion!", "confidence", "enum:data_confidence!",
+                "sources", "strs", "notes", "str");
         // GD-PACK (VAL-03): a cup edition's entry rule; a season's real AGM outcomes (reference only, D17); a sourced
         // move of a man between two squads of one season. Same fields as tools/data/validate.py.
         spec("cup_format", "qualifyingRounds", "int!", "properClubs", "int!", "exempt", "obj:cup_exempt!",

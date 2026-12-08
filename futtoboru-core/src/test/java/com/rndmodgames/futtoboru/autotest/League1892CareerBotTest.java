@@ -95,6 +95,8 @@ class League1892CareerBotTest extends BaseTest {
     static GameplayRun career(long seed, LocalDate until, String[] probe) {
         GameplayRun.Plan p = GameplayRun.Plan.of(seed);
         p.strategy.clubDataId = "nottingham-forest";
+        // FIX-REG-GAP (D80): the British game, Scotland and Ireland ticked (DC-03c made the default England-only)
+        p.strategy.alsoCountries = java.util.List.of("scotland", "ireland");
         p.until = until;
         // 27 League clubs from 1892 (was 12-14), and the 1893 rollover waits for the Second Division's meeting
         // (test-match replays: 12 May), so the clubs' May annual meetings fall inside 1892-93; seed 1888: 6
