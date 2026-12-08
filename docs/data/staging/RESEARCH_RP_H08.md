@@ -22,3 +22,8 @@ Celtic, Rangers, Hearts, Hibernian, Aberdeen, Dunfermline, Dundee United, Kilmar
 - Sammy Wilson: own page disagrees (title 1937, infobox/lead 1936-11-30): born null, both readings in `birth_dates_seen`. Cameron and McLean: article vs existing staging date conflict: born null, both in `birth_dates_seen`.
 - Dundee Cox, Hamilton, Ryden, Scott, Cameron, McLean no longer reuse staging ids: own ids `<name>-dundee-u`; each is in the top-level `overlaps` list with the existing staging id and both dates (no link: staging shows no club).
 - Men whose name matches a pack man already in the SAME club's pack squad (St Johnstone Coburn, McKinven; Falkirk Baillie, Markie, Moran, Graham) are removed from the proposed squads and listed only in `overlaps` (name only, no link). Counts now: Clyde 16, Morton 16, Partick 16, St Mirren 14, Stirling 17, Hamilton 15, St Johnstone 12 (+2 pack), Falkirk 8 (+5 pack), Dundee 10 (+6 pack).
+
+## Fold (RP-H08, 2026-12-08)
+- `incoming/RP-H08/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/squads_1965-66_RP-H08.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
