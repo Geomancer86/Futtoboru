@@ -227,6 +227,11 @@ public class TacticSheetScreenTable extends VisTable {
         book.setBackground(CompetitionUi.card());
         book.pad(UiTheme.space("xs"));
         add(book).left().colspan(2).padTop(UiTheme.space("xs")).row();
+        // GP-05a: results per shape and book, and since the last change
+        VisTable records = new ShapeRecordsPanel(save, club, sheet());
+        records.setBackground(CompetitionUi.card());
+        records.pad(UiTheme.space("xs"));
+        add(records).left().colspan(2).padTop(UiTheme.space("xs")).row();
         VisLabel line = new WrapLabel(status);
         line.setName(STATUS);
         line.setWrap(true);

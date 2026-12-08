@@ -158,6 +158,8 @@ public class MatchResultRecorder {
         com.rndmodgames.futtoboru.engine.report.TacticLedger.afterMatch(game, match,
                 com.rndmodgames.futtoboru.engine.report.TacticLedger.weatherOf(Futtoboru.randomOf(gameInstance), match,
                         homeClub));
+        // GP-05a: results per shape and book, both clubs (data only)
+        com.rndmodgames.futtoboru.engine.report.ShapeRecords.afterMatch(game, match);
         // TAC-07: both sides' men learn each other (data only, no draw: results unchanged)
         com.rndmodgames.futtoboru.engine.team.Cohesion.afterMatch(game, match);
         // TAC-06: both clubs learn the tactics they played, by minutes in force (data only, no draw)
