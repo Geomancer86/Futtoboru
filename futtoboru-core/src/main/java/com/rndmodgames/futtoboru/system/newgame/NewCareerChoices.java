@@ -50,6 +50,10 @@ public final class NewCareerChoices {
         return deskPreset;
     }
 
+    public boolean deskPresetPicked() {
+        return deskPresetPicked;
+    }
+
     /** POL-18: the preset the career starts on: the picked one, else the one of the start rung */
     public com.rndmodgames.futtoboru.engine.inbox.DeskPreset deskPresetFor(String rung) {
         return deskPresetPicked ? deskPreset : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.forRung(rung);
