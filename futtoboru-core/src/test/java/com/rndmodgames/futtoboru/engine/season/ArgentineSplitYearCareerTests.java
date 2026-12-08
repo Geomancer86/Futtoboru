@@ -336,6 +336,6 @@ class ArgentineSplitYearCareerTests extends BaseTest {
         assertNotEquals(m67.getId(), m68.getId());
         assertNotNull(ArgentineSplitYear.nacionalOf(game, 1968));
         assertTrue(Leagues.inTwoLeagues(game).isEmpty(), "the one-league rule holds");
-        assertNull(Leagues.byDataId(game, ArgentineSplitYear.NACIONAL), "the Nacional is a competition, not a league");
+        assertNull(Leagues.byDataId(game, ArgentineSplitYear.nacionalId(1968)), "the Nacional is a competition, not a league");
     }
 }

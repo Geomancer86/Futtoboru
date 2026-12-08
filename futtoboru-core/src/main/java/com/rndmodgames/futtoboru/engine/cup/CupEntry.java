@@ -186,7 +186,7 @@ public final class CupEntry {
 
     /** SCO-CUP: the league that tops up a cup's exempt clubs (the cup's own country's, else the top of England's) */
     private static League leagueOf(SaveGame game, com.rndmodgames.futtoboru.data.Competition cup) {
-        return NationalCups.ownCalendar(cup) ? NationalCups.leagueOf(game, cup) : Leagues.topOf(game, Leagues.ENGLAND_FL);
+        return NationalCups.ownCalendar(cup) ? NationalCups.leagueOf(game, cup) : Leagues.topOf(game, Leagues.legacyPyramid());
     }
 
     /**
@@ -228,7 +228,7 @@ public final class CupEntry {
         if (cup == null || cup.getDataId() == null) {
             return true;
         }
-        League league = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League league = Leagues.topOf(game, Leagues.legacyPyramid());
         Long leagueCountry = league != null && league.getCountry() != null ? league.getCountry().getId() : null;
         if (cup.getCountryId() != null && leagueCountry != null && !cup.getCountryId().equals(leagueCountry)) {
             return false;
@@ -252,7 +252,7 @@ public final class CupEntry {
      */
     public static Entry startSeason(SaveGame game, List<Long> dataEntrants,
             com.rndmodgames.futtoboru.engine.random.RandomSource rng) {
-        League league = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League league = Leagues.topOf(game, Leagues.legacyPyramid());
         if (game == null || dataEntrants == null || league == null || league.getLeagueClubs() == null) {
             return null;
         }

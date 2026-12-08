@@ -1,0 +1,35 @@
+package com.rndmodgames.futtoboru.engine.season;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNull;
+
+import java.util.Map;
+
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.system.data.GameData;
+
+/**
+ * DC-06w (D80: a new country is data only): a pyramid's {@code country} and {@code body} fields answer "which league
+ * tops this country" and "who writes the pyramid's letters", and the Argentine split's ids come from its data row.
+ */
+class CountryPyramidDataTests {
+
+    @Test
+    void pyramidCountryAndBodyComeFromTheData() {
+        Map<String, Pyramids.Pyramid> all = Pyramids.read(GameData.loadDefault().all(GameData.PYRAMID));
+        String england = Pyramids.ofCountry(all, "england");
+        assertEquals("football-league", all.get(england).body());
+        assertEquals("football-league", all.get(england).tops().get(0));
+        assertEquals("scottish-league", all.get(Pyramids.ofCountry(all, "scotland")).tops().get(0));
+        assertNull(Pyramids.ofCountry(all, "nowhere"));
+        assertNull(Pyramids.ofCountry(all, null));
+    }
+
+    @Test
+    void splitIdsAreTheSplitRows() {
+        assertEquals("argentine-metropolitano", ArgentineSplitYear.metroId(1967));
+        assertEquals("argentine-nacional", ArgentineSplitYear.nacionalId(1968));
+        assertNull(ArgentineSplitYear.nacionalId(1966));
+    }
+}

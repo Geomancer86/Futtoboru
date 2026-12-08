@@ -1099,6 +1099,27 @@
     "notes": "Timeline: smaller and inside the stockings by c.1900. The 0.9 target and the 15-season spread are a design estimate (BKP section 2), not sourced."
   },
   {
+    "id": "press-1900-combination-play",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-combination-play",
+      "silent": true
+    },
+    "confidence": "placeholder",
+    "activation": "T",
+    "earliest": "1888-01-01",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Combination_game"
+    ],
+    "notes": "DC-06w2 (D80, D30 placeholder): the end of the dribbling game's era, read by the match stats' pass line (MatchStatsTable.passWhyLine, PASS-WHY: seasons before this year get the dribbling line). Combination play had spread by 1900; no single sourced date. Changes no parameter; silent: never sent as news."
+  },
+  {
     "id": "league-1901-maximum-wage",
     "kind": "authority",
     "authority": "football-league",

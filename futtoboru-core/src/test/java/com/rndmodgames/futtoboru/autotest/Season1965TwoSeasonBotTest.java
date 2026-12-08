@@ -70,7 +70,7 @@ class Season1965TwoSeasonBotTest extends BaseTest {
      */
     @Test
     void theFirstDivisionFinished1966_67WithItsOwnTableAndChampion() {
-        League fl = Leagues.topOf(run.game, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(run.game, "england-fl");
         CompetitionEdition first = Career1965.edition(fl, 1965);
         CompetitionEdition second = Career1965.edition(fl, 1966);
         assertNotNull(second, "the 1966-67 edition");

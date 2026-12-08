@@ -1444,7 +1444,7 @@ public class NewCareerScreen implements Screen {
             return null;
         }
         // ARG65-09: the laws of the card's own country (Argentina 1965 plays the AFA's rules, not England's)
-        String country = "england";
+        String country = com.rndmodgames.futtoboru.engine.country.CountryContext.LEGACY_COUNTRY; // a card of no country
         if (option.season() != null && option.season().getCountries() != null
                 && !option.season().getCountries().isEmpty() && option.season().getCountries().get(0) != null) {
             country = option.season().getCountries().get(0).getDataId();

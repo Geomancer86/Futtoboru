@@ -91,7 +91,7 @@ class CountryContextTests extends BaseTest {
         // a league formed in play (the new game starts before the League's founding day), with one edition
         League fl = new League();
         fl.setId(game.getIdAllocator().nextId());
-        fl.setDataId(Leagues.FOOTBALL_LEAGUE);
+        fl.setDataId("football-league");
         fl.setCountry(db().getCountryByDataId("england"));
         CompetitionEdition edition = new CompetitionEdition();
         edition.setId(game.getIdAllocator().nextId());

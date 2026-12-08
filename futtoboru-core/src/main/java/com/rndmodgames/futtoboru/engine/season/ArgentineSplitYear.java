@@ -61,8 +61,18 @@ import com.rndmodgames.localization.LanguageModLoader;
 public final class ArgentineSplitYear {
 
     public static final String PRIMERA = ForeignLeagues.ARGENTINA;
-    public static final String METRO = "argentine-metropolitano";
-    public static final String NACIONAL = "argentine-nacional";
+
+    /** DC-06w (D80): the first tournament's competition id of {@code year}'s split (the Metropolitano), or null */
+    public static String metroId(int year) {
+        ForeignLeagues.Split s = ForeignLeagues.split(PRIMERA, year);
+        return s != null ? s.first() : null;
+    }
+
+    /** DC-06w (D80): the second tournament's competition id of {@code year}'s split (the Nacional), or null */
+    public static String nacionalId(int year) {
+        ForeignLeagues.Split s = ForeignLeagues.split(PRIMERA, year);
+        return s != null ? s.second() : null;
+    }
 
     /** the zones of the Metropolitano */
     static final int ZONES = 2;
@@ -120,7 +130,7 @@ public final class ArgentineSplitYear {
         List<CupSection> sections = new ArrayList<>();
         LocalDate opening = split.firstOpening(year);
         LocalDate last = opening;
-        Long metroId = competitionId(game, METRO);
+        Long metroId = competitionId(game, split.first());
         List<List<List<long[]>>> zoneDays = new ArrayList<>();
         for (int z = 0; z < ZONES; z++) {
             CupSection section = new CupSection(z + 1, zones.get(z), 2, ZONE_QUALIFY);
@@ -270,7 +280,7 @@ public final class ArgentineSplitYear {
             }
         }
         semis.sort(Comparator.comparing(Match::getBracketPath));
-        Long metroId = competitionId(game, METRO);
+        Long metroId = competitionId(game, metroId(year));
         if (semis.isEmpty()) {
             List<Long> a = top(metro.getSections().get(0), ZONE_QUALIFY);
             List<Long> b = top(metro.getSections().get(1), ZONE_QUALIFY);
@@ -442,7 +452,7 @@ public final class ArgentineSplitYear {
     }
 
     private static void openNacional(SaveGame game, CompetitionEdition metro, int year) {
-        Competition record = competition(game, NACIONAL);
+        Competition record = competition(game, nacionalId(year));
         ForeignLeagues.Split split = ForeignLeagues.split(PRIMERA, year);
         if (record == null || split == null) {
             return;
@@ -481,7 +491,7 @@ public final class ArgentineSplitYear {
 
     /** @return the Nacional's edition of {@code year}, or null */
     public static CompetitionEdition nacionalOf(SaveGame game, int year) {
-        Competition record = competition(game, NACIONAL);
+        Competition record = competition(game, nacionalId(year));
         if (record == null || record.getEditions() == null) {
             return null;
         }
@@ -516,6 +526,9 @@ public final class ArgentineSplitYear {
 
     /** the game's record of the competition (added from the data the first time: it is founded in 1967) */
     static Competition competition(SaveGame game, String dataId) {
+        if (dataId == null) {
+            return null; // DC-06w: no split that year, no competition
+        }
         if (game.getAllLeagues() == null) {
             game.setAllLeagues(new ArrayList<>());
         }

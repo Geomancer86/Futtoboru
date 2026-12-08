@@ -54,7 +54,7 @@ class AllianceMoneyTests extends BaseTest {
 
     private void build() {
         world = new EngineTestWorld(new Futtoboru(1889L), 10);
-        world.league.setDataId(Leagues.FOOTBALL_LEAGUE);
+        world.league.setDataId("football-league");
         world.league.setName("Football League");
         world.league.setLevel(1);
         world.league.getLeagueClubs().removeAll(world.clubs.subList(4, 10));
@@ -295,7 +295,7 @@ class AllianceMoneyTests extends BaseTest {
     @Test
     void aiClubsNeverBookAFriendlyOverAnAllianceFixture() {
         SaveGame game = NewGameFixture.newGame(application);
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(game, "england-fl");
         League ally = new League();
         ally.setId(game.getIdAllocator().nextId());
         ally.setName("Football Alliance");

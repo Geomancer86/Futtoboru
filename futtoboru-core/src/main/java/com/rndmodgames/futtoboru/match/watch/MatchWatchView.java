@@ -376,7 +376,7 @@ public final class MatchWatchView {
         frame.setCupClimax(com.rndmodgames.futtoboru.match.ecs.view.CrowdMoments.bigCupTie(match.getRound(),
                 lastRoundOf(game.getCurrentGame(), match),
                 com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match)));
-        setTossEra(frame, fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime());
+        setTossEra(frame, homeClub, fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime());
         // FUT-03 D-15: goal nets from the era table (League clubs from 1891-92), none before
         java.time.LocalDateTime netDay = fixture.kickOff() != null ? fixture.kickOff() : match.getMatchDateTime();
         frame.setNets(netDay != null && com.rndmodgames.futtoboru.engine.era.EraRules.goalNets(netDay.toLocalDate(),
@@ -1950,7 +1950,8 @@ public final class MatchWatchView {
 
     /** The last round of a cup match's edition (0 for a league match or when unknown). */
     /** C-09: what the crowd may throw on the match's day, from the era table (default deny: no day, no data, no throw). */
-    private void setTossEra(com.rndmodgames.futtoboru.match.ecs.view.ViewFrame view, java.time.LocalDateTime kickOff) {
+    private void setTossEra(com.rndmodgames.futtoboru.match.ecs.view.ViewFrame view, Club homeClub,
+            java.time.LocalDateTime kickOff) {
         var data = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData();
         if (data == null || kickOff == null) {
             return;
@@ -1958,9 +1959,11 @@ public final class MatchWatchView {
         var era = data.atmosphere();
         java.time.LocalDate day = kickOff.toLocalDate();
         java.util.Set<String> kinds = java.util.Set.of(match.getRound() != null ? "cup" : "league");
-        view.setTossEra(era.share("goal-toss-hats", day, "england", kinds),
-                era.share("goal-toss-sticks", day, "england", kinds),
-                era.share("goal-toss-handkerchiefs", day, "england", kinds));
+        // DC-06w (D80): the home club's country, else the table's default region (atmosphere.json defaultRegion)
+        String region = era.region(com.rndmodgames.futtoboru.engine.country.CountryContext.of(homeClub));
+        view.setTossEra(era.share("goal-toss-hats", day, region, kinds),
+                era.share("goal-toss-sticks", day, region, kinds),
+                era.share("goal-toss-handkerchiefs", day, region, kinds));
     }
 
     /**
@@ -1978,8 +1981,9 @@ public final class MatchWatchView {
         if (data == null || match.getMatchDateTime() == null) {
             return;
         }
-        var ctx = com.rndmodgames.futtoboru.match.ecs.view.AtmosphereContext.of(match, homeClub.getDataId(), "england",
-                view.crowdCapacity(), lastRound);
+        String region = data.atmosphere().region(com.rndmodgames.futtoboru.engine.country.CountryContext.of(homeClub));
+        var ctx = com.rndmodgames.futtoboru.match.ecs.view.AtmosphereContext.of(match, homeClub.getDataId(), region,
+                view.crowdCapacity(), lastRound); // DC-06w: the country's region, else the table's default
         viewer.setAtmosphere(ctx, data.atmosphere());
         // VIEW-65: white ball, numbers, kit cut and stands of the match's day
         viewer.setEraLook(com.rndmodgames.futtoboru.match.ecs.view.EraLook.of(ctx.day(), data.era(),

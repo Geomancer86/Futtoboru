@@ -39,7 +39,7 @@ import com.rndmodgames.futtoboru.system.data.EraProfile;
  */
 class RuleDivTests extends BaseTest {
 
-    private static final String FL = Leagues.FOOTBALL_LEAGUE;
+    private static final String FL = "football-league";
 
     private static final String BASE = "{\"date\":\"1888-09-08\",\"parameters\":{\"league\":{\"divisions\":1,"
             + "\"promotion\":\"NONE\",\"reElectionBottom\":4,\"topDivisionClubs\":12,\"secondDivisionClubs\":12,"
@@ -144,7 +144,7 @@ class RuleDivTests extends BaseTest {
         ReElectionRule four = new ReElectionRule(4, 1888, 1920, 7);
         assertEquals(4, ReElectionManager.withEraPlaces(four, FL, p.at(opening(1893), null, FL)).getPlaces());
         assertEquals(3, ReElectionManager.withEraPlaces(four, FL, p.at(opening(1894), null, FL)).getPlaces());
-        assertEquals(3, ReElectionManager.withEraPlaces(four, SecondDivision.DATA_ID, p.at(opening(1894), null, FL))
+        assertEquals(3, ReElectionManager.withEraPlaces(four, "football-league-second", p.at(opening(1894), null, FL))
                 .getPlaces());
         assertEquals(4, ReElectionManager.withEraPlaces(four, FoundingRule.ALLIANCE, p.at(opening(1894), null, FL))
                 .getPlaces(), "the Alliance keeps its own rule");
@@ -152,9 +152,9 @@ class RuleDivTests extends BaseTest {
         EraProfile own = EraProfile.parse(BASE.replace("\"automaticPlaces\":2", "\"automaticPlaces\":2,"
                 + "\"secondDivisionReElection\":4"), List.of("[" + event("sd", "1893-09-01",
                         set(SecondDivision.REELECTION, "2")) + "]"));
-        assertEquals(4, ReElectionManager.withEraPlaces(four, SecondDivision.DATA_ID, own.at(opening(1892), null, FL))
+        assertEquals(4, ReElectionManager.withEraPlaces(four, "football-league-second", own.at(opening(1892), null, FL))
                 .getPlaces());
-        assertEquals(2, ReElectionManager.withEraPlaces(four, SecondDivision.DATA_ID, own.at(opening(1893), null, FL))
+        assertEquals(2, ReElectionManager.withEraPlaces(four, "football-league-second", own.at(opening(1893), null, FL))
                 .getPlaces(), "the Second Division's own word wins");
         assertEquals(4, ReElectionManager.withEraPlaces(four, FL, own.at(opening(1893), null, FL)).getPlaces());
     }
@@ -182,7 +182,7 @@ class RuleDivTests extends BaseTest {
         second = new League();
         second.setId(world.game.getIdAllocator().nextId());
         second.setName("Football League Second Division");
-        second.setDataId(SecondDivision.DATA_ID);
+        second.setDataId("football-league-second");
         second.setLevel(2);
         second.setRules(CompetitionRules.createHistoricalRules());
         second.setLeagueClubs(new ArrayList<>());
@@ -191,7 +191,7 @@ class RuleDivTests extends BaseTest {
             Leagues.join(world.game, second, world.club(i));
         }
         ReElectionManager rm = world.authorityManager.getReElectionManager();
-        rm.setRules(l -> SecondDivision.DATA_ID.equals(l.getDataId()) ? ReElectionRule.of(null, l.getDataId())
+        rm.setRules(l -> "football-league-second".equals(l.getDataId()) ? ReElectionRule.of(null, l.getDataId())
                 : new ReElectionRule(4, 1888, 1920, 7));
         rm.setSizes((l, d) -> null);
         rm.setDivisions((l, d) -> Divisions.NONE);

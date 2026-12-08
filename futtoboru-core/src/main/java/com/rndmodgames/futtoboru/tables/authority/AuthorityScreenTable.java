@@ -548,7 +548,7 @@ public class AuthorityScreenTable extends VisTable {
     static League topLeague(SaveGame game) {
         // FIX-ARG-WORLD: the top league of the player's own country (an Argentine club reads the AAFL's season)
         String country = clubCountry(game);
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(game, Leagues.legacyPyramid());
         if (fl != null && (country == null || fl.getCountryDataId() == null || country.equals(fl.getCountryDataId()))) {
             return fl;
         }

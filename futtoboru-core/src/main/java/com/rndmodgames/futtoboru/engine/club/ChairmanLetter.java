@@ -60,7 +60,8 @@ public final class ChairmanLetter {
     /** the line on the League's wage rule on the day: no maximum wage, or the cap still in force */
     static String wageRule(LocalDate day, Club club) {
         String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
-        String league = "england".equals(country) ? "football-league" : null;
+        // DC-06w (D80): the top division of the country's pyramid (pyramids.json), null for a country with none
+        String league = com.rndmodgames.futtoboru.engine.season.Pyramids.topOfCountry(country);
         EraProfile.Resolved era = EraRules.at(day, country, league);
         boolean capped = era.has("league.maxWagePerWeek") && era.getInt("league.maxWagePerWeek") > 0;
         return LanguageModLoader.getValue(capped ? "chairman_letter_wage_capped" : "chairman_letter_wage_free");

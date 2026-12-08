@@ -47,11 +47,11 @@ class LeagueDivisionsLayoutTest extends SaveScreenHarness {
     }
 
     private void world() {
-        first = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        first = Leagues.topOf(game, "england-fl");
         second = new League();
         second.setId(game.getIdAllocator().nextId());
         second.setName("Football League Second Division");
-        second.setDataId(SecondDivision.DATA_ID);
+        second.setDataId("football-league-second");
         second.setLevel(2);
         second.setRules(CompetitionRules.createHistoricalRules());
         second.setLeagueClubs(new ArrayList<>());
