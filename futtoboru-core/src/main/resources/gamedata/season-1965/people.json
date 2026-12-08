@@ -26891,5 +26891,41 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
     ],
     "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jose-maria-casullo-1911",
+    "firstName": "José María",
+    "lastName": "Casullo",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "notes": "Director tecnico of rosario-central from 26/09/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José María Casullo', 26/09/1965 to 19/12/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
+    "id": "nestor-rossi-1916",
+    "firstName": "Néstor",
+    "lastName": "Rossi",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+    ],
+    "notes": "Director tecnico of boca-juniors from 18 de abril de 1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors ('Néstor Rossi', 18 de abril de 1965 to 2 de octubre de 1966); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1916: placeholder (D30)."
+  },
+  {
+    "id": "victor-hugo-bagnulo-1919",
+    "firstName": "Víctor Hugo",
+    "lastName": "Bagnulo",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1919: placeholder (D30)."
   }
 ]

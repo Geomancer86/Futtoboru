@@ -624,6 +624,14 @@ records uses the `england` level through the dated exchange rate (placeholder st
 
 `core/finances/gate_shares.json` (ECO-12, GATE65-01), spec `gate_share`, no runtime ids (read by `engine/finances/AdmissionTables`): `id`, `country`, `date`, `visitorsShare` (the visitors' share of a League gate after the levy) and `levy` (share of the gross gate to the league's pool), both 0-0.5; optional `cupVisitorsShare` and `cupLevy`, also 0-0.5: the same two for a cup tie at a home ground (`cupLevy` = the competition's expenses, no club books it; the visitors take `cupVisitorsShare` of the rest). Without them a country has no cup rule and the home club keeps a cup gate. `sources`, `confidence`; all `placeholder` until researched (D30).
 
+## Staff anchors (STAFF-ANCHOR)
+`<pack>/staff/anchors.json`, spec `staff_anchor`, no runtime ids (read by `engine/jobs/StaffAnchors`, hooked in `Registrations.daily`
+beside the TRF-16 `transfer_anchor`s; Historical careers only, Living and Sandbox ignore it): a dated real change in a club's staff
+post. `club`, `outgoing` (optional) and `incoming` are data ids (a man or club absent from the save leaves the anchor skipped),
+`role` a profession id (`secretary` is the manager's top post, `trainer`), `incomingName` the name as printed. On the day an AI
+club's outgoing man leaves and the incoming man takes the post (a vacant or runtime-generated post is filled too); at the
+player's own top post nothing happens, at another post of his club he gets a letter, never forced.
+
 ## Transfer markets (TRF-02, D73)
 `core/transfers/markets.json`, spec `transfer_market` (read by `engine/recruitment/TransferMarkets`): one row per
 country and `from` day, holding until the country's next row; a country without a row (or a day before its first)

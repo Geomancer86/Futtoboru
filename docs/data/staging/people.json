@@ -408028,6 +408028,18 @@
     "notes": "R-133: named in the es.wikipedia XI / league page for Athletic Club 1930; Athletic Club 1931; Athletic Club 1932; Athletic Club 1933 (as printed). Birth from Wikidata Q47092731 (exact name, club in his club list, es.wikipedia or Wikidata label) - Wikidata label 'José María Castellanos Ledo'."
   },
   {
+    "id": "jose-maria-casullo-1911",
+    "firstName": "José María",
+    "lastName": "Casullo",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "notes": "Director tecnico of rosario-central from 26/09/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José María Casullo', 26/09/1965 to 19/12/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1911: placeholder (D30)."
+  },
+  {
     "id": "jose-maria-correa-1865",
     "firstName": "José María",
     "lastName": "Correa",
@@ -509942,6 +509954,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-atletico-atlanta 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 74.7 (START65-02)."
+  },
+  {
+    "id": "nestor-rossi-1916",
+    "firstName": "Néstor",
+    "lastName": "Rossi",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+    ],
+    "notes": "Director tecnico of boca-juniors from 18 de abril de 1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors ('Néstor Rossi', 18 de abril de 1965 to 2 de octubre de 1966); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1916: placeholder (D30)."
   },
   {
     "id": "nestor-rossi-1925",
@@ -662920,6 +662944,18 @@
       "https://en.wikipedia.org/wiki/2026_Copa_Sudamericana_final"
     ],
     "notes": "R-367: in the XI or bench printed for press-20261121-copa-sudamericana-2026-final-atletico-mineiro-boca-juniors (Atlético Mineiro squad page, shirt 30, Brazil). Birth is a placeholder (1865, Burnley precedent): the Wikidata query on the club's full statements (p:P54/ps:P54, exact club label, name filter) returned no footballer with this exact name holding the club, and the page prints no birth. A staged Victor Hugo exists (victor-hugo-santos-futebol-clube-1865, born 2004-05-11, Santos 2025) but no page read links him to Atlético Mineiro, so he is not reused (unsure pair).  Country = the nationality printed on the squad page (Atlético Mineiro squad page, shirt 30, Brazil)."
+  },
+  {
+    "id": "victor-hugo-bagnulo-1919",
+    "firstName": "Víctor Hugo",
+    "lastName": "Bagnulo",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1919: placeholder (D30)."
   },
   {
     "id": "victor-hugo-bruno-1944",
