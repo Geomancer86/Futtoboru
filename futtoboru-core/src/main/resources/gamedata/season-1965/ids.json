@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 212507,
+  "next": 212512,
   "ids": {
     "continent": {},
     "country": {},
@@ -2502,7 +2502,12 @@
       "adolfo-boerio-1915": 212503,
       "alberto-j-armando-1899": 212504,
       "laureano-duran-1914": 212505,
-      "mariano-mangano-1900": 212506
+      "mariano-mangano-1900": 212506,
+      "anibal-dominguez-1940": 212507,
+      "cesar-lamas-1938": 212508,
+      "carlos-luna-1939": 212509,
+      "victorio-iglesias-1941": 212510,
+      "juan-ribaudo-1943": 212511
     },
     "region": {},
     "season": {
@@ -2696,6 +2701,7 @@
       "julio-cesar-gomez-1937",
       "julio-orellana-1939",
       "leopoldo-moreno-1938",
+      "luis-alberto-juarez-1939",
       "luis-franco-1944",
       "luis-garcia-1943",
       "marcelo-martinez-1944",
@@ -2751,6 +2757,7 @@
       "ricardo-daniel-vidal-1939",
       "ricardo-fernandez-1941",
       "ricardo-zarate-1945",
+      "roberto-bustos-1943",
       "roberto-garcia-1907",
       "roberto-ojeda-1945",
       "rodolfo-casas-1937",
@@ -2763,6 +2770,8 @@
       "roque-gimenez-1937",
       "roque-schmidt-1941",
       "ruben-dario-rios-1939",
+      "ruben-dario-romero-1944",
+      "ruben-flores-1943",
       "ruben-pereyra-1923",
       "ruben-romano-1938",
       "salvador-carrizo-1938",
@@ -2778,6 +2787,7 @@
       "vicente-pagani-1943",
       "vicente-silva-1944",
       "victor-hugo-bagnulo-1919",
+      "victor-mircoli-1945",
       "victor-nunez-1943",
       "victor-prieto-1939",
       "victor-sequeira-1938",

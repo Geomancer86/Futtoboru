@@ -8052,7 +8052,6 @@
       "roberto-oscar-bustos-1941",
       "humberto-diaz-1940",
       "gabriel-palacios-1937",
-      "roberto-bustos-1943",
       "delfor-ortiz-1941",
       "orlando-ojeda-1943",
       "ricardo-crespo-1941",
@@ -8066,7 +8065,8 @@
       "ricardo-daniel-vazquez-1942",
       "walter-duarte-1944",
       "ramiro-cabrera-1937",
-      "reynaldo-aimonetti-1943"
+      "reynaldo-aimonetti-1943",
+      "cesar-lamas-1938"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). RP-13b: es.wikipedia Campeonato de Primera Division B 1965 scorer table plus his own article (Villa Dalmine 1965). Partial. ARG65-04: balance 6487000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
@@ -8088,10 +8088,6 @@
       },
       "gabriel-palacios-1937": {
         "position": "inside-right",
-        "source": "placeholder"
-      },
-      "roberto-bustos-1943": {
-        "position": "half-back",
         "source": "placeholder"
       },
       "delfor-ortiz-1941": {
@@ -8146,6 +8142,10 @@
         "position": "full-back",
         "source": "placeholder"
       },
+      "cesar-lamas-1938": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
       "reynaldo-aimonetti-1943": {
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Reynaldo_Silvio_Aimonetti"
@@ -8173,11 +8173,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gabriel-palacios-1937": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roberto-bustos-1943": {
         "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -8243,6 +8238,11 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ramiro-cabrera-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "cesar-lamas-1938": {
         "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -8917,7 +8917,6 @@
       "mario-alfredo-santillan-1944",
       "miguel-angel-godoy-1944",
       "luis-juarez-1937",
-      "luis-alberto-juarez-1939",
       "jorge-oyarzun-1939",
       "domingo-ramon-olivera-1941",
       "ismael-russo-1942",
@@ -8929,7 +8928,8 @@
       "pedro-bruno-1942",
       "dante-rodriguez-1945",
       "teodoro-mansilla-1943",
-      "mauricio-fernandez-1944"
+      "mauricio-fernandez-1944",
+      "anibal-dominguez-1940"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-04: balance 5867000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
@@ -8959,10 +8959,6 @@
       },
       "luis-juarez-1937": {
         "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "luis-alberto-juarez-1939": {
-        "position": "full-back",
         "source": "placeholder"
       },
       "jorge-oyarzun-1939": {
@@ -9012,6 +9008,10 @@
       "mauricio-fernandez-1944": {
         "position": "inside-left",
         "source": "placeholder"
+      },
+      "anibal-dominguez-1940": {
+        "position": "full-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -9047,11 +9047,6 @@
       },
       "luis-juarez-1937": {
         "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "luis-alberto-juarez-1939": {
-        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -9111,6 +9106,11 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "mauricio-fernandez-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "anibal-dominguez-1940": {
         "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -18256,11 +18256,11 @@
       "cesar-orellana-1935",
       "ramon-dominguez-1945",
       "teodoro-sanchez-1939",
-      "victor-mircoli-1945",
       "oscar-gallo-1937",
       "luis-moretti-1945",
       "angel-antonio-pastoriza-1945",
-      "ramon-eduardo-rojas-1939"
+      "ramon-eduardo-rojas-1939",
+      "carlos-luna-1939"
     ],
     "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
@@ -18324,10 +18324,6 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "victor-mircoli-1945": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "oscar-gallo-1937": {
         "position": "half-back",
         "source": "placeholder"
@@ -18342,6 +18338,10 @@
       },
       "ramon-eduardo-rojas-1939": {
         "position": "full-back",
+        "source": "placeholder"
+      },
+      "carlos-luna-1939": {
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
@@ -18421,11 +18421,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "victor-mircoli-1945": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "oscar-gallo-1937": {
         "tier": 2,
         "roles": [],
@@ -18442,6 +18437,11 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "ramon-eduardo-rojas-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "carlos-luna-1939": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -18474,10 +18474,10 @@
       "luis-alberto-bravo-1940",
       "eduardo-miguel-pereyra-1933",
       "gerardo-ricci-1941",
-      "ruben-dario-romero-1944",
       "genaro-sandoval-1937",
       "horacio-luis-veron-1941",
-      "raul-alberto-vega-1940"
+      "raul-alberto-vega-1940",
+      "victorio-iglesias-1941"
     ],
     "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
@@ -18545,10 +18545,6 @@
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "ruben-dario-romero-1944": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "genaro-sandoval-1937": {
         "position": "inside-left",
         "source": "placeholder"
@@ -18559,6 +18555,10 @@
       },
       "raul-alberto-vega-1940": {
         "position": "half-back",
+        "source": "placeholder"
+      },
+      "victorio-iglesias-1941": {
+        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -18643,11 +18643,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "ruben-dario-romero-1944": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "genaro-sandoval-1937": {
         "tier": 3,
         "roles": [],
@@ -18660,6 +18655,11 @@
       },
       "raul-alberto-vega-1940": {
         "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "victorio-iglesias-1941": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -19122,13 +19122,13 @@
       "victor-paz-1938",
       "luis-dufour-1939",
       "alfredo-marcelo-suarez-1937",
-      "ruben-flores-1943",
       "primo-tapia-1938",
       "raul-de-luca-1940",
       "norberto-petrovic-1945",
       "carlos-moretti-1940",
       "dante-pavoni-cuneo-1943",
-      "raul-poletti-1945"
+      "raul-poletti-1945",
+      "juan-ribaudo-1943"
     ],
     "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
@@ -19184,10 +19184,6 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "ruben-flores-1943": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "primo-tapia-1938": {
         "position": "inside-right",
         "source": "placeholder"
@@ -19210,6 +19206,10 @@
       },
       "raul-poletti-1945": {
         "position": "full-back",
+        "source": "placeholder"
+      },
+      "juan-ribaudo-1943": {
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
@@ -19279,11 +19279,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "ruben-flores-1943": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "primo-tapia-1938": {
         "tier": 3,
         "roles": [],
@@ -19311,6 +19306,11 @@
       },
       "raul-poletti-1945": {
         "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-ribaudo-1943": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }

@@ -45637,6 +45637,18 @@
     "notes": "R-596: full name as printed on the fetched page(s) in sources, placing him at crewe-alexandra in 1927-28; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
+    "id": "andrew-bowman-1865",
+    "firstName": "Andrew",
+    "lastName": "Bowman",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08): 'Andrew Bowman' named for hamilton-academical in 1965-66. Evidence: named in the hamilton-academical line-up on londonhearts in: 1965-08-25. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hamilton-academical Andrew Bowman}"
+  },
+  {
     "id": "andrew-boyens-1983",
     "firstName": "Andrew",
     "lastName": "Boyens",
@@ -52442,6 +52454,19 @@
       "https://www.wikidata.org/wiki/Q2857936"
     ],
     "notes": "Birth from Wikidata via the fetch tool (SPARQL, exact es label, footballer). Scored three goals at the 1935 South American Championship."
+  },
+  {
+    "id": "anibal-dominguez-1940",
+    "firstName": "Aníbal",
+    "lastName": "Domínguez",
+    "born": "1940-01-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
   },
   {
     "id": "anibal-echeverria-1937",
@@ -121526,6 +121551,19 @@
       "https://en.wikipedia.org/wiki/Football_at_the_2000_Summer_Olympics_%E2%80%93_Men%27s_tournament"
     ],
     "notes": "R-251: 2000 Olympic squad of Spain (silver); no. 22, GK, club Real Zaragoza as printed; birth date as printed on the squads page. Stand-by players are nos. 19-22."
+  },
+  {
+    "id": "cesar-lamas-1938",
+    "firstName": "César",
+    "lastName": "Lamas",
+    "born": "1938-11-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
   },
   {
     "id": "cesar-lopez-fretes-1923",
@@ -458631,19 +458669,6 @@
     "notes": "Printed 'Luis Cubilla' in the AFA 1965 first-division line-ups of river-plate-buenos-aires (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Luis_Cubilla: full name as on the article 'Luis Alberto Cubilla Almeida', born 1940-03-28 at Paysandú, Uruguay, position as printed 'delantero', club span quoted 'River Plate | Argentina | 1964-1968'."
   },
   {
-    "id": "luis-alberto-juarez-1939",
-    "firstName": "Luis Alberto",
-    "lastName": "Juárez",
-    "born": "1939-04-02",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
-  },
-  {
     "id": "luis-alberto-miramontes-1928",
     "firstName": "Luis Alberto",
     "lastName": "Miramontes",
@@ -578224,19 +578249,6 @@
       "https://albicelestes.com/1920/brazil-argentina"
     ],
     "notes": "R-99: Sportivo Palermo; Argentina XI 25 Sep 1920 v Brazil. Year only. Wikidata gives only the year (1 Jan placeholder), so the day is not used."
-  },
-  {
-    "id": "roberto-bustos-1943",
-    "firstName": "Roberto",
-    "lastName": "Bustos",
-    "born": "1943-02-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
   },
   {
     "id": "roberto-cabanas-1961",
@@ -699560,17 +699572,5 @@
       "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
     "notes": "R-196: 1972 Munich Olympic football squad of Poland (shirt 6, midfielder), club as printed 'Ruch Chorzów'; birth date as printed on the en.wikipedia squads page. Started in the 1972 Olympic gold-medal match, Poland 2-1 Hungary, Munich, 10 September 1972 (line-up from the en.wikipedia tournament page). Country is the team he played for. No Wikidata query: the squads page prints the birth date and club; no birthplace staged. R-195: 1974 FIFA World Cup squad of Poland (shirt 14), club as printed 'Ruch Chorzów'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
-  },
-  {
-    "id": "andrew-bowman-1865",
-    "firstName": "Andrew",
-    "lastName": "Bowman",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
-    ],
-    "notes": "SQ6566-DATA (RP-H08): 'Andrew Bowman' named for hamilton-academical in 1965-66. Evidence: named in the hamilton-academical line-up on londonhearts in: 1965-08-25. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hamilton-academical Andrew Bowman}"
   }
 ]

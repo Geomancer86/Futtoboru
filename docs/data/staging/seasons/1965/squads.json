@@ -7549,7 +7549,6 @@
       "roberto-oscar-bustos-1941",
       "humberto-diaz-1940",
       "gabriel-palacios-1937",
-      "roberto-bustos-1943",
       "delfor-ortiz-1941",
       "orlando-ojeda-1943",
       "ricardo-crespo-1941",
@@ -7563,7 +7562,8 @@
       "ricardo-daniel-vazquez-1942",
       "walter-duarte-1944",
       "ramiro-cabrera-1937",
-      "reynaldo-aimonetti-1943"
+      "reynaldo-aimonetti-1943",
+      "cesar-lamas-1938"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). RP-13b: es.wikipedia Campeonato de Primera Division B 1965 scorer table plus his own article (Villa Dalmine 1965). Partial.",
     "positions": {
@@ -7585,10 +7585,6 @@
       },
       "gabriel-palacios-1937": {
         "position": "inside-right",
-        "source": "placeholder"
-      },
-      "roberto-bustos-1943": {
-        "position": "half-back",
         "source": "placeholder"
       },
       "delfor-ortiz-1941": {
@@ -7642,6 +7638,10 @@
       "ramiro-cabrera-1937": {
         "position": "full-back",
         "source": "placeholder"
+      },
+      "cesar-lamas-1938": {
+        "position": "inside-left",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -7666,11 +7666,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "gabriel-palacios-1937": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roberto-bustos-1943": {
         "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -7736,6 +7731,11 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "ramiro-cabrera-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "cesar-lamas-1938": {
         "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -8386,7 +8386,6 @@
       "mario-alfredo-santillan-1944",
       "miguel-angel-godoy-1944",
       "luis-juarez-1937",
-      "luis-alberto-juarez-1939",
       "jorge-oyarzun-1939",
       "domingo-ramon-olivera-1941",
       "ismael-russo-1942",
@@ -8398,7 +8397,8 @@
       "pedro-bruno-1942",
       "dante-rodriguez-1945",
       "teodoro-mansilla-1943",
-      "mauricio-fernandez-1944"
+      "mauricio-fernandez-1944",
+      "anibal-dominguez-1940"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder).",
     "positions": {
@@ -8428,10 +8428,6 @@
       },
       "luis-juarez-1937": {
         "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "luis-alberto-juarez-1939": {
-        "position": "full-back",
         "source": "placeholder"
       },
       "jorge-oyarzun-1939": {
@@ -8481,6 +8477,10 @@
       "mauricio-fernandez-1944": {
         "position": "inside-left",
         "source": "placeholder"
+      },
+      "anibal-dominguez-1940": {
+        "position": "full-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -8516,11 +8516,6 @@
       },
       "luis-juarez-1937": {
         "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "luis-alberto-juarez-1939": {
-        "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
@@ -8580,6 +8575,11 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "mauricio-fernandez-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "anibal-dominguez-1940": {
         "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
