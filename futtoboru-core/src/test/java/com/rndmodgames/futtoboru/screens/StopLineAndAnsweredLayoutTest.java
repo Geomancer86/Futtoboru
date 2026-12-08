@@ -9,6 +9,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
+import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.math.Vector2;
@@ -36,6 +37,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * item; a letter the secretary has answered shows "Answered: ..." where its reply buttons were, in place, again when
  * it is opened later and after a save and a load.
  */
+@Tag("slow")
 class StopLineAndAnsweredLayoutTest extends SaveScreenHarness {
 
     private static final int[][] WINDOWS = { { 1280, 720 }, { 2560, 1440 } };
