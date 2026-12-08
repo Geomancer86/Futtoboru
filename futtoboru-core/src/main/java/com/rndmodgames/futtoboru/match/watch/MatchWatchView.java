@@ -2275,9 +2275,9 @@ public final class MatchWatchView {
         score.setFontScale(UiTheme.fontScale("subheading"));
         statsContent.add(rule()).growX().height(UiTheme.size("ticker.rule.heavy")).row();
         statsContent.add(title).center().padTop(UiTheme.space("xs")).row();
-        if (fullTime) { // UX-D9a: both clubs, the scorers with minutes, the gate and the referee, names as links
-            statsContent.add(fullTimeSummary()).center().padBottom(UiTheme.space("xs")).row();
-            String extra = extraTimeLine(match, live.homeGoals(), live.awayGoals());
+        if (mode != StatsMode.LIVE) { // MATCH-UX-8: the score, then the scorers with minutes, then the six key stats
+            statsContent.add(breakSummary()).center().padBottom(UiTheme.space("xs")).row();
+            String extra = fullTime ? extraTimeLine(match, live.homeGoals(), live.awayGoals()) : null;
             if (extra != null) { // FIX-ET-WATCH: the extra time played after the whistle, as recorded
                 VisLabel et = new WrapLabel(extra);
                 et.setColor(UiTheme.color("ticker.ink"));
@@ -2328,11 +2328,21 @@ public final class MatchWatchView {
         Log.info(Log.UI_MATCH, "MatchWatchView", mode + " stats shown");
     }
 
+    /** MATCH-UX-8: the break card's head, the score and the scorers with minutes (no gate or referee line) */
+    FullTimeSummary breakSummary() {
+        return fullTimeSummary(false);
+    }
+
     /** UX-D9a: the full-time panel's head (the score, the scorers, the gate and the referee) */
     FullTimeSummary fullTimeSummary() {
+        return fullTimeSummary(true);
+    }
+
+    private FullTimeSummary fullTimeSummary(boolean withGate) {
         int[] shown = shownScore(match, live.homeGoals(), live.awayGoals(), true); // FIX-ET-WATCH: after extra time
         return new FullTimeSummary(homeClub.getName(), awayClub.getName(), shown[0], shown[1],
-                FullTimeSummary.scorersOf(live.events(), surnameOf), gateLine(), crew.referee().name(),
+                FullTimeSummary.scorersOf(live.events(), surnameOf), withGate ? gateLine() : null,
+                withGate ? crew.referee().name() : null,
                 new FullTimeSummary.Links() {
                     @Override
                     public VisLabel club(boolean home, String text) {
@@ -2463,6 +2473,11 @@ public final class MatchWatchView {
         } else {
             int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
             MatchStats stats = MatchStats.fromEvents(live.events(), tally);
+            if (statsMode != StatsMode.LIVE) { // MATCH-UX-8: six key stats; the full table is on the Match Result screen
+                statsBody.add(new BreakStats(stats, year, "ticker.ink", "ticker.ink.soft")).top();
+                menButton.setText(LanguageModLoader.getValue(menButtonKey(menView)));
+                return;
+            }
             statsBody.add(new MatchStatsTable(stats, homeClub.getName(), awayClub.getName(), year, "ticker.ink",
                     "ticker.ink.soft")).top();
             // VIEW-ENGRAVE (D-14): the shot map, the share of the ball and the tallies beside the numbers
@@ -2681,6 +2696,7 @@ public final class MatchWatchView {
     private void layoutScoreboard() {
         float worldW = stage.getViewport().getWorldWidth();
         float worldH = stage.getViewport().getWorldHeight();
+        scoreboard.fitTo(pitchWidth(worldW)); // MATCH-UX-8: never into the ticker column
         scoreboard.pack();
         scoreboard.setPosition(Math.round(scoreboardX(worldW, scoreboard.getWidth())),
                 Math.round(worldH - scoreboard.getHeight() - UiTheme.space("sm")));

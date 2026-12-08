@@ -283,6 +283,10 @@ class MatchWatchCaptureTest extends BaseTest {
             assertTrue(lo.y + strip.getHeight() <= board.getY() + 0.5f, where + ": the strip is under the scoreboard");
             assertTrue(lo.y >= h / 2f, where + ": the strip is in the top half, off the pitch's centre: " + lo.y);
         }
+        // MATCH-UX-8: the scoreboard ends left of the ticker column
+        assertTrue(board.getX() >= -0.5f && board.getX() + board.getWidth() <= colX + 0.5f, where
+                + ": the scoreboard reaches into the ticker column: right edge " + (board.getX() + board.getWidth())
+                + " column " + colX);
         assertTrue(scroll.getHeight() > 0, where + ": the commentary has height");
         Actor stats = (Actor) field(view, "statsPanel");
         if (stats.isVisible()) {
