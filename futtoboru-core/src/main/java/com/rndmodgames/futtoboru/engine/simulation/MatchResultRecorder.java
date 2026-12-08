@@ -131,6 +131,13 @@ public class MatchResultRecorder {
         if (isRecorded(match, homeClub) && isRecorded(match, awayClub)) {
             return; // already recorded
         }
+        // ENG-DARKSTOP: stopped for bad light before the competition lets the score stand: it does not count, the
+        // fixture is replayed (every club alike; the player's club gets the why letter)
+        if (DarkStops.replayDue(game, match)) {
+            DarkStops.voidAndReplay(game, match, homeClub, awayClub,
+                    messageManager != null ? messageManager::deliverMessage : null);
+            return;
+        }
 
         // PT-C02b: why it went so, for both sides, read from the frozen sheets before injuries and condition change
         com.rndmodgames.futtoboru.engine.report.MatchWhy.store(match, homeClub, awayClub);

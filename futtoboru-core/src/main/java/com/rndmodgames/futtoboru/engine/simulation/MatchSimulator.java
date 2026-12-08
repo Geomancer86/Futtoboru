@@ -42,6 +42,8 @@ public class MatchSimulator {
     private final MatchEngine engine;
     /** TRAVEL-01: the travel numbers of the game's data (the code defaults without a database) */
     private final com.rndmodgames.futtoboru.engine.travel.TravelRules travelRules;
+    /** ENG-DARKSTOP: the atmosphere era table of the game's data (the darkness law); null without a database */
+    private final com.rndmodgames.futtoboru.match.ecs.view.AtmosphereEra atmosphere;
 
     /** Draws from the game's random source ({@code game.random()}) with the selected engine. */
     public MatchSimulator(Futtoboru gameInstance) {
@@ -71,6 +73,7 @@ public class MatchSimulator {
         this.engine = engine;
         com.rndmodgames.futtoboru.system.DatabaseLoader db = gameInstance.getDatabase();
         this.travelRules = com.rndmodgames.futtoboru.engine.travel.TravelRules.of(db != null ? db.getGameData() : null);
+        this.atmosphere = db != null && db.getGameData() != null ? db.getGameData().atmosphere() : null;
     }
 
     /** The engine deciding this simulator's results. */
@@ -86,9 +89,17 @@ public class MatchSimulator {
         private final String matchKey;
         private final boolean neutral;
         private final MatchFixture fixture;
+        /** ENG-DARKSTOP: the minute the referee stops it for bad light, 0 = none */
+        private final int darkMinute;
 
         private Prepared(Match match, Club homeClub, Club awayClub, String matchKey, boolean neutral,
                 MatchFixture fixture) {
+            this(match, homeClub, awayClub, matchKey, neutral, fixture, 0);
+        }
+
+        private Prepared(Match match, Club homeClub, Club awayClub, String matchKey, boolean neutral,
+                MatchFixture fixture, int darkMinute) {
+            this.darkMinute = darkMinute;
             this.match = match;
             this.homeClub = homeClub;
             this.awayClub = awayClub;
@@ -111,6 +122,11 @@ public class MatchSimulator {
 
         public MatchFixture fixture() {
             return fixture;
+        }
+
+        /** ENG-DARKSTOP: the minute the referee stops this match for bad light, 0 when it is played out. */
+        public int darkMinute() {
+            return darkMinute;
         }
     }
 
@@ -223,12 +239,21 @@ public class MatchSimulator {
      * the offer was accepted), 0 for every other match, so no seeded result moves unless an exhibition is involved.
      */
     static int abandonMinuteOf(Match match) {
-        return match.getExhibition() != null ? match.getExhibition().abandonAtMinute() : 0;
+        if (match.getExhibition() != null) {
+            return match.getExhibition().abandonAtMinute();
+        }
+        // ENG-DARKSTOP: a played match the referee stopped for bad light is rebuilt to the same minute (watch again)
+        return DarkStops.stopped(match) ? match.getAbandonedAtMinute() : 0;
     }
 
+    /**
+     * The key of the match's streams; ENG-DARKSTOP: the replay of a meeting voided for bad light plays on streams of
+     * its own ({@code "<id>#dark<n>"}), so it is a new match, not the voided one again.
+     */
     static String matchKeyOf(Match match) {
-        return match.getId() != null ? String.valueOf(match.getId())
+        String key = match.getId() != null ? String.valueOf(match.getId())
                 : match.getHomeClubId() + "-" + match.getAwayClubId() + "@" + match.getMatchDateTime();
+        return DarkStops.voids(match) > 0 ? key + "#dark" + DarkStops.voids(match) : key;
     }
 
     /** Simulate a match and generate result: prepare, compute, apply. */
@@ -308,13 +333,19 @@ public class MatchSimulator {
         String groundKey = neutral && match.getVenue() != null ? match.getVenue() : MatchWeather.groundOf(homeClub);
         MatchWeather weather = MatchWeather.of(root,
                 match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null, groundKey);
+        // ENG-DARKSTOP: from the 1889 law the referee may stop a match running into the dark, on its own stream and
+        // before either engine plays, so both stop at the same minute (an exhibition keeps its lamps' minute)
+        int abandon = abandonMinuteOf(match);
+        int dark = abandon > 0 ? 0 : DarkStops.decide(atmosphere, match, homeClub, neutral,
+                neutral ? NeutralVenues.stadiumOf(match, currentGame) : homeClub.getStadium(),
+                root.fork("darkstop:" + matchKey));
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
                 weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules,
-                null, competitionDataId(currentGame, match), abandonMinuteOf(match))
+                null, competitionDataId(currentGame, match), abandon > 0 ? abandon : dark)
                 .withAnachronism(WorldOptions.anachronism(currentGame)).withVenue(neutral ? match.getVenue() : null)
                 .withUnderstanding(homeUnderstanding, awayUnderstanding)
                 .withExhibition(match.getExhibition()); // ENG-SIGHT-a: the lamps' unlit patches
-        return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture);
+        return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture, dark);
     }
 
     /**
@@ -622,8 +653,10 @@ public class MatchSimulator {
                 kicks = kicks == null ? null : kicks.stream().filter(k -> k.minute() < abandon).toList();
             }
             match.setAbandonedAtMinute(abandon);
+            match.setAbandonedWhy(p.darkMinute > 0 ? DarkStops.WHY : null); // ENG-DARKSTOP: the light failed
         } else {
             match.setAbandonedAtMinute(null);
+            match.setAbandonedWhy(null);
         }
         // E-17 (D19-9): every event, compact, for the ticker and the report (null from the instant engine)
         match.setEventLog(outcome.eventLog());
