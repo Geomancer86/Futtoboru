@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 212480,
+  "next": 212484,
   "ids": {
     "continent": {},
     "country": {},
@@ -2475,7 +2475,11 @@
       "nestor-calics-1936": 212476,
       "agustin-kaufmann-1944": 212477,
       "osvaldo-ariel-mansilla-1944": 212478,
-      "silvio-caceres-1937": 212479
+      "silvio-caceres-1937": 212479,
+      "domingo-ramon-puppo-1939": 212480,
+      "oscar-greco-1938": 212481,
+      "raul-fischer-eichler-1944": 212482,
+      "raul-raimondo-1943": 212483
     },
     "region": {},
     "season": {
@@ -2669,11 +2673,13 @@
       "marcelo-reynoso-1937",
       "mario-alfredo-mansilla-1938",
       "mario-marino-1945",
+      "mario-prospitti-1943",
       "mauricio-guerrero-1938",
       "mauricio-muller-1939",
       "mauricio-pons-1943",
       "miguel-chazarreta-1943",
       "miguel-reynoso-1941",
+      "miguel-zanabria-1944",
       "nestor-fabian-bertoni-1942",
       "nestor-navarro-1939",
       "nestor-rojas-1938",
@@ -2682,6 +2688,7 @@
       "nicolas-funes-1938",
       "norberto-luis-fernandez-1937",
       "orlando-olmos-1944",
+      "oscar-aguirre-suarez-1941",
       "oscar-alfredo-dufour-1941",
       "oscar-escobar-1941",
       "oscar-greco-1942",
@@ -2699,6 +2706,7 @@
       "pedro-pablo-gimenez-1916",
       "pedro-pablo-lombardi-1942",
       "pedro-pablo-roldan-1938",
+      "pedro-pablo-zarich-1942",
       "primo-suarez-1940",
       "ramiro-fontana-1939",
       "ramiro-leiva-1945",

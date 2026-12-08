@@ -16725,10 +16725,8 @@
       "luis-gallo-1938",
       "carlos-alberto-paz-1939",
       "oscar-franco-1944",
-      "oscar-aguirre-suarez-1941",
       "carlos-alberto-tapia-1939",
       "carlos-alberto-contreras-1943",
-      "pedro-pablo-zarich-1942",
       "agustin-zubiria-1942",
       "ruben-pachame-1944",
       "domingo-longo-1937",
@@ -16741,7 +16739,9 @@
       "faustino-perez-1938",
       "victor-toledo-1944",
       "ruben-vazquez-1940",
-      "roberto-oscar-leiva-1941"
+      "roberto-oscar-leiva-1941",
+      "oscar-greco-1938",
+      "domingo-ramon-puppo-1939"
     ],
     "notes": "ARG65-07b: a 1966 Primera D entrant (new affiliate), in the world from the 1965 start in no league; generated squad (placeholder). ARG65-03: ground generated (placeholder). ARG65-04: balance 812000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
@@ -16757,20 +16757,12 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "oscar-aguirre-suarez-1941": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "carlos-alberto-tapia-1939": {
         "position": "inside-right",
         "source": "placeholder"
       },
       "carlos-alberto-contreras-1943": {
         "position": "half-back",
-        "source": "placeholder"
-      },
-      "pedro-pablo-zarich-1942": {
-        "position": "centre-forward",
         "source": "placeholder"
       },
       "agustin-zubiria-1942": {
@@ -16824,6 +16816,14 @@
       "roberto-oscar-leiva-1941": {
         "position": "inside-left",
         "source": "placeholder"
+      },
+      "oscar-greco-1938": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "domingo-ramon-puppo-1939": {
+        "position": "centre-forward",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -16842,22 +16842,12 @@
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
-      "oscar-aguirre-suarez-1941": {
-        "tier": 1,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "carlos-alberto-tapia-1939": {
         "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "carlos-alberto-contreras-1943": {
-        "tier": 1,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pedro-pablo-zarich-1942": {
         "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -16923,6 +16913,16 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "roberto-oscar-leiva-1941": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "oscar-greco-1938": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "domingo-ramon-puppo-1939": {
         "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -16939,14 +16939,12 @@
   {
     "club": "pilar-1965",
     "players": [
-      "mario-prospitti-1943",
       "mario-duarte-1944",
       "fermin-quiroga-1939",
       "victor-longo-1940",
       "horacio-luis-mancini-1944",
       "daniel-gimenez-1945",
       "edgardo-medina-1944",
-      "miguel-zanabria-1944",
       "martin-rodriguez-1939",
       "oscar-alfredo-nunez-1943",
       "jorge-vera-1945",
@@ -16958,14 +16956,12 @@
       "oscar-montenegro-1938",
       "pascual-conti-1937",
       "enrique-prieto-1943",
-      "jorge-dominguez-1944"
+      "jorge-dominguez-1944",
+      "raul-raimondo-1943",
+      "raul-fischer-eichler-1944"
     ],
     "notes": "ARG65-07b: a 1966 Primera D entrant (new affiliate), in the world from the 1965 start in no league; generated squad (placeholder). ARG65-03: ground generated (placeholder). ARG65-04: balance 764000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
-      "mario-prospitti-1943": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "mario-duarte-1944": {
         "position": "full-back",
         "source": "placeholder"
@@ -16988,10 +16984,6 @@
       },
       "edgardo-medina-1944": {
         "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "miguel-zanabria-1944": {
-        "position": "full-back",
         "source": "placeholder"
       },
       "martin-rodriguez-1939": {
@@ -17041,14 +17033,17 @@
       "jorge-dominguez-1944": {
         "position": "centre-forward",
         "source": "placeholder"
+      },
+      "raul-raimondo-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "raul-fischer-eichler-1944": {
+        "position": "full-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
-      "mario-prospitti-1943": {
-        "tier": 1,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "mario-duarte-1944": {
         "tier": 1,
         "roles": [],
@@ -17075,11 +17070,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "edgardo-medina-1944": {
-        "tier": 1,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "miguel-zanabria-1944": {
         "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
@@ -17140,6 +17130,16 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "jorge-dominguez-1944": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-raimondo-1943": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "raul-fischer-eichler-1944": {
         "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"

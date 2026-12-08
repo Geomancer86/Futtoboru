@@ -170124,6 +170124,19 @@
     "notes": "Generated filler for rosario-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 79.7 (START65-02)."
   },
   {
+    "id": "domingo-ramon-puppo-1939",
+    "firstName": "Domingo Ramón",
+    "lastName": "Puppo",
+    "born": "1939-07-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-defensores-unidos 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
     "id": "domingo-ramon-ricci-1939",
     "firstName": "Domingo Ramón",
     "lastName": "Ricci",
@@ -474086,19 +474099,6 @@
     "notes": "R-179: 1966 World Cup squad of Switzerland (shirt 22), club as printed 'Lugano'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
-    "id": "mario-prospitti-1943",
-    "firstName": "Mario",
-    "lastName": "Prospitti",
-    "born": "1943-11-11",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
     "id": "mario-ramirez-1865",
     "firstName": "Mario",
     "lastName": "Ramírez",
@@ -494664,19 +494664,6 @@
       "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads"
     ],
     "notes": "R-271: 2010 FIFA World Cup squad of Portugal (shirt 14, MF; club Sporting CP (POR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. R-271: 2010 FIFA World Cup squad of Portugal (shirt 14, MF; club Sporting CP (POR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. R-289: 2014 FIFA World Cup squad of Portugal (shirt 4, MF; club Dynamo Kyiv (UKR) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (same name and birth date). Country in this record is as first staged."
-  },
-  {
-    "id": "miguel-zanabria-1944",
-    "firstName": "Miguel",
-    "lastName": "Zanabria",
-    "born": "1944-09-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
     "id": "migueli-1951",
@@ -522491,19 +522478,6 @@
     "notes": "R-167: 1958 World Cup squad (shirt 10, Paraguay); birth date as printed on the squads page, caps and club as printed."
   },
   {
-    "id": "oscar-aguirre-suarez-1941",
-    "firstName": "Oscar",
-    "lastName": "Aguirre Suárez",
-    "born": "1941-08-17",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for club-atletico-defensores-unidos 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
     "id": "oscar-alejo-claria-1933",
     "firstName": "Oscar Alejo",
     "lastName": "Clariá",
@@ -523219,6 +523193,19 @@
       "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup_squads"
     ],
     "notes": "R-289: 2014 FIFA World Cup squad of Costa Rica (shirt 13, MF; club Herediano (CRC) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "oscar-greco-1938",
+    "firstName": "Oscar",
+    "lastName": "Greco",
+    "born": "1938-01-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-defensores-unidos 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
     "id": "oscar-heisserer-1914",
@@ -538858,19 +538845,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for central-argentino-san-martin-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "pedro-pablo-zarich-1942",
-    "firstName": "Pedro Pablo",
-    "lastName": "Zarich",
-    "born": "1942-09-07",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for club-atletico-defensores-unidos 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
     "id": "pedro-palumbo-1938",
@@ -558834,6 +558808,19 @@
     "notes": "R-344: named in the 2025-26 squad table of deportivo-alaves (https://en.wikipedia.org/wiki/2025%E2%80%9326_Deportivo_Alav%C3%A9s_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read)."
   },
   {
+    "id": "raul-fischer-eichler-1944",
+    "firstName": "Raúl",
+    "lastName": "Fischer Eichler",
+    "born": "1944-01-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
     "id": "raul-florucz-union-saint-gilloise-1865",
     "firstName": "Raul",
     "lastName": "Florucz",
@@ -559275,6 +559262,19 @@
     ],
     "notes": "Generated director tecnico of juventud-unida-san-miguel-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "raul-raimondo-1943",
+    "firstName": "Raúl",
+    "lastName": "Raimondo",
+    "born": "1943-06-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
     "id": "raul-ramon-navarro-paviato-1942",

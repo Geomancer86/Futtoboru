@@ -75,6 +75,88 @@ def write_people(path: Path, people: list):
     write(path, sorted(people, key=lambda p: p["id"]))
 
 
+REPOINT_DIRS = ("seasons", "world", "era")
+
+
+def merged_ids(staging: Path) -> dict:
+    """{dropped id: surviving id} from the applied merges of proposed/dedupe.json whose drop is no longer a staged person,
+    chains (a -> b -> c) followed to the end."""
+    dpath = staging / "proposed" / "dedupe.json"
+    if not dpath.exists():
+        return {}
+    entries = read(dpath)
+    if isinstance(entries, dict):
+        entries = list(entries.get("pairs") or entries.get("dedupe") or entries.get("corrections") or [])
+    staged = {p["id"] for p in read(staging / "people.json")}
+    redirect = {e["drop"]: e["keep"] for e in entries
+                if e.get("applied") and e.get("mode") != "remove-squad-entries-only" and e.get("drop")
+                and e.get("keep") and e["drop"] not in staged and e["drop"] != e["keep"]}
+    out = {}
+    for drop in redirect:
+        pid, seen = drop, set()
+        while pid in redirect and pid not in seen:
+            seen.add(pid)
+            pid = redirect[pid]
+        out[drop] = pid
+    return out
+
+
+def _repoint(node, mapping: dict):
+    """Exact string values and dict keys found in `mapping` are replaced (a list of ids keeps the first of any duplicate it
+    gets; a dict key already holding the kept id keeps its own value). Returns (new node, changed)."""
+    if isinstance(node, str):
+        return (mapping[node], True) if node in mapping else (node, False)
+    if isinstance(node, list):
+        out, changed = [], False
+        for x in node:
+            y, c = _repoint(x, mapping)
+            changed |= c
+            out.append(y)
+        if changed and all(isinstance(x, str) for x in out):
+            out = list(dict.fromkeys(out))
+        return out, changed
+    if isinstance(node, dict):
+        vals, changed = {}, False
+        for k, v in node.items():
+            vals[k], c = _repoint(v, mapping)
+            changed |= c or k in mapping
+        if not changed:
+            return node, False
+        kept = {k for k in node if k not in mapping}  # a key already holding the kept id keeps its own value
+        out = {}
+        for k in node:
+            if k in mapping:
+                if mapping[k] not in kept:
+                    out.setdefault(mapping[k], vals[k])
+            else:
+                out[k] = vals[k]
+        return out, True
+    return node, False
+
+
+def repoint_merged(staging: Path, mapping: dict | None = None, write_files: bool = True) -> list:
+    """Re-point EVERY staging reference (seasons, world, era, the top-level data files and proposed/officials.json; never
+    people.json or the other proposals) of a merged/renamed person id to the id that survives. `mapping` defaults to
+    `merged_ids` (every applied dedupe row). The rename tools (BIRTH65-ID, ARG65-SQ-LINK, DEDUPE65) call it after writing
+    their dedupe rows, so a man renamed for one season is never left dangling in another. Returns the changed files."""
+    mapping = merged_ids(staging) if mapping is None else mapping
+    if not mapping:
+        return []
+    files = [f for d in REPOINT_DIRS for f in sorted((staging / d).rglob("*.json"))]
+    files += [f for f in sorted(staging.glob("*.json")) if f.name != "people.json"]
+    off = staging / "proposed" / "officials.json"
+    if off.exists():
+        files.append(off)
+    changed = []
+    for f in files:
+        data, c = _repoint(read(f), mapping)
+        if c:
+            changed.append(f)
+            if write_files:
+                write(f, data)
+    return changed
+
+
 def union(a: list, b: list) -> list:
     out = list(a)
     out.extend(x for x in b if x not in out)
