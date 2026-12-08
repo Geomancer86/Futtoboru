@@ -2754,6 +2754,22 @@ public final class MatchWatchView {
         return sheetsOverlay.isVisible();
     }
 
+    private final java.util.Map<com.rndmodgames.futtoboru.data.Player, Double> sheetSpreads = new java.util.HashMap<>();
+
+    /** D46: the manager's doubt about the man at a place: none for his own men, the club's view of a stranger otherwise */
+    private double markSpread(boolean home, int slot) {
+        com.rndmodgames.futtoboru.data.Player p = playerOf.apply(MatchEvent.ref(home ? 0 : 1, slot));
+        if (p == null) {
+            return 0;
+        }
+        return sheetSpreads.computeIfAbsent(p, q -> {
+            com.rndmodgames.futtoboru.system.SaveGame save = gameRef.getCurrentGame();
+            return com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, q) ? 0.0
+                    : com.rndmodgames.futtoboru.tables.player.PlayerDetailData.markSpread(
+                            com.rndmodgames.futtoboru.engine.recruitment.Perception.report(save, q, gameRef.random()));
+        });
+    }
+
     /** MATCH-UX-4: the sheets follow the match (a fresh read every ten match seconds), over the pitch above the transport bar */
     private void layoutSheets() {
         if (!sheetsOverlay.isVisible()) {
@@ -2768,7 +2784,7 @@ public final class MatchWatchView {
             sheetsShownAt = at;
             sheetsOverlay.refresh(
                     TeamSheetsOverlay.of(live, match, surnameOf,
-                            (home, place) -> benchSurname(home ? Team.HOME : Team.AWAY, place)),
+                            (home, place) -> benchSurname(home ? Team.HOME : Team.AWAY, place), this::markSpread),
                     homeClub.getName(), awayClub.getName());
         }
         float worldW = stage.getViewport().getWorldWidth();

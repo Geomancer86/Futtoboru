@@ -77,6 +77,27 @@ class TeamSheetsOverlayTest {
     }
 
     @Test
+    void theStarsSpreadFollowsTheObserver() {
+        TeamSheetsOverlay.Source doubtful = new TeamSheetsOverlay.Source() {
+            @Override public boolean present(boolean home, int slot) { return slot == 0; }
+            @Override public String name(boolean home, int slot) { return "X"; }
+            @Override public String place(boolean home, int slot) { return "position_abbr_goalkeeper"; }
+            @Override public double condition(boolean home, int slot) { return 1; }
+            @Override public double mark(boolean home, int slot) { return 6.5; }
+            @Override public String substitute(boolean home, int slot) { return null; }
+            @Override public double spread(boolean home, int slot) { return home ? 0 : 6; }
+        };
+        TeamSheetsOverlay.Row own = TeamSheetsOverlay.rows(doubtful, true).get(0);
+        TeamSheetsOverlay.Row theirs = TeamSheetsOverlay.rows(doubtful, false).get(0);
+        PerceptionStars.Rating exact = PlayerDetailData.careerStars(own.mark(), own.spread());
+        PerceptionStars.Rating wide = PlayerDetailData.careerStars(theirs.mark(), theirs.spread());
+        PerceptionStars.Rating mild = PlayerDetailData.careerStars(theirs.mark(), 2);
+        assertTrue(exact.exact(), "his own man at his own judgement: exact stars");
+        assertTrue(wide.hi() - wide.lo() > mild.hi() - mild.lo() && !wide.exact(), "a poorer view is a wider range");
+        assertEquals(0.0, TeamSheetsOverlay.rows(PLAIN, true).get(0).spread(), "a plain source knows every man");
+    }
+
+    @Test
     void conditionFallsOverTheMatch() {
         EcsMatchInput input = new EcsMatchInput("m1", new UniformPitch(Surface.DRY, PitchConditions.DRY));
         EcsMatchEngine.Live live = new EcsMatchEngine().start(input, RandomSource.seeded(1888L).fork("match:m1"));

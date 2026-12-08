@@ -29,7 +29,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 /**
  * MATCH-UX-4: the live team sheets of the ECS watch screen (key T, and a button in the dock): both XIs over the pitch,
  * a row a man: his name, his place, a condition bar and his match rating so far as a word and 1-5 stars (D46: the
- * mark everyone at the ground sees, so exact stars), the substitute marked on the man he replaced. The rows come from a
+ * mark everyone at the ground sees, the spread follows the observer, PerceptionStars), the substitute marked on the man he replaced. The rows come from a
  * {@link Source} (the live match in the game, a plain list in tests); the view refreshes the overlay as the match runs.
  * Read only: nothing is drawn from the match's random source.
  */
@@ -67,10 +67,22 @@ public final class TeamSheetsOverlay extends VisTable {
 
         /** the surname of the substitute now playing in his place; null when none */
         String substitute(boolean home, int slot);
+
+        /**
+         * D46: the observer's doubt about this man's marks, in attribute points either side (0 = he knows him fully, his
+         * own men; the club's view of a stranger otherwise, {@code PlayerDetailData.markSpread})
+         */
+        default double spread(boolean home, int slot) {
+            return 0;
+        }
     }
 
     /** One row of a side: what the overlay shows of one man. */
-    public record Row(String name, String place, double condition, double mark, String substitute) {
+    public record Row(String name, String place, double condition, double mark, String substitute, double spread) {
+        public Row(String name, String place, double condition, double mark, String substitute) {
+            this(name, place, condition, mark, substitute, 0);
+        }
+
         /** a substitute has come on for this man */
         public boolean subbed() {
             return substitute != null;
@@ -98,7 +110,7 @@ public final class TeamSheetsOverlay extends VisTable {
         for (int slot = 0; slot < TeamShape.SLOTS; slot++) {
             if (source.present(home, slot)) {
                 out.add(new Row(source.name(home, slot), source.place(home, slot), source.condition(home, slot),
-                        source.mark(home, slot), source.substitute(home, slot)));
+                        source.mark(home, slot), source.substitute(home, slot), source.spread(home, slot)));
             }
         }
         return out;
@@ -148,7 +160,7 @@ public final class TeamSheetsOverlay extends VisTable {
                     .height(UiTheme.size("condition.bar.h")).padLeft(UiTheme.space("xs")).padRight(UiTheme.space("xs"));
             if (r.mark() > 0) {
                 t.add(PerceptionCard.verdict(LanguageModLoader.getValue(PlayerDetailData.markWord(r.mark()).key()),
-                        PlayerDetailData.markStars(r.mark()), null, false)).left();
+                        PlayerDetailData.careerStars(r.mark(), r.spread()), null, false)).left();
             } else {
                 t.add(new WrapLabel("")).left();
             }
@@ -214,6 +226,12 @@ public final class TeamSheetsOverlay extends VisTable {
      */
     public static Source of(EcsMatchEngine.Live live, Match match, IntFunction<String> surnameOf,
             BiFunction<Boolean, Integer, String> benchName) {
+        return of(live, match, surnameOf, benchName, (home, slot) -> 0.0);
+    }
+
+    /** As above; {@code spreadOf} is the observer's doubt about the man at a side's place ({@link Source#spread}) */
+    public static Source of(EcsMatchEngine.Live live, Match match, IntFunction<String> surnameOf,
+            BiFunction<Boolean, Integer, String> benchName, BiFunction<Boolean, Integer, Double> spreadOf) {
         TeamSheet homeSheet = match.getHomeSheet();
         TeamSheet awaySheet = match.getAwaySheet();
         MatchRatings ratings = MatchRatings.fromEvents(live.events(), positions(homeSheet), positions(awaySheet),
@@ -249,6 +267,12 @@ public final class TeamSheetsOverlay extends VisTable {
             @Override
             public double mark(boolean home, int slot) {
                 return ratings.rating(home, slot);
+            }
+
+            @Override
+            public double spread(boolean home, int slot) {
+                Double d = spreadOf.apply(home, slot);
+                return d == null ? 0 : d;
             }
 
             @Override
