@@ -18585,6 +18585,18 @@
     "notes": "Generated filler for club-atletico-acassuso 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "alberto-j-armando-1900",
+    "firstName": "Alberto J.",
+    "lastName": "Armando",
+    "born": "1900",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors"
+    ],
+    "notes": "President of the comision directiva of boca-juniors at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors ('Alberto J. Armando', 1960 to 1980); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1900: placeholder (D30). Source note: Single es Wikipedia list; years only. The page also notes Miguel Zappino (1960-1973) beside the entry."
+  },
+  {
     "id": "alberto-j-benitez-1865",
     "firstName": "Alberto J.",
     "lastName": "Benítez",
@@ -258440,19 +258452,6 @@
     "notes": "R-202: 1978 FIFA World Cup squad of Mexico (shirt 18), club as printed 'Atlante'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
   },
   {
-    "id": "gerardo-marino-1914",
-    "firstName": "Gerardo",
-    "lastName": "Marino",
-    "born": "1914",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of san-lorenzo-de-almagro 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "gerardo-martino-1962",
     "firstName": "Gerardo",
     "lastName": "Martino",
@@ -287708,19 +287707,6 @@
     "notes": "Generated filler for leandro-n-alem-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 57.0 (START65-02)."
   },
   {
-    "id": "hector-hugo-duarte-1919",
-    "firstName": "Héctor Hugo",
-    "lastName": "Duarte",
-    "born": "1919",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of velez-sarsfield 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "hector-hugo-gimenez-1943",
     "firstName": "Héctor Hugo",
     "lastName": "Giménez",
@@ -295504,6 +295490,18 @@
       "https://en.wikipedia.org/wiki/2013_Copa_Libertadores_Finals"
     ],
     "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2013 (Olimpia as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "herminio-sande-1922",
+    "firstName": "Herminio",
+    "lastName": "Sande",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+    ],
+    "notes": "President of the comision directiva of club-atletico-independiente at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente ('Herminio Sande', 1964 to 1966); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1922: placeholder (D30). Source note: Single es Wikipedia list; years only."
   },
   {
     "id": "hermogenes-1908",
@@ -314663,6 +314661,18 @@
       "https://www.rsssf.org/tablesa/arg1897.html"
     ],
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Named in the RSSSF 1896 announced line-ups (round 11, Lomas Academy v Retiro Athletic, 11 Jul 1896). Lomas Academy 1896, Lanus 1897."
+  },
+  {
+    "id": "italo-pedro-gimenez-1903",
+    "firstName": "Ítalo Pedro",
+    "lastName": "Giménez",
+    "born": "1903",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Colón"
+    ],
+    "notes": "President of the comision directiva of colon-santa-fe at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Colón ('Ítalo Pedro Giménez', febrero de 1964 to 23 de junio de 1970); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1903: placeholder (D30). Source note: Single es Wikipedia list (entry 32)."
   },
   {
     "id": "itay-shechter-1987",
@@ -402673,19 +402683,6 @@
     "generated": true
   },
   {
-    "id": "jorge-contreras-1921",
-    "firstName": "Jorge",
-    "lastName": "Contreras",
-    "born": "1921",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of racing-club-avellaneda 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "jorge-cordova-1865",
     "firstName": "Jorge",
     "lastName": "Córdova",
@@ -404542,6 +404539,18 @@
       "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads"
     ],
     "notes": "R-167: 1958 World Cup squad (shirt 18, Brazil); birth date as printed on the squads page, caps and club as printed."
+  },
+  {
+    "id": "jose-amalfitani-1909",
+    "firstName": "José",
+    "lastName": "Amalfitani",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+    ],
+    "notes": "President of the comision directiva of velez-sarsfield at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield ('José Amalfitani', 1941 to 1969); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1909: placeholder (D30). Source note: Single es Wikipedia list; years only."
   },
   {
     "id": "jose-amarilla-1865",
@@ -407254,19 +407263,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for centro-espanol-villa-sarmiento-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 48.1 (START65-02)."
-  },
-  {
-    "id": "jose-luis-palacios-1902",
-    "firstName": "José Luis",
-    "lastName": "Palacios",
-    "born": "1902",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of club-atletico-independiente 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "jose-luis-panizo-1922",
@@ -538578,19 +538574,6 @@
     "notes": "Generated filler for club-almirante-brown 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 67.1 (START65-02)."
   },
   {
-    "id": "pedro-pablo-gimenez-1916",
-    "firstName": "Pedro Pablo",
-    "lastName": "Giménez",
-    "born": "1916",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of colon-santa-fe 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "pedro-pablo-leon-1943",
     "firstName": "Pedro Pablo",
     "lastName": "León",
@@ -567326,6 +567309,18 @@
       "https://es.wikipedia.org/wiki/Copa_Libertadores_1970"
     ],
     "notes": "R-184: printed in Copa Libertadores 1970 final, first leg; no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
+  },
+  {
+    "id": "ricardo-soriva-1922",
+    "firstName": "Ricardo",
+    "lastName": "Soriva",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+    ],
+    "notes": "President of the comision directiva of san-lorenzo-de-almagro at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro ('Ricardo Soriva', 1963 to 1965); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1922: placeholder (D30). Source note: Printed 1963/1965; years only, so the end date inside 1965 is unknown."
   },
   {
     "id": "ricardo-suarez-1923",
@@ -603020,6 +603015,18 @@
     "notes": "R-343: first-team squad of 2025 printed on the season page (club argentinos-juniors), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
   },
   {
+    "id": "santiago-saccol-1899",
+    "firstName": "Santiago",
+    "lastName": "Saccol",
+    "born": "1899",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+    ],
+    "notes": "President of the comision directiva of racing-club-avellaneda at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club ('Santiago Saccol', 1964 to 1967); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1899: placeholder (D30). Source note: Single es Wikipedia list; years only."
+  },
+  {
     "id": "santiago-salfate-1912",
     "firstName": "Santiago",
     "lastName": "Salfate",
@@ -628867,19 +628874,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
-  },
-  {
-    "id": "teodoro-martinez-1920",
-    "firstName": "Teodoro",
-    "lastName": "Martínez",
-    "born": "1920",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated president of the comision directiva of boca-juniors 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "teodoro-medina-1942",

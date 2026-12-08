@@ -6,7 +6,8 @@ Staging only; reads `proposed/club_strength_1965.json` (strength band), `propose
 (Argentine director tecnico rows) and the 1965 editions of `seasons/1965/season.json`. For each of the 80 clubs it writes:
   * a director tecnico: the sourced man of RP-17a/b whose printed years cover 1965 (person by name as printed, a NEW
     person record with an estimated birth year, never matched to an existing person on name + year); else a generated man;
-  * a comision directiva president: always generated (RP-17b prints none for Argentina), from the game's Argentine pool (core/names, RG-1b);
+  * a comision directiva president: generated from the game's Argentine pool (core/names, RG-1b), then swapped by
+    `apply_presidents` (PR-01a) for the real man of a staged `chairmen_*.json` `presidente` row whose printed years cover 1965;
   * a ground (generated, capacity + floodlight flag by band; `grounds.json` and the squad row's `ground`);
   * money in m$n (`ars-mn`): opening balance, annual wage bill and socio count by band, in `proposed/club_setup_ARG65-03.json`.
 Every generated value is `placeholder` (D30) with a source tag. A man sourced for 1966 only is no evidence for 1965 (as in
@@ -90,6 +91,67 @@ def sourced_managers(proposed: Path = PROPOSED, clubs=None) -> dict:
             if c not in out or _years(r["from"])[-1] >= _years(out[c]["from"])[-1]:
                 out[c] = r
     return out
+
+
+def sourced_presidents(proposed: Path = PROPOSED, clubs=None) -> tuple:
+    """PR-01a: (club -> the staged `presidente` row whose printed years cover 1965, conflicts: club -> its rows).
+    A row covers 1965 only when its printed `from` is <= 1965 AND its printed `to` is >= 1965: a start year with no end
+    year does not cover. Two covering rows naming different men disagree: neither is taken, the club is listed."""
+    found = {}
+    for path in sorted(proposed.glob("chairmen_*.json")):
+        for r in _read(path)["rows"]:
+            c = r.get("club")
+            if (clubs is not None and c not in clubs) or r.get("role") != "presidente" or not r.get("name"):
+                continue
+            f, t = _years(r.get("from")), _years(r.get("to"))
+            if not f or not t or f[-1] > YEAR or t[-1] < YEAR:
+                continue
+            found.setdefault(c, []).append(r)
+    out, conflicts = {}, {}
+    for c, rows in found.items():
+        if len({r["name"].strip().lower() for r in rows}) > 1:
+            conflicts[c] = rows
+        else:
+            out[c] = rows[0]
+    return out, conflicts
+
+
+def apply_presidents(staging: Path = STAGING, write: bool = True) -> dict:
+    """PR-01a: swap a club's generated comision president for the real man of a staged `presidente` row covering 1965
+    (a NEW person by name as printed, estimated birth year, never matched to an existing man on name + year). The
+    generated president leaves staging people (the pack build then retires his number). A second run changes nothing."""
+    people = _read(staging / "people.json")
+    by_id = {p["id"]: p for p in people}
+    taken = set(by_id)
+    core_people = fill_squad.CORE / "people.json"
+    if core_people.exists():
+        taken |= {p["id"] for p in _read(core_people)}
+    setup_path = staging / "proposed" / SETUP
+    setup = _read(setup_path)
+    sourced, conflicts = sourced_presidents(staging / "proposed", {r["club"] for r in setup})
+    changed = {}
+    for row in setup:
+        r = sourced.get(row["club"])
+        if not r or row["presidentSource"].get("kind") == "sourced":
+            continue
+        first, last = split_name(r["name"].strip())
+        rng = random.Random(f"fill_arg65_presidents|{row['club']}|{SEED}")
+        born = YEAR - rng.randint(42, 66)
+        note = (f"President of the comision directiva of {row['club']} at the 1965 start as printed by {r['source'][0]} "
+                f"('{r['name']}', {r.get('from')} to {r.get('to')}); new person by name as printed, never matched to an "
+                f"existing man on name + year (PR-01a). Birth year estimated {born}: placeholder (D30).")
+        if r.get("note"):
+            note += f" Source note: {r['note']}"
+        p = _new_person(taken, first, last, born, note, list(r["source"]), False)
+        people = [x for x in people if x["id"] != row["president"]] + [p]
+        row["president"] = p["id"]
+        row["presidentSource"] = {"kind": "sourced", "from": r.get("from"), "to": r.get("to"), "sources": list(r["source"]),
+                                  "confidence": r.get("confidence", "single-source")}
+        changed[row["club"]] = p["id"]
+    if write and changed:
+        st.write_people(staging / "people.json", people)
+        st.write(setup_path, setup)
+    return {"changed": changed, "conflicts": conflicts}
 
 
 def split_name(printed: str) -> tuple:
@@ -204,6 +266,8 @@ def main(argv=None) -> int:
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     res = build(write=not a.dry_run)
+    pres = apply_presidents(write=not a.dry_run)
+    print(f"PR-01a: {len(pres['changed'])} real presidents ({', '.join(pres['changed'])}); conflicts: {sorted(pres['conflicts'])}")
     srcd = sum(1 for r in res.values() if r["managerSource"]["kind"] == "sourced")
     print(f"{len(res)} clubs: {srcd} sourced DTs, {len(res) - srcd} generated; bands "
           + ", ".join(f"{b[0]}={sum(1 for r in res.values() if r['band'] == b[0])}" for b in BANDS))
