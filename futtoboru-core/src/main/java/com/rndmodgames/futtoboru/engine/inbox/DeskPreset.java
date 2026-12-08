@@ -45,10 +45,30 @@ public enum DeskPreset {
             "trainer-applicants", DelegationPolicy.ROLE_COMMITTEE,
             "tabled-motion", DelegationPolicy.ROLE_COMMITTEE,
             "press-reporter", DelegationPolicy.ROLE_COMMITTEE,
+            "committee-question", DelegationPolicy.ROLE_COMMITTEE)),
+    /**
+     * POL-18: the manager's desk of a club on the manager rung: the clerical letters go to the post that would hold
+     * them (the committee man, the trainer); the manager keeps discipline, his men's requests, injuries, the eleven
+     * and the committee's own business.
+     */
+    MANAGER("manager", Map.of(
+            "recruitment", DelegationPolicy.ROLE_TRAINER,
+            "friendly-invitation", DelegationPolicy.ROLE_COMMITTEE,
+            "supporters-petition", DelegationPolicy.ROLE_COMMITTEE,
+            "trainer-applicants", DelegationPolicy.ROLE_COMMITTEE,
+            "press-reporter", DelegationPolicy.ROLE_COMMITTEE,
             "committee-question", DelegationPolicy.ROLE_COMMITTEE));
 
     /** the desk preset of a new career (D57 Q-G2) */
     public static final DeskPreset DEFAULT = SECRETARY;
+
+    /**
+     * POL-18: the preset a career starts on when nobody picked one: the manager's desk for a club on the manager rung
+     * ({@code ClubRoles.MANAGER}, the club's latched rung, no era literal), else the default.
+     */
+    public static DeskPreset forRung(String rung) {
+        return com.rndmodgames.futtoboru.engine.club.ClubRoles.MANAGER.equals(rung) ? MANAGER : DEFAULT;
+    }
 
     /** the key of the chosen preset in {@link SaveGame#getWorld()} */
     public static final String WORLD_KEY = "deskPreset";

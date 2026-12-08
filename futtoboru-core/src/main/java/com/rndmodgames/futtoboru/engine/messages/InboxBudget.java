@@ -82,6 +82,9 @@ public final class InboxBudget {
         if (m == null) {
             return true;
         }
+        if (com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.MSG_RIVAL.equals(m.getMessageType())) {
+            return false; // POL-18: a rival's trainer change is news (a JOB letter by category), one per club: it folds
+        }
         if (Boolean.TRUE.equals(m.getNeedsReply()) || Boolean.TRUE.equals(m.getIsMandatory())
                 || m.getPriority() == MessagePriority.URGENT || m.getCategory() == MessageCategory.JOB
                 || m.wasDelegated()) {
@@ -176,10 +179,18 @@ public final class InboxBudget {
     static String digestBody(SaveGame game, Message digest) {
         List<Message> folded = foldedInto(game, digest);
         StringBuilder body = new StringBuilder(LanguageModLoader.getValue("inbox_digest_intro"));
+        int rivals = 0;
         for (Message m : folded) {
+            if (com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.MSG_RIVAL.equals(m.getMessageType())) {
+                rivals++; // POL-18: one line for all the rivals' trainer changes of the week
+                continue;
+            }
             String title = m.getTitle() != null ? m.getTitle() : LanguageModLoader.getValue("inbox_no_title");
             body.append('\n').append(LanguageModLoader.format("inbox_digest_line",
                     GameFormat.mediumDate(m.getMessageTime()), title));
+        }
+        if (rivals > 0) {
+            body.append('\n').append(LanguageModLoader.format("inbox_digest_rivals", rivals));
         }
         // RES-01: the second eleven's results of the week, one line each (never a letter per match)
         Club club = game.getCurrentClub();

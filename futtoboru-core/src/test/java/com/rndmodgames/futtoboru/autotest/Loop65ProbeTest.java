@@ -86,6 +86,7 @@ class Loop65ProbeTest extends BaseTest {
             n++;
             LocalDate sunday = monday.plusDays(6);
             int[] c = new int[3];
+            Map<String, Integer> quiet = new TreeMap<>();
             for (Message m : run.game.getAllMessages()) {
                 if (m == null || m.getMessageTime() == null || m.getFoldedInto() != null) {
                     continue;
@@ -104,6 +105,7 @@ class Loop65ProbeTest extends BaseTest {
                     c[1]++;
                 } else {
                     c[2]++;
+                    quiet.merge(String.valueOf(m.getMessageType()), 1, Integer::sum);
                 }
             }
             for (int i = 0; i < 3; i++) {
@@ -111,6 +113,9 @@ class Loop65ProbeTest extends BaseTest {
             }
             LINES.add(String.format("LOOP-65 %s wk%d (%s): %d decisions, %d replies, %d read-only", name, n, monday, c[0],
                     c[1], c[2]));
+            if (c[2] > 30) {
+                LINES.add("LOOP-65 " + name + " wk" + n + " read-only by type: " + quiet);
+            }
             assertTrue(c[0] >= 0 && c[1] >= 0 && c[2] >= 0);
         }
         LINES.add(String.format("LOOP-65 %s total over %d League weeks: %d decisions, %d replies, %d read-only", name, n,
