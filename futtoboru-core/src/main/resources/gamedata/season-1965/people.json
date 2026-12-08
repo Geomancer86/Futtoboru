@@ -12328,6 +12328,18 @@
     "notes": "Generated filler for luz-y-fuerza-villa-udaondo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 25.3 (START65-02)."
   },
   {
+    "id": "jose-maria-casullo-1911",
+    "firstName": "José María",
+    "lastName": "Casullo",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "notes": "Director tecnico of rosario-central from 26/09/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José María Casullo', 26/09/1965 to 19/12/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1911: placeholder (D30). VERIFY-STAFF65: identity checked on https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Casullo (born Rosario; coached Rosario Central again in 1965), but the page prints no birth date (infobox 'siglo XX'): birth year stays the placeholder."
+  },
+  {
     "id": "jose-paflik-u",
     "firstName": "José",
     "lastName": "Paflik",
@@ -15951,6 +15963,20 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-atletico-atlanta 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 74.7 (START65-02)."
+  },
+  {
+    "id": "nestor-rossi-1925",
+    "firstName": "Néstor",
+    "lastName": "Rossi",
+    "born": "1925-05-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atl%C3%A9tico_Boca_Juniors",
+      "https://es.wikipedia.org/wiki/N%C3%A9stor_Ra%C3%BAl_Rossi"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia). VERIFY-STAFF65: also the Boca Juniors director tecnico 18 de abril de 1965 to 2 de octubre de 1966 (Anexo link 'Néstor_Raúl_Rossi' = es article 'Néstor Raúl Rossi', born Buenos Aires, 10 de mayo de 1925: same full date as the River Plate squad page). Old placeholder ids nestor-rossi-1911 and nestor-rossi-1916 alias here."
   },
   {
     "id": "nestor-ruiz-1938",
@@ -23113,6 +23139,19 @@
     "notes": "Generated filler for estudiantes-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 77.2 (START65-02)."
   },
   {
+    "id": "victor-hugo-bagnulo-1915",
+    "firstName": "Víctor Hugo",
+    "lastName": "Bagnulo",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central",
+      "https://es.wikipedia.org/wiki/Hugo_Bagnulo"
+    ],
+    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Hugo_Bagnulo), which lists him as Rosario Central coach in 1965; Víctor Hugo Bagnulo Fernández, Montevideo. Two printed readings of the birth disagree on that one page: text '23 de julio de 1915', category 'Nacidos en 1916'. birth_dates_seen: 1915-07-23, 1916. Neither is set as a date: the year 1915 in the id/born is one of the two readings, kept as a placeholder (D30). Old id victor-hugo-bagnulo-1919 had no basis."
+  },
+  {
     "id": "victor-hugo-bruno-1944",
     "firstName": "Víctor Hugo",
     "lastName": "Bruno",
@@ -26893,44 +26932,5 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
     ],
     "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jose-maria-casullo-1911",
-    "firstName": "José María",
-    "lastName": "Casullo",
-    "born": "1911",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
-    ],
-    "notes": "Director tecnico of rosario-central from 26/09/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José María Casullo', 26/09/1965 to 19/12/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1911: placeholder (D30). VERIFY-STAFF65: identity checked on https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Casullo (born Rosario; coached Rosario Central again in 1965), but the page prints no birth date (infobox 'siglo XX'): birth year stays the placeholder."
-  },
-  {
-    "id": "victor-hugo-bagnulo-1915",
-    "firstName": "Víctor Hugo",
-    "lastName": "Bagnulo",
-    "born": "1915",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central",
-      "https://es.wikipedia.org/wiki/Hugo_Bagnulo"
-    ],
-    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Hugo_Bagnulo), which lists him as Rosario Central coach in 1965; Víctor Hugo Bagnulo Fernández, Montevideo. Two printed readings of the birth disagree on that one page: text '23 de julio de 1915', category 'Nacidos en 1916'. birth_dates_seen: 1915-07-23, 1916. Neither is set as a date: the year 1915 in the id/born is one of the two readings, kept as a placeholder (D30). Old id victor-hugo-bagnulo-1919 had no basis."
-  },
-  {
-    "id": "nestor-rossi-1925",
-    "firstName": "Néstor",
-    "lastName": "Rossi",
-    "born": "1925-05-10",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads",
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atl%C3%A9tico_Boca_Juniors",
-      "https://es.wikipedia.org/wiki/N%C3%A9stor_Ra%C3%BAl_Rossi"
-    ],
-    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia). VERIFY-STAFF65: also the Boca Juniors director tecnico 18 de abril de 1965 to 2 de octubre de 1966 (Anexo link 'Néstor_Raúl_Rossi' = es article 'Néstor Raúl Rossi', born Buenos Aires, 10 de mayo de 1925: same full date as the River Plate squad page). Old placeholder ids nestor-rossi-1911 and nestor-rossi-1916 alias here."
   }
 ]
