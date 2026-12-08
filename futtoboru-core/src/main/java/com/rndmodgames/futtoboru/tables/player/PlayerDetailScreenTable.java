@@ -159,6 +159,13 @@ public class PlayerDetailScreenTable extends VisTable {
             // WHYNOT (2026-12-03 playtest): say quickly whether the club may sign him, and if not why (read-only)
             contentTable.row();
             contentTable.add(signingWhyNotCard(save, shown)).left().top().growX().pad(UiTheme.space("xs"));
+            // GP-01b: the bid form: offer a fee for any registered man of another club
+            VisTable bid = com.rndmodgames.futtoboru.tables.recruitment.BidForm.form(save, save.getCurrentClub(), shown,
+                    save.getGameDate(), () -> updateDynamicComponents(shown));
+            if (bid != null) {
+                contentTable.row();
+                contentTable.add(Cards.wrap(bid)).left().top().growX().pad(UiTheme.space("xs"));
+            }
             return;
         }
 
@@ -217,6 +224,29 @@ public class PlayerDetailScreenTable extends VisTable {
         card.add(line).left().top().width(UiTheme.size("col.wide"));
         return Cards.wrap(card);
     }
+
+    /** GP-01a: "Asking price: Everton value him at £45,000: ..." (or "will not sell"), or null for a man of no club */
+    private static VisLabel askingPriceLine(com.rndmodgames.futtoboru.system.SaveGame save, Player man) {
+        Long clubId = man != null && man.getPerson() != null ? man.getPerson().getCurrentClubId() : null;
+        com.rndmodgames.futtoboru.data.Club club = clubId != null && save != null ? save.getClubById(clubId) : null;
+        java.time.LocalDate day = club != null && save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
+        if (club == null || day == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.engine.recruitment.AskingPrice.Ask a =
+                com.rndmodgames.futtoboru.engine.recruitment.AskingPrice.of(save, club, man, day);
+        if (a.why() == null) {
+            return null;
+        }
+        VisLabel l = new WrapLabel(LanguageModLoader.format("gp01a_label_line", a.why()));
+        l.setWrap(true);
+        l.setColor(UiTheme.color(a.willNotSell() ? "state.negative" : "text.secondary"));
+        l.setName(ASKING_PRICE_NAME);
+        return l;
+    }
+
+    /** GP-01a: the name of the asking-price line (headless tests) */
+    public static final String ASKING_PRICE_NAME = "asking-price";
 
     /**
      * Build player information section
@@ -465,6 +495,12 @@ public class PlayerDetailScreenTable extends VisTable {
             contractTable.add(new WrapLabel(LanguageModLoader.getValue(
                     com.rndmodgames.futtoboru.data.ContractType.labelKey(contract.getContractType())))).left();
             contractTable.row();
+            // GP-01a: what his club would ask for him (the same price AI clubs read), or why it will not sell
+            VisLabel ask = askingPriceLine(futtoboru.getSession().getGame(), currentPlayer);
+            if (ask != null) {
+                contractTable.add(ask).left().colspan(2).width(UiTheme.size("col.wide"));
+                contractTable.row();
+            }
 
             if (contract.getSeason() != null) {
                 contractTable.add(Cards.dim(LanguageModLoader.getValue("player_contract_season"))).left().width(UiTheme.size("col.label"));

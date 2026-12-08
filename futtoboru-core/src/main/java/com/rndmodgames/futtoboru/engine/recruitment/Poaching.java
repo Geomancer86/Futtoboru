@@ -90,6 +90,7 @@ public final class Poaching {
                 approach(game, now, root);
             }
             approachesBetweenClubs(game, now, root);
+            AiOffers.weekly(game, now, root); // GP-01c: open-market bids, the player's men included
         }
         prune(game, day);
     }
@@ -153,6 +154,9 @@ public final class Poaching {
             men.removeIf(m -> !canPay(game, rival, (int) Math.ceil(Math.max(1,
                     ContractBand.shillings(homes.get(m.getId()).getContractForPlayer(m.getId()).getWeeklyWage()))
                     * RAISE_MIN), day));
+            // GP-01a (D31): the asking price the player's screens show: never a man his club will not sell, nor one
+            // whose price the club cannot pay (no fee asked: unchanged)
+            men.removeIf(m -> !AskingPrice.aiMayBuy(game, rival, homes.get(m.getId()), m, day));
             if (men.isEmpty()) {
                 continue;
             }
@@ -267,6 +271,18 @@ public final class Poaching {
         // TRF-05: a listed man whose appeal was heard goes at the tribunal's fee, no draw
         com.rndmodgames.futtoboru.data.PlayerContract held = own != null && p.getId() != null
                 ? own.getContractForPlayer(p.getId()) : null;
+        // GP-01b: an AI club's offer is read from the man's asking price and meets the same haggle as the player's bid
+        Integer asked = game != null && own != null && (held == null || held.getTribunalFeePence() == null)
+                ? OpenBid.aiFee(game, rival, own, p, day, root) : null;
+        if (asked != null && own != null && game != null) {
+            if (asked < 0) {
+                return -1;
+            }
+            if (TransferMoney.crossed(rival, own) && TransferFees.overCap(rival, own, asked, day)) {
+                return -1;
+            }
+            return TransferFees.affords(rival, weeklyPence, asked) ? asked : -1;
+        }
         int fee = held != null && held.getTribunalFeePence() != null ? held.getTribunalFeePence()
                 : TransferFees.openingFeePence(rival, p.getId(),
                         com.rndmodgames.futtoboru.engine.finances.BookMoney.enginePence(rival, weeklyPence), day, root);
@@ -590,6 +606,10 @@ public final class Poaching {
         LocalDate today = now.toLocalDate();
         for (Approach a : new ArrayList<>(game.getApproaches())) {
             if (!a.isOpen() || a.getDue() == null || a.getDue().toLocalDate().isAfter(today)) {
+                continue;
+            }
+            if (a.isOffer()) {
+                AiOffers.due(game, a, now); // GP-01c: a bid the secretary let go is accepted, else it lapses
                 continue;
             }
             Club own = game.getClubById(a.getOwnClub());

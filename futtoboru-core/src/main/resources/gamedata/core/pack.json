@@ -191,6 +191,7 @@
     "training/tuning.json",
     "training/weeks.json",
     "transfers/markets.json",
+    "transfers/fee_models.json",
     "transfers/anchors.json",
     "travel/tuning.json",
     "youth/intake.json"
