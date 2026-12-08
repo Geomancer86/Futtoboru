@@ -149,14 +149,14 @@
       "roberto-jesus-puppo-1937",
       "jorge-antonio-coch-recalde-1947",
       "jose-malleo-1944",
-      "jose-diez-u",
+      "jose-diez-1942",
       "ricardo-ulrich-u",
       "abel-vieitez-u",
       "galdino-luraschi-u",
-      "marcelo-etchegaray-u",
+      "marcelo-etchegaray-1935",
       "raul-perez-u",
       "modesto-benitez-u",
-      "alberto-mariotti-u",
+      "alberto-mariotti-1935-2",
       "hugo-dambrosio-u",
       "raul-stanich-u",
       "juan-valentino-u",
@@ -187,7 +187,7 @@
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Oscar_Anselmo_Ramos"
       },
-      "jose-diez-u": {
+      "jose-diez-1942": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -203,7 +203,7 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "marcelo-etchegaray-u": {
+      "marcelo-etchegaray-1935": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -215,7 +215,7 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "alberto-mariotti-u": {
+      "alberto-mariotti-1935-2": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -263,22 +263,22 @@
       "oscar-calics-1939",
       "mario-chaldu-1942",
       "roberto-zarate-1932",
-      "ediberto-righi-u",
+      "ediberto-righi-1936",
       "nelson-juan-lopez-1941",
-      "adolfo-vazquez-u",
+      "adolfo-vazquez-1936",
       "norberto-santiago-raffo-1939",
       "oscar-villano-u",
       "luis-maidana-u",
       "ezequiel-llanos-u",
       "anacleto-peano-u",
       "francisco-bayo-u",
-      "julio-san-lorenzo-u",
+      "julio-san-lorenzo-1934",
       "francisco-monardez-u",
       "osvaldo-meites-u",
       "pedro-soma-u",
       "rodolfo-blazquez-u",
       "dardo-migoni-u",
-      "jorge-masalis-u",
+      "jorge-masalis-1945",
       "oscar-alvarez-u"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). ARG65-04: balance 12179000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
@@ -303,11 +303,11 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Roberto_Z%C3%A1rate"
       },
-      "ediberto-righi-u": {
+      "ediberto-righi-1936": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "adolfo-vazquez-u": {
+      "adolfo-vazquez-1936": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -331,7 +331,7 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "julio-san-lorenzo-u": {
+      "julio-san-lorenzo-1934": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -355,7 +355,7 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jorge-masalis-u": {
+      "jorge-masalis-1945": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -584,15 +584,15 @@
       "nestor-rambert-1942",
       "jesus-roldan-u",
       "david-carmelo-inigo-1934",
-      "antonio-laginestra-u",
+      "antonio-laginestra-1943",
       "nestor-sanguinetti-u",
       "carlos-ferro-u",
-      "roberto-blanco-u",
+      "roberto-blanco-1938",
       "angel-nardiello-u",
       "hernando-seijo-u",
       "alfredo-gil-u",
       "osvaldo-biaggio-u",
-      "andres-bertolotti-u",
+      "andres-bertolotti-1943",
       "conrado-rabbito-u",
       "alberto-yubatti-u",
       "jorge-ubaldo-traverso-u",
@@ -625,7 +625,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "antonio-laginestra-u": {
+      "antonio-laginestra-1943": {
         "position": "centre-forward",
         "source": "placeholder"
       },
@@ -637,7 +637,7 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "roberto-blanco-u": {
+      "roberto-blanco-1938": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -657,7 +657,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "andres-bertolotti-u": {
+      "andres-bertolotti-1943": {
         "position": "right-wing",
         "source": "placeholder"
       },
@@ -698,10 +698,10 @@
       "francisco-isaac-andrade-casaboza-1936",
       "carlos-timoteo-griguol-1934",
       "roberto-marcelo-salomone-martinez-1944",
-      "jose-luna-u",
+      "jose-luna-1940",
       "juan-carlos-puntorero-1942",
-      "jorge-fernandez-u",
-      "hugo-zarich-u",
+      "jorge-hugo-fernandez-1942",
+      "hugo-zarich-1940",
       "santiago-rico-u",
       "jorge-dominguez-u",
       "roberto-vassallo-u",
@@ -713,7 +713,7 @@
       "sigifredo-collazo-u",
       "ruben-zarate-u",
       "rodolfo-nunez-u",
-      "antonio-cabrera-u"
+      "antonio-cabrera-1943"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). ARG65-04: balance 6367000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
@@ -737,15 +737,11 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Roberto_Salomone"
       },
-      "jose-luna-u": {
+      "jose-luna-1940": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "jorge-fernandez-u": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "hugo-zarich-u": {
+      "hugo-zarich-1940": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -789,8 +785,12 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "antonio-cabrera-u": {
+      "antonio-cabrera-1943": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jorge-hugo-fernandez-1942": {
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "oscar-alejo-claria-1933": {
@@ -827,7 +827,7 @@
       "roberto-brookes-u",
       "juan-arganaraz-u",
       "alberto-cabaleiro-u",
-      "hugo-tedesco-u",
+      "hugo-tedesco-1947",
       "hector-moina-u",
       "justo-ramon-zayas-u"
     ],
@@ -901,7 +901,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "hugo-tedesco-u": {
+      "hugo-tedesco-1947": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -1312,7 +1312,7 @@
       "luis-ciacia-u",
       "lucas-carro-u",
       "osvaldo-gonzalez-u",
-      "mario-pardo-u",
+      "mario-pardo-1943",
       "alfredo-sosa-u",
       "roberto-di-placido-u",
       "carlos-figueroa-u"
@@ -1383,7 +1383,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "mario-pardo-u": {
+      "mario-pardo-1943": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -1413,7 +1413,7 @@
     "club": "newells-old-boys",
     "players": [
       "raul-belen-1931",
-      "roberto-aguirre-u",
+      "roberto-aguirre-1942",
       "alfredo-gironacci-u",
       "juan-fernando-sarrachini-donati-1946",
       "hernan-ramirez-u",
@@ -1429,7 +1429,7 @@
       "miguel-vargas-u",
       "raul-soligo-u",
       "ricardo-vizzo-u",
-      "angel-cabrera-u",
+      "angel-cabrera-1939",
       "roberto-carranza-u",
       "segundo-molina-u"
     ],
@@ -1443,7 +1443,7 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Bel%C3%A9n"
       },
-      "roberto-aguirre-u": {
+      "roberto-aguirre-1942": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -1503,7 +1503,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "angel-cabrera-u": {
+      "angel-cabrera-1939": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -1545,7 +1545,7 @@
       "enzo-enrique-gennoni-1943",
       "jorge-hector-miranda-1946",
       "juan-carlos-murua-1935-2",
-      "juan-schneider-u",
+      "juan-schneider-1939",
       "olindo-guzman-u",
       "silvio-ruiz-u",
       "hector-scardulla-u",
@@ -1586,7 +1586,7 @@
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/N%C3%A9stor_Togneri"
       },
-      "juan-schneider-u": {
+      "juan-schneider-1939": {
         "position": "centre-forward",
         "source": "placeholder"
       },
@@ -1669,11 +1669,11 @@
       "angel-hugo-bargas-1946",
       "ruben-osvaldo-diaz-figueras-1946",
       "luis-carrizo-u",
-      "juan-j-rodriguez-u",
+      "juan-jose-rodriguez-1937",
       "carlos-castillo-u",
       "miguel-angel-vidal-1934",
-      "benicio-ferreira-u",
-      "jose-vazquez-u",
+      "benicio-ferreira-1941",
+      "jose-vazquez-1940",
       "lazaro-bouzas-u"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). ARG65-04: balance 12417000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
@@ -1734,24 +1734,24 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "juan-j-rodriguez-u": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "carlos-castillo-u": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "benicio-ferreira-u": {
+      "benicio-ferreira-1941": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "jose-vazquez-u": {
+      "jose-vazquez-1940": {
         "position": "right-wing",
         "source": "placeholder"
       },
       "lazaro-bouzas-u": {
         "position": "inside-right",
+        "source": "placeholder"
+      },
+      "juan-jose-rodriguez-1937": {
+        "position": "left-wing",
         "source": "placeholder"
       },
       "ruben-sosa-1936": {
@@ -1804,7 +1804,7 @@
       "amadeo-carrizo-1926",
       "eduardo-grispo-u",
       "roberto-matosas-postiglione-1940",
-      "mario-bonczuk-u",
+      "mario-bonczuk-1939",
       "luis-alberto-cubilla-almeida-1940",
       "luis-artime-1938",
       "mario-alfredo-soler-1937",
@@ -1890,7 +1890,7 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "mario-bonczuk-u": {
+      "mario-bonczuk-1939": {
         "position": "half-back",
         "source": "placeholder"
       }
@@ -2001,7 +2001,7 @@
     "club": "rosario-central",
     "players": [
       "edgardo-norberto-andrada-1939",
-      "julio-cortes-u",
+      "julio-cortes-1941",
       "norberto-claudio-bautista-1940",
       "otto-norberto-sesana-1943",
       "aldo-pedro-poy-1945",
@@ -2087,7 +2087,7 @@
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista"
       },
-      "julio-cortes-u": {
+      "julio-cortes-1941": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -2261,14 +2261,14 @@
       "jose-marin-u",
       "ricardo-cielinski-u",
       "luis-recupero-u",
-      "julio-dalmao-u",
+      "julio-dalmao-1940-2",
       "armando-mareque-u",
       "alfredo-gonzalez-u",
       "horacio-avalos-u",
       "luis-atela-u",
       "eduardo-curia-u",
       "osvaldo-fernandez-u",
-      "domingo-lejona-u"
+      "domingo-lejona-1938"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). ARG65-04: balance 12950000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
@@ -2320,7 +2320,7 @@
         "position": "left-wing",
         "source": "placeholder"
       },
-      "julio-dalmao-u": {
+      "julio-dalmao-1940-2": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -2348,7 +2348,7 @@
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "domingo-lejona-u": {
+      "domingo-lejona-1938": {
         "position": "full-back",
         "source": "placeholder"
       }
