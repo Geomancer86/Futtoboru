@@ -179,7 +179,7 @@ public class ContractManager {
             }
         }
         int season = earliest != null ? earliest
-                : g.getGameDate() != null ? seasonOfDate(g.getGameDate()) : 1888;
+                : g.getGameDate() != null ? seasonOfDate(g, g.getGameDate()) : 1888;
         g.setContractsSeason(season);
         return season;
     }
@@ -252,10 +252,20 @@ public class ContractManager {
         }
     }
 
-    /** The season of a date's engagements: England's season of the date; on the calendar year its year (ARG-PLAY-1) */
-    private static int seasonOfDate(LocalDateTime date) {
-        return ContractCalendar.isCalendarYear() ? ContractCalendar.seasonOf(date.toLocalDate())
-                : SeasonCalendar.forDate(date).getStartYear();
+    /**
+     * The season of a date's engagements: the season being played (FIX-APRIL-CONTRACTS: a 20 April signing counts in
+     * the season that runs to 30 April, not the next); never before the season the career opened in (a 1 April 1888
+     * start is 1888); on the calendar year its year (ARG-PLAY-1)
+     */
+    static int seasonOfDate(SaveGame g, LocalDateTime date) {
+        if (ContractCalendar.isCalendarYear()) {
+            return ContractCalendar.seasonOf(date.toLocalDate());
+        }
+        int played = SeasonCalendar.playedSeasonOf(date.toLocalDate());
+        LocalDateTime start = g != null ? g.getGameStartDate() : null;
+        int opened = start != null ? SeasonCalendar.startYearOf(start.toLocalDate())
+                : SeasonCalendar.startYearOf(date.toLocalDate()); // a save without its start date: the date's own season
+        return Math.max(played, opened);
     }
 
     /** @return true from the day the retained list opens to the season end (the manager may change it) */
@@ -1730,7 +1740,7 @@ public class ContractManager {
                     continue;
                 }
                 LocalDateTime from = c.getStartDate() != null ? c.getStartDate() : g.getGameDate();
-                int season = from == null ? 1888 : ContractCalendar.onCareerCalendar(club) ? seasonOfDate(from)
+                int season = from == null ? 1888 : ContractCalendar.onCareerCalendar(club) ? seasonOfDate(g, from)
                         : ContractCalendar.seasonOf(club, from.toLocalDate()); // FIX-CAL-COUNTRY
                 c.setSeason(season);
                 c.setEndDate(ContractCalendar.seasonEnd(club, season));
