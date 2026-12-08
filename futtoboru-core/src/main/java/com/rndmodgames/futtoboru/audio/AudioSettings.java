@@ -6,8 +6,8 @@ package com.rndmodgames.futtoboru.audio;
  */
 public final class AudioSettings {
 
-    /** Sound on at first launch (producer answer for SND-02). */
-    public static final boolean DEFAULT_SOUND_ON = true;
+    /** Sound off at first launch (producer playtest 8 Dec: "sound is very bad, disable it"); Settings keeps the switch. */
+    public static final boolean DEFAULT_SOUND_ON = false;
     /** Mute when the window loses focus, on by default. */
     public static final boolean DEFAULT_MUTE_UNFOCUSED = true;
 

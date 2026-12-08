@@ -17,6 +17,8 @@ public final class SoundLevels {
     public static final String EFFECTS_PREF = "settings.bus_sound_level.effects";
     public static final String INTERFACE_PREF = "settings.bus_sound_level.ui";
     public static final String MUTE_PREF = "settings.sound_mute";
+    /** Present once the one-time "sound off" migration (SND-OFF) has run; the player's choice is kept after that. */
+    public static final String MIGRATED_PREF = "settings.sound_off_migrated";
     public static final String MUTE_UNFOCUSED_PREF = "settings.sound_mute_unfocused";
 
     private final int master;
@@ -58,6 +60,12 @@ public final class SoundLevels {
         put.accept(INTERFACE_PREF, Integer.toString(ui));
         put.accept(MUTE_PREF, Boolean.toString(muted));
         put.accept(MUTE_UNFOCUSED_PREF, Boolean.toString(muteUnfocused));
+        put.accept(MIGRATED_PREF, "true");
+    }
+
+    /** The same settings with sound muted or not. */
+    public SoundLevels withMuted(boolean mute) {
+        return new SoundLevels(master, crowd, effects, ui, mute, muteUnfocused);
     }
 
     /** Puts these settings on the mixer (sliders, mute, mute when unfocused). */

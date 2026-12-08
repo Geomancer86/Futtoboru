@@ -636,7 +636,14 @@ public class PreferencesManager {
 	/** SND-10: the saved sound settings (mute, master, the bus sliders, mute when unfocused); defaults when unset */
 	public com.rndmodgames.futtoboru.audio.SoundLevels getSoundLevels() {
 
-		return com.rndmodgames.futtoboru.audio.SoundLevels.read(key -> prefs.getString(key, null));
+		com.rndmodgames.futtoboru.audio.SoundLevels levels = com.rndmodgames.futtoboru.audio.SoundLevels
+				.read(key -> prefs.getString(key, null));
+		if (prefs.getString(com.rndmodgames.futtoboru.audio.SoundLevels.MIGRATED_PREF, null) == null) {
+			// SND-OFF: one-time migration, an install saved before sound went default-off goes silent
+			levels = levels.withMuted(true);
+			updateSoundLevels(levels);
+		}
+		return levels;
 	}
 
 	/** SND-10: saves every sound setting at once */
