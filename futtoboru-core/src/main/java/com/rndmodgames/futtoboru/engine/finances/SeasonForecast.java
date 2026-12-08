@@ -48,6 +48,9 @@ public final class SeasonForecast {
     public static final String CUP = "cup";
     /** MON-65a: transfer money already paid or taken this season; shown, never added (it is in the balance) */
     public static final String PAID = "paid";
+    /** MONEY-EVENTS-b: a known future grant, loan or charge, and a loan repayment that falls due */
+    public static final String MONEY_EVENT = "money_event";
+    public static final String LOAN_DUE = "loan_due";
 
     /** MON-65a: where a line's rate comes from; the screen marks it quietly (D82) */
     public static final String BASIS_SOURCED = "sourced";
@@ -109,6 +112,11 @@ public final class SeasonForecast {
 
     /** Pure: the lines and totals from the inputs, money written by {@code fmt} (the club's own format). */
     public static Forecast compute(Inputs in, Function<BigDecimal, String> fmt) {
+        return compute(in, fmt, null);
+    }
+
+    /** {@link #compute(Inputs, Function)} with the club's known money events and repayments to come (may be null) */
+    public static Forecast compute(Inputs in, Function<BigDecimal, String> fmt, MoneyEvents.Ahead ahead) {
         List<Line> lines = new ArrayList<>();
         int weeks = Math.max(0, in.weeksLeft());
         if (in.homeLeft() > 0) {
@@ -140,6 +148,14 @@ public final class SeasonForecast {
         if (in.feesInCount() + in.feesOutCount() > 0) {
             lines.add(new Line(FEES, fees, true, List.of(GameFormat.integer(in.feesOutCount()),
                     fmt.apply(nz(in.feesOut())), GameFormat.integer(in.feesInCount()), fmt.apply(nz(in.feesIn())))));
+        }
+        if (ahead != null && ahead.eventCount() > 0) {
+            lines.add(new Line(MONEY_EVENT, ahead.events(), true,
+                    List.of(GameFormat.integer(ahead.eventCount()), fmt.apply(ahead.events().abs()))));
+        }
+        if (ahead != null && ahead.repaymentCount() > 0) {
+            lines.add(new Line(LOAN_DUE, ahead.repayments().negate(), true,
+                    List.of(GameFormat.integer(ahead.repaymentCount()), fmt.apply(ahead.repayments()))));
         }
         BigDecimal total = BigDecimal.ZERO;
         for (Line l : lines) {
@@ -326,6 +342,6 @@ public final class SeasonForecast {
         Inputs in = new Inputs(club.getClubBalance(), weeks, home.size(), attendance, attendance != null ? price : null,
                 guess, ContractTerms.wageBill(club, false), dues, running, feesOut, outCount, feesIn, inCount,
                 cupTies, cupGate, basis, paidSoFar, paidCount);
-        return compute(in, fmt);
+        return compute(in, fmt, MoneyEvents.ahead(club, MoneyEvents.rows(), today, end.toLocalDate()));
     }
 }

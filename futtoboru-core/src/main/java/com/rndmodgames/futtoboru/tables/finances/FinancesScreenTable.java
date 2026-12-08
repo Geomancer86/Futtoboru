@@ -301,8 +301,15 @@ public class FinancesScreenTable extends VisTable {
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_travel"), breakdown.travel);
         BigDecimal guaranteesPaid = FriendlyGuarantee.paid(club, getCurrentSeasonStart());
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_guarantees"), guaranteesPaid);
+        // MONEY-EVENTS-b: a loan repayment is an expense line of its own
+        BigDecimal loanRepaid = com.rndmodgames.futtoboru.engine.finances.MoneyEvents.repaidSince(club,
+                getCurrentSeasonStart());
+        if (loanRepaid.signum() != 0) {
+            namedRow(expenses, MONEY_EVENT_REPAID_ROW, LanguageModLoader.getValue("money_event_repaid"), loanRepaid);
+        }
         BigDecimal seasonExpenditure = nz(club.getSeasonExpenditure());
-        BigDecimal unlistedPaid = seasonExpenditure.subtract(breakdown.getTotal()).subtract(guaranteesPaid);
+        BigDecimal unlistedPaid = seasonExpenditure.subtract(breakdown.getTotal()).subtract(guaranteesPaid)
+                .subtract(loanRepaid);
         if (unlistedPaid.abs().compareTo(PENNY) >= 0) {
             displayExpenseRow(expenses, LanguageModLoader.getValue("finances_unitemised_payments"), unlistedPaid);
         }
@@ -692,6 +699,7 @@ public class FinancesScreenTable extends VisTable {
     public static final String DUES_ROW = "finance-dues";
     /** MONEY-EVENTS: the ledger line of the season's grants, and the debts line of a money-event loan */
     public static final String MONEY_EVENT_ROW = "finance-money-events";
+    public static final String MONEY_EVENT_REPAID_ROW = "finance-money-event-repaid";
     public static final String MONEY_EVENT_LOAN_ROW = "finance-money-event-loan";
 
     /** ECO-15: the member row the club counts socios by today, or null */
@@ -783,7 +791,9 @@ public class FinancesScreenTable extends VisTable {
             "running", new String[] { "finances_season_running", "finances_season_running_why" },
             "fees", new String[] { "finances_season_fees", "finances_season_fees_why" },
             "cup", new String[] { "finances_season_cup", "finances_season_cup_why" },
-            "paid", new String[] { "finances_season_paid", "finances_season_paid_why" });
+            "paid", new String[] { "finances_season_paid", "finances_season_paid_why" },
+            "money_event", new String[] { "finances_season_money_event", "finances_season_money_event_why" },
+            "loan_due", new String[] { "finances_season_loan_due", "finances_season_loan_due_why" });
 
     private static final java.util.Map<String, String> BASIS_KEYS = java.util.Map.of(
             "sourced", "finances_season_basis_sourced", "placeholder", "finances_season_basis_placeholder",
