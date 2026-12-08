@@ -123,7 +123,8 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
         for _ in range(need):
             while True:
                 age = rng.randint(gen_fill.MIN_AGE - 2, 33)
-                first, last = names.draw(pool, YEAR - age, rng)
+                held = [(people_by[m]["firstName"], people_by[m]["lastName"]) for m in row["players"] if m in people_by]
+                first, last = names.draw_clear(pool, YEAR - age, rng, held, f"{club}|{SEASON}|{seed}")  # FIX-GEN-ALIAS
                 pid = f"{slug(first)}-{slug(last)}-{YEAR - age}"
                 if pid not in taken:
                     break
@@ -135,6 +136,7 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
                             f"rating banded by the club's strength percentile {p * 100:.1f} (START65-02)."}
             rec["born"] = gen_fill.birth_for(rec, SEASON) or rec["born"]
             people.append(rec)
+            people_by[pid] = rec
             row["players"].append(pid)
             slot = next_slot(given)
             given[slot] += 1

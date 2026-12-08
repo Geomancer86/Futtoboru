@@ -91,8 +91,10 @@ def person_ids(staging: Path, core: Path) -> set:
 
 
 def fill(club: str, season: str, to: int, seed: int, staging: Path = STAGING, core: Path = CORE, known=None,
-         exclude=()) -> dict:
-    """The batch as {'people': [...], 'squad': {...}, 'id': ...}; writes nothing."""
+         exclude=(), held_names=()) -> dict:
+    """The batch as {'people': [...], 'squad': {...}, 'id': ...}; writes nothing. `held_names`: [(first, last)] of the squad's
+    men this call cannot see in staging (the builder's kept and added men); a filler never takes a name the squad holds
+    (FIX-GEN-ALIAS: staging's squad row, `held_names` and the batch so far)."""
     known = known or {}
     squads = load(staging / "seasons" / season / "squads.json") or []
     row = next((r for r in squads if r.get("club") == club), None) or {"club": club, "players": []}
@@ -124,10 +126,14 @@ def fill(club: str, season: str, to: int, seed: int, staging: Path = STAGING, co
     taken = person_ids(staging, core)
     new_positions, new_ratings, people, ids = {}, {}, [], []
     src = next((u for u in crec.get("sources", []) if u.startswith("http")), None)
+    in_squad = set(have)
+    squad_held = list(held_names) + [(r["firstName"], r["lastName"]) for r in (load(staging / "people.json") or [])
+                                     if r.get("id") in in_squad and r.get("firstName") and r.get("lastName")]
     for _ in range(to - len(counted)):
         while True:
             age = rng.choice(range(MIN_AGE, MAX_AGE + 1)) if rng.random() < 0.3 else rng.choice(range(20, 29))
-            first, last = names.draw(pool, year - age, rng)  # RG-1b: his birth decade's names, barred ones re-drawn
+            held = squad_held + [(p["firstName"], p["lastName"]) for p in people]
+            first, last = names.draw_clear(pool, year - age, rng, held, f"{club}|{season}|{seed}")  # RG-1b: his birth decade's names; FIX-GEN-ALIAS: clear of the squad
             pid = f"{slug(first)}-{slug(last)}-{year - age}"
             if pid not in taken and (first, last) not in {(p["firstName"], p["lastName"]) for p in people}:
                 break
