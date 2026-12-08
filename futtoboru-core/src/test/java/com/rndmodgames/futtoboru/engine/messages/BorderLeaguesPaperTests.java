@@ -46,6 +46,8 @@ class BorderLeaguesPaperTests extends BaseTest {
     void theScottishAndIrishLeaguesAreInThePaperOfSeptember1890() {
         PlayerBot.Strategy s = new PlayerBot.Strategy();
         s.clubDataId = "preston-north-end";
+        // DC-03c: a league is founded only for a country the career ticked
+        s.alsoCountries = List.of("scotland", "ireland");
         PlayerBot bot = PlayerBot.newGame(1888L, s);
         SaveGame g = bot.game();
         // the player's own League is formed in the 1888 summer (its draw): play the career's first days up to it
