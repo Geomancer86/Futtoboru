@@ -539,3 +539,37 @@ def test_lineup_real_staging_squads():
     assert all(len({r["club"]: r for r in squads}[c]["players"]) == 20 for c in rep["clubs"])
     assert all(cs["after"] >= 16 for cs in rep["clubs"].values())
     assert rep["goalkeepers"] == [] and len(rep["as_undecided"]) == 32
+
+
+# ---- ARG65S7-DATA: national-football-teams.com club-season page rows upgrade the same club's line-up man ---------------
+def _s7_staging(tmp_path, man=None):
+    st = _upgrade_staging(tmp_path, man=man)
+    (st / "proposed" / "identities_1965_RP-ARG65S2.json").write_text(json.dumps({"identities": []}), encoding="utf-8")
+    url = "https://national-football-teams.com/player/1/Pepe_Gomez.html"
+    row = _id("Pepe Gomez", "Pepe Gómez", url=url, born="1939-05-22", club_span_quoted="squad page lists Gómez, Pepe for 1965")
+    (st / "proposed" / fp.S7_FILE).write_text(json.dumps({"identities": [row]}), encoding="utf-8")
+    return st, url
+
+
+def test_s7_page_row_upgrades_the_same_club_lineup_man_only(tmp_path):
+    st, url = _s7_staging(tmp_path)
+    rep = fp.apply_s7_upgrades(st)
+    assert [(u[2], u[4]) for u in rep["upgraded"]] == [("pepe-gomez-1939", "1939-05-22")] and rep["held"] == []
+    p = {p["id"]: p for p in _read(st / "people.json")}
+    assert "pepe-gomez-1865" not in p and p["pepe-gomez-1939"]["sources"][-1] == url
+    assert fp.S7_NOTE in p["pepe-gomez-1939"]["notes"] and p["pepe-gomez-1939"]["born"] == "1939-05-22"
+    assert _read(st / "seasons" / "1965" / "squads.json")[0]["players"] == ["pepe-gomez-1939", "aa-aa-1"]
+    assert fp.apply_s7_upgrades(st)["upgraded"] == []  # a second run changes nothing
+    st2, _ = _s7_staging(tmp_path / "b", man={**_placeholder_man(born="1941-02-02"), "confidence": "unverified"})  # a different sourced birth
+    rep2 = fp.apply_s7_upgrades(st2)
+    assert rep2["upgraded"] == [] and len(rep2["held"]) == 1
+
+
+def test_s7_real_rows_applied_and_held_listed():
+    rows = _read(STG / "proposed" / fp.S7_FILE)["identities"]
+    assert len(rows) == 32 and sum(1 for r in rows if r["birth_date"]) == 31
+    rep = fp.apply_s7_upgrades(write=False)
+    assert rep["upgraded"] == [] and rep["sourced"] == []  # already applied
+    assert {p for _c, p, _w in rep["held"]} == {"Ivo Diogo", "Raúl A. Pérez", "José Sasía", "Juan Mesías"}
+    people = _read(STG / "people.json")
+    assert sum(1 for p in people if fp.S7_TAG in p.get("notes", "")) == 28  # 26 upgraded + Brookes and Irusta given the page

@@ -21578,5 +21578,287 @@
     ],
     "notes": "DEDUPE65: same man (same name, same full birth date 1943-08-04); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Alan_Jarvis, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only hull-city, in no squad/staff/officials file; the squad man's record merged into the older one.",
     "applied": true
+  },
+  {
+    "keep": "jose-diez-1942",
+    "drop": "jose-diez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45499/Jose_Diez.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1942-04-21 per the club-season page."
+  },
+  {
+    "keep": "marcelo-etchegaray-1935",
+    "drop": "marcelo-etchegaray-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48037/Marcelo_Etchegaray.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1935-02-11 per the club-season page."
+  },
+  {
+    "keep": "alberto-mariotti-1935-2",
+    "drop": "alberto-mariotti-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48011/Alberto_Mariotti.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1935-08-23 per the club-season page."
+  },
+  {
+    "keep": "julio-dalmao-1940-2",
+    "drop": "julio-dalmao-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/67122/Julio_Dalmao.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1940-05-05 per the club-season page."
+  },
+  {
+    "keep": "domingo-lejona-1938",
+    "drop": "domingo-lejona-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48040/Domingo_Lejona.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1938-02-02 per the club-season page."
+  },
+  {
+    "keep": "julio-cortes-1941",
+    "drop": "julio-cortes-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/33689/Julio_Cesar_Cortes.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1941-03-29 per the club-season page."
+  },
+  {
+    "keep": "mario-bonczuk-1939",
+    "drop": "mario-bonczuk-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45516/Mario_Bonczuk.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1939-10-22 per the club-season page."
+  },
+  {
+    "keep": "hugo-tedesco-1947",
+    "drop": "hugo-tedesco-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45491/Hugo_Tedesco.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1947-02-20 per the club-season page."
+  },
+  {
+    "keep": "jose-luna-1940",
+    "drop": "jose-luna-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45502/Jose_Luis_Luna.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1940-10-31 per the club-season page."
+  },
+  {
+    "keep": "jorge-fernandez-1942",
+    "drop": "jorge-fernandez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45478/Jorge_Hugo_Fernandez.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1942-02-24 per the club-season page."
+  },
+  {
+    "keep": "hugo-zarich-1940",
+    "drop": "hugo-zarich-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48062/Hugo_Zarich.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1940-03-17 per the club-season page."
+  },
+  {
+    "keep": "antonio-cabrera-1943",
+    "drop": "antonio-cabrera-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45447/Antonio_Cabrera.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1943-10-17 per the club-season page."
+  },
+  {
+    "keep": "mario-pardo-1943",
+    "drop": "mario-pardo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45465/Mario_Pardo.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1943-06-01 per the club-season page."
+  },
+  {
+    "keep": "ediberto-righi-1936",
+    "drop": "ediberto-righi-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/20669/Ediberto_Righi.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1936-07-04 per the club-season page."
+  },
+  {
+    "keep": "adolfo-vazquez-1936",
+    "drop": "adolfo-vazquez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/76611/Adolfo_Vazquez.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1936-08-06 per the club-season page."
+  },
+  {
+    "keep": "julio-san-lorenzo-1934",
+    "drop": "julio-san-lorenzo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48001/Julio_San_Lorenzo.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1934-12-20 per the club-season page."
+  },
+  {
+    "keep": "jorge-masalis-1945",
+    "drop": "jorge-masalis-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45485/Jorge_Masalis.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1945-03-10 per the club-season page."
+  },
+  {
+    "keep": "juan-schneider-1939",
+    "drop": "juan-schneider-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48061/Juan_Carlos_Schneider.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1939-06-21 per the club-season page."
+  },
+  {
+    "keep": "juan-j-rodriguez-1937",
+    "drop": "juan-j-rodriguez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48075/Juan_Jose_Rodriguez.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1937-01-11 per the club-season page."
+  },
+  {
+    "keep": "benicio-ferreira-1941",
+    "drop": "benicio-ferreira-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/50922/Benicio_Ferreira.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1941-08-23 per the club-season page."
+  },
+  {
+    "keep": "jose-vazquez-1940",
+    "drop": "jose-vazquez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45513/Jose_Vazquez.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1940-12-07 per the club-season page."
+  },
+  {
+    "keep": "antonio-laginestra-1943",
+    "drop": "antonio-laginestra-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45481/Antonio_Laginestra.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1943-08-25 per the club-season page."
+  },
+  {
+    "keep": "roberto-blanco-1938",
+    "drop": "roberto-blanco-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48018/Roberto_Blanco.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1938-11-26 per the club-season page."
+  },
+  {
+    "keep": "andres-bertolotti-1943",
+    "drop": "andres-bertolotti-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45473/Andres_Bertolotti.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1943-09-01 per the club-season page."
+  },
+  {
+    "keep": "roberto-aguirre-1942",
+    "drop": "roberto-aguirre-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45443/Roberto_Aguirre.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1942-02-10 per the club-season page."
+  },
+  {
+    "keep": "angel-cabrera-1939",
+    "drop": "angel-cabrera-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/63775/Angel_Cabrera.html"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1939-10-09 per the club-season page."
+  },
+  {
+    "keep": "jorge-hugo-fernandez-1942",
+    "drop": "jorge-fernandez-1942",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/45478/Jorge_Hugo_Fernandez.html",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (club-atletico-atlanta) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1942-02-24); the link rests on the squad man's own sourced birth, https://national-football-teams.com/player/45478/Jorge_Hugo_Fernandez.html, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "juan-jose-rodriguez-1937",
+    "drop": "juan-j-rodriguez-1937",
+    "confidence": "certain",
+    "sources": [
+      "https://national-football-teams.com/player/48075/Juan_Jose_Rodriguez.html",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (racing-club-avellaneda) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1937-01-11); the link rests on the squad man's own sourced birth, https://national-football-teams.com/player/48075/Juan_Jose_Rodriguez.html, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
   }
 ]
