@@ -1013,6 +1013,8 @@ public class GameData {
 
     /** Every record read, in load order (live or not). */
     private final List<DataRecord> loaded = new ArrayList<>();
+    /** FIX-START-HOLIDAY: {@link #loaded} by kind, in load order ({@link #all} ran over every record on each call). */
+    private final Map<String, List<DataRecord>> loadedByKind = new HashMap<>();
     /** kind -> lower-case id -> live record. */
     private final Map<String, Map<String, DataRecord>> ids = new HashMap<>();
     /** kind -> lower-case id -> where, of every record read (broken ones too), to report duplicates. */
@@ -1159,8 +1161,8 @@ public class GameData {
     /** @return the live records of a kind (e.g. {@link #CLUB}) in load order */
     public List<DataRecord> all(String kind) {
         List<DataRecord> out = new ArrayList<>();
-        for (DataRecord r : loaded) {
-            if (r.live && kind.equals(r.kind) && (r.parent == null || r.parent.live)) {
+        for (DataRecord r : loadedByKind.getOrDefault(kind, Collections.emptyList())) {
+            if (r.live && (r.parent == null || r.parent.live)) {
                 out.add(r);
             }
         }
@@ -2354,6 +2356,9 @@ public class GameData {
     /** Checks a record and registers it (a broken record is reported and left out). */
     private void addRecord(DataRecord r) {
         loaded.add(r);
+        if (r.kind != null) {
+            loadedByKind.computeIfAbsent(r.kind, k -> new ArrayList<>()).add(r);
+        }
         boolean ok = checkRecord(r.json, r.spec, r.where, r);
         String rid = r.kind != null && r.json.isObject() ? r.json.getString("id", null) : null;
         if (rid != null) {
