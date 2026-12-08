@@ -160,6 +160,13 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
             person(batch, sprites, art.white(), COMMITTEE, -0.42 * hl + 2, hw + PEOPLE_M + 0.1, false, -1, t);
             person(batch, sprites, art.white(), COMMITTEE_B, -0.42 * hl + 3.3, hw + PEOPLE_M, false, -1, t);
             life(batch, art.white(), life, false, t);
+            // VIEW-PRESSMEN: plate cameras behind the goal lines from the 1900s
+            PressPhotographers.Plan press = PressPhotographers.plan(view);
+            if (press.any()) {
+                pieces += PressPhotographers.draw(batch, art.white(), view.viewCamera(),
+                        PressPhotographers.spots(view.vfxSeed(), press, hl), press.style(),
+                        PressPhotographers.endOf(view.moment().goalX()), view.moment().startSeconds(), t);
+            }
             bird(batch, art.white(), hl, hw, t);
             // ANIM-02: the trainers (home at the bucket, away opposite) are drawn by ActorPass, they walk on to a downed man
             prop(batch, BUCKET, -6.2, hw + PEOPLE_M - 0.1, t);
