@@ -159,7 +159,7 @@ class MatchWatchCaptureTest extends BaseTest {
         view.skipIntro();
         frames(view, 30);
         written.addAll(capture(view, stage, live, "1_kickoff", header));
-        assertReplayIncident(view, live);
+        assertReplayIncident(view, live, written, header);
         // MATCH-UX-7: a long headline (the real goal comes with the half-time panel up, which hides it) at every size
         Object head = field(view, "headline");
         java.lang.reflect.Method show = head.getClass().getDeclaredMethod("show", String.class, double.class);
@@ -177,6 +177,20 @@ class MatchWatchCaptureTest extends BaseTest {
                 mid = true;
                 frames(view, 10);
                 written.addAll(capture(view, stage, live, "2_mid_first_half", header));
+                // MATCH-UX-R: the overlays open, captured at every size for the after-report
+                view.openOrders();
+                frames(view, 3);
+                written.addAll(capture(view, stage, live, "2b_orders_popout", header));
+                view.closeOrders();
+                view.toggleSheets();
+                frames(view, 3);
+                written.addAll(capture(view, stage, live, "2c_team_sheets", header));
+                view.toggleSheets();
+                view.openKeys();
+                frames(view, 3);
+                written.addAll(capture(view, stage, live, "2d_keys_overlay", header));
+                view.closeKeys();
+                frames(view, 3);
                 sheetsFit(view, stage); // MATCH-UX-4: the live team sheets (key T) inside the window at every size
                 assertKeysOverlayFits(view, stage);
                 assertOrdersPopFits(view, stage);
@@ -188,6 +202,11 @@ class MatchWatchCaptureTest extends BaseTest {
             }
             if (!half && live.events().count(MatchEventType.HALF_TIME) > 0) {
                 half = true;
+                // MATCH-UX-R: the screen plays on to its own half-time card (the test's ticks run ahead of what is shown)
+                view.skip();
+                for (int i = 0; i < 20000 && !view.halfTimeActive(); i++) {
+                    frames(view, 1);
+                }
                 frames(view, 10);
                 written.addAll(capture(view, stage, live, "3a_half_time_scene", header));
                 view.skipHalfTime();
@@ -416,8 +435,8 @@ class MatchWatchCaptureTest extends BaseTest {
     }
 
     /** MATCH-UX-12: an incident tick still in the ring replays (a goal row's click is this call); a tick long gone does not */
-    private static void assertReplayIncident(MatchWatchView view, EcsMatchEngine.Live live)
-            throws ReflectiveOperationException {
+    private static void assertReplayIncident(MatchWatchView view, EcsMatchEngine.Live live, List<String> written,
+            String header) throws Exception {
         frames(view, 1500); // 50 s of play: the ring (the last 20 s) no longer reaches back to the first tick
         assertTrue(!view.replayIncident(-1), "a negative tick starts nothing");
         if (view.replaying()) {
@@ -431,6 +450,8 @@ class MatchWatchCaptureTest extends BaseTest {
         assertTrue(view.replayIncident(inRing), "an incident tick in the ring replays (ring " + ring.size() + " frames, from "
                 + ring.tickAt(0) + ", replaying " + view.replaying() + ", skipping " + view.skipping() + ")");
         assertTrue(view.replaying(), "the replay runs");
+        frames(view, 5);
+        written.addAll(capture(view, stageOf(view), live, "1c_replay", header));
         view.toggleReplay();
         assertTrue(!view.replaying(), "the replay ends");
         assertTrue(ring.tickAt(0) > 1, "the ring has moved on, from " + ring.tickAt(0));
