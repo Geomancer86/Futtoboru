@@ -1,0 +1,379 @@
+{
+ "batch": "RP-ARG65B",
+ "season": "1965",
+ "competition_note": "Primera B 1965 (pack edition argentine-primera-b-1965). Accents dropped in printed fields. No AFA chronicle for Primera B exists on historical-lineups.com (Argentina section = top flight only). No identity rows: no linked player pages.",
+ "clubs": [
+  {
+   "club": "colon-santa-fe",
+   "players": [
+    {
+     "printed": "Tremonti",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.airedesantafe.com.ar/deportes/sabalero-sangre-campeones-55-anos-del-primer-ascenso-colon-primera-division-n138518",
+     "quote": "Revista \"Asi\" match report: \"Tremonti, Sanlta, N. Cardozo, R. Cardozo, Garcia, G. Medina, O. Medina, Rios, Canevari, Oberti y A. Medina.\" (OCR as printed by the article; Aire form \"Sanita\")",
+     "in_xi_printed": true,
+     "other_printed_forms": [
+      "Tremonti"
+     ]
+    },
+    {
+     "printed": "Raul Cardozo",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.airedesantafe.com.ar/deportes/sabalero-sangre-campeones-55-anos-del-primer-ascenso-colon-primera-division-n138518",
+     "quote": "\"Raul Cardozo\" in the 1965 team list; Revista report \"R. Cardozo\"",
+     "in_xi_printed": true
+    },
+    {
+     "printed": "Sanita",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.ellitoral.com/actualidad-sabalera/colon-orlandomedina-futbol-60anos-campeon-torneo_0_KHuEYfVeoQ.html",
+     "quote": "photo caption \"Equipo del ascenso. Alejo Medina, Rios, Canevari, Gisleno Medina, Raul Cardozo, Obbert, Orlando Medina, Nerbutti, Cardozo, Sebastian Garcia, Sanita, Dumas Rodriguez Tremonti, Etchegoyen Y Arauz.\"",
+     "in_xi_printed": true,
+     "other_printed_forms": [
+      "Sanita",
+      "Sanlta (OCR)"
+     ]
+    },
+    {
+     "printed": "Gisleno Medina",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.airedesantafe.com.ar/deportes/sabalero-sangre-campeones-55-anos-del-primer-ascenso-colon-primera-division-n138518",
+     "quote": "\"Gisleno Medina\" in the 1965 team list; Revista \"G. Medina\"",
+     "in_xi_printed": true
+    },
+    {
+     "printed": "Nestor Cardozo",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.airedesantafe.com.ar/deportes/sabalero-sangre-campeones-55-anos-del-primer-ascenso-colon-primera-division-n138518",
+     "quote": "\"y Nestor Cardozo; Rios, Sebastian Garcia, Orlando Medina, \"Pepe\" Canevari, Obberti y Alejo Medina.\"",
+     "in_xi_printed": true
+    },
+    {
+     "printed": "Rios",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.airedesantafe.com.ar/deportes/sabalero-sangre-campeones-55-anos-del-primer-ascenso-colon-primera-division-n138518",
+     "quote": "surname only: \"Rios\"",
+     "in_xi_printed": true,
+     "surname_only": true
+    },
+    {
+     "printed": "Sebastian Garcia",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.airedesantafe.com.ar/deportes/sabalero-sangre-campeones-55-anos-del-primer-ascenso-colon-primera-division-n138518",
+     "quote": "\"Sebastian Garcia\"",
+     "in_xi_printed": true
+    },
+    {
+     "printed": "Orlando Medina",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.airedesantafe.com.ar/deportes/sabalero-sangre-campeones-55-anos-del-primer-ascenso-colon-primera-division-n138518",
+     "quote": "\"Orlando Medina\"",
+     "in_xi_printed": true
+    },
+    {
+     "printed": "Pepe Canevari",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.airedesantafe.com.ar/deportes/sabalero-sangre-campeones-55-anos-del-primer-ascenso-colon-primera-division-n138518",
+     "quote": "\"Pepe\" Canevari (Revista: Canevari)",
+     "in_xi_printed": true
+    },
+    {
+     "printed": "Obberti",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.airedesantafe.com.ar/deportes/sabalero-sangre-campeones-55-anos-del-primer-ascenso-colon-primera-division-n138518",
+     "quote": "\"Obberti\" (Revista: Oberti; El Litoral caption: Obbert)",
+     "in_xi_printed": true,
+     "other_printed_forms": [
+      "Oberti",
+      "Obbert"
+     ],
+     "surname_only": true
+    },
+    {
+     "printed": "Alejo Medina",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.airedesantafe.com.ar/deportes/sabalero-sangre-campeones-55-anos-del-primer-ascenso-colon-primera-division-n138518",
+     "quote": "\"Alejo Medina\"; es.wikipedia top scorers table: Alejo Medina, Colon, 21",
+     "in_xi_printed": true,
+     "goals_1965": 21,
+     "goals_source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+    },
+    {
+     "printed": "Nerbutti",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.ellitoral.com/actualidad-sabalera/colon-orlandomedina-futbol-60anos-campeon-torneo_0_KHuEYfVeoQ.html",
+     "quote": "El Litoral caption lists \"Nerbutti\" (surname only, no role printed)",
+     "surname_only": true,
+     "in_xi_printed": false
+    },
+    {
+     "printed": "Dumas Rodriguez",
+     "club": "colon-santa-fe",
+     "born": null,
+     "source": "https://www.ellitoral.com/actualidad-sabalera/colon-orlandomedina-futbol-60anos-campeon-torneo_0_KHuEYfVeoQ.html",
+     "quote": "caption \"Dumas Rodriguez Tremonti\" (printed run together; Tremonti and Dumas Rodriguez may be two men: not split)",
+     "in_xi_printed": false,
+     "ambiguous": true
+    }
+   ],
+   "staff_printed": [
+    {
+     "role": "DT",
+     "printed": "\"Pepe\" Etchegoyen",
+     "source": "https://www.airedesantafe.com.ar/deportes/sabalero-sangre-campeones-55-anos-del-primer-ascenso-colon-primera-division-n138518",
+     "quote": "Colon era dirigido en aquella epoca por \"Pepe\" Etchegoyen"
+    },
+    {
+     "printed": "Arauz",
+     "source": "https://www.ellitoral.com/actualidad-sabalera/colon-orlandomedina-futbol-60anos-campeon-torneo_0_KHuEYfVeoQ.html",
+     "quote": "caption \"... Etchegoyen Y Arauz.\" (role not printed)"
+    }
+   ]
+  },
+  {
+   "club": "club-almagro",
+   "players": [
+    {
+     "printed": "Tedeschi",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://www.elsitiodealmagro.com.ar/torneo/23341/",
+     "quote": "friendly 23/06/1965 Almagro vs Seleccion Argentina (Velez Sarsfield): \"Tedeschi, Felder, Lopez, Marchetti, De Ciancio, Rivero (captain), Fernandez, Biancuzzi, Lombardi, Sosa, and Martinez\" (surnames only, as relayed by the page reading; not a league match)",
+     "surname_only": true,
+     "match_type": "friendly"
+    },
+    {
+     "printed": "Felder",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://www.elsitiodealmagro.com.ar/torneo/23341/",
+     "quote": "friendly 23/06/1965 Almagro vs Seleccion Argentina (Velez Sarsfield): \"Tedeschi, Felder, Lopez, Marchetti, De Ciancio, Rivero (captain), Fernandez, Biancuzzi, Lombardi, Sosa, and Martinez\" (surnames only, as relayed by the page reading; not a league match)",
+     "surname_only": true,
+     "match_type": "friendly"
+    },
+    {
+     "printed": "Lopez",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://www.elsitiodealmagro.com.ar/torneo/23341/",
+     "quote": "friendly 23/06/1965 Almagro vs Seleccion Argentina (Velez Sarsfield): \"Tedeschi, Felder, Lopez, Marchetti, De Ciancio, Rivero (captain), Fernandez, Biancuzzi, Lombardi, Sosa, and Martinez\" (surnames only, as relayed by the page reading; not a league match)",
+     "surname_only": true,
+     "match_type": "friendly"
+    },
+    {
+     "printed": "Marchetti",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://www.elsitiodealmagro.com.ar/torneo/23341/",
+     "quote": "friendly 23/06/1965 Almagro vs Seleccion Argentina (Velez Sarsfield): \"Tedeschi, Felder, Lopez, Marchetti, De Ciancio, Rivero (captain), Fernandez, Biancuzzi, Lombardi, Sosa, and Martinez\" (surnames only, as relayed by the page reading; not a league match)",
+     "surname_only": true,
+     "match_type": "friendly"
+    },
+    {
+     "printed": "De Ciancio",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://www.elsitiodealmagro.com.ar/torneo/23341/",
+     "quote": "friendly 23/06/1965 Almagro vs Seleccion Argentina (Velez Sarsfield): \"Tedeschi, Felder, Lopez, Marchetti, De Ciancio, Rivero (captain), Fernandez, Biancuzzi, Lombardi, Sosa, and Martinez\" (surnames only, as relayed by the page reading; not a league match)",
+     "surname_only": true,
+     "match_type": "friendly"
+    },
+    {
+     "printed": "Rivero",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://www.elsitiodealmagro.com.ar/torneo/23341/",
+     "quote": "friendly 23/06/1965 Almagro vs Seleccion Argentina (Velez Sarsfield): \"Tedeschi, Felder, Lopez, Marchetti, De Ciancio, Rivero (captain), Fernandez, Biancuzzi, Lombardi, Sosa, and Martinez\" (surnames only, as relayed by the page reading; not a league match)",
+     "surname_only": true,
+     "match_type": "friendly"
+    },
+    {
+     "printed": "Fernandez",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://www.elsitiodealmagro.com.ar/torneo/23341/",
+     "quote": "friendly 23/06/1965 Almagro vs Seleccion Argentina (Velez Sarsfield): \"Tedeschi, Felder, Lopez, Marchetti, De Ciancio, Rivero (captain), Fernandez, Biancuzzi, Lombardi, Sosa, and Martinez\" (surnames only, as relayed by the page reading; not a league match)",
+     "surname_only": true,
+     "match_type": "friendly"
+    },
+    {
+     "printed": "Biancuzzi",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://www.elsitiodealmagro.com.ar/torneo/23341/",
+     "quote": "friendly 23/06/1965 Almagro vs Seleccion Argentina (Velez Sarsfield): \"Tedeschi, Felder, Lopez, Marchetti, De Ciancio, Rivero (captain), Fernandez, Biancuzzi, Lombardi, Sosa, and Martinez\" (surnames only, as relayed by the page reading; not a league match)",
+     "surname_only": true,
+     "match_type": "friendly"
+    },
+    {
+     "printed": "Lombardi",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://www.elsitiodealmagro.com.ar/torneo/23341/",
+     "quote": "friendly 23/06/1965 Almagro vs Seleccion Argentina (Velez Sarsfield): \"Tedeschi, Felder, Lopez, Marchetti, De Ciancio, Rivero (captain), Fernandez, Biancuzzi, Lombardi, Sosa, and Martinez\" (surnames only, as relayed by the page reading; not a league match)",
+     "surname_only": true,
+     "match_type": "friendly"
+    },
+    {
+     "printed": "Sosa",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://www.elsitiodealmagro.com.ar/torneo/23341/",
+     "quote": "friendly 23/06/1965 Almagro vs Seleccion Argentina (Velez Sarsfield): \"Tedeschi, Felder, Lopez, Marchetti, De Ciancio, Rivero (captain), Fernandez, Biancuzzi, Lombardi, Sosa, and Martinez\" (surnames only, as relayed by the page reading; not a league match)",
+     "surname_only": true,
+     "match_type": "friendly"
+    },
+    {
+     "printed": "Martinez",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://www.elsitiodealmagro.com.ar/torneo/23341/",
+     "quote": "friendly 23/06/1965 Almagro vs Seleccion Argentina (Velez Sarsfield): \"Tedeschi, Felder, Lopez, Marchetti, De Ciancio, Rivero (captain), Fernandez, Biancuzzi, Lombardi, Sosa, and Martinez\" (surnames only, as relayed by the page reading; not a league match)",
+     "surname_only": true,
+     "match_type": "friendly"
+    },
+    {
+     "printed": "Osvaldo Sosa",
+     "club": "club-almagro",
+     "born": null,
+     "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "quote": "es.wikipedia top scorers table: Osvaldo Sosa, Almagro, 24",
+     "goals_1965": 24,
+     "goals_source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)"
+    }
+   ]
+  },
+  {
+   "club": "deportivo-espanol-buenos-aires",
+   "players": [
+    {
+     "printed": "Carlos Veglio",
+     "club": "deportivo-espanol-buenos-aires",
+     "born": "1946-08-27",
+     "source": "https://www.national-football-teams.com/club/82/1965_2/Deportivo_Espanol_Buenos_Aires.html",
+     "quote": "page \"Deportivo Espanol Buenos Aires 1965\", \"Primera Division B\": Veglio, Carlos, CF, 27 Aug 1946, season 1965, M 23, G 6",
+     "apps_1965": 23,
+     "goals_1965": 6,
+     "born_confidence": "single site, unverified"
+    }
+   ]
+  },
+  {
+   "club": "nueva-chicago",
+   "players": [
+    {
+     "printed": "Jorge Perez",
+     "club": "nueva-chicago",
+     "born": null,
+     "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "quote": "es.wikipedia \"Goleadores\" table verbatim re-read: Jorge Peréz | nueva-chicago | 35",
+     "goals_1965": 35,
+     "goals_source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "scorers_table_only": true
+    }
+   ]
+  },
+  {
+   "club": "club-atletico-temperley",
+   "players": [
+    {
+     "printed": "Anibal Tarabini",
+     "club": "club-atletico-temperley",
+     "born": null,
+     "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "quote": "es.wikipedia \"Goleadores\" table verbatim re-read: Aníbal Tarabini | club-atletico-temperley | 26",
+     "goals_1965": 26,
+     "goals_source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "scorers_table_only": true
+    }
+   ]
+  },
+  {
+   "club": "villa-dalmine",
+   "players": [
+    {
+     "printed": "Reynaldo Aimonetti",
+     "club": "villa-dalmine",
+     "born": null,
+     "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "quote": "es.wikipedia \"Goleadores\" table verbatim re-read: Reynaldo Aimonetti | villa-dalmine | 24",
+     "goals_1965": 24,
+     "goals_source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "scorers_table_only": true
+    }
+   ]
+  },
+  {
+   "club": "talleres-remedios-de-escalada",
+   "players": [
+    {
+     "printed": "Alberto D'Errico",
+     "club": "talleres-remedios-de-escalada",
+     "born": null,
+     "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "quote": "es.wikipedia \"Goleadores\" table verbatim re-read: Alberto D'Errico | talleres-remedios-de-escalada | 23",
+     "goals_1965": 23,
+     "goals_source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "scorers_table_only": true
+    }
+   ]
+  },
+  {
+   "club": "club-atletico-los-andes",
+   "players": [
+    {
+     "printed": "Oscar Lopez",
+     "club": "club-atletico-los-andes",
+     "born": null,
+     "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "quote": "es.wikipedia \"Goleadores\" table verbatim re-read: Oscar Lopez | club-atletico-los-andes | 22",
+     "goals_1965": 22,
+     "goals_source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "scorers_table_only": true
+    }
+   ]
+  },
+  {
+   "club": "central-cordoba-rosario",
+   "players": [
+    {
+     "printed": "Geronimo Buggione",
+     "club": "central-cordoba-rosario",
+     "born": null,
+     "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "quote": "es.wikipedia \"Goleadores\" table verbatim re-read: Geronimo Buggione | central-cordoba-rosario | 22",
+     "goals_1965": 22,
+     "goals_source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "scorers_table_only": true
+    }
+   ]
+  },
+  {
+   "club": "all-boys",
+   "players": [
+    {
+     "printed": "Luis Medina",
+     "club": "all-boys",
+     "born": null,
+     "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "quote": "es.wikipedia \"Goleadores\" table verbatim re-read: Luis Medina | all-boys | 21",
+     "goals_1965": 21,
+     "goals_source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+     "scorers_table_only": true
+    }
+   ]
+  }
+ ]
+}
