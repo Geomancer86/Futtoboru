@@ -209,7 +209,10 @@ class FullSeasonTests extends BaseTest {
             if (!Boolean.TRUE.equals(m.getIsPlayed())) {
                 fail("unplayed cup tie left: " + m.getBracketPath());
             }
-            if (m.getHomeGoals().intValue() != m.getAwayGoals().intValue()) {
+            if (m.getWalkoverClubId() != null) { // FIX-LINDEBT3: a scratched tie knocks the club that scratched out
+                losses.merge(m.getWalkoverClubId().equals(m.getHomeClubId()) ? m.getAwayClubId() : m.getHomeClubId(), 1,
+                        Integer::sum);
+            } else if (m.getHomeGoals().intValue() != m.getAwayGoals().intValue()) {
                 Long loser = m.getHomeGoals() > m.getAwayGoals() ? m.getAwayClubId() : m.getHomeClubId();
                 losses.merge(loser, 1, Integer::sum);
             }
@@ -244,8 +247,8 @@ class FullSeasonTests extends BaseTest {
         Set<Long> clubsWithSheets = new HashSet<>();
         int played = 0;
         for (Match m : all) {
-            if (m.getIsPlayed() == null || !m.getIsPlayed()) {
-                continue;
+            if (m.getIsPlayed() == null || !m.getIsPlayed() || m.getWalkoverClubId() != null) {
+                continue; // FIX-LINDEBT3: a walkover is settled without a match, so without team sheets
             }
             played++;
             for (boolean home : new boolean[] { true, false }) {

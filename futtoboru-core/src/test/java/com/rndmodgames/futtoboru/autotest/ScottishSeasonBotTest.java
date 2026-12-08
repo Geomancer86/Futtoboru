@@ -64,7 +64,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-SCOTFINAL re-pin (was d9079ae8e862fb9e/1397): DC-03c founds a league only in a ticked country, so the run ticks Scotland
     // and Ireland (as ScottishCupTests and the founding tests do; without them no Scottish League is founded),
     // on develop 71689fd20 with FIX-LINDEBT3 and the WS merges since (DC-03a2, DC-04a/b, FIX-CAMBUSLANG, FIX-SWG66)
-    static final String ENGLAND_TO_FOUNDING = "b1d6ea629040697d/1420";
+    // FIX-SCRATCHPRO re-pin (was b1d6ea629040697d/1420): a professional League club on bare books no longer scratches an away cup tie
+    // for the fare (Derby County at Swifts, Notts County at Small Heath, Derby at Birmingham St George's, Feb 1889): it
+    // travels on credit, the ties are played and the run moves
+    static final String ENGLAND_TO_FOUNDING = "632338abcc23aec7/1431";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -78,7 +81,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-SCOTFINAL re-pin (was c475319045276185/320): DC-03c founds a league only in a ticked country, so the run ticks Scotland
     // and Ireland (as ScottishCupTests and the founding tests do; without them no Scottish League is founded),
     // on develop 71689fd20 with FIX-LINDEBT3 and the WS merges since (DC-03a2, DC-04a/b, FIX-CAMBUSLANG, FIX-SWG66)
-    static final String ENGLAND_FIXTURES_1890 = "5a51fef7e34ae051/320";
+    // FIX-SCRATCHPRO re-pin (was 5a51fef7e34ae051/320): a professional League club on bare books no longer scratches an away cup tie
+    // for the fare (Derby County at Swifts, Notts County at Small Heath, Derby at Birmingham St George's, Feb 1889): it
+    // travels on credit, the ties are played and the run moves
+    static final String ENGLAND_FIXTURES_1890 = "7e62691cfa891a12/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -93,7 +99,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-SCOTFINAL re-pin (was 420d4ff05859bd1d/2386): DC-03c founds a league only in a ticked country, so the run ticks Scotland
     // and Ireland (as ScottishCupTests and the founding tests do; without them no Scottish League is founded),
     // on develop 71689fd20 with FIX-LINDEBT3 and the WS merges since (DC-03a2, DC-04a/b, FIX-CAMBUSLANG, FIX-SWG66)
-    static final String ENGLAND_TO_1891 = "46877037d7a199b6/2448";
+    // FIX-SCRATCHPRO re-pin (was 46877037d7a199b6/2448): a professional League club on bare books no longer scratches an away cup tie
+    // for the fare (Derby County at Swifts, Notts County at Small Heath, Derby at Birmingham St George's, Feb 1889): it
+    // travels on credit, the ties are played and the run moves
+    static final String ENGLAND_TO_1891 = "43e2fe5975f932e4/2450";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
@@ -110,7 +119,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // ENGLAND_TO_FOUNDING) on develop 71689fd20: 39 ties, 8 replays, won by Cowlairs. The final (Cowlairs v Hearts,
     // drawn for 7 Feb 1891) was called off for flood by the referee and played Monday 9 Feb (Postponements): no
     // walkover in this cup; the date assert reads the calendar day from postponedFrom
-    static final String SCOTTISH_CUP_1891 = "f9d5abd9fd8a8bb1/39";
+    // FIX-SCRATCHPRO re-pin (was f9d5abd9fd8a8bb1/39): England's run moves (League clubs travel on credit, see
+    // ENGLAND_TO_FOUNDING), so every stream after the founding draws differently: 35 ties, 4 replays, won by Mossend
+    // Swifts; no Scottish club scratches
+    static final String SCOTTISH_CUP_1891 = "5498559ff73dfaa3/35";
 
     @AfterAll
     static void finish() {

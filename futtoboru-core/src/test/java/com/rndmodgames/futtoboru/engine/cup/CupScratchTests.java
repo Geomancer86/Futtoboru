@@ -16,13 +16,18 @@ import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ContractType;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.engine.EngineTestWorld;
 import com.rndmodgames.futtoboru.engine.finances.ClubBooksTests;
 import com.rndmodgames.futtoboru.engine.messages.ResultsDigest;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.simulation.MatchResultRecorder;
+import com.rndmodgames.futtoboru.engine.travel.Travel;
 import com.rndmodgames.futtoboru.engine.travel.TravelRules;
 
 /**
@@ -75,6 +80,7 @@ class CupScratchTests extends BaseTest {
     @Test
     void aBareBooksAiClubScratchesAnUnaffordableAwayTieAndTheOtherGoesThrough() {
         broke(away);
+        amateurs(away);
         BigDecimal fare = CupScratch.fare(TravelRules.CODE, world.game, tie, home, away);
         assertTrue(fare.signum() > 0, "the journey costs money");
         assertTrue(CupScratch.cannotMeet(away, fare, DAY));
@@ -139,5 +145,71 @@ class CupScratchTests extends BaseTest {
         assertEquals(CupScratch.MSG_FARE_WARNING, warning.getMessageType());
         assertTrue(warning.getTitle().contains(home.getName()) && !warning.getPlainTextMessage().contains("{"),
                 warning.getTitle() + " / " + warning.getPlainTextMessage());
+    }
+
+    /** FIX-SCRATCHPRO: an amateur club by stance (the data's amateur band: the old boys' clubs) */
+    private static void amateurs(Club club) {
+        club.setDataId("old-carthusians");
+    }
+
+    /** FIX-SCRATCHPRO: a man on the club's books on the given terms */
+    private static void engage(Club club, int type) {
+        PlayerContract c = new PlayerContract(9000L + club.getPlayerContracts().size(), club.getId(), type);
+        c.setIsActive(true);
+        club.getPlayerContracts().add(c);
+    }
+
+    @Test
+    void aProfessionalLeagueClubOnBareBooksTravelsAndPaysTheFareIntoItsOverdraft() {
+        broke(away);
+        engage(away, ContractType.AMATEUR); // the men on expenses for want of money: still a professional club
+        BigDecimal fare = CupScratch.fare(TravelRules.CODE, world.game, tie, home, away);
+        assertTrue(CupScratch.cannotMeet(away, fare, DAY), "bare books and no room for the fare");
+        assertTrue(CupScratch.professionalLeagueClub(world.game, away, DAY), "a League club that pays men");
+        assertFalse(CupScratch.mayScratch(world.game, away, DAY));
+
+        assertTrue(morning().isEmpty(), "a professional League club does not scratch for the fare");
+        assertFalse(Boolean.TRUE.equals(tie.getIsPlayed()));
+        assertNull(tie.getWalkoverClubId());
+
+        List<Player> eleven = new ArrayList<>();
+        for (int i = 0; i < 11; i++) {
+            eleven.add(new Player());
+        }
+        Travel.atKickOff(TravelRules.CODE, tie, false, home, away, eleven, RandomSource.seeded(1), DAY.atTime(15, 0));
+        assertTrue(away.getClubBalance().compareTo(new BigDecimal("-400")) < 0,
+                "the fare is paid on credit and the debt shows on its books: " + away.getClubBalance());
+    }
+
+    @Test
+    void anAmateurLeagueClubOnBareBooksScratches() {
+        broke(away);
+        amateurs(away);
+        engage(away, ContractType.AMATEUR);
+        assertFalse(CupScratch.professionalLeagueClub(world.game, away, DAY), "an amateur club");
+
+        List<CupScratch.Scratch> out = morning();
+
+        assertEquals(1, out.size());
+        assertEquals(away, out.get(0).scratched());
+        assertEquals(home.getId(), tie.getWalkoverClubId());
+    }
+
+    @Test
+    void aClubInNoLeagueScratchesEvenWithProfessionals() {
+        // Linfield's case: in no league before the Irish League of 1890, on bare books, at Everton in February 1890
+        broke(away);
+        engage(away, ContractType.PROFESSIONAL);
+        assertTrue(CupScratch.professionalLeagueClub(world.game, away, DAY), "in the League it would travel");
+        world.league.getLeagueClubs().remove(away);
+        away.setCurrentLeague(null);
+        assertFalse(CupScratch.professionalLeagueClub(world.game, away, DAY), "outside every league");
+        assertTrue(CupScratch.mayScratch(world.game, away, DAY));
+
+        List<CupScratch.Scratch> out = morning();
+
+        assertEquals(1, out.size(), "the club outside the League scratches: " + out);
+        assertEquals(away, out.get(0).scratched());
+        assertEquals(home.getId(), tie.getWalkoverClubId());
     }
 }
