@@ -1,0 +1,65 @@
+package com.rndmodgames.futtoboru.engine.career;
+
+/**
+ * SUCC-01 (D83, docs/design/SUCCESSION_V2.md 3.1, 7): the family numbers from
+ * {@code gamedata/core/people/family.json} by country and date, placeholders until SUCC-12/SUCC-R source them (D30):
+ * marriage age band, child spacing and cap, school leaving age, heir minimum age, the year women may hold the post
+ * (Sandbox frees it) and the naming custom. SUCC-05/06 read them; nothing here draws.
+ */
+public final class FamilyRules {
+
+    private static final DatedRules TABLE = DatedRules.load("gamedata/core/people/family.json");
+
+    private FamilyRules() {
+    }
+
+    private static int num(String key, String country, int year, int def) {
+        return (int) TABLE.value("family", key, country, year, def);
+    }
+
+    public static int marryAgeMin(String country, int year) {
+        return num("marry-age-min", country, year, 25);
+    }
+
+    public static int marryAgeMax(String country, int year) {
+        return num("marry-age-max", country, year, 30);
+    }
+
+    public static int childSpacingMin(String country, int year) {
+        return num("child-spacing-min", country, year, 2);
+    }
+
+    public static int childSpacingMax(String country, int year) {
+        return num("child-spacing-max", country, year, 3);
+    }
+
+    public static int childCap(String country, int year) {
+        return num("child-cap", country, year, 4);
+    }
+
+    public static int leaveSchoolAge(String country, int year) {
+        return num("leave-school-age", country, year, 12);
+    }
+
+    public static int heirMinAge(String country, int year) {
+        return num("heir-min-age", country, year, 21);
+    }
+
+    /** @return the first year a woman may hold the post in this country (Historical mode; Sandbox ignores it) */
+    public static int womenInPostFrom(String country, int year) {
+        return num("women-in-post-from", country, year, Integer.MAX_VALUE);
+    }
+
+    /** @return true when sons take both surnames (the two-apellidos custom) */
+    public static boolean twoSurnames(String country, int year) {
+        return num("naming-two-surnames", country, year, 0) != 0;
+    }
+
+    public static boolean isPlaceholder(String key, String country, int year) {
+        return TABLE.placeholder("family", key, country, year);
+    }
+
+    public static int rowCount() {
+        return TABLE.size();
+    }
+}

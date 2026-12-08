@@ -16,6 +16,8 @@
     "career/difficulty.json",
     "career/backgrounds.json",
     "career/language_use.json",
+    "career/succession.json",
+    "people/family.json",
     "club/stature.json",
     "club/board_traits.json",
     "clubs.json",
