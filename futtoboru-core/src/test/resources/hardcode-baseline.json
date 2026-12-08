@@ -1,6 +1,6 @@
 {
   "note": "DC-01 ratchet: per-file hardcode counts, may only go down. Lower with -Dhardcode.write=true.",
-  "total": 174,
+  "total": 172,
   "files": {
     "com/rndmodgames/futtoboru/engine/club/ChairmanLetter.java": 2,
     "com/rndmodgames/futtoboru/engine/committee/CommitteeSelection.java": 1,
@@ -36,7 +36,6 @@
     "com/rndmodgames/futtoboru/engine/season/ReElectionManager.java": 2,
     "com/rndmodgames/futtoboru/engine/season/SecondDivision.java": 1,
     "com/rndmodgames/futtoboru/engine/season/ThirdDivision.java": 1,
-    "com/rndmodgames/futtoboru/engine/simulation/EraScoring.java": 2,
     "com/rndmodgames/futtoboru/engine/team/ReserveCompetitions.java": 1,
     "com/rndmodgames/futtoboru/engine/temporal/CalendarRules.java": 1,
     "com/rndmodgames/futtoboru/engine/travel/Tours.java": 1,

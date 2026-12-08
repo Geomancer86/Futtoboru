@@ -684,6 +684,14 @@ and the chosen archives' profiles join the career's pool once at start (saved wi
 - RG-13: `python tools/data/export_archive.py packs|csv ... --id <archive id>` writes this schema from data packs (a
   folder or an older release jar) or from another database's CSV table.
 
+## Engine scoring level (CAL-DATA, FUT-05): `era/scoring.json`
+Dated per-country rows that scale both engines (`engine/simulation/EraScoring`, read by the instant result and the ECS
+adapter). `rows`, each: `id`, `from` (yyyy-mm-dd), `country` (country data id; absent = the default row), `goals` (goal
+factor), `homeAdvantage` (home multiplier), `strengthExponent`, `ecs` (optional: PhysicsParams tuning path → number,
+laid over `engine/ticks.json`), `confidence`, `sources`, `note`. Before every row (or with no day) the engines play
+their own CAL-00 numbers (factor 1); a country's rows replace the default rows at its clubs; the latest `from` of the
+chosen set wins. Mods add or replace rows by id; two rows of one country on one day are an error.
+
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |
 |---|---|---|---|---|---|
