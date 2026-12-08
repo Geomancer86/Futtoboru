@@ -1885,7 +1885,7 @@ public class DatabaseLoader {
         Club club = new Club();
         club.setId(record.runtimeId());
         club.setDataId(record.id());
-        club.setName(record.str("name"));
+        club.setName(com.rndmodgames.futtoboru.system.data.ClubNames.nameIn(data, record, season));
         club.setFullName(record.str("fullName", record.str("name")));
         club.setUrlSource(record.first("sources"));
         club.setYear(record.integer("founded"));
@@ -1948,7 +1948,7 @@ public class DatabaseLoader {
         Club club = new Club();
         club.setId(record.runtimeId());
         club.setDataId(record.id());
-        club.setName(record.str("name"));
+        club.setName(com.rndmodgames.futtoboru.system.data.ClubNames.nameIn(data, record, year));
         club.setFullName(record.str("fullName", record.str("name")));
         club.setUrlSource(record.first("sources"));
         club.setYear(record.integer("founded"));
@@ -2135,7 +2135,7 @@ public class DatabaseLoader {
             Club club = new Club();
             club.setId(clubRecord.runtimeId());
             club.setDataId(clubRecord.id());
-            club.setName(clubRecord.str("name"));
+            club.setName(com.rndmodgames.futtoboru.system.data.ClubNames.nameIn(data, clubRecord, startYear));
             club.setFullName(clubRecord.str("fullName", clubRecord.str("name")));
             club.setUrlSource(clubRecord.first("sources"));
             club.setYear(clubRecord.integer("founded"));
