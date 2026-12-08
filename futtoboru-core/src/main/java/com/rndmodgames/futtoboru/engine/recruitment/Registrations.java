@@ -150,6 +150,39 @@ public final class Registrations {
     }
 
     /**
+     * FIX-REG-GAP (D31): true when {@code p} holds a live registration this season with another club of the same
+     * association as {@code club} and the day's rules ask the FA Council's consent for a second professional one. Such
+     * a man may move only by a consented registration ({@link Signings}, {@link Poaching}); an engagement that writes no
+     * registration (the committee's {@code ContractManager} fills: rollover, keep-eleven, proposals) must pass him by.
+     * Derby County's man of May 1892, released, was engaged by Stoke's keep-eleven with no registration, and
+     * Liverpool's approach then read Stoke, not Derby, as the club whose consent it needed. Every club alike.
+     */
+    public static boolean heldByRegistration(SaveGame game, Player p, Club club, LocalDate day) {
+        if (game == null || p == null || p.getId() == null || club == null || club.getId() == null || day == null
+                || rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, day, true) == null) {
+            return false;
+        }
+        int season = CandidatePools.poolSeason(game, day);
+        for (Registration r : game.getRegistrations()) {
+            if (p.getId().equals(r.getPlayer()) && Integer.valueOf(season).equals(r.getSeason())
+                    && !Registration.REFUSED.equals(r.getStatus()) && !club.getId().equals(r.getClub())
+                    && sameAssociation(game.getClubById(r.getClub()), club)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** SCOT-PLAY-2: both clubs register with the same association (same country; unknown counts as same) */
+    static boolean sameAssociation(Club a, Club b) {
+        if (a == null || b == null || a.getCountry() == null || b.getCountry() == null
+                || a.getCountry().getDataId() == null) {
+            return true;
+        }
+        return a.getCountry().getDataId().equals(b.getCountry().getDataId());
+    }
+
+    /**
      * Registers a man who just signed for {@code club}: the approval day by the rules (see the class comment). A
      * registration with no wait is approved at once.
      *

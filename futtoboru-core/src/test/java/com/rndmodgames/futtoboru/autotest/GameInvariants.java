@@ -725,10 +725,15 @@ public final class GameInvariants {
                 }
             }
             // ... or, SAVE-03, inside the month's rolled-up one-off record once a save has folded old one-offs
+            // FIX-REG-GAP: a month whose one-offs all fell on one instant (the day's tick) rolls up into a record that
+            // starts and ends on that instant, so it reads single; past the rollup cut every record counts as folded
+            java.time.LocalDateTime rolledBefore = today != null
+                    ? today.minusDays(com.rndmodgames.futtoboru.system.save.SavePruning.BOOKS_DETAIL_DAYS) : null;
             for (Map.Entry<java.time.YearMonth, BigDecimal> m : unpaid.entrySet()) {
                 BigDecimal folded = BigDecimal.ZERO;
                 for (com.rndmodgames.futtoboru.data.ClubExpenses e : oneOffs) {
-                    if (!used.contains(e) && !single(e) && java.time.YearMonth.from(e.getPeriodStart()).equals(m.getKey())) {
+                    boolean rolled = !single(e) || (rolledBefore != null && e.getPeriodStart().isBefore(rolledBefore));
+                    if (!used.contains(e) && rolled && java.time.YearMonth.from(e.getPeriodStart()).equals(m.getKey())) {
                         folded = folded.add(e.getOtherExpenses());
                         used.add(e);
                     }
