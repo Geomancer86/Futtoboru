@@ -89,6 +89,7 @@ public class MessageManager {
                 message.setId(nextId());
             }
             
+            com.rndmodgames.futtoboru.engine.country.CountryWords.localise(message, currentGame);
             // Set delivery time
             message.setMessageTime(currentDate);
             
@@ -208,6 +209,9 @@ public class MessageManager {
             return;
         }
         
+        // GP-15: the player's country reads its own words (before the duplicate check, which compares shown titles)
+        com.rndmodgames.futtoboru.engine.country.CountryWords.localise(message, currentGame);
+
         // Ensure allMessages list exists
         if (currentGame.getAllMessages() == null) {
             currentGame.setAllMessages(new ArrayList<>());
