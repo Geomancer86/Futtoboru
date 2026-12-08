@@ -1,6 +1,6 @@
 # Succession v2: the man after you (SUCC-DSN)
 
-Status: **design only, nothing built.** Written 2026-12-08 against develop `9cb8e30ef`. It builds on
+Status: **decided (D83, producer 8 Dec night): see §11, which overrides the sections above where they differ.** Base lane merged. Written 2026-12-08 against develop `9cb8e30ef`. It builds on
 [SECRETARY_CAREER.md](SECRETARY_CAREER.md) (fame, skills, languages, approaches, the frozen-reputation fix),
 [MANAGER_CAREER.md](MANAGER_CAREER.md) (rungs, top post, coaching staff), [DIFFICULTY.md](DIFFICULTY.md) (growth
 formula, age factor) and the CAREER-12 code. It also builds on the base lane **FIX-SUCCESSION-CHOICE**: a choice
@@ -264,3 +264,32 @@ Order: 01 → 02 and 03 (parallel) → 04 → 05 → 06, 07, 08 (parallel) → 0
 9. **AI succession customs:** (A) kind weights by country and date (data); (B) the same weights everywhere.
 10. **Death:** (A) the seeded chance as now, with a doctor's letter a season ahead when the risk is high; (B) as now,
     sudden; (C) a world option to turn death off.
+
+## 11. Decided (D83, producer 2026-12-08 night)
+
+| Q | Answer | Effect on the cards |
+|---|---|---|
+| Q-1 daughters | always allowed; labelled non-historical in Historical mode | SUCC-06 offers daughters; SUCC-12 female names |
+| Q-2 keep shares | by successor kind (§4.1) | SUCC-02 as written |
+| Q-3 lost points | relearn pool at x2 for heir and protégé | SUCC-02 as written |
+| Q-4 hand-over | any time; under 60 it costs the legacy a share (placeholder) | SUCC-07 adds the early-hand-over legacy cost + why line |
+| Q-5 family | a **full family screen** (spouse, children's lives, events), not only letters | SUCC-05 data + events; new SUCC-13 screen, SUCC-14 children's lives and ageing, SUCC-15 AI families |
+| Q-6 young heir | allowed, with a confidence penalty (committee trust, fan standing; placeholder; why line) | SUCC-06 replaces the greyed card with the penalty |
+| Q-7 career end | per-save summary + dynasty, plus a per-profile **Hall of the game** across saves | SUCC-09 as written; new SUCC-16 Hall |
+| Q-8 strangers | real men out of work first, generated fill | SUCC-03 as written |
+| Q-9 AI customs | kind weights by country and date (data) | SUCC-01 / SUCC-10 |
+| Q-10 death | seeded chance as now; a doctor's letter a season ahead when the risk is high | SUCC-11 as written |
+| Q-11 XP and levels | **visible** for the player's own man: an XP bar, a level per skill on the profile, a short level-up line in the inbox. Words + stars stay for judging other people (D46). Succession shows exactly which levels and XP pass and which are lost. Overrides SECRETARY_CAREER's no-XP-bar rule for the player's man only. | new SUCC-17 XP/level model (maps the five skills' points to levels, XP = progress), SUCC-18 profile XP bar + levels + level-up line; SUCC-04 shows levels kept/lost |
+
+New cards (each under 45 minutes):
+
+| Card | What | Size | Needs |
+|---|---|---|---|
+| **SUCC-13** | family screen: spouse, children (age, schooling, path), siblings, the event list; headless layout test | M | 05 |
+| **SUCC-14** | children's lives and ageing: each child ages, schools, may play, marry, leave; events into the family screen and inbox | M | 05 |
+| **SUCC-15** | AI families: AI managers draw families by the same data, used by SUCC-10's heir source | S | 05, 10 |
+| **SUCC-16** | Hall of the game: per-profile record of every ended career across saves (dynasty, honours, fame), on the main menu | M | 09 |
+| **SUCC-17** | XP + levels model for the player's man: level per skill from points, XP as progress, level-up events; save field | M | 02 |
+| **SUCC-18** | profile UI: XP bar + levels per skill, level-up inbox line; headless layout test | S | 17 |
+
+Build order: 01, 12, 02 (Opus), 03, 17 (Opus), 05 (Opus, save 14), then 04, 06, 07, 08, 18, 13, 14, 09, 10, 11, 15, 16; SUCC-R alongside in the research lane.
