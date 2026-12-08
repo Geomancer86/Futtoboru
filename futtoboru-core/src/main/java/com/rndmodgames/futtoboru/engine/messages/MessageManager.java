@@ -727,6 +727,11 @@ public class MessageManager {
         content.append(" ");
         content.append(awayClub.getName());
         content.append("\n\n");
+        // ENG-DARKSTOP: stopped for bad light (the score stands), or the replay of a meeting the light voided
+        String dark = com.rndmodgames.futtoboru.engine.simulation.DarkStops.resultLine(match);
+        if (dark != null) {
+            content.append(dark).append("\n\n");
+        }
 
         if (match.getMatchDateTime() != null) {
             content.append(LanguageModLoader.format("msg_match_date", formatDate(match.getMatchDateTime())));

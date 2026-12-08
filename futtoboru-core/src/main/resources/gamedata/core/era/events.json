@@ -72,6 +72,37 @@
     "notes": "placeholder (D30): game-design rule moved from code, not researched; authority unresearched (DC-AUTH-UNKNOWN: authority is `unknown`). DC-06r2: from the 1889-90 season a trial match draws a gate (1888 played it behind no turnstile, TS-02b); placeholder (D30) date, moved here from TrialMatches. Unscoped."
   },
   {
+    "id": "league-1889-abandoned-score-stands",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1889-06-01",
+    "effective": "1889-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.abandonedStandsFromMinute",
+        "op": "set",
+        "value": 70
+      }
+    ],
+    "message": {
+      "key": "era.league-1889-abandoned-score-stands",
+      "silent": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://github.com/Geomancer86/Futtoboru/blob/develop/docs/data/history/ERA_TIMELINE.md"
+    ],
+    "notes": "ENG-DARKSTOP placeholder (D30): from the IFAB law of June 1889 the referee may stop a match for darkness (atmosphere row darkness-cue). The usual rule for an abandoned match is a replay (baseline rules.abandonedStandsFromMinute 0; every cup tie); the League's Management Committee could let the score stand when most of the time had been played. The minute (70) and the day are unresearched. Silent: never sent as news."
+  },
+  {
     "id": "ifab-1889-ball-weight",
     "kind": "ball",
     "authority": "ifab",

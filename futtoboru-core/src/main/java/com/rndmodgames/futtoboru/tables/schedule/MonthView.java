@@ -431,8 +431,11 @@ final class MonthView {
         if ("schedule_rearranged".equals(key)) {
             boolean flood = Postponements.Cause.FLOOD.id.equals(match.getPostponedWhy());
             // W-10b: a match put off for a death at a club says so
+            // ENG-DARKSTOP: a meeting stopped for bad light is replayed
             String why = text(flood ? "schedule_why_flood"
-                    : "bereavement".equals(match.getPostponedWhy()) ? "schedule_why_bereavement" : "schedule_why_frost");
+                    : "bereavement".equals(match.getPostponedWhy()) ? "schedule_why_bereavement"
+                    : com.rndmodgames.futtoboru.engine.simulation.DarkStops.WHY.equals(match.getPostponedWhy())
+                            ? "schedule_why_darkness" : "schedule_why_frost");
             return FriendlyArranger.fill(text(key), GameFormat.mediumDate(match.getPostponedFrom().toLocalDate()), why);
         }
         return text(key);
