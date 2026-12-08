@@ -220,6 +220,10 @@ public final class MatchWatchView {
     /** C-14: view seconds of hold left after a goal (the picture stands still; the simulation is not touched) */
     private double holdLeft;
     private final VisTextButton statsButton;
+    /** MATCH-UX-4: the live team sheets over the pitch (key T) and the dock's button for them */
+    private final TeamSheetsOverlay sheetsOverlay = new TeamSheetsOverlay();
+    private final VisTextButton sheetsButton = new VisTextButton("");
+    private long sheetsShownAt = -1;
     /** WATCH-QOL: runs on to the next goal, disputed goal, injury, sending-off or penalty (key N) */
     private final VisTextButton nextButton = new VisTextButton("");
     /** WATCH-QOL: the stats panel shows each man's count instead of the sides' (key M) */
@@ -1257,9 +1261,14 @@ public final class MatchWatchView {
 
     /** TAC65-09: the surname of the manager's bench man at {@code place} (the frozen sheet's bench order). */
     private String benchName(int place) {
-        com.rndmodgames.futtoboru.data.TeamSheet sheet = managerSide == Team.HOME ? match.getHomeSheet()
+        return benchSurname(managerSide, place);
+    }
+
+    /** MATCH-UX-4: the surname of {@code side}'s bench man at {@code place} */
+    private String benchSurname(Team side, int place) {
+        com.rndmodgames.futtoboru.data.TeamSheet sheet = side == Team.HOME ? match.getHomeSheet()
                 : match.getAwaySheet();
-        Club club = managerSide == Team.HOME ? homeClub : awayClub;
+        Club club = side == Team.HOME ? homeClub : awayClub;
         java.util.List<Long> bench = sheet == null ? null : sheet.getBench();
         Long id = bench != null && place >= 0 && place < bench.size() ? bench.get(place) : null;
         if (id == null || club == null || club.getPlayers() == null) {
@@ -1329,6 +1338,14 @@ public final class MatchWatchView {
             }
         });
         fit(controls.add(tip(statsButton, "watch_tip_stats"))).colspan(4).growX().row();
+        sheetsButton.setText(LanguageModLoader.getValue("watch_sheets_button")); // MATCH-UX-4
+        sheetsButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                toggleSheets();
+            }
+        });
+        fit(controls.add(tip(sheetsButton, "watch_tip_sheets"))).colspan(4).growX().row();
         labelsButton.setText(labelsText(frame.labelMode()));
         labelsButton.addListener(new ChangeListener() {
             @Override
@@ -1815,6 +1832,9 @@ public final class MatchWatchView {
                 case Input.Keys.S:
                     toggleStats();
                     return true;
+                case Input.Keys.T: // MATCH-UX-4: the live team sheets
+                    toggleSheets();
+                    return true;
                 case Input.Keys.M: // WATCH-QOL: the stats opened on each man's count
                     menView = true;
                     toggleStats();
@@ -1832,6 +1852,10 @@ public final class MatchWatchView {
                     panels.toggleMenu();
                     return true;
                 case Input.Keys.ESCAPE:
+                    if (sheetsOverlay.isVisible()) { // MATCH-UX-4
+                        toggleSheets();
+                        return true;
+                    }
                     if (viewer.replaying()) {
                         stopReplay();
                         return true;
@@ -1940,6 +1964,7 @@ public final class MatchWatchView {
         layoutIntro();
         layoutShootout();
         layoutStats();
+        layoutSheets();
         layoutPauseMenu();
         layoutScoreboard();
         layoutPanels(delta);
@@ -2633,6 +2658,50 @@ public final class MatchWatchView {
                     .height(h > maxH ? maxH : Math.min(maxH, h + (w > maxW ? bar : 0f)));
             statsPanel.invalidate(); // a cell's new size does not invalidate its table
         }
+    }
+
+    /** MATCH-UX-4: key T and the dock's button: the live team sheets over the pitch, on or off */
+    public void toggleSheets() {
+        if (sheetsOverlay.isVisible()) {
+            sheetsOverlay.setVisible(false);
+            return;
+        }
+        if (statsPanel.isVisible()) {
+            return; // the stats panel owns the pitch while it is up
+        }
+        if (sheetsOverlay.getStage() == null) {
+            stage.addActor(sheetsOverlay);
+        }
+        sheetsShownAt = -1;
+        sheetsOverlay.setVisible(true);
+        layoutSheets();
+    }
+
+    public boolean sheetsShown() {
+        return sheetsOverlay.isVisible();
+    }
+
+    /** MATCH-UX-4: the sheets follow the match (a fresh read every ten match seconds), over the pitch above the transport bar */
+    private void layoutSheets() {
+        if (!sheetsOverlay.isVisible()) {
+            return;
+        }
+        if (statsPanel.isVisible()) {
+            sheetsOverlay.setVisible(false);
+            return;
+        }
+        long at = live.world().tickCount() / (10L * live.events().tickHz());
+        if (at != sheetsShownAt) {
+            sheetsShownAt = at;
+            sheetsOverlay.refresh(
+                    TeamSheetsOverlay.of(live, match, surnameOf,
+                            (home, place) -> benchSurname(home ? Team.HOME : Team.AWAY, place)),
+                    homeClub.getName(), awayClub.getName());
+        }
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        sheetsOverlay.layout(0f, TransportBar.height(), pitchWidth(worldW), worldH - TransportBar.height());
+        sheetsOverlay.toFront();
     }
 
     /** Keeps the panel centred over the pitch (left of the ticker column). */
