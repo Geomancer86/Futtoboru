@@ -1,0 +1,441 @@
+[
+ {
+  "id": "demog-ew-first-marriage-men-1901",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "men (all bachelors)",
+  "period": "1901-05",
+  "value": 26.9,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1901-05, column \"All bachelors\", OCR \"26:90\"",
+  "notes": "Five-year period mean, not a single year. Before 1941 divorced men are included (table note)."
+ },
+ {
+  "id": "demog-ew-first-marriage-women-1901",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "women (all spinsters)",
+  "period": "1901-05",
+  "value": 25.37,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1901-05, column \"All spinsters\", OCR \"25°37\"",
+  "notes": "Five-year period mean."
+ },
+ {
+  "id": "demog-ew-first-marriage-men-1911",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "men (all bachelors)",
+  "period": "1911-15",
+  "value": 27.49,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1911-15, column \"All bachelors\", OCR \"27:49\"",
+  "notes": "Five-year period mean, not a single year. Before 1941 divorced men are included (table note)."
+ },
+ {
+  "id": "demog-ew-first-marriage-women-1911",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "women (all spinsters)",
+  "period": "1911-15",
+  "value": 25.75,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1911-15, column \"All spinsters\", OCR \"25:75\"",
+  "notes": "Five-year period mean."
+ },
+ {
+  "id": "demog-ew-first-marriage-men-1921",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "men (all bachelors)",
+  "period": "1921-25",
+  "value": 27.47,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1921-25, column \"All bachelors\", OCR \"27:47\"",
+  "notes": "Five-year period mean, not a single year. Before 1941 divorced men are included (table note)."
+ },
+ {
+  "id": "demog-ew-first-marriage-women-1921",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "women (all spinsters)",
+  "period": "1921-25",
+  "value": 25.57,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1921-25, column \"All spinsters\", OCR \"25:57\"",
+  "notes": "Five-year period mean."
+ },
+ {
+  "id": "demog-ew-first-marriage-men-1931",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "men (all bachelors)",
+  "period": "1931-35",
+  "value": 27.43,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1931-35, column \"All bachelors\", OCR \"27:43\"",
+  "notes": "Five-year period mean, not a single year. Before 1941 divorced men are included (table note)."
+ },
+ {
+  "id": "demog-ew-first-marriage-women-1931",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "women (all spinsters)",
+  "period": "1931-35",
+  "value": 25.53,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1931-35, column \"All spinsters\", OCR \"25:53\"",
+  "notes": "Five-year period mean."
+ },
+ {
+  "id": "demog-ew-first-marriage-men-1951",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "men (all bachelors)",
+  "period": "1951-55",
+  "value": 26.55,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1951-55, column \"All bachelors\", OCR \"26°55\"",
+  "notes": "Five-year period mean, not a single year. Before 1941 divorced men are included (table note)."
+ },
+ {
+  "id": "demog-ew-first-marriage-women-1951",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "women (all spinsters)",
+  "period": "1951-55",
+  "value": 24.18,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1951-55, column \"All spinsters\", OCR \"24:18\"",
+  "notes": "Five-year period mean."
+ },
+ {
+  "id": "demog-ew-first-marriage-men-1956",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "men (all bachelors)",
+  "period": "1956-60",
+  "value": 25.9,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1956-60, column \"All bachelors\", OCR \"25:90\"",
+  "notes": "Five-year period mean, not a single year. Before 1941 divorced men are included (table note)."
+ },
+ {
+  "id": "demog-ew-first-marriage-women-1956",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "women (all spinsters)",
+  "period": "1956-60",
+  "value": 23.49,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1956-60, column \"All spinsters\", OCR \"23-49\"",
+  "notes": "Five-year period mean."
+ },
+ {
+  "id": "demog-ew-first-marriage-women-1946",
+  "kind": "demography",
+  "country": "england-wales",
+  "measure": "mean-age-first-marriage",
+  "sex": "women (all spinsters)",
+  "period": "1946-50",
+  "value": 24.54,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://archive.org/stream/sid14163210/sid14163210_djvu.txt"
+  ],
+  "quote": "Registrar General's Statistical Review of England and Wales 1961, Part 2 Tables, Table L \"Mean age at marriage by previous marital condition, 1901-1961\" (archive.org OCR text, read twice): row 1946-50, \"All spinsters\", OCR \"24-54\" (men 1946-50 cell illegible in OCR, not staged)",
+  "notes": ""
+ },
+ {
+  "id": "demog-ar-caba-marriage-men-1909",
+  "kind": "demography",
+  "country": "argentina",
+  "measure": "mean-age-marriage",
+  "sex": "men (total)",
+  "period": "1909",
+  "value": 27.5,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://www.redalyc.org/pdf/3238/323849595005.pdf"
+  ],
+  "quote": "Tabla 5 \"Edad media al matrimonio por origen y sexo. Ciudad de Buenos Aires. Años 1909-2015\": 1909, Total, Varón 27,5 (nativo 27,0; no nativo 27,7)",
+  "notes": "Mazzeo & Perelman, \"Un siglo de contrastes en el comportamiento de la nupcialidad en la Ciudad de Buenos Aires\", Revista Latinoamericana de Poblacion 10(19), 2016, pp. 83-106 (estadisticas vitales). CITY OF BUENOS AIRES only, not national. Mean age at (first-union based) marriage; the article says widowed remarriers were 2.5-7% so first-marriage approximation."
+ },
+ {
+  "id": "demog-ar-caba-marriage-women-1909",
+  "kind": "demography",
+  "country": "argentina",
+  "measure": "mean-age-marriage",
+  "sex": "women (total)",
+  "period": "1909",
+  "value": 22.9,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://www.redalyc.org/pdf/3238/323849595005.pdf"
+  ],
+  "quote": "Tabla 5: 1909, Total, Mujer 22,9 (nativa 21,6; no nativa 23,9)",
+  "notes": "Mazzeo & Perelman, \"Un siglo de contrastes en el comportamiento de la nupcialidad en la Ciudad de Buenos Aires\", Revista Latinoamericana de Poblacion 10(19), 2016, pp. 83-106 (estadisticas vitales). CITY OF BUENOS AIRES only, not national."
+ },
+ {
+  "id": "demog-ar-caba-marriage-men-1900s",
+  "kind": "demography",
+  "country": "argentina",
+  "measure": "mean-age-marriage",
+  "sex": "men",
+  "period": "comienzos del siglo XX",
+  "value": 28,
+  "unit": "years",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.redalyc.org/pdf/3238/323849595005.pdf"
+  ],
+  "quote": "\"a comienzos del siglo xx las mujeres se casaban en promedio alrededor de los 25 años, mientras que los varones lo hacían a los 28 años\"",
+  "notes": "Mazzeo & Perelman, \"Un siglo de contrastes en el comportamiento de la nupcialidad en la Ciudad de Buenos Aires\", Revista Latinoamericana de Poblacion 10(19), 2016, pp. 83-106 (estadisticas vitales). CITY OF BUENOS AIRES only, not national. Approximate (\"alrededor\"), read off graph 6."
+ },
+ {
+  "id": "demog-ar-caba-marriage-women-1900s",
+  "kind": "demography",
+  "country": "argentina",
+  "measure": "mean-age-marriage",
+  "sex": "women",
+  "period": "comienzos del siglo XX",
+  "value": 25,
+  "unit": "years",
+  "confidence": "unverified",
+  "sources": [
+   "https://www.redalyc.org/pdf/3238/323849595005.pdf"
+  ],
+  "quote": "\"a comienzos del siglo xx las mujeres se casaban en promedio alrededor de los 25 años\"",
+  "notes": "Mazzeo & Perelman, \"Un siglo de contrastes en el comportamiento de la nupcialidad en la Ciudad de Buenos Aires\", Revista Latinoamericana de Poblacion 10(19), 2016, pp. 83-106 (estadisticas vitales). CITY OF BUENOS AIRES only, not national. CONFLICTS with Tabla 5 (women 1909 = 22.9) in the same article: prefer Tabla 5."
+ },
+ {
+  "id": "demog-ar-caba-marriage-men-1960",
+  "kind": "demography",
+  "country": "argentina",
+  "measure": "mean-age-marriage",
+  "sex": "men",
+  "period": "1960",
+  "value": 31,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://www.redalyc.org/pdf/3238/323849595005.pdf"
+  ],
+  "quote": "\"en 1960 las mujeres se casaban en promedio a los 28 años, mientras que los varones lo hacían a los 31\"",
+  "notes": "Mazzeo & Perelman, \"Un siglo de contrastes en el comportamiento de la nupcialidad en la Ciudad de Buenos Aires\", Revista Latinoamericana de Poblacion 10(19), 2016, pp. 83-106 (estadisticas vitales). CITY OF BUENOS AIRES only, not national."
+ },
+ {
+  "id": "demog-ar-caba-marriage-women-1960",
+  "kind": "demography",
+  "country": "argentina",
+  "measure": "mean-age-marriage",
+  "sex": "women",
+  "period": "1960",
+  "value": 28,
+  "unit": "years",
+  "confidence": "verified",
+  "sources": [
+   "https://www.redalyc.org/pdf/3238/323849595005.pdf"
+  ],
+  "quote": "\"en 1960 las mujeres se casaban en promedio a los 28 años, mientras que los varones lo hacían a los 31\"",
+  "notes": "Mazzeo & Perelman, \"Un siglo de contrastes en el comportamiento de la nupcialidad en la Ciudad de Buenos Aires\", Revista Latinoamericana de Poblacion 10(19), 2016, pp. 83-106 (estadisticas vitales). CITY OF BUENOS AIRES only, not national."
+ },
+ {
+  "id": "law-ew-school-1880",
+  "kind": "school-leaving-law",
+  "country": "england-wales",
+  "measure": "compulsory-schooling-upper-age",
+  "year": 1880,
+  "value": 10,
+  "act": "Elementary Education Act 1880",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raising_of_school_leaving_age_in_England_and_Wales"
+  ],
+  "quote": "\"The Elementary Education Act 1880 imposed compulsory attendance from 5–10 years.\"",
+  "notes": "The Elementary_Education_Act_1880 page prints only 13 (employment of a child under thirteen illegal unless an attendance standard was met)."
+ },
+ {
+  "id": "law-ew-school-1893",
+  "kind": "school-leaving-law",
+  "country": "england-wales",
+  "measure": "compulsory-schooling-upper-age",
+  "year": 1893,
+  "value": 11,
+  "act": "Elementary Education (School Attendance) Act 1893",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raising_of_school_leaving_age_in_England_and_Wales"
+  ],
+  "quote": "\"which stated a raised minimum leaving age to 11\"",
+  "notes": ""
+ },
+ {
+  "id": "law-ew-school-1899",
+  "kind": "school-leaving-law",
+  "country": "england-wales",
+  "measure": "compulsory-schooling-upper-age",
+  "year": 1899,
+  "value": 12,
+  "act": "amendment of the 1893 Act (1899)",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raising_of_school_leaving_age_in_England_and_Wales"
+  ],
+  "quote": "\"This act was later amended in 1899 to raise the school leaving age to 12.\"",
+  "notes": ""
+ },
+ {
+  "id": "law-ew-school-1918",
+  "kind": "school-leaving-law",
+  "country": "england-wales",
+  "measure": "compulsory-schooling-upper-age",
+  "year": 1918,
+  "value": 14,
+  "act": "Education Act 1918 (Fisher Act), Royal Assent 8 Aug 1918",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Education_Act_1918"
+  ],
+  "quote": "\"raised the school leaving age to fourteen\" ; \"The act promised compulsory part-time education from 14 to 18, but this was never implemented because of the Geddes Axe\"",
+  "notes": "The Raising page: \"The act enforced compulsory education from 5–14 years\"."
+ },
+ {
+  "id": "law-ew-school-1947",
+  "kind": "school-leaving-law",
+  "country": "england-wales",
+  "measure": "compulsory-schooling-upper-age",
+  "year": 1947,
+  "value": 15,
+  "act": "Education Act 1944 (Butler Act), in force April 1947",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raising_of_school_leaving_age_in_England_and_Wales"
+  ],
+  "quote": "\"In 1944, Rab Butler introduced the Education Act 1944 which raised the school leaving age to 15.\" ; \"the act was not implemented until April 1947.\"",
+  "notes": "Exact day 1 April 1947 only from a search summary of Hansard, not page-read."
+ },
+ {
+  "id": "law-ew-school-1972",
+  "kind": "school-leaving-law",
+  "country": "england-wales",
+  "measure": "compulsory-schooling-upper-age",
+  "year": 1972,
+  "value": 16,
+  "act": "decision of 1971, enforced from 1 Sept 1972",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Raising_of_school_leaving_age_in_England_and_Wales"
+  ],
+  "quote": "\"the decision was taken in 1971 that the new upper age limit be enforced from 1 September 1972 onwards.\"",
+  "notes": "Beyond the game range; kept for completeness."
+ },
+ {
+  "id": "law-sc-school-1872",
+  "kind": "school-leaving-law",
+  "country": "scotland",
+  "measure": "compulsory-schooling-upper-age",
+  "year": 1872,
+  "value": 13,
+  "act": "Education (Scotland) Act 1872, Royal Assent 6 Aug 1872",
+  "confidence": "unverified",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Education_(Scotland)_Act_1872"
+  ],
+  "quote": "\"All children aged from 5 to 13 years were to attend.\"",
+  "notes": ""
+ },
+ {
+  "id": "law-sc-school-1947",
+  "kind": "school-leaving-law",
+  "country": "scotland",
+  "measure": "compulsory-schooling-upper-age",
+  "year": 1947,
+  "value": 15,
+  "act": "Scottish Education Act (page attributes it to \"the 1918 Education Act\")",
+  "confidence": "unverified",
+  "sources": [
+   "https://sw100.ed.ac.uk/node/188"
+  ],
+  "quote": "\"the school leaving age was to be raised to 15- though this did not happen in practice until 1947\"",
+  "notes": "Act year/name as printed is doubtful (1918 vs 1945); Scottish 1945 Act page 404. Take only: 15 in practice 1947."
+ },
+ {
+  "id": "law-ar-school-1884",
+  "kind": "school-leaving-law",
+  "country": "argentina",
+  "measure": "compulsory-schooling-upper-age",
+  "year": 1884,
+  "value": 14,
+  "act": "Ley 1420 de educacion comun, sancionada 26 junio 1884",
+  "confidence": "verified",
+  "sources": [
+   "https://es.wikisource.org/wiki/Ley_1420_de_educaci%C3%B3n_com%C3%BAn"
+  ],
+  "quote": "Articulo 1: \"de todo niño de seis á catorce años de edad.\" ; \"á veinte y seis de Junio de mil ochocientos ochenta y cuatro.\"",
+  "notes": "Compulsory 6-14. The text header reads \"Buenos Aires, 8 de Julio\" (promulgation) vs 26 June sanction."
+ }
+]
