@@ -482,6 +482,12 @@
     "valentin-bertoni-1937": "estudiantes-la-plata generated filler replaced by hugo-spadaro-1865-2, a man of the AFA 1965 line-ups (ARG65-LINEUP-DATA)",
     "teodoro-ruiz-1941": "estudiantes-la-plata generated filler replaced by juan-alberto-oleynicky-1865, a man of the AFA 1965 line-ups (ARG65-LINEUP-DATA)",
     "eduardo-miguel-sequeira-1943": "ferro-carril-oeste generated filler replaced by jose-diaz-1865, a man of the AFA 1965 line-ups (ARG65-LINEUP-DATA)",
-    "domingo-ramon-pons-1943": "rosario-central generated filler replaced by ricardo-hipolito-1865, a man of the AFA 1965 line-ups (ARG65-LINEUP-DATA)"
+    "domingo-ramon-pons-1943": "rosario-central generated filler replaced by ricardo-hipolito-1865, a man of the AFA 1965 line-ups (ARG65-LINEUP-DATA)",
+    "pat-craig-1945": "hamilton-academical generated filler of the reverted Bowman twin merge (FIX-GABRIEL): withdrawn, number kept retired",
+    "luis-alberto-juarez-1939": "generated filler redrawn when fillers stopped drawing a name their squad holds (FIX-GEN-ALIAS merged into ARG65-LINEUP-DATA)",
+    "roberto-bustos-1943": "generated filler redrawn when fillers stopped drawing a name their squad holds (FIX-GEN-ALIAS merged into ARG65-LINEUP-DATA)",
+    "victor-mircoli-1945": "generated filler redrawn when fillers stopped drawing a name their squad holds (FIX-GEN-ALIAS merged into ARG65-LINEUP-DATA)",
+    "ruben-dario-romero-1944": "generated filler redrawn when fillers stopped drawing a name their squad holds (FIX-GEN-ALIAS merged into ARG65-LINEUP-DATA)",
+    "ruben-flores-1943": "generated filler redrawn when fillers stopped drawing a name their squad holds (FIX-GEN-ALIAS merged into ARG65-LINEUP-DATA)"
   }
 }

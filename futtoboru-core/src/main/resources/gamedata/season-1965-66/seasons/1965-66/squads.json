@@ -5,7 +5,6 @@
       "gordon-west-1943",
       "tommy-wright-1944",
       "ray-wilson-1934",
-      "jim-gabriel-1940",
       "brian-labone-1940",
       "brian-harris-1935",
       "alex-scott-1936",
@@ -13,7 +12,7 @@
       "colin-harvey-1944",
       "derek-temple-1938",
       "fred-pickering-1941",
-      "jimmy-gabriel-u",
+      "jimmy-gabriel-1940",
       "john-hurst-1947",
       "sandy-brown-everton-u",
       "johnny-morrissey-1940",
@@ -27,7 +26,8 @@
       "derek-smith-u",
       "gerry-glover-u",
       "frank-darcy-u",
-      "george-heslop-u"
+      "george-heslop-u",
+      "graham-muir-1945"
     ],
     "ground": "goodison-park",
     "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm GOLDEN65-FIX-ENG: mike-trebilcock-1944 moved to plymouth-argyle for the opening day (his transfer anchor dates the move: 31 Dec 1965 to Everton). ECO65-ANCHOR: balance 71600 gbp is a placeholder (D30): estimate: 0.25 of the year's income, everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets); the accounts print no cash balance (placeholder, D30); wage bill 76687 gbp is sourced (the printed players' wages line: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)); members money 78572 gbp is sourced (Everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): season ticket sales 78,572 pounds); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
@@ -39,6 +39,10 @@
       "fred-pickering-1941": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Fred_Pickering"
+      },
+      "graham-muir-1945": {
+        "position": "full-back",
+        "source": "placeholder"
       },
       "ray-wilson-1934": {
         "position": "full-back",
@@ -52,20 +56,16 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jim-gabriel-1940": {
+      "brian-labone-1940": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "brian-labone-1940": {
+      "brian-harris-1935": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "brian-harris-1935": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "alex-scott-1936": {
-        "position": "full-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "alex-young-1937": {
@@ -80,7 +80,7 @@
         "position": "left-wing",
         "source": "placeholder"
       },
-      "jimmy-gabriel-u": {
+      "jimmy-gabriel-1940": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -137,13 +137,12 @@
         "source": "placeholder"
       }
     },
-    "balance": 71600,
-    "wageBill": 76687,
-    "subscriptions": 78572,
-    "foreignGuarantee": 21520,
-    "manager": "harry-catterick-1917",
-    "president": "george-forster-1909",
     "ratings": {
+      "graham-muir-1945": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
       "gordon-west-1943": {
         "R": 0.3998,
         "confidence": 0.8,
@@ -267,7 +266,7 @@
           "cupApps": 5
         }
       },
-      "jimmy-gabriel-u": {
+      "jimmy-gabriel-1940": {
         "R": 0.6553,
         "confidence": 0.8,
         "roles": [],
@@ -432,7 +431,13 @@
           "cupApps": 0
         }
       }
-    }
+    },
+    "balance": 71600,
+    "wageBill": 76687,
+    "subscriptions": 78572,
+    "foreignGuarantee": 21520,
+    "manager": "harry-catterick-1917",
+    "president": "george-forster-1909"
   },
   {
     "club": "sheffield-wednesday",
@@ -1931,7 +1936,7 @@
       "shay-brennan-1937",
       "noel-cantwell-1932",
       "tony-dunne-1941",
-      "bobby-noble-u",
+      "bobby-noble-1945",
       "paddy-crerand-1939",
       "john-fitzpatrick-newton-heath-u",
       "bill-foulkes-1932",
@@ -1973,7 +1978,7 @@
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
       },
-      "bobby-noble-u": {
+      "bobby-noble-1945": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
       },
@@ -2103,7 +2108,7 @@
           "cupApps": 7
         }
       },
-      "bobby-noble-u": {
+      "bobby-noble-1945": {
         "R": 0.3831,
         "confidence": 0.16,
         "roles": [],
@@ -3130,7 +3135,7 @@
       "harry-redknapp-u",
       "alan-dickie-u",
       "tony-scott-west-ham-united-u",
-      "eddie-presland-u",
+      "eddie-presland-1943",
       "trevor-dawkins-u"
     ],
     "notes": "R-809: the 24 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season ECO65-ANCHOR: balance 71000 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 80900 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 82900 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
@@ -3204,7 +3209,7 @@
         "position": "left-wing",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
       },
-      "eddie-presland-u": {
+      "eddie-presland-1943": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
       },
@@ -18630,15 +18635,15 @@
     "club": "clyde",
     "players": [
       "john-wright-u",
-      "harry-glasgow-u",
+      "harry-glasgow-1939",
       "david-g-m-soutar-u",
       "john-mchugh-u",
       "james-fraser-u",
-      "david-white-u",
+      "david-white-1933",
       "sam-hastings-u",
       "joe-gilroy-u",
       "kenneth-knox-u",
-      "alex-bryce-u",
+      "alex-bryce-1944-2",
       "ian-duncan-stewart-u",
       "tommy-mcculloch-u",
       "eddie-mulheron-u",
@@ -18668,27 +18673,27 @@
         "position": "wing-half",
         "source": "placeholder"
       },
+      "david-white-1933": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/David_White_(Scottish_footballer)"
+      },
       "john-wright-u": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "harry-glasgow-u": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "david-g-m-soutar-u": {
+      "harry-glasgow-1939": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "john-mchugh-u": {
+      "david-g-m-soutar-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "james-fraser-u": {
+      "john-mchugh-u": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "david-white-u": {
+      "james-fraser-u": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -18704,7 +18709,7 @@
         "position": "left-wing",
         "source": "placeholder"
       },
-      "alex-bryce-u": {
+      "alex-bryce-1944-2": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -19234,13 +19239,13 @@
       "john-madsen-u",
       "hugh-mair-strachan-u",
       "david-craig-watson-u",
-      "preben-arentoft-u",
+      "preben-arentoft-1942-2",
       "tommy-halliday-u",
-      "allan-mcgraw-u",
+      "allan-mcgraw-1939",
       "jackie-graham-u",
       "john-boyd-u",
       "jock-smith-1865",
-      "joe-harper-u",
+      "joe-harper-1948-2",
       "walter-borthwick-u",
       "flemming-nielsen-u",
       "bert-shearer-1936",
@@ -19294,7 +19299,7 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "preben-arentoft-u": {
+      "preben-arentoft-1942-2": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -19302,7 +19307,7 @@
         "position": "left-wing",
         "source": "placeholder"
       },
-      "allan-mcgraw-u": {
+      "allan-mcgraw-1939": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -19318,7 +19323,7 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "joe-harper-u": {
+      "joe-harper-1948-2": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -19536,10 +19541,10 @@
       "george-muir-u",
       "eric-norman-u",
       "john-harvey-u",
-      "tommy-gibb-u",
+      "tommy-gibb-1944-2",
       "joe-hogan-u",
       "thomas-rae-u",
-      "andy-roxburgh-u",
+      "andy-roxburgh-1943",
       "dave-mcparland-u",
       "brian-gallagher-u",
       "jack-campbell-u",
@@ -19590,7 +19595,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "tommy-gibb-u": {
+      "tommy-gibb-1944-2": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -19602,7 +19607,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "andy-roxburgh-u": {
+      "andy-roxburgh-1943": {
         "position": "left-wing",
         "source": "placeholder"
       },
@@ -19946,9 +19951,9 @@
       "thomas-smith-robertson-u",
       "kenny-aird-u",
       "gerry-queen-u",
-      "archie-gemmill-u",
+      "archie-gemmill-1947-2",
       "bobby-adamson-u",
-      "jim-clunie-u",
+      "jim-clunie-1933",
       "alec-mclaughlin-u",
       "billy-faulds-u",
       "jim-macdonald-1943",
@@ -19983,6 +19988,10 @@
       "bobby-houston-1941": {
         "position": "wing-half",
         "source": "placeholder"
+      },
+      "jim-clunie-1933": {
+        "position": "centre-half",
+        "source": "https://en.wikipedia.org/wiki/Jim_Clunie"
       },
       "james-thorburn-u": {
         "position": "half-back",
@@ -20020,7 +20029,7 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "archie-gemmill-u": {
+      "archie-gemmill-1947-2": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -20028,16 +20037,12 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "jim-clunie-u": {
+      "alec-mclaughlin-u": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "alec-mclaughlin-u": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "billy-faulds-u": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
@@ -31304,12 +31309,12 @@
       "tony-sproson-1935",
       "alan-jeffrey-1939",
       "doug-atkinson-1939",
-      "peter-ford-1945",
       "dave-presland-1941",
       "rod-rowland-1943",
       "david-parmenter-1945",
       "doug-crowe-1939",
-      "alan-rioch-1945"
+      "alan-rioch-1945",
+      "hugh-grummitt-1943"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -31369,10 +31374,6 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "peter-ford-1945": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "dave-presland-1941": {
         "position": "inside-right",
         "source": "placeholder"
@@ -31391,6 +31392,10 @@
       },
       "alan-rioch-1945": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "hugh-grummitt-1943": {
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
@@ -31465,11 +31470,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "peter-ford-1945": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "dave-presland-1941": {
         "tier": 2,
         "roles": [],
@@ -31491,6 +31491,11 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "alan-rioch-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hugh-grummitt-1943": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -33639,9 +33644,9 @@
       "johnny-hellawell-1937",
       "ray-murray-1943",
       "bernard-young-1947",
-      "bruce-martin-1943",
       "terry-thwaites-1944",
-      "roger-heyes-1938"
+      "roger-heyes-1938",
+      "bryn-connor-1938"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -33713,16 +33718,16 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "bruce-martin-1943": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "terry-thwaites-1944": {
         "position": "full-back",
         "source": "placeholder"
       },
       "roger-heyes-1938": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "bryn-connor-1938": {
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -33812,11 +33817,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "bruce-martin-1943": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "terry-thwaites-1944": {
         "tier": 2,
         "roles": [],
@@ -33824,6 +33824,11 @@
       },
       "roger-heyes-1938": {
         "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bryn-connor-1938": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -34273,11 +34278,11 @@
       "john-allen-1936",
       "rodney-brown-1945",
       "bobby-young-1934",
-      "cyril-taylor-1943",
       "dennis-britt-1940",
       "george-oldfield-1939",
       "warwick-britt-1944",
-      "colin-hore-1944"
+      "colin-hore-1944",
+      "tommy-reynolds-1942"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -34341,10 +34346,6 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "cyril-taylor-1943": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "dennis-britt-1940": {
         "position": "half-back",
         "source": "placeholder"
@@ -34359,6 +34360,10 @@
       },
       "colin-hore-1944": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "tommy-reynolds-1942": {
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
@@ -34438,11 +34443,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "cyril-taylor-1943": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "dennis-britt-1940": {
         "tier": 2,
         "roles": [],
@@ -34460,6 +34460,11 @@
       },
       "colin-hore-1944": {
         "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "tommy-reynolds-1942": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -40420,12 +40425,12 @@
       "john-mcneil-1944",
       "alec-pack-1939",
       "david-storey-1940",
-      "chris-presland-1945",
       "alan-hindley-1944",
       "ronnie-greaves-1942",
       "dave-ledger-1934",
       "gordon-key-1937",
-      "gary-hurst-1944"
+      "gary-hurst-1944",
+      "danny-flowers-1946"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -40485,10 +40490,6 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "chris-presland-1945": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "alan-hindley-1944": {
         "position": "inside-right",
         "source": "placeholder"
@@ -40507,6 +40508,10 @@
       },
       "gary-hurst-1944": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "danny-flowers-1946": {
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
@@ -40581,11 +40586,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "chris-presland-1945": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "alan-hindley-1944": {
         "tier": 3,
         "roles": [],
@@ -40608,6 +40608,11 @@
       },
       "gary-hurst-1944": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "danny-flowers-1946": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -43815,9 +43820,9 @@
       "martin-mcmordie-1942",
       "terry-newton-1941",
       "keith-boulton-1945",
-      "micky-butler-1942",
       "ken-northcott-1937",
-      "peter-winfield-1942"
+      "peter-winfield-1942",
+      "johnny-elliott-1940"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -43889,16 +43894,16 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "micky-butler-1942": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "ken-northcott-1937": {
         "position": "full-back",
         "source": "placeholder"
       },
       "peter-winfield-1942": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "johnny-elliott-1940": {
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -43988,17 +43993,17 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "micky-butler-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "ken-northcott-1937": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "peter-winfield-1942": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "johnny-elliott-1940": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -44235,13 +44240,13 @@
       "don-quigley-1939",
       "george-weller-1944",
       "terry-weston-1938",
-      "billy-aspden-1937",
       "winston-sissons-1945",
       "peter-read-1944",
       "mike-hall-1942",
       "eddie-clements-1946",
       "johnny-jones-1934",
-      "derek-hill-1943"
+      "derek-hill-1943",
+      "brian-halliday-1940"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -44297,10 +44302,6 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "billy-aspden-1937": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "winston-sissons-1945": {
         "position": "right-wing",
         "source": "placeholder"
@@ -44323,6 +44324,10 @@
       },
       "derek-hill-1943": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "brian-halliday-1940": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -44392,11 +44397,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "billy-aspden-1937": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "winston-sissons-1945": {
         "tier": 2,
         "roles": [],
@@ -44424,6 +44424,11 @@
       },
       "derek-hill-1943": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "brian-halliday-1940": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -45721,11 +45726,11 @@
       "brian-wright-1946",
       "lew-baird-1939",
       "john-downsborough-1943",
-      "mick-bloomfield-1942",
       "colin-lee-1945",
       "bryan-martin-1942",
       "ian-clark-1941",
-      "bobby-gregson-1937"
+      "bobby-gregson-1937",
+      "fred-asprey-1942"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -45789,10 +45794,6 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "mick-bloomfield-1942": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "colin-lee-1945": {
         "position": "half-back",
         "source": "placeholder"
@@ -45807,6 +45808,10 @@
       },
       "bobby-gregson-1937": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "fred-asprey-1942": {
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
@@ -45886,11 +45891,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "mick-bloomfield-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "colin-lee-1945": {
         "tier": 2,
         "roles": [],
@@ -45907,6 +45907,11 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "bobby-gregson-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "fred-asprey-1942": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -47207,9 +47212,9 @@
       "john-parmenter-1946",
       "laurie-grice-1937",
       "eddie-boulton-1940",
-      "don-oneill-1944",
       "brian-riddick-1943",
-      "graham-heslop-1947"
+      "graham-heslop-1947",
+      "howard-hawley-1943"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -47281,16 +47286,16 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "don-oneill-1944": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "brian-riddick-1943": {
         "position": "full-back",
         "source": "placeholder"
       },
       "graham-heslop-1947": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "howard-hawley-1943": {
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -47380,17 +47385,17 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "don-oneill-1944": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "brian-riddick-1943": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "graham-heslop-1947": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "howard-hawley-1943": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -48262,14 +48267,14 @@
       "ray-watton-1936",
       "billy-hunt-1944",
       "kevin-iley-1938",
-      "keith-gall-1942",
       "micky-gilliver-1945",
       "mike-hunter-1945",
       "dennis-hegan-1944",
       "roy-trollope-1942",
       "mike-atkins-1937",
       "pat-newman-1939",
-      "john-mitchinson-1941"
+      "john-mitchinson-1941",
+      "john-eastham-1939"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -48321,10 +48326,6 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "keith-gall-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "micky-gilliver-1945": {
         "position": "half-back",
         "source": "placeholder"
@@ -48351,6 +48352,10 @@
       },
       "john-mitchinson-1941": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-eastham-1939": {
+        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -48415,11 +48420,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "keith-gall-1942": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "micky-gilliver-1945": {
         "tier": 2,
         "roles": [],
@@ -48451,6 +48451,11 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "john-mitchinson-1941": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "john-eastham-1939": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -50811,9 +50816,9 @@
       "alan-dobson-1942",
       "jack-kinsella-1942",
       "tommy-mcgrath-1933",
-      "ernie-leach-1942",
       "john-heslop-1945",
-      "doug-angus-1935"
+      "doug-angus-1935",
+      "bruce-thomson-1942"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -50885,16 +50890,16 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "ernie-leach-1942": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "john-heslop-1945": {
         "position": "full-back",
         "source": "placeholder"
       },
       "doug-angus-1935": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "bruce-thomson-1942": {
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -50984,17 +50989,17 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "ernie-leach-1942": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "john-heslop-1945": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "doug-angus-1935": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bruce-thomson-1942": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -51655,13 +51660,13 @@
       "laurie-chatterley-1939",
       "barry-iley-1939",
       "jack-quinn-1937",
-      "colin-kendall-1944",
       "jeff-lea-1944",
       "jimmy-allcock-1937",
       "jimmy-mallender-1945",
       "john-noble-1937",
       "harold-skeels-1933",
-      "danny-sleeuwenhoek-1940"
+      "danny-sleeuwenhoek-1940",
+      "tony-bloomfield-1943"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -51717,10 +51722,6 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "colin-kendall-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "jeff-lea-1944": {
         "position": "right-wing",
         "source": "placeholder"
@@ -51743,6 +51744,10 @@
       },
       "danny-sleeuwenhoek-1940": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "tony-bloomfield-1943": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -51812,11 +51817,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "colin-kendall-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "jeff-lea-1944": {
         "tier": 3,
         "roles": [],
@@ -51844,6 +51844,11 @@
       },
       "danny-sleeuwenhoek-1940": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "tony-bloomfield-1943": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -52083,9 +52088,9 @@
       "joe-merrington-1942",
       "graham-wharton-1941",
       "dennis-paine-1938",
-      "mike-brown-1943",
       "alan-fenton-1940",
-      "laurie-chivers-1943"
+      "laurie-chivers-1943",
+      "albert-parry-1939"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -52157,16 +52162,16 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "mike-brown-1943": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "alan-fenton-1940": {
         "position": "full-back",
         "source": "placeholder"
       },
       "laurie-chivers-1943": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "albert-parry-1939": {
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -52256,17 +52261,17 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "mike-brown-1943": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "alan-fenton-1940": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "laurie-chivers-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "albert-parry-1939": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -54205,7 +54210,7 @@
       "eric-venables-1941",
       "johnny-stevens-1937",
       "bill-curtis-1937",
-      "steve-mcarthur-1944"
+      "david-waller-1942"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -54285,7 +54290,7 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "steve-mcarthur-1944": {
+      "david-waller-1942": {
         "position": "inside-left",
         "source": "placeholder"
       }
@@ -54386,8 +54391,8 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "steve-mcarthur-1944": {
-        "tier": 2,
+      "david-waller-1942": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -54625,11 +54630,11 @@
       "norman-sproson-1939",
       "graham-reeves-1942",
       "john-dyson-1943",
-      "jim-kemp-1942",
       "fred-rooks-1942",
       "stan-widdowson-1942",
       "martin-reeves-1944",
-      "terry-linnell-1939"
+      "terry-linnell-1939",
+      "gordon-horsfield-1945"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -54693,10 +54698,6 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jim-kemp-1942": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "fred-rooks-1942": {
         "position": "half-back",
         "source": "placeholder"
@@ -54711,6 +54712,10 @@
       },
       "terry-linnell-1939": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "gordon-horsfield-1945": {
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
@@ -54790,11 +54795,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "jim-kemp-1942": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "fred-rooks-1942": {
         "tier": 2,
         "roles": [],
@@ -54812,6 +54812,11 @@
       },
       "terry-linnell-1939": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "gordon-horsfield-1945": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -54836,12 +54841,12 @@
       "calvin-robson-1947",
       "graham-newton-1940",
       "brian-bailey-1940",
-      "joe-hateley-1937",
       "ron-stringer-1945",
       "barrie-brown-1940",
       "emlyn-bond-1941",
       "mike-osgood-1940",
-      "len-martin-1943"
+      "len-martin-1943",
+      "wally-paine-1937"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -54901,10 +54906,6 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "joe-hateley-1937": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "ron-stringer-1945": {
         "position": "inside-right",
         "source": "placeholder"
@@ -54923,6 +54924,10 @@
       },
       "len-martin-1943": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "wally-paine-1937": {
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
@@ -54997,11 +55002,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "joe-hateley-1937": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "ron-stringer-1945": {
         "tier": 2,
         "roles": [],
@@ -55024,6 +55024,11 @@
       },
       "len-martin-1943": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "wally-paine-1937": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -56954,14 +56959,14 @@
       "derek-pitt-1945",
       "brian-armstrong-1940",
       "david-dear-1943",
-      "danny-buxton-1942",
       "terry-downsborough-1941",
       "joe-stott-1943",
       "john-ogrady-1943",
       "denis-bebbington-1942",
       "ian-bernard-1941",
       "bobby-hulme-1947",
-      "frank-piper-1945"
+      "frank-piper-1945",
+      "reg-quigley-1933"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -57013,10 +57018,6 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "danny-buxton-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "terry-downsborough-1941": {
         "position": "half-back",
         "source": "placeholder"
@@ -57043,6 +57044,10 @@
       },
       "frank-piper-1945": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "reg-quigley-1933": {
+        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -57107,11 +57112,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "danny-buxton-1942": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "terry-downsborough-1941": {
         "tier": 2,
         "roles": [],
@@ -57143,6 +57143,11 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "frank-piper-1945": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "reg-quigley-1933": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -58227,13 +58232,13 @@
       "pat-herriot-1935",
       "johnny-foggo-1942",
       "willie-thomson-1941",
-      "pat-herriot-1939",
       "tommy-johnston-1943",
       "chris-cruickshank-1945",
       "ian-bowman-1939",
       "bob-rae-1938",
       "ian-anderson-1945",
-      "charlie-young-1941"
+      "charlie-young-1941",
+      "willie-edwards-1941"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 2000 is a placeholder (D30): the club's 20 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -58289,10 +58294,6 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "pat-herriot-1939": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "tommy-johnston-1943": {
         "position": "right-wing",
         "source": "placeholder"
@@ -58315,6 +58316,10 @@
       },
       "charlie-young-1941": {
         "position": "inside-left",
+        "source": "placeholder"
+      },
+      "willie-edwards-1941": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -58384,11 +58389,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "pat-herriot-1939": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "tommy-johnston-1943": {
         "tier": 2,
         "roles": [],
@@ -58416,6 +58416,11 @@
       },
       "charlie-young-1941": {
         "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "willie-edwards-1941": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }

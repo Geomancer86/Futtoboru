@@ -1860,6 +1860,19 @@
     "notes": "Generated filler for deportivo-espanol-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 55.7 (START65-02)."
   },
   {
+    "id": "anibal-dominguez-1940",
+    "firstName": "Aníbal",
+    "lastName": "Domínguez",
+    "born": "1940-01-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
+  },
+  {
     "id": "anibal-echeverria-1937",
     "firstName": "Aníbal",
     "lastName": "Echeverría",
@@ -4456,6 +4469,19 @@
     ],
     "notes": "Generated president of the comision directiva of pilar-1965 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "cesar-lamas-1938",
+    "firstName": "César",
+    "lastName": "Lamas",
+    "born": "1938-11-03",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
   },
   {
     "id": "cesar-luis-menotti-1938",
@@ -13716,19 +13742,6 @@
     "notes": "Printed 'Luis Cubilla' in the AFA 1965 first-division line-ups of river-plate-buenos-aires (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Luis_Cubilla: full name as on the article 'Luis Alberto Cubilla Almeida', born 1940-03-28 at Paysandú, Uruguay, position as printed 'delantero', club span quoted 'River Plate | Argentina | 1964-1968'. ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (river-plate-buenos-aires, printed 'Luis Cubilla', 25 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 9, 11, 13; RP-ARG65S)."
   },
   {
-    "id": "luis-alberto-juarez-1939",
-    "firstName": "Luis Alberto",
-    "lastName": "Juárez",
-    "born": "1939-04-02",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
-  },
-  {
     "id": "luis-alberto-moreno-1943",
     "firstName": "Luis Alberto",
     "lastName": "Moreno",
@@ -20225,19 +20238,6 @@
     "notes": "Generated filler for club-atletico-union-santa-fe 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 58.2 (START65-02)."
   },
   {
-    "id": "roberto-bustos-1943",
-    "firstName": "Roberto",
-    "lastName": "Bustos",
-    "born": "1943-02-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
-  },
-  {
     "id": "roberto-caceres-1921",
     "firstName": "Roberto",
     "lastName": "Cáceres",
@@ -25332,19 +25332,6 @@
     "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "victor-mircoli-1945",
-    "firstName": "Víctor",
-    "lastName": "Mircoli",
-    "born": "1945",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
-    ],
-    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "oscar-gallo-1937",
     "firstName": "Óscar",
     "lastName": "Gallo",
@@ -25387,6 +25374,19 @@
     "id": "ramon-eduardo-rojas-1939",
     "firstName": "Ramón Eduardo",
     "lastName": "Rojas",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-luna-1939",
+    "firstName": "Carlos",
+    "lastName": "Luna",
     "born": "1939",
     "country": "argentina",
     "confidence": "placeholder",
@@ -25605,19 +25605,6 @@
     "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "ruben-dario-romero-1944",
-    "firstName": "Rubén Darío",
-    "lastName": "Romero",
-    "born": "1944",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
-    ],
-    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "genaro-sandoval-1937",
     "firstName": "Genaro",
     "lastName": "Sandoval",
@@ -25648,6 +25635,19 @@
     "firstName": "Raúl Alberto",
     "lastName": "Vega",
     "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "victorio-iglesias-1941",
+    "firstName": "Victorio",
+    "lastName": "Iglesias",
+    "born": "1941",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -26346,19 +26346,6 @@
     "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "ruben-flores-1943",
-    "firstName": "Rubén",
-    "lastName": "Flores",
-    "born": "1943",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
-    ],
-    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "primo-tapia-1938",
     "firstName": "Primo",
     "lastName": "Tapia",
@@ -26428,6 +26415,19 @@
     "firstName": "Raúl",
     "lastName": "Poletti",
     "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-ribaudo-1943",
+    "firstName": "Juan",
+    "lastName": "Ribaudo",
+    "born": "1943",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
