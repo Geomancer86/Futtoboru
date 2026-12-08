@@ -73,6 +73,7 @@ public final class ViewFrame implements FrameContext {
     private int homeGoals;
     private int awayGoals;
     private boolean fullTime;
+    private boolean abandoned;
     private double whistleAt = Double.NaN;
     private boolean cupClimax;
     private final double[] tossEra = { 1, 0, 0 };
@@ -420,6 +421,23 @@ public final class ViewFrame implements FrameContext {
 
     public boolean fullTime() {
         return fullTime;
+    }
+
+    /** VIEW-DARKSTOP: the simulation abandons this match at a set minute (set once by the viewer from the sim). */
+    public void setAbandoned(boolean abandoned) {
+        this.abandoned = abandoned;
+    }
+
+    public boolean abandoned() {
+        return abandoned;
+    }
+
+    /**
+     * VIEW-DARKSTOP: the referee stops this match for bad light: it is abandoned and there is no lamp plan (a lamp
+     * failure is an exhibition's, and keeps its own wording).
+     */
+    public boolean darkStop() {
+        return abandoned && !exhibition;
     }
 
     /** View seconds since the final whistle; NaN before it. */

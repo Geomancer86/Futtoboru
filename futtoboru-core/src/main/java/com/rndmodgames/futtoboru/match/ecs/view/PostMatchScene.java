@@ -36,6 +36,8 @@ public final class PostMatchScene {
     /** The shape slot that captains his side. */
     public static final int CAPTAIN_SLOT = PreMatchScene.CAPTAIN_SLOT;
     static final double EXIT_SPREAD_M = 0.7;
+    /** VIEW-DARKSTOP: seconds the referee holds his arms up, waving the men off, before they set off. placeholder (D30) */
+    public static final double WAVE_SECONDS = 1.6;
 
     private final PitchGeometry pitch;
     private final ComponentMapper<IdentityComponent> ids = ComponentMapper.getFor(IdentityComponent.class);
@@ -48,6 +50,8 @@ public final class PostMatchScene {
     private double exitY;
     private double time;
     private boolean skipped;
+    /** VIEW-DARKSTOP: stopped for bad light: no lines, cheers or handshake; the referee waves, then all walk off. */
+    private boolean stopped;
     /** -1 = the home side stands west of the centre line, +1 east; NaN until set or found from the men's positions. */
     private double homeSide = Double.NaN;
     private double[] vx = new double[32];
@@ -83,6 +87,20 @@ public final class PostMatchScene {
             }
         }
         cacheExit();
+    }
+
+    /** VIEW-DARKSTOP: the match was stopped for bad light (set before the scene starts). */
+    public void setStopped(boolean stopped) {
+        this.stopped = stopped;
+    }
+
+    public boolean stopped() {
+        return stopped;
+    }
+
+    /** Seconds this scene lasts: the full-time scene, or the shorter wave and walk-off of a stop for bad light. */
+    public double duration() {
+        return stopped ? WAVE_SECONDS + WALK_SECONDS + FOLLOW_SECONDS + 14 * STAGGER_SECONDS : totalSeconds();
     }
 
     /** Which side of the centre the home line forms on: -1 west, +1 east. */
@@ -125,7 +143,7 @@ public final class PostMatchScene {
     }
 
     public boolean active() {
-        return !skipped && time < totalSeconds();
+        return !skipped && time < duration();
     }
 
     public boolean skipped() {
@@ -133,11 +151,11 @@ public final class PostMatchScene {
     }
 
     public double time() {
-        return skipped ? totalSeconds() : time;
+        return skipped ? duration() : time;
     }
 
     public Phase phase() {
-        return active() ? phaseAt(time) : Phase.DONE;
+        return active() ? (stopped ? Phase.WALK_OFF : phaseAt(time)) : Phase.DONE;
     }
 
     static Phase phaseAt(double t) {
@@ -191,6 +209,10 @@ public final class PostMatchScene {
         out.heading = Double.NaN;
         out.cheering = false;
         boolean official = who == SpawnRole.OFFICIAL;
+        if (stopped) {
+            placeStopped(official, who, slot, startX, startY, t, out);
+            return;
+        }
         double lineX = startX;
         double lineY = startY;
         double facing = Double.NaN;
@@ -236,6 +258,30 @@ public final class PostMatchScene {
         }
     }
 
+    /** VIEW-DARKSTOP: the referee waves (arms up), then the sides and the officials walk off from where they stand. */
+    private void placeStopped(boolean official, SpawnRole who, int slot, double startX, double startY, double t,
+            Placement out) {
+        double delay = WAVE_SECONDS + (official ? FOLLOW_SECONDS + slot * STAGGER_SECONDS
+                : slot * STAGGER_SECONDS + (who == SpawnRole.AWAY_PLAYER ? 4 * STAGGER_SECONDS : 0));
+        if (official && slot == 0 && t < WAVE_SECONDS) {
+            out.cheering = true; // the arms-up frames: the referee waves them off
+        }
+        double ex = exitX;
+        double ey = exitY;
+        if (!official) {
+            double spread = (slot - 5) * EXIT_SPREAD_M + (who == SpawnRole.AWAY_PLAYER ? 0.3 : 0);
+            if (doorSide != null && doorSide.end()) {
+                ey += spread;
+            } else {
+                ex += spread;
+            }
+        }
+        if (official && slot == 0) {
+            delay = WAVE_SECONDS; // the referee leads the officials off
+        }
+        move(out, startX, startY, ex, ey, (t - delay) / WALK_SECONDS, WALK_SECONDS, Double.NaN);
+    }
+
     private static void move(Placement out, double x0, double y0, double x1, double y1, double f, double seconds,
             double restHeading) {
         f = Math.max(0, Math.min(1, f));
@@ -256,7 +302,7 @@ public final class PostMatchScene {
         out.vy = 0;
         out.heading = Double.NaN;
         out.cheering = false;
-        double w0 = walkStart() + FOLLOW_SECONDS;
+        double w0 = (stopped ? WAVE_SECONDS : walkStart()) + FOLLOW_SECONDS;
         move(out, restX, restY, exitX + (team == 0 ? -1.2 : 1.2), exitY, (t - w0) / WALK_SECONDS, WALK_SECONDS,
                 Double.NaN);
     }
