@@ -90,13 +90,32 @@ class MatchSightTest {
         plan.setFailure(ExhibitionPlan.Failure.PARTIAL, 40, 0b11); // the first two lamps go out at minute 40
         Sight sight = MatchSight.of(CLEAR, plan, 100, 64);
         assertTrue(sight.darkZones().stream().anyMatch(z -> z.fromMinute() == 40));
-        // lamp 0 stands at the west end of the south touchline
-        assertFalse(sight.dark(-49, -31, 39));
-        assertTrue(sight.dark(-49, -31, 40));
+        // lamps 0 and 1 stand at the west ends of the touchlines; mid-pitch at that end was theirs alone
+        assertFalse(sight.dark(-46, -4, 39));
+        assertTrue(sight.dark(-46, -4, 40));
+        assertFalse(sight.dark(-49, -31, 40), "the next lamp along still reaches the corner (ENG-SIGHT-b sight reach)");
         // a FLICKER changes nothing
         ExhibitionPlan flicker = wells();
         flicker.setFailure(ExhibitionPlan.Failure.FLICKER, 40, 0);
         assertEquals(MatchSight.of(CLEAR, wells(), 100, 64), MatchSight.of(CLEAR, flicker, 100, 64));
+    }
+
+    /** ENG-SIGHT-b: a well-lit night is mostly lit (the drawn 11 m pool left four fifths of the ground dark). */
+    @Test
+    void aWellLitNightIsMostlyLit() {
+        Sight sight = MatchSight.of(CLEAR, new ExhibitionPlan("wells-light", 14, 800), 100, 64);
+        int dark = 0;
+        int cells = 0;
+        for (double x = -49; x <= 49; x += 2) {
+            for (double y = -31; y <= 31; y += 2) {
+                cells++;
+                dark += sight.dark(x, y, 0) ? 1 : 0;
+            }
+        }
+        double share = dark / (double) cells;
+        assertTrue(share > 0 && share < 0.2, "fourteen Wells lights leave a few dark patches: " + share);
+        assertFalse(sight.dark(-49, -31, 0), "a corner under the end lamp");
+        assertFalse(sight.dark(0, -20, 0), "the ground in front of a touchline lamp");
     }
 
     @Test

@@ -28,9 +28,13 @@ public final class ExhibitionLamps {
     /** A PARTIAL or TOTAL failure takes this long to go dark. placeholder */
     public static final double FADE_SECONDS = 20;
 
-    /** How one kind of lamp stands and burns. */
+    /**
+     * How one kind of lamp stands and burns. {@code reach} is the bright pool the viewer draws; {@code sightReach}
+     * (ENG-SIGHT-b) how far from the lamp a man can still make out another in its light, longer than the pool: the
+     * engine's unlit patches ({@code MatchSight}) are the ground no lamp's sight reach covers.
+     */
     public record Spec(String id, boolean corners, double height, double reach, double shadowReach, double inset,
-            double intensity, double flicker, int rgb) {
+            double intensity, double flicker, int rgb, double sightReach) {
     }
 
     private static Map<String, Spec> specs;
@@ -74,8 +78,8 @@ public final class ExhibitionLamps {
         }
         Spec s = new Spec(id, layout.equals("corners"), v.getDouble("height"), v.getDouble("reach"),
                 v.getDouble("shadowReach"), v.getDouble("inset"), v.getDouble("intensity"), v.getDouble("flicker"),
-                Integer.parseInt(v.getString("rgb"), 16));
-        if (s.height() <= 0 || s.reach() <= 0 || s.shadowReach() <= 0 || s.intensity() <= 0) {
+                Integer.parseInt(v.getString("rgb"), 16), v.getDouble("sightReach", v.getDouble("reach")));
+        if (s.height() <= 0 || s.reach() <= 0 || s.shadowReach() <= 0 || s.intensity() <= 0 || s.sightReach() <= 0) {
             throw new IllegalArgumentException(PATH + ": " + id + " has a bad height, reach or intensity");
         }
         return s;
