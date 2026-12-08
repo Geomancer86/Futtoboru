@@ -64,3 +64,8 @@ Primera B: **Los Andes** (one dead URL only), **Quilmes Cricket Club**, **Deport
 **Deportivo Italiano**, **Sportivo Dock Sud**, **El Porvenir**, **Excursionistas**, **Talleres de Remedios de Escalada**, **Argentino de
 Quilmes**: no ground page fetched. Also not searched for any club: club official sites, club history pages, newspaper archives, and the
 second halves of the truncated pages. Primera B clubs' record attendances were not searched beyond the ground pages. No Wikidata, no curl.
+
+## Fold (RP-ARG65G, 2026-12-08)
+- `incoming/RP-ARG65G/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_1965_RP-ARG65G.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
