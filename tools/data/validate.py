@@ -297,8 +297,9 @@ SPECS = {
                   "power": ("str", False), "clubOps": ("list:era_club_op", False)},
     "era_club_op": {"op": ("enum:era_club_op", True), "club": ("ref:club", True), "rescue": ("obj:era_rescue", False)},
     "era_rescue": {"letter": ("str", True), "cost": ("num", True)},
-    "era_scoring": {"id": ("str", True), "from": ("str", True), "country": ("str", False), "goals": ("num", True),
-                    "homeAdvantage": ("num", True), "strengthExponent": ("num", True), "ecs": ("any", False),
+    "era_scoring": {"id": ("str", True), "from": ("str", True), "country": ("str", False),
+                    "competition": ("str", False), "goals": ("num", False), "homeAdvantage": ("num", False),
+                    "strengthExponent": ("num", False), "drawPull": ("num", False), "ecs": ("any", False),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "note": ("str", False)},
     "era_street_lamp": {"id": ("str", True), "kind": ("str", True), "from": ("any", True), "to": ("any", False),
                         "rgb": ("str", True), "brightness": ("num", True), "confidence": ("enum:data_confidence", True),
@@ -627,6 +628,8 @@ SPECS = {
                 "subscriptions": ("num", True), "overheads": ("num", True), "friendlyChance": ("num", True),
                 "friendlyGuarantee": ("num", False), "domesticGuaranteeShare": ("num", False), "friendlyGateShare": ("num", False),
                 "admissionSteps": ("nums", False),
+                # CAL-GATE65b: the League crowd curve on a club's own members' money (LeagueGate.membersShare)
+                "leagueCrowdScale": ("num", False), "leagueCrowdPull": ("num", False), "leagueCrowdLevels": ("nums", False),
                 "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): registration rules by date, wages, origin backstories and
     # clubs. Money in pence (240 to the pound).
@@ -847,6 +850,12 @@ SPECS = {
                      "incoming": ("str", True), "incomingName": ("str", False),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                      "notes": ("str", False)},
+    # GP-01a (FUT-05 Q-4): a market's asking-price model from a day (AskingPrice); placeholder numbers (D30)
+    "transfer_fee_model": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
+                           "basePounds": ("num", True), "ratingPower": ("num", True), "levelScale": ("nums", True),
+                           "noLeagueScale": ("num", True), "yearLeftShare": ("num", True),
+                           "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                           "notes": ("str", False)},
     "price_index": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
                     "date": ("date", True), "index": ("num", True), "confidence": ("enum:data_confidence", True),
                     "sources": ("strs", True), "notes": ("str", False)},
@@ -938,6 +947,12 @@ SPECS = {
                            "until": ("date", False), "mode": ("str", True), "person": ("str", False),
                            "clubMustRelease": ("bool", True), "leagueStops": ("bool", True),
                            "picksAbroad": ("bool", True), "confidence": ("enum:data_confidence", True),
+                           "sources": ("strs", True), "notes": ("str", False)},
+    # H-14a: a World Cup match (group: home/away; knockout: homeSlot/awaySlot)
+    "tournament_fixture": {"id": ("str", True), "competition": ("str", True), "stage": ("str", True),
+                           "group": ("str", False), "date": ("date", True), "home": ("ref:country", False),
+                           "away": ("ref:country", False), "homeSlot": ("str", False), "awaySlot": ("str", False),
+                           "venue": ("str", True), "confidence": ("enum:data_confidence", True),
                            "sources": ("strs", True), "notes": ("str", False)},
     "national_side": {"id": ("str", True), "country": ("ref:country", True), "tier": ("int", True),
                       "strength": ("num", True), "colours": ("strs", False), "homeGrounds": ("strs", False),
@@ -1298,6 +1313,7 @@ PACK_FILES = {
     "transfers/markets.json": ("transfer_market", None),
     "transfers/anchors.json": ("transfer_anchor", None),
     "staff/anchors.json": ("staff_anchor", None),
+    "transfers/fee_models.json": ("transfer_fee_model", None),
     "currencies.json": ("currency", "currency"),
     "exchange_rates.json": ("exchange_rate", None),
     "price_index.json": ("price_index", None),
@@ -1319,6 +1335,7 @@ PACK_FILES = {
     "internationals/competitions.json": ("international_competition", None),
     "internationals/selection.json": ("national_selection", None),
     "internationals/sides.json": ("national_side", None),
+    "internationals/world_cup_1966.json": ("tournament_fixture", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
     "press/papers.json": ("press_paper", "press-paper"),
@@ -2388,7 +2405,7 @@ def check_stature_tuning(data, where: str, rep: Report):
     check_vice_tuning(data, where, rep, STATURE_TUNING_GROUPS)
 
 
-BOARD_TRAIT_GROUPS = ("chairman-weight", "manager-weight", "transfer-share", "ask", "ask-confidence-yes",
+BOARD_TRAIT_GROUPS = ("budget-leeway", "request-money-confidence", "request-ground-confidence", "request", "ai-offer-rate", "chairman-weight", "manager-weight", "transfer-share", "ask", "ask-confidence-yes",
                       "ask-confidence-plead", "ask-confidence-no")
 
 
@@ -3251,7 +3268,7 @@ def check_economies(data: list, where: str, rep: Report):
         rw = f"{where}[{i}]"
         seen[e.get("standing")] += 1
         for f in ("startingBalance", "leagueAdmissionPence", "cupAdmissionPence", "friendlyAdmissionPence",
-                  "subscriptions", "friendlyCrowdMax", "friendlyGuarantee"):
+                  "subscriptions", "friendlyCrowdMax", "friendlyGuarantee", "leagueCrowdScale", "leagueCrowdPull"):
             v = e.get(f)
             if isinstance(v, (int, float)) and not isinstance(v, bool) and v < 0:
                 rep.error(rw, f"`{f}` {v} is negative")
@@ -3418,11 +3435,16 @@ def check_street_lamps(files: list, rep: Report):
                 rep.error(wa, f"street lamp rows overlap in time (also {wb})")
 
 
-def check_scoring(files: list, countries: set, rep: Report):
-    """CAL-DATA: era/scoring.json rows (the engines' scoring level by date and country): a `from` date yyyy-mm-dd, a
-    known country or none (the default), goals / homeAdvantage / strengthExponent above 0, `ecs` an object of
-    dotted tuning paths to numbers, a source unless estimate/placeholder, and no two rows of one country on one day.
-    EraScoring.parse repeats these checks."""
+SCORING_KNOBS = {"goals": (0.1, 3.0), "homeAdvantage": (0.8, 1.6), "strengthExponent": (0.5, 5.0),
+                 "drawPull": (-0.5, 0.5)}
+
+
+def check_scoring(files: list, countries: set, competitions: set, rep: Report):
+    """CAL-DATA, CAL-65d/e: era/scoring.json rows (the engines' scoring level by date, country and competition): a
+    `from` date yyyy-mm-dd, a known country and/or competition or none (the default), at least one knob (goals /
+    homeAdvantage / strengthExponent / drawPull in range, or `ecs`, an object of dotted tuning paths to numbers), a
+    source unless estimate/placeholder, and no two rows of one scope on one day. EraScoring.parse repeats these
+    checks."""
     import re
     seen: dict[str, str] = {}
     starts: dict[tuple, str] = {}
@@ -3451,10 +3473,17 @@ def check_scoring(files: list, countries: set, rep: Report):
             country = row.get("country")
             if isinstance(country, str) and country not in countries:
                 rep.error(f"{w}.country", f"unknown country `{country}`")
-            for f in ("goals", "homeAdvantage", "strengthExponent"):
-                if is_num(row.get(f)) and not row[f] > 0:
+            competition = row.get("competition")
+            if isinstance(competition, str) and competition not in competitions:
+                rep.error(f"{w}.competition", f"unknown competition `{competition}`")
+            for f, (lo, hi) in SCORING_KNOBS.items():
+                if is_num(row.get(f)) and f != "drawPull" and not row[f] > 0:
                     rep.error(f"{w}.{f}", "must be above 0")
+                elif is_num(row.get(f)) and not lo <= row[f] <= hi:
+                    rep.error(f"{w}.{f}", f"must be a number {lo}..{hi}")
             ecs = row.get("ecs")
+            if not any(f in row for f in SCORING_KNOBS) and not ecs:
+                rep.error(w, f"sets no knob ({', '.join(sorted(SCORING_KNOBS))} or ecs)")
             if ecs is not None:
                 if not isinstance(ecs, dict):
                     rep.error(f"{w}.ecs", "must be an object of tuning paths to numbers")
@@ -3466,7 +3495,7 @@ def check_scoring(files: list, countries: set, rep: Report):
                             rep.error(f"{w}.ecs.{k}", "must be a number")
             check_sourced(row, w, rep)
             if isinstance(frm, str):
-                key = (frm, country)
+                key = (frm, country, competition)
                 if key in starts:
                     rep.error(w, f"two scoring rows start on {frm} for {country or 'the default'} (also {starts[key]})")
                 starts[key] = w
@@ -3677,7 +3706,7 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes", "calendar", "ties", "field", "rules", "gate", "stages", "names", "trophyPlayoffs"}
+                      "notes", "calendar", "ties", "field", "rules", "gate", "stages", "names", "trophyPlayoffs", "stars"}
 # ER66-04: a competition's dated name/organiser blocks (the Fairs Cup becomes the UEFA Cup) and its one-off trophy matches
 CONTINENTAL_NAME_FIELDS = {"from", "name", "organiser", "confidence", "sources", "notes"}
 CONTINENTAL_PLAYOFF_FIELDS = {"date", "home", "away", "score", "winner", "venue", "city", "confidence", "sources", "notes"}
@@ -3768,6 +3797,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         check_continental_names(data["names"], first_start, f"{where}.names", rep)
     if "trophyPlayoffs" in data:
         check_continental_playoffs(data["trophyPlayoffs"], f"{where}.trophyPlayoffs", rep)
+    if "stars" in data:  # GP-12: the named men of a foreign entrant's squad
+        check_continental_stars(data["stars"], f"{where}.stars", rep)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")
@@ -3827,6 +3858,52 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         elif not start <= d.year <= start + (1 if "-" in s else 0):
             rep.error(f"{w}.final.date", f"{d} is outside the season `{s}`")
     return cid
+
+
+CONTINENTAL_STAR_POSITIONS = {"GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
+                              "INSIDE_LEFT", "LEFT_WING"}
+
+
+def check_continental_stars(blocks, where: str, rep: Report):
+    """GP-12: stars: blocks of {club (a slug), from (a season key), confidence, sources, players[]}; a player has a
+    name, lastname, one of the eight places and a birth date (the rest of the squad is generated)."""
+    if not isinstance(blocks, list) or not blocks:
+        rep.error(where, "expected a non-empty list of star blocks")
+        return
+    for i, b in enumerate(blocks):
+        w = f"{where}[{i}]"
+        if not isinstance(b, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in b:
+            if k not in {"club", "from", "confidence", "sources", "notes", "players"}:
+                rep.error(f"{w}.{k}", "unknown field")
+        if not isinstance(b.get("club"), str) or not ID_RE.match(b["club"]):
+            rep.error(f"{w}.club", "expected a lower-case club id (the data id, or the slug of its name)")
+        if not isinstance(b.get("from"), str) or not re.match(r"^\d{4}(-\d{2})?$", b["from"]):
+            rep.error(f"{w}.from", "expected a season key")
+        if b.get("confidence") not in ERA_CONFIDENCE:
+            rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+        if not isinstance(b.get("sources"), list) or (not b["sources"] and b.get("confidence") != "placeholder"):
+            rep.error(f"{w}.sources", "at least one source (or confidence placeholder)")
+        players = b.get("players")
+        if not isinstance(players, list) or not players:
+            rep.error(f"{w}.players", "expected a non-empty list")
+            continue
+        for j, p in enumerate(players):
+            pw = f"{w}.players[{j}]"
+            if not isinstance(p, dict):
+                rep.error(pw, "expected an object")
+                continue
+            for k in ("name", "lastname"):
+                if not isinstance(p.get(k), str) or not p[k].strip():
+                    rep.error(f"{pw}.{k}", "required")
+            if p.get("position") not in CONTINENTAL_STAR_POSITIONS:
+                rep.error(f"{pw}.position", f"expected one of {sorted(CONTINENTAL_STAR_POSITIONS)}")
+            try:
+                date.fromisoformat(p.get("born"))
+            except (TypeError, ValueError):
+                rep.error(f"{pw}.born", "expected a date YYYY-MM-DD")
 
 
 def check_continental_field(blocks, where: str, rep: Report, refs: list):
@@ -5735,7 +5812,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
     check_exhibitions(era_exh, rep, refs)
     check_street_lamps(era_lamps, rep)
-    check_scoring(era_scoring, set(ids["country"]), rep)
+    check_scoring(era_scoring, set(ids["country"]), set(ids["competition"]), rep)
     check_occasions(era_occ, rep, refs)
 
     # aliases: an old id must be gone, its target must exist

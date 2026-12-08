@@ -311,6 +311,27 @@ public final class MatchViewer {
     }
 
     /**
+     * MATCH-UX-7: moves the replay now playing to {@code leadTicks} before {@code tick} (the frame of that tick, held in
+     * the clip), so a clicked incident starts where it began. No-op when no replay is up. View only.
+     */
+    public void seekReplay(long tick, long leadTicks) {
+        if (replayClip == null) {
+            return;
+        }
+        int k = 0;
+        while (k < replayClip.size() - 2 && replayClip.tickAt(k) < tick - leadTicks) {
+            k++;
+        }
+        replayAt = k;
+        replayHeardTick = replayClip.tickAt(k) - 1;
+        interpolation.setReplay(replayClip, replayAt);
+        int b = ballIndex();
+        if (b >= 0 && b < replayClip.entities()) {
+            frame.viewCamera().snapTo(replayClip.at(k, b, 0));
+        }
+    }
+
+    /**
      * D-10: the replay of a goal: the last {@link ReplayPlate#SECONDS} of {@code clip} at {@code speed} (a share of
      * normal; half speed unless Reduce motion), in the newsprint plate and the sepia grade. View only; a lead-in clip
      * ({@link #startReplay(ReplayBuffer, boolean)}) never wears the plate.

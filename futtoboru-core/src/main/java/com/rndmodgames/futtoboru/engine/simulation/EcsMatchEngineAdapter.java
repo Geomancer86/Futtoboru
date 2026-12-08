@@ -118,18 +118,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return ticks.watched();
     }
 
-    private static com.rndmodgames.futtoboru.system.data.EraProfile era;
-
-    private static synchronized com.rndmodgames.futtoboru.system.data.EraProfile era() {
-        if (era == null) {
-            era = com.rndmodgames.futtoboru.system.data.EraProfile.loadDefault();
-        }
-        return era;
-    }
-
     /**
-     * ER65-01b: the shipped era on {@code date} for {@code competition}'s country and family (the scoped read): a
-     * friendly (null competition) is not filtered, an Italy-only or League-only event stays out of other matches.
+     * ER65-01b: the era on {@code date} for {@code competition}'s country and family (the scoped read): a friendly
+     * (null competition) is not filtered, an Italy-only or League-only event stays out of other matches.
      */
     static com.rndmodgames.futtoboru.system.data.EraProfile.Resolved scopedEra(java.time.LocalDate date,
             String competition) {
@@ -137,19 +128,14 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
     }
 
     /**
-     * POL-01: as {@link #scopedEra(java.time.LocalDate, String)}; a friendly (null competition) reads the era default
-     * of {@code homeCountry} (the home club's), never a competition-only rule: the same scope as the instant result's
-     * {@code EraRules.matchAt}.
+     * POL-01 / INST-PAR: the one rules read both engines make, {@code EraRules.matchAt}: the game's era profile (the
+     * loaded data, the career's Living History / Sandbox schedule) scoped to the competition (its CONT-12 rule block
+     * on top), a friendly reading the home country's default. Before INST-PAR this engine read the shipped profile on
+     * its own, so a schedule-moved substitute rule or a modded pack reached the instant result only.
      */
     static com.rndmodgames.futtoboru.system.data.EraProfile.Resolved scopedEra(java.time.LocalDate date,
             String competition, String homeCountry) {
-        if (competition == null) {
-            return era().friendly(date, homeCountry);
-        }
-        String[] scope = com.rndmodgames.futtoboru.engine.era.EraRules.competitionScope(competition);
-        // CONT-12: the competition's own rule block (no substitutes in UEFA cups 1965-66) holds over the events
-        return com.rndmodgames.futtoboru.engine.era.CompetitionRules.apply(
-                era().scoped(date, scope[0], competition, scope[1]), competition, date);
+        return com.rndmodgames.futtoboru.engine.era.EraRules.matchAt(date, competition, homeCountry);
     }
 
     /** Season (starting year) of a kick-off: seasons start in July. */
@@ -187,7 +173,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         // dry.rollDrag), so an era value wins; an empty map before 1946 leaves 1888-1939 bit for bit the same
         com.rndmodgames.futtoboru.match.ecs.PhysicsParams clocked = ticks.apply(params, profile)
                 .withTuning(EraScoring.ecsTuning(date,
-                        com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home())));
+                        com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(fixture.home()), fixture.competition()));
         return new EcsMatchEngine(clocked, pitch,
                 com.rndmodgames.futtoboru.match.ecs.body.KitParams.fromEra(resolved));
     }

@@ -195,7 +195,7 @@ class StatPanelsLayoutTest extends BaseTest {
             panels.resetLayout();
             assertEquals(new StatPanelLayout().encode(), layout.encode());
             assertFalse(panels.box(Panel.MEN).isVisible());
-            assertTrue(panels.box(Panel.SHOTS).isVisible());
+            assertFalse(panels.box(Panel.SHOTS).isVisible()); // MATCH-UX-6: panels start hidden (the strip shows the numbers)
             assertTrue(saves.get() >= 3);
             // the menu opens and closes
             assertFalse(panels.menuOpen());

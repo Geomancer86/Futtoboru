@@ -370,7 +370,7 @@ public final class Registrations {
     }
 
     /** a man in a squad, the pools or the free agents */
-    static Player findMan(SaveGame game, Long id) {
+    public static Player findMan(SaveGame game, Long id) {
         if (id == null) {
             return null;
         }
