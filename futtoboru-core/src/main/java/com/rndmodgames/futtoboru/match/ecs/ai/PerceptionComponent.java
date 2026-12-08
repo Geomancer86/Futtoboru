@@ -103,6 +103,15 @@ public final class PerceptionComponent implements Component, HashedComponent {
         sightMinute = minute;
     }
 
+    /**
+     * ENG-SIGHT-b: how clearly he saw the spot (x, y) at his last refresh ({@link
+     * com.rndmodgames.futtoboru.match.ecs.Sight#sightFactor}): 1 with nothing limiting sight, less far off in fog or in
+     * an unlit patch. The choice reads it (a ball to a man he sees dimly is trusted less); no draw.
+     */
+    public double clarity(double x, double y) {
+        return sight == null ? 1.0 : sight.sightFactor(meX, meY, x, y, sightMinute);
+    }
+
     /** Players this component holds beliefs about. */
     public int size() {
         return n;

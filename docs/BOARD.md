@@ -11,9 +11,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
-| ENG-SIGHT-b: turn fog and exhibition dark zones on in ECS perception (weights, lamp reach), ENGINE_VERSION bump, goldens re-pinned, E-20/CAL-E bands hold | BOOK3PRO | `b3/ENG-SIGHT-b` | 2026-12-07 |
-| ENG-SIGHT-b: fog and dark zones on in ECS perception (ecs-0.53) - green, waits | BOOK3PRO | `b3/ENG-SIGHT-b` | 2026-12-07 |
-| ENG-SPIRITS: spirits in ECS via dayFactor (needs ecs-0.54 at merge) - green, waits | BOOK3PRO | `b3/ENG-SPIRITS` | 2026-12-07 |
 | FIX-SCRATCHPRO-M (producer 8 Dec): only amateur or non-League clubs scratch an away cup tie for the fare, pro League clubs travel on credit; FIX-SCRATCHPRO (on FIX-SCOTFINAL) re-pinned on develop (ScottishSeasonBotTest, parity) | BOOK3PRO | `b3/FIX-SCRATCHPRO-M` | 2026-12-08 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
