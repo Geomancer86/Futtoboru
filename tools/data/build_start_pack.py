@@ -801,6 +801,18 @@ def narrow_to_country(season_rec: dict, country, squads: list, comps: dict) -> l
     return [sq for sq in squads if sq["club"] in clubs]
 
 
+def placeholder_capacity(held: dict | None, season: str, league_ground: bool, ground_id: str = "") -> int:
+    """The generated capacity of a ground no source gives one (D67). FIX-OLDPACKS (D31): the pack's last placeholder
+    stays (`held`, the ground as the last build wrote it): a rebuild of 1890-91 redrew the moved-in 1892-93 League copy's
+    10,000 at Hyde Road to 3,000. A ground new to the pack: a calendar-year season's small amateur ground (PACK-AR93,
+    seeded by ground), else the League or the other placeholder."""
+    if (held or {}).get("capacity") is not None:
+        return held["capacity"]
+    if is_calendar(season):
+        return gen_fill.capacity_for(ground_id, season, size="small")[0]
+    return LEAGUE_CAPACITY if league_ground else OTHER_CAPACITY
+
+
 def keep_held_countries(rec: dict, held, comps: dict, clubs: dict | None = None) -> set:
     """FIX-OLDPACKS (D31): a default rebuild (no --country) keeps the countries the pack's season held; a country staging
     added later (R-834's Mexico league in 1903-04..1919-20) enters only by an explicit --country, never silently. Drops
@@ -1087,12 +1099,13 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             for rid, r in recs.items():
                 later.setdefault(kind, {}).setdefault(rid, (out, r))
         dropped = sorted({sq["club"] for sq in squads})
-        # FIX-OLDPACKS (D31): on a rebuild, neither a hand-carried edition (SCO-CUP2's Scottish Cup in 1890-91) nor a
-        # club an earlier pack came to hold later (PACK-89 moved the Scottish clubs into core) pulls in a staged row the
-        # pack did not hold: R-29/R-38's cap-list rows for Moffat and Mossend Swifts name Hearts men (two squads, no moves)
+        # FIX-OLDPACKS (D31): on a rebuild the rows the pack held stay, but neither a hand-carried edition (SCO-CUP2's
+        # Scottish Cup in 1890-91) nor a club an earlier pack came to hold later (PACK-89 moved the Scottish clubs into
+        # core) pulls in a new staged row: R-29/R-38's cap-list rows for Moffat and Mossend Swifts name Hearts men (two
+        # squads, no moves). Staged editions and later-pack clubs still bring theirs.
         held_rows = {sq.get("club") for sq in prev_squads}
         squads = follow_squads(squads, [e for e in season_rec.get("editions", []) if e.get("id") not in carried_eds],
-                               (have["club"] & held_rows) if prev_squads else have["club"],
+                               held_rows if prev_squads else have["club"],
                                {k: v[1] for k, v in later.get("club", {}).items()}, staged_clubs)
         dropped = sorted(set(dropped) - {sq["club"] for sq in squads})
         if dropped:
@@ -1319,13 +1332,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     ground_of = {sq.get("ground"): sq["club"] for sq in squads if sq.get("ground")}
     for g in added["ground"]:
         if g.get("capacity") is None:
-            held_cap = (prev_grounds.get(g["id"]) or {}).get("capacity")
-            if held_cap is not None:  # FIX-OLDPACKS (D31): the pack's last placeholder stays (a moved-in 1892-93 copy's
-                g["capacity"] = held_cap  # League 10,000 at Hyde Road was redrawn to 3,000 on a 1890-91 rebuild)
-            elif is_calendar(season):  # PACK-AR93: a small amateur ground by the D67 era baseline, seeded by ground
-                g["capacity"] = gen_fill.capacity_for(g["id"], season, size="small")[0]
-            else:
-                g["capacity"] = LEAGUE_CAPACITY if ground_of.get(g["id"]) in league else OTHER_CAPACITY
+            g["capacity"] = placeholder_capacity(prev_grounds.get(g["id"]), season, ground_of.get(g["id"]) in league,
+                                                 g["id"])
             g["notes"] = (str(g.get("notes", "")) + " START-89: capacity generated (placeholder, D67); no source "
                           "gave one.").strip()
     ground_ids = {g.get("id") for g in added["ground"]} | {

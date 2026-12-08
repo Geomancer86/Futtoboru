@@ -813,3 +813,81 @@ def test_in_pool_accepts_a_man_drawn_from_englands_fallback_pool():
     assert bsp.in_pool({"firstName": "Juan", "lastName": "Perez", "country": "argentina"}, pools.get)
     assert not bsp.in_pool({"firstName": "Zed", "lastName": "Thompson", "country": "argentina"}, pools.get)
     assert bsp.fill_squad.slug("Felipe García") == "felipe-garcia"
+
+
+def test_a_numbered_man_staging_merged_into_another_id_becomes_an_alias(tmp_path):
+    """FIX-OLDPACKS root 1 (1889-90, 1892-93, 1905-06 refused: arthur-worrall-1865-2, tom-waddell-1865,
+    alex-robertson-1865-4 'left the pack'): dedupe.json merged the numbered id into a kept id (chains followed); the old id
+    becomes an alias of the loaded kept man (it keeps its number), not a refusal. A merge whose kept man is loaded
+    nowhere, a remove-squad-entries-only row and a still-live id give no alias; the pack's earlier aliases stay."""
+    (tmp_path / "proposed").mkdir()
+    (tmp_path / "proposed" / "dedupe.json").write_text(json.dumps([
+        {"keep": "arthur-worrall-1865-2", "drop": "arthur-worrall-1865"},
+        {"keep": "arthur-worrall-1869", "drop": "arthur-worrall-1865-2"},
+        {"keep": "tom-waddell-1870", "drop": "tom-waddell-1865"},
+        {"keep": "nobody-1870", "drop": "ghost-1865"},
+        {"keep": "x-1870", "drop": "only-entries-1865", "mode": "remove-squad-entries-only"},
+        {"keep": "live-1870", "drop": "live-1865"}]), encoding="utf-8")
+    ids = {"ids": {"person": {"arthur-worrall-1865-2": 1, "tom-waddell-1865": 2, "ghost-1865": 3,
+                              "only-entries-1865": 4, "live-1865": 5, "old-1865": 6}}}
+    loaded = {"arthur-worrall-1869", "tom-waddell-1870", "x-1870", "live-1870", "live-1865"}
+    got = bsp.dedupe_aliases(tmp_path, ids, loaded, {"old-1865": "old-1866"})
+    assert got == {"arthur-worrall-1865-2": "arthur-worrall-1869", "tom-waddell-1865": "tom-waddell-1870",
+                   "old-1865": "old-1866"}
+    shipped = json.loads((validate.DEFAULT_ROOT / "season-1889-90" / "aliases.json").read_text(encoding="utf-8"))
+    assert shipped["person"]["arthur-worrall-1865-2"] == "arthur-worrall-1869"
+
+
+def test_a_follow_on_pack_rebuilds_as_one_and_a_carried_edition_brings_no_new_squads(tmp_path):
+    """FIX-OLDPACKS root 2 (1890-91 refused: scottish-cup-1890-91 'left the pack'): season-1890-91 was built --follow-on
+    (PACK-90) and later made a Scottish start by hand; a plain rebuild ran it as a start pack (no carried Scottish Cup).
+    A pack whose manifest says follow-on rebuilds as one; the hand-carried edition is reported, and it pulls in no
+    staged squad the pack did not hold (R-38's Moffat row names a Hearts man: two squads, no moves)."""
+    (tmp_path / "pack.json").write_text(json.dumps({"name": "Season 1890-91 (follow-on season; a Scottish start season)",
+                                                    "startSeasons": ["1890-91"]}), encoding="utf-8")
+    assert bsp.was_follow_on(tmp_path)
+    (tmp_path / "pack.json").write_text(json.dumps({"name": "Season 1892-93 (start season)"}), encoding="utf-8")
+    assert not bsp.was_follow_on(tmp_path) and not bsp.was_follow_on(tmp_path / "missing")
+    rec = {"editions": [{"id": "fl-1890-91", "competition": "fl", "participants": ["a"]}]}
+    prev = {"editions": [{"id": "fl-1890-91", "competition": "fl", "participants": ["a"]},
+                         {"id": "scottish-cup-1890-91", "competition": "scottish-cup", "participants": ["hearts", "moffat"]}]}
+    assert bsp.carry_unowned(rec, prev) == {"scottish-cup-1890-91"}
+    assert [e["id"] for e in rec["editions"]] == ["fl-1890-91", "scottish-cup-1890-91"]
+    assert bsp.carry_unowned({"editions": []}, None) == set()
+    shipped = json.loads((validate.DEFAULT_ROOT / "season-1890-91" / "pack.json").read_text(encoding="utf-8"))
+    assert shipped["startSeasons"] == ["1890-91"] and "follow-on" in shipped["name"]
+    season = json.loads((validate.DEFAULT_ROOT / "season-1890-91" / "seasons" / "1890-91" / "season.json")
+                        .read_text(encoding="utf-8"))
+    assert "scottish-cup-1890-91" in {e["id"] for e in season["editions"]}
+
+
+def test_a_default_rebuild_keeps_the_packs_countries(tmp_path):
+    """FIX-OLDPACKS root 3 (1905-06, 1919-20, 1925-26 pulled in thousands of lines): R-834's folded Mexico league joined the
+    staged England seasons; a default rebuild keeps the pack's countries (Mexico only by --country): its editions,
+    calendars, edition-only sources and clubs stay out. The competition names no country: its clubs' country counts."""
+    comps = {"fl": {"country": "england"}, "liga-mx": {}}
+    clubs = {"a": {"country": "england"}, "mx-1": {"country": "mexico"}, "mx-2": {"country": "mexico"}}
+    rec = {"countries": ["england", "mexico"], "sources": ["fl-src", "mx-src"],
+           "editions": [{"id": "fl-1905-06", "competition": "fl", "participants": ["a"], "sources": ["fl-src"]},
+                        {"id": "liga-mx-1905-06", "competition": "liga-mx", "participants": ["mx-1", "mx-2"],
+                         "sources": ["mx-src"]}],
+           "countryCalendars": [{"country": "mexico"}]}
+    left = bsp.keep_held_countries(rec, ["england"], comps, clubs)
+    assert left == {"mx-1", "mx-2"}
+    assert rec == {"countries": ["england"], "sources": ["fl-src"],
+                   "editions": [{"id": "fl-1905-06", "competition": "fl", "participants": ["a"], "sources": ["fl-src"]}]}
+    same = {"countries": ["england", "scotland"], "editions": [{"competition": "sl"}]}
+    assert bsp.keep_held_countries(same, ["england", "scotland"], {}, {}) == set() and len(same["editions"]) == 1
+    assert bsp.keep_held_countries(dict(same), None, {}, {}) == set()
+    for pack, season in (("season-1905-06", "1905-06"), ("season-1919-20", "1919-20"), ("season-1925-26", "1925-26")):
+        shipped = json.loads((validate.DEFAULT_ROOT / pack / "seasons" / season / "season.json").read_text(encoding="utf-8"))
+        assert shipped["countries"] == ["england"]
+        assert not any("mexic" in e["competition"] for e in shipped["editions"])
+
+
+def test_a_rebuild_keeps_the_held_placeholder_ground_capacity():
+    """FIX-OLDPACKS root 4 (1890-91: Hyde Road 10,000 -> 3,000): a ground with no sourced capacity keeps the placeholder
+    the pack's last build gave it (a moved-in 1892-93 League copy); only a ground new to the pack draws one."""
+    assert bsp.placeholder_capacity({"capacity": 10000}, "1890-91", False) == 10000
+    assert bsp.placeholder_capacity(None, "1890-91", False) == bsp.OTHER_CAPACITY
+    assert bsp.placeholder_capacity({}, "1890-91", True) == bsp.LEAGUE_CAPACITY
