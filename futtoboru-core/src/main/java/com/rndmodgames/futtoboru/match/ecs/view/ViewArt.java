@@ -179,8 +179,9 @@ public final class ViewArt implements Disposable {
             for (int x = 0; x < d; x++) {
                 double dx = x + 0.5 - r;
                 double dy = y + 0.5 - r;
-                if (dx * dx + dy * dy > r * r + r * 0.3) {
-                    continue;
+                boolean corner = d >= 3 && (x == 0 || x == d - 1) && (y == 0 || y == d - 1);
+                if (corner || dx * dx + dy * dy > r * r + r * 0.3) {
+                    continue; // FIX-VIEW-BALL-LINES: the corners stay clear, so a 3 or 4 px ball is not a square
                 }
                 double l = -(dx + dy) / (r * 1.6);
                 int c = l > 0.35 ? light : (l > -0.3 ? ArtMath.LEATHER : dark);

@@ -252,7 +252,12 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
             }
             double vx = (t.currX() - t.prevX()) / ts;
             double vy = (t.currY() - t.prevY()) / ts;
-            boolean known = lastMotionTick[m] != Long.MIN_VALUE && t.tick() - lastMotionTick[m] == 1;
+            boolean jump = MarksPass.teleport(vx, vy); // FIX-VIEW-BALL-LINES: the half-time change of ends is no slide
+            if (jump) {
+                vx = 0;
+                vy = 0;
+            }
+            boolean known = !jump && lastMotionTick[m] != Long.MIN_VALUE && t.tick() - lastMotionTick[m] == 1;
             if (emit && known) {
                 double drop = MarksPass.brakeDrop(lastVx[m], lastVy[m], vx, vy);
                 if (drop >= SLIDE_DROP && slides < MAX_MOTION_EVENTS) {
