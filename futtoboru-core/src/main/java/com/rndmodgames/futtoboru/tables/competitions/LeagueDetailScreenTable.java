@@ -73,6 +73,18 @@ public class LeagueDetailScreenTable extends VisTable {
         this.add(contentScrollPane).grow().fill();
     }
     
+    /** GP-08a: the Statistics view is showing instead of the table */
+    private boolean statsView;
+
+    /** GP-08a: actor names of the two view buttons (layout tests) */
+    public static final String VIEW_TABLE_NAME = "league-view-table";
+    public static final String VIEW_STATS_NAME = "league-view-stats";
+
+    public void setStatsView(boolean on) {
+        this.statsView = on;
+        updateDynamicComponents();
+    }
+
     public void setMenuManager(MainMenuManager menuManager) {
         this.menuManager = menuManager;
     }
@@ -135,6 +147,35 @@ public class LeagueDetailScreenTable extends VisTable {
                 others.add(link).left();
             }
             contentTable.add(others).padLeft(pad).padTop(UiTheme.space("xs")).row();
+        }
+
+        // GP-08a: Table / Statistics views of the division
+        VisTable views = new VisTable(true);
+        VisTextButton tableButton = new VisTextButton(LanguageModLoader.getValue("stats_view_table"));
+        tableButton.setName(VIEW_TABLE_NAME);
+        tableButton.setDisabled(!statsView);
+        VisTextButton statsButton = new VisTextButton(LanguageModLoader.getValue("stats_view_stats"));
+        statsButton.setName(VIEW_STATS_NAME);
+        statsButton.setDisabled(statsView);
+        tableButton.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                setStatsView(false);
+            }
+        });
+        statsButton.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                setStatsView(true);
+            }
+        });
+        views.add(tableButton).left();
+        views.add(statsButton).left();
+        contentTable.add(views).padLeft(pad).padTop(UiTheme.space("xs")).left().fill(false, false).row();
+        if (statsView) {
+            LocalDate today = currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null;
+            contentTable.add(new LeagueStatsView(selectedLeague, today)).growX().row();
+            return;
         }
 
         // Standings (F-14): position, movement, kit swatch, club, P W D L F A GAv Pts, form
