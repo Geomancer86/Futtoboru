@@ -216,11 +216,12 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         if (words == null || cue == null) {
             return;
         }
-        float a = cue.captionAlpha(view.viewSeconds());
+        boolean stop = view.darkStop() && view.fullTime();
+        float a = stop ? DarknessCue.stopAlpha(view.sinceWhistle()) : cue.captionAlpha(view.viewSeconds());
         if (a <= 0f) {
             return;
         }
-        String text = words.apply(DarknessCue.CAPTION_KEY);
+        String text = words.apply(stop ? DarknessCue.STOP_CAPTION_KEY : DarknessCue.CAPTION_KEY);
         if (text == null) {
             return;
         }
