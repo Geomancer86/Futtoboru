@@ -1,0 +1,297 @@
+{
+ "about": "H-16a golden facts, first 30: things a 1965-66 fan spots at once, about the game's data (never match results, D17). Checked by tools/data/test_golden_facts.py; failures are listed in golden_facts_gaps.txt.",
+ "facts": [
+  {
+   "id": "G01",
+   "what": "Liverpool play at Anfield",
+   "kind": "ground_name",
+   "club": "liverpool",
+   "ground": "anfield",
+   "name_contains": "Anfield",
+   "source": "https://en.wikipedia.org/wiki/Anfield"
+  },
+  {
+   "id": "G02",
+   "what": "Manchester United play at Old Trafford",
+   "kind": "ground_name",
+   "club": "newton-heath",
+   "ground": "old-trafford",
+   "name_contains": "Old Trafford",
+   "source": "https://en.wikipedia.org/wiki/Old_Trafford"
+  },
+  {
+   "id": "G03",
+   "what": "Tottenham Hotspur play at White Hart Lane",
+   "kind": "ground_name",
+   "club": "tottenham-hotspur",
+   "ground": "white-hart-lane",
+   "name_contains": "White Hart Lane",
+   "source": "https://en.wikipedia.org/wiki/White_Hart_Lane"
+  },
+  {
+   "id": "G04",
+   "what": "West Ham United play at the Boleyn Ground (Upton Park)",
+   "kind": "ground_name",
+   "club": "west-ham-united",
+   "ground": "boleyn-ground-upton-park",
+   "name_contains": "Boleyn Ground",
+   "source": "https://en.wikipedia.org/wiki/Boleyn_Ground"
+  },
+  {
+   "id": "G05",
+   "what": "Celtic play at Celtic Park",
+   "kind": "ground_name",
+   "club": "celtic",
+   "ground": "celtic-park-1892",
+   "name_contains": "Celtic Park",
+   "source": "https://en.wikipedia.org/wiki/Celtic_Park"
+  },
+  {
+   "id": "G06",
+   "what": "Rangers play at Ibrox",
+   "kind": "ground_name",
+   "club": "rangers",
+   "ground": "ibrox-park-1899",
+   "name_contains": "Ibrox",
+   "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+  },
+  {
+   "id": "G07",
+   "what": "Everton play at Goodison Park",
+   "kind": "ground_name",
+   "club": "everton",
+   "ground": "goodison-park",
+   "name_contains": "Goodison Park",
+   "source": "https://en.wikipedia.org/wiki/Goodison_Park"
+  },
+  {
+   "id": "C01",
+   "what": "Anfield holds 40,000 to 80,000 in 1965 (record crowd 61,905 in 1952)",
+   "kind": "ground_capacity",
+   "club": "liverpool",
+   "min": 40000,
+   "max": 80000,
+   "source": "https://en.wikipedia.org/wiki/Anfield"
+  },
+  {
+   "id": "C02",
+   "what": "Old Trafford holds 45,000 to 80,000 in 1965 (record crowd 76,962 in 1939)",
+   "kind": "ground_capacity",
+   "club": "newton-heath",
+   "min": 45000,
+   "max": 80000,
+   "source": "https://en.wikipedia.org/wiki/Old_Trafford"
+  },
+  {
+   "id": "C03",
+   "what": "Goodison Park holds 40,000 to 80,000 in 1965 (record crowd 78,299 in 1948)",
+   "kind": "ground_capacity",
+   "club": "everton",
+   "min": 40000,
+   "max": 80000,
+   "source": "https://en.wikipedia.org/wiki/Goodison_Park"
+  },
+  {
+   "id": "C04",
+   "what": "Celtic Park holds 50,000 to 100,000 in 1965 (record crowd 83,500 in 1938)",
+   "kind": "ground_capacity",
+   "club": "celtic",
+   "min": 50000,
+   "max": 100000,
+   "source": "https://en.wikipedia.org/wiki/Celtic_Park"
+  },
+  {
+   "id": "C05",
+   "what": "Ibrox holds 50,000 to 125,000 in 1965 (record crowd 118,567 in 1939)",
+   "kind": "ground_capacity",
+   "club": "rangers",
+   "min": 50000,
+   "max": 125000,
+   "source": "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+  },
+  {
+   "id": "P01",
+   "what": "Bobby Charlton is a Manchester United man (1956-1973)",
+   "kind": "person_club",
+   "person": "bobby-charlton-1937",
+   "club": "newton-heath",
+   "source": "https://en.wikipedia.org/wiki/Bobby_Charlton"
+  },
+  {
+   "id": "P02",
+   "what": "Denis Law is a Manchester United man (1962-1973)",
+   "kind": "person_club",
+   "person": "denis-law-1940",
+   "club": "newton-heath",
+   "source": "https://en.wikipedia.org/wiki/Denis_Law"
+  },
+  {
+   "id": "P03",
+   "what": "Ron Yeats is a Liverpool man (joined 1961)",
+   "kind": "person_club",
+   "person": "ron-yeats-1937",
+   "club": "liverpool",
+   "source": "https://en.wikipedia.org/wiki/Ron_Yeats"
+  },
+  {
+   "id": "P04",
+   "what": "Jimmy Greaves is a Tottenham man (1961-1970)",
+   "kind": "person_club",
+   "person": "jimmy-greaves-1940",
+   "club": "tottenham-hotspur",
+   "source": "https://en.wikipedia.org/wiki/Jimmy_Greaves"
+  },
+  {
+   "id": "P05",
+   "what": "Bobby Moore is a West Ham man (1958-1974)",
+   "kind": "person_club",
+   "person": "bobby-moore-1941",
+   "club": "west-ham-united",
+   "source": "https://en.wikipedia.org/wiki/Bobby_Moore"
+  },
+  {
+   "id": "P06",
+   "what": "Jim Baxter left Rangers for Sunderland in 1965",
+   "kind": "person_club",
+   "person": "jim-baxter-1939",
+   "club": "sunderland",
+   "source": "https://en.wikipedia.org/wiki/Jim_Baxter_(footballer)"
+  },
+  {
+   "id": "P07",
+   "what": "Billy McNeill is a Celtic man",
+   "kind": "person_club",
+   "person": "billy-mcneill-1940",
+   "club": "celtic",
+   "source": "https://en.wikipedia.org/wiki/Billy_McNeill"
+  },
+  {
+   "id": "Q01",
+   "what": "Bobby Charlton is a forward or midfielder",
+   "kind": "person_position",
+   "person": "bobby-charlton-1937",
+   "club": "newton-heath",
+   "any_of": [
+    "forward",
+    "centre-forward",
+    "striker",
+    "inside-right",
+    "inside-left",
+    "left-wing",
+    "right-wing",
+    "half-back"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bobby_Charlton"
+  },
+  {
+   "id": "Q02",
+   "what": "Denis Law is a forward",
+   "kind": "person_position",
+   "person": "denis-law-1940",
+   "club": "newton-heath",
+   "any_of": [
+    "forward",
+    "centre-forward",
+    "striker",
+    "inside-right",
+    "inside-left",
+    "left-wing",
+    "right-wing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Denis_Law"
+  },
+  {
+   "id": "Q03",
+   "what": "Ron Yeats is a centre-half",
+   "kind": "person_position",
+   "person": "ron-yeats-1937",
+   "club": "liverpool",
+   "any_of": [
+    "centre-half"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ron_Yeats"
+  },
+  {
+   "id": "Q04",
+   "what": "Jimmy Greaves is a forward",
+   "kind": "person_position",
+   "person": "jimmy-greaves-1940",
+   "club": "tottenham-hotspur",
+   "any_of": [
+    "forward",
+    "centre-forward",
+    "striker",
+    "inside-right",
+    "inside-left",
+    "left-wing",
+    "right-wing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Jimmy_Greaves"
+  },
+  {
+   "id": "Q05",
+   "what": "Bobby Moore is a defender (half-back or back)",
+   "kind": "person_position",
+   "person": "bobby-moore-1941",
+   "club": "west-ham-united",
+   "any_of": [
+    "half-back",
+    "wing-half",
+    "centre-half",
+    "full-back"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Bobby_Moore"
+  },
+  {
+   "id": "Q06",
+   "what": "Billy McNeill is a centre-half",
+   "kind": "person_position",
+   "person": "billy-mcneill-1940",
+   "club": "celtic",
+   "any_of": [
+    "centre-half"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Billy_McNeill"
+  },
+  {
+   "id": "M01",
+   "what": "Bill Shankly manages Liverpool (from December 1959)",
+   "kind": "club_manager",
+   "club": "liverpool",
+   "person": "bill-shankly-1923",
+   "source": "https://en.wikipedia.org/wiki/Bill_Shankly"
+  },
+  {
+   "id": "M02",
+   "what": "Matt Busby manages Manchester United",
+   "kind": "club_manager",
+   "club": "newton-heath",
+   "person": "matt-busby-1911",
+   "source": "https://en.wikipedia.org/wiki/Matt_Busby"
+  },
+  {
+   "id": "M03",
+   "what": "Jock Stein manages Celtic (from 1965)",
+   "kind": "club_manager",
+   "club": "celtic",
+   "person": "jock-stein-1929",
+   "source": "https://en.wikipedia.org/wiki/Jock_Stein"
+  },
+  {
+   "id": "D01",
+   "what": "Liverpool are in the 1965-66 Football League First Division",
+   "kind": "club_in_edition",
+   "edition": "football-league-1965-66",
+   "club": "liverpool",
+   "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League"
+  },
+  {
+   "id": "D02",
+   "what": "Boca Juniors are in the 1965 Argentine Primera Division",
+   "kind": "club_in_edition",
+   "edition": "argentine-primera-division-1965",
+   "club": "boca-juniors",
+   "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+  }
+ ]
+}

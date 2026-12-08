@@ -1,0 +1,9 @@
+# H-16a: golden facts that fail today (id | reason). May only shrink: delete a line when its fact passes.
+# No data is fixed here; the lanes that own grounds (RP-30) and squad positions do that.
+C02 | Old Trafford 1965 capacity is the 39500 strength-band placeholder (FIX-CAP65); record crowd 76,962 (1939), a 1966 World Cup ground
+C03 | Goodison Park 1965 capacity is the 35500 strength-band placeholder; record crowd 78,299 (1948)
+C04 | Celtic Park 1965 capacity is the 45500 strength-band placeholder; record crowd 83,500 (1938)
+C05 | Ibrox 1965 capacity is the 44000 strength-band placeholder; record crowd 118,567 (1939)
+Q03 | Ron Yeats is a right-wing in the Liverpool 1965-66 squad (placeholder position); he was a centre-half
+Q04 | Jimmy Greaves is a full-back in the Tottenham 1965-66 squad (placeholder position); he was a forward
+Q06 | Billy McNeill is a full-back in the Celtic 1965-66 squad (placeholder position); he was a centre-half
