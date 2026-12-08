@@ -85,7 +85,40 @@
     ],
     "notes": "fictional"
    },
-   "notes": "calendar-year season"
+   "cups": [
+    {
+     "competition": "testland-cup",
+     "opens": {
+      "onOrAfter": "01-06",
+      "weekday": "saturday",
+      "confidence": "placeholder",
+      "notes": "fictional"
+     },
+     "firstDraw": {
+      "onOrAfter": "01-08",
+      "weekday": "monday",
+      "confidence": "placeholder",
+      "notes": "fictional"
+     },
+     "laterDraws": "open-draw",
+     "drawDaysAfterRound": 2,
+     "final": {
+      "onOrBefore": "02-24",
+      "weekday": "saturday",
+      "confidence": "placeholder",
+      "notes": "fictional"
+     },
+     "properFrom": "01-13",
+     "daysBetweenRounds": 14,
+     "earlyRoundsOn": "wednesday",
+     "maxEarlyRounds": 0,
+     "sources": [
+      "fictional: DC-03a2 test data"
+     ],
+     "notes": "fictional: eight clubs, three rounds and a final before the league opens"
+    }
+   ],
+   "notes": "calendar-year season; the national cup is listed on the country's calendar"
   }
  ]
 }

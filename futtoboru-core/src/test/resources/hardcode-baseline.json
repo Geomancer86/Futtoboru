@@ -1,9 +1,8 @@
 {
   "note": "DC-01 ratchet: per-file hardcode counts, may only go down. Lower with -Dhardcode.write=true.",
-  "total": 200,
+  "total": 197,
   "files": {
     "com/rndmodgames/futtoboru/data/Position.java": 1,
-    "com/rndmodgames/futtoboru/engine/ScriptsManager.java": 2,
     "com/rndmodgames/futtoboru/engine/club/ChairmanLetter.java": 2,
     "com/rndmodgames/futtoboru/engine/committee/CommitteeSelection.java": 1,
     "com/rndmodgames/futtoboru/engine/contracts/ContractCalendar.java": 1,
@@ -50,7 +49,6 @@
     "com/rndmodgames/futtoboru/engine/tactics/TacticWords.java": 1,
     "com/rndmodgames/futtoboru/engine/team/ReserveCompetitions.java": 1,
     "com/rndmodgames/futtoboru/engine/temporal/CalendarRules.java": 1,
-    "com/rndmodgames/futtoboru/engine/temporal/ExhibitionArranger.java": 1,
     "com/rndmodgames/futtoboru/engine/training/TrainingMethods.java": 1,
     "com/rndmodgames/futtoboru/engine/travel/Tours.java": 1,
     "com/rndmodgames/futtoboru/engine/travel/Travel.java": 1,
