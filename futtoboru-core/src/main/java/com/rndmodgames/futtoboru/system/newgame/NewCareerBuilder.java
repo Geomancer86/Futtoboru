@@ -87,11 +87,21 @@ public final class NewCareerBuilder {
 
     /** A country of the world step: its clubs, the competitions they play in and the players they bring. */
     public record CountryOption(Country country, int clubs, int estimatedPlayers, List<String> leagues,
-            List<String> cups) {
+            List<String> cups, boolean background) {
 
-        /** a country without clubs in the data cannot be simulated */
+        public CountryOption(Country country, int clubs, int estimatedPlayers, List<String> leagues,
+                List<String> cups) {
+            this(country, clubs, estimatedPlayers, leagues, cups, false);
+        }
+
+        /** a country without clubs in the data cannot be simulated; a background country is never ticked (WORLD-AIONLY) */
         public boolean available() {
-            return clubs > 0;
+            return clubs > 0 && !background;
+        }
+
+        /** the same country shown as an AI-only league in the background of this career */
+        public CountryOption asBackground() {
+            return new CountryOption(country, clubs, estimatedPlayers, leagues, cups, true);
         }
     }
 
@@ -264,9 +274,46 @@ public final class NewCareerBuilder {
         // W65-02: only the states of the start day (no West Germany in 1888, no Russia beside the USSR in 1965)
         List<Country> offered = com.rndmodgames.futtoboru.system.data.StatesByDate.offered(database().getCountries(),
                 startDay(season));
+        Set<Country> background = backgroundCountries(season);
         for (Country country : listed) {
+            if (offered.contains(country) && !background.contains(country)) {
+                CountryOption option = countryOption(country);
+                // FIX-FACUP-252: Wales' clubs load inside the English divisions, but Wales has no league of its own in
+                // a 1965 world: it stays greyed (no data), never ticked into an empty country
+                if (option.available() && ownCompetitions(country) == 0
+                        && calendarYearStart(season) && startDay(season).getYear() >= 1946
+                        && (season == null || season.getCountries() == null || !season.getCountries().contains(country))) {
+                    option = new CountryOption(country, 0, 0, option.leagues(), option.cups());
+                }
+                out.add(option);
+            }
+        }
+        // WORLD-AIONLY: the countries that only run as background leagues, last, never tickable
+        for (Country country : background) {
             if (offered.contains(country)) {
-                out.add(countryOption(country));
+                out.add(countryOption(country).asBackground());
+            }
+        }
+        return out;
+    }
+
+    /**
+     * WORLD-AIONLY: the countries whose league runs only as an AI background league in this start (the foreign league
+     * manifest, from its first year on), those the start season does not hold itself. Empty when the season lists no
+     * country (a preview) or the manifest has none yet.
+     */
+    public Set<Country> backgroundCountries(Season season) {
+        Set<Country> out = new LinkedHashSet<>();
+        if (season == null || season.getStartDate() == null || season.getCountries() == null
+                || season.getCountries().isEmpty()) {
+            return out;
+        }
+        int year = season.getStartDate().getYear();
+        for (com.rndmodgames.futtoboru.engine.foreign.ForeignLeagueManifest.Entry e
+                : com.rndmodgames.futtoboru.engine.foreign.ForeignLeagueManifest.entries()) {
+            Country country = e.country() == null ? null : database().getCountryByDataId(e.country());
+            if (country != null && e.firstYear() <= year && !season.getCountries().contains(country)) {
+                out.add(country);
             }
         }
         return out;
@@ -358,6 +405,17 @@ public final class NewCareerBuilder {
         int year = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar
                 .startYearOf(season.getStartDate().toLocalDate(), country);
         return com.rndmodgames.futtoboru.engine.temporal.CalendarRules.forSeason(year, country).isInverted();
+    }
+
+    /** FIX-FACUP-252: the competitions that belong to the country itself (not those its clubs only play in) */
+    private int ownCompetitions(Country country) {
+        int n = 0;
+        for (Competition c : database().getCompetitions()) {
+            if (c != null && c.getCountryId() != null && c.getCountryId().equals(country.getId())) {
+                n++;
+            }
+        }
+        return n;
     }
 
     CountryOption countryOption(Country country) {
@@ -1029,6 +1087,11 @@ public final class NewCareerBuilder {
         com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.atStart(
                 new com.rndmodgames.futtoboru.engine.season.LeagueFoundingDay.Context(currentGame, database(),
                         Futtoboru.randomOf(app), null));
+        // Step 12a1 (FIX-START-LEAGUES, D31): a season script due on the start day (a league older than the start
+        // season) runs now, so the first screen has its tables and fixtures; 1888-89's founding waits for 17 April
+        if (app.getScriptsManager() != null) {
+            app.getScriptsManager().checkGameScripts();
+        }
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
         // START65-09 (D31): a pack naming its squads' presidents gives every committee its chairman by name

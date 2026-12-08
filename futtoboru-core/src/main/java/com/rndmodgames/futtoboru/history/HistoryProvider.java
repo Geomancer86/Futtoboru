@@ -184,10 +184,7 @@ public final class HistoryProvider {
     }
 
     private static String leagueCountry(League league) {
-        if (league.getCountry() != null && league.getCountry().getDataId() != null) {
-            return league.getCountry().getDataId();
-        }
-        return league.getCountryDataId();
+        return com.rndmodgames.futtoboru.engine.country.CountryContext.of(league); // DC-02
     }
 
     private static String leagueCountryName(League league) {

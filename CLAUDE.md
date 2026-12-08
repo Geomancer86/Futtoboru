@@ -31,8 +31,9 @@ Never run again what already ran on the same commit. Tests check the code you wr
 1. **While coding:** write small unit tests for the new logic and run only those by name:
    `./mvnw -B -q -pl futtoboru-core -Dtest='MyNewTests' -Dsurefire.failIfNoSpecifiedTests=false test`
    (or `tools/test-changed.ps1`). Pure UI layout with no logic needs no new test.
-2. **Once, before you push:** your tests plus the nine guards in one run (D57):
-   `-Dtest='MyNewTests,UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest,DayOrderTest,MenuEntriesTests,BundleDuplicateKeysTest,EcsDeterminismGuardTest,JdkRandomnessGuardTest'`.
+2. **Once, before you push:** your tests plus the eleven guards in one run (D57; guards 10 and 11 are DC-01, D80):
+   `-Dtest='MyNewTests,UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest,DayOrderTest,MenuEntriesTests,BundleDuplicateKeysTest,EcsDeterminismGuardTest,JdkRandomnessGuardTest,HardcodeRatchetGuardTest,TestlandSeasonTest'`.
+   Guard 10 `HardcodeRatchetGuardTest`: country/competition id literals and era year constants in main Java may only go down (lower `hardcode-baseline.json` with `-Dhardcode.write=true`). Guard 11 `TestlandSeasonTest`: a fictional country, data only, plays a season; `testland-allowlist.txt` (what still needs Java) may only shrink.
    The WORKSTATION PM also runs one background fast tier per merge batch before pushing it (D57). **Red rule (D57):** one owner,
    30 minutes, then `git revert -m 1` the merge (an owner already landing the fix may hold it).
    Data change: also `python tools/data/validate.py` and the `tools/data` pytest files for the data you touched (by name);

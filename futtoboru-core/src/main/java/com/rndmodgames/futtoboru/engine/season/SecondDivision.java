@@ -219,6 +219,7 @@ public final class SecondDivision {
             record.setName(league.getName());
             record.setDataId(DATA_ID);
             record.setCompetitionType(Competition.COMPETITION_LEAGUE);
+            record.setCountryId(league.getCountry() != null ? league.getCountry().getId() : null); // DC-02
             game.getAllLeagues().add(record);
         }
         CompetitionEdition first = new CompetitionEdition();
