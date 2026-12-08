@@ -1,0 +1,1805 @@
+{
+  "_comment": "POS-99: positions carried to 1895-96 from the same man's own-article row in the nearest other season (tools/data/carry_positions.py).",
+  "rows": [
+    {
+      "person": "alexander-rowan-1865",
+      "club": "ardwick",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Sandy_Rowan",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "billy-meredith-1874",
+      "club": "ardwick",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q444611",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "bob-hill-1865",
+      "club": "ardwick",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Bob_Hill_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "bob-milarvie-1864",
+      "club": "ardwick",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q4933406",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "bobby-moffatt-1865",
+      "club": "ardwick",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Bobby_Moffatt",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "charlie-williams-1873",
+      "club": "ardwick",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://www.wikidata.org/wiki/Q2658342",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "david-robson-1865",
+      "club": "ardwick",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/David_Robson_(footballer,_born_1873)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "hugh-morris-1865",
+      "club": "ardwick",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q5932035",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "james-mcbride-1865",
+      "club": "ardwick",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/James_McBride_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "pat-finnerhan-1872",
+      "club": "ardwick",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Pat_Finnerhan",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "walter-bowman-1865",
+      "club": "ardwick",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q2543724",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "bob-chatt-1869",
+      "club": "aston-villa",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Bob_Chatt",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "charlie-athersmith-1865",
+      "club": "aston-villa",
+      "season": "1895-96",
+      "position": "right-wing",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Athersmith",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "howard-spencer-1875",
+      "club": "aston-villa",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://www.wikidata.org/wiki/Q2319091",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-crabtree-1871",
+      "club": "aston-villa",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Crabtree",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-cowan-1865",
+      "club": "aston-villa",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-whitehead-1870",
+      "club": "blackburn-rovers",
+      "season": "1895-96",
+      "position": "inside-right",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Whitehead",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-murray-1865",
+      "club": "blackburn-rovers",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://www.wikidata.org/wiki/Q16031804",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "peter-turnbull-1875",
+      "club": "blackburn-rovers",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q7177415",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "ted-killean-1874",
+      "club": "blackburn-rovers",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Ted_Killean",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "tom-brandon-1867",
+      "club": "blackburn-rovers",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "alex-paton-1865",
+      "club": "bolton-wanderers",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "bob-jack-1876",
+      "club": "bolton-wanderers",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Bob_Jack",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "di-jones-1867",
+      "club": "bolton-wanderers",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jim-cassidy-1865",
+      "club": "bolton-wanderers",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-somerville-1865",
+      "club": "bolton-wanderers",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "archie-livingstone-1872",
+      "club": "burnley",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Archie_Livingstone",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "billy-bowes-1865",
+      "club": "burnley",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Billy_Bowes",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "charlie-mceleny-1873",
+      "club": "burnley",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Charlie_McEleny",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "david-haddow-1869",
+      "club": "burnley",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/David_Haddow",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "jack-hillman-1871",
+      "club": "burnley",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Jack_Hillman",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-hill-1865",
+      "club": "burnley",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q10482200",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jock-espie-1868",
+      "club": "burnley",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Jock_Espie",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "joe-taylor-1865",
+      "club": "burnley",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Joe_Taylor_(footballer,_born_1874)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "tom-nicol-1870",
+      "club": "burnley",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q7817040",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "walter-place-1865",
+      "club": "burnley",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Walter_Place_(footballer,_born_1869)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "david-black-1865-2",
+      "club": "burslem-port-vale",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q10449393",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "dick-evans-1865",
+      "club": "burslem-port-vale",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Dick_Evans_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "ernest-beckett-1865",
+      "club": "burslem-port-vale",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Ernest_Beckett",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "fred-belfield-1865",
+      "club": "burslem-port-vale",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Fred_Belfield",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "george-price-1865",
+      "club": "burslem-port-vale",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/George_Price_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "jim-beech-1865",
+      "club": "burslem-port-vale",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Jim_Beech",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "joseph-sandham-1865",
+      "club": "burslem-port-vale",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q6286820",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "ted-mcdonald-1865",
+      "club": "burslem-port-vale",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Ted_McDonald_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "tom-baddeley-1865",
+      "club": "burslem-port-vale",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Tom_Baddeley",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "adrian-capes-1873",
+      "club": "burton-wanderers",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Adrian_Capes",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "arthur-archer-1865",
+      "club": "burton-wanderers",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Archer_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "billy-draycott-1865",
+      "club": "burton-wanderers",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Billy_Draycott",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "charlie-watts-1865",
+      "club": "burton-wanderers",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Watts_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "will-devey-1866",
+      "club": "burton-wanderers",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q8002785",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "alexander-barbour-1862",
+      "club": "bury",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q4718306",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jack-pray-1872",
+      "club": "bury",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Jack_Pray",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "james-blessington-1865",
+      "club": "celtic",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/James_Blessington",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "peter-meehan-1865",
+      "club": "celtic",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Peter_Meehan",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "billy-bennett-1872",
+      "club": "crewe-alexandra",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q4912189",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "owen-jones-1871",
+      "club": "crewe-alexandra",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Owen_Jones_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "james-haddow-1872",
+      "club": "darwen",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/James_Haddow",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "william-townley-1866",
+      "club": "darwen",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q1364003",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "george-kinsey-1866",
+      "club": "derby-county",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/George_Kinsey",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "jack-robinson-1870",
+      "club": "derby-county",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1870)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-methven-1868",
+      "club": "derby-county",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Methven",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-stevenson-1865",
+      "club": "derby-county",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Stevenson",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-cox-1870",
+      "club": "derby-county",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/John_Cox_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "johnny-mcmillan-1871",
+      "club": "derby-county",
+      "season": "1895-96",
+      "position": "inside-left",
+      "source": "https://en.wikipedia.org/wiki/Johnny_McMillan",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jonathan-staley-1868",
+      "club": "derby-county",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Jonathan_Staley",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "steve-bloomer-1874",
+      "club": "derby-county",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Steve_Bloomer",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "albert-flewitt-1865",
+      "club": "everton",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q4710208",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "bob-kelso-1865",
+      "club": "everton",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "edgar-chadwick-1869",
+      "club": "everton",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Edgar_Chadwick",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "jack-bell-1868",
+      "club": "everton",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Jack_Bell_(footballer,_born_1869)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "jack-hillman-1871",
+      "club": "everton",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Jack_Hillman",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "tom-mcinnes-1869",
+      "club": "everton",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q7816825",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "william-stewart-1865-3",
+      "club": "everton",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/William_Stewart_(footballer,_born_1868)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "bernard-pumfrey-1873",
+      "club": "gainsborough-trinity",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://www.wikidata.org/wiki/Q4893551",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "joe-raby-1873",
+      "club": "gainsborough-trinity",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q15998567",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "tom-bayley-1868",
+      "club": "gainsborough-trinity",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://www.wikidata.org/wiki/Q7814911",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "billy-lindsay-1865",
+      "club": "grimsby-town",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Billy_Lindsay",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "harry-fletcher-1865",
+      "club": "grimsby-town",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Harry_Fletcher_(footballer,_born_1873)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "james-whitehouse-1865",
+      "club": "grimsby-town",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "stuart-munn-1865",
+      "club": "grimsby-town",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Stuart_Munn",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "johnny-walker-1865",
+      "club": "heart-of-midlothian",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "robert-craigie-gray-1865",
+      "club": "heart-of-midlothian",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://londonhearts.com/scores/newplayers/h00280.html",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "tom-chambers-1865",
+      "club": "heart-of-midlothian",
+      "season": "1895-96",
+      "position": "inside-right",
+      "source": "https://londonhearts.com/scores/newplayers/h00296.html",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "willie-michael-1865",
+      "club": "heart-of-midlothian",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://londonhearts.com/scores/newplayers/h00316.html",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "bobby-neil-1865",
+      "club": "hibernian",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Bobby_Neill_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "george-dougal-1865",
+      "club": "hibernian",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/George_Dougal",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "tom-mcfarlane-1865",
+      "club": "hibernian",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Tom_McFarlane",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "hugh-gallacher-1865",
+      "club": "leicester-fosse",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Hugh_Gallacher_(footballer,_born_1870)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-baird-1865",
+      "club": "leicester-fosse",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://www.wikidata.org/wiki/Q16031155",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "billie-gillespie-1865",
+      "club": "lincoln-city",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Billie_Gillespie",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "joe-raby-1873",
+      "club": "lincoln-city",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q15998567",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "mick-richardson-1874",
+      "club": "lincoln-city",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q10557361",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "ned-mettam-1868",
+      "club": "lincoln-city",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Ned_Mettam",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "slotch-shaw-1865",
+      "club": "lincoln-city",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q7541419",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "archie-goldie-1865",
+      "club": "liverpool",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Archie_Goldie",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "billy-dunlop-1865-2",
+      "club": "liverpool",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Billy_Dunlop_(footballer,_born_1874)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "george-allan-1865",
+      "club": "liverpool",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/George_Allan_(footballer,_born_1875)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "harry-storer-1865",
+      "club": "liverpool",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Harry_Storer_Sr.",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-ross-1866",
+      "club": "liverpool",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Ross_(footballer,_born_1866)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-whitehead-1865",
+      "club": "liverpool",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/John_Whitehead_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "george-swift-1870",
+      "club": "loughborough",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/George_Swift_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "george-ekins-1871",
+      "club": "luton-town",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/George_Ekins",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "hugh-galbraith-1866",
+      "club": "luton-town",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Hugh_Galbraith_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "willie-stewart-1870",
+      "club": "luton-town",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q4271676",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "alfred-geddes-1865",
+      "club": "millwall-athletic",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q19560554",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "charlie-leatherbarrow-1865",
+      "club": "millwall-athletic",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Leatherbarrow",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "andy-aitken-1877",
+      "club": "newcastle-united",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Andy_Aitken_(footballer,_born_1877)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-stott-1865",
+      "club": "newcastle-united",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Stott",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "william-wardrope-1865",
+      "club": "newcastle-united",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Willie_Wardrope",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "willie-graham-1865",
+      "club": "newcastle-united",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q8021538",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "bob-donaldson-1868",
+      "club": "newton-heath",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Bob_Donaldson",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-collinson-1865",
+      "club": "newton-heath",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Collinson",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "joe-cassidy-1872",
+      "club": "newton-heath",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Joe_Cassidy_(footballer,_born_1872)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "alec-stewart-1865",
+      "club": "nottingham-forest",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Alec_Stewart_(footballer,_born_1868)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "arthur-shaw-1865",
+      "club": "nottingham-forest",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q4800269",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "dan-allsopp-1865",
+      "club": "nottingham-forest",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Dan_Allsopp",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "frank-forman-1875",
+      "club": "nottingham-forest",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Frank_Forman",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "fred-forman-1873",
+      "club": "nottingham-forest",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q5495167",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-mcpherson-1863",
+      "club": "nottingham-forest",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1867)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "peter-mccracken-1869",
+      "club": "nottingham-forest",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Peter_McCracken_(footballer,_born_1869)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "david-calderhead-1864",
+      "club": "notts-county",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/David_Calderhead",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "david-russell-1862",
+      "club": "notts-county",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/David_Russell_(Scottish_footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "george-toone-1868",
+      "club": "notts-county",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/George_Toone_(footballer,_born_1868)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "jack-chadburn-1873",
+      "club": "notts-county",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://www.wikidata.org/wiki/Q6111622",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-allan-1872",
+      "club": "notts-county",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q6218705",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "robert-crone-1870",
+      "club": "notts-county",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Bob_Crone",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "bob-holmes-1867",
+      "club": "preston-north-end",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Bob_Holmes_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "david-crawford-1865",
+      "club": "rangers",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/David_Crawford_(footballer,_born_1873)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-oswald-1868",
+      "club": "rangers",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q6201008",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "philip-bach-1872",
+      "club": "reading",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Phil_Bach",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "caesar-jenkyns-1866",
+      "club": "royal-arsenal",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Caesar_Jenkyns",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "charles-ambler-1868",
+      "club": "royal-arsenal",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://www.wikidata.org/wiki/Q5075104",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "charlie-hare-1865-2",
+      "club": "royal-arsenal",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q5084987",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "fred-davis-1871",
+      "club": "royal-arsenal",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Fred_Davis_(footballer,_born_1871)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "henry-boyd-1868",
+      "club": "royal-arsenal",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q5718474",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "joe-powell-1870",
+      "club": "royal-arsenal",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Joe_Powell_(footballer,_born_1870)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "robert-buchanan-1867",
+      "club": "royal-arsenal",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Robert_Buchanan_(footballer,_born_1867)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "alf-spouncer-1877",
+      "club": "sheffield-united",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Alf_Spouncer",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "arthur-watson-1865",
+      "club": "sheffield-united",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Watson_(footballer,_died_1931)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "bob-cain-1866",
+      "club": "sheffield-united",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Bob_Cain_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "ernest-needham-1873",
+      "club": "sheffield-united",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Ernest_Needham",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "harry-hammond-1868",
+      "club": "sheffield-united",
+      "season": "1895-96",
+      "position": "left-wing",
+      "source": "https://en.wikipedia.org/wiki/Harry_Hammond_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "rab-howell-1865",
+      "club": "sheffield-united",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Rab_Howell",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "william-egan-1872",
+      "club": "sheffield-united",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q8008498",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "william-foulke-1874",
+      "club": "sheffield-united",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/William_Foulke_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "alec-brady-1865-2",
+      "club": "sheffield-wednesday",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Alec_Brady",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "ambrose-langley-1870",
+      "club": "sheffield-wednesday",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Ambrose_Langley",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "fred-spiksley-1870",
+      "club": "sheffield-wednesday",
+      "season": "1895-96",
+      "position": "left-wing",
+      "source": "https://en.wikipedia.org/wiki/Fred_Spiksley",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "harry-brandon-1865",
+      "club": "sheffield-wednesday",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Harry_Brandon_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "jack-earp-1865",
+      "club": "sheffield-wednesday",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Jack_Earp",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "tommy-crawshaw-1865",
+      "club": "sheffield-wednesday",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Tommy_Crawshaw",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "alex-leake-1871",
+      "club": "small-heath",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Alex_Leake",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "bill-purves-1865",
+      "club": "small-heath",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://www.wikidata.org/wiki/Q10461738",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "charlie-partridge-1865",
+      "club": "small-heath",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Charles_Partridge_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "daniel-bruce-1865",
+      "club": "small-heath",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Daniel_Bruce_(footballer,_born_1868)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "frank-lester-1865",
+      "club": "small-heath",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Frank_Lester_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "fred-wheldon-1869",
+      "club": "small-heath",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Fred_Wheldon",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "harry-haynes-1865",
+      "club": "small-heath",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q5669587",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "teddy-jolley-1865",
+      "club": "small-heath",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Teddy_Jolley",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "thomas-farnall-1865",
+      "club": "small-heath",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Thomas_Farnall",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "alf-littlehales-1867",
+      "club": "southampton",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Alf_Littlehales",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "charles-baker-1870",
+      "club": "southampton",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q5075382",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-dale-1865",
+      "club": "southampton",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Dale_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "watty-keay-1865",
+      "club": "southampton",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q7975063",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "robert-smellie-1867",
+      "club": "st-bernards",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Bob_Smellie",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "billy-heames-1865",
+      "club": "stoke",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Billy_Heames",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "freddie-johnson-1865",
+      "club": "stoke",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Freddie_Johnson",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "george-clawley-1865",
+      "club": "stoke",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/George_Clawley",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jack-eccles-1865",
+      "club": "stoke",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Jack_Eccles_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-turner-1865-2",
+      "club": "stoke",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "joe-schofield-1865",
+      "club": "stoke",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Joe_Schofield",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "tommy-clare-1865",
+      "club": "stoke",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Tommy_Clare",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "tommy-hyslop-1865",
+      "club": "stoke",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Tommy_Hyslop",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "william-maxwell-1865-2",
+      "club": "stoke",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/William_Maxwell_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "billy-dunlop-1865",
+      "club": "sunderland",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q4912500",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "donald-gow-1868",
+      "club": "sunderland",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Donald_Gow",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "hughie-wilson-1869",
+      "club": "sunderland",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Hughie_Wilson",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-hannah-1868",
+      "club": "sunderland",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Hannah",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-campbell-1869",
+      "club": "sunderland",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/John_Campbell_(footballer,_born_1869)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "ned-doig-1866",
+      "club": "sunderland",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Ned_Doig",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "robert-mcneill-1865",
+      "club": "sunderland",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Robert_McNeill_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "isaac-moore-1865",
+      "club": "swindon-town",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q6076799",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "jimmy-munro-1870",
+      "club": "swindon-town",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Munro_(footballer,_born_1870)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "jack-peddie-1865",
+      "club": "third-lanark",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Jack_Peddie",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "alf-dean-1877",
+      "club": "walsall",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Alf_Dean",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "david-copeland-1865",
+      "club": "walsall",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q5232555",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "will-devey-1866",
+      "club": "walsall",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q8002785",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "albert-flewitt-1865",
+      "club": "west-bromwich-albion",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://www.wikidata.org/wiki/Q4710208",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "alfred-geddes-1865",
+      "club": "west-bromwich-albion",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q19560554",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "billy-bassett-1869",
+      "club": "west-bromwich-albion",
+      "season": "1895-96",
+      "position": "right-wing",
+      "source": "https://en.wikipedia.org/wiki/Billy_Bassett",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "billy-williams-1876",
+      "club": "west-bromwich-albion",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/Billy_Williams_(footballer,_born_1876)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "jack-taggart-1872",
+      "club": "west-bromwich-albion",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Jack_Taggart_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1898-99: position from his own article as printed for that season"
+    },
+    {
+      "person": "joe-reader-1866",
+      "club": "west-bromwich-albion",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Joe_Reader",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "john-banks-1875",
+      "club": "west-bromwich-albion",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/John_Banks_(footballer)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "billy-malpass-1865",
+      "club": "wolverhampton-wanderers",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/Billy_Malpass",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "charlie-henderson-1865",
+      "club": "wolverhampton-wanderers",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Henderson",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    },
+    {
+      "person": "david-black-1865-2",
+      "club": "wolverhampton-wanderers",
+      "season": "1895-96",
+      "position": "half-back",
+      "source": "https://www.wikidata.org/wiki/Q10449393",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "harry-wood-1868",
+      "club": "wolverhampton-wanderers",
+      "season": "1895-96",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/Harry_Wood_(footballer,_born_1868)",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "tommy-dunn-1865",
+      "club": "wolverhampton-wanderers",
+      "season": "1895-96",
+      "position": "full-back",
+      "source": "https://www.wikidata.org/wiki/Q2440972",
+      "confidence": "low",
+      "note": "POS-99: carried from 1893-94: position from his own article as printed for that season"
+    },
+    {
+      "person": "william-rose-1861",
+      "club": "wolverhampton-wanderers",
+      "season": "1895-96",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/1893_FA_Cup_final",
+      "confidence": "low",
+      "note": "POS-99: carried from 1892-93: position from his own article as printed for that season"
+    }
+  ]
+}
