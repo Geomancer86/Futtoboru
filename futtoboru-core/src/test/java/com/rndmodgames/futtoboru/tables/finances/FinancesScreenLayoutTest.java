@@ -604,6 +604,7 @@ class FinancesScreenLayoutTest extends BaseTest {
                 String all = text(card);
                 assertTrue(all.contains(LanguageModLoader.getValue("finances_season_end")), where + ": " + all);
                 assertNotNull(card.findActor("finance-season-running"), where + ": a running costs line");
+                assertNotNull(card.findActor("finance-season-basis-running"), where + ": the quiet basis mark (MON-65a)");
                 assertNotNull(card.findActor(FinancesScreenTable.SEASON_WARNING), where + ": the warning below zero");
                 assertFalse(all.contains("{"), where + ": " + all);
                 assertFitsSideways(stage, screen, where);

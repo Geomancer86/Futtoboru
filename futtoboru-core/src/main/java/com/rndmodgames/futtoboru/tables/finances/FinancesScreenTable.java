@@ -767,7 +767,12 @@ public class FinancesScreenTable extends VisTable {
             "wages", new String[] { "finances_season_wages", "finances_season_wages_why" },
             "running", new String[] { "finances_season_running", "finances_season_running_why" },
             "fees", new String[] { "finances_season_fees", "finances_season_fees_why" },
-            "cup", new String[] { "finances_season_cup", "finances_season_cup_why" });
+            "cup", new String[] { "finances_season_cup", "finances_season_cup_why" },
+            "paid", new String[] { "finances_season_paid", "finances_season_paid_why" });
+
+    private static final java.util.Map<String, String> BASIS_KEYS = java.util.Map.of(
+            "sourced", "finances_season_basis_sourced", "placeholder", "finances_season_basis_placeholder",
+            "books", "finances_season_basis_books");
 
     /** GP-11: today to the season's end, each line with its why, the end balance and a warning below zero */
     private VisTable seasonForecastCard(Club club) {
@@ -784,7 +789,8 @@ public class FinancesScreenTable extends VisTable {
         for (com.rndmodgames.futtoboru.engine.finances.SeasonForecast.Line l : f.lines()) {
             String id = l.id();
             VisLabel name = new WrapLabel(LanguageModLoader.getValue(SEASON_KEYS.get(id)[0])
-                    + (l.included() ? "" : " " + LanguageModLoader.getValue("finances_season_excluded")));
+                    + (l.included() ? "" : " " + LanguageModLoader.getValue(l.id().equals(com.rndmodgames.futtoboru.engine.finances.SeasonForecast.PAID)
+                            ? "finances_season_in_balance" : "finances_season_excluded")));
             name.setName("finance-season-" + id);
             card.add(name).left().growX().padTop(UiTheme.space("xxs"));
             amount(card, l.amount(), !l.included() ? "text.secondary"
@@ -794,6 +800,13 @@ public class FinancesScreenTable extends VisTable {
                     l.args().toArray()));
             why.setColor(UiTheme.color("text.secondary"));
             card.add(why).colspan(2).left().growX().row();
+            if (l.basis() != null && !l.id().equals(com.rndmodgames.futtoboru.engine.finances.SeasonForecast.PAID)) { // MON-65a: a quiet mark, how firm the rate is (D82)
+                VisLabel mark = new WrapLabel(LanguageModLoader.getValue(BASIS_KEYS.get(l.basis())));
+                mark.setName("finance-season-basis-" + id);
+                mark.setColor(UiTheme.color("text.secondary"));
+                mark.setFontScale(UiTheme.fontScale("small"));
+                card.add(mark).colspan(2).left().growX().row();
+            }
         }
         card.addSeparator().colspan(2);
         card.add(new WrapLabel(LanguageModLoader.getValue("finances_season_change"))).left().growX();
