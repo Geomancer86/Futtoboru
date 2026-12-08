@@ -927,3 +927,23 @@ def test_a_follow_on_needs_the_clubs_of_its_carried_editions(tmp_path):
     assert need["competition"] == {"fl", "scottish-cup"} and need["person"] == {"p-1870"}
     held = json.loads((validate.DEFAULT_ROOT / "season-1891-92" / "clubs.json").read_text(encoding="utf-8"))
     assert "falkirk" in {c["id"] for c in held}, "the shipped 1891-92 pack holds Falkirk (its Scottish Cup names it)"
+
+
+def test_carry_positions_takes_the_nearest_other_season_row_and_never_invents(tmp_path):
+    """POS-99: a man with no row for the season takes the sourced row of the nearest other season; none = no row."""
+    import carry_positions as cp
+    prop = tmp_path / "proposed"
+    prop.mkdir()
+    sdir = tmp_path / "seasons" / "1899-1900"
+    sdir.mkdir(parents=True)
+    u1, u2 = "https://en.wikipedia.org/wiki/A1", "https://en.wikipedia.org/wiki/A2"
+    (prop / "positions_X.json").write_text(json.dumps({"rows": [
+        {"person": "a", "club": "c1", "season": "1892-93", "position": "forward", "source": u1},
+        {"person": "a", "club": "c1", "season": "1898-99", "position": "half-back", "source": u2},
+        {"person": "b", "club": "c1", "season": "1899-1900", "position": "goalkeeper", "source": u1},
+        {"person": "b", "club": "c1", "season": "1898-99", "position": "forward", "source": u1},
+        {"person": "d", "club": "c1", "season": "1898-99", "position": "forward", "source": "placeholder"}]}),
+        encoding="utf-8")
+    (sdir / "squads.json").write_text(json.dumps([{"club": "c1", "players": ["a", "b", "d", "e"]}]), encoding="utf-8")
+    rows = cp.carry_rows("1899-1900", tmp_path)
+    assert [(r["person"], r["position"], r["source"]) for r in rows] == [("a", "half-back", u2)]
