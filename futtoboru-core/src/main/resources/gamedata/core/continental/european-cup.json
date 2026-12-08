@@ -71,6 +71,55 @@
       {"round": "final", "weeks": ["05-11"]}
     ]
   },
+  "stars": [
+    {
+      "club": "internazionale",
+      "from": "1965-66",
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/1965_European_Cup_final", "https://en.wikipedia.org/wiki/Inter_Milan"],
+      "notes": "GP-12: named men of the 1964-65 final XI (Sarti, Burgnich, Facchetti, Bedin, Picchi, Jair, Mazzola, Peiro, Suarez, Corso) for the foreign entrant of that name; the rest of the squad is generated. Birth dates from the player pages, to verify.",
+      "players": [
+        {"name": "Giuliano", "lastname": "Sarti", "position": "GOALKEEPER", "born": "1933-10-02"},
+        {"name": "Tarcisio", "lastname": "Burgnich", "position": "FULL_BACK", "born": "1939-04-25"},
+        {"name": "Giacinto", "lastname": "Facchetti", "position": "FULL_BACK", "born": "1942-07-18"},
+        {"name": "Armando", "lastname": "Picchi", "position": "HALF_BACK", "born": "1935-06-20"},
+        {"name": "Gianfranco", "lastname": "Bedin", "position": "HALF_BACK", "born": "1945-07-24"},
+        {"name": "Jair", "lastname": "da Costa", "position": "RIGHT_WING", "born": "1940-07-09"},
+        {"name": "Sandro", "lastname": "Mazzola", "position": "INSIDE_RIGHT", "born": "1942-11-08"},
+        {"name": "Joaquin", "lastname": "Peiro", "position": "CENTRE_FORWARD", "born": "1936-01-29"},
+        {"name": "Luis", "lastname": "Suarez", "position": "INSIDE_LEFT", "born": "1935-05-02"},
+        {"name": "Mario", "lastname": "Corso", "position": "LEFT_WING", "born": "1941-08-25"}
+      ]
+    },
+    {
+      "club": "real-madrid",
+      "from": "1965-66",
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/Real_Madrid_CF", "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"],
+      "notes": "GP-12: the stars of the club in 1965-66 that the data names; the rest of the squad is generated. Birth dates from the player pages, to verify.",
+      "players": [
+        {"name": "Manuel", "lastname": "Sanchis", "position": "FULL_BACK", "born": "1938-03-26"},
+        {"name": "Ignacio", "lastname": "Zoco", "position": "HALF_BACK", "born": "1939-07-31"},
+        {"name": "Amancio", "lastname": "Amaro", "position": "RIGHT_WING", "born": "1939-10-16"},
+        {"name": "Ferenc", "lastname": "Puskas", "position": "CENTRE_FORWARD", "born": "1927-04-01"},
+        {"name": "Francisco", "lastname": "Gento", "position": "LEFT_WING", "born": "1933-10-21"}
+      ]
+    },
+    {
+      "club": "benfica",
+      "from": "1965-66",
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/S.L._Benfica", "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup"],
+      "notes": "GP-12: the stars of the club in 1965-66 that the data names; the rest of the squad is generated. Birth dates from the player pages, to verify.",
+      "players": [
+        {"name": "Mario", "lastname": "Coluna", "position": "HALF_BACK", "born": "1935-08-06"},
+        {"name": "Jose", "lastname": "Augusto", "position": "RIGHT_WING", "born": "1937-07-13"},
+        {"name": "Eusebio", "lastname": "da Silva Ferreira", "position": "CENTRE_FORWARD", "born": "1942-01-25"},
+        {"name": "Jose", "lastname": "Torres", "position": "INSIDE_LEFT", "born": "1938-11-08"},
+        {"name": "Antonio", "lastname": "Simoes", "position": "LEFT_WING", "born": "1943-12-14"}
+      ]
+    }
+  ],
   "editions": [
     {
       "season": "1955-56",

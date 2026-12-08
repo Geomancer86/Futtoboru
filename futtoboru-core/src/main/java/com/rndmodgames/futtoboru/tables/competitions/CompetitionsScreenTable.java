@@ -236,6 +236,12 @@ public class CompetitionsScreenTable extends VisTable {
             addRows(cupTable, shownCups, grouping);
         }
 
+        // GP-12: Europe history, the club's European record and the past finals (once a final is in the past)
+        VisTable europe = europeCard();
+        if (europe != null) {
+            this.add(europe).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        }
+
         // RES-03b: the reserve competitions of the season (second elevens and local sides)
         VisTable reserves = ReserveTableCard.section(currentGame,
             currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null);
@@ -279,6 +285,18 @@ public class CompetitionsScreenTable extends VisTable {
             out.put(league, country);
         }
         return out;
+    }
+
+    /** GP-12: the Europe history card, or null when there is no data or no final before the game's day */
+    private VisTable europeCard() {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        if (db == null || db.getGameData() == null || currentGame.getGameDate() == null) {
+            return null;
+        }
+        List<com.rndmodgames.futtoboru.engine.cup.EuropeHistory.Row> rows =
+            com.rndmodgames.futtoboru.engine.cup.EuropeHistory.rows(db.getGameData().continental(),
+                currentGame.getGameDate().toLocalDate());
+        return EuropeHistoryCard.build(currentGame.getCurrentClub(), rows);
     }
 
     private VisTable foreignCard(String league) {
