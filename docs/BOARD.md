@@ -15,6 +15,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | ENG-SIGHT-b: fog and dark zones on in ECS perception (ecs-0.53) - green, waits | BOOK3PRO | `b3/ENG-SIGHT-b` | 2026-12-07 |
 | ENG-SPIRITS: spirits in ECS via dayFactor (needs ecs-0.54 at merge) - green, waits | BOOK3PRO | `b3/ENG-SPIRITS` | 2026-12-07 |
 | FIX-SCRATCHPRO-M (producer 8 Dec): only amateur or non-League clubs scratch an away cup tie for the fare, pro League clubs travel on credit; FIX-SCRATCHPRO (on FIX-SCOTFINAL) re-pinned on develop (ScottishSeasonBotTest, parity) | BOOK3PRO | `b3/FIX-SCRATCHPRO-M` | 2026-12-08 |
+| FIX-FXARG (D31): EcoRateTests.an1893ArgentineCareerIsIdentical, AdmissionTablesTests (Argentine levy), GateCup65Tests (pesos) red on develop since FX-ARG 17e770461 changed the m$n-per-pound rates | BOOK3PRO | `b3/FIX-FXARG` | 2026-12-08 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
