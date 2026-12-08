@@ -620,6 +620,8 @@ today's-value hover reads the `england` series): `id`, `country`, `currency` (th
 years; the first holds before, the last after; redenominations are rebased by the `Currencies` ratio. A country with no
 records uses the `england` level through the dated exchange rate (placeholder stand-in, ECONOMY_1965 Q10 A).
 
+`core/finances/admission.json` (ECO-12, spec `admission_price`, read by `AdmissionTables`): `id`, `country`, `currency`, `date`, `price` (the League's minimum adult admission from that day), optional `monthly`. ADM-REGION, optional scope: `region` (a pool region id of `recruitment/pools.json`, the club's own region in the game's season) and/or `clubs` (club ids), with `date` as from and optional `until`. A club reads the most specific row in force: club list > region > country (a scoped row sets the price for those clubs only; AI clubs the same). Scoped rows are their own series: dates in order within one scope, `clubs` never empty. `sources`, `confidence`.
+
 `core/finances/gate_shares.json` (ECO-12, GATE65-01), spec `gate_share`, no runtime ids (read by `engine/finances/AdmissionTables`): `id`, `country`, `date`, `visitorsShare` (the visitors' share of a League gate after the levy) and `levy` (share of the gross gate to the league's pool), both 0-0.5; optional `cupVisitorsShare` and `cupLevy`, also 0-0.5: the same two for a cup tie at a home ground (`cupLevy` = the competition's expenses, no club books it; the visitors take `cupVisitorsShare` of the rest). Without them a country has no cup rule and the home club keeps a cup gate. `sources`, `confidence`; all `placeholder` until researched (D30).
 
 ## Transfer markets (TRF-02, D73)
