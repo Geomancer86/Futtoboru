@@ -1,0 +1,601 @@
+{
+ "_comment": "RP-CAPS90: international caps (cumulative to the season end) and honours for men of season-1894-95..1899-1900 mapped by the article their staged record cites. Caps from player articles only; no match-level split inferred. Proposal only.",
+ "rows": [
+  {
+   "person": "billy-meredith-1874",
+   "season": "1894-95",
+   "club": "ardwick",
+   "caps": 2,
+   "capsCountry": "Wales",
+   "honours": [
+    {
+     "kind": "cup-winner",
+     "year": 1894,
+     "competition": "Welsh Cup",
+     "club": "chirk"
+    }
+   ],
+   "notes": "Wales calendar-year appearances table (cumulative to the season-end year; no match dates printed, so a season cut is by year). Honours line: Chirk Welsh Cup 1894.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Billy_Meredith (Wales year table 1895 2, 1896 2, 1897 3; total 48; honours list)"
+   ]
+  },
+  {
+   "person": "billy-meredith-1874",
+   "season": "1895-96",
+   "club": "ardwick",
+   "caps": 4,
+   "capsCountry": "Wales",
+   "honours": [
+    {
+     "kind": "cup-winner",
+     "year": 1894,
+     "competition": "Welsh Cup",
+     "club": "chirk"
+    }
+   ],
+   "notes": "Wales calendar-year appearances table (cumulative to the season-end year; no match dates printed, so a season cut is by year). Honours line: Chirk Welsh Cup 1894.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Billy_Meredith (Wales year table 1895 2, 1896 2, 1897 3; total 48; honours list)"
+   ]
+  },
+  {
+   "person": "billy-meredith-1874",
+   "season": "1896-97",
+   "club": "ardwick",
+   "caps": 7,
+   "capsCountry": "Wales",
+   "honours": [
+    {
+     "kind": "cup-winner",
+     "year": 1894,
+     "competition": "Welsh Cup",
+     "club": "chirk"
+    }
+   ],
+   "notes": "Wales calendar-year appearances table (cumulative to the season-end year; no match dates printed, so a season cut is by year). Honours line: Chirk Welsh Cup 1894.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Billy_Meredith (Wales year table 1895 2, 1896 2, 1897 3; total 48; honours list)"
+   ]
+  },
+  {
+   "person": "hugh-morris-1865",
+   "season": "1895-96",
+   "club": "ardwick",
+   "caps": 2,
+   "capsCountry": "Wales",
+   "notes": "Cumulative to the season: 24 Mar 1894 and Mar 1896 as printed in the page prose; no honours listed.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Hugh_Morris_(footballer,_born_1872) (3 caps: 24 Mar 1894, Mar 1896, Mar 1897)"
+   ]
+  },
+  {
+   "person": "smart-arridge-1872",
+   "season": "1895-96",
+   "club": "everton",
+   "notes": "caps left out, sources disagree: the page infobox prints Wales 1893-1896, 8 apps (no match rows); the staged R-61 note lists 6 (4 Irish XIs were missing there). Both kept, nothing decided.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Smart_Arridge (infobox: Wales 1893-1896, 8 apps)"
+   ]
+  },
+  {
+   "person": "smart-arridge-1872",
+   "season": "1896-97",
+   "club": "everton",
+   "notes": "caps left out, sources disagree: the page infobox prints Wales 1893-1896, 8 apps (no match rows); the staged R-61 note lists 6 (4 Irish XIs were missing there). Both kept, nothing decided.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Smart_Arridge (infobox: Wales 1893-1896, 8 apps)"
+   ]
+  },
+  {
+   "person": "charlie-parry-1869",
+   "season": "1895-96",
+   "club": "everton",
+   "caps": 9,
+   "capsCountry": "Wales",
+   "honours": [
+    {
+     "kind": "champion",
+     "year": 1891,
+     "competition": "Football League",
+     "club": "everton"
+    }
+   ],
+   "notes": "Table rows to 16 Mar 1896 and 21 Mar 1896 counted from the printed rows (9 of 13); Everton League champions 1890-91 as printed (runners-up 1889-90, 1894-95 not entered).",
+   "source": [
+    "https://en.wikipedia.org/wiki/Charlie_Parry (13-row Wales table 1891-1898; honours list)"
+   ]
+  },
+  {
+   "person": "frank-becton-1873",
+   "season": "1897-98",
+   "club": "liverpool",
+   "caps": 2,
+   "capsCountry": "England",
+   "notes": "Infobox total 2 caps for 1895-1897, no match rows; no cap after 1897 printed. The 1895-96 split is not printed, so no 1895-96 value.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Frank_Becton (infobox: England 1895-1897, 2 caps)"
+   ]
+  },
+  {
+   "person": "george-allan-1865",
+   "season": "1895-96",
+   "club": "liverpool",
+   "caps": 0,
+   "capsCountry": "Scotland",
+   "honours": [
+    {
+     "kind": "champion",
+     "year": 1896,
+     "competition": "Football League Second Division",
+     "club": "liverpool"
+    }
+   ],
+   "notes": "Only cap printed as 3 Apr 1897, so none by 1895-96. Honours line: Liverpool Second Division winner medal (1896).",
+   "source": [
+    "https://en.wikipedia.org/wiki/George_Allan_(footballer,_born_1875) (1 cap, 3 Apr 1897; honours)"
+   ]
+  },
+  {
+   "person": "fred-wheldon-1869",
+   "season": "1895-96",
+   "club": "small-heath",
+   "caps": 0,
+   "capsCountry": "England",
+   "honours": [
+    {
+     "kind": "champion",
+     "year": 1893,
+     "competition": "Football League Second Division",
+     "club": "small-heath"
+    }
+   ],
+   "notes": "First cap printed 20 Feb 1897 (debut), so none by 1895-96. Honours line: Small Heath Second Division 1892-93.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Fred_Wheldon (England 4 caps, first printed 20 Feb 1897; honours)"
+   ]
+  },
+  {
+   "person": "tommy-hyslop-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "caps": 1,
+   "capsCountry": "Scotland",
+   "notes": "Scotland calendar-year appearances table (cumulative to the season-end year; no match dates printed, so a season cut is by year); 1896 = 1 app. Honours printed are Rangers 1896-97 onward (after this season).",
+   "source": [
+    "https://en.wikipedia.org/wiki/Tommy_Hyslop (appearances table 1896: 1, 1897: 1)"
+   ]
+  },
+  {
+   "person": "william-maxwell-1865-2",
+   "season": "1895-96",
+   "club": "stoke",
+   "caps": 0,
+   "capsCountry": "Scotland",
+   "notes": "Only full cap printed in 1898 (the Scottish League XI 1902 app is not a cap); no honours before 1905.",
+   "source": [
+    "https://en.wikipedia.org/wiki/William_Maxwell_(footballer) (Scotland 1898: 1 app, \"his only full cap\")"
+   ]
+  },
+  {
+   "person": "william-maxwell-1865-2",
+   "season": "1896-97",
+   "club": "stoke",
+   "caps": 0,
+   "capsCountry": "Scotland",
+   "notes": "Only full cap printed in 1898 (the Scottish League XI 1902 app is not a cap); no honours before 1905.",
+   "source": [
+    "https://en.wikipedia.org/wiki/William_Maxwell_(footballer) (Scotland 1898: 1 app, \"his only full cap\")"
+   ]
+  },
+  {
+   "person": "william-maxwell-1865-2",
+   "season": "1897-98",
+   "club": "stoke",
+   "caps": 1,
+   "capsCountry": "Scotland",
+   "notes": "Only full cap printed in 1898 (the Scottish League XI 1902 app is not a cap); no honours before 1905.",
+   "source": [
+    "https://en.wikipedia.org/wiki/William_Maxwell_(footballer) (Scotland 1898: 1 app, \"his only full cap\")"
+   ]
+  },
+  {
+   "person": "alex-raisbeck-1865",
+   "season": "1897-98",
+   "club": "stoke",
+   "caps": 0,
+   "capsCountry": "Scotland",
+   "notes": "First year printed 1900, none before.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Alex_Raisbeck (Scotland year table from 1900; total 8)"
+   ]
+  },
+  {
+   "person": "alex-raisbeck-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "caps": 1,
+   "capsCountry": "Scotland",
+   "notes": "Scotland 1900: 1 app (calendar-year table). Honours printed all from 1900-01 on.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Alex_Raisbeck (Scotland year table from 1900; total 8)"
+   ]
+  },
+  {
+   "person": "hugh-morgan-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "caps": 2,
+   "capsCountry": "Scotland",
+   "notes": "Row \"1898-1899 Scotland 2\"; the Scottish Football League XI app is a representative side, not counted. Split between 1897-98 and 1898-99 is not printed, so no 1897-98 value. No honours.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Hugh_Morgan_(footballer,_born_1869) (Scotland 1898-1899: 2 apps)"
+   ]
+  },
+  {
+   "person": "john-patrick-1865",
+   "season": "1896-97",
+   "club": "everton",
+   "caps": 2,
+   "capsCountry": "Scotland",
+   "notes": "Infobox \"1897 Scotland 2\"; the League XI row is not a cap. No honours.",
+   "source": [
+    "https://en.wikipedia.org/wiki/John_Patrick_(footballer,_born_1870) (Scotland 1897: 2 apps)"
+   ]
+  },
+  {
+   "person": "tom-robertson-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "caps": 1,
+   "capsCountry": "Scotland",
+   "honours": [
+    {
+     "kind": "champion",
+     "year": 1897,
+     "competition": "Scottish Division One",
+     "club": "heart-of-midlothian"
+    }
+   ],
+   "notes": "Infobox \"1898 Scotland 1 (1)\"; honours line \"Hearts: 1896-97 Scottish Division One\".",
+   "source": [
+    "https://en.wikipedia.org/wiki/Tommy_Robertson (Scotland 1898: 1; honours)"
+   ]
+  },
+  {
+   "person": "daniel-cunliffe-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "caps": 0,
+   "capsCountry": "England",
+   "notes": "Only year printed 1900, none before. Honours printed: Portsmouth 1901-02 (later).",
+   "source": [
+    "https://en.wikipedia.org/wiki/Dan_Cunliffe (England 1900: 1)"
+   ]
+  },
+  {
+   "person": "lewis-vaughan-lodge-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "caps": 5,
+   "capsCountry": "England",
+   "notes": "Infobox total 5 (1894-1896), no year/match table; carried to the end of 1895-96 because the printed range ends 1896. No honours.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Lewis_Vaughan_Lodge (infobox England 1894-1896, 5 caps)"
+   ]
+  },
+  {
+   "person": "robert-jones-1865",
+   "season": "1894-95",
+   "club": "ardwick",
+   "caps": 1,
+   "capsCountry": "Wales",
+   "notes": "Year table 1894 = 1 cap, total 1 (the page cites the match as 24 Feb 1894 v Ireland). No honours.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Robert_Jones_(footballer,_born_1868) (Wales 1894: 1)"
+   ]
+  },
+  {
+   "person": "william-sawers-1865",
+   "season": "1895-96",
+   "club": "stoke",
+   "caps": 1,
+   "capsCountry": "Scotland",
+   "notes": "One cap, March 1895. No honours.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Bill_Sawers (Scotland 1895: 1, March 1895 v Wales)"
+   ]
+  },
+  {
+   "person": "jack-hillman-1871",
+   "season": "1895-96",
+   "club": "everton",
+   "caps": 0,
+   "capsCountry": "England",
+   "notes": "Only cap printed 18 Feb 1899. Honours printed are Manchester City 1903-04 (later).",
+   "source": [
+    "https://en.wikipedia.org/wiki/Jack_Hillman (1 cap, 18 Feb 1899)"
+   ]
+  },
+  {
+   "person": "david-storrier-1865",
+   "season": "1895-96",
+   "club": "everton",
+   "caps": 0,
+   "capsCountry": "Scotland",
+   "notes": "Scotland caps printed as 1899 only (3). Celtic Scottish Cups 1899 and 1900 are later.",
+   "source": [
+    "https://en.wikipedia.org/wiki/David_Storrier (Scotland 1899: 3)"
+   ]
+  },
+  {
+   "person": "david-storrier-1865",
+   "season": "1896-97",
+   "club": "everton",
+   "caps": 0,
+   "capsCountry": "Scotland",
+   "honours": [
+    {
+     "kind": "cup-finalist",
+     "year": 1897,
+     "competition": "FA Cup",
+     "club": "everton"
+    }
+   ],
+   "notes": "Scotland caps printed as 1899 only. Final: Aston Villa 3-2 Everton, 10 Apr 1897; club attribution of the printed line-up block was read by the fetcher from scorers, so lower confidence.",
+   "source": [
+    "https://en.wikipedia.org/wiki/David_Storrier (Scotland 1899: 3)",
+    "https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up, link to David_Storrier; the fetch inferred which block is Everton from scorers and the manager)"
+   ]
+  },
+  {
+   "person": "bob-menham-1865",
+   "season": "1896-97",
+   "club": "everton",
+   "honours": [
+    {
+     "kind": "cup-finalist",
+     "year": 1897,
+     "competition": "FA Cup",
+     "club": "everton"
+    }
+   ],
+   "notes": "Everton line-up of Aston Villa 3-2 Everton, 10 Apr 1897, linked to Bob_Menham; club attribution of the line-up block was read by the fetcher from scorers and the manager, lower confidence.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up)"
+   ]
+  },
+  {
+   "person": "abe-hartley-1865",
+   "season": "1896-97",
+   "club": "everton",
+   "honours": [
+    {
+     "kind": "cup-finalist",
+     "year": 1897,
+     "competition": "FA Cup",
+     "club": "everton"
+    }
+   ],
+   "notes": "Everton line-up of Aston Villa 3-2 Everton, 10 Apr 1897, linked to Abe_Hartley; club attribution of the line-up block was read by the fetcher from scorers and the manager, lower confidence.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up)"
+   ]
+  },
+  {
+   "person": "abe-hartley-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "honours": [
+    {
+     "kind": "cup-finalist",
+     "year": 1897,
+     "competition": "FA Cup",
+     "club": "everton"
+    }
+   ],
+   "notes": "Everton line-up of Aston Villa 3-2 Everton, 10 Apr 1897, linked to Abe_Hartley; club attribution of the line-up block was read by the fetcher from scorers and the manager, lower confidence.",
+   "source": [
+    "https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up)"
+   ]
+  },
+  {
+   "person": "alex-latta-1867",
+   "season": "1895-96",
+   "club": "everton",
+   "notes": "caps left out, sources disagree: the page infobox prints Scotland 1888-1889, 2 apps (debut 10 Mar 1888 v Wales); the staged R-11 note lists 1 cap (13 Apr 1889). Both kept, nothing decided. The 1890-91 title appears only in prose, not an honours line, so not entered.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Alex_Latta (infobox Scotland 1888-1889: 2 apps)"
+   ]
+  },
+  {
+   "person": "jack-hallam-1865",
+   "season": "1895-96",
+   "club": "small-heath",
+   "caps": 1,
+   "capsCountry": "Wales",
+   "notes": "One cap, 23 Feb 1889 v England. No honours.",
+   "source": [
+    "https://en.wikipedia.org/wiki/Jack_Hallam_(footballer) (Wales 1889: 1, 23 Feb 1889)"
+   ]
+  },
+  {
+   "person": "archie-turner-1877",
+   "season": "1899-1900",
+   "club": "southampton",
+   "honours": [
+    {
+     "kind": "cup-finalist",
+     "year": 1900,
+     "competition": "FA Cup",
+     "club": "southampton"
+    }
+   ],
+   "notes": "caps left out: the page prints England \"1900-01, 2 apps\" while the staged R-61 note (englandstats mid=68) puts one cap on 17 Mar 1900: numbers differ, not decided. Honours line: FA Cup finalist 1900 (1900 final page also lists him).",
+   "source": [
+    "https://en.wikipedia.org/wiki/Archie_Turner_(footballer) (infobox England 1900-01: 2 apps; honours)",
+    "https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, link Archie_Turner_(footballer))"
+   ]
+  },
+  {
+   "person": "peter-durber-1865",
+   "season": "1899-1900",
+   "club": "southampton",
+   "honours": [
+    {
+     "kind": "cup-finalist",
+     "year": 1900,
+     "competition": "FA Cup",
+     "club": "southampton"
+    }
+   ],
+   "notes": "Line-up block with Southampton players as read by the fetcher (the page labels the first block Southampton but it lists Bury men).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900)"
+   ]
+  },
+  {
+   "person": "samuel-meston-1865",
+   "season": "1899-1900",
+   "club": "southampton",
+   "honours": [
+    {
+     "kind": "cup-finalist",
+     "year": 1900,
+     "competition": "FA Cup",
+     "club": "southampton"
+    }
+   ],
+   "notes": "Line-up block with Southampton players as read by the fetcher (the page labels the first block Southampton but it lists Bury men).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900)"
+   ]
+  },
+  {
+   "person": "arthur-chadwick-1865-2",
+   "season": "1899-1900",
+   "club": "southampton",
+   "honours": [
+    {
+     "kind": "cup-finalist",
+     "year": 1900,
+     "competition": "FA Cup",
+     "club": "southampton"
+    }
+   ],
+   "notes": "Line-up block with Southampton players as read by the fetcher (the page labels the first block Southampton but it lists Bury men).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900)"
+   ]
+  },
+  {
+   "person": "robert-petrie-1865",
+   "season": "1899-1900",
+   "club": "southampton",
+   "honours": [
+    {
+     "kind": "cup-finalist",
+     "year": 1900,
+     "competition": "FA Cup",
+     "club": "southampton"
+    }
+   ],
+   "notes": "Line-up block with Southampton players as read by the fetcher (the page labels the first block Southampton but it lists Bury men).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900)"
+   ]
+  },
+  {
+   "person": "jimmy-yates-1865-2",
+   "season": "1899-1900",
+   "club": "southampton",
+   "honours": [
+    {
+     "kind": "cup-finalist",
+     "year": 1900,
+     "competition": "FA Cup",
+     "club": "southampton"
+    }
+   ],
+   "notes": "Line-up block with Southampton players as read by the fetcher (the page labels the first block Southampton but it lists Bury men).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900)"
+   ]
+  },
+  {
+   "person": "jack-farrell-1865-2",
+   "season": "1899-1900",
+   "club": "southampton",
+   "honours": [
+    {
+     "kind": "cup-finalist",
+     "year": 1900,
+     "competition": "FA Cup",
+     "club": "southampton"
+    }
+   ],
+   "notes": "Line-up block with Southampton players as read by the fetcher (the page labels the first block Southampton but it lists Bury men).",
+   "source": [
+    "https://en.wikipedia.org/wiki/1900_FA_Cup_final (Southampton line-up, Bury 4-0 Southampton, 21 Apr 1900)"
+   ]
+  },
+  {
+   "person": "johnny-walker-1865",
+   "season": "1897-98",
+   "club": "liverpool",
+   "honours": [
+    {
+     "kind": "champion",
+     "year": 1895,
+     "competition": "Scottish Football League",
+     "club": "heart-of-midlothian"
+    },
+    {
+     "kind": "champion",
+     "year": 1897,
+     "competition": "Scottish Football League",
+     "club": "heart-of-midlothian"
+    },
+    {
+     "kind": "cup-winner",
+     "year": 1896,
+     "competition": "Scottish Cup",
+     "club": "heart-of-midlothian"
+    }
+   ],
+   "notes": "Hearts honours as printed (League 1894-95, 1896-97; Scottish Cup 1895-96). Caps: only \"1895-1904 Scotland 5\" printed, no season split, so none given.",
+   "source": [
+    "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873) (honours list; Scotland 1895-1904 5 caps, no split)"
+   ]
+  },
+  {
+   "person": "johnny-walker-1865",
+   "season": "1899-1900",
+   "club": "liverpool",
+   "honours": [
+    {
+     "kind": "champion",
+     "year": 1895,
+     "competition": "Scottish Football League",
+     "club": "heart-of-midlothian"
+    },
+    {
+     "kind": "champion",
+     "year": 1897,
+     "competition": "Scottish Football League",
+     "club": "heart-of-midlothian"
+    },
+    {
+     "kind": "cup-winner",
+     "year": 1896,
+     "competition": "Scottish Cup",
+     "club": "heart-of-midlothian"
+    }
+   ],
+   "notes": "Hearts honours as printed (League 1894-95, 1896-97; Scottish Cup 1895-96). Caps: only \"1895-1904 Scotland 5\" printed, no season split, so none given.",
+   "source": [
+    "https://en.wikipedia.org/wiki/John_Walker_(footballer,_born_1873) (honours list; Scotland 1895-1904 5 caps, no split)"
+   ]
+  }
+ ]
+}
