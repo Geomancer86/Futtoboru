@@ -536,9 +536,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 size.lengthM() / 2, size.widthM() / 2, bare);
         return new EcsMatchInput(fixture.matchKey(), ground, 0.0, HALF_MINUTES,
                 new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder, home.tactics, home.book,
-                        home.understanding),
+                        home.understanding, home.murk),
                 new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder, away.tactics, away.book,
-                        away.understanding),
+                        away.understanding, away.murk),
                 fixture.neutral(), home.attendance).withSlope(slopeGrade(pitch))
                 .withSight(MatchSight.of(fixture, size.lengthM(), size.widthM())); // ENG-SIGHT-a: fog, unlit patches
     }
@@ -618,6 +618,21 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             out.add(knobsOf(tactic, effect, catalogue, freed));
         }
         return out;
+    }
+
+    /**
+     * ORD-FOG: the long game of {@code sheet}'s tactic as the ECS side would read it in the murk
+     * ({@code SightAdaptation.longGame}: the lofted pass's weight, the dribbling game's long kicks), 0..1, compiled
+     * for the season of {@code kickOff}. What an AI secretary weighs before he gives the murk order.
+     */
+    public static double longGame(com.rndmodgames.futtoboru.data.TeamSheet sheet, java.time.LocalDateTime kickOff) {
+        if (sheet == null) {
+            return 0;
+        }
+        TacticEffect effect = TacticCompiler.compile(sheet.getTactic(), TacticContext.of(kickOff));
+        TacticKnobs picked = knobsOf(sheet.getTactic(), effect, TacticCatalogue.loadDefault(), null);
+        return com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.longGame(picked, styleOf(sheet.getStyle()),
+                new com.rndmodgames.futtoboru.match.ecs.ai.AiParams());
     }
 
     /** TAC-03: the engine's knobs of a compiled tactic, setting {@code freed} (may be null) left out. */
@@ -758,11 +773,15 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         final CaptainBook book;
         /** TAC-08: the side's familiarity and cohesion for the engine (neutral without readings). */
         final com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding;
+        /** ORD-FOG: the frozen sheet's order for a murky day (the player's, or the AI secretary's at kick-off). */
+        final com.rndmodgames.futtoboru.data.MurkOrder murk;
 
         private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds, int attendance,
                 List<Integer> penaltyOrder, List<TacticKnobs> tactics, CaptainBook book,
-                com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding) {
+                com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding,
+                com.rndmodgames.futtoboru.data.MurkOrder murk) {
             this.understanding = understanding;
+            this.murk = murk;
             this.sheet = sheet;
             this.style = style;
             this.personIds = personIds;
@@ -787,9 +806,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             // SUB-05a: the snapshot keeps the eleven; the bench comes from the frozen sheet (empty before 1965)
             return new Eleven[] {
                     new Eleven(d.homeSheet().withBench(home.sheet.bench()), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder,
-                            home.tactics, home.book, home.understanding),
+                            home.tactics, home.book, home.understanding, home.murk),
                     new Eleven(d.awaySheet().withBench(away.sheet.bench()), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder,
-                            away.tactics, away.book, away.understanding) };
+                            away.tactics, away.book, away.understanding, away.murk) };
         }
 
         static Eleven of(com.rndmodgames.futtoboru.data.TeamSheet gameSheet, Club club, MatchFixture fixture) {
@@ -819,7 +838,7 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             return new Eleven(new TeamSheet(shape, inputs).withBench(bench), styleOf(gameSheet.getStyle()), ids,
                     expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture),
                     tacticsOf(gameSheet.getTactic(), effect, TacticCatalogue.loadDefault()),
-                    bookOf(gameSheet, club, fixture), understandingOf(gameSheet, fixture));
+                    bookOf(gameSheet, club, fixture), understandingOf(gameSheet, fixture), gameSheet.getMurkOrder());
         }
     }
 

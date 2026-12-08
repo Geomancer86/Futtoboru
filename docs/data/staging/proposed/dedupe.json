@@ -20785,5 +20785,505 @@
     ],
     "applied": true,
     "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "joe-baker-1940",
+    "drop": "joe-baker-royal-arsenal-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Baker"
+    ],
+    "applied": true,
+    "notes": "ENG65D1 mover: same man; he starts 1965-66 at royal-arsenal, not at nottingham-forest, where the older record stood."
+  },
+  {
+    "keep": "martin-britt-1946",
+    "drop": "martin-britt-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Britt"
+    ],
+    "applied": true,
+    "notes": "ENG65D1 mover: same man; he starts 1965-66 at west-ham-united, not at blackburn-rovers, where the older record stood."
+  },
+  {
+    "keep": "bryan-harvey-1938",
+    "drop": "bryan-harvey-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bryan_Harvey_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1938-08-26 from his own article, the id takes the year."
+  },
+  {
+    "keep": "vic-cockcroft-1941",
+    "drop": "vic-cockcroft-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vic_Cockcroft"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-02-25 from his own article, the id takes the year."
+  },
+  {
+    "keep": "mike-everitt-1941",
+    "drop": "mike-everitt-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mike_Everitt_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-01-16 from his own article, the id takes the year."
+  },
+  {
+    "keep": "theo-foley-1937",
+    "drop": "theo-foley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Theo_Foley"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1937-04-02 from his own article, the id takes the year."
+  },
+  {
+    "keep": "terry-branston-1938",
+    "drop": "terry-branston-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Terry_Branston"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1938-07-25 from his own article, the id takes the year."
+  },
+  {
+    "keep": "graham-carr-1944",
+    "drop": "graham-carr-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Graham_Carr"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-10-25 from his own article, the id takes the year."
+  },
+  {
+    "keep": "joe-kiernan-1942",
+    "drop": "joe-kiernan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Kiernan"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1942-10-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "john-kurila-1941",
+    "drop": "john-kurila-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Kurila"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-04-10 from his own article, the id takes the year."
+  },
+  {
+    "keep": "billy-best-1942",
+    "drop": "billy-best-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Best"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1942-09-07 from his own article, the id takes the year."
+  },
+  {
+    "keep": "joe-broadfoot-1940",
+    "drop": "joe-broadfoot-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Broadfoot"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1940-03-04 from his own article, the id takes the year."
+  },
+  {
+    "keep": "barry-lines-1942",
+    "drop": "barry-lines-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Lines"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1942-05-16 from his own article, the id takes the year."
+  },
+  {
+    "keep": "harry-walden-1940",
+    "drop": "harry-walden-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Walden"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1940-12-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "jim-hall-1945",
+    "drop": "jim-hall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Hall_(footballer,_born_1945)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1945-03-21 from his own article, the id takes the year."
+  },
+  {
+    "keep": "don-martin-1944",
+    "drop": "don-martin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Martin_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-02-15 from his own article, the id takes the year."
+  },
+  {
+    "keep": "graham-moore-1941-2",
+    "drop": "graham-moore-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Graham_Moore_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-03-07 from his own article, the id takes the year."
+  },
+  {
+    "keep": "bobby-brown-northampton-town-1940",
+    "drop": "bobby-brown-northampton-town-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1940)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1940-05-02 from his own article, the id takes the year."
+  },
+  {
+    "keep": "colin-withers-1940",
+    "drop": "colin-withers-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colin_Withers"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1940-03-21 from his own article, the id takes the year."
+  },
+  {
+    "keep": "john-sleeuwenhoek-1944",
+    "drop": "john-sleeuwenhoek-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Sleeuwenhoek"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-02-26 from his own article, the id takes the year."
+  },
+  {
+    "keep": "mick-wright-1946",
+    "drop": "mick-wright-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mick_Wright_(footballer,_born_1946)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1946-09-25 from his own article, the id takes the year."
+  },
+  {
+    "keep": "alan-deakin-1941",
+    "drop": "alan-deakin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Deakin"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-11-27 from his own article, the id takes the year."
+  },
+  {
+    "keep": "ray-bloomfield-1944",
+    "drop": "ray-bloomfield-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ray_Bloomfield"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-10-15 from his own article, the id takes the year."
+  },
+  {
+    "keep": "mike-tindall-1941",
+    "drop": "mike-tindall-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mike_Tindall_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-04-05 from his own article, the id takes the year."
+  },
+  {
+    "keep": "lew-chatterley-1945",
+    "drop": "lew-chatterley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lew_Chatterley"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1945-02-15 from his own article, the id takes the year."
+  },
+  {
+    "keep": "johnny-macleod-1938",
+    "drop": "johnny-macleod-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_MacLeod"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1938-11-23 from his own article, the id takes the year."
+  },
+  {
+    "keep": "dave-pountney-1939",
+    "drop": "dave-pountney-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Pountney"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1939-10-12 from his own article, the id takes the year."
+  },
+  {
+    "keep": "willie-hamilton-1938-2",
+    "drop": "willie-hamilton-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Hamilton_(footballer,_born_1938)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1938-02-16 from his own article, the id takes the year."
+  },
+  {
+    "keep": "jimmy-macewan-1929",
+    "drop": "jimmy-macewan-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_MacEwan"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1929-03-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "barry-stobart-1938-2",
+    "drop": "barry-stobart-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Stobart"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1938-06-06 from his own article, the id takes the year."
+  },
+  {
+    "keep": "phil-woosnam-1932-2",
+    "drop": "phil-woosnam-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phil_Woosnam"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1932-12-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "tony-hateley-1941-2",
+    "drop": "tony-hateley-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tony_Hateley"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-06-13 from his own article, the id takes the year."
+  },
+  {
+    "keep": "eric-skeels-1939",
+    "drop": "eric-skeels-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eric_Skeels"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1939-10-27 from his own article, the id takes the year."
+  },
+  {
+    "keep": "maurice-setters-1936-2",
+    "drop": "maurice-setters-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maurice_Setters"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1936-12-16 from his own article, the id takes the year."
+  },
+  {
+    "keep": "calvin-palmer-1940",
+    "drop": "calvin-palmer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calvin_Palmer"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1940-10-21 from his own article, the id takes the year."
+  },
+  {
+    "keep": "harry-burrows-1941",
+    "drop": "harry-burrows-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Burrows"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-03-17 from his own article, the id takes the year."
+  },
+  {
+    "keep": "dennis-viollet-1933-2",
+    "drop": "dennis-viollet-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Viollet"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1933-09-20 from his own article, the id takes the year."
+  },
+  {
+    "keep": "george-kinnell-1937",
+    "drop": "george-kinnell-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/George_Kinnell"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1937-12-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "keith-bebbington-1943",
+    "drop": "keith-bebbington-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Keith_Bebbington"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1943-08-04 from his own article, the id takes the year."
+  },
+  {
+    "keep": "gerry-bridgwood-1944",
+    "drop": "gerry-bridgwood-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gerry_Bridgwood"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-10-17 from his own article, the id takes the year."
+  },
+  {
+    "keep": "lawrie-leslie-1935-2",
+    "drop": "lawrie-leslie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrie_Leslie"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1935-03-17 from his own article, the id takes the year."
+  },
+  {
+    "keep": "john-farmer-1947",
+    "drop": "john-farmer-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Farmer_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1947-08-31 from his own article, the id takes the year."
+  },
+  {
+    "keep": "fred-pickering-1941-2",
+    "drop": "fred-pickering-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Pickering"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1941-01-19 from his own article, the id takes the year."
+  },
+  {
+    "keep": "andy-rankin-1944",
+    "drop": "andy-rankin-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Rankin"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-05-11 from his own article, the id takes the year."
+  },
+  {
+    "keep": "dennis-burnett-1944",
+    "drop": "dennis-burnett-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Burnett"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-09-27 from his own article, the id takes the year."
+  },
+  {
+    "keep": "don-howe-1935-2",
+    "drop": "don-howe-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Howe"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1935-10-12 from his own article, the id takes the year."
+  },
+  {
+    "keep": "tony-burns-1944",
+    "drop": "tony-burns-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tony_Burns"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1944-03-27 from his own article, the id takes the year."
+  },
+  {
+    "keep": "pat-dunne-1943",
+    "drop": "pat-dunne-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pat_Dunne"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1943-02-09 from his own article, the id takes the year."
+  },
+  {
+    "keep": "alf-arrowsmith-1942",
+    "drop": "alf-arrowsmith-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Arrowsmith"
+    ],
+    "applied": true,
+    "notes": "ENG65D1: same man; the line-up record's placeholder birth is replaced by 1942-12-11 from his own article, the id takes the year."
+  },
+  {
+    "keep": "fred-pickering-1941",
+    "drop": "fred-pickering-1941-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fred_Pickering"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1941-01-19); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Fred_Pickering, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only everton, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
   }
 ]

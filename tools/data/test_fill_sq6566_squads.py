@@ -100,3 +100,71 @@ def test_cel65_skip_hold_parenthesis_url_and_hyphen_full_back(tmp_path):
     people = {p["id"]: p for p in json.loads((st / "people.json").read_text(encoding="utf-8"))}
     assert people["wee-back-1940"]["sources"] == ["https://en.wikipedia.org/wiki/Wee_Back_(footballer)"]
     assert fs.slot_band("full-back") == ("full-back", "BACK")
+
+
+def _lineup(pid, first, last):
+    return {"id": pid, "firstName": first, "lastName": last, "born": "1865", "country": "england", "confidence": "unverified",
+            "sources": ["https://example.org/season"], "notes": "R-809: line-up"}
+
+
+def _eng(players):
+    return {"batch": "RP-ENG65D1", "clubs": [{"club": "club-x", "players": players}]}
+
+
+def _eman(printed, born, pos):
+    return {"printed": printed, "id": "x", "club": "club-x", "evidence": "listed in the 1965-66 squad table", "born": born,
+            "bornSource": "https://en.wikipedia.org/wiki/" + printed.replace(" ", "_") + " (infobox and lead agree)", "position": pos,
+            "positionSource": "https://en.wikipedia.org/wiki/1965–66_X_season (squad table)"}
+
+
+def test_eng65d1_upgrades_the_lineup_record_instead_of_adding(tmp_path):
+    """ENG65D1 rule A: a line-up record of the club names the man: his record gets his birth, article and position, the id takes the
+    year, an applied dedupe row records the old id; no filler is retired; a second run changes nothing."""
+    st = _mini(tmp_path, [])
+    people = json.loads((st / "people.json").read_text(encoding="utf-8")) + [_lineup("lou-line-1865", "Lou", "Line")]
+    _w(st / "people.json", people)
+    sq = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))
+    sq[0]["players"].append("lou-line-1865")
+    _w(st / "seasons" / "1965-66" / "squads.json", sq)
+    _w(st / "proposed" / fs.FILES[5], _eng([_eman("Lou Line", "1944-02-02", "LB"), _eman("Ghost Man", "1940-01-01", "DF")]))
+    rep = fs.apply(st)
+    assert rep["upgraded"] == [("club-x", "Lou Line", "lou-line-1865", "lou-line-1944")]
+    assert [a[1] for a in rep["added"]] == ["Ghost Man"] and len(rep["retired"]) == 1  # no line-up record: new man, one filler retired
+    people = {p["id"]: p for p in json.loads((st / "people.json").read_text(encoding="utf-8"))}
+    assert "lou-line-1865" not in people and people["lou-line-1944"]["born"] == "1944-02-02"
+    assert people["lou-line-1944"]["sources"][0] == "https://en.wikipedia.org/wiki/Lou_Line"
+    row = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))[0]
+    assert "lou-line-1944" in row["players"] and "lou-line-1865" not in row["players"]
+    assert row["positions"]["lou-line-1944"]["position"] == "full-back"
+    d = json.loads((st / "proposed" / "dedupe.json").read_text(encoding="utf-8"))
+    assert {"keep": "lou-line-1944", "drop": "lou-line-1865"}.items() <= {k: d[0][k] for k in ("keep", "drop")}.items() and d[0]["applied"]
+    assert fs.apply(st)["upgraded"] == []
+
+
+def test_eng65d1_two_same_name_lineups_are_a_near_miss(tmp_path):
+    st = _mini(tmp_path, [])
+    people = json.loads((st / "people.json").read_text(encoding="utf-8")) + [_lineup("lou-line-1865", "Lou", "Line"), _lineup("lou-line-1865-2", "Lou", "Line")]
+    _w(st / "people.json", people)
+    sq = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))
+    sq[0]["players"] += ["lou-line-1865", "lou-line-1865-2"]
+    _w(st / "seasons" / "1965-66" / "squads.json", sq)
+    _w(st / "proposed" / fs.FILES[5], _eng([_eman("Lou Line", "1944-02-02", "LB")]))
+    rep = fs.apply(st)
+    assert rep["upgraded"] == [] and [n[1] for n in rep["near"]] == ["Lou Line"]
+
+
+def test_eng65d1_mover_starts_at_the_selling_club_and_x(tmp_path, monkeypatch):
+    """Rule B: a man who joined his club during the season changes places with a generated filler of the club he came from."""
+    st = _mini(tmp_path, [])
+    people = json.loads((st / "people.json").read_text(encoding="utf-8")) + [_person("sell-fill-1940", "Sell", "Fill", "1940-01-01", True)]
+    _w(st / "people.json", people)
+    sq = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))
+    sq.append({"club": "club-y", "players": ["sell-fill-1940"], "positions": {}})
+    _w(st / "seasons" / "1965-66" / "squads.json", sq)
+    monkeypatch.setattr(fs, "MOVERS", ({"man": "bob-bell-1946", "swap": True, "start": "club-y", "dest": "club-x",
+                                        "article": "https://en.wikipedia.org/wiki/Bob_Bell", "note": "joined club-x in 1966."},))
+    rep = fs.apply(st)
+    rows = {r["club"]: r for r in json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))}
+    assert rep["movers"] == [("bob-bell-1946", "club-y", "club-x")]
+    assert rows["club-y"]["players"] == ["bob-bell-1946"] and "sell-fill-1940" in rows["club-x"]["players"] and len(rows["club-x"]["players"]) == 5
+    assert fs.apply(st)["movers"] == []

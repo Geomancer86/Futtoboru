@@ -941,6 +941,10 @@ SPECS = {
     "travel_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                       "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
+    # ORD-FOG (D30): one number of the orders to the captain (the murk order: the AI's choice, the forecast's stars)
+    "orders_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                      "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                      "sources": ("strs", True), "notes": ("str", False)},
     # CALL-UP (D44): an international match day (who plays whom, where); a capped man is called away that day
     "international_match": {"id": ("str", True), "date": ("date", True), "home": ("ref:country", True),
                             "away": ("ref:country", True), "venue": ("str", True), "competition": ("str", True),
@@ -1345,6 +1349,7 @@ PACK_FILES = {
     "cups/charity_tuning.json": ("charity_tuning", None),
     "training/tuning.json": ("training_tuning", None),
     "travel/tuning.json": ("travel_tuning", None),
+    "orders/tuning.json": ("orders_tuning", None),
     "internationals/home_championship.json": ("international_match", None),
     "internationals/competitions.json": ("international_competition", None),
     "internationals/selection.json": ("national_selection", None),
@@ -2410,6 +2415,7 @@ TUNING_FIRST_SEASON, TUNING_LAST_SEASON = 1888, 1891  # the 1.0 seasons 1888-89 
 
 
 TRAVEL_TUNING_GROUPS = ("travel", "reserve-friendly")
+ORDERS_TUNING_GROUPS = ("murk",)
 TRAINING_TUNING_GROUPS = ("venues", "arrivals", "methods", "regime", "fatigue", "session-lead", "profiles", "grid", "individual")
 
 
@@ -2503,6 +2509,11 @@ def check_charity_cups(data, where: str, rep: Report):
 def check_training_tuning(data, where: str, rep: Report):
     """TR-1: as check_vice_tuning, for the training groups."""
     check_vice_tuning(data, where, rep, TRAINING_TUNING_GROUPS)
+
+
+def check_orders_tuning(data, where: str, rep: Report):
+    """ORD-FOG: as check_vice_tuning, for the orders to the captain (the murk order)."""
+    check_vice_tuning(data, where, rep, ORDERS_TUNING_GROUPS)
 
 
 def check_travel_tuning(data, where: str, rep: Report):
@@ -3229,6 +3240,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "detail/presets.json": check_detail_presets,
                "cups/charity_cups.json": check_charity_cups, "cups/charity_tuning.json": check_charity_tuning,
                "travel/tuning.json": check_travel_tuning,
+               "orders/tuning.json": check_orders_tuning,
                "internationals/home_championship.json": check_internationals,
                "internationals/competitions.json": check_international_competitions,
                "internationals/selection.json": check_national_selection,

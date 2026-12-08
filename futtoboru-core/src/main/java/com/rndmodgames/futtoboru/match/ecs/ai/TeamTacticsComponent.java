@@ -106,6 +106,9 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     private double sightPeak;
     private SightAdaptation.Cause sightPeakCause;
     private boolean sightPeakHeld;
+    /** ORD-FOG: the secretary's order for a murky day (fixed before kick-off), and the one in force at the peak. */
+    private com.rndmodgames.futtoboru.data.MurkOrder murkOrder = com.rndmodgames.futtoboru.data.MurkOrder.CAPTAIN;
+    private com.rndmodgames.futtoboru.data.MurkOrder sightPeakOrder;
 
     private static final TacticKnobs[] NEUTRAL_ORDERS = neutralOrders();
 
@@ -261,12 +264,13 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             sightOrder = instruction;
             sightStyle = style;
             sightBuiltLevel = sightLevel;
-            sightBuilt = sight.adapt(base, style, instruction, sightLevel);
+            sightBuilt = sight.adapt(base, style, instruction, murkOrder, sightLevel);
             double size = sight.size((double) sightLevel / sight.steps(), sight.longGame(base, style));
             if (size > sightPeak) {
                 sightPeak = size;
                 sightPeakCause = sight.cause(sightMinute);
-                sightPeakHeld = SightAdaptation.holdsLoft(instruction);
+                sightPeakHeld = SightAdaptation.holdsLoft(instruction, murkOrder);
+                sightPeakOrder = murkOrder;
             }
         }
         return sightBuilt;
@@ -276,6 +280,22 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     public void setSight(SightAdaptation s) {
         sight = s;
         sightLevel = 0;
+    }
+
+    /** ORD-FOG: sets the secretary's order for a murky day (null: left to the captain). Before kick-off only. */
+    public void setMurkOrder(com.rndmodgames.futtoboru.data.MurkOrder order) {
+        murkOrder = com.rndmodgames.futtoboru.data.MurkOrder.orCaptain(order);
+        sightBuiltLevel = -1;
+    }
+
+    /** ORD-FOG: the secretary's order for a murky day ({@code CAPTAIN}: left to the captain). */
+    public com.rndmodgames.futtoboru.data.MurkOrder murkOrder() {
+        return murkOrder;
+    }
+
+    /** ORD-FOG: the murk order in force when the shift was largest, null when it never shifted. */
+    public com.rndmodgames.futtoboru.data.MurkOrder sightPeakOrder() {
+        return sightPeakOrder;
     }
 
     /** ENG-SIGHT-c: reads the murk at match minute {@code minute} (the decision tick, before the men think). */

@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.match.ecs.ai;
 
+import com.rndmodgames.futtoboru.data.MurkOrder;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.match.ecs.Sight;
 
@@ -10,7 +11,8 @@ import com.rndmodgames.futtoboru.match.ecs.Sight;
  * times its long game ({@link #size}): a long-ball side has the most to give up, so it changes most (and keeps less of
  * its strength). An order against it holds part of the shift back ({@link AiParams#sightOrderHold}): "long kicks to the
  * forwards" keeps the ball in the air, "backs up to halfway" the line up, "play to the wings" the wingers wide, and a
- * man's place note asking for the long ball keeps him kicking long.
+ * man's place note asking for the long ball keeps him kicking long. ORD-FOG: the secretary's order for a murky day
+ * ({@link MurkOrder}) overrides that: "keep it on the ground" adapts fully, "play our usual game" holds most of it back.
  *
  * <p>The shift is a {@link TacticKnobs} delta on the tactic in force ({@link TacticKnobs#plus}), so every reader of the
  * tactic sees it and the state hash mixes it; the AI and the player's side alike (D31). A clear day changes nothing (the
@@ -112,7 +114,12 @@ public final class SightAdaptation {
      * dribbling game's long kicks forward.
      */
     public double longGame(TacticKnobs base, TeamStyle style) {
-        double loft = base.neutral() ? 0 : Math.max(0, base.value(TacticKnobs.Knob.LOFT_UTILITY));
+        return longGame(base, style, p);
+    }
+
+    /** ORD-FOG: {@link #longGame(TacticKnobs, TeamStyle)} with these numbers (the game reads it before the match). */
+    public static double longGame(TacticKnobs base, TeamStyle style, AiParams p) {
+        double loft = base == null || base.neutral() ? 0 : Math.max(0, base.value(TacticKnobs.Knob.LOFT_UTILITY));
         return AiGeometry.clamp01(loft / p.sightLongLoftRef + (style == TeamStyle.DRIBBLING ? p.sightDribblingLong : 0));
     }
 
@@ -127,18 +134,40 @@ public final class SightAdaptation {
     }
 
     /**
+     * ORD-FOG: true when the lower, shorter game is held back: by "long kicks to the forwards" when the murk is left
+     * to the captain, always under "play our usual game", never under "keep it on the ground".
+     */
+    public static boolean holdsLoft(TeamInstruction order, MurkOrder murk) {
+        MurkOrder call = MurkOrder.orCaptain(murk);
+        return call == MurkOrder.USUAL || call == MurkOrder.CAPTAIN && holdsLoft(order);
+    }
+
+    /**
      * The tactic {@code base} as the side plays it at murk level {@code level} (0..steps), with its style and the order
      * in force: {@code base} itself at level 0.
      */
     public TacticKnobs adapt(TacticKnobs base, TeamStyle style, TeamInstruction order, int level) {
+        return adapt(base, style, order, MurkOrder.CAPTAIN, level);
+    }
+
+    /**
+     * ORD-FOG: as {@link #adapt(TacticKnobs, TeamStyle, TeamInstruction, int)} under the secretary's order for a murky
+     * day: {@link MurkOrder#CAPTAIN} as before (an order or a place note for the long ball holds part back);
+     * {@link MurkOrder#GROUND} the whole shift, whatever the orders and place notes; {@link MurkOrder#USUAL} every part
+     * of it times 1 - {@link AiParams#sightUsualHold}.
+     */
+    public TacticKnobs adapt(TacticKnobs base, TeamStyle style, TeamInstruction order, MurkOrder murk, int level) {
         if (level <= 0) {
             return base;
         }
-        double size = size((double) level / p.sightSteps, longGame(base, style));
+        MurkOrder call = MurkOrder.orCaptain(murk);
+        boolean captain = call == MurkOrder.CAPTAIN;
+        double size = size((double) level / p.sightSteps, longGame(base, style))
+                * (call == MurkOrder.USUAL ? 1 - p.sightUsualHold : 1);
         double keep = 1 - p.sightOrderHold;
-        double ball = holdsLoft(order) ? keep : 1;
-        double line = order == TeamInstruction.BACKS_UP ? keep : 1;
-        double wings = order == TeamInstruction.WINGS ? keep : 1;
+        double ball = captain && holdsLoft(order) ? keep : 1;
+        double line = captain && order == TeamInstruction.BACKS_UP ? keep : 1;
+        double wings = captain && order == TeamInstruction.WINGS ? keep : 1;
         double[] side = new double[KNOBS];
         side[TacticKnobs.Knob.LOFT_UTILITY.ordinal()] = p.sightLoftShift * size * ball;
         side[TacticKnobs.Knob.PASS_FACTOR.ordinal()] = p.sightPassShift * size * ball;
@@ -146,9 +175,9 @@ public final class SightAdaptation {
         side[TacticKnobs.Knob.BACK_LINE_M.ordinal()] = p.sightBackLineShiftM * size * line;
         side[TacticKnobs.Knob.KEEPER_HOME.ordinal()] = p.sightKeeperHomeShift * size;
         side[TacticKnobs.Knob.WINGER_WIDTH.ordinal()] = p.sightWingerWidthShift * size * wings;
-        // a man whose place note asks for more of the long ball than his side keeps kicking long
+        // a man whose place note asks for more of the long ball than his side keeps kicking long (left to the captain)
         double[][] byPos = null;
-        if (!base.neutral()) {
+        if (captain && !base.neutral()) {
             double sideLoft = base.value(TacticKnobs.Knob.LOFT_UTILITY);
             for (Position at : Position.values()) {
                 if (base.of(TacticKnobs.Knob.LOFT_UTILITY, at) > sideLoft) {
@@ -169,15 +198,25 @@ public final class SightAdaptation {
     }
     /**
      * A side's adaptation as the report reads it: what made the murk, the largest shift in thousandths (1000: a side
-     * with no long game in full murk) and whether "long kicks to the forwards" held the lower game back.
+     * with no long game in full murk), whether "long kicks to the forwards" held the lower game back, and (ORD-FOG)
+     * the secretary's order for the murk ({@link MurkOrder#CAPTAIN}: none given).
      */
-    public record Shift(Cause cause, int permille, boolean held) {
+    public record Shift(Cause cause, int permille, boolean held, MurkOrder order) {
+
+        public Shift {
+            order = MurkOrder.orCaptain(order);
+        }
+
+        /** A shift left to the captain. */
+        public Shift(Cause cause, int permille, boolean held) {
+            this(cause, permille, held, MurkOrder.CAPTAIN);
+        }
     }
 
     /**
      * The two sides' adaptation in the saved form, {@code "<home>|<away>"}, each a cause letter, the largest shift in
-     * thousandths and {@code h} when an order held it back (empty for a side that never adapted); null when neither
-     * did.
+     * thousandths, {@code h} when an order held it back and (ORD-FOG) the murk order's letter ({@link MurkOrder#code},
+     * none when left to the captain); empty for a side that never adapted; null when neither did.
      */
     public static String encode(TeamTacticsComponent home, TeamTacticsComponent away) {
         String h = part(home);
@@ -189,7 +228,9 @@ public final class SightAdaptation {
         if (tc == null || tc.sightPeakCause() == null || !(tc.sightPeak() > 0)) {
             return "";
         }
-        return tc.sightPeakCause().code + Long.toString(Math.round(tc.sightPeak() * 1000)) + (tc.sightPeakHeld() ? "h" : "");
+        MurkOrder murk = MurkOrder.orCaptain(tc.sightPeakOrder());
+        return tc.sightPeakCause().code + Long.toString(Math.round(tc.sightPeak() * 1000)) + (tc.sightPeakHeld() ? "h" : "")
+                + (murk == MurkOrder.CAPTAIN ? "" : String.valueOf(murk.code));
     }
 
     /** One side's adaptation from the saved form ({@link #encode}), or null when it did not adapt or cannot be read. */
@@ -203,11 +244,15 @@ public final class SightAdaptation {
             return null;
         }
         Cause cause = Cause.of(part.charAt(0));
+        MurkOrder murk = MurkOrder.of(part.charAt(part.length() - 1));
+        if (murk != null) {
+            part = part.substring(0, part.length() - 1);
+        }
         boolean held = part.endsWith("h");
         String digits = part.substring(1, held ? part.length() - 1 : part.length());
         try {
             int permille = Integer.parseInt(digits);
-            return cause == null || permille <= 0 ? null : new Shift(cause, permille, held);
+            return cause == null || permille <= 0 ? null : new Shift(cause, permille, held, murk);
         } catch (NumberFormatException e) {
             return null;
         }

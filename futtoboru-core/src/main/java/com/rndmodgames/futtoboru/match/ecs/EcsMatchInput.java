@@ -93,11 +93,13 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
      *                     field takes the kick. Empty: the nearest outfielder takes it, as before the order existed.
      * @param book         TAC-05: the captain's book ({@code CaptainBook.NONE}: his own B-17 reading, as before)
      * @param understanding TAC-08: the side's familiarity and cohesion ({@code TeamUnderstanding.NEUTRAL}: as before)
+     * @param murk         ORD-FOG: the secretary's order for a murky day ({@code MurkOrder.CAPTAIN}: as before)
      */
     public record Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder,
             java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics,
             com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook book,
-            com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding) {
+            com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding,
+            com.rndmodgames.futtoboru.data.MurkOrder murk) {
 
         public Side {
             if (sheet == null || style == null) {
@@ -113,6 +115,15 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
                     throw new IllegalArgumentException("penalty slot " + s);
                 }
             }
+            murk = com.rndmodgames.futtoboru.data.MurkOrder.orCaptain(murk);
+        }
+
+        /** TAC-08: a side with its understanding, the murk left to the captain (ORD-FOG). */
+        public Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder,
+                java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics,
+                com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook book,
+                com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding) {
+            this(sheet, style, penaltyOrder, tactics, book, understanding, null);
         }
 
         /** TAC-05: a side with its tactics and book, without understanding readings (TAC-08: neutral). */
@@ -138,17 +149,22 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
          * tactic, entry k with order k in force; a shorter list repeats entry 0).
          */
         public Side withTactics(java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics) {
-            return new Side(sheet, style, penaltyOrder, tactics, book, understanding);
+            return new Side(sheet, style, penaltyOrder, tactics, book, understanding, murk);
         }
 
         /** TAC-05: the same side with its captain's book. */
         public Side withBook(com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook book) {
-            return new Side(sheet, style, penaltyOrder, tactics, book, understanding);
+            return new Side(sheet, style, penaltyOrder, tactics, book, understanding, murk);
         }
 
         /** TAC-08: the same side with its understanding (familiarity and cohesion readings; null: neutral). */
         public Side withUnderstanding(com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding u) {
-            return new Side(sheet, style, penaltyOrder, tactics, book, u);
+            return new Side(sheet, style, penaltyOrder, tactics, book, u, murk);
+        }
+
+        /** ORD-FOG: the same side under the secretary's order for a murky day (null: left to the captain). */
+        public Side withMurk(com.rndmodgames.futtoboru.data.MurkOrder order) {
+            return new Side(sheet, style, penaltyOrder, tactics, book, understanding, order);
         }
 
         /** A side with no penalty order (the nearest outfielder takes a penalty kick). */

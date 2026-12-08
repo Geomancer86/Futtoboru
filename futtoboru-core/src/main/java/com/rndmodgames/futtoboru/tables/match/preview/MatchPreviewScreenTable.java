@@ -680,6 +680,14 @@ public class MatchPreviewScreenTable extends VisTable {
         standingAnswer.setWrap(true);
         card.add(standingAnswer).left().width(UiTheme.size("col.xwide")).row();
 
+        // ORD-FOG: the order for a murky day, the forecast of the murk in a word and stars, and what the choice costs
+        com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
+        double murk = com.rndmodgames.futtoboru.engine.tactics.MurkOrders.forecast(game.random(), match,
+                save.getClubById(match.getHomeClubId()));
+        card.add(MurkOrderPanel.panel(sheet, murk,
+                com.rndmodgames.futtoboru.engine.tactics.MurkOrders.longGame(sheet, match.getMatchDateTime()),
+                this::updateDynamicComponents)).colspan(2).left().row();
+
         // TAC-05: the captain's book (the standing order above is its half-time line)
         card.add(new com.rndmodgames.futtoboru.tables.tactics.CaptainsBookPanel(club, () -> sheet,
                 game.getSession().getGame().getGameDate(), this::updateDynamicComponents)).colspan(2).left().row();

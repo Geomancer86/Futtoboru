@@ -12,12 +12,12 @@
       "alex-young-1937",
       "colin-harvey-1944",
       "derek-temple-1938",
-      "fred-pickering-1865",
+      "fred-pickering-1941",
       "jimmy-gabriel-1865",
       "john-hurst-1947",
       "sandy-brown-everton-1865",
       "johnny-morrissey-1940",
-      "andy-rankin-1865",
+      "andy-rankin-1944",
       "geoff-barnett-1865",
       "dennis-stevens-1865",
       "jimmy-husband-1947",
@@ -30,7 +30,17 @@
       "george-heslop-1865"
     ],
     "ground": "goodison-park",
-    "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm GOLDEN65-FIX-ENG: mike-trebilcock-1944 moved to plymouth-argyle for the opening day (his transfer anchor dates the move: 31 Dec 1965 to Everton)."
+    "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm GOLDEN65-FIX-ENG: mike-trebilcock-1944 moved to plymouth-argyle for the opening day (his transfer anchor dates the move: 31 Dec 1965 to Everton).",
+    "positions": {
+      "andy-rankin-1944": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/Andy_Rankin"
+      },
+      "fred-pickering-1941": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Fred_Pickering"
+      }
+    }
   },
   {
     "club": "sheffield-wednesday",
@@ -196,7 +206,7 @@
       "peter-thompson-1942",
       "roger-hunt-1938",
       "ian-st-john-1938",
-      "alf-arrowsmith-1865",
+      "alf-arrowsmith-1942",
       "phil-chisnall-1865",
       "bobby-graham-1865",
       "geoff-strong-1937",
@@ -320,7 +330,7 @@
   {
     "club": "newton-heath",
     "players": [
-      "pat-dunne-1865",
+      "pat-dunne-1943",
       "david-gaskell-1940",
       "harry-gregg-1932",
       "shay-brennan-1937",
@@ -342,63 +352,79 @@
       "david-sadler-1946"
     ],
     "notes": "R-809: the 20 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1962-63; replace when research finds the ground for this season. (START65-05 ground)",
-    "ground": "old-trafford"
+    "ground": "old-trafford",
+    "positions": {
+      "pat-dunne-1943": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
+      }
+    }
   },
   {
     "club": "stoke",
     "players": [
-      "john-farmer-1865",
+      "john-farmer-1947",
       "bobby-irvine-1865",
-      "lawrie-leslie-1865",
+      "lawrie-leslie-1935-2",
       "tony-allen-1939",
       "bill-asprey-1865",
       "bill-bentley-1865",
       "mike-bernard-1948",
       "alan-bloor-1943",
-      "george-kinnell-1865",
-      "eric-skeels-1865",
-      "gerry-bridgwood-1865",
+      "george-kinnell-1937",
+      "eric-skeels-1939",
+      "gerry-bridgwood-1944",
       "john-flowers-1865",
-      "calvin-palmer-1865",
+      "calvin-palmer-1940",
       "alan-philpott-1865",
-      "maurice-setters-1865",
+      "maurice-setters-1936-2",
       "john-woodward-1865",
-      "keith-bebbington-1865",
-      "harry-burrows-1865",
+      "keith-bebbington-1943",
+      "harry-burrows-1941",
       "peter-dobing-1938",
       "gerry-jones-1865",
       "jimmy-mcilroy-1865",
       "john-ritchie-1941",
       "roy-vernon-1937",
-      "dennis-viollet-1865"
+      "dennis-viollet-1933-2"
     ],
     "notes": "R-809: the 24 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
-    "ground": "victoria-ground-stoke"
+    "ground": "victoria-ground-stoke",
+    "positions": {
+      "lawrie-leslie-1935-2": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+      },
+      "john-farmer-1947": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+      }
+    }
   },
   {
     "club": "northampton-town",
     "players": [
       "roger-barron-1865",
       "norman-coe-1865",
-      "bryan-harvey-1865",
-      "vic-cockcroft-1865",
-      "mike-everitt-1865",
-      "theo-foley-1865",
+      "bryan-harvey-1938",
+      "vic-cockcroft-1941",
+      "mike-everitt-1941",
+      "theo-foley-1937",
       "john-mackin-1865",
-      "terry-branston-1865",
-      "graham-carr-1865",
+      "terry-branston-1938",
+      "graham-carr-1944",
       "john-clarke-northampton-town-1865",
-      "joe-kiernan-1865",
-      "john-kurila-1865",
+      "joe-kiernan-1942",
+      "john-kurila-1941",
       "john-linnell-1865",
-      "billy-best-1865",
-      "joe-broadfoot-1865",
-      "barry-lines-1865",
-      "harry-walden-1865",
-      "jim-hall-1865",
-      "don-martin-1865",
-      "graham-moore-1865",
-      "bobby-brown-northampton-town-1865",
+      "billy-best-1942",
+      "joe-broadfoot-1940",
+      "barry-lines-1942",
+      "harry-walden-1940",
+      "jim-hall-1945",
+      "don-martin-1944",
+      "graham-moore-1941-2",
+      "bobby-brown-northampton-town-1940",
       "bobby-hunt-1865",
       "derek-leck-1865",
       "brian-etheridge-1865",
@@ -408,13 +434,79 @@
       "charlie-livesey-1865"
     ],
     "notes": "R-809: the 29 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
-    "ground": "county-ground-northampton"
+    "ground": "county-ground-northampton",
+    "positions": {
+      "bryan-harvey-1938": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "vic-cockcroft-1941": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "mike-everitt-1941": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "theo-foley-1937": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "terry-branston-1938": {
+        "position": "centre-half",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "graham-carr-1944": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "joe-kiernan-1942": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "john-kurila-1941": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "billy-best-1942": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "joe-broadfoot-1940": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "barry-lines-1942": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "harry-walden-1940": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "jim-hall-1945": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "don-martin-1944": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "graham-moore-1941-2": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "bobby-brown-northampton-town-1940": {
+        "position": "centre-forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      }
+    }
   },
   {
     "club": "west-ham-united",
     "players": [
       "jim-standen-1935",
-      "dennis-burnett-1865",
+      "dennis-burnett-1944",
       "john-charles-west-ham-united-1865",
       "eddie-bovington-1941",
       "ken-brown-1934",
@@ -427,7 +519,7 @@
       "jack-burkett-1942",
       "joe-kirkup-1939",
       "ronnie-boyce-1943",
-      "martin-britt-1865",
+      "martin-britt-1946",
       "dave-bickles-1865",
       "brian-dear-1943",
       "jimmy-bloomfield-1865",
@@ -439,20 +531,30 @@
       "trevor-dawkins-1865"
     ],
     "notes": "R-809: the 24 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season",
-    "ground": "boleyn-ground-upton-park"
+    "ground": "boleyn-ground-upton-park",
+    "positions": {
+      "martin-britt-1946": {
+        "position": "centre-forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+      },
+      "dennis-burnett-1944": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+      }
+    }
   },
   {
     "club": "royal-arsenal",
     "players": [
       "bob-wilson-1941",
-      "tony-burns-1865",
+      "tony-burns-1944",
       "jim-furnell-1937",
       "david-court-1944",
       "ian-ure-1939",
       "roy-pack-1865",
       "peter-simpson-1945",
       "terry-neill-1942",
-      "don-howe-1865",
+      "don-howe-1935-2",
       "billy-mccullough-1935",
       "peter-storey-1945",
       "frank-mclintock-1939",
@@ -465,38 +567,78 @@
       "george-eastham-1936",
       "gordon-neilson-1865",
       "tommy-baldwin-1865",
-      "joe-baker-royal-arsenal-1865"
+      "joe-baker-1940"
     ],
     "notes": "R-809: the 22 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1951-52; replace when research finds the ground for this season. (START65-05 ground)",
-    "ground": "highbury"
+    "ground": "highbury",
+    "positions": {
+      "joe-baker-1940": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+      },
+      "tony-burns-1944": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+      }
+    }
   },
   {
     "club": "aston-villa",
     "players": [
-      "colin-withers-1865",
+      "colin-withers-1940",
       "john-gavan-1865",
-      "john-sleeuwenhoek-1865",
+      "john-sleeuwenhoek-1944",
       "charlie-aitken-1942",
-      "mick-wright-1865",
+      "mick-wright-1946",
       "keith-bradley-1946",
       "graham-parker-1865",
-      "alan-deakin-1865",
-      "ray-bloomfield-1865",
-      "mike-tindall-1865",
+      "alan-deakin-1941",
+      "ray-bloomfield-1944",
+      "mike-tindall-1941",
       "bobby-park-1865",
-      "lew-chatterley-1865",
-      "johnny-macleod-1865",
-      "dave-pountney-1865",
+      "lew-chatterley-1945",
+      "johnny-macleod-1938",
+      "dave-pountney-1939",
       "tony-scott-aston-villa-1865",
-      "willie-hamilton-1865",
-      "jimmy-macewan-1865",
+      "willie-hamilton-1938-2",
+      "jimmy-macewan-1929",
       "alan-baker-1865",
-      "barry-stobart-1865",
-      "phil-woosnam-1865",
-      "tony-hateley-1865"
+      "barry-stobart-1938-2",
+      "phil-woosnam-1932-2",
+      "tony-hateley-1941-2"
     ],
     "notes": "R-809: the 21 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1956-57; replace when research finds the ground for this season. (START65-05 ground)",
-    "ground": "villa-park"
+    "ground": "villa-park",
+    "positions": {
+      "colin-withers-1940": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "john-sleeuwenhoek-1944": {
+        "position": "centre-half",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "mick-wright-1946": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "willie-hamilton-1938-2": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "jimmy-macewan-1929": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "phil-woosnam-1932-2": {
+        "position": "centre-forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "tony-hateley-1941-2": {
+        "position": "centre-forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      }
+    }
   },
   {
     "club": "leeds-united",
@@ -762,7 +904,6 @@
       "colin-addison-1940",
       "frank-wignall-1939",
       "alan-hinton-1942",
-      "joe-baker-1940",
       "ian-storey-moore-1945",
       "barry-mcarthur-1947",
       "chris-crowe-1939",
@@ -863,7 +1004,6 @@
       "john-roberts-1944",
       "david-holt-1945",
       "reginald-blore-1942",
-      "martin-britt-1946",
       "walter-joyce-1937",
       "dick-mulvaney-1942",
       "billy-wilson-1946",
@@ -1267,7 +1407,7 @@
       "barry-lyons-1945",
       "john-galley-1944",
       "les-chappell-1947",
-      "roy-hughes-1936",
+      "david-carver-1944",
       "johnny-charlton-1935",
       "john-piper-1941",
       "denis-dwight-1937",
@@ -1283,10 +1423,6 @@
     ],
     "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Rotherham_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
     "positions": {
-      "roy-hughes-1936": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "johnny-charlton-1935": {
         "position": "wing-half",
         "source": "placeholder"
@@ -1337,11 +1473,6 @@
       }
     },
     "ratings": {
-      "roy-hughes-1936": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "johnny-charlton-1935": {
         "tier": 4,
         "roles": [],
@@ -1424,17 +1555,13 @@
       "frank-upton-1934",
       "geoff-barrowcliffe-1931",
       "jack-parry-1931",
-      "george-hennin-1939",
+      "bobby-ferguson-1938",
       "jim-dwight-1938",
       "peter-pointer-1933",
       "john-sims-1938"
     ],
     "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1945-46; replace when research finds the ground for this season. (START65-05 ground)",
     "positions": {
-      "george-hennin-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "jim-dwight-1938": {
         "position": "wing-half",
         "source": "placeholder"
@@ -1446,14 +1573,13 @@
       "john-sims-1938": {
         "position": "centre-half",
         "source": "placeholder"
+      },
+      "bobby-ferguson-1938": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Bobby_Ferguson_(footballer_born_1938)"
       }
     },
     "ratings": {
-      "george-hennin-1939": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "jim-dwight-1938": {
         "tier": 4,
         "roles": [],
@@ -2295,10 +2421,10 @@
       "bernie-lewis-1945",
       "don-murray-1946",
       "john-toshack-1949",
-      "bobby-ferguson-1938",
+      "george-hennin-1939",
       "barrie-hole-1942",
       "lyn-davies-1947",
-      "david-carver-1944",
+      "roy-hughes-1936",
       "pat-murphy-1947",
       "peter-jarvis-1941",
       "malcolm-durban-1945",
@@ -2337,13 +2463,17 @@
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/Lyn_Davies"
       },
-      "bobby-ferguson-1938": {
-        "position": "full-back",
-        "source": "https://en.wikipedia.org/wiki/Bobby_Ferguson_(footballer_born_1938)"
-      },
       "pat-murphy-1947": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Pat_Murphy_(Welsh_footballer)"
+      },
+      "george-hennin-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roy-hughes-1936": {
+        "position": "full-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -2373,6 +2503,16 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "trevor-jones-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "george-hennin-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roy-hughes-1936": {
         "tier": 3,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
