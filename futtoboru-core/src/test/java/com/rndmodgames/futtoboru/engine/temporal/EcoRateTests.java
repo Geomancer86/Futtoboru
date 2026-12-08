@@ -90,14 +90,20 @@ class EcoRateTests extends BaseTest {
     @Test
     void an1893ArgentineCareerIsIdentical() {
         Club club = argentine(new Club("Lomas"));
+        // before the m$n table starts (its first row is 1881-11-05) the era rate holds
+        BookMoney.useDay(null);
         BigDecimal undated = BookMoney.toBooks(club, new BigDecimal("12.5"));
-        for (LocalDate day : new LocalDate[] { LocalDate.of(1891, 3, 1), LocalDate.of(1893, 4, 15),
-                LocalDate.of(1929, 12, 31) }) {
-            BookMoney.useDay(day);
-            assertEquals(0, ERA.compareTo(BookMoney.rate(club)), "before the m$n table starts: " + day);
-            assertEquals(undated, BookMoney.toBooks(club, new BigDecimal("12.5")));
+        BookMoney.useDay(LocalDate.of(1880, 6, 1));
+        assertEquals(0, ERA.compareTo(BookMoney.rate(club)), "before the m$n table starts");
+        assertEquals(undated, BookMoney.toBooks(club, new BigDecimal("12.5")));
+        // FX-ARG (D82): from 1881 the market rate is the dated row, 5.04 gold pesos a pound x Williams' premium
+        // (fx-ars-mn-1891-01-01 = 19.5048, fx-ars-mn-1893-01-01 = 16.3296; fx-ars-mn-1927-08-25 = 11.4544 holds to 1930)
+        for (Object[] row : new Object[][] { { LocalDate.of(1891, 3, 1), "19.5048" },
+                { LocalDate.of(1893, 4, 15), "16.3296" }, { LocalDate.of(1929, 12, 31), "11.4544" } }) {
+            BookMoney.useDay((LocalDate) row[0]);
+            assertEquals(0, new BigDecimal((String) row[1]).compareTo(BookMoney.rate(club)), "dated row on " + row[0]);
         }
-        assertEquals(0, ERA.compareTo(BookMoney.perPound("argentina", "ars-mn",
+        assertEquals(0, new BigDecimal("16.3296").compareTo(BookMoney.perPound("argentina", "ars-mn",
                 com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(), LocalDate.of(1893, 1, 1))));
     }
 
