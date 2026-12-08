@@ -49,6 +49,9 @@ def birth_for(p: dict, season: str):
 # --- START65-02 (RP-15): rating band from the club's strength percentile --------------------------------------------
 BAND_JITTER = 0.10  # a man sits within +-0.10 R of his club's band (seeded), so an XI is a spread, not a flat line
 BAND_SOURCE = "generated START65-02: banded by club strength percentile (RP-14)"
+# H-02a (FUT-05 G3): a generated man is never a star: tier 5 (R 0.9) is left to sourced men, whose caps and honours lift
+# them there (evidence_rules). Placeholder (D30); a strong club's fillers stop at tier 4.
+GEN_MAX_TIER = 4
 
 
 def load_strength(path) -> dict:
@@ -84,7 +87,7 @@ def rating_for(pid: str, season: str, percentile: float | None = None) -> dict:
     if percentile is None:
         rng = random.Random(f"gen_rating|{pid}|{season}")
         return {"tier": rng.choice(TIERS), "roles": [], "source": RATING_SOURCE}
-    return {"tier": tier_of(band_r(pid, season, percentile)), "roles": [], "source": BAND_SOURCE}
+    return {"tier": min(GEN_MAX_TIER, tier_of(band_r(pid, season, percentile))), "roles": [], "source": BAND_SOURCE}
 
 
 def squad_target(manifest: dict | None) -> int:

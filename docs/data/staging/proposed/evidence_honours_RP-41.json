@@ -51,18 +51,14 @@
         "kind": "champion",
         "competition": "football-league-first-division",
         "season": "1964-65"
-      },
-      {
-        "kind": "cup-winner",
-        "competition": "fa-cup",
-        "season": "1962-63"
       }
     ],
     "source": [
-      "https://en.wikipedia.org/wiki/Nobby_Stiles"
+      "https://en.wikipedia.org/wiki/Nobby_Stiles",
+      "https://en.wikipedia.org/wiki/1963_FA_Cup_final"
     ],
     "confidence": "medium",
-    "note": "England caps printed 1965-1970 (first by-year row 1965), so none to 31 Dec 1964. Honours as printed in the Manchester United list; the page lists the 1962-63 FA Cup though his part in that final is not stated."
+    "note": "England caps printed 1965-1970 (first by-year row 1965), so none to 31 Dec 1964. Honours as printed in the Manchester United list; the page lists the 1962-63 FA Cup though his part in that final is not stated. H-02a (D31): the 1962-63 FA Cup dropped, he is not in the Manchester United XI of the 1963 final (final page line-up)."
   },
   {
     "person": "bobby-charlton-1937",
