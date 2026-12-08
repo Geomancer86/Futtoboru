@@ -592,7 +592,7 @@ public final class CareerCarryOver {
         g.getAllPlayers().add(p);
         PlayerProfessionAssigner.assignProfession(p, club, c.getContractType(), rng.fork("profession"));
         if (p.getPosition() == null) {
-            PositionAssigner.fillMissing(club.getPlayers());
+            PositionAssigner.fillMissing(club.getPlayers(), com.rndmodgames.futtoboru.engine.team.ClubShape.of(g, club));
         }
     }
 
