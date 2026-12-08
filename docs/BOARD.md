@@ -10,7 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | DC-03a / DC-03b / DC-03c (D80: the 'else England' fallbacks via CountryContext: calendar/fixtures/climate; markets/wages/admission/money/committee; cups/press + Testland world scope) (WS lanes) | WORKSTATION | `ws/DC-03a`, `ws/DC-03b`, `ws/DC-03c` | 2026-12-07 |
-| FIX-START-TERMS-MN / CLUB-RENAME-LIVE (D31: start-squad terms converted to m$n twice; clubs rename on their dated day in play) (WS lanes) | WORKSTATION | `ws/FIX-START-TERMS-MN`, `ws/CLUB-RENAME-LIVE` | 2026-12-07 |
 | ER66-06c / ECO65-PH2 / FIX-POOL-1865 + ARG-NAMEPOOL-91 / FIX-ARG65-POOLS / WAGE-NOCAP (research PM slots) | WORKSTATION | `ws/ER66-06c`, `ws/ECO65-PH2`, `ws/FIX-POOL-1865`, `ws/FIX-ARG65-POOLS` | 2026-12-07 |
 | ER66-07 (re-election vote, shown) / ER66-08 (Third Lanark folds 1967; AI folds, player rescues) / ER66-09 (penalty shoot-out 1970-71, instant + ECS) (WS lanes) | WORKSTATION | `ws/ER66-07`, `ws/ER66-08`, `ws/ER66-09` | 2026-12-07 |
 | CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |
