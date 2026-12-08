@@ -289,9 +289,12 @@ class ArgentineSplitYearCareerTests extends BaseTest {
     @Test
     void aRelegatedPlayerClubsLetterSaysWhyWithTheRuleAndThePlace() {
         List<LeagueStandingRow> rows = ArgentineSplitYear.metropolitanoOf(game, 1967).getFinalStandings();
-        Club down = game.getClubById(rows.get(rows.size() - 1).getClubId());
-        League primera = Leagues.byDataId(game, ArgentineSplitYear.PRIMERA);
         Long was = game.getOwner().getCurrentClubId();
+        // the bottom club, else the one above it when the bottom one is the player's own (its letter already went out
+        // at the roll call, so a second copy is a duplicate and is dropped)
+        Long bottom = rows.get(rows.size() - 1).getClubId();
+        Club down = game.getClubById(bottom.equals(was) ? rows.get(rows.size() - 2).getClubId() : bottom);
+        League primera = Leagues.byDataId(game, ArgentineSplitYear.PRIMERA);
         int before = game.getAllMessages().size();
         game.getOwner().setCurrentClubId(down.getId());
         try {
