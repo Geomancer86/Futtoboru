@@ -20,7 +20,7 @@
       "william-keay-1871",
       "robert-crate-1865"
     ],
-    "notes": "Only men named on the cited pages (Moffatt in the playoff; Lamont a player). No full line-up found. The two 1891 line-ups (30 Aug 3-3 and the 13 Sep playoff 3-1 a.e.t.) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "Only men named on the cited pages (Moffatt in the playoff; Lamont a player). No full line-up found. The two 1891 line-ups (30 Aug 3-3 and the 13 Sep playoff 3-1 a.e.t.) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 51 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
       "william-keay-1871": {
         "position": "right-wing",
@@ -99,7 +99,7 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
-    "balance": 30
+    "balance": 51
   },
   {
     "club": "old-caledonians",
@@ -122,7 +122,7 @@
       "billy-sharp-1866",
       "tommy-andrews-1870"
     ],
-    "notes": "Only E. Wilson (playoff scorer) is named. No full line-up found. The two 1891 line-ups (30 Aug and the 13 Sep playoff) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "Only E. Wilson (playoff scorer) is named. No full line-up found. The two 1891 line-ups (30 Aug and the 13 Sep playoff) as printed by RSSSF, https://www.rsssf.org/tablesa/arg1891.html START-89b: balance 51 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
       "billy-sharp-1866": {
         "position": "right-wing",
@@ -201,7 +201,7 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
-    "balance": 30
+    "balance": 51
   },
   {
     "club": "buenos-aires-and-rosario-railway",
@@ -223,7 +223,7 @@
       "gottlob-brown-1860",
       "alberto-lett-1866"
     ],
-    "notes": "Only the league's top scorer is named. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893 (RSSSF prints only 'Campana' as the club's venue). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "Only the league's top scorer is named. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893 (RSSSF prints only 'Campana' as the club's venue). START-89b: balance 51 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "buenos-aires-and-rosario-railway-ground",
     "positions": {
       "alfred-watson-1868": {
@@ -368,7 +368,7 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
-    "balance": 30
+    "balance": 51
   },
   {
     "club": "buenos-aires-football-club",
@@ -391,7 +391,7 @@
       "tomas-firpo-1870",
       "zenon-forrester-1868"
     ],
-    "notes": "ARG-PLAY-7: no man of the 1891 Buenos Aires F.C. is named on the cited pages; its home is given as Flores Old Ground (en Wikipedia 1891 season). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "ARG-PLAY-7: no man of the 1891 Buenos Aires F.C. is named on the cited pages; its home is given as Flores Old Ground (en Wikipedia 1891 season). START-89b: balance 51 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
       "charles-brown-1864": {
         "position": "goalkeeper",
@@ -540,7 +540,7 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
-    "balance": 30
+    "balance": 51
   },
   {
     "club": "belgrano-football-club",
@@ -563,7 +563,7 @@
       "arnoldo-chiappe-1865",
       "carlos-ohaco-1865"
     ],
-    "notes": "ARG-PLAY-7: no man of Belgrano F.C. is named on the cited pages; its field Highfield (en Wikipedia 1891 season). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "ARG-PLAY-7: no man of Belgrano F.C. is named on the cited pages; its field Highfield (en Wikipedia 1891 season). START-89b: balance 51 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
       "pablo-ohaco-1866": {
         "position": "goalkeeper",
@@ -712,6 +712,6 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
-    "balance": 30
+    "balance": 51
   }
 ]

@@ -3,37 +3,37 @@
     "league": {
       "startingBalance": {
         "status": "inherited",
-        "value": 300,
+        "value": 511,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 300,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 511,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "leagueAdmissionPence": {
         "status": "inherit-sourced",
-        "value": 6,
+        "value": 10.22,
         "printed": "6d (League minimum admission rule)",
-        "pence": 6,
+        "pence": 10.22,
         "confidence": "placeholder",
         "source": "1890 annual meeting",
         "inheritedFrom": "1892-93",
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "cupAdmissionPence": {
         "status": "inherited",
-        "value": 4,
+        "value": 6.81,
         "confidence": "unverified",
-        "pence": 4,
+        "pence": 6.81,
         "inheritedFrom": "1892-93",
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "friendlyAdmissionPence": {
         "status": "inherited",
-        "value": 3,
+        "value": 5.11,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 3,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 5.11,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "friendlyCrowd": {
         "status": "inherited",
@@ -53,11 +53,11 @@
       },
       "subscriptions": {
         "status": "inherited",
-        "value": 40,
+        "value": 68,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 40,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 68,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "overheads": {
         "status": "inherited",
@@ -77,11 +77,11 @@
       },
       "friendlyGuarantee": {
         "status": "inherited",
-        "value": 60,
+        "value": 102,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 60,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 102,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "friendlyGateShare": {
         "status": "inherited",
@@ -94,14 +94,14 @@
       "admissionSteps": {
         "status": "inherited",
         "value": [
-          2,
-          3,
-          4,
-          6
+          3.41,
+          5.11,
+          6.81,
+          10.22
         ],
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "prizeMoneyPence": {
         "status": "generated",
@@ -114,35 +114,35 @@
     "other": {
       "startingBalance": {
         "status": "inherited",
-        "value": 50,
+        "value": 85,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 50,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 85,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "leagueAdmissionPence": {
         "status": "inherited",
-        "value": 3,
+        "value": 5.11,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 3,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 5.11,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "cupAdmissionPence": {
         "status": "inherited",
-        "value": 3,
+        "value": 5.11,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 3,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 5.11,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "friendlyAdmissionPence": {
         "status": "inherited",
-        "value": 3,
+        "value": 5.11,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 3,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 5.11,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "friendlyCrowd": {
         "status": "inherited",
@@ -162,11 +162,11 @@
       },
       "subscriptions": {
         "status": "inherited",
-        "value": 60,
+        "value": 102,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 60,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 102,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "overheads": {
         "status": "inherited",
@@ -186,11 +186,11 @@
       },
       "friendlyGuarantee": {
         "status": "inherited",
-        "value": 20,
+        "value": 34,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 20,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 34,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "friendlyGateShare": {
         "status": "inherited",
@@ -203,14 +203,14 @@
       "admissionSteps": {
         "status": "inherited",
         "value": [
-          2,
-          3,
-          4,
-          6
+          3.41,
+          5.11,
+          6.81,
+          10.22
         ],
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "prizeMoneyPence": {
         "status": "missing",
@@ -221,35 +221,35 @@
     "amateur": {
       "startingBalance": {
         "status": "inherited",
-        "value": 30,
+        "value": 51,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 30,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 51,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "leagueAdmissionPence": {
         "status": "inherited",
-        "value": 2,
+        "value": 3.41,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 2,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 3.41,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "cupAdmissionPence": {
         "status": "inherited",
-        "value": 2,
+        "value": 3.41,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 2,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 3.41,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "friendlyAdmissionPence": {
         "status": "inherited",
-        "value": 2,
+        "value": 3.41,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 2,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 3.41,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "friendlyCrowd": {
         "status": "inherited",
@@ -269,11 +269,11 @@
       },
       "subscriptions": {
         "status": "inherited",
-        "value": 75,
+        "value": 128,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 75,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 128,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "overheads": {
         "status": "inherited",
@@ -293,11 +293,11 @@
       },
       "friendlyGuarantee": {
         "status": "inherited",
-        "value": 10,
+        "value": 17,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 10,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 17,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "friendlyGateShare": {
         "status": "inherited",
@@ -310,14 +310,14 @@
       "admissionSteps": {
         "status": "inherited",
         "value": [
-          2,
-          3,
-          4,
-          6
+          3.41,
+          5.11,
+          6.81,
+          10.22
         ],
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "prizeMoneyPence": {
         "status": "missing",
@@ -338,35 +338,35 @@
       },
       "seasonWageMin": {
         "status": "inherit-sourced",
-        "value": 20,
-        "pence": 240,
+        "value": 34,
+        "pence": 34,
         "inheritedFrom": "1888-89",
         "confidence": "placeholder",
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "seasonWageMax": {
         "status": "inherit-sourced",
-        "value": 100,
-        "pence": 1200,
+        "value": 170,
+        "pence": 170,
         "inheritedFrom": "1890-91",
         "confidence": "placeholder",
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "summerWageMin": {
         "status": "inherited",
-        "value": 10,
+        "value": 17,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 120,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 17,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "summerWageMax": {
         "status": "inherited",
-        "value": 20,
+        "value": 34,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 240,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 34,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "summerPayShare": {
         "status": "inherited",
@@ -378,11 +378,11 @@
       },
       "amateurExpenses": {
         "status": "inherited",
-        "value": 2,
+        "value": 3.4,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 2,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 3.4,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "minimumSquad": {
         "status": "inherited",
@@ -412,35 +412,35 @@
       },
       "seasonWageMin": {
         "status": "inherited",
-        "value": 5,
+        "value": 9,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 60,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 9,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "seasonWageMax": {
         "status": "inherited",
-        "value": 25,
+        "value": 43,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 300,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 43,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "summerWageMin": {
         "status": "inherited",
-        "value": 2,
+        "value": 3,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 24,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 3,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "summerWageMax": {
         "status": "inherited",
-        "value": 10,
+        "value": 17,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 120,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 17,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "summerPayShare": {
         "status": "inherited",
@@ -452,11 +452,11 @@
       },
       "amateurExpenses": {
         "status": "inherited",
-        "value": 2,
+        "value": 3.4,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 2,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 3.4,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "minimumSquad": {
         "status": "inherited",
@@ -490,7 +490,7 @@
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
         "pence": 0,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "seasonWageMax": {
         "status": "inherited",
@@ -498,7 +498,7 @@
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
         "pence": 0,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "summerWageMin": {
         "status": "inherited",
@@ -506,7 +506,7 @@
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
         "pence": 0,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "summerWageMax": {
         "status": "inherited",
@@ -514,7 +514,7 @@
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
         "pence": 0,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "summerPayShare": {
         "status": "inherited",
@@ -526,11 +526,11 @@
       },
       "amateurExpenses": {
         "status": "inherited",
-        "value": 2,
+        "value": 3.4,
         "confidence": "placeholder",
         "inheritedFrom": "1892-93",
-        "pence": 2,
-        "note": "ARG-PLAY-6: no 1891 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds."
+        "pence": 3.4,
+        "note": "H-13b (D82): placeholder, the English 1892-93 value x 1.7035 (read in m$n at the year's printed market rate; see the record's notes); no Argentine 1891 figure is staged."
       },
       "minimumSquad": {
         "status": "inherited",

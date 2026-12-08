@@ -19,7 +19,7 @@
       "colin-forrester-1866",
       "carlos-chiappe-1869"
     ],
-    "notes": "The 1893 champion squad as given in the Spanish Lomas Athletic article (12 names incl. W. Leslie, top scorer; coach A. Leslie not entered), https://es.wikipedia.org/wiki/Lomas_Athletic_Club R-802: ground for 1893 from the Fulbopedia 1893 season page ('Campo de juego en la Av. Meeks entre Italia y Loria'; Lomas home matches listed there) https://fulbopedia.miraheze.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893 ; en Wikipedia has the club on 'a field two blocks from the railway station' from 1892 to 1897 (https://en.wikipedia.org/wiki/Lomas_Athletic_Club), not reconciled with the Meeks address. No further 1893 names found (es Wikipedia 12 names; en, it, es season pages, RSSSF, launion.com.ar and eldiariosur.com print none). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "The 1893 champion squad as given in the Spanish Lomas Athletic article (12 names incl. W. Leslie, top scorer; coach A. Leslie not entered), https://es.wikipedia.org/wiki/Lomas_Athletic_Club R-802: ground for 1893 from the Fulbopedia 1893 season page ('Campo de juego en la Av. Meeks entre Italia y Loria'; Lomas home matches listed there) https://fulbopedia.miraheze.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893 ; en Wikipedia has the club on 'a field two blocks from the railway station' from 1892 to 1897 (https://en.wikipedia.org/wiki/Lomas_Athletic_Club), not reconciled with the Meeks address. No further 1893 names found (es Wikipedia 12 names; en, it, es season pages, RSSSF, launion.com.ar and eldiariosur.com print none). START-89b: balance 43 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "lomas-athletic-field",
     "positions": {
       "maximiliano-brown-1872": {
@@ -109,7 +109,7 @@
         "source": "generated D65: placeholder band (RAT-02)"
       }
     },
-    "balance": 30
+    "balance": 43
   },
   {
     "club": "flores-athletic",
@@ -135,8 +135,8 @@
       "james-gifford-1864",
       "edward-reloar-gifford-1865"
     ],
-    "notes": "The eleven of the 22 April 1893 debut (surnames only), https://en.wikipedia.org/wiki/Flores_Athletic_Club The eleven of the 22 Apr 1893 debut with first names (Flores blog). It differs from the surname list of the English Wikipedia article already staged (Brown, Gordon, Syer, Gahan, Goddard, Murphy, Fothergill, Jordan, Allen, Bartman, Wilson); the two lists are kept side by side. Source: http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html START-89b: balance 30 is a placeholder (D30): the club's 19 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
-    "balance": 30,
+    "notes": "The eleven of the 22 April 1893 debut (surnames only), https://en.wikipedia.org/wiki/Flores_Athletic_Club The eleven of the 22 Apr 1893 debut with first names (Flores blog). It differs from the surname list of the English Wikipedia article already staged (Brown, Gordon, Syer, Gahan, Goddard, Murphy, Fothergill, Jordan, Allen, Bartman, Wilson); the two lists are kept side by side. Source: http://rugbyconhistoria.blogspot.com/2013/06/historia-del-flores-athletic-club.html START-89b: balance 43 is a placeholder (D30): the club's 19 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "balance": 43,
     "positions": {
       "brown-flores-1865": {
         "position": "goalkeeper",
@@ -236,7 +236,7 @@
       "charles-campbell-1866",
       "alejandro-forrester-1866"
     ],
-    "notes": "Quilmes Club XI v Flores, 23 Apr 1893 (4-2), surnames only, The Standard 30 Apr 1893 via CIHF bulletin 41 note 30: Fothergill; Penman, Francis (capt); Tucker, Wilson, Moffatt; Lamont, Moffatt, Muir, Beaumont, Morgan. R-802: ground from the Fulbopedia 1893 season page (Quilmes Old Ground, matches v Railway 7 May and v Flores 18 Jun) https://fulbopedia.miraheze.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893 . CIHF bulletin 41 also prints 'en Quilmes' for the 20 Aug match and a new field near the railway station from Oct 1893 (not named, not staged). The Standard 7 May and 20 Aug 1893 line-ups are elided in the bulletin: no men added. START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "Quilmes Club XI v Flores, 23 Apr 1893 (4-2), surnames only, The Standard 30 Apr 1893 via CIHF bulletin 41 note 30: Fothergill; Penman, Francis (capt); Tucker, Wilson, Moffatt; Lamont, Moffatt, Muir, Beaumont, Morgan. R-802: ground from the Fulbopedia 1893 season page (Quilmes Old Ground, matches v Railway 7 May and v Flores 18 Jun) https://fulbopedia.miraheze.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893 . CIHF bulletin 41 also prints 'en Quilmes' for the 20 Aug match and a new field near the railway station from Oct 1893 (not named, not staged). The Standard 7 May and 20 Aug 1893 line-ups are elided in the bulletin: no men added. START-89b: balance 43 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "quilmes-old-ground",
     "positions": {
       "arturo-chiappe-1873": {
@@ -331,7 +331,7 @@
         "source": "generated D65: placeholder band (RAT-02)"
       }
     },
-    "balance": 30
+    "balance": 43
   },
   {
     "club": "buenos-aires-english-high-school",
@@ -354,7 +354,7 @@
       "colin-brown-1865",
       "jose-stocks-1871"
     ],
-    "notes": "R-802: only one man tied to 1893: Juan McKechnie, goalkeeper of the school team 1891-94 (https://en.wikipedia.org/wiki/Alumni_Athletic_Club). No 1893 line-up is printed anywhere reachable (RSSSF, en/es Wikipedia season and Alumni pages, Fulbopedia). Ground: RSSSF prints Lomas 11-0 English High School of 29 Jun 1893 at the school's ground (https://www.rsssf.org/tablesa/arg1893.html). Short of the 11 minimum. START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "R-802: only one man tied to 1893: Juan McKechnie, goalkeeper of the school team 1891-94 (https://en.wikipedia.org/wiki/Alumni_Athletic_Club). No 1893 line-up is printed anywhere reachable (RSSSF, en/es Wikipedia season and Alumni pages, Fulbopedia). Ground: RSSSF prints Lomas 11-0 English High School of 29 Jun 1893 at the school's ground (https://www.rsssf.org/tablesa/arg1893.html). Short of the 11 minimum. START-89b: balance 43 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
       "juan-wilson-1872": {
         "position": "full-back",
@@ -498,7 +498,7 @@
         "source": "generated D65: placeholder band (RAT-02)"
       }
     },
-    "balance": 30
+    "balance": 43
   },
   {
     "club": "buenos-aires-and-rosario-railway",
@@ -521,7 +521,7 @@
       "carlos-laforia-1869"
     ],
     "ground": "buenos-aires-and-rosario-railway-ground",
-    "notes": "PACK-AR93: no 1893 Railway player is printed (RSSSF, en/es Wikipedia season pages name none); the start pack fills the eleven with generated men (D65). generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893. START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "PACK-AR93: no 1893 Railway player is printed (RSSSF, en/es Wikipedia season pages name none); the start pack fills the eleven with generated men (D65). generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893. START-89b: balance 43 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
       "emanuel-watson-1865": {
         "position": "full-back",
@@ -670,6 +670,6 @@
         "source": "generated D65: placeholder band (RAT-02)"
       }
     },
-    "balance": 30
+    "balance": 43
   }
 ]

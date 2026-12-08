@@ -2,36 +2,38 @@
   {
     "standing": "league",
     "professionalShare": 0.85,
-    "seasonWageMin": 20,
-    "seasonWageMax": 100,
-    "summerWageMin": 10,
-    "summerWageMax": 20,
+    "seasonWageMin": 29,
+    "seasonWageMax": 143,
+    "summerWageMin": 14,
+    "summerWageMax": 29,
     "summerPayShare": 0.5,
-    "amateurExpenses": 2,
+    "amateurExpenses": 2.9,
     "minimumSquad": 16,
     "squadSize": 20,
     "confidence": "placeholder",
     "sources": [
+      "core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138)",
       "https://spartacus-educational.com/Fwages.htm"
     ],
-    "notes": "PACK-AR93: no 1893 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds. 1892-93: no staged money row; every field inherited (see provenance)."
+    "notes": "H-13b (D82): Argentina 1893; units are the engine's (pence of an engine pound, shillings a week; BookMoney turns them into m$n at the era rate currencyPerPound 11.45 = 5.04 gold pesos a pound x 2.2727 paper per gold peso, the 1899 parity). NO SOURCED CLUB FIGURE: no Argentine 1893 ticket price, socio dues, gate, rent or wage is staged (searched: proposed/economy_R-ARG-GOLD.json, amateurismo_R-ARG-GOLD.json, RESEARCH_R_ARG_GOLD.md, RESEARCH_RP_31.md, RESEARCH_RP_31B.md, era_money_R-411/413/415/418.json, grounds.json, club histories, and a grep of staging for $/pesos/m$n/cuota/socios/dues/entrada/alquiler with 189x). Every money figure is a PLACEHOLDER (D30): the English 1892-93 record (the pack's old values) x 1.4262 (= 5.04 x 3.24 / 11.45), so the English money reads in m$n at the year's printed market rate of 3.24 paper pesos per gold peso (Williams 1920, annual average gold premium 224 per cent, core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138), medium) instead of the engine's 1899 parity; ratios, shares, chances and crowd sizes are unchanged. Reads: amateur expenses 2.9 shillings = about 1.66 m$n a week; season wage band 29-143 shillings = about 16.6-81.9 m$n a week.. Not decided here: the engine's 11.45 and Williams' 3.24 disagree (about 16.3 m$n a pound against 11.45); both are kept."
   },
   {
     "standing": "other",
     "professionalShare": 0.5,
-    "seasonWageMin": 5,
-    "seasonWageMax": 25,
-    "summerWageMin": 2,
-    "summerWageMax": 10,
+    "seasonWageMin": 7,
+    "seasonWageMax": 36,
+    "summerWageMin": 3,
+    "summerWageMax": 14,
     "summerPayShare": 0.25,
-    "amateurExpenses": 2,
+    "amateurExpenses": 2.9,
     "minimumSquad": 12,
     "squadSize": 16,
     "confidence": "placeholder",
     "sources": [
+      "core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138)",
       "https://bluecorrespondent.co.uk/1888-89/august1888.html"
     ],
-    "notes": "PACK-AR93: no 1893 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds. 1892-93: no staged money row; every field inherited (see provenance)."
+    "notes": "H-13b (D82): Argentina 1893; units are the engine's (pence of an engine pound, shillings a week; BookMoney turns them into m$n at the era rate currencyPerPound 11.45 = 5.04 gold pesos a pound x 2.2727 paper per gold peso, the 1899 parity). NO SOURCED CLUB FIGURE: no Argentine 1893 ticket price, socio dues, gate, rent or wage is staged (searched: proposed/economy_R-ARG-GOLD.json, amateurismo_R-ARG-GOLD.json, RESEARCH_R_ARG_GOLD.md, RESEARCH_RP_31.md, RESEARCH_RP_31B.md, era_money_R-411/413/415/418.json, grounds.json, club histories, and a grep of staging for $/pesos/m$n/cuota/socios/dues/entrada/alquiler with 189x). Every money figure is a PLACEHOLDER (D30): the English 1892-93 record (the pack's old values) x 1.4262 (= 5.04 x 3.24 / 11.45), so the English money reads in m$n at the year's printed market rate of 3.24 paper pesos per gold peso (Williams 1920, annual average gold premium 224 per cent, core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138), medium) instead of the engine's 1899 parity; ratios, shares, chances and crowd sizes are unchanged. Reads: amateur expenses 2.9 shillings = about 1.66 m$n a week; season wage band 7-36 shillings = about 4.0-20.6 m$n a week.. Not decided here: the engine's 11.45 and Williams' 3.24 disagree (about 16.3 m$n a pound against 11.45); both are kept."
   },
   {
     "standing": "other",
@@ -67,14 +69,15 @@
     "summerWageMin": 0,
     "summerWageMax": 0,
     "summerPayShare": 0,
-    "amateurExpenses": 2,
+    "amateurExpenses": 2.9,
     "minimumSquad": 12,
     "squadSize": 16,
     "confidence": "placeholder",
     "sources": [
+      "core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138)",
       "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n",
       "https://www.rsssf.org/tablesa/arg1893.html"
     ],
-    "notes": "PACK-AR93: the 1893 Argentine Association Football League was amateur (the Primera Division turned professional in 1931, en Wikipedia Argentine Primera Division): its five clubs pay no wage. Expenses and squad sizes are the English amateur placeholders (D30)."
+    "notes": "H-13b (D82): Argentina 1893; units are the engine's (pence of an engine pound, shillings a week; BookMoney turns them into m$n at the era rate currencyPerPound 11.45 = 5.04 gold pesos a pound x 2.2727 paper per gold peso, the 1899 parity). NO SOURCED CLUB FIGURE: no Argentine 1893 ticket price, socio dues, gate, rent or wage is staged (searched: proposed/economy_R-ARG-GOLD.json, amateurismo_R-ARG-GOLD.json, RESEARCH_R_ARG_GOLD.md, RESEARCH_RP_31.md, RESEARCH_RP_31B.md, era_money_R-411/413/415/418.json, grounds.json, club histories, and a grep of staging for $/pesos/m$n/cuota/socios/dues/entrada/alquiler with 189x). Every money figure is a PLACEHOLDER (D30): the English 1892-93 record (the pack's old values) x 1.4262 (= 5.04 x 3.24 / 11.45), so the English money reads in m$n at the year's printed market rate of 3.24 paper pesos per gold peso (Williams 1920, annual average gold premium 224 per cent, core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138), medium) instead of the engine's 1899 parity; ratios, shares, chances and crowd sizes are unchanged. Reads: amateur expenses 2.9 shillings = about 1.66 m$n a week; season wage band 0-0 shillings = about 0.0-0.0 m$n a week. The league was amateur: its clubs pay no wage (strict amateur, D71: expenses only; the wage fields stay 0). No under-the-table lever is modelled in this pack's contracts.. Not decided here: the engine's 11.45 and Williams' 3.24 disagree (about 16.3 m$n a pound against 11.45); both are kept."
   }
 ]
