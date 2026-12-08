@@ -138,6 +138,50 @@ public final class PositionAssigner {
         return right ? Position.INSIDE_RIGHT : Position.INSIDE_LEFT;
     }
 
+    /**
+     * FIX-CB65: {@link #forGenerated(Player)} for a modern sheet (the era's gates offer a back four, see
+     * {@code TacticEra.modernSheet}): a back whose heading, strength and marking beat his tackling, speed and
+     * endurance is a centre-half, the others stay full backs. Before that the old places only.
+     */
+    public static Position forGenerated(Player p, boolean modernSheet) {
+        Position base = forGenerated(p);
+        return modernSheet && base == Position.FULL_BACK ? modernBack(p) : base;
+    }
+
+    /** FIX-CB65: a full back's modern place: centre-half when his central skills lead, else full-back. */
+    public static Position modernBack(Player p) {
+        int central = w(p.getHeading()) + w(p.getStrength()) + w(p.getMarking());
+        int wide = w(p.getTackling()) + w(p.getSpeed()) + w(p.getEndurance());
+        return central >= wide ? Position.CENTRE_HALF : Position.FULL_BACK;
+    }
+
+    /**
+     * FIX-CB65 (placeholder, D30): the sources of a modern squad say "defender" / "full-back" for every man of the back
+     * line, centre-backs included. On a modern sheet, every second such man (in squad order) takes the centre-half
+     * place, so a squad has centre-halves for a back four; at least two stay full backs when the squad has four or more.
+     * Men with a sourced centre-half place keep it; a squad that already has two centre-halves is left as it is.
+     *
+     * @param positions the squad's positions by person id, in squad order (changed in place)
+     */
+    public static void modernBacks(Map<String, Position> positions) {
+        int centres = 0;
+        List<String> backs = new java.util.ArrayList<>();
+        for (Map.Entry<String, Position> e : positions.entrySet()) {
+            if (e.getValue() == Position.CENTRE_HALF) {
+                centres++;
+            } else if (e.getValue() == Position.FULL_BACK) {
+                backs.add(e.getKey());
+            }
+        }
+        if (centres >= 2) {
+            return;
+        }
+        int convert = Math.min(backs.size() / 2, Math.max(0, backs.size() - 2));
+        for (int i = 1; i < backs.size() && convert > 0; i += 2, convert--) {
+            positions.put(backs.get(i), Position.CENTRE_HALF);
+        }
+    }
+
     private static Map<Position, Integer> counts(List<Player> squad) {
         Map<Position, Integer> count = new EnumMap<>(Position.class);
         for (Position p : Position.values()) {

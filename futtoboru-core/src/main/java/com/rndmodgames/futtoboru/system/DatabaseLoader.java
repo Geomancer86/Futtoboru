@@ -2030,6 +2030,11 @@ public class DatabaseLoader {
             moves.computeIfAbsent(m.person(), k -> new ArrayList<>()).add(m);
         }
         Map<String, Position> positions = data.squadPositions(sq);
+        if (com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(
+                com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(day.toLocalDate()),
+                countryOfClub(data, clubDataId))) { // FIX-CB65
+            com.rndmodgames.futtoboru.system.generators.PositionAssigner.modernBacks(positions);
+        }
         Map<String, GameData.SquadRating> ratings = "off".equals(System.getProperty("futtoboru.ratings"))
                 ? java.util.Collections.emptyMap() : data.squadRatings(sq);
         Map<String, GameData.Evidence> fameOf = data.squadFame(sq); // START65-15
@@ -2069,6 +2074,12 @@ public class DatabaseLoader {
         }
         com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(out);
         return out;
+    }
+
+    /** FIX-CB65: a club's country data id (null when unknown) */
+    private static String countryOfClub(GameData data, String clubDataId) {
+        DataRecord club = data.get(GameData.CLUB, clubDataId);
+        return club == null ? null : club.ref("country");
     }
 
     /** CLUB-ARRIVALS: the club's squad record in a season's squads.json, or null. */
@@ -2208,6 +2219,10 @@ public class DatabaseLoader {
 
             // Players (E-01: this season's position and any sourced dribbling come from the squad entry)
             Map<String, Position> positions = data.squadPositions(sq);
+            if (com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(startYear,
+                    clubRecord.ref("country"))) { // FIX-CB65: a back four needs centre-halves
+                com.rndmodgames.futtoboru.system.generators.PositionAssigner.modernBacks(positions);
+            }
             Map<String, Integer> dribbling = data.squadDribbling(sq);
             Map<String, Integer> footballIq = data.squadFootballIq(sq); // FUT-03 IQ-03
             // RAT-01 (D39): a sourced rating tier and role notes set the man's attributes; no entry = generated ones.

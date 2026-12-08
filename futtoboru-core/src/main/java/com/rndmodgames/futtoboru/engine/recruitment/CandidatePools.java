@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerProfession;
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.engine.tactics.TacticEra;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.language.LanguageSkill;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
@@ -418,7 +419,9 @@ public final class CandidatePools {
         player.setPerson(person);
         ATTRIBUTES.generatePlayerAttributes(player, person, now, rng.fork("attributes"));
         Position position = Position.fromDataId(pp.position());
-        player.setPosition(position != null ? position : PositionAssigner.forGenerated(player));
+        boolean modern = TacticEra.modernSheet(season, region.country()); // FIX-CB65
+        Position placed = position != null ? position : PositionAssigner.forGenerated(player, modern);
+        player.setPosition(modern && placed == Position.FULL_BACK ? PositionAssigner.modernBack(player) : placed);
         Candidate c = base(region, season, now, player, pp.kind());
         c.setReal(true);
         c.setPlaysFor(pp.playsFor());
@@ -534,7 +537,8 @@ public final class CandidatePools {
         player.setFootballIq(PlayerAttributeGenerator.deriveFootballIq(player.getPerception(),
                 player.getPositioning(), player.getTeamwork(), player.getConcentration()));
         Position templatePosition = regen != null ? player.getPosition() : null;
-        player.setPosition(templatePosition != null ? templatePosition : PositionAssigner.forGenerated(player));
+        player.setPosition(templatePosition != null ? templatePosition
+                : PositionAssigner.forGenerated(player, TacticEra.modernSheet(season, region.country())));
         if (regen != null) {
             Regens.traits(player, regen.template(), regen.fork());
             player.setCeiling(Regens.ceiling(player, regen.template(), now.getYear(), regen.fork()));

@@ -34,8 +34,12 @@ public final class CandidateListData {
     }
 
     /** @param line null = every line; favouredOnly keeps only the man the committee favours */
-    public record Filter(Position.Line line, boolean favouredOnly) {
+    public record Filter(Position.Line line, boolean favouredOnly, Position place) {
         public static final Filter NONE = new Filter(null, false);
+
+        public Filter(Position.Line line, boolean favouredOnly) {
+            this(line, favouredOnly, null);
+        }
     }
 
     /** The items that pass the filter, in the sort order; a null column keeps the order given. */
@@ -44,6 +48,10 @@ public final class CandidateListData {
         Filter f = filter != null ? filter : Filter.NONE;
         for (Item<T> i : items) {
             if (f.line() != null && (i.position() == null || i.position().getLine() != f.line())) {
+                continue;
+            }
+            // FIX-CB65: one place (centre-half...): a man placed there, or a back of the old sheets who plays it
+            if (f.place() != null && (i.position() == null || !i.position().fits(f.place()))) {
                 continue;
             }
             if (f.favouredOnly() && !i.favoured()) {
