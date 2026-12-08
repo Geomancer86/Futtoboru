@@ -59,6 +59,7 @@ import com.rndmodgames.futtoboru.system.newgame.LeagueDetailWords;
 import com.rndmodgames.futtoboru.system.newgame.RegenShare;
 import com.rndmodgames.futtoboru.system.newgame.WorldMode;
 import com.rndmodgames.futtoboru.system.newgame.StartDate;
+import com.rndmodgames.futtoboru.system.newgame.StartProgress;
 import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
 import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
@@ -2223,6 +2224,11 @@ public class NewCareerScreen implements Screen {
 
     /** Back: the step before; the main menu from the first */
     void back() {
+        if (starting) {
+            startCancelled = true; // FIX-START-HOLIDAY: Back/Esc while the start runs: the career begins on the day reached
+            footerError.setText(text("newcareer_start_cancelling"));
+            return;
+        }
         if (step == SEASON) {
             leave(Futtoboru.MENU_SCREEN);
         } else {
@@ -2325,8 +2331,26 @@ public class NewCareerScreen implements Screen {
             return;
         }
         starting = true;
-        footerError.setText(workingLine(choices.startDate(),
-                choices.club() != null ? choices.club().getName() : null, workingTarget()));
+        startCancelled = false;
+        String working = workingLine(choices.startDate(),
+                choices.club() != null ? choices.club().getName() : null, workingTarget());
+        footerError.setText(working);
+        choices.progress(new StartProgress() { // FIX-START-HOLIDAY: "Day 31 of 107: 31 Jan 1965" as the days run
+            @Override
+            public void day(int done, int total, java.time.LocalDate date) {
+                String line = progressLine(working, done, total, date);
+                Gdx.app.postRunnable(() -> {
+                    if (starting && !startCancelled) {
+                        footerError.setText(line);
+                    }
+                });
+            }
+
+            @Override
+            public boolean cancelled() {
+                return startCancelled;
+            }
+        });
         Thread worker = new Thread(() -> {
             RuntimeException failure = null;
             try {
@@ -2350,6 +2374,15 @@ public class NewCareerScreen implements Screen {
         }, "august-start");
         worker.setDaemon(true);
         worker.start();
+    }
+
+    /** FIX-START-HOLIDAY: set by Back/Esc while the start runs (read by the worker before each day) */
+    private volatile boolean startCancelled = false;
+
+    /** FIX-START-HOLIDAY: the status line with the day count ("... Day 31 of 107: 31 Jan 1965") */
+    static String progressLine(String working, int done, int total, java.time.LocalDate date) {
+        return working + " " + LanguageModLoader.format("newcareer_start_progress", done, total,
+                date != null ? GameFormat.mediumDate(date) : "");
     }
 
     /** FIX-START-REENTRY: the day the running start takes the club to, from the country's calendar data */

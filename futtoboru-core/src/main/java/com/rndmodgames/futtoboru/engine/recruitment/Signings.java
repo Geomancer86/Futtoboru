@@ -786,7 +786,8 @@ public final class Signings {
             int target = Math.min(band.getSquadSize(), band.getMinimumSquad() + AI_OVER_MINIMUM);
             int size = club.getPlayers().size();
             boolean fill = size < target;
-            if (!fill && (size >= band.getSquadSize() + AI_IMPROVE_ROOM || !inCredit(club)
+            // FIX-START-HOLIDAY (D31): before the desk day an AI club only fills its squad; strengthening waits for it
+            if (!fill && (game.isCommitteeInCharge() || size >= band.getSquadSize() + AI_IMPROVE_ROOM || !inCredit(club)
                     || signedThisSeason(game, club, season) >= AI_SIGNINGS_A_SEASON)) {
                 continue;
             }
