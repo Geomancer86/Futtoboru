@@ -20226,7 +20226,9 @@
       "https://es.wikipedia.org/wiki/Luis_Eduardo_Su%C3%A1rez"
     ],
     "applied": true,
-    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1938-07-15 per his own article.",
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1938-07-15 per his own article."
+  },
+  {
     "keep": "alex-hamilton-1936",
     "drop": "alex-hamilton-1936-2",
     "confidence": "certain",

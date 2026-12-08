@@ -848,6 +848,7 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
         if rep.get("_dedupe_rows"):
             dpath = proposed / "dedupe.json"
             st.write(dpath, _read(dpath) + rep["_dedupe_rows"])
+            st.repoint_merged(staging)  # the renamed man in every other staged season too (1963/1964 Libertadores XIs)
     return rep
 
 
@@ -891,6 +892,7 @@ def apply_dupe_links(staging: Path = STAGING, write: bool = True) -> list:
         st.write_people(staging / "people.json", [by_id[p["id"]] for p in people if p["id"] in by_id])
         st.write(sq_path, squads)
         st.write(dpath, entries)
+        st.repoint_merged(staging)
     return done
 
 

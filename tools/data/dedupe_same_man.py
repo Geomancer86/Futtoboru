@@ -223,6 +223,7 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
         for s, p in paths.items():
             st.write(p, squads[s])
         st.write(dpath, entries)
+        st.repoint_merged(staging)  # the dropped id in every other staged season and file too
     return {"linked": done, "near": near}
 
 

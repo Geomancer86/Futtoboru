@@ -128,3 +128,41 @@ def test_named_clubs_of_the_wikidata_remark():
     assert dm.named_clubs("club in his Wikidata club list matching: Manchester City, Sunderland).") == ["manchester city", "sunderland"]
     assert dm.named_clubs("club list includes Birmingham City, a club a page places him at") == ["birmingham city"]
     assert dm.named_clubs("birth 1940-01-29 from Wikidata (footballer, club in his Wikidata club list).") == []
+
+
+def test_a_link_repoints_the_dropped_id_in_every_other_staged_file(tmp_path):
+    """FIX-32B: BIRTH65-ID renamed luis-suarez-1865 for 1965 only and left him dangling in the 1964 Libertadores XI; a
+    rename tool now re-points every staged season, world/era file and officials row, and a second sweep changes nothing."""
+    st_dir = _staging(tmp_path, _base(), {"1966-67": [{"club": "dundee", "players": ["bob-cox-1934-2"],
+                                                       "positions": {"bob-cox-1934-2": {"position": "full-back"}}}]})
+    _w(st_dir / "seasons" / "1966-67" / "contracts.json", [{"person": "bob-cox-1934-2", "club": "dundee"}])
+    _w(st_dir / "proposed" / "officials.json", [{"person": "bob-cox-1934-2"}])
+    assert dm.apply(st_dir)["linked"] == [("bob-cox-1934", "bob-cox-1934-2")]
+    later = json.loads((st_dir / "seasons" / "1966-67" / "squads.json").read_text(encoding="utf-8"))[0]
+    assert later["players"] == ["bob-cox-1934"] and list(later["positions"]) == ["bob-cox-1934"]
+    con = json.loads((st_dir / "seasons" / "1966-67" / "contracts.json").read_text(encoding="utf-8"))
+    off = json.loads((st_dir / "proposed" / "officials.json").read_text(encoding="utf-8"))
+    assert con[0]["person"] == "bob-cox-1934" and off[0]["person"] == "bob-cox-1934"
+    assert dm.st.repoint_merged(st_dir) == []
+
+
+def test_repoint_follows_chains_dedupes_lists_and_keeps_the_kept_keys_value(tmp_path):
+    st_dir = tmp_path / "staging"
+    _w(st_dir / "people.json", [_p("c", "C", "C", "1900-01-01")])
+    _w(st_dir / "proposed" / "dedupe.json", [{"keep": "b", "drop": "a", "applied": True}, {"keep": "c", "drop": "b", "applied": True},
+                                             {"keep": "c", "drop": "x", "applied": False}])
+    _w(st_dir / "seasons" / "1964" / "squads.json", [{"players": ["a", "c", "x"], "ratings": {"a": 1, "c": 2}}])
+    assert dm.st.merged_ids(st_dir) == {"a": "c", "b": "c"}
+    assert len(dm.st.repoint_merged(st_dir)) == 1
+    row = json.loads((st_dir / "seasons" / "1964" / "squads.json").read_text(encoding="utf-8"))[0]
+    assert row == {"players": ["c", "x"], "ratings": {"c": 2}}
+
+
+def test_shipped_dedupe_rows_have_no_duplicate_keys():
+    """FIX-32B: a textual merge of two lanes appending to proposed/dedupe.json fused two rows into one object (json keeps the
+    last key), silently losing the BIRTH65-ID Suarez row."""
+    def hook(pairs):
+        keys = [k for k, _ in pairs]
+        assert len(keys) == len(set(keys)), f"duplicate keys in one dedupe row: {keys}"
+        return dict(pairs)
+    json.loads((dm.STAGING / "proposed" / "dedupe.json").read_text(encoding="utf-8"), object_pairs_hook=hook)

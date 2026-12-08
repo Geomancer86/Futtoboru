@@ -5364,6 +5364,19 @@
     "notes": "Generated filler for rosario-central 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 79.7 (START65-02)."
   },
   {
+    "id": "domingo-ramon-puppo-1939",
+    "firstName": "Domingo Ramón",
+    "lastName": "Puppo",
+    "born": "1939-07-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-defensores-unidos 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
     "id": "domingo-ramon-ricci-1939",
     "firstName": "Domingo Ramón",
     "lastName": "Ricci",
@@ -14796,19 +14809,6 @@
     "notes": "Generated filler for club-atletico-los-andes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 84.8 (START65-02)."
   },
   {
-    "id": "mario-prospitti-1943",
-    "firstName": "Mario",
-    "lastName": "Prospitti",
-    "born": "1943-11-11",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
     "id": "mario-rios-1944",
     "firstName": "Mario",
     "lastName": "Ríos",
@@ -15543,19 +15543,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-almirante-brown 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 67.1 (START65-02)."
-  },
-  {
-    "id": "miguel-zanabria-1944",
-    "firstName": "Miguel",
-    "lastName": "Zanabria",
-    "born": "1944-09-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
     "id": "narciso-horacio-doval-1944",
@@ -16936,19 +16923,6 @@
     "notes": "Generated filler for arsenal-de-llavallol-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 32.9 (START65-02)."
   },
   {
-    "id": "oscar-aguirre-suarez-1941",
-    "firstName": "Oscar",
-    "lastName": "Aguirre Suárez",
-    "born": "1941-08-17",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for club-atletico-defensores-unidos 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
     "id": "oscar-alejo-claria-1933",
     "firstName": "Oscar Alejo",
     "lastName": "Clariá",
@@ -17238,6 +17212,19 @@
     "firstName": "Oscar",
     "lastName": "Franco",
     "born": "1944-12-02",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for club-atletico-defensores-unidos 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "oscar-greco-1938",
+    "firstName": "Oscar",
+    "lastName": "Greco",
+    "born": "1938-01-02",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -18541,19 +18528,6 @@
     "notes": "Generated filler for central-argentino-san-martin-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
-    "id": "pedro-pablo-zarich-1942",
-    "firstName": "Pedro Pablo",
-    "lastName": "Zarich",
-    "born": "1942-09-07",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated filler for club-atletico-defensores-unidos 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
     "id": "pedro-palumbo-1938",
     "firstName": "Pedro",
     "lastName": "Palumbo",
@@ -19587,6 +19561,19 @@
     "notes": "Generated filler for club-atletico-san-telmo 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
   },
   {
+    "id": "raul-fischer-eichler-1944",
+    "firstName": "Raúl",
+    "lastName": "Fischer Eichler",
+    "born": "1944-01-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
     "id": "raul-funes-1944",
     "firstName": "Raúl",
     "lastName": "Funes",
@@ -19675,6 +19662,19 @@
     ],
     "notes": "Generated director tecnico of juventud-unida-san-miguel-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "raul-raimondo-1943",
+    "firstName": "Raúl",
+    "lastName": "Raimondo",
+    "born": "1943-06-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
     "id": "raul-ramon-navarro-paviato-1942",
