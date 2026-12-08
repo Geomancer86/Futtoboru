@@ -126,6 +126,7 @@ public class FinancesScreenTable extends VisTable {
                 this.add(line).left().growX().padLeft(gap).padRight(gap).row();
             }
         }
+        this.add(seasonForecastCard(club)).left().growX().pad(gap).row(); // GP-11
         this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
         this.add(WeeklyChart.card(club, getCurrentSeasonStart(), currentGame.getGameDate())).left().growX().pad(gap)
                 .row(); // FIN-CHART
@@ -698,6 +699,61 @@ public class FinancesScreenTable extends VisTable {
             line.setName(MEMBERS_BOARD);
             line.setColor(UiTheme.color("text.secondary"));
             card.add(line).left().growX().colspan(3).row();
+        }
+        return card;
+    }
+
+    /** GP-11 card name; its lines are {@code finance-season-<id>}, the warning {@link #SEASON_WARNING} */
+    public static final String SEASON_CARD = "finance-season-forecast";
+    public static final String SEASON_WARNING = "finance-season-warning";
+    private static final java.util.Map<String, String[]> SEASON_KEYS = java.util.Map.of(
+            "gate", new String[] { "finances_season_gate", "finances_season_gate_why" },
+            "gate_guess", new String[] { "finances_season_gate_guess", "finances_season_gate_guess_why" },
+            "dues", new String[] { "finances_season_dues", "finances_season_dues_why" },
+            "wages", new String[] { "finances_season_wages", "finances_season_wages_why" },
+            "running", new String[] { "finances_season_running", "finances_season_running_why" },
+            "fees", new String[] { "finances_season_fees", "finances_season_fees_why" },
+            "cup", new String[] { "finances_season_cup", "finances_season_cup_why" });
+
+    /** GP-11: today to the season's end, each line with its why, the end balance and a warning below zero */
+    private VisTable seasonForecastCard(Club club) {
+        VisTable card = Cards.card();
+        card.setName(SEASON_CARD);
+        Cards.section(card, LanguageModLoader.getValue("finances_season_heading"), 2);
+        if (currentGame == null || currentGame.getGameDate() == null || club.getId() == null) {
+            return card;
+        }
+        com.rndmodgames.futtoboru.engine.finances.SeasonForecast.Forecast f = com.rndmodgames.futtoboru.engine.finances.SeasonForecast
+                .of(currentGame, club, currentGame.getGameDate().toLocalDate(), this::books);
+        card.add(Cards.tinted(LanguageModLoader.format("finances_season_intro", GameFormat.integer(f.weeksLeft())),
+                "text.secondary")).colspan(2).left().growX().row();
+        for (com.rndmodgames.futtoboru.engine.finances.SeasonForecast.Line l : f.lines()) {
+            String id = l.id();
+            VisLabel name = new WrapLabel(LanguageModLoader.getValue(SEASON_KEYS.get(id)[0])
+                    + (l.included() ? "" : " " + LanguageModLoader.getValue("finances_season_excluded")));
+            name.setName("finance-season-" + id);
+            card.add(name).left().growX().padTop(UiTheme.space("xxs"));
+            amount(card, l.amount(), !l.included() ? "text.secondary"
+                    : l.amount().signum() < 0 ? "state.negative" : "state.positive");
+            card.row();
+            VisLabel why = new WrapLabel(LanguageModLoader.format(SEASON_KEYS.get(id)[1],
+                    l.args().toArray()));
+            why.setColor(UiTheme.color("text.secondary"));
+            card.add(why).colspan(2).left().growX().row();
+        }
+        card.addSeparator().colspan(2);
+        card.add(new WrapLabel(LanguageModLoader.getValue("finances_season_change"))).left().growX();
+        amount(card, f.total(), f.total().signum() < 0 ? "state.negative" : "state.positive");
+        card.row();
+        card.add(new WrapLabel(LanguageModLoader.getValue("finances_season_end"))).left().growX();
+        amount(card, f.endBalance(), f.overdrawn() ? "state.negative" : "text.primary");
+        card.row();
+        if (f.overdrawn()) {
+            VisLabel warn = new WrapLabel(LanguageModLoader.format("finances_season_warning",
+                    books(f.endBalance().abs())));
+            warn.setName(SEASON_WARNING);
+            warn.setColor(UiTheme.color("state.negative"));
+            card.add(warn).colspan(2).left().growX().row();
         }
         return card;
     }
