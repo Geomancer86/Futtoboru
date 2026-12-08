@@ -215,3 +215,23 @@ def test_eng65d2_nickname_pair_is_a_near_miss_and_two_birth_dates_enrich_only(tm
     row = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))[0]
     assert row["positions"]["joe-gil-1865"]["position"] == "centre-forward"
     assert fs.apply(st)["upgraded"] == []
+
+
+def test_h09_hull_input_upgrades_lineup_adds_new_and_fb_hb_words_band(tmp_path):
+    """RP-H09 (Hull City squad table): a same-club line-up record is upgraded to the dated id (rule A), a new man replaces one filler,
+    FB/HB printed positions map to full-back/half-back; a second run changes nothing."""
+    st = _mini(tmp_path, [])
+    people = json.loads((st / "people.json").read_text(encoding="utf-8")) + [_lineup("lou-line-1865", "Lou", "Line")]
+    _w(st / "people.json", people)
+    sq = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))
+    sq[0]["players"].append("lou-line-1865")
+    _w(st / "seasons" / "1965-66" / "squads.json", sq)
+    h09 = [_man("Lou Line", "1944-02-02", "FB"), _man("Neu Man", "1940-03-03", "HB")]
+    _w(st / "proposed" / "squads_1965-66_RP-H09.json", {"batch": "RP-H09", "clubs": [{"club": "club-x", "players": h09}]})
+    rep = fs.apply(st)
+    assert rep["upgraded"] == [("club-x", "Lou Line", "lou-line-1865", "lou-line-1944")]
+    assert [a[1] for a in rep["added"]] == ["Neu Man"] and len(rep["retired"]) == 1
+    row = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))[0]
+    assert row["positions"]["lou-line-1944"]["position"] == "full-back"
+    assert row["positions"]["neu-man-1940"]["position"] == "half-back"
+    assert fs.apply(st)["upgraded"] == [] and fs.apply(st)["added"] == []

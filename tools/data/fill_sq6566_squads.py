@@ -43,8 +43,8 @@ TAG = "SQ6566-DATA"
 STAGING = fill_squad.STAGING
 FILES = ("squads_1965-66_RP-H07.json", "squads_1965-66_RP-H07b.json", "squads_1965-66_RP-H08.json",
          "squads_1965-66_RP-H08b.json", "squads_1965-66_RP-CEL65.json", "squads_1965-66_RP-ENG65D1.json",
-         "squads_1965-66_RP-ENG65D2.json")
-ENG_BATCHES = ("RP-ENG65D1", "RP-ENG65D2")  # the files whose men UPGRADE a same-club line-up record (rule A)
+         "squads_1965-66_RP-ENG65D2.json", "squads_1965-66_RP-H09.json")
+ENG_BATCHES = ("RP-ENG65D1", "RP-ENG65D2", "RP-H09")  # the files whose men UPGRADE a same-club line-up record (rule A)
 # PM rulings that keep a file's man out (the research files stay as fetched): (club, printed) -> reason
 SKIP_MEN = {("everton", "Mike Trebilcock"): "ENG65D1: not added to Everton, he arrives there by his dated anchor "
                                            "(anchor-1965-12-trebilcock-plymouth-everton) from Plymouth Argyle"}
@@ -52,11 +52,11 @@ _FULL = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # the game's position slot for the position words the three files print (an unmarked DF/MF/FW only fixes a band)
 _SLOT = {"gk": "goalkeeper", "lh": "half-back", "cf": "centre-forward", "forward": "forward", "goalkeeper": "goalkeeper",
          # ENG65D1: the squad-table words of the 1965-66 season pages
-         "lb": "full-back", "rb": "full-back", "wh": "half-back", "hb": "half-back", "ch": "centre-half", "centre-back": "centre-half",
+         "fb": "full-back", "lb": "full-back", "rb": "full-back", "wh": "half-back", "hb": "half-back", "ch": "centre-half", "centre-back": "centre-half",
          "of": "forward", "if": "forward", "centre-forward": "centre-forward"}
 _BAND_WORD = {"GK": "GOAL", "DF": "BACK", "MF": "HALF", "LH": "HALF", "RH": "HALF", "FW": "FORWARD", "CF": "FORWARD",
               "FORWARD": "FORWARD", "GOALKEEPER": "GOAL", "DEFENDER": "BACK", "STRIKER": "FORWARD", "WINGER": "FORWARD",
-              "MIDFIELDER": "HALF", "LB": "BACK", "RB": "BACK", "WH": "HALF", "HB": "HALF", "CH": "BACK", "OF": "FORWARD", "IF": "FORWARD"}
+              "MIDFIELDER": "HALF", "FB": "BACK", "LB": "BACK", "RB": "BACK", "WH": "HALF", "HB": "HALF", "CH": "BACK", "OF": "FORWARD", "IF": "FORWARD"}
 
 
 def _read(p: Path):

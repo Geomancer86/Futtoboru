@@ -21568,5 +21568,15 @@
     ],
     "applied": true,
     "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1942-07-31 per his own article."
+  },
+  {
+    "keep": "alan-jarvis-1943",
+    "drop": "alan-jarvis-1943-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Jarvis"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1943-08-04); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Alan_Jarvis, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only hull-city, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
   }
 ]
