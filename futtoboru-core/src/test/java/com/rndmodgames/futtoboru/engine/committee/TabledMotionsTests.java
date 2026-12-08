@@ -157,6 +157,29 @@ class TabledMotionsTests extends BaseTest {
     }
 
     @Test
+    void aCommitteeThatSacksItsTrainerAdvertisesThePostButTheSecretaryAdvertisesHisOwn() {
+        // FIX-AUG-TRAINER (D31): an AI club (or a club the committee runs) advertises at once, as TRN-02's review does
+        Club ai = null;
+        for (Club c : game.getAllClubs()) {
+            if (c != club && com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.trainerOf(game, c) != null) {
+                ai = c;
+                break;
+            }
+        }
+        assertNotNull(ai, "an AI club with a trainer");
+        ai.setClubBalance(new BigDecimal("5000"));
+        assertTrue(TabledMotions.carryOut(game, ai, CommitteeMotion.SACK_TRAINER, false, DAY));
+        assertNotNull(com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.searchOf(game, ai).getAdvertised(),
+                "the AI committee advertises the post the day it gives notice");
+
+        if (com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.trainerOf(game, club) != null) {
+            assertTrue(TabledMotions.carryOut(game, club, CommitteeMotion.SACK_TRAINER, false, DAY));
+            assertNull(com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.searchOf(game, club).getAdvertised(),
+                    "the secretary places his own club's advert");
+        }
+    }
+
+    @Test
     void onTheFifteenthEveryCommitteeTablesOneMotionDrawnFromItsOwnStream() {
         mood(committee, 50, 0.5);
         int tabled = TabledMotions.daily(game, DAY, application.random(), null);
