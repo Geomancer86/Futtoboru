@@ -712,6 +712,38 @@
       "confidence": "placeholder",
       "sources": [],
       "note": "press photographers with plate cameras behind the goal lines, a flash when a goal goes in (magnesium before 1930, bulb after); the share is the era scale of their number. Year and curve placeholder (D30)"
+    },
+    {
+      "id": "adverts",
+      "effect": "adverts",
+      "from": "1900",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": [[1900,0.3],[1930,0.6],[1960,1]],
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "VIEW-ADVERTS: painted signs on stand roofs and fascias, hoardings on end walls and terrace backs, made-up brands only (gfx/adverts.json); share = how many of a ground's sign places are filled. None in 1888. Placeholder (D30)"
+    },
+    {
+      "id": "adverts-boards",
+      "effect": "adverts-boards",
+      "from": "1960",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": [[1960,0.5],[1975,1]],
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "VIEW-ADVERTS-2: low advertising boards round the pitch between the touchlines and goal lines and the crowd, made-up brands only (gfx/adverts.json); gaps at the benches, photographers and the tunnel; share = how many board bays are filled. None before 1960 (1888 rule: no boards). Placeholder (D30)"
     }
   ]
 }
