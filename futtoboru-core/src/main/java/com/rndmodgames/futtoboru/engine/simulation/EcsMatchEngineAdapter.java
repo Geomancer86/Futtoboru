@@ -276,7 +276,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style, bare), r.stats(),
                 null,
                 null, homeHurt, awayHurt, profile.encode(), toss, penalties(home, away, r),
-                substitutions(fixture, r.events())); // ER66-09b: the changes on the record, as the instant result's
+                substitutions(fixture, r.events())) // ER66-09b: the changes on the record, as the instant result's
+                .withSight(r.sight()); // ENG-SIGHT-c: how far each side adapted to the murk
     }
 
     /**

@@ -91,6 +91,22 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     /** TAC-08: the confusion spells so far. */
     public int spells;
 
+    /** ENG-SIGHT-c: how the side adapts to the day's murk (null: a clear day, it never does). Fixed before kick-off. */
+    private SightAdaptation sight;
+    /** ENG-SIGHT-c: the murk level now (0 .. steps) and the match minute it was read at. */
+    private int sightLevel;
+    private double sightMinute;
+    /** ENG-SIGHT-c: the last adapted tactic and what it was built from (rebuilt only when one of them changes). */
+    private TacticKnobs sightBase;
+    private TacticKnobs sightBuilt;
+    private TeamInstruction sightOrder;
+    private TeamStyle sightStyle;
+    private int sightBuiltLevel = -1;
+    /** ENG-SIGHT-c (read only, the report): the largest shift the side made, its cause, and whether an order held it. */
+    private double sightPeak;
+    private SightAdaptation.Cause sightPeakCause;
+    private boolean sightPeakHeld;
+
     private static final TacticKnobs[] NEUTRAL_ORDERS = neutralOrders();
 
     private static TacticKnobs[] neutralOrders() {
@@ -230,10 +246,59 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         return pendingBookSlot;
     }
 
-    /** TAC-03: the tactic in force now (the picked one with the order in force; TAC-05: the book plan in force). */
+    /**
+     * TAC-03: the tactic in force now (the picked one with the order in force; TAC-05: the book plan in force).
+     * ENG-SIGHT-c: as the side adapts it to the day's murk ({@link SightAdaptation}); the tactic itself on a clear day.
+     */
     public TacticKnobs knobs() {
         TacticKnobs[] plan = bookSlot == CaptainBook.PLAN ? null : bookTactics[bookSlot];
-        return (plan != null ? plan : tacticByOrder)[instruction.ordinal()];
+        TacticKnobs base = (plan != null ? plan : tacticByOrder)[instruction.ordinal()];
+        if (sight == null || sightLevel == 0) {
+            return base;
+        }
+        if (base != sightBase || instruction != sightOrder || style != sightStyle || sightLevel != sightBuiltLevel) {
+            sightBase = base;
+            sightOrder = instruction;
+            sightStyle = style;
+            sightBuiltLevel = sightLevel;
+            sightBuilt = sight.adapt(base, style, instruction, sightLevel);
+            double size = sight.size((double) sightLevel / sight.steps(), sight.longGame(base, style));
+            if (size > sightPeak) {
+                sightPeak = size;
+                sightPeakCause = sight.cause(sightMinute);
+                sightPeakHeld = SightAdaptation.holdsLoft(instruction);
+            }
+        }
+        return sightBuilt;
+    }
+
+    /** ENG-SIGHT-c: sets how the side adapts to the day's murk (null: never). Before kick-off only. */
+    public void setSight(SightAdaptation s) {
+        sight = s;
+        sightLevel = 0;
+    }
+
+    /** ENG-SIGHT-c: reads the murk at match minute {@code minute} (the decision tick, before the men think). */
+    public void sightAt(double minute) {
+        if (sight != null) {
+            sightMinute = minute;
+            sightLevel = sight.level(minute);
+        }
+    }
+
+    /** ENG-SIGHT-c: the largest shift the side made for the murk (0: none; up to 1 + the long-game gain). */
+    public double sightPeak() {
+        return sightPeak;
+    }
+
+    /** ENG-SIGHT-c: what made the murk when the shift was largest, null when it never shifted. */
+    public SightAdaptation.Cause sightPeakCause() {
+        return sightPeakCause;
+    }
+
+    /** ENG-SIGHT-c: true when "long kicks to the forwards" held the lower game back when the shift was largest. */
+    public boolean sightPeakHeld() {
+        return sightPeakHeld;
     }
 
     /** TAC-03: the tactic picked before the match (no order). */

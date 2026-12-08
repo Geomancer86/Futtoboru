@@ -169,6 +169,10 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         }
         long tick = c.world.tickCount();
         c.injuries();
+        // ENG-SIGHT-c: each side reads the murk of the minute (fog, unlit patches, dusk) and adapts its game; no draw
+        double minute = tick * c.world.tickSeconds() / 60.0;
+        tactics[0].sightAt(minute);
+        tactics[1].sightAt(minute);
         c.profiles(); // S1-07: brain profile by the slot line he plays now and the club style
         unit.duties(); // B-08: marking duties (rebuilt only when shapes or men change)
         for (int t = 0; t < 2; t++) {

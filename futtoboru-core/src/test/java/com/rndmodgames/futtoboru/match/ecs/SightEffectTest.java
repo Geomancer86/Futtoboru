@@ -15,7 +15,9 @@ import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 /**
  * ENG-SIGHT-b: thick fog against a clear day, the same seeds and the same dry ground (only sight differs): the men
  * read far mates worse and trust long balls into the fog less, so fewer long balls are played and fewer of them find a
- * man, while the match is still football (goals are scored).
+ * man, while the match is still football (goals are scored). ENG-SIGHT-c: the sides' adaptation (a shorter game, only
+ * the safer long balls) is switched off here, so the test reads perception alone (with it on, the fewer long balls
+ * played find a man about as often as on a clear day: 22.1 % against 21.4 %; {@code SightAdaptationMatchTest}).
  */
 @Tag("slow")
 class SightEffectTest {
@@ -24,10 +26,17 @@ class SightEffectTest {
 
     /** Pooled over the matches: goals, long balls, long balls found, passes along the ground. */
     private static long[] play(Sight sight) {
+        PhysicsParams p = new PhysicsParams();
+        p.ai.sightLoftShift = 0;
+        p.ai.sightPassShift = 0;
+        p.ai.sightShortPassShiftM = 0;
+        p.ai.sightBackLineShiftM = 0;
+        p.ai.sightKeeperHomeShift = 0;
+        p.ai.sightWingerWidthShift = 0;
         return IntStream.range(0, MATCHES).parallel().mapToObj(s -> {
             EcsMatchInput in = new EcsMatchInput("fog" + s, new UniformPitch(Surface.DRY, PitchConditions.DRY))
                     .withSight(sight);
-            EcsMatchResult r = new EcsMatchEngine().play(in, RandomSource.seeded(1888L + s).fork("match:fog" + s));
+            EcsMatchResult r = new EcsMatchEngine(p).play(in, RandomSource.seeded(1888L + s).fork("match:fog" + s));
             long[] t = { r.homeGoals() + r.awayGoals(), 0, 0, 0 };
             for (MatchEvent e : r.events().of(MatchEventType.PASS)) {
                 if (e.passLong()) {

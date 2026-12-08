@@ -123,4 +123,25 @@ class MatchSightTest {
         Sight s = input(fixture(NIGHT, FOGGY, wells())).sight();
         assertTrue(s.foggy() && !s.darkZones().isEmpty());
     }
+
+    /**
+     * ENG-SIGHT-c: a late kick-off in midwinter runs into the gloom (the darkness stop's own light); the sides read it
+     * from its minute (perception does not: dusk alone leaves sight clear). An autumn afternoon ends in the light, and a
+     * match kicked off in the dark is an evening under lamps, not dusk.
+     */
+    @Test
+    void aLateMidwinterKickOffRunsIntoDusk() {
+        Sight dusk = input(fixture(LocalDateTime.of(1888, 12, 22, 15, 30), CLEAR, null)).sight();
+        assertTrue(dusk.dusky(), dusk.toString());
+        assertTrue(dusk.clear(), "dusk is not read by perception");
+        assertTrue(dusk.duskFromMinute() > 20 && dusk.duskFromMinute() < 90, dusk.toString());
+        assertTrue(dusk.duskFullMinute() > dusk.duskFromMinute(), dusk.toString());
+        assertEquals(0, dusk.gloom(dusk.duskFromMinute()));
+        assertTrue(dusk.gloom(90) > 0, dusk.toString());
+        assertFalse(input(fixture(SAT, CLEAR, null)).sight().dusky(), "a November 3 o'clock match ends in the light");
+        assertFalse(input(fixture(LocalDateTime.of(1888, 9, 8, 15, 30), CLEAR, null)).sight().dusky());
+        assertFalse(input(fixture(LocalDateTime.of(1888, 12, 22, 19, 30), CLEAR, null)).sight().dusky(),
+                "kicked off in the dark");
+        assertFalse(input(fixture(NIGHT, CLEAR, wells())).sight().dusky(), "an exhibition night has its lamps");
+    }
 }
