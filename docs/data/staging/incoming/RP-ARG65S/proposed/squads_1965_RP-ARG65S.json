@@ -1,0 +1,4265 @@
+{
+ "batch": "RP-ARG65S",
+ "season": "1965",
+ "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf (AFA Cronicas y Estadisticas, 1a Division 1965, match line-ups)",
+ "clubs": [
+  {
+   "club": "argentinos-juniors",
+   "afa_name": "ARGENTINOS JUNIORS",
+   "men": [
+    {
+     "id": "jose-diez-1865-a65",
+     "name": "José Diez",
+     "lineups_starting": 33,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "osmar-miguelucci-1865-a65",
+     "name": "Osmar Miguelucci",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [
+      "Osmar Abel Miguelucci"
+     ],
+     "born": null
+    },
+    {
+     "id": "ricardo-ulrich-1865-a65",
+     "name": "Ricardo Ulrich",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-puppo-1865-a65",
+     "name": "Roberto Puppo",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "abel-vieitez-1865-a65",
+     "name": "Abel Vieitez",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ricardo-jorge-navarro-1865-a65",
+     "name": "Ricardo Jorge Navarro",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 25,
+     "other_printed_forms": [
+      "Ricardo Navarro"
+     ],
+     "born": null
+    },
+    {
+     "id": "galdino-luraschi-1865-a65",
+     "name": "Galdino Luraschi",
+     "lineups_starting": 26,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "marcelo-etchegaray-1865-a65",
+     "name": "Marcelo Etchegaray",
+     "lineups_starting": 24,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-ramos-1865-a65",
+     "name": "Oscar Ramos",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-malleo-1865-a65",
+     "name": "José Malleo",
+     "lineups_starting": 18,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-perez-1865-a65",
+     "name": "Raúl Pérez",
+     "lineups_starting": 18,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "modesto-benitez-1865-a65",
+     "name": "Modesto Benítez",
+     "lineups_starting": 16,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alberto-mariotti-1865-a65",
+     "name": "Alberto Mariotti",
+     "lineups_starting": 14,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hugo-d-ambrosio-1865-a65",
+     "name": "Hugo D'Ambrosio",
+     "lineups_starting": 14,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-stanich-1865-a65",
+     "name": "Raúl Stanich",
+     "lineups_starting": 13,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jorge-coch-1865-a65",
+     "name": "Jorge Coch",
+     "lineups_starting": 12,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-valentino-1865-a65",
+     "name": "Juan Valentino",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "marcos-cominelli-1865-a65",
+     "name": "Marcos Cominelli",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-ocano-1865-a65",
+     "name": "José Ocaño",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "omar-valentin-bargas-1865-a65",
+     "name": "Omar Valentín Bargas",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 4,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-storti-1865-a65",
+     "name": "Oscar Storti",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "nestor-starosta-1865-a65",
+     "name": "Néstor Starosta",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "angel-celoria-1865-a65",
+     "name": "Angel Celoria",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Luraschi",
+    "Mariotti",
+    "Etchegaray",
+    "Navarro",
+    "Bargas"
+   ]
+  },
+  {
+   "club": "san-lorenzo-de-almagro",
+   "afa_name": "SAN LORENZO",
+   "men": [
+    {
+     "id": "agustin-irusta-1865-a65",
+     "name": "Agustín Irusta",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "rolando-gramari-1865-a65",
+     "name": "Rolando Gramari",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-telch-1865-a65",
+     "name": "Roberto Telch",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-albrecht-1865-a65",
+     "name": "José Albrecht",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "narciso-doval-1865-a65",
+     "name": "Narciso Doval",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-paez-1865-a65",
+     "name": "Raúl Páez",
+     "lineups_starting": 24,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-carotti-1865-a65",
+     "name": "Juan Carotti",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "victorio-casa-1865-a65",
+     "name": "Victorio Casa",
+     "lineups_starting": 22,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alberto-rendo-1865-a65",
+     "name": "Alberto Rendo",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "omar-norberto-paladino-1865-a65",
+     "name": "Omar Norberto Paladino",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 19,
+     "other_printed_forms": [
+      "Omar Paladino"
+     ],
+     "born": null
+    },
+    {
+     "id": "fernando-arean-1865-a65",
+     "name": "Fernando Areán",
+     "lineups_starting": 18,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-veira-1865-a65",
+     "name": "Héctor Veira",
+     "lineups_starting": 14,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-magliolo-1865-a65",
+     "name": "José Magliolo",
+     "lineups_starting": 13,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ignacio-santamaria-1865-a65",
+     "name": "Ignacio Santamaría",
+     "lineups_starting": 12,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-angel-zappino-1865-a65",
+     "name": "Miguel Angel Zappino",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 9,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-posenatto-1865-a65",
+     "name": "Oscar Posenatto",
+     "lineups_starting": 8,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-nielsen-1865-a65",
+     "name": "Héctor Nielsen",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jorge-castiglia-1865-a65",
+     "name": "Jorge Castiglia",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-crocci-1865-a65",
+     "name": "Juan Crocci",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-sconfianza-1865-a65",
+     "name": "Juan Sconfianza",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "rodolfo-fischer-1865-a65",
+     "name": "Rodolfo Fischer",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ernesto-biondi-1865-a65",
+     "name": "Ernesto Biondi",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-diaz-1865-a65",
+     "name": "Luis Díaz",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-facio-1865-a65",
+     "name": "Juan Facio",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "pedro-tesone-1865-a65",
+     "name": "Pedro Tesone",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ivo-diogo-1865-a65",
+     "name": "Ivo Diogo",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-miguel-perez-1865-a65",
+     "name": "Juan Miguel Pérez",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Areán",
+    "Gramari",
+    "Casa",
+    "Doval",
+    "Paladino"
+   ]
+  },
+  {
+   "club": "boca-juniors",
+   "afa_name": "BOCA JUNIORS",
+   "men": [
+    {
+     "id": "jose-silvero-1865-a65",
+     "name": "José Silvero",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alfredo-rojas-1865-a65",
+     "name": "Alfredo Rojas",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-pianetti-1865-a65",
+     "name": "Oscar Pianetti",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alberto-gonzalez-1865-a65",
+     "name": "Alberto González",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "angel-rojas-1865-a65",
+     "name": "Angel Rojas",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "antonio-rattin-1865-a65",
+     "name": "Antonio Rattín",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carmelo-simeone-1865-a65",
+     "name": "Carmelo Simeone",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "silvio-marzolini-1865-a65",
+     "name": "Silvio Marzolini",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "antonio-roma-1865-a65",
+     "name": "Antonio Roma",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "nestor-martin-errea-1865-a65",
+     "name": "Néstor Martín Errea",
+     "lineups_starting": 1,
+     "lineups_sub": 1,
+     "as_field": 20,
+     "other_printed_forms": [
+      "Néstor Errea"
+     ],
+     "born": null
+    },
+    {
+     "id": "alcides-silveira-1865-a65",
+     "name": "Alcides Silveira",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "federico-sacchi-1865-a65",
+     "name": "Federico Sacchi",
+     "lineups_starting": 13,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "norberto-menendez-1865-a65",
+     "name": "Norberto Menéndez",
+     "lineups_starting": 12,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "osvaldo-perez-1865-a65",
+     "name": "Osvaldo Pérez",
+     "lineups_starting": 7,
+     "lineups_sub": 1,
+     "as_field": 4,
+     "other_printed_forms": [
+      "Osvaldo Mario Pérez"
+     ],
+     "born": null
+    },
+    {
+     "id": "ayres-moraes-1865-a65",
+     "name": "Ayres Moraes",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "cesar-menotti-1865-a65",
+     "name": "César Menotti",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oreste-corbatta-1865-a65",
+     "name": "Oreste Corbatta",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ernesto-grillo-1865-a65",
+     "name": "Ernesto Grillo",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "mario-ditro-1865-a65",
+     "name": "Mario Ditro",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "francisco-capdeboscq-1865-a65",
+     "name": "Francisco Capdeboscq",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 3,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-marinelli-1865-a65",
+     "name": "Héctor Marinelli",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "julio-alas-1865-a65",
+     "name": "Julio Alas",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-a-perez-1865-a65",
+     "name": "Raúl A. Pérez",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jorge-davino-1865-a65",
+     "name": "Jorge Davino",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ruben-magdalena-1865-a65",
+     "name": "Rubén Magdalena",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [
+    {
+     "printed": "Orlando",
+     "count": 1
+    },
+    {
+     "printed": "Oscar",
+     "count": 1
+    }
+   ],
+   "surname_only_repeats_folded": [
+    "Sacchi",
+    "Rattín",
+    "Menotti",
+    "Simeone",
+    "Menéndez",
+    "Errea"
+   ]
+  },
+  {
+   "club": "velez-sarsfield",
+   "afa_name": "VELEZ SARSFIELD",
+   "men": [
+    {
+     "id": "juan-carone-1865-a65",
+     "name": "Juan Carone",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-canosa-1865-a65",
+     "name": "Roberto Canosa",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "daniel-willington-1865-a65",
+     "name": "Daniel Willington",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-marin-1865-a65",
+     "name": "José Marín",
+     "lineups_starting": 22,
+     "lineups_sub": 0,
+     "as_field": 7,
+     "other_printed_forms": [
+      "José Miguel Marín"
+     ],
+     "born": null
+    },
+    {
+     "id": "rogelio-antonio-dominguez-1865-a65",
+     "name": "Rogelio Antonio Domínguez",
+     "lineups_starting": 9,
+     "lineups_sub": 1,
+     "as_field": 18,
+     "other_printed_forms": [
+      "Rogelio Domínguez"
+     ],
+     "born": null
+    },
+    {
+     "id": "ricardo-cielinski-1865-a65",
+     "name": "Ricardo Cielinski",
+     "lineups_starting": 20,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-recupero-1865-a65",
+     "name": "Luis Recúpero",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "norberto-conde-1865-a65",
+     "name": "Norberto Conde",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "julio-dalmao-1865-a65",
+     "name": "Julio Dalmao",
+     "lineups_starting": 18,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "armando-mareque-1865-a65",
+     "name": "Armando Mareque",
+     "lineups_starting": 17,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "horacio-avalos-1865-a65",
+     "name": "Horacio Avalos",
+     "lineups_starting": 16,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alfredo-gonzalez-1865-a65",
+     "name": "Alfredo González",
+     "lineups_starting": 16,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "iselin-ovejero-1865-a65",
+     "name": "Iselín Ovejero",
+     "lineups_starting": 15,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-atela-1865-a65",
+     "name": "Luis Atela",
+     "lineups_starting": 15,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-gallo-1865-a65",
+     "name": "Luis Gallo",
+     "lineups_starting": 15,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "eduardo-curia-1865-a65",
+     "name": "Eduardo Curia",
+     "lineups_starting": 14,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "nestor-subiat-1865-a65",
+     "name": "Néstor Subiat",
+     "lineups_starting": 14,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "osvaldo-fernandez-1865-a65",
+     "name": "Osvaldo Fernández",
+     "lineups_starting": 13,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "domingo-lejona-1865-a65",
+     "name": "Domingo Lejona",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-rafael-caballero-1865-a65",
+     "name": "Carlos Rafael Caballero",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 2,
+     "other_printed_forms": [
+      "Carlos Caballero"
+     ],
+     "born": null
+    },
+    {
+     "id": "raul-valenzuela-1865-a65",
+     "name": "Raúl Valenzuela",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "omar-wehbe-1865-a65",
+     "name": "Omar Wehbe",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ruben-mercado-1865-a65",
+     "name": "Rubén Mercado",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Canosa",
+    "Curia",
+    "Willington",
+    "Marín",
+    "Domínguez"
+   ]
+  },
+  {
+   "club": "estudiantes-la-plata",
+   "afa_name": "ESTUDIANTES (La Plata)",
+   "men": [
+    {
+     "id": "ruben-cheves-1865-a65",
+     "name": "Rubén Cheves",
+     "lineups_starting": 33,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-lopez-1865-a65",
+     "name": "Miguel López",
+     "lineups_starting": 33,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-bilardo-1865-a65",
+     "name": "Carlos Bilardo",
+     "lineups_starting": 33,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "eduardo-flores-1865-a65",
+     "name": "Eduardo Flores",
+     "lineups_starting": 33,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alberto-poletti-1865-a65",
+     "name": "Alberto Poletti",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [
+      "Alberto José Poletti"
+     ],
+     "born": null
+    },
+    {
+     "id": "enry-barale-1865-a65",
+     "name": "Enry Barale",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-madero-1865-a65",
+     "name": "Raúl Madero",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-alberto-oleynicky-1865-a65",
+     "name": "Juan Alberto Oleynicky",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 28,
+     "other_printed_forms": [
+      "Juan Oleynicky"
+     ],
+     "born": null
+    },
+    {
+     "id": "roberto-santiago-1865-a65",
+     "name": "Roberto Santiago",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-malbernat-1865-a65",
+     "name": "Oscar Malbernat",
+     "lineups_starting": 26,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-veron-1865-a65",
+     "name": "Juan Verón",
+     "lineups_starting": 26,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "marcos-conigliaro-1865-a65",
+     "name": "Marcos Conigliaro",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "enrique-cavoli-1865-a65",
+     "name": "Enrique Cavoli",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "manuel-castillo-1865-a65",
+     "name": "Manuel Castillo",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ruben-bedogni-1865-a65",
+     "name": "Rubén Bedogni",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-pachame-1865-a65",
+     "name": "Carlos Pachamé",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "andres-avelino-1865-a65",
+     "name": "Andrés Avelino",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "antonio-isidoro-camargo-1865-a65",
+     "name": "Antonio Isidoro Camargo",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 2,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "angel-nardiello-1865-a65",
+     "name": "Angel Nardiello",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-leeb-1865-a65",
+     "name": "Luis Leeb",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hugo-spadaro-1865-a65",
+     "name": "Hugo Spadaro",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "francisco-escos-1865-a65",
+     "name": "Francisco Escos",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Malbernat",
+    "Conigliaro",
+    "Santiago",
+    "Oleynicky"
+   ]
+  },
+  {
+   "club": "rosario-central",
+   "afa_name": "ROSARIO CENTRAL",
+   "men": [
+    {
+     "id": "edgardo-andrada-1865-a65",
+     "name": "Edgardo Andrada",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-casares-1865-a65",
+     "name": "José Casares",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "antonio-manillo-1865-a65",
+     "name": "Antonio Manillo",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "adolfo-bielli-1865-a65",
+     "name": "Adolfo Bielli",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "otto-sesana-1865-a65",
+     "name": "Otto Sesana",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-mesiano-1865-a65",
+     "name": "José Mesiano",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-sasia-1865-a65",
+     "name": "José Sasía",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "antonino-rodolfo-spilinga-1865-a65",
+     "name": "Antonino Rodolfo Spilinga",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 21,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "julio-cortes-1865-a65",
+     "name": "Julio Cortés",
+     "lineups_starting": 20,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ernesto-juarez-1865-a65",
+     "name": "Ernesto Juárez",
+     "lineups_starting": 20,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "nestor-manfredi-1865-a65",
+     "name": "Néstor Manfredi",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "domingo-aranda-1865-a65",
+     "name": "Domingo Aranda",
+     "lineups_starting": 18,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "nestor-borgogno-1865-a65",
+     "name": "Néstor Borgogno",
+     "lineups_starting": 17,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-raimondo-1865-a65",
+     "name": "Miguel Raimondo",
+     "lineups_starting": 16,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ricardo-gimenez-1865-a65",
+     "name": "Ricardo Giménez",
+     "lineups_starting": 13,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "aldo-poy-1865-a65",
+     "name": "Aldo Poy",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "norberto-bautista-1865-a65",
+     "name": "Norberto Bautista",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "daniel-alberto-carnevali-1865-a65",
+     "name": "Daniel Alberto Carnevali",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 7,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-bulla-1865-a65",
+     "name": "Carlos Bulla",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roque-palacios-1865-a65",
+     "name": "Roque Palacios",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "martin-canseco-1865-a65",
+     "name": "Martín Canseco",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ricardo-palma-1865-a65",
+     "name": "Ricardo Palma",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ricardo-hipolito-1865-a65",
+     "name": "Ricardo Hipólito",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Andrada",
+    "Bautista",
+    "Borgogno",
+    "Spilinga",
+    "Carnevali"
+   ]
+  },
+  {
+   "club": "ferro-carril-oeste",
+   "afa_name": "FERRO CARRIL OESTE",
+   "men": [
+    {
+     "id": "julio-etchevest-1865-a65",
+     "name": "Julio Etchevest",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "sergio-de-gioia-1865-a65",
+     "name": "Sergio De Gioia",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-beron-1865-a65",
+     "name": "Héctor Berón",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alberto-mogaburu-1865-a65",
+     "name": "Alberto Mogaburu",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-leonardi-1865-a65",
+     "name": "José Leonardi",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "eduardo-collado-1865-a65",
+     "name": "Eduardo Collado",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "rodolfo-piazza-1865-a65",
+     "name": "Rodolfo Piazza",
+     "lineups_starting": 14,
+     "lineups_sub": 1,
+     "as_field": 14,
+     "other_printed_forms": [
+      "Rodolfo Francisco Piazza"
+     ],
+     "born": null
+    },
+    {
+     "id": "roque-marapodi-1865-a65",
+     "name": "Roque Marapodi",
+     "lineups_starting": 18,
+     "lineups_sub": 0,
+     "as_field": 9,
+     "other_printed_forms": [
+      "Roque Saverio Marapodi"
+     ],
+     "born": null
+    },
+    {
+     "id": "felipe-ribaudo-1865-a65",
+     "name": "Felipe Ribaudo",
+     "lineups_starting": 27,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "antonio-garabal-1865-a65",
+     "name": "Antonio Garabal",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-pastorini-1865-a65",
+     "name": "Juan Pastorini",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-tojo-1865-a65",
+     "name": "Miguel Tojo",
+     "lineups_starting": 22,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "angel-marcos-1865-a65",
+     "name": "Angel Marcos",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ruben-fernandez-1865-a65",
+     "name": "Rubén Fernández",
+     "lineups_starting": 9,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-luppo-1865-a65",
+     "name": "Héctor Luppo",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-orrego-1865-a65",
+     "name": "Juan Orrego",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-roman-larrubia-1865-a65",
+     "name": "Roberto Román Larrubia",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 3,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "lionel-d-aversa-1865-a65",
+     "name": "Lionel D'Aversa",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-carrasco-1865-a65",
+     "name": "Héctor Carrasco",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-m-rodriguez-1865-a65",
+     "name": "Carlos M. Rodríguez",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-diaz-1865-a65",
+     "name": "José Díaz",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "nestor-saccani-1865-a65",
+     "name": "Néstor Saccani",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "pedro-enrique-cairo-1865-a65",
+     "name": "Pedro Enrique Cairo",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Mogaburu",
+    "Ribaudo",
+    "Garabal",
+    "Collado",
+    "Pastorini",
+    "Piazza",
+    "Marapodi"
+   ]
+  },
+  {
+   "club": "river-plate-buenos-aires",
+   "afa_name": "RIVER PLATE",
+   "men": [
+    {
+     "id": "juan-sarnari-1865-a65",
+     "name": "Juan Sarnari",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-mas-1865-a65",
+     "name": "Oscar Mas",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alberto-sainz-1865-a65",
+     "name": "Alberto Sainz",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-lallana-1865-a65",
+     "name": "Juan Lallana",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-matosas-1865-a65",
+     "name": "Roberto Matosas",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "vladislao-cap-1865-a65",
+     "name": "Vladislao Cap",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-ramos-delgado-1865-a65",
+     "name": "José Ramos Delgado",
+     "lineups_starting": 27,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-cubilla-1865-a65",
+     "name": "Luis Cubilla",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hugo-gatti-1865-a65",
+     "name": "Hugo Gatti",
+     "lineups_starting": 13,
+     "lineups_sub": 0,
+     "as_field": 12,
+     "other_printed_forms": [
+      "Hugo Orlando Gatti"
+     ],
+     "born": null
+    },
+    {
+     "id": "amadeo-carrizo-1865-a65",
+     "name": "Amadeo Carrizo",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 4,
+     "other_printed_forms": [
+      "Amadeo Raúl Carrizo"
+     ],
+     "born": null
+    },
+    {
+     "id": "jose-varacka-1865-a65",
+     "name": "José Varacka",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "eduardo-grispo-1865-a65",
+     "name": "Eduardo Grispo",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ermindo-onega-1865-a65",
+     "name": "Ermindo Onega",
+     "lineups_starting": 14,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "humberto-horacio-ballesteros-1865-a65",
+     "name": "Humberto Horacio Ballesteros",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 13,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-artime-1865-a65",
+     "name": "Luis Artime",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "mario-bonczuk-1865-a65",
+     "name": "Mario Bonczuk",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jorge-solari-1865-a65",
+     "name": "Jorge Solari",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-alberto-perez-1865-a65",
+     "name": "José Alberto Pérez",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-geronimo-lopez-1865-a65",
+     "name": "Luis Gerónimo López",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [
+    {
+     "printed": "Delem",
+     "count": 15
+    }
+   ],
+   "surname_only_repeats_folded": [
+    "Cap",
+    "Carrizo"
+   ]
+  },
+  {
+   "club": "club-atletico-huracan",
+   "afa_name": "HURACAN",
+   "men": [
+    {
+     "id": "jorge-ginarte-1865-a65",
+     "name": "Jorge Ginarte",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "eladio-zarate-1865-a65",
+     "name": "Eladio Zárate",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "justo-ramon-zayas-1865-a65",
+     "name": "Justo Ramón Zayas",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 23,
+     "other_printed_forms": [
+      "Justo Zayas"
+     ],
+     "born": null
+    },
+    {
+     "id": "roberto-hornes-1865-a65",
+     "name": "Roberto Hornes",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-loayza-1865-a65",
+     "name": "Miguel Loayza",
+     "lineups_starting": 27,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-devoto-1865-a65",
+     "name": "Juan Devoto",
+     "lineups_starting": 24,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-buttice-1865-a65",
+     "name": "Carlos Buttice",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-poncio-1865-a65",
+     "name": "Raúl Poncio",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "federico-horster-1865-a65",
+     "name": "Federico Horster",
+     "lineups_starting": 22,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ernesto-jauregui-1865-a65",
+     "name": "Ernesto Jáuregui",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alberto-dopacio-1865-a65",
+     "name": "Alberto Dopacio",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "sebastian-viberti-1865-a65",
+     "name": "Sebastián Viberti",
+     "lineups_starting": 17,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "tito-gomez-1865-a65",
+     "name": "Tito Gómez",
+     "lineups_starting": 17,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-brookes-1865-a65",
+     "name": "Roberto Brookes",
+     "lineups_starting": 11,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-arganaraz-1865-a65",
+     "name": "Juan Argañaraz",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alberto-cabaleiro-1865-a65",
+     "name": "Alberto Cabaleiro",
+     "lineups_starting": 9,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hugo-tedesco-1865-a65",
+     "name": "Hugo Tedesco",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-facundo-1865-a65",
+     "name": "Héctor Facundo",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-moina-1865-a65",
+     "name": "Héctor Moina",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-navarro-1865-a65",
+     "name": "Raúl Navarro",
+     "lineups_starting": 3,
+     "lineups_sub": 1,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "francisco-angel-di-meglio-1865-a65",
+     "name": "Francisco Angel Di Meglio",
+     "lineups_starting": 1,
+     "lineups_sub": 1,
+     "as_field": 3,
+     "other_printed_forms": [
+      "Francisco Di Meglio"
+     ],
+     "born": null
+    },
+    {
+     "id": "agustin-arrigo-1865-a65",
+     "name": "Agustín Arrigó",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "rodolfo-arias-1865-a65",
+     "name": "Rodolfo Arias",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-acosta-1865-a65",
+     "name": "Juan Acosta",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-jose-parada-1865-a65",
+     "name": "Juan José Parada",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Viberti",
+    "Horster",
+    "Brookes",
+    "Loayza",
+    "Cabaleiro",
+    "Zayas"
+   ]
+  },
+  {
+   "club": "club-atletico-atlanta",
+   "afa_name": "ATLANTA",
+   "men": [
+    {
+     "id": "oscar-claria-1865-a65",
+     "name": "Oscar Clariá",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-griguol-1865-a65",
+     "name": "Carlos Griguol",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-angel-biasutto-1865-a65",
+     "name": "Carlos Angel Biasutto",
+     "lineups_starting": 12,
+     "lineups_sub": 1,
+     "as_field": 16,
+     "other_printed_forms": [
+      "Carlos Biasutto"
+     ],
+     "born": null
+    },
+    {
+     "id": "jose-luna-1865-a65",
+     "name": "José Luna",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jorge-fernandez-1865-a65",
+     "name": "Jorge Fernández",
+     "lineups_starting": 27,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "santiago-rico-1865-a65",
+     "name": "Santiago Rico",
+     "lineups_starting": 26,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hugo-zarich-1865-a65",
+     "name": "Hugo Zarich",
+     "lineups_starting": 26,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-puntorero-1865-a65",
+     "name": "Juan Puntorero",
+     "lineups_starting": 26,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-sanchez-1865-a65",
+     "name": "Miguel Sánchez",
+     "lineups_starting": 20,
+     "lineups_sub": 0,
+     "as_field": 3,
+     "other_printed_forms": [
+      "Miguel Angel Sánchez"
+     ],
+     "born": null
+    },
+    {
+     "id": "jorge-dominguez-1865-a65",
+     "name": "Jorge Domínguez",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-vassallo-1865-a65",
+     "name": "Roberto Vassallo",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "isaac-andrade-1865-a65",
+     "name": "Isaac Andrade",
+     "lineups_starting": 18,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-villegas-1865-a65",
+     "name": "Miguel Villegas",
+     "lineups_starting": 11,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-vignale-1865-a65",
+     "name": "Miguel Vignale",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "sigifredo-collazo-1865-a65",
+     "name": "Sigifredo Collazo",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-allende-1865-a65",
+     "name": "Juan Allende",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "armando-castellano-1865-a65",
+     "name": "Armando Castellano",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 8,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ruben-zarate-1865-a65",
+     "name": "Rubén Zárate",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-salomone-1865-a65",
+     "name": "Roberto Salomone",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "rodolfo-nunez-1865-a65",
+     "name": "Rodolfo Núñez",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "antonio-cabrera-1865-a65",
+     "name": "Antonio Cabrera",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "edgar-rosas-1865-a65",
+     "name": "Edgar Rosas",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "fidel-alberto-rodriguez-1865-a65",
+     "name": "Fidel Alberto Rodríguez",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-angel-bertani-1865-a65",
+     "name": "Miguel Angel Bertani",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [
+    {
+     "printed": "Antonio",
+     "count": 1
+    }
+   ],
+   "surname_only_repeats_folded": [
+    "Rico",
+    "Villegas",
+    "Biasutto"
+   ]
+  },
+  {
+   "club": "club-atletico-lanus",
+   "afa_name": "LANUS",
+   "men": [
+    {
+     "id": "francisco-bravo-1865-a65",
+     "name": "Francisco Bravo",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-avalos-1865-a65",
+     "name": "Roberto Avalos",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "rolando-irusta-1865-a65",
+     "name": "Rolando Irusta",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "rogelio-tedesco-1865-a65",
+     "name": "Rogelio Tedesco",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "bernardo-acosta-1865-a65",
+     "name": "Bernardo Acosta",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-de-mario-1865-a65",
+     "name": "Juan De Mario",
+     "lineups_starting": 27,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "mario-degl-innocenti-1865-a65",
+     "name": "Mario Degl'Innocenti",
+     "lineups_starting": 22,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-paz-1865-a65",
+     "name": "Roberto Paz",
+     "lineups_starting": 22,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "fernando-parenti-1865-a65",
+     "name": "Fernando Parenti",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-iglesias-1865-a65",
+     "name": "Oscar Iglesias",
+     "lineups_starting": 20,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "angel-silva-1865-a65",
+     "name": "Angel Silva",
+     "lineups_starting": 20,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "martin-pando-1865-a65",
+     "name": "Martín Pando",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-guidi-1865-a65",
+     "name": "Juan Guidi",
+     "lineups_starting": 17,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hugo-jorge-piazza-1865-a65",
+     "name": "Hugo Jorge Piazza",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 14,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "abel-da-graca-1865-a65",
+     "name": "Abel Da Graca",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "norberto-americo-menutti-1865-a65",
+     "name": "Norberto Américo Menutti",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 8,
+     "other_printed_forms": [
+      "Norberto Menutti"
+     ],
+     "born": null
+    },
+    {
+     "id": "ramon-cabrero-1865-a65",
+     "name": "Ramón Cabrero",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ricardo-osvaldo-simour-1865-a65",
+     "name": "Ricardo Osvaldo Simour",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 3,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "felix-teodomiro-batalla-1865-a65",
+     "name": "Félix Teodomiro Batalla",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 2,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-caceres-1865-a65",
+     "name": "Carlos Cáceres",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "mario-noli-1865-a65",
+     "name": "Mario noli",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "eduardo-cueto-1865-a65",
+     "name": "Eduardo Cueto",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "melchor-sabella-1865-a65",
+     "name": "Melchor Sabella",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "rodolfo-duarte-1865-a65",
+     "name": "Rodolfo Duarte",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [
+    {
+     "printed": "Oscar",
+     "count": 1
+    }
+   ],
+   "surname_only_repeats_folded": [
+    "Degl'Innocenti",
+    "Tedesco",
+    "Parenti",
+    "Avalos",
+    "Piazza",
+    "Menutti"
+   ]
+  },
+  {
+   "club": "gimnasia-y-esgrima-la-plata",
+   "afa_name": "GIMNASIA y ESGRIMA (La Plata)",
+   "men": [
+    {
+     "id": "carlos-minoian-1865-a65",
+     "name": "Carlos Minoián",
+     "lineups_starting": 33,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "antonio-rosl-1865-a65",
+     "name": "Antonio Rosl",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ricardo-bernabe-romera-1865-a65",
+     "name": "Ricardo Bernabé Romera",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 30,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "beny-guagliardi-1865-a65",
+     "name": "Beny Guagliardi",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "walter-davoine-1865-a65",
+     "name": "Walter Davoine",
+     "lineups_starting": 27,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "pedro-galeano-1865-a65",
+     "name": "Pedro Galeano",
+     "lineups_starting": 26,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "eduardo-restivo-1865-a65",
+     "name": "Eduardo Restivo",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-rogel-1865-a65",
+     "name": "Roberto Rogel",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "andres-martin-1865-a65",
+     "name": "Andrés Martín",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jorge-marchetta-1865-a65",
+     "name": "Jorge Marchetta",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-ciacia-1865-a65",
+     "name": "Luis Ciacia",
+     "lineups_starting": 17,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-trebucq-1865-a65",
+     "name": "Juan Trebucq",
+     "lineups_starting": 15,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "lucas-carro-1865-a65",
+     "name": "Lucas Carro",
+     "lineups_starting": 14,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "osvaldo-gonzalez-1865-a65",
+     "name": "Osvaldo González",
+     "lineups_starting": 11,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-antonio-1865-a65",
+     "name": "Héctor Antonio",
+     "lineups_starting": 11,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jorge-spedaletti-1865-a65",
+     "name": "Jorge Spedaletti",
+     "lineups_starting": 11,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "mario-pardo-1865-a65",
+     "name": "Mario Pardo",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alfredo-sosa-1865-a65",
+     "name": "Alfredo Sosa",
+     "lineups_starting": 8,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-di-placido-1865-a65",
+     "name": "Roberto Di Plácido",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "guillermo-escalada-1865-a65",
+     "name": "Guillermo Escalada",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-figueroa-1865-a65",
+     "name": "Carlos Figueroa",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-varela-1865-a65",
+     "name": "Juan Varela",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "victor-grasso-1865-a65",
+     "name": "Víctor Grasso",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "emir-scianda-1865-a65",
+     "name": "Emir Scianda",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ricardo-scianda-1865-a65",
+     "name": "Ricardo Scianda",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ramon-raul-campagnale-1865-a65",
+     "name": "Ramon Raul Campagnale",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Rogel",
+    "Restivo",
+    "Romera"
+   ]
+  },
+  {
+   "club": "banfield-athletic-club",
+   "afa_name": "BANFIELD",
+   "men": [
+    {
+     "id": "ediberto-righi-1865-a65",
+     "name": "Ediberto Righi",
+     "lineups_starting": 33,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-calics-1865-a65",
+     "name": "Oscar Calics",
+     "lineups_starting": 33,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "nelson-lopez-1865-a65",
+     "name": "Nelson López",
+     "lineups_starting": 33,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-zarate-1865-a65",
+     "name": "Roberto Zárate",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "adolfo-vazquez-1865-a65",
+     "name": "Adolfo Vázquez",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "norberto-raffo-1865-a65",
+     "name": "Norberto Raffo",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-villano-1865-a65",
+     "name": "Oscar Villano",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-maidana-1865-a65",
+     "name": "Luis Maidana",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-armando-cavallero-1865-a65",
+     "name": "Oscar Armando Cavallero",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 27,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "mario-chaldu-1865-a65",
+     "name": "Mario Chaldú",
+     "lineups_starting": 26,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ezequiel-llanos-1865-a65",
+     "name": "Ezequiel Llanos",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "anacleto-peano-1865-a65",
+     "name": "Anacleto Peano",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "francisco-bayo-1865-a65",
+     "name": "Francisco Bayo",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "julio-san-lorenzo-1865-a65",
+     "name": "Julio San Lorenzo",
+     "lineups_starting": 8,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "francisco-monardez-1865-a65",
+     "name": "Francisco Monárdez",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "rodolfo-blazquez-1865-a65",
+     "name": "Rodolfo Blázquez",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "pedro-soma-1865-a65",
+     "name": "Pedro Soma",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "osvaldo-meites-1865-a65",
+     "name": "Osvaldo Meites",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "sigifredo-ramon-broin-1865-a65",
+     "name": "Sigifredo Ramón Broin",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 5,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "dardo-migoni-1865-a65",
+     "name": "Dardo Migoni",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jorge-masalis-1865-a65",
+     "name": "Jorge Masalis",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-alvarez-1865-a65",
+     "name": "Oscar Alvarez",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Llanos",
+    "Maidana",
+    "Raffo",
+    "Cavallero"
+   ]
+  },
+  {
+   "club": "platense",
+   "afa_name": "PLATENSE",
+   "men": [
+    {
+     "id": "juan-murua-1865-a65",
+     "name": "Juan Murúa",
+     "lineups_starting": 33,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-schneider-1865-a65",
+     "name": "Juan Schneider",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "silvio-ruiz-1865-a65",
+     "name": "Silvio Ruíz",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "olindo-guzman-1865-a65",
+     "name": "Olindo Guzmán",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-scardulla-1865-a65",
+     "name": "Héctor Scardulla",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "enrique-topini-1865-a65",
+     "name": "Enrique Topini",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [
+      "Enrique José Topini"
+     ],
+     "born": null
+    },
+    {
+     "id": "jorge-miranda-1865-a65",
+     "name": "Jorge Miranda",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "leonardo-mansueto-1865-a65",
+     "name": "Leonardo Mansueto",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "francisco-javier-geronimo-1865-a65",
+     "name": "Francisco Javier Gerónimo",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 22,
+     "other_printed_forms": [
+      "Francisco Gerónimo"
+     ],
+     "born": null
+    },
+    {
+     "id": "orlando-garro-1865-a65",
+     "name": "Orlando Garro",
+     "lineups_starting": 22,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-yudica-1865-a65",
+     "name": "José Yudica",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "nestor-togneri-1865-a65",
+     "name": "Néstor Togneri",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "enzo-gennoni-1865-a65",
+     "name": "Enzo Gennoni",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "adalberto-marchesi-1865-a65",
+     "name": "Adalberto Marchesi",
+     "lineups_starting": 17,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-carlos-hurt-1865-a65",
+     "name": "Juan Carlos Hurt",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 7,
+     "other_printed_forms": [
+      "Juan Hurt"
+     ],
+     "born": null
+    },
+    {
+     "id": "roberto-martinez-1865-a65",
+     "name": "Roberto Martínez",
+     "lineups_starting": 8,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alberto-rojas-1865-a65",
+     "name": "Alberto Rojas",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "victor-alarcon-1865-a65",
+     "name": "Víctor Alarcón",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "enrique-oliveri-1865-a65",
+     "name": "Enrique Oliveri",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "horacio-medina-1865-a65",
+     "name": "Horacio Medina",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "enrique-sciarra-1865-a65",
+     "name": "Enrique Sciarra",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "americo-rovere-1865-a65",
+     "name": "Américo Rovere",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Mansueto",
+    "Schneider",
+    "Gennoni",
+    "Scardulla",
+    "Marchesi",
+    "Hurt",
+    "Gerónimo"
+   ]
+  },
+  {
+   "club": "club-atletico-independiente",
+   "afa_name": "INDEPENDIENTE",
+   "men": [
+    {
+     "id": "miguel-santoro-1865-a65",
+     "name": "Miguel Santoro",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-ferreiro-1865-a65",
+     "name": "Roberto Ferreiro",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ruben-navarro-1865-a65",
+     "name": "Rubén Navarro",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "david-acevedo-1865-a65",
+     "name": "David Acevedo",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-savoy-1865-a65",
+     "name": "Raúl Savoy",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "osvaldo-mura-1865-a65",
+     "name": "Osvaldo Mura",
+     "lineups_starting": 26,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "mario-rodriguez-1865-a65",
+     "name": "Mario Rodríguez",
+     "lineups_starting": 24,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ricardo-pavoni-1865-a65",
+     "name": "Ricardo Pavoni",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-bernao-1865-a65",
+     "name": "Raúl Bernao",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hugo-trucchia-1865-a65",
+     "name": "Hugo Trucchia",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 21,
+     "other_printed_forms": [
+      "Hugo P Trucchia"
+     ],
+     "born": null
+    },
+    {
+     "id": "roque-avallay-1865-a65",
+     "name": "Roque Avallay",
+     "lineups_starting": 19,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-guzman-1865-a65",
+     "name": "Juan Guzmán",
+     "lineups_starting": 17,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "osvaldo-ruben-toriani-1865-a65",
+     "name": "Osvaldo Rubén Toriani",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 11,
+     "other_printed_forms": [
+      "Osvaldo Toriani"
+     ],
+     "born": null
+    },
+    {
+     "id": "luis-suarez-1865-a65",
+     "name": "Luis Suárez",
+     "lineups_starting": 11,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "tomas-rolan-1865-a65",
+     "name": "Tomás Rolan",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-zerillo-1865-a65",
+     "name": "Héctor Zerillo",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "vicente-de-la-mata-h-1865-a65",
+     "name": "Vicente De la Mata (h)",
+     "lineups_starting": 8,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-paflik-1865-a65",
+     "name": "José Paflik",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "dante-mircoli-1865-a65",
+     "name": "Dante Mírcoli",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-grudzien-1865-a65",
+     "name": "Juan Grudzien",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "enrique-esclavo-1865-a65",
+     "name": "Enrique Esclavo",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ruben-fernandez-1865-a65-2",
+     "name": "Rubén Fernández",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-mori-1865-a65",
+     "name": "Miguel Mori",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "eleazar-tercilla-1865-a65",
+     "name": "Eleazar Tercilla",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-salvio-1865-a65",
+     "name": "Raúl Salvio",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-decaria-1865-a65",
+     "name": "Raúl Decaría",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "felix-arambulo-1865-a65",
+     "name": "Félix Arámbulo",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "antonio-o-sastre-1865-a65",
+     "name": "Antonio O. Sastre",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-abellan-1865-a65",
+     "name": "Oscar Abellán",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Pavoni",
+    "Trucchia",
+    "Toriani"
+   ]
+  },
+  {
+   "club": "racing-club-avellaneda",
+   "afa_name": "RACING CLUB",
+   "men": [
+    {
+     "id": "roberto-perfumo-1865-a65",
+     "name": "Roberto Perfumo",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-martin-1865-a65",
+     "name": "Oscar Martín",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "agustin-mario-cejas-1865-a65",
+     "name": "Agustín Mario Cejas",
+     "lineups_starting": 8,
+     "lineups_sub": 1,
+     "as_field": 18,
+     "other_printed_forms": [
+      "Agustín Cejas"
+     ],
+     "born": null
+    },
+    {
+     "id": "jose-pastoriza-1865-a65",
+     "name": "José Pastoriza",
+     "lineups_starting": 27,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-carrizo-1865-a65",
+     "name": "Luis Carrizo",
+     "lineups_starting": 24,
+     "lineups_sub": 0,
+     "as_field": 3,
+     "other_printed_forms": [
+      "Luis Angel Carrizo"
+     ],
+     "born": null
+    },
+    {
+     "id": "luis-pentrelli-1865-a65",
+     "name": "Luis Pentrelli",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-cardenas-1865-a65",
+     "name": "Juan Cárdenas",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-rulli-1865-a65",
+     "name": "Juan Rulli",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-vidal-1865-a65",
+     "name": "Miguel Vidal",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-j-rodriguez-1865-a65",
+     "name": "Juan J. Rodríguez",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jaime-martinoli-1865-a65",
+     "name": "Jaime Martinoli",
+     "lineups_starting": 18,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-castillo-1865-a65",
+     "name": "Carlos Castillo",
+     "lineups_starting": 15,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alfio-basile-1865-a65",
+     "name": "Alfio Basile",
+     "lineups_starting": 13,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "benicio-ferreira-1865-a65",
+     "name": "Benicio Ferreira",
+     "lineups_starting": 12,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "norberto-anido-1865-a65",
+     "name": "Norberto Anido",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-vazquez-1865-a65",
+     "name": "José Vázquez",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "osvaldo-canadell-1865-a65",
+     "name": "Osvaldo Canadell",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "lazaro-bouzas-1865-a65",
+     "name": "Lázaro Bouzas",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ruben-diaz-1865-a65",
+     "name": "Rubén Díaz",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "angel-bargas-1865-a65",
+     "name": "Angel Bargas",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "manuel-caceres-1865-a65",
+     "name": "Manuel Cáceres",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "benedicto-baptista-1865-a65",
+     "name": "Benedicto Baptista",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-mesias-1865-a65",
+     "name": "Juan Mesías",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "antonio-szapiel-1865-a65",
+     "name": "Antonio Szapiel",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 3,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alfredo-cuervo-1865-a65",
+     "name": "Alfredo Cuervo",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-maria-tormo-1865-a65",
+     "name": "José María Tormo",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 2,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-ruiz-1865-a65",
+     "name": "Juan Ruíz",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ramon-vilanoba-1865-a65",
+     "name": "Ramón Vilanoba",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jorge-alberto-pepe-1865-a65",
+     "name": "Jorge Alberto Pepe",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Perfumo",
+    "Cejas"
+   ]
+  },
+  {
+   "club": "chacarita-juniors",
+   "afa_name": "CHACARITA JUNIORS",
+   "men": [
+    {
+     "id": "luis-leeb-1865-a65-2",
+     "name": "Luis Leeb",
+     "lineups_starting": 31,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-cordero-1865-a65",
+     "name": "Héctor Cordero",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [
+      "Héctor Jorge Cordero"
+     ],
+     "born": null
+    },
+    {
+     "id": "jesus-roldan-1865-a65",
+     "name": "Jesús Roldán",
+     "lineups_starting": 29,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "antonio-laginestra-1865-a65",
+     "name": "Antonio Laginestra",
+     "lineups_starting": 27,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "nestor-sanguinetti-1865-a65",
+     "name": "Néstor Sanguinetti",
+     "lineups_starting": 27,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "nestor-rambert-1865-a65",
+     "name": "Néstor Rambert",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jorge-ubaldo-traverso-1865-a65",
+     "name": "Jorge Ubaldo Traverso",
+     "lineups_starting": 4,
+     "lineups_sub": 2,
+     "as_field": 19,
+     "other_printed_forms": [
+      "Jorge Traverso"
+     ],
+     "born": null
+    },
+    {
+     "id": "roberto-blanco-1865-a65",
+     "name": "Roberto Blanco",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-ferro-1865-a65",
+     "name": "Carlos Ferro",
+     "lineups_starting": 23,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "angel-nardiello-1865-a65-2",
+     "name": "Angel Nardiello",
+     "lineups_starting": 22,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hernando-seijo-1865-a65",
+     "name": "Hernando Seijo",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "david-inigo-1865-a65",
+     "name": "David Iñigo",
+     "lineups_starting": 21,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "osvaldo-biaggio-1865-a65",
+     "name": "Osvaldo Biaggio",
+     "lineups_starting": 16,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alfredo-gil-1865-a65",
+     "name": "Alfredo Gil",
+     "lineups_starting": 16,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "conrado-rabbito-1865-a65",
+     "name": "Conrado Rabbito",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "andres-bertolotti-1865-a65",
+     "name": "Andrés Bertolotti",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "pedro-confesor-1865-a65",
+     "name": "Pedro Confesor",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alberto-yubatti-1865-a65",
+     "name": "Alberto Yubatti",
+     "lineups_starting": 6,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "romualdo-angel-oderigo-1865-a65",
+     "name": "Romualdo Angel Oderigo",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 6,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "rodolfo-almada-1865-a65",
+     "name": "Rodolfo Almada",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "norberto-messina-1865-a65",
+     "name": "Norberto Messina",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 2,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "oscar-maggiolo-1865-a65",
+     "name": "Oscar Maggiolo",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-antonio-gomez-1865-a65",
+     "name": "Raúl Antonio Gómez",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [],
+   "surname_only_repeats_folded": [
+    "Rambert",
+    "Seijo",
+    "Confesor",
+    "Rabbito",
+    "Nardiello",
+    "Laginestra",
+    "Traverso"
+   ]
+  },
+  {
+   "club": "newells-old-boys",
+   "afa_name": "NEWELL’S OLD BOYS",
+   "men": [
+    {
+     "id": "roberto-aguirre-1865-a65",
+     "name": "Roberto Aguirre",
+     "lineups_starting": 32,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alfredo-gironacci-1865-a65",
+     "name": "Alfredo Gironacci",
+     "lineups_starting": 30,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hernan-ramirez-1865-a65",
+     "name": "Hernán Ramírez",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "salvador-scoppa-1865-a65",
+     "name": "Salvador Scoppa",
+     "lineups_starting": 28,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "joao-cardoso-1865-a65",
+     "name": "Joao Cardoso",
+     "lineups_starting": 27,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "osvaldo-nemina-1865-a65",
+     "name": "Osvaldo Nemiña",
+     "lineups_starting": 26,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ruben-enrique-fiorio-1865-a65",
+     "name": "Rubén Enrique Fiorio",
+     "lineups_starting": 0,
+     "lineups_sub": 1,
+     "as_field": 25,
+     "other_printed_forms": [
+      "Rubén Fiorio"
+     ],
+     "born": null
+    },
+    {
+     "id": "luis-de-los-santos-1865-a65",
+     "name": "Luis De los Santos",
+     "lineups_starting": 25,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "daniel-musante-1865-a65",
+     "name": "Daniel Musante",
+     "lineups_starting": 22,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-belen-1865-a65",
+     "name": "Raúl Belén",
+     "lineups_starting": 22,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-ferrero-1865-a65",
+     "name": "José Ferrero",
+     "lineups_starting": 18,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "juan-sarrachini-1865-a65",
+     "name": "Juan Sarrachini",
+     "lineups_starting": 10,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "eladio-rodriguez-1865-a65",
+     "name": "Eladio Rodríguez",
+     "lineups_starting": 9,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "luis-oficialdegui-1865-a65",
+     "name": "Luis Oficialdegui",
+     "lineups_starting": 7,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-vargas-1865-a65",
+     "name": "Miguel Vargas",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-grassini-1865-a65",
+     "name": "Carlos Grassini",
+     "lineups_starting": 5,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "ricardo-vizzo-1865-a65",
+     "name": "Ricardo Vizzo",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "raul-soligo-1865-a65",
+     "name": "Raúl Soligo",
+     "lineups_starting": 4,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "angel-cabrera-1865-a65",
+     "name": "Angel Cabrera",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "segundo-molina-1865-a65",
+     "name": "Segundo Molina",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "roberto-carranza-1865-a65",
+     "name": "Roberto Carranza",
+     "lineups_starting": 3,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alfredo-colarte-1865-a65",
+     "name": "Alfredo Colarte",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "jose-romero-1865-a65",
+     "name": "José Romero",
+     "lineups_starting": 2,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "carlos-gomez-1865-a65",
+     "name": "Carlos Gómez",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "alberto-naveda-1865-a65",
+     "name": "Alberto Naveda",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "miguel-achaval-1865-a65",
+     "name": "Miguel Achával",
+     "lineups_starting": 1,
+     "lineups_sub": 0,
+     "as_field": 0,
+     "other_printed_forms": [],
+     "born": null
+    },
+    {
+     "id": "hector-pedro-eugenio-tocalli-1865-a65",
+     "name": "Héctor Pedro Eugenio Tocalli",
+     "lineups_starting": 0,
+     "lineups_sub": 0,
+     "as_field": 1,
+     "other_printed_forms": [],
+     "born": null
+    }
+   ],
+   "single_name_entries_not_staged": [
+    {
+     "printed": "Zucca",
+     "count": 28
+    }
+   ],
+   "surname_only_repeats_folded": [
+    "Gironacci",
+    "Sarrachini",
+    "Nemiña",
+    "Ferrero",
+    "Fiorio"
+   ]
+  }
+ ]
+}
