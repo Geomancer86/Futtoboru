@@ -1515,7 +1515,7 @@ public class MainGameMenuTable extends VisTable {
     // ---------------------------------------------------------------------------- POL-26: the stop line
 
     /** the line under the bar's buttons: why Continue stopped; a click opens the item (hidden when empty) */
-    private final VisLabel stopLine = new VisLabel();
+    private final VisLabel stopLine = new WrapLabel();
     private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisLabel> stopCell;
     private AutoAdvanceStop shownStop;
 
