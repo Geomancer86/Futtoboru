@@ -3,7 +3,7 @@
     90000,
     99999
   ],
-  "next": 90109,
+  "next": 90113,
   "ids": {
     "continent": {},
     "country": {},
@@ -114,7 +114,11 @@
       "frank-clark-1866": 90092,
       "noah-turner-1869": 90093,
       "arthur-thompson-1871": 90094,
-      "horace-baker-1866": 90095
+      "horace-baker-1866": 90095,
+      "carlos-altamira-1873": 90109,
+      "mario-weigandt-1872": 90110,
+      "fabricio-lloyd-1869": 90111,
+      "nicolas-comber-1870": 90112
     },
     "region": {},
     "season": {
@@ -165,5 +169,12 @@
     },
     "currency": {}
   },
-  "retired": {}
+  "retired": {
+    "person": [
+      "emanuel-johnson-1869",
+      "israel-smith-1870",
+      "jeremiah-robinson-1869",
+      "squire-hall-1873"
+    ]
+  }
 }

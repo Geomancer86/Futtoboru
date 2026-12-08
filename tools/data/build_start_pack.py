@@ -210,11 +210,17 @@ def merge_capacity_history(rec: dict, *others) -> dict:
 def in_pool(person: dict, pool_of=None) -> bool:
     """FIX-REUSE-POOL: both names of a generated man are still names of his country's pool (core/names, England's when
     the country has none; any decade, since the free men draw from a decade cut of the pool, not their birth decade).
-    A pool rebuild that bars a name (a sourced man's) makes a man holding it off-pool."""
-    pool = (pool_of or name_pool.load)(person.get("country") or name_pool.FALLBACK)
-    firsts = {n for d in pool["decades"] for n in d["firstNames"]}
-    lasts = {n for d in pool["decades"] for n in d["lastNames"]}
-    return person.get("firstName") in firsts and person.get("lastName") in lasts
+    A pool rebuild that bars a name (a sourced man's) makes a man holding it off-pool. FIX-BUILD-STABLE (D31): a man
+    drawn before his country had a pool of its own was drawn from England's (name_pool.load's fallback, the 1893
+    Argentine clubs' British-named fillers): England's pool counts for him too, so a no-change rebuild keeps him."""
+    load = pool_of or name_pool.load
+    for c in dict.fromkeys((person.get("country") or name_pool.FALLBACK, name_pool.FALLBACK)):
+        pool = load(c)
+        firsts = {n for d in pool["decades"] for n in d["firstNames"]}
+        lasts = {n for d in pool["decades"] for n in d["lastNames"]}
+        if person.get("firstName") in firsts and person.get("lastName") in lasts:
+            return True
+    return False
 
 
 def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_people: dict, prev_generated: set,
@@ -241,6 +247,24 @@ def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_peop
             if pid in (old.get(k) or {}):
                 out[k][pid] = old[k][pid]
     return out
+
+
+def reserved_ids(prev_free_ids: list, prev_people: dict, prev_generated: set) -> set:
+    """Ids a squad top-up never draws. PACK-98: the free men the last build drew keep their ids (FIX-BUILD-CHURN); the
+    1898-99 pack churned 37 men a rebuild while they were not reserved (a top-up drew a free man's id, the free list
+    shifted, its men retired and were redrawn). FIX-BUILD-STABLE (D31): nor the id of any man the last build generated
+    (a later club reuses him, or he is retired: either way his id is not free; same seeds would draw him twice)."""
+    out = {i for i in prev_free_ids if isinstance(i, str)} | {i.lower() for i in prev_free_ids if isinstance(i, str)}
+    return out | {r["id"] for low, r in prev_people.items() if low in prev_generated} | set(prev_generated)
+
+
+def held_to_keep(held: dict, ids_doc, elsewhere: dict) -> list:
+    """FIX-BUILD-STABLE (D31): (kind, id) of the clubs, grounds and competitions a start pack held and numbered that no
+    other pack holds: they stay on a rebuild although the season does not name them (later packs lean on them), so the
+    sourced-records guard never refuses the rebuild. People are not kept here (a man no squad needs is retired)."""
+    numbered = ((ids_doc or {}).get("ids") or {}) if isinstance(ids_doc, dict) else {}
+    return [(kind, rid) for kind, recs in held.items() if kind != "person" for rid in recs
+            if rid in (numbered.get(kind) or {}) and rid not in (elsewhere.get(kind) or set())]
 
 
 def free_agents(season: str, league: set, taken: set, root: Path, staging: Path, prev: list | None = None) -> list:
@@ -866,7 +890,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         raise SystemExit(f"no staged season `{season}`")
     out = root / pack
     # PACK-98: a start pack that gains an edition naming a club a later pack holds takes the record over, like a follow-on
-    extend_start = not follow_on and not only_country
+    extend_start = not follow_on  # FIX-BUILD-STABLE: a country start pack too (Argentina 1893 takes the 1894 entrant St Andrew's over from season-1891)
     kept_ids = _read(out / "ids.json")
     old_manifest = _read(out / "pack.json") or {}  # ARG-PLAY-8b: its hand-written D61 fields survive the rebuild
     prev_generated = {r["id"].lower() for r in _read(out / "people.json") or []  # REBUILD65: the pack's own fillers
@@ -874,6 +898,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     # PROMO-91 (D31): a rebuilt follow-on pack keeps the records it already held (moved in from a later pack on its first
     # build, PACK-90): they are no longer in the later pack, so without this a rebuild lost them (Burton Swifts, Bury)
     prev, prev_text = {}, {}
+    held_own = {kind: {r["id"]: r for r in _read(out / fname) or [] if isinstance(r, dict) and r.get("id")}
+                for kind, fname in promote_season.KIND_FILE.items() if kind != "person"}  # FIX-BUILD-STABLE
     keep_prev = follow_on or bool(only_country)  # START65-07: a rebuilt country start pack keeps its held records too
     prev_hist = _read(out / "seasons" / season / "history.json") if keep_prev else None
     prev_results = _read(out / "seasons" / season / "results.json") if keep_prev else None
@@ -1025,6 +1051,19 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     for recs in results.values():
         for r in recs:
             need["club"].update((r["home"], r["away"]))
+    if not follow_on:
+        # FIX-BUILD-STABLE (D31): a numbered club, ground or competition a start pack holds stays although its season does
+        # not name it: later packs lean on it (C2-18c put the 1965 Argentine B/C/D, Metropolitano and Nacional
+        # competitions in season-1893, the first pack with Argentina's league). One another pack holds is that pack's.
+        # People are squad men: a man no squad needs is retired (a filler) or refused (a sourced man) below.
+        elsewhere = {k: set() for k in promote_season.KIND_FILE}
+        for p_ in root.iterdir():
+            if p_.is_dir() and p_.name != pack:
+                for kind, fname in promote_season.KIND_FILE.items():
+                    elsewhere[kind] |= {r.get("id") for r in _read(p_ / fname) or [] if isinstance(r, dict)}
+        for kind, rid in held_to_keep(held_own, kept_ids, elsewhere):
+            need.setdefault(kind, set()).add(rid)
+            later.setdefault(kind, {}).setdefault(rid, (out, held_own[kind][rid]))  # not staged: stays as held
     added = {k: [] for k in promote_season.KIND_FILE}
     moved = {k: set() for k in promote_season.KIND_FILE}
     missing = []
@@ -1076,8 +1115,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     on_start = registered(squads, start)
     taken = other_packs_people(root, pack) | {r["id"] for r in added["person"]}
     taken |= {r.get("id") for r in _read(staging / "people.json") or [] if isinstance(r, dict)}
-    # PACK-98: the free men the last build drew keep their ids (FIX-BUILD-CHURN), so a squad top-up never draws the same one
-    taken |= {i for i in prev_free_ids if isinstance(i, str)} | {i.lower() for i in prev_free_ids if isinstance(i, str)}
+    taken |= reserved_ids(prev_free_ids, prev_people, prev_generated)
     # REBUILD65: a retired id (this pack's kept registry or any other pack's) is never drawn again for a generated man
     for reg_ in [kept_ids] + [_read(p_ / "ids.json") for p_ in root.iterdir() if p_.is_dir() and p_.name != pack]:
         if isinstance(reg_, dict):
@@ -1090,13 +1128,18 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     comps.update({r["id"]: r for r in _read(core / "competitions.json") or [] if isinstance(r, dict) and r.get("id")})
     league = league_clubs(season_rec, comps)
     low = thinnest(squads, start, opening_day(season_rec, start))
+    squad_floor = gen_fill.squad_target(old_manifest) if "squadTarget" in old_manifest else XI
     generated = []
     staged_ids = {r.get("id", "").lower() for r in _read(staging / "people.json") or [] if isinstance(r, dict)}
     for sq in squads:
         for f in STRIP:
             sq.pop(f, None)
         club = sq["club"]
-        target = max(XI, minimum_squad(contracts, club, club in league))
+        # FIX-BUILD-STABLE (D31): fill_pack_squads topped the 1890/1891/1893 packs up to their `squadTarget` (16) after
+        # the build: a squad the last build held at up to that size keeps it, so a rebuild keeps those fillers
+        prev_row = next((r for r in prev_squads if r.get("club") == club), None) or {}
+        floor = min(squad_floor, len(prev_row.get("players") or []))
+        target = max(XI, minimum_squad(contracts, club, club in league), floor)
         # sourced moves out in the close season (and the men a club signs back) are history: top up so the squad
         # holds `target` at its thinnest day between the start and the first League Saturday
         need = target - low[club]

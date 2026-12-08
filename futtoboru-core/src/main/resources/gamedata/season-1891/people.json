@@ -379,19 +379,6 @@
     "notes": "Generated man for old-caledonians 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "jonas-edwards-1868",
-    "firstName": "Jonas",
-    "lastName": "Edwards",
-    "born": "1868",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "jacob-harris-1866",
     "firstName": "Jacob",
     "lastName": "Harris",
@@ -574,6 +561,19 @@
     "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "duncan-paflik-1869",
+    "firstName": "Duncan",
+    "lastName": "Paflik",
+    "born": "1869",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "robert-davies-1868",
     "firstName": "Robert",
     "lastName": "Davies",
@@ -613,19 +613,6 @@
     "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "griffith-james-1864",
-    "firstName": "Griffith",
-    "lastName": "James",
-    "born": "1864",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "leonard-turner-1868",
     "firstName": "Leonard",
     "lastName": "Turner",
@@ -652,36 +639,10 @@
     "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "squire-moore-1871",
-    "firstName": "Squire",
-    "lastName": "Moore",
-    "born": "1871",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "isaac-jones-1866",
     "firstName": "Isaac",
     "lastName": "Jones",
     "born": "1866",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "griffith-martin-1859",
-    "firstName": "Griffith",
-    "lastName": "Martin",
-    "born": "1859",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -743,19 +704,6 @@
     "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "israel-phillips-1866",
-    "firstName": "Israel",
-    "lastName": "Phillips",
-    "born": "1866",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "dennis-evans-1865",
     "firstName": "Dennis",
     "lastName": "Evans",
@@ -772,6 +720,58 @@
     "id": "wilson-hill-1864",
     "firstName": "Wilson",
     "lastName": "Hill",
+    "born": "1864",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "john-barrios-1864",
+    "firstName": "John",
+    "lastName": "Barrios",
+    "born": "1864",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "haroldo-mackeon-1871",
+    "firstName": "Haroldo",
+    "lastName": "Mackeon",
+    "born": "1871",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bautista-rossi-1859",
+    "firstName": "Bautista",
+    "lastName": "Rossi",
+    "born": "1859",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfredo-mallen-1864",
+    "firstName": "Alfredo",
+    "lastName": "Mallen",
     "born": "1864",
     "country": "argentina",
     "confidence": "placeholder",
@@ -951,19 +951,6 @@
     "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "jonas-griffiths-1869",
-    "firstName": "Jonas",
-    "lastName": "Griffiths",
-    "born": "1869",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "frederic-clarke-1866",
     "firstName": "Frederic",
     "lastName": "Clarke",
@@ -981,6 +968,19 @@
     "firstName": "Peter",
     "lastName": "Hughes",
     "born": "1867",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "frank-orion-1866",
+    "firstName": "Frank",
+    "lastName": "Orión",
+    "born": "1866",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,

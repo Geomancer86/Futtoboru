@@ -207,7 +207,6 @@
     "club": "buenos-aires-and-rosario-railway",
     "players": [
       "frederick-archer-1865",
-      "jonas-edwards-1868",
       "jacob-harris-1866",
       "samuel-cook-1870",
       "alfred-watson-1868",
@@ -221,15 +220,12 @@
       "roger-thompson-1871",
       "lawrence-lee-1867",
       "josiah-thompson-1865",
-      "joseph-shaw-1865"
+      "joseph-shaw-1865",
+      "duncan-paflik-1869"
     ],
     "notes": "Only the league's top scorer is named. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893 (RSSSF prints only 'Campana' as the club's venue). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "buenos-aires-and-rosario-railway-ground",
     "positions": {
-      "jonas-edwards-1868": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "jacob-harris-1866": {
         "position": "half-back",
         "source": "placeholder"
@@ -286,17 +282,16 @@
         "position": "inside-right",
         "source": "placeholder"
       },
+      "duncan-paflik-1869": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
       "frederick-archer-1865": {
         "position": "goalkeeper",
         "source": "placeholder"
       }
     },
     "ratings": {
-      "jonas-edwards-1868": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "jacob-harris-1866": {
         "tier": 3,
         "roles": [],
@@ -366,6 +361,11 @@
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "duncan-paflik-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
     "balance": 30
@@ -377,19 +377,19 @@
       "robert-davies-1868",
       "thomas-williams-1869",
       "philip-cook-1864",
-      "griffith-james-1864",
       "leonard-turner-1868",
       "tom-brown-1870",
-      "squire-moore-1871",
       "isaac-jones-1866",
-      "griffith-martin-1859",
       "edmund-griffiths-1866",
       "walter-thompson-1872",
       "lawrence-shaw-1867",
       "morgan-hill-1863",
-      "israel-phillips-1866",
       "dennis-evans-1865",
-      "wilson-hill-1864"
+      "wilson-hill-1864",
+      "john-barrios-1864",
+      "haroldo-mackeon-1871",
+      "bautista-rossi-1859",
+      "alfredo-mallen-1864"
     ],
     "notes": "ARG-PLAY-7: no man of the 1891 Buenos Aires F.C. is named on the cited pages; its home is given as Flores Old Ground (en Wikipedia 1891 season). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -405,10 +405,6 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "griffith-james-1864": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "leonard-turner-1868": {
         "position": "inside-right",
         "source": "placeholder"
@@ -417,16 +413,8 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "squire-moore-1871": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "isaac-jones-1866": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "griffith-martin-1859": {
-        "position": "inside-left",
         "source": "placeholder"
       },
       "edmund-griffiths-1866": {
@@ -445,16 +433,28 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "israel-phillips-1866": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "dennis-evans-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
       "wilson-hill-1864": {
         "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-barrios-1864": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "haroldo-mackeon-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bautista-rossi-1859": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "alfredo-mallen-1864": {
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
@@ -474,11 +474,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "griffith-james-1864": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "leonard-turner-1868": {
         "tier": 2,
         "roles": [],
@@ -489,17 +484,7 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "squire-moore-1871": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "isaac-jones-1866": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "griffith-martin-1859": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -524,11 +509,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "israel-phillips-1866": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "dennis-evans-1865": {
         "tier": 3,
         "roles": [],
@@ -536,6 +516,26 @@
       },
       "wilson-hill-1864": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "john-barrios-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "haroldo-mackeon-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bautista-rossi-1859": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alfredo-mallen-1864": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -559,9 +559,9 @@
       "abraham-bennett-1869",
       "peter-parker-1871",
       "tom-turner-1865",
-      "jonas-griffiths-1869",
       "frederic-clarke-1866",
-      "peter-hughes-1867"
+      "peter-hughes-1867",
+      "frank-orion-1866"
     ],
     "notes": "ARG-PLAY-7: no man of Belgrano F.C. is named on the cited pages; its field Highfield (en Wikipedia 1891 season). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -617,16 +617,16 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "jonas-griffiths-1869": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "frederic-clarke-1866": {
         "position": "right-wing",
         "source": "placeholder"
       },
       "peter-hughes-1867": {
         "position": "inside-right",
+        "source": "placeholder"
+      },
+      "frank-orion-1866": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -696,17 +696,17 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "jonas-griffiths-1869": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "frederic-clarke-1866": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "peter-hughes-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "frank-orion-1866": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"

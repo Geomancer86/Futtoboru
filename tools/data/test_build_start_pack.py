@@ -751,3 +751,65 @@ def test_a_rebuild_keeps_hand_added_fields_of_grounds_and_the_season_record(tmp_
     assert season["companions"] == ["y"] and season["rollover"] == "06-01"
     assert season["name"] == "New" and season["calendar"]["league"] == {"founding": "04-17", "opens": "08-28"}
     assert season["calendar"]["cups"] == [{"id": "c", "note": "kept"}]
+
+
+def test_a_squad_top_up_never_draws_a_last_build_free_man_or_filler(tmp_path):
+    """FIX-BUILD-STABLE (bug 1, 1898-99 churned 37 men a rebuild): the ids of the last build's free men and generated men
+    are reserved, so the second build's draws (same seeds) cannot take one and the second build is a no-op."""
+    prev_people = {"ann-roe-1870": {"id": "Ann-Roe-1870", "generated": True}, "real-1860": {"id": "real-1860"}}
+    got = bsp.reserved_ids(["Free-Man-1871"], prev_people, {"ann-roe-1870"})
+    assert {"Free-Man-1871", "free-man-1871", "Ann-Roe-1870", "ann-roe-1870"} <= got and "real-1860" not in got
+    staging = tmp_path / "staging"
+    (staging / "seasons" / "1898-99").mkdir(parents=True)
+    (staging / "clubs.json").write_text(json.dumps([{"id": "tiny-fc", "country": "england"}]), encoding="utf-8")
+    (staging / "people.json").write_text("[]", encoding="utf-8")
+    first = bsp._fill({"club": "tiny-fc", "players": []}, "1898-99", 5, staging, set())["people"]
+    again = bsp._fill({"club": "tiny-fc", "players": []}, "1898-99", 5, staging, set())["people"]
+    assert [p["id"] for p in again] == [p["id"] for p in first], "same seed, same draw: why the ids must be reserved"
+    prev = {p["id"].lower(): p for p in first}
+    later = bsp._fill({"club": "tiny-fc", "players": []}, "1898-99", 5, staging,
+                      bsp.reserved_ids([], prev, set(prev)))["people"]
+    assert not {p["id"] for p in later} & {p["id"] for p in first}
+
+
+def test_a_start_pack_keeps_its_numbered_records_its_season_does_not_name():
+    """FIX-BUILD-STABLE (bug 2): season-1893 holds the 1965 Argentine B/C/D, Metropolitano and Nacional competitions
+    (C2-18c, numbered there); its rebuild keeps them (the guard refused it: '5 numbered sourced records left the pack').
+    A record another pack holds, an unnumbered one and a person are not kept by this rule."""
+    held = {"competition": {"argentine-primera-b": {}, "argentine-nacional": {}, "loose": {}, "elsewhere-cup": {}},
+            "club": {"st-andrews": {}}, "person": {"gen-1870": {}}}
+    ids = {"ids": {"competition": {"argentine-primera-b": 1, "argentine-nacional": 2, "elsewhere-cup": 3},
+                   "club": {"st-andrews": 4}, "person": {"gen-1870": 5}}}
+    got = bsp.held_to_keep(held, ids, {"competition": {"elsewhere-cup"}, "club": set()})
+    assert sorted(got) == [("club", "st-andrews"), ("competition", "argentine-nacional"),
+                           ("competition", "argentine-primera-b")]
+    shipped = validate.DEFAULT_ROOT / "season-1893"
+    comps = {c["id"] for c in json.loads((shipped / "competitions.json").read_text(encoding="utf-8"))}
+    assert {"argentine-primera-b", "argentine-primera-c", "argentine-primera-d", "argentine-metropolitano",
+            "argentine-nacional"} <= comps
+
+
+def test_a_staged_next_year_calendar_note_and_rollover_reach_the_pack(tmp_path):
+    """FIX-BUILD-STABLE (bug 3): ER66-06b's note (and the 1 January rollover) live in staging seasons/1966, so the
+    season-1965 rebuild writes them instead of overwriting the hand edit."""
+    (tmp_path / "seasons" / "1966").mkdir(parents=True)
+    (tmp_path / "seasons" / "1966" / "season.json").write_text(json.dumps(
+        {"id": "1966", "countryCalendars": [{"country": "argentina", "notes": "ER66-06b: 1 January", "rollover": "01-01"},
+                                            {"country": "chile", "notes": "other"}], "editions": []}), encoding="utf-8")
+    rec = bsp.next_calendar_season("1965", tmp_path, ["argentina"], {})
+    assert rec["countryCalendars"] == [{"country": "argentina", "notes": "ER66-06b: 1 January", "rollover": "01-01"}]
+    staged = json.loads((bsp.DEFAULT_STAGING / "seasons" / "1966" / "season.json").read_text(encoding="utf-8"))
+    arg = next(c for c in staged["countryCalendars"] if c["country"] == "argentina")
+    assert "ER66-06b" in arg["notes"] and arg["rollover"] == "01-01"
+    shipped = json.loads((validate.DEFAULT_ROOT / "season-1965" / "seasons" / "1966" / "season.json").read_text(encoding="utf-8"))
+    assert shipped["countryCalendars"][0]["notes"] == arg["notes"]
+
+
+def test_in_pool_accepts_a_man_drawn_from_englands_fallback_pool():
+    """FIX-BUILD-STABLE: the 1893 Argentine fillers were drawn from England's pool before Argentina had one; they stay."""
+    pools = {"argentina": {"decades": [{"firstNames": {"Juan": 1}, "lastNames": {"Perez": 1}}]},
+             "england": {"decades": [{"firstNames": {"William": 1}, "lastNames": {"Thompson": 1}}]}}
+    assert bsp.in_pool({"firstName": "William", "lastName": "Thompson", "country": "argentina"}, pools.get)
+    assert bsp.in_pool({"firstName": "Juan", "lastName": "Perez", "country": "argentina"}, pools.get)
+    assert not bsp.in_pool({"firstName": "Zed", "lastName": "Thompson", "country": "argentina"}, pools.get)
+    assert bsp.fill_squad.slug("Felipe García") == "felipe-garcia"

@@ -3,7 +3,7 @@
     830000,
     839999
   ],
-  "next": 830092,
+  "next": 830098,
   "ids": {
     "continent": {},
     "country": {},
@@ -105,7 +105,13 @@
       "william-keay-1871": 830088,
       "robert-wark-1865": 830089,
       "billy-sharp-1866": 830090,
-      "tommy-andrews-1870": 830091
+      "tommy-andrews-1870": 830091,
+      "duncan-paflik-1869": 830092,
+      "john-barrios-1864": 830093,
+      "haroldo-mackeon-1871": 830094,
+      "bautista-rossi-1859": 830095,
+      "alfredo-mallen-1864": 830096,
+      "frank-orion-1866": 830097
     },
     "region": {},
     "season": {
@@ -150,7 +156,13 @@
       "amos-king-1867",
       "andrew-edwards-1862",
       "anthony-brown-1867",
-      "isaiah-brown-1865"
+      "griffith-james-1864",
+      "griffith-martin-1859",
+      "isaiah-brown-1865",
+      "israel-phillips-1866",
+      "jonas-edwards-1868",
+      "jonas-griffiths-1869",
+      "squire-moore-1871"
     ]
   }
 }

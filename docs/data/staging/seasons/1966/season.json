@@ -269,7 +269,8 @@
         ],
         "notes": "Matches mostly on Sundays, with some Wednesday, Thursday, Friday and Saturday dates printed; no no-match day is printed."
       },
-      "notes": "Calendar-year season: label 1966, every month in the start year (inverted)."
+      "notes": "Calendar-year season: label 1966, every month in the start year (inverted). ER66-06b (D31): the season turns on 1 January as 1965 does (without it the 1966 season ran on to 1 May 1967 and 1967 was never made).",
+      "rollover": "01-01"
     }
   ],
   "editions": [

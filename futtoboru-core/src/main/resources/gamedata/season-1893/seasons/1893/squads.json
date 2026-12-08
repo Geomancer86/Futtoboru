@@ -19,58 +19,9 @@
       "herbert-morris-1869",
       "owen-ward-1866"
     ],
-    "notes": "The 1893 champion squad as given in the Spanish Lomas Athletic article (12 names incl. W. Leslie, top scorer; coach A. Leslie not entered), https://es.wikipedia.org/wiki/Lomas_Athletic_Club R-802: ground for 1893 from the Fulbopedia 1893 season page ('Campo de juego en la Av. Meeks entre Italia y Loria'; Lomas home matches listed there) https://fulbopedia.miraheze.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893 ; en Wikipedia has the club on 'a field two blocks from the railway station' from 1892 to 1897 (https://en.wikipedia.org/wiki/Lomas_Athletic_Club), not reconciled with the Meeks address. No further 1893 names found (es Wikipedia 12 names; en, it, es season pages, RSSSF, launion.com.ar and eldiariosur.com print none). START-89b: balance 30 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "The 1893 champion squad as given in the Spanish Lomas Athletic article (12 names incl. W. Leslie, top scorer; coach A. Leslie not entered), https://es.wikipedia.org/wiki/Lomas_Athletic_Club R-802: ground for 1893 from the Fulbopedia 1893 season page ('Campo de juego en la Av. Meeks entre Italia y Loria'; Lomas home matches listed there) https://fulbopedia.miraheze.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893 ; en Wikipedia has the club on 'a field two blocks from the railway station' from 1892 to 1897 (https://en.wikipedia.org/wiki/Lomas_Athletic_Club), not reconciled with the Meeks address. No further 1893 names found (es Wikipedia 12 names; en, it, es season pages, RSSSF, launion.com.ar and eldiariosur.com print none). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "lomas-athletic-field",
-    "balance": 30,
     "positions": {
-      "bridge-lomas-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "bridger-lomas-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "buchanan-lomas-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "rath-lomas-1865": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "cowes-lomas-1865": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "frederick-henry-jacobs-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "reynolds-lomas-1865": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "carter-lomas-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "leslie-lomas-1865": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "william-leslie-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "anderson-lomas-1865": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "nobili-lomas-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "lawrence-shaw-1872": {
         "position": "full-back",
         "source": "placeholder"
@@ -84,6 +35,54 @@
         "source": "placeholder"
       },
       "owen-ward-1866": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "bridge-lomas-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "bridger-lomas-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "buchanan-lomas-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "rath-lomas-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "cowes-lomas-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "frederick-henry-jacobs-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "reynolds-lomas-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "carter-lomas-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "leslie-lomas-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-leslie-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "anderson-lomas-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "nobili-lomas-1865": {
         "position": "inside-right",
         "source": "placeholder"
       }
@@ -109,7 +108,8 @@
         "roles": [],
         "source": "generated D65: placeholder band (RAT-02)"
       }
-    }
+    },
+    "balance": 30
   },
   {
     "club": "flores-athletic",
@@ -214,8 +214,7 @@
         "position": "full-back",
         "source": "placeholder"
       }
-    },
-    "ratings": {}
+    }
   },
   {
     "club": "quilmes-club",
@@ -234,30 +233,46 @@
       "william-thompson-1861",
       "arthur-clarke-1870",
       "christopher-hughes-1867",
-      "israel-smith-1870",
-      "harry-harrison-1870"
+      "harry-harrison-1870",
+      "carlos-altamira-1873"
     ],
-    "notes": "Quilmes Club XI v Flores, 23 Apr 1893 (4-2), surnames only, The Standard 30 Apr 1893 via CIHF bulletin 41 note 30: Fothergill; Penman, Francis (capt); Tucker, Wilson, Moffatt; Lamont, Moffatt, Muir, Beaumont, Morgan. R-802: ground from the Fulbopedia 1893 season page (Quilmes Old Ground, matches v Railway 7 May and v Flores 18 Jun) https://fulbopedia.miraheze.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893 . CIHF bulletin 41 also prints 'en Quilmes' for the 20 Aug match and a new field near the railway station from Oct 1893 (not named, not staged). The Standard 7 May and 20 Aug 1893 line-ups are elided in the bulletin: no men added. START-89b: balance 30 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "Quilmes Club XI v Flores, 23 Apr 1893 (4-2), surnames only, The Standard 30 Apr 1893 via CIHF bulletin 41 note 30: Fothergill; Penman, Francis (capt); Tucker, Wilson, Moffatt; Lamont, Moffatt, Muir, Beaumont, Morgan. R-802: ground from the Fulbopedia 1893 season page (Quilmes Old Ground, matches v Railway 7 May and v Flores 18 Jun) https://fulbopedia.miraheze.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893 . CIHF bulletin 41 also prints 'en Quilmes' for the 20 Aug match and a new field near the railway station from Oct 1893 (not named, not staged). The Standard 7 May and 20 Aug 1893 line-ups are elided in the bulletin: no men added. START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "quilmes-old-ground",
     "positions": {
       "william-thompson-1861": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "fothergill-quilmes-1865": {
+      "arthur-clarke-1870": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "penman-quilmes-1865": {
+      "christopher-hughes-1867": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "francis-quilmes-1865": {
+      "harry-harrison-1870": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "carlos-altamira-1873": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "fothergill-quilmes-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "penman-quilmes-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
+      "francis-quilmes-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
       "tucker-quilmes-1865": {
-        "position": "inside-right",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "wilson-quilmes-1865": {
@@ -265,15 +280,15 @@
         "source": "placeholder"
       },
       "moffatt-i-quilmes-1865": {
-        "position": "centre-forward",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "alec-lamont-1865": {
-        "position": "full-back",
+        "position": "goalkeeper",
         "source": "placeholder"
       },
       "moffatt-ii-quilmes-1865": {
-        "position": "inside-left",
+        "position": "full-back",
         "source": "placeholder"
       },
       "muir-quilmes-1865": {
@@ -285,23 +300,7 @@
         "source": "placeholder"
       },
       "morgan-quilmes-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "arthur-clarke-1870": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "christopher-hughes-1867": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "israel-smith-1870": {
         "position": "right-wing",
-        "source": "placeholder"
-      },
-      "harry-harrison-1870": {
-        "position": "inside-right",
         "source": "placeholder"
       }
     },
@@ -321,15 +320,15 @@
         "roles": [],
         "source": "generated D65: placeholder band (RAT-02)"
       },
-      "israel-smith-1870": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D65: placeholder band (RAT-02)"
-      },
       "harry-harrison-1870": {
         "tier": 3,
         "roles": [],
         "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "carlos-altamira-1873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
     "balance": 30
@@ -340,9 +339,7 @@
     "players": [
       "juan-mckechnie-1865",
       "sam-wilson-1873",
-      "jeremiah-robinson-1869",
       "jonathan-hall-1873",
-      "emanuel-johnson-1869",
       "rowland-carter-1872",
       "wilson-robinson-1870",
       "francis-johnson-1871",
@@ -353,24 +350,18 @@
       "rees-hill-1868",
       "nathaniel-thomas-1867",
       "andrew-cook-1865",
-      "jonah-phillips-1871"
+      "jonah-phillips-1871",
+      "mario-weigandt-1872",
+      "fabricio-lloyd-1869"
     ],
-    "notes": "R-802: only one man tied to 1893: Juan McKechnie, goalkeeper of the school team 1891-94 (https://en.wikipedia.org/wiki/Alumni_Athletic_Club). No 1893 line-up is printed anywhere reachable (RSSSF, en/es Wikipedia season and Alumni pages, Fulbopedia). Ground: RSSSF prints Lomas 11-0 English High School of 29 Jun 1893 at the school's ground (https://www.rsssf.org/tablesa/arg1893.html). Short of the 11 minimum. START-89b: balance 30 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "R-802: only one man tied to 1893: Juan McKechnie, goalkeeper of the school team 1891-94 (https://en.wikipedia.org/wiki/Alumni_Athletic_Club). No 1893 line-up is printed anywhere reachable (RSSSF, en/es Wikipedia season and Alumni pages, Fulbopedia). Ground: RSSSF prints Lomas 11-0 English High School of 29 Jun 1893 at the school's ground (https://www.rsssf.org/tablesa/arg1893.html). Short of the 11 minimum. START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
       "sam-wilson-1873": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "jeremiah-robinson-1869": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "jonathan-hall-1873": {
         "position": "right-wing",
-        "source": "placeholder"
-      },
-      "emanuel-johnson-1869": {
-        "position": "inside-right",
         "source": "placeholder"
       },
       "rowland-carter-1872": {
@@ -401,10 +392,6 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "juan-mckechnie-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "rees-hill-1868": {
         "position": "full-back",
         "source": "placeholder"
@@ -420,6 +407,18 @@
       "jonah-phillips-1871": {
         "position": "inside-right",
         "source": "placeholder"
+      },
+      "mario-weigandt-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "fabricio-lloyd-1869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "juan-mckechnie-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -428,18 +427,8 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "jeremiah-robinson-1869": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "jonathan-hall-1873": {
         "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "emanuel-johnson-1869": {
-        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
@@ -497,6 +486,16 @@
         "tier": 3,
         "roles": [],
         "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "mario-weigandt-1872": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "fabricio-lloyd-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
     "balance": 30
@@ -511,7 +510,6 @@
       "albert-hill-1865",
       "frank-cook-1872",
       "frank-clark-1867",
-      "squire-hall-1873",
       "amos-brown-1865",
       "leonard-harris-1869",
       "paul-jones-1867",
@@ -519,10 +517,11 @@
       "frank-clark-1866",
       "noah-turner-1869",
       "arthur-thompson-1871",
-      "horace-baker-1866"
+      "horace-baker-1866",
+      "nicolas-comber-1870"
     ],
     "ground": "buenos-aires-and-rosario-railway-ground",
-    "notes": "PACK-AR93: no 1893 Railway player is printed (RSSSF, en/es Wikipedia season pages name none); the start pack fills the eleven with generated men (D65). generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893. START-89b: balance 30 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "notes": "PACK-AR93: no 1893 Railway player is printed (RSSSF, en/es Wikipedia season pages name none); the start pack fills the eleven with generated men (D65). generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893. START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
       "george-james-1870": {
         "position": "goalkeeper",
@@ -550,10 +549,6 @@
       },
       "frank-clark-1867": {
         "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "squire-hall-1873": {
-        "position": "full-back",
         "source": "placeholder"
       },
       "amos-brown-1865": {
@@ -586,6 +581,10 @@
       },
       "horace-baker-1866": {
         "position": "inside-right",
+        "source": "placeholder"
+      },
+      "nicolas-comber-1870": {
+        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -625,11 +624,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "squire-hall-1873": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "amos-brown-1865": {
         "tier": 2,
         "roles": [],
@@ -669,6 +663,11 @@
         "tier": 2,
         "roles": [],
         "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "nicolas-comber-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
     },
     "balance": 30
