@@ -100,6 +100,10 @@ DECIDED_CHAIRMEN = {
                           "the 1961-73 span is coarse"},
 }
 
+# MGR-DECIDED: the same for managers (club id -> {"name": as printed, "reason"}). EMPTY: any club with two different men
+# proven in post on the opening day and no entry here keeps its generated placeholder and records both rows.
+DECIDED_MANAGERS = {}
+
 
 def conflicting(rows: list) -> list:
     """The rows that each prove a man in post on the opening day: two or more DIFFERENT men are a conflict (two
@@ -109,12 +113,12 @@ def conflicting(rows: list) -> list:
 
 
 def pick(rows: list, club: str = None, chairman: bool = False):
-    """(row or None, note or None) for one club's rows: the man in post on the opening day. For a chairman, two rows
-    that both prove it are a conflict: only DECIDED_CHAIRMEN picks one, else None (the generated placeholder stays)."""
+    """(row or None, note or None) for one club's rows: the man in post on the opening day. Two rows
+    that both prove it are a conflict: only DECIDED_CHAIRMEN / DECIDED_MANAGERS pick one, else None (the generated placeholder stays)."""
     st_ = [(r, status(r)) for r in rows]
     yes = [r for r, s in st_ if s == "yes"]
-    if len(conflicting(rows)) > 1 and chairman:
-        d = DECIDED_CHAIRMEN.get(club)
+    if len(conflicting(rows)) > 1:
+        d = (DECIDED_CHAIRMEN if chairman else DECIDED_MANAGERS).get(club)
         chosen = [r for r in yes if d and printed(r) == d["name"]]
         return (chosen[0], None) if chosen else (None, None)
     if yes:
@@ -243,8 +247,9 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                        "confidence": row.get("confidence", "single-source")}
                 if note:
                     src["ambiguity"] = note
-                if post == "chairman" and club in DECIDED_CHAIRMEN and len(conflicting(rows)) > 1:
-                    src["decided"] = DECIDED_CHAIRMEN[club]["reason"]
+                decided = DECIDED_CHAIRMEN if post == "chairman" else DECIDED_MANAGERS
+                if club in decided and len(conflicting(rows)) > 1:
+                    src["decided"] = decided[club]["reason"]
                     src["conflictRows"] = [{"name": printed(r), "from": r.get("from"), "to": r.get("to"), "sources": list(r["source"])}
                                            for r in conflicting(rows) if printed(r) != printed(row)]
                 if row.get("caveat"):  # H06-DATA: the researcher's or PM's caveat on the row (unverified, a conflict, ...)
@@ -291,7 +296,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                                               f"start (the club's staff anchor puts him in on that day). Birth year estimated {born2}: "
                                               f"placeholder (D30) ({TAG}).", list(r2["source"]), False))
                     src["laterChairman"] = {"from": r2.get("from"), "name": printed(r2), "sources": list(r2["source"])}
-                if post == "chairman" and len(conflicting(rows)) > 1:  # both rows recorded, neither man set
+                if len(conflicting(rows)) > 1:  # both rows recorded, neither man set
                     src["conflict"] = [{"name": printed(r), "from": r.get("from"), "to": r.get("to"), "sources": list(r["source"])}
                                        for r in conflicting(rows)]
                 if secretary:
@@ -316,9 +321,10 @@ def main(argv=None) -> int:
     sc = sum(1 for r in res.values() if r["chairmanSource"]["kind"] == "sourced")
     print(f"{len(res)} clubs: managers {sm} sourced, {len(res) - sm} generated; chairmen {sc} sourced, {len(res) - sc} generated")
     for club, r in res.items():
-        c = r["chairmanSource"].get("conflict")
-        if c:
-            print(f"CONFLICT (chairman left unset, placeholder stays): {club}: " + " | ".join(f"{x['name']} {x['from']}-{x['to']}" for x in c))
+        for post in ("manager", "chairman"):
+            c = r[f"{post}Source"].get("conflict")
+            if c:
+                print(f"CONFLICT ({post} left unset, placeholder stays): {club}: " + " | ".join(f"{x['name']} {x['from']}-{x['to']}" for x in c))
     return 0
 
 
