@@ -976,6 +976,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     prev_free_ids = (_read(out / "seasons" / season / "season.json") or {}).get("freeAgents") or []
     prev_season = _read(out / "seasons" / season / "season.json") if keep_prev else None
     held_countries = None if only_country else (_read(out / "seasons" / season / "season.json") or {}).get("countries")
+    held_hist_countries = {}  # FIX-OLDPACKS: each held history season keeps its own countries (1915-19 Scotland, Ireland)
+    if held_countries and (out / "seasons").is_dir():
+        for d_ in (out / "seasons").iterdir():
+            held_hist_countries[d_.name] = (_read(d_ / "season.json") or {}).get("countries") or held_countries
     country_comps, country_clubs = {}, {}
     if held_countries:
         for p_ in [staging] + [q for q in root.iterdir() if q.is_dir()]:
@@ -1108,7 +1112,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     for hs in history_seasons(season, root, pack, staging) if history else []:
         hdir = staging / "seasons" / hs
         hrec = _read(hdir / "season.json")
-        keep_held_countries(hrec, held_countries, country_comps, country_clubs)  # FIX-OLDPACKS: no silent new country in history
+        keep_held_countries(hrec, held_hist_countries.get(hs, held_countries), country_comps, country_clubs)  # FIX-OLDPACKS: no silent new country in history
         hrec["description"] = (f"The {hs} season, history for a career that starts in {season} (PACK-92): its "
                                f"editions and real results are reference only (D17).")
         for k in ("calendar", "scripts"):  # history seasons give no rules: careers keep the calendars they had
