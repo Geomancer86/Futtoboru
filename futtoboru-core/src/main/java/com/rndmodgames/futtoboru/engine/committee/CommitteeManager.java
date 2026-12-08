@@ -29,7 +29,6 @@ import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
-import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager;
 import com.rndmodgames.futtoboru.engine.career.Honours;
 import com.rndmodgames.futtoboru.engine.jobs.SecretaryFame;
@@ -1063,7 +1062,7 @@ public final class CommitteeManager {
             lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
         lines.add(LanguageModLoader.format("committee_exp_wage_band",
-                Money.format(Committee.bandWeekly(club))));
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, Committee.bandWeekly(club)))); // FIX-WAGEBAND65: club money, not pounds
         if (ours(game, club) && c.getTargetPosition() != null) {
             String why = DifficultyDial.why(game, DifficultyDial.TARGET); // DIFF-02
             if (!why.isEmpty()) {

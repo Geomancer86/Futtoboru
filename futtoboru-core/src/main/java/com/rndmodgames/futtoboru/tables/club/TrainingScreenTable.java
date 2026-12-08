@@ -782,7 +782,8 @@ public class TrainingScreenTable extends VisTable {
                 break;
             }
             String band = lastEngage.vote() != null && lastEngage.vote().bandWeekly() != null
-                    ? Money.format(lastEngage.vote().bandWeekly()) : "-";
+                    ? com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(lastEngage.vote().bandWeekly())
+                    : "-"; // FIX-WAGEBAND65: the band is in the club's money
             VisLabel answer = new WrapLabel(LanguageModLoader.format(key, yes, no, band));
             answer.setWrap(true);
             answer.setColor(UiTheme.color(lastEngage.result() == TrainerHiring.Result.ENGAGED ? "state.positive"
