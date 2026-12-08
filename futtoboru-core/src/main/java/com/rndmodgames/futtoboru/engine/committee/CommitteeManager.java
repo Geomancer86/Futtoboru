@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
@@ -330,7 +331,7 @@ public final class CommitteeManager {
         Country country = club.getCountry();
         if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
                 || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
-            country = DatabaseLoader.getInstance().getCountryByDataId("england");
+            country = DatabaseLoader.getInstance().getCountryByDataId(CountryContext.economyDefault());
         }
         int thisYear = game != null && game.getGameDate() != null ? game.getGameDate().getYear()
                 : 1888; // a bare club with no game (a forecast): the first season's year
@@ -393,7 +394,7 @@ public final class CommitteeManager {
             c.setStanding(standing(sizeRank, n));
             c.setCupTiesExpected("leading".equals(c.getStanding()) ? 1 : 0);
         }
-        // ECO-11: the club's country's own bands (in its money) first, else England's
+        // ECO-11: the club's country's own bands (in its money) first, else the default country's (data)
         WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
                 ? DatabaseLoader.getInstance().getRecruitmentData().band(c.getStanding(), today.toLocalDate(),
                         club.getCountry() != null ? club.getCountry().getDataId() : null) : null;
@@ -533,6 +534,19 @@ public final class CommitteeManager {
         League league = leagueOf(game, club);
         if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()) {
             return "small";
+        }
+        return standing(sizeRank(club, league.getLeagueClubs()), league.getLeagueClubs().size());
+    }
+
+    /**
+     * WAGE-NOCAP: the club's standing by its size in its League today ("leading", "middling" or "small"), not the one
+     * its committee stored (a committee made before the League's season is drawn up stored "small" for every club); the
+     * stored one only for a club with no League.
+     */
+    public static String standingNow(SaveGame game, Club club) {
+        League league = club == null || club.getId() == null ? null : leagueOf(game, club);
+        if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()) {
+            return standingOf(game, club);
         }
         return standing(sizeRank(club, league.getLeagueClubs()), league.getLeagueClubs().size());
     }

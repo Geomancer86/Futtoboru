@@ -5,17 +5,6 @@
     "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
     "decades": [
       {
-        "decade": 1860,
-        "origin": "staging",
-        "people": 1,
-        "firstNames": {
-          "Giorgi": 1
-        },
-        "lastNames": {
-          "Tavadze": 1
-        }
-      },
-      {
         "decade": 1910,
         "origin": "staging",
         "people": 1,
@@ -170,7 +159,6 @@
       "Giorgi Gocholeishvili",
       "Giorgi Kochorashvili",
       "Giorgi Mamardashvili",
-      "Giorgi Tavadze",
       "Irakli Azarovi",
       "Jaba Kankava",
       "Kakha Kaladze",

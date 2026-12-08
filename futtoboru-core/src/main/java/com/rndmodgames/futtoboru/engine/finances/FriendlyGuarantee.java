@@ -35,7 +35,7 @@ public final class FriendlyGuarantee {
         // FC-01a: the terms of the offer letter when there are any, else the visitors' economy figures
         BigDecimal amount = match.getFriendlyTerms() != null ? match.getFriendlyTerms().take(match.getMatchRevenue())
                 : ClubEconomies.of(game, away, match.getMatchDateTime().toLocalDate())
-                        .visitorsTake(match.getMatchRevenue());
+                        .visitorsTake(match.getMatchRevenue(), home, away);
         match.setGuarantee(amount);
         com.rndmodgames.futtoboru.engine.grounds.Floodlights.bookNight(match, home); // ECO-14: a floodlit night, once
         if (amount.signum() <= 0) {

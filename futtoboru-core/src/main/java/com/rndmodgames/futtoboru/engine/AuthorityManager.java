@@ -2817,7 +2817,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         com.rndmodgames.futtoboru.engine.season.LeagueRollCall.apply(currentGame, DatabaseLoader.getInstance(),
                 league, startYear, currentDate, Futtoboru.randomOf(game));
         // ARG65-07: a pyramid whose links promote without relegating (Argentina 1965: the Primera 18 to 20) moves its clubs
-        com.rndmodgames.futtoboru.engine.season.PyramidRollCall.apply(currentGame, league, startYear);
+        com.rndmodgames.futtoboru.engine.season.PyramidRollCall.apply(currentGame, league, startYear,
+                game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null);
         // LD-11: a detail change asked for this league in a running game applies now, before the LD-10 crossing
         com.rndmodgames.futtoboru.engine.foreign.DetailChanges.atRollover(currentGame, league, startYear,
                 Futtoboru.randomOf(game), currentDate.toLocalDate());

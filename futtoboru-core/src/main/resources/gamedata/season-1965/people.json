@@ -27,6 +27,19 @@
     "notes": "Generated filler for club-atletico-defensores-unidos 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "alberto-aguirre-1907",
+    "firstName": "Alberto",
+    "lastName": "Aguirre",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of chaco-for-ever 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "alberto-avila-1937",
     "firstName": "Alberto",
     "lastName": "Ávila",
@@ -639,6 +652,19 @@
       "https://es.wikipedia.org/wiki/Alejo_Medina"
     ],
     "notes": "RP-13b: birth date as printed on his es.wikipedia article; nationality printed Argentine; clubs table lists Colon 1965 (also in the Primera B 1965 scorer table, 21 goals, and the Colon champion squad table)."
+  },
+  {
+    "id": "alfredo-anton-1923",
+    "firstName": "Alfredo",
+    "lastName": "Antón",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of san-lorenzo-mar-del-plata-1965 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "alfredo-arias-1939",
@@ -1587,6 +1613,19 @@
     "notes": "Generated filler for club-atletico-defensores-de-belgrano 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 51.9 (START65-02)."
   },
   {
+    "id": "angel-strembel-1914",
+    "firstName": "Ángel",
+    "lastName": "Strembel",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-san-martin-mendoza 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "angel-vazquez-1942",
     "firstName": "Ángel",
     "lastName": "Vázquez",
@@ -2158,6 +2197,19 @@
     "generated": true
   },
   {
+    "id": "antonio-moreno-1915",
+    "firstName": "Antonio",
+    "lastName": "Moreno",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-atletico-san-martin-mendoza 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "antonio-olmos-1938",
     "firstName": "Antonio",
     "lastName": "Olmos",
@@ -2427,6 +2479,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for leandro-n-alem-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 57.0 (START65-02)."
+  },
+  {
+    "id": "antonio-zozaya-1908",
+    "firstName": "Antonio",
+    "lastName": "Zozaya",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-huracan-ingeniero-white 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "armando-arias-1939",
@@ -2856,6 +2921,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-tristan-suarez 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 19.0 (START65-02)."
+  },
+  {
+    "id": "arturo-laferrara-1912",
+    "firstName": "Arturo",
+    "lastName": "Laferrara",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of gimnasia-y-esgrima-de-mendoza 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "atilio-alvarez-1937",
@@ -3350,6 +3428,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for 9-de-julio-merlo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "bartolome-lopez-1915",
+    "firstName": "Bartolomé",
+    "lastName": "López",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of san-lorenzo-mar-del-plata-1965 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "bartolome-lopez-1938",
@@ -4922,6 +5013,19 @@
     "notes": "Generated filler for boca-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 100.0 (START65-02)."
   },
   {
+    "id": "diego-perducca-1908",
+    "firstName": "Diego",
+    "lastName": "Perducca",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-sportivo-desamparados 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "dionisio-arias-1916",
     "firstName": "Dionisio",
     "lastName": "Arias",
@@ -6273,6 +6377,19 @@
     "notes": "Generated filler for defensores-de-cambaceres-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 45.6 (START65-02)."
   },
   {
+    "id": "eliseo-anton-1922",
+    "firstName": "Eliseo",
+    "lastName": "Antón",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-san-martin-tucuman 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "emilio-campos-1937",
     "firstName": "Emilio",
     "lastName": "Campos",
@@ -6869,6 +6986,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "enrique-rial-1920",
+    "firstName": "Enrique",
+    "lastName": "Rial",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-belgrano 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "enrique-roldan-1912",
@@ -8833,6 +8963,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-atletico-tigre 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 40.5 (START65-02)."
+  },
+  {
+    "id": "hector-cucchiaroni-1924",
+    "firstName": "Héctor",
+    "lastName": "Cucchiaroni",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of kimberley-mar-del-plata 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "hector-fabbri-1939",
@@ -11772,6 +11915,19 @@
     "notes": "Generated filler for pilar-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "jose-arregui-1916",
+    "firstName": "José",
+    "lastName": "Arregui",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of kimberley-mar-del-plata 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jose-avila-1937",
     "firstName": "José",
     "lastName": "Ávila",
@@ -11847,6 +12003,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated director tecnico of deportivo-paraguayo-1965 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jose-diano-1918",
+    "firstName": "José",
+    "lastName": "Diano",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-sportivo-independiente-rivadavia 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -12572,6 +12741,19 @@
     "notes": "Generated filler for platense 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 94.9 (START65-02)."
   },
   {
+    "id": "juan-iraneta-1916",
+    "firstName": "Juan",
+    "lastName": "Irañeta",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-sportivo-desamparados 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "juan-jose-pizzuti-1911",
     "firstName": "Juan José",
     "lastName": "Pizzuti",
@@ -12662,6 +12844,19 @@
     "notes": "Generated filler for defensores-de-cambaceres-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 45.6 (START65-02)."
   },
   {
+    "id": "juan-spadaro-1903",
+    "firstName": "Juan",
+    "lastName": "Spadaro",
+    "born": "1903",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-huracan-ingeniero-white 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "juan-valdez-1939",
     "firstName": "Juan",
     "lastName": "Valdez",
@@ -12673,6 +12868,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for ferro-carril-oeste 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 89.9 (START65-02)."
+  },
+  {
+    "id": "juan-zubeldia-1926",
+    "firstName": "Juan",
+    "lastName": "Zubeldía",
+    "born": "1926",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-atletico-san-martin-tucuman 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "julio-areso-1917",
@@ -12986,6 +13194,32 @@
     "notes": "Generated filler for defensores-de-almagro-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "julio-pizzuti-1923",
+    "firstName": "Julio",
+    "lastName": "Pizzuti",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-atletico-central-cordoba-santiago-del-estero 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "julio-sastre-1923",
+    "firstName": "Julio",
+    "lastName": "Sastre",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of gimnasia-y-esgrima-de-mendoza 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "julio-suarez-1945",
     "firstName": "Julio",
     "lastName": "Suárez",
@@ -13166,6 +13400,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for deportivo-italiano-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 39.2 (START65-02)."
+  },
+  {
+    "id": "leon-batagliero-1910",
+    "firstName": "León",
+    "lastName": "Batagliero",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-central-cordoba-santiago-del-estero 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "leopoldo-ayala-1940",
@@ -14608,6 +14855,19 @@
     "notes": "Generated filler for all-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
   },
   {
+    "id": "mario-orlandini-1902",
+    "firstName": "Mario",
+    "lastName": "Orlandini",
+    "born": "1902",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of chaco-for-ever 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "mario-petrovic-1943",
     "firstName": "Mario",
     "lastName": "Petrovic",
@@ -15798,6 +16058,19 @@
     "notes": "Generated filler for juventud-de-bernal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "nicolas-frumento-1907",
+    "firstName": "Nicolas",
+    "lastName": "Frumento",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of talleres-cordoba 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "nicolas-herrera-1938",
     "firstName": "Nicolás",
     "lastName": "Herrera",
@@ -16874,6 +17147,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for sportivo-palermo-villa-lynch-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "oscar-loustau-1924",
+    "firstName": "Óscar",
+    "lastName": "Loustau",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of talleres-cordoba 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "oscar-mancini-1941",
@@ -19941,6 +20227,19 @@
     "notes": "Generated filler for deportivo-espanol-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 55.7 (START65-02)."
   },
   {
+    "id": "roberto-libonatti-1909",
+    "firstName": "Roberto",
+    "lastName": "Libonatti",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-sportivo-independiente-rivadavia 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "roberto-ojeda-1945",
     "firstName": "Roberto",
     "lastName": "Ojeda",
@@ -22675,6 +22974,19 @@
     "notes": "Generated filler for comunicaciones-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 34.2 (START65-02)."
   },
   {
+    "id": "vicente-pedernera-1913",
+    "firstName": "Vicente",
+    "lastName": "Pedernera",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-atletico-belgrano 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "vicente-sandoval-1944",
     "firstName": "Vicente",
     "lastName": "Sandoval",
@@ -23465,5 +23777,3125 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for argentinos-juniors 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 69.6 (START65-02)."
+  },
+  {
+    "id": "oscar-maldonado-1941",
+    "firstName": "Oscar",
+    "lastName": "Maldonado",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-manera-1942",
+    "firstName": "Juan",
+    "lastName": "Manera",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-weber-1941",
+    "firstName": "Miguel",
+    "lastName": "Weber",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "antonio-rinaldi-1936",
+    "firstName": "Antonio",
+    "lastName": "Rinaldi",
+    "born": "1936",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alberto-heredia-1933",
+    "firstName": "Alberto",
+    "lastName": "Heredia",
+    "born": "1933",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-funes-1943",
+    "firstName": "Roberto",
+    "lastName": "Funes",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edgardo-leone-1939",
+    "firstName": "Edgardo",
+    "lastName": "Leone",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-veglio-1941",
+    "firstName": "Jorge",
+    "lastName": "Veglio",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nestor-olivera-1938",
+    "firstName": "Néstor",
+    "lastName": "Olivera",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "eduardo-bargas-1942",
+    "firstName": "Eduardo",
+    "lastName": "Bargas",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-pianetti-1945",
+    "firstName": "Raúl",
+    "lastName": "Pianetti",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roque-diaz-1942",
+    "firstName": "Roque",
+    "lastName": "Díaz",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "angel-antonio-martin-1939",
+    "firstName": "Ángel Antonio",
+    "lastName": "Martín",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-pianetti-1940",
+    "firstName": "Juan",
+    "lastName": "Pianetti",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "primo-benitez-1947",
+    "firstName": "Primo",
+    "lastName": "Benítez",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "orlando-oyarzun-1945",
+    "firstName": "Orlando",
+    "lastName": "Oyarzún",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mauricio-rattin-1939",
+    "firstName": "Mauricio",
+    "lastName": "Rattín",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hilario-medina-1943",
+    "firstName": "Hilario",
+    "lastName": "Medina",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ramon-zapata-1937",
+    "firstName": "Ramón",
+    "lastName": "Zapata",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-alfredo-montenegro-1944",
+    "firstName": "Oscar Alfredo",
+    "lastName": "Montenegro",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+    ],
+    "notes": "Generated man for club-atletico-central-cordoba-santiago-del-estero 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "fermin-perez-1945",
+    "firstName": "Fermín",
+    "lastName": "Pérez",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alejo-gonzalez-1942",
+    "firstName": "Alejo",
+    "lastName": "González",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "osvaldo-aguirre-1941",
+    "firstName": "Osvaldo",
+    "lastName": "Aguirre",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alberto-juarez-1933",
+    "firstName": "Alberto",
+    "lastName": "Juárez",
+    "born": "1933",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "eduardo-giordano-1942",
+    "firstName": "Eduardo",
+    "lastName": "Giordano",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edgardo-mancini-1938",
+    "firstName": "Edgardo",
+    "lastName": "Mancini",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rodolfo-paez-1937",
+    "firstName": "Rodolfo",
+    "lastName": "Páez",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-gutierrez-1940",
+    "firstName": "Juan",
+    "lastName": "Gutiérrez",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bartolome-cano-1944",
+    "firstName": "Bartolomé",
+    "lastName": "Cano",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rolando-fabbri-1938",
+    "firstName": "Rolando",
+    "lastName": "Fabbri",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roque-antonio-pernia-1944",
+    "firstName": "Roque Antonio",
+    "lastName": "Pernía",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-quiroga-1944",
+    "firstName": "Rubén",
+    "lastName": "Quiroga",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-galvan-1940",
+    "firstName": "Raúl",
+    "lastName": "Galván",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-alberto-cano-1941",
+    "firstName": "Luis Alberto",
+    "lastName": "Cano",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-tapia-1947",
+    "firstName": "Juan",
+    "lastName": "Tapia",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rodolfo-anselmo-sanchez-1937",
+    "firstName": "Rodolfo Anselmo",
+    "lastName": "Sánchez",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hector-hugo-villalba-1938",
+    "firstName": "Héctor Hugo",
+    "lastName": "Villalba",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "aldo-cabrera-1946",
+    "firstName": "Aldo",
+    "lastName": "Cabrera",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-costa-1945",
+    "firstName": "Oscar",
+    "lastName": "Costa",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enrique-moretti-1939",
+    "firstName": "Enrique",
+    "lastName": "Moretti",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+    ],
+    "notes": "Generated man for chaco-for-ever 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mario-ayala-1940",
+    "firstName": "Mario",
+    "lastName": "Ayala",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ramiro-funes-1944",
+    "firstName": "Ramiro",
+    "lastName": "Funes",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hector-medina-1933",
+    "firstName": "Héctor",
+    "lastName": "Medina",
+    "born": "1933",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alberto-olmos-1945",
+    "firstName": "Alberto",
+    "lastName": "Olmos",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-chazarreta-1943",
+    "firstName": "Miguel",
+    "lastName": "Chazarreta",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "cayetano-ferreiro-1937",
+    "firstName": "Cayetano",
+    "lastName": "Ferreiro",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "pedro-ledesma-1933",
+    "firstName": "Pedro",
+    "lastName": "Ledesma",
+    "born": "1933",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enrique-onega-1941",
+    "firstName": "Enrique",
+    "lastName": "Onega",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-dominguez-1946",
+    "firstName": "Rubén",
+    "lastName": "Domínguez",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-guerrero-1937",
+    "firstName": "Raúl",
+    "lastName": "Guerrero",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "atilio-santiago-acosta-1937",
+    "firstName": "Atilio Santiago",
+    "lastName": "Acosta",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "delfor-gimenez-1939",
+    "firstName": "Delfor",
+    "lastName": "Giménez",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mauricio-tapia-1935",
+    "firstName": "Mauricio",
+    "lastName": "Tapia",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "lorenzo-barrios-1937",
+    "firstName": "Lorenzo",
+    "lastName": "Barrios",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ricardo-moreno-1937",
+    "firstName": "Ricardo",
+    "lastName": "Moreno",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-alberto-malbernat-1944",
+    "firstName": "Raúl Alberto",
+    "lastName": "Malbernat",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "gabriel-soria-1943",
+    "firstName": "Gabriel",
+    "lastName": "Soria",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-zarate-1937",
+    "firstName": "Jorge",
+    "lastName": "Zárate",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ubaldo-costa-1939",
+    "firstName": "Ubaldo",
+    "lastName": "Costa",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-gatti-1942",
+    "firstName": "Carlos",
+    "lastName": "Gatti",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "Generated man for san-lorenzo-mar-del-plata-1965 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-vasquez-1942",
+    "firstName": "Raúl",
+    "lastName": "Vásquez",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "sergio-pons-1943",
+    "firstName": "Sergio",
+    "lastName": "Pons",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roque-heredia-1941",
+    "firstName": "Roque",
+    "lastName": "Heredia",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-barrios-1941",
+    "firstName": "Carlos",
+    "lastName": "Barrios",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "angel-ramirez-1944",
+    "firstName": "Ángel",
+    "lastName": "Ramírez",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rodolfo-anselmo-muller-1944",
+    "firstName": "Rodolfo Anselmo",
+    "lastName": "Müller",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "anibal-ernesto-larrosa-1941",
+    "firstName": "Aníbal Ernesto",
+    "lastName": "Larrosa",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "delfor-garcia-1939",
+    "firstName": "Delfor",
+    "lastName": "García",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enrique-daniel-martinez-1937",
+    "firstName": "Enrique Daniel",
+    "lastName": "Martínez",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mario-alfredo-colombo-1938",
+    "firstName": "Mario Alfredo",
+    "lastName": "Colombo",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "humberto-roldan-1937",
+    "firstName": "Humberto",
+    "lastName": "Roldán",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-oscar-rojas-1936",
+    "firstName": "Roberto Oscar",
+    "lastName": "Rojas",
+    "born": "1936",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-omar-ponce-1947",
+    "firstName": "Jorge Omar",
+    "lastName": "Ponce",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-omar-cuello-1938",
+    "firstName": "Jorge Omar",
+    "lastName": "Cuello",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "dante-ernesto-mancini-1938",
+    "firstName": "Dante Ernesto",
+    "lastName": "Mancini",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-rojas-1941",
+    "firstName": "Rubén",
+    "lastName": "Rojas",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "gregorio-lopez-1937",
+    "firstName": "Gregorio",
+    "lastName": "López",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "delfor-ortiz-1934",
+    "firstName": "Delfor",
+    "lastName": "Ortiz",
+    "born": "1934",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "tomas-fontana-1942",
+    "firstName": "Tomás",
+    "lastName": "Fontana",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "humberto-nieva-1942",
+    "firstName": "Humberto",
+    "lastName": "Nieva",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ricardo-de-la-mata-1944",
+    "firstName": "Ricardo",
+    "lastName": "de la Mata",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "silvio-tremonti-1937",
+    "firstName": "Silvio",
+    "lastName": "Tremonti",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ricardo-facundo-1937",
+    "firstName": "Ricardo",
+    "lastName": "Facundo",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mauricio-fontana-1937",
+    "firstName": "Mauricio",
+    "lastName": "Fontana",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-gallardo-1937",
+    "firstName": "Juan",
+    "lastName": "Gallardo",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-reynoso-1940",
+    "firstName": "Rubén",
+    "lastName": "Reynoso",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "angel-antonio-cattaneo-1943",
+    "firstName": "Ángel Antonio",
+    "lastName": "Cattaneo",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enrique-daniel-zarate-1939",
+    "firstName": "Enrique Daniel",
+    "lastName": "Zárate",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ricardo-daniel-balbuena-1942",
+    "firstName": "Ricardo Daniel",
+    "lastName": "Balbuena",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mario-nunez-1941",
+    "firstName": "Mario",
+    "lastName": "Núñez",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "angel-sandoval-1945",
+    "firstName": "Ángel",
+    "lastName": "Sandoval",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-de-la-mata-1941",
+    "firstName": "Oscar",
+    "lastName": "de la Mata",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "leopoldo-vega-1946",
+    "firstName": "Leopoldo",
+    "lastName": "Vega",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "lorenzo-rossi-1936",
+    "firstName": "Lorenzo",
+    "lastName": "Rossi",
+    "born": "1936",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "horacio-luis-weber-1937",
+    "firstName": "Horacio Luis",
+    "lastName": "Weber",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "cayetano-ortiz-1937",
+    "firstName": "Cayetano",
+    "lastName": "Ortiz",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "pedro-magdalena-1945",
+    "firstName": "Pedro",
+    "lastName": "Magdalena",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ubaldo-ramos-delgado-1938",
+    "firstName": "Ubaldo",
+    "lastName": "Ramos Delgado",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-santana-1943",
+    "firstName": "Carlos",
+    "lastName": "Santana",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "norberto-pereyra-1942",
+    "firstName": "Norberto",
+    "lastName": "Pereyra",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+    ],
+    "notes": "Generated man for club-atletico-belgrano 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rolando-suarez-1939",
+    "firstName": "Rolando",
+    "lastName": "Suárez",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-lucero-1942",
+    "firstName": "Luis",
+    "lastName": "Lucero",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "vicente-coronel-1945",
+    "firstName": "Vicente",
+    "lastName": "Coronel",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfredo-marcelo-togneri-1940",
+    "firstName": "Alfredo Marcelo",
+    "lastName": "Togneri",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "anibal-ernesto-solari-1940",
+    "firstName": "Aníbal Ernesto",
+    "lastName": "Solari",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-olivera-1945",
+    "firstName": "Rubén",
+    "lastName": "Olivera",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "angel-soria-1940",
+    "firstName": "Angel",
+    "lastName": "Soria",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "victor-mircoli-1943",
+    "firstName": "Víctor",
+    "lastName": "Mircoli",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "valentin-rios-1945",
+    "firstName": "Valentín",
+    "lastName": "Ríos",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-franco-1942",
+    "firstName": "Rubén",
+    "lastName": "Franco",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfredo-ponce-1937",
+    "firstName": "Alfredo",
+    "lastName": "Ponce",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "victor-hugo-dominguez-1937",
+    "firstName": "Víctor Hugo",
+    "lastName": "Domínguez",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "cesar-orellana-1935",
+    "firstName": "César",
+    "lastName": "Orellana",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ramon-dominguez-1945",
+    "firstName": "Ramón",
+    "lastName": "Domínguez",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "teodoro-sanchez-1939",
+    "firstName": "Teodoro",
+    "lastName": "Sánchez",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "victor-mircoli-1945",
+    "firstName": "Víctor",
+    "lastName": "Mircoli",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-gallo-1937",
+    "firstName": "Óscar",
+    "lastName": "Gallo",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-moretti-1945",
+    "firstName": "Luis",
+    "lastName": "Moretti",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "angel-echecopar-1947",
+    "firstName": "Ángel",
+    "lastName": "Echecopar",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "angel-antonio-pastoriza-1945",
+    "firstName": "Ángel Antonio",
+    "lastName": "Pastoriza",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated man for club-huracan-ingeniero-white 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "fermin-vieytez-1941",
+    "firstName": "Fermín",
+    "lastName": "Vieytez",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rafael-vidal-1940",
+    "firstName": "Rafael",
+    "lastName": "Vidal",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-dario-romero-1938",
+    "firstName": "Rubén Darío",
+    "lastName": "Romero",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "fermin-aguirre-1938",
+    "firstName": "Fermín",
+    "lastName": "Aguirre",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hector-quiroga-1942",
+    "firstName": "Héctor",
+    "lastName": "Quiroga",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mauricio-gonzalez-1939",
+    "firstName": "Mauricio",
+    "lastName": "González",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-lopez-1946",
+    "firstName": "Roberto",
+    "lastName": "López",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "daniel-figueroa-1945",
+    "firstName": "Daniel",
+    "lastName": "Figueroa",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roque-antonio-leone-1938",
+    "firstName": "Roque Antonio",
+    "lastName": "Leone",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "honorio-lamas-1937",
+    "firstName": "Honorio",
+    "lastName": "Lamas",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "antonio-gomez-1940",
+    "firstName": "Antonio",
+    "lastName": "Gómez",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "dante-onega-1946",
+    "firstName": "Dante",
+    "lastName": "Onega",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mario-alfredo-tolosa-1943",
+    "firstName": "Mario Alfredo",
+    "lastName": "Tolosa",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "julio-cesar-ibarra-1936",
+    "firstName": "Julio César",
+    "lastName": "Ibarra",
+    "born": "1936",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-alberto-bravo-1940",
+    "firstName": "Luis Alberto",
+    "lastName": "Bravo",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "eduardo-miguel-pereyra-1933",
+    "firstName": "Eduardo Miguel",
+    "lastName": "Pereyra",
+    "born": "1933",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-pagani-1940",
+    "firstName": "Oscar",
+    "lastName": "Pagani",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "gerardo-ricci-1941",
+    "firstName": "Gerardo",
+    "lastName": "Ricci",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-dario-romero-1944",
+    "firstName": "Rubén Darío",
+    "lastName": "Romero",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "genaro-sandoval-1937",
+    "firstName": "Genaro",
+    "lastName": "Sandoval",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+    ],
+    "notes": "Generated man for club-sportivo-independiente-rivadavia 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nestor-vera-1939",
+    "firstName": "Néstor",
+    "lastName": "Vera",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-toledo-1944",
+    "firstName": "Oscar",
+    "lastName": "Toledo",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "julio-sainz-1937",
+    "firstName": "Julio",
+    "lastName": "Sainz",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enrique-daniel-zanabria-1945",
+    "firstName": "Enrique Daniel",
+    "lastName": "Zanabria",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "pascual-vazquez-1945",
+    "firstName": "Pascual",
+    "lastName": "Vázquez",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfredo-manera-1947",
+    "firstName": "Alfredo",
+    "lastName": "Manera",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "amadeo-aranda-1938",
+    "firstName": "Amadeo",
+    "lastName": "Aranda",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-nieva-1945",
+    "firstName": "Rubén",
+    "lastName": "Nieva",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "emilio-olmos-1939",
+    "firstName": "Emilio",
+    "lastName": "Olmos",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hugo-armando-figueroa-1940",
+    "firstName": "Hugo Armando",
+    "lastName": "Figueroa",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "francisco-larrosa-1944",
+    "firstName": "Francisco",
+    "lastName": "Larrosa",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "humberto-rojas-1937",
+    "firstName": "Humberto",
+    "lastName": "Rojas",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ignacio-ballesteros-1940",
+    "firstName": "Ignacio",
+    "lastName": "Ballesteros",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "daniel-wolff-1945",
+    "firstName": "Daniel",
+    "lastName": "Wolff",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edgardo-telch-1940",
+    "firstName": "Edgardo",
+    "lastName": "Telch",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-olivera-1943",
+    "firstName": "Rubén",
+    "lastName": "Olivera",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ernesto-videla-1939",
+    "firstName": "Ernesto",
+    "lastName": "Videla",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "isidro-dominguez-1938",
+    "firstName": "Isidro",
+    "lastName": "Domínguez",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ignacio-rattin-1934",
+    "firstName": "Ignacio",
+    "lastName": "Rattín",
+    "born": "1934",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-alberto-iturralde-1945",
+    "firstName": "Luis Alberto",
+    "lastName": "Iturralde",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+    ],
+    "notes": "Generated man for club-atletico-san-martin-tucuman 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "eduardo-arce-1947",
+    "firstName": "Eduardo",
+    "lastName": "Arce",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "pedro-pablo-romero-1942",
+    "firstName": "Pedro Pablo",
+    "lastName": "Romero",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "leopoldo-contreras-1946",
+    "firstName": "Leopoldo",
+    "lastName": "Contreras",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-omar-suarez-1934",
+    "firstName": "Jorge Omar",
+    "lastName": "Suárez",
+    "born": "1934",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-barrionuevo-1944",
+    "firstName": "Roberto",
+    "lastName": "Barrionuevo",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-angel-correa-1943",
+    "firstName": "Miguel Ángel",
+    "lastName": "Correa",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "atilio-oyarzun-1945",
+    "firstName": "Atilio",
+    "lastName": "Oyarzún",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "gregorio-martin-1937",
+    "firstName": "Gregorio",
+    "lastName": "Martín",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-onega-1941",
+    "firstName": "Oscar",
+    "lastName": "Onega",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "genaro-figueroa-1938",
+    "firstName": "Genaro",
+    "lastName": "Figueroa",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alberto-zapata-1937",
+    "firstName": "Alberto",
+    "lastName": "Zapata",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfredo-vidal-1945",
+    "firstName": "Alfredo",
+    "lastName": "Vidal",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "osvaldo-bravo-1943",
+    "firstName": "Osvaldo",
+    "lastName": "Bravo",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nestor-fabian-larrea-1944",
+    "firstName": "Néstor Fabián",
+    "lastName": "Larrea",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-sainz-1939",
+    "firstName": "Roberto",
+    "lastName": "Sainz",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bartolome-romero-1935",
+    "firstName": "Bartolomé",
+    "lastName": "Romero",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "valentin-bargas-1942",
+    "firstName": "Valentín",
+    "lastName": "Bargas",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enrique-ferrari-1940",
+    "firstName": "Enrique",
+    "lastName": "Ferrari",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "valentin-facundo-1937",
+    "firstName": "Valentín",
+    "lastName": "Facundo",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mario-giordano-1941",
+    "firstName": "Mario",
+    "lastName": "Giordano",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated man for club-sportivo-desamparados 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "vicente-pagani-1943",
+    "firstName": "Vicente",
+    "lastName": "Pagani",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-pereyra-1945",
+    "firstName": "Raúl",
+    "lastName": "Pereyra",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "victor-weber-1941",
+    "firstName": "Víctor",
+    "lastName": "Weber",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "cayetano-paez-1941",
+    "firstName": "Cayetano",
+    "lastName": "Páez",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "victor-hugo-barrios-1936",
+    "firstName": "Víctor Hugo",
+    "lastName": "Barrios",
+    "born": "1936",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-flores-1945",
+    "firstName": "Rubén",
+    "lastName": "Flores",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-andrada-1937",
+    "firstName": "Luis",
+    "lastName": "Andrada",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ramiro-heredia-1943",
+    "firstName": "Ramiro",
+    "lastName": "Heredia",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enrique-mas-1940",
+    "firstName": "Enrique",
+    "lastName": "Más",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-basile-1942",
+    "firstName": "Miguel",
+    "lastName": "Basile",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ovidio-bustos-1937",
+    "firstName": "Ovidio",
+    "lastName": "Bustos",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "victor-paz-1938",
+    "firstName": "Víctor",
+    "lastName": "Paz",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-dufour-1939",
+    "firstName": "Luis",
+    "lastName": "Dufour",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfredo-marcelo-suarez-1937",
+    "firstName": "Alfredo Marcelo",
+    "lastName": "Suárez",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-flores-1943",
+    "firstName": "Rubén",
+    "lastName": "Flores",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "primo-tapia-1938",
+    "firstName": "Primo",
+    "lastName": "Tapia",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-de-luca-1940",
+    "firstName": "Raúl",
+    "lastName": "De Luca",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "norberto-petrovic-1945",
+    "firstName": "Norberto",
+    "lastName": "Petrovic",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enrique-daniel-manera-1940",
+    "firstName": "Enrique Daniel",
+    "lastName": "Manera",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-moretti-1940",
+    "firstName": "Carlos",
+    "lastName": "Moretti",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+    ],
+    "notes": "Generated man for talleres-cordoba 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "tomas-cattaneo-1938",
+    "firstName": "Tomás",
+    "lastName": "Cattaneo",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alberto-ruben-cano-1936",
+    "firstName": "Alberto Rubén",
+    "lastName": "Cano",
+    "born": "1936",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alberto-guerrero-1944",
+    "firstName": "Alberto",
+    "lastName": "Guerrero",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-dario-acosta-1934",
+    "firstName": "Rubén Darío",
+    "lastName": "Acosta",
+    "born": "1934",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bartolome-echeverria-1937",
+    "firstName": "Bartolomé",
+    "lastName": "Echeverría",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "salvador-zarich-1945",
+    "firstName": "Salvador",
+    "lastName": "Zarich",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "armando-jose-tapia-1935",
+    "firstName": "Armando José",
+    "lastName": "Tapia",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "honorio-irusta-1938",
+    "firstName": "Honorio",
+    "lastName": "Irusta",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "humberto-carrizo-1940",
+    "firstName": "Humberto",
+    "lastName": "Carrizo",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "domingo-ramon-paez-1941",
+    "firstName": "Domingo Ramón",
+    "lastName": "Páez",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "antonio-duarte-1939",
+    "firstName": "Antonio",
+    "lastName": "Duarte",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jacinto-morales-1944",
+    "firstName": "Jacinto",
+    "lastName": "Morales",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "francisco-javier-ferreyra-1944",
+    "firstName": "Francisco Javier",
+    "lastName": "Ferreyra",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ramon-eduardo-pastoriza-1945",
+    "firstName": "Ramón Eduardo",
+    "lastName": "Pastoriza",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "bruno-acosta-1938",
+    "firstName": "Bruno",
+    "lastName": "Acosta",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ignacio-malbernat-1944",
+    "firstName": "Ignacio",
+    "lastName": "Malbernat",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "isidro-vasquez-1940",
+    "firstName": "Isidro",
+    "lastName": "Vásquez",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ubaldo-cattaneo-1943",
+    "firstName": "Ubaldo",
+    "lastName": "Cattaneo",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "isidro-greco-1934",
+    "firstName": "Isidro",
+    "lastName": "Greco",
+    "born": "1934",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-alberto-lamas-1940",
+    "firstName": "Raúl Alberto",
+    "lastName": "Lamas",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+    ],
+    "notes": "Generated man for gimnasia-y-esgrima-de-mendoza 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "omar-longo-1944",
+    "firstName": "Omar",
+    "lastName": "Longo",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "valentin-echeverria-1937",
+    "firstName": "Valentín",
+    "lastName": "Echeverría",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "genaro-santana-1935",
+    "firstName": "Genaro",
+    "lastName": "Santana",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "anibal-moretti-1944",
+    "firstName": "Aníbal",
+    "lastName": "Moretti",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-echeverria-1942",
+    "firstName": "Miguel",
+    "lastName": "Echeverría",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-rojas-1937",
+    "firstName": "Raúl",
+    "lastName": "Rojas",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "cayetano-etchegaray-1939",
+    "firstName": "Cayetano",
+    "lastName": "Etchegaray",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "marcelo-martinez-1943",
+    "firstName": "Marcelo",
+    "lastName": "Martínez",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jose-ferrero-1938",
+    "firstName": "José",
+    "lastName": "Ferrero",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "eduardo-romano-1943",
+    "firstName": "Eduardo",
+    "lastName": "Romano",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "angel-wolff-1941",
+    "firstName": "Angel",
+    "lastName": "Wolff",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "daniel-pons-1940",
+    "firstName": "Daniel",
+    "lastName": "Pons",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hugo-longo-1945",
+    "firstName": "Hugo",
+    "lastName": "Longo",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-omar-pagnanini-1944",
+    "firstName": "Jorge Omar",
+    "lastName": "Pagnanini",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-carlos-rodriguez-1937",
+    "firstName": "Juan Carlos",
+    "lastName": "Rodríguez",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "gerardo-bazan-1941",
+    "firstName": "Gerardo",
+    "lastName": "Bazán",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-albrecht-1944",
+    "firstName": "Oscar",
+    "lastName": "Albrecht",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "eduardo-maldonado-1942",
+    "firstName": "Eduardo",
+    "lastName": "Maldonado",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ignacio-barrionuevo-1933",
+    "firstName": "Ignacio",
+    "lastName": "Barrionuevo",
+    "born": "1933",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-martinez-1942",
+    "firstName": "Oscar",
+    "lastName": "Martínez",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated man for kimberley-mar-del-plata 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   }
 ]

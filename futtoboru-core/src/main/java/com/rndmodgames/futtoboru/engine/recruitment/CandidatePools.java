@@ -188,16 +188,26 @@ public final class CandidatePools {
      * the pools' season (the game's pool season, else the season of its date; neither: no era filter).
      */
     public static List<PoolRegion> regions(SaveGame game) {
-        Integer season = null;
-        if (game != null && game.getCandidatePoolSeason() != null) {
-            season = game.getCandidatePoolSeason();
-        } else if (game != null && game.getGameDate() != null) {
-            season = poolSeason(game, game.getGameDate().toLocalDate());
-        }
-        return regions(game, season);
+        return regions(game, seasonOf(game));
     }
 
-    /** The pool regions this career builds in {@code season} (null: any season), in file order. */
+    /**
+     * ENG65-POOLS: the pools' season of a game (its pool season, else the season of its date), or null when it has
+     * neither (no era filter).
+     */
+    public static Integer seasonOf(SaveGame game) {
+        if (game != null && game.getCandidatePoolSeason() != null) {
+            return game.getCandidatePoolSeason();
+        } else if (game != null && game.getGameDate() != null) {
+            return poolSeason(game, game.getGameDate().toLocalDate());
+        }
+        return null;
+    }
+
+    /**
+     * The pool regions this career builds in {@code season}, in file order. ENG65-POOLS: null season (a game with no
+     * date): the regions with no first season (the first era's; a later era's region never stands in for them).
+     */
     public static List<PoolRegion> regions(SaveGame game, Integer season) {
         RecruitmentData data = data();
         List<PoolRegion> out = new ArrayList<>();
@@ -206,7 +216,7 @@ public final class CandidatePools {
         }
         Set<String> countries = careerCountries(game);
         for (PoolRegion r : data.getPools().values()) {
-            if (r.builtFor(countries) && (season == null || r.inSeason(season))) {
+            if (r.builtFor(countries) && (season == null ? r.from() == null : r.inSeason(season))) {
                 out.add(r);
             }
         }
@@ -328,24 +338,42 @@ public final class CandidatePools {
         return c;
     }
 
-    /** @return the pool region of a club, or null */
+    /**
+     * @return the pool region of a club in the current game's season ({@code EraRules.currentGame()}; no game: the first
+     *         region listing it), or null
+     */
     public static PoolRegion regionOf(Club club) {
+        return regionOf(com.rndmodgames.futtoboru.engine.era.EraRules.currentGame(), club);
+    }
+
+    /**
+     * ENG65-POOLS: the pool region of a club valid in the game's season (a club listed in an 1888 region and a 1965
+     * region is in the one whose era holds it), or null; a game with no season: the first region listing it.
+     */
+    public static PoolRegion regionOf(SaveGame game, Club club) {
         RecruitmentData data = data();
-        return data == null || club == null ? null : data.poolOfClub(club.getDataId());
+        return data == null || club == null ? null : data.poolOfClub(club.getDataId(), seasonOf(game));
+    }
+
+    /** The region a screen opens on for a club, in the current game's season (see {@link #homeRegionOf(SaveGame, Club)}). */
+    public static PoolRegion homeRegionOf(Club club) {
+        return homeRegionOf(com.rndmodgames.futtoboru.engine.era.EraRules.currentGame(), club);
     }
 
     /**
      * FIX-ARG-WORLD: the region a screen opens on for a club: its own region, else the first region of its country,
-     * else null (the caller picks)
+     * else null (the caller picks). ENG65-POOLS: era-aware, both only among the regions valid in the game's season.
      */
-    public static PoolRegion homeRegionOf(Club club) {
-        PoolRegion own = regionOf(club);
+    public static PoolRegion homeRegionOf(SaveGame game, Club club) {
+        PoolRegion own = regionOf(game, club);
         RecruitmentData data = data();
         if (own != null || data == null || club == null || club.getCountry() == null) {
             return own;
         }
+        Integer season = seasonOf(game);
         for (PoolRegion r : data.getPools().values()) {
-            if (club.getCountry().getDataId() != null && club.getCountry().getDataId().equals(r.country())) {
+            if (club.getCountry().getDataId() != null && club.getCountry().getDataId().equals(r.country())
+                    && (season == null || r.inSeason(season))) {
                 return r;
             }
         }
@@ -453,8 +481,11 @@ public final class CandidatePools {
 
         // the man; ARG-POOL: born here in a community abroad, he takes the community's names and home language
         String heritage = !foreign && region.community() != null ? region.community() : born;
+        if (!foreign && region.community() == null && !region.communities().isEmpty() && regen == null) {
+            heritage = community(region, rng.fork("community"), born); // ENG65-POOLS: an Irish/Scots/West Indian family
+        }
         // RG-1b: the heritage country's pool for his birth decade (England's when it has none)
-        Country nameCountry = DatabaseLoader.getInstance().getCountryByDataId(heritage);
+        Country nameCountry = DatabaseLoader.getInstance().getCountryByDataId(nameCountryOf(heritage));
         String[] name = NameGenerator.generateName(nameCountry, now.getYear() - age, rng);
         for (int i = 0; regen != null && i < Regens.NAME_REDRAWS && Regens.sameName(name[0], name[1], regen.template());
                 i++) {
@@ -522,6 +553,27 @@ public final class CandidatePools {
         c.setTendencies(taken);
         playsFor(c, region, origin, kind, rng);
         return c;
+    }
+
+    /**
+     * ENG65-POOLS: the country whose name pool a man of {@code heritage} draws from: a country with none of its own
+     * takes the one its data names ({@code namesFrom}: the Republic of Ireland's men take the Irish pool; D80).
+     */
+    static String nameCountryOf(String heritage) {
+        return com.rndmodgames.futtoboru.engine.country.CountryContext.namesFrom(heritage);
+    }
+
+    /** ENG65-POOLS: a native-born man's family heritage at the region's community shares, else his birth country's. */
+    static String community(PoolRegion region, RandomSource rng, String born) {
+        double u = rng.nextDouble();
+        double acc = 0;
+        for (Map.Entry<String, Double> e : region.communities().entrySet()) {
+            acc += e.getValue();
+            if (u < acc) {
+                return e.getKey();
+            }
+        }
+        return born;
     }
 
     private static Candidate base(PoolRegion region, int season, LocalDateTime now, Player player, String kind) {

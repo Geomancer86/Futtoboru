@@ -210,12 +210,13 @@ class ArgentineSplitYearCareerTests extends BaseTest {
     void the1967MetropolitanoHasTwoZonesOnTheSourcedDays() {
         Year y = years.get(1967);
         assertEquals(2, y.zoneSizes().size());
-        assertEquals(y.clubs(), y.zoneSizes().get(0) + y.zoneSizes().get(1));
-        assertTrue(Math.abs(y.zoneSizes().get(0) - y.zoneSizes().get(1)) <= 1, y.zoneSizes().toString());
+        assertEquals(22, y.clubs(), "ER66-06c: 20 of 1966 and two up from Primera B (Union, Deportivo Espanol)");
+        assertEquals(List.of(11, 11), y.zoneSizes(), "two zones of 11 (es Wikipedia)");
         int expected = 0;
         for (int n : y.zoneSizes()) {
             expected += n * (n - 1); // home and away inside the zone
         }
+        expected += 22; // ER66-06c: one interzonal match a round, 22 rounds (RSSSF arg67)
         assertEquals(expected, y.zoneMatches());
         assertEquals(LocalDate.of(1967, 3, 5), y.opening(), "the first Sunday on or after 3 March 1967");
         assertEquals(LocalDate.of(1967, 8, 6), y.finalDay(), "the final on 6 August 1967 (sourced)");
@@ -242,10 +243,70 @@ class ArgentineSplitYearCareerTests extends BaseTest {
             assertEquals(16, y.nacionalClubs());
             assertEquals(120, y.nacionalMatches(), "one round of 16");
             assertNotNull(y.nacionalChampion());
-            assertEquals(LocalDate.of(e.getKey(), 9, 8).with(
-                    java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SUNDAY)), y.nacionalOpening());
+            assertEquals(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.split(ArgentineSplitYear.PRIMERA, e.getKey())
+                    .secondOpening(e.getKey()), y.nacionalOpening(), "the year's printed opening (ER66-06c)");
         }
+        assertEquals(LocalDate.of(1968, 3, 3), years.get(1968).opening(), "1 March 1968 -> the Sunday (ER66-06c)");
         assertEquals(LocalDate.of(1967, 12, 17), years.get(1967).nacionalLast(), "17 December 1967 (sourced)");
+    }
+
+    /** ER66-06c: the Nacional's four interior clubs of 1967 and of 1968 are the real ones (es Wikipedia) */
+    @Test
+    void theNacionalsSixteenIncludeThePrintedInteriorClubs() {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        for (int year : years.keySet()) {
+            List<Long> clubs = ArgentineSplitYear.nacionalOf(game, year).getParticipantClubsIds();
+            List<Long> primera = new ArrayList<>();
+            for (String dataId : ArgentineSplitYear.INTERIOR.get(year)) {
+                Club c = db.getClubByDataId(dataId);
+                assertNotNull(c, dataId + " is in the world");
+                assertNotNull(game.getClubById(c.getId()), dataId + " is in the save");
+                assertTrue(clubs.contains(c.getId()), year + " Nacional takes " + dataId);
+                assertTrue(game.getClubById(c.getId()).getPlayers() != null
+                        && !game.getClubById(c.getId()).getPlayers().isEmpty(), dataId + " has a squad");
+                primera.add(c.getId());
+            }
+            assertEquals(12, clubs.stream().filter(id -> !primera.contains(id)).count(), "12 of the Metropolitano");
+        }
+    }
+
+    /** ER66-06c: after the 1967 Metropolitano two go down and two come up (es Wikipedia; the Reclasificatorio unplayed) */
+    @Test
+    void the1967MetropolitanosBottomTwoGoDownAndPrimeraBsTopTwoComeUp() {
+        List<LeagueStandingRow> rows = ArgentineSplitYear.metropolitanoOf(game, 1967).getFinalStandings();
+        League primera = Leagues.byDataId(game, ArgentineSplitYear.PRIMERA);
+        Set<Long> now = new HashSet<>();
+        for (Club c : primera.getLeagueClubs()) {
+            now.add(c.getId());
+        }
+        assertEquals(22, now.size(), "22 in 1968");
+        assertTrue(!now.contains(rows.get(rows.size() - 1).getClubId()) && !now.contains(rows.get(rows.size() - 2).getClubId()),
+                "the 1967 bottom two are in Primera B");
+        assertTrue(now.contains(rows.get(rows.size() - 3).getClubId()), "the third from bottom stays");
+    }
+
+    /** FIX-SQUADTARGET: the player's club that went down in 1967 reads the rule and its place in the letter (D46) */
+    @Test
+    void aRelegatedPlayerClubsLetterSaysWhyWithTheRuleAndThePlace() {
+        List<LeagueStandingRow> rows = ArgentineSplitYear.metropolitanoOf(game, 1967).getFinalStandings();
+        Club down = game.getClubById(rows.get(rows.size() - 1).getClubId());
+        League primera = Leagues.byDataId(game, ArgentineSplitYear.PRIMERA);
+        Long was = game.getOwner().getCurrentClubId();
+        int before = game.getAllMessages().size();
+        game.getOwner().setCurrentClubId(down.getId());
+        try {
+            PyramidRollCall.ownLetter(game, primera, 1968, down, app.getGameEngine().getMessageManager());
+        } finally {
+            game.getOwner().setCurrentClubId(was);
+        }
+        List<com.rndmodgames.futtoboru.data.Message> sent = game.getAllMessages().subList(before, game.getAllMessages().size())
+                .stream().filter(m -> PyramidRollCall.MSG_MOVES.equals(m.getMessageType())).toList();
+        assertEquals(1, sent.size(), "one letter, to the player's club");
+        String text = sent.get(0).getPlainTextMessage();
+        assertTrue(sent.get(0).getTitle().contains("relegated"), sent.get(0).getTitle());
+        assertTrue(text.contains(" send the bottom two down; you finished "), text);
+        assertTrue(text.contains(" of twenty-"), "the place of the table, in words: " + text);
+        assertTrue(!text.contains("move_why") && !text.contains("{") && !text.contains("argentina-afa"), text);
     }
 
     @Test

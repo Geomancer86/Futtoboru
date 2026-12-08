@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.season;
 
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.List;
@@ -134,18 +135,19 @@ public final class Leagues {
 
     // ------------------------------------------------------------------------------------------ calendars (C2-15)
 
-    /** C2-15: the country (data id) whose calendar a league plays on when it names none: England's */
-    public static final String DEFAULT_CALENDAR_COUNTRY = "england";
-
     /**
-     * C2-15 (D73, COMPETITIONS_V2 section 3): the country (data id) whose season and engagement calendars a league
-     * runs on: its own calendar country (Scotland, Argentina; {@link League#getCountryDataId()}), else England's.
-     * Never null, so a {@code ContractCalendar} question about it never falls back to the career's calendar: England
-     * and Argentina keep their own seasons in one career.
+     * C2-15 (D73, COMPETITIONS_V2 section 3; DC-03a): the country (data id) whose season and engagement calendars a
+     * league runs on: its own calendar country (Scotland, Argentina; {@link League#getCountryDataId()}), else the
+     * league's country ({@link CountryContext#of(League)}: England's for an English league, Testland's for a test
+     * world). A country with no calendar of its own follows the data's default calendar
+     * ({@code CalendarRules.forSeason}), so the answer is never the career's: England and Argentina keep their own
+     * seasons in one career. The legacy country for no league.
      */
     public static String calendarCountry(League league) {
-        return league != null && league.getCountryDataId() != null ? league.getCountryDataId()
-                : DEFAULT_CALENDAR_COUNTRY;
+        if (league == null) {
+            return CountryContext.LEGACY_COUNTRY;
+        }
+        return league.getCountryDataId() != null ? league.getCountryDataId() : CountryContext.of(league);
     }
 
     // ------------------------------------------------------------------------------------------ pyramids (C2-05a)

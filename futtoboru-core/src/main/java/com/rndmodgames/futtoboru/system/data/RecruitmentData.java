@@ -70,6 +70,11 @@ public final class RecruitmentData {
             for (com.badlogic.gdx.utils.JsonValue x = fb == null ? null : fb.child; x != null; x = x.next) {
                 foreign.put(x.name, x.asDouble());
             }
+            Map<String, Double> communities = new LinkedHashMap<>(); // ENG65-POOLS
+            com.badlogic.gdx.utils.JsonValue cm = r.raw("communities");
+            for (com.badlogic.gdx.utils.JsonValue x = cm == null ? null : cm.child; x != null; x = x.next) {
+                communities.put(x.name, x.asDouble());
+            }
             List<PoolRegion.PoolPerson> people = new ArrayList<>();
             com.badlogic.gdx.utils.JsonValue list = r.raw("people");
             int i = 0;
@@ -88,7 +93,7 @@ public final class RecruitmentData {
             out.pools.put(r.id(), new PoolRegion(r.id(), r.runtimeId(), r.str("name"), r.ref("country"), r.ref("area"),
                     r.strs("places"), r.refs("clubs"), r.integer("size"), r.integer("monthly"), r.strs("sourceKinds"),
                     r.refs("originClubs"), r.strs("localClubs"), foreign, upbringing, people, r.ref("community"),
-                    r.refs("careerCountries"), r.integer("from"), r.integer("until")));
+                    r.refs("careerCountries"), r.integer("from"), r.integer("until"), communities));
         }
         // R-05 candidate sources
         for (DataRecord r : data.all(GameData.NEWSPAPER)) {
@@ -109,11 +114,15 @@ public final class RecruitmentData {
         return Collections.unmodifiableMap(newspapers);
     }
 
-    /** R-05: the papers taking adverts in that year (founded by then), in file order */
+    /**
+     * R-05: the papers taking adverts in that year (founded by then), in file order. ENG65-POOLS: and whose pool region
+     * is built that year (an 1888 region's paper is gone when the 1960s regions take over; replies come from its region).
+     */
     public List<Newspaper> newspapersIn(int year) {
         List<Newspaper> out = new ArrayList<>();
         for (Newspaper n : newspapers.values()) {
-            if (n.founded() <= year) {
+            PoolRegion region = n.region() == null ? null : pools.get(n.region());
+            if (n.founded() <= year && (region == null || region.inSeason(year))) {
                 out.add(n);
             }
         }
@@ -172,8 +181,8 @@ public final class RecruitmentData {
 
     /**
      * ECO-11: the wage band of a standing on that day in {@code countryId}: that country's own bands (in its money)
-     * when it has one covering the day, else the bands of no country (England's, in pounds); that standing first, else
-     * {@code any}; or null.
+     * when it has one covering the day, else the default country's (DC-03b: the one the data flags, England's in the
+     * shipped data; its bands carry their country like any other's); that standing first, else {@code any}; or null.
      */
     public WageRecord band(String standing, LocalDate day, String countryId) {
         if (countryId != null) {
@@ -182,7 +191,7 @@ public final class RecruitmentData {
                 return own;
             }
         }
-        return band(standing, day, null, false);
+        return band(standing, day, com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault(), true);
     }
 
     /** ECO-11: the country's own wage cap on that day (a {@code cap} record), or null */
@@ -198,10 +207,10 @@ public final class RecruitmentData {
         return null;
     }
 
-    private WageRecord band(String standing, LocalDate day, String countryId, boolean own) {
+    private WageRecord band(String standing, LocalDate day, String countryId, boolean unused) {
         WageRecord any = null;
         for (WageRecord w : wages) {
-            if (w.isBand() && !w.isCap() && java.util.Objects.equals(w.getCountryId(), own ? countryId : null)
+            if (w.isBand() && !w.isCap() && java.util.Objects.equals(w.getCountryId(), countryId)
                     && w.covers(day)) {
                 if (w.getStanding().equals(standing)) {
                     return w;
@@ -233,8 +242,16 @@ public final class RecruitmentData {
 
     /** @return the pool region of a game club (by its data id), or null when no region lists it */
     public PoolRegion poolOfClub(String clubDataId) {
+        return poolOfClub(clubDataId, null);
+    }
+
+    /**
+     * ENG65-POOLS: the pool region of a game club in the season starting in {@code season}: the first region listing it
+     * whose era holds the season (a club is in an 1888 region and a 1965 region); null season: the first listing it.
+     */
+    public PoolRegion poolOfClub(String clubDataId, Integer season) {
         for (PoolRegion r : pools.values()) {
-            if (clubDataId != null && r.clubs().contains(clubDataId)) {
+            if (clubDataId != null && r.clubs().contains(clubDataId) && (season == null || r.inSeason(season))) {
                 return r;
             }
         }

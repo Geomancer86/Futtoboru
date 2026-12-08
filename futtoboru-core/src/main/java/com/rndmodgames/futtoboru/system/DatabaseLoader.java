@@ -1335,11 +1335,14 @@ public class DatabaseLoader {
         for (DataRecord r : data.records("contract_band", season)) {
             com.rndmodgames.futtoboru.data.ContractBand b = new com.rndmodgames.futtoboru.data.ContractBand();
             b.setStanding(r.str("standing"));
+            b.setCountry(r.str("country")); // WAGE-NOCAP-SCO
             b.setClubs(new ArrayList<>(r.refs("clubs")));
             b.setProfessionalShare(r.decimal("professionalShare").doubleValue());
             b.setSeasonWageMin(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("seasonWageMin")));
+            b.setSeasonWageUncapped(r.isNone("seasonWageMax")); // WAGE-NOCAP: "none" = no maximum at all
             b.setSeasonWageMax(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("seasonWageMax")));
             b.setSummerWageMin(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("summerWageMin")));
+            b.setSummerWageUncapped(r.isNone("summerWageMax"));
             b.setSummerWageMax(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("summerWageMax")));
             b.setSummerPayShare(r.decimal("summerPayShare").doubleValue());
             b.setAmateurExpenses(com.rndmodgames.futtoboru.data.ContractBand.pounds(r.decimal("amateurExpenses")));
@@ -1369,6 +1372,9 @@ public class DatabaseLoader {
             e.setFriendlyChance(r.decimal("friendlyChance").doubleValue());
             if (r.has("friendlyGuarantee")) {
                 e.setFriendlyGuarantee(r.decimal("friendlyGuarantee").doubleValue());
+            }
+            if (r.has("domesticGuaranteeShare")) {
+                e.setDomesticGuaranteeShare(r.decimal("domesticGuaranteeShare").doubleValue());
             }
             if (r.has("friendlyGateShare")) {
                 e.setFriendlyGateShare(r.decimal("friendlyGateShare").doubleValue());
@@ -2148,6 +2154,12 @@ public class DatabaseLoader {
             club.setClubBalance(sq.has("balance") ? sq.decimal("balance")
                     : startingBalance(startYear, club.getDataId(), leagueClubs.contains(club.getDataId())));
 
+            if (sq.has("subscriptions")) { // ECO65-PH2: the club's own members' money (pounds a year)
+                club.setSubscriptions(sq.decimal("subscriptions"));
+            }
+            if (sq.has("foreignGuarantee")) { // ECO65-PH3: what the club pays a foreign visitor (shillings)
+                club.setForeignGuarantee(sq.decimal("foreignGuarantee"));
+            }
             // START65-09: the squad's own top post and chairman (people.json), for the start (PackPosts)
             if (sq.ref("manager") != null || sq.ref("president") != null) {
                 squadPosts.put(club.getDataId(), new SquadPosts(personsByDataId.get(sq.ref("manager")),
@@ -2191,6 +2203,17 @@ public class DatabaseLoader {
             Map<String, GameData.Evidence> fameOf = data.squadFame(sq); // START65-15
             com.rndmodgames.futtoboru.data.ContractBand band = com.rndmodgames.futtoboru.data.ContractBand.forClub(
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
+            // the club's money (economy, starting balance) stays that of its standing, whatever band its wages read
+            String economyStanding = band.getStanding();
+            // WAGE-NOCAP-SCO: a League club starts on its country's own band when the data gives one (a Scottish
+            // League club: the Scottish band; same as ContractManager.bandOf), else the common band (D80: data only)
+            if (leagueClubs.contains(club.getDataId()) && club.getCountry() != null) {
+                band = com.rndmodgames.futtoboru.data.ContractBand.forStanding(getContractBands(startYear),
+                        club.getDataId(), band.getStanding(), club.getCountry().getDataId());
+            }
+            // WAGE-NOCAP: a band with no maximum starts on the wage band of an ordinary League club (the bill fits it)
+            band = com.rndmodgames.futtoboru.engine.contracts.UncappedWages.resolve(band, "middling",
+                    start.toLocalDate(), null);
             // RULE-WAGE: a League club's squad starts within the maximum wage (none before 1901)
             band = com.rndmodgames.futtoboru.engine.contracts.WageCap.capped(band,
                     com.rndmodgames.futtoboru.engine.contracts.WageCap.forStanding(band.getStanding(), startYear));
@@ -2229,7 +2252,7 @@ public class DatabaseLoader {
                     com.rndmodgames.futtoboru.system.generators.RatingProfile.apply(player, player.getPosition(),
                             rating.tier(), rating.roles(), rng.fork("player:" + person.getId()).fork("rating"));
                 }
-                applyFame(person, band.getStanding(), rating, fameOf.get(personId)); // RG-2
+                applyFame(person, economyStanding, rating, fameOf.get(personId)); // RG-2
                 if (rating != null) {
                     ratedMen.put(player, personId);
                     player.setRatingBasis(basisOf(rating)); // RAT-E8: the page's "why" line
@@ -2308,7 +2331,7 @@ public class DatabaseLoader {
             } else {
                 com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fit(club, band,
                         com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear),
-                                band.getStanding()),
+                                economyStanding),
                         league ? leagueClubs.size() - 1 : 0);
             }
 

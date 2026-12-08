@@ -1,0 +1,110 @@
+[
+  {
+    "id": "agent-newcastle-atkinson",
+    "name": "Mr R. Atkinson",
+    "place": "Newcastle upon Tyne",
+    "region": "north-east-65",
+    "feePence": 1200,
+    "names": 3,
+    "inflate": 2,
+    "from": 1940,
+    "clubCountries": [
+      "england",
+      "scotland",
+      "wales"
+    ],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ENG65-AGENTS: a fictional players' agent of the 1960s (a name drawn from the 1930s-40s England/Scotland name pools, never a real person) who offers men of his region to English, Scottish and Welsh clubs. Name, fee per man, men offered and how far he talks them up are placeholder (D30): not yet researched."
+  },
+  {
+    "id": "agent-manchester-harris",
+    "name": "Mr B. Harris",
+    "place": "Manchester",
+    "region": "lancashire-65",
+    "feePence": 960,
+    "names": 2,
+    "inflate": 1,
+    "from": 1940,
+    "clubCountries": [
+      "england",
+      "scotland",
+      "wales"
+    ],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ENG65-AGENTS: a fictional players' agent of the 1960s (a name drawn from the 1930s-40s England/Scotland name pools, never a real person) who offers men of his region to English, Scottish and Welsh clubs. Name, fee per man, men offered and how far he talks them up are placeholder (D30): not yet researched."
+  },
+  {
+    "id": "agent-birmingham-hall",
+    "name": "Mr T. Hall",
+    "place": "Birmingham",
+    "region": "west-midlands-65",
+    "feePence": 1200,
+    "names": 3,
+    "inflate": 2,
+    "from": 1940,
+    "clubCountries": [
+      "england",
+      "scotland",
+      "wales"
+    ],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ENG65-AGENTS: a fictional players' agent of the 1960s (a name drawn from the 1930s-40s England/Scotland name pools, never a real person) who offers men of his region to English, Scottish and Welsh clubs. Name, fee per man, men offered and how far he talks them up are placeholder (D30): not yet researched."
+  },
+  {
+    "id": "agent-bristol-baker",
+    "name": "Mr D. Baker",
+    "place": "Bristol",
+    "region": "south-west-65",
+    "feePence": 720,
+    "names": 2,
+    "inflate": 1,
+    "from": 1940,
+    "clubCountries": [
+      "england",
+      "scotland",
+      "wales"
+    ],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ENG65-AGENTS: a fictional players' agent of the 1960s (a name drawn from the 1930s-40s England/Scotland name pools, never a real person) who offers men of his region to English, Scottish and Welsh clubs. Name, fee per man, men offered and how far he talks them up are placeholder (D30): not yet researched."
+  },
+  {
+    "id": "agent-glasgow-fraser",
+    "name": "Mr J. Fraser",
+    "place": "Glasgow",
+    "region": "west-scotland-65",
+    "feePence": 960,
+    "names": 3,
+    "inflate": 2,
+    "from": 1940,
+    "clubCountries": [
+      "england",
+      "scotland",
+      "wales"
+    ],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ENG65-AGENTS: a fictional players' agent of the 1960s (a name drawn from the 1930s-40s England/Scotland name pools, never a real person) who offers men of his region to English, Scottish and Welsh clubs. Name, fee per man, men offered and how far he talks them up are placeholder (D30): not yet researched."
+  },
+  {
+    "id": "agent-aberdeen-mclean",
+    "name": "Mr W. McLean",
+    "place": "Aberdeen",
+    "region": "north-scotland-65",
+    "feePence": 720,
+    "names": 2,
+    "inflate": 1,
+    "from": 1940,
+    "clubCountries": [
+      "england",
+      "scotland",
+      "wales"
+    ],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "ENG65-AGENTS: a fictional players' agent of the 1960s (a name drawn from the 1930s-40s England/Scotland name pools, never a real person) who offers men of his region to English, Scottish and Welsh clubs. Name, fee per man, men offered and how far he talks them up are placeholder (D30): not yet researched."
+  }
+]

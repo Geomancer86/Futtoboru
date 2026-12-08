@@ -5,17 +5,6 @@
     "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
     "decades": [
       {
-        "decade": 1860,
-        "origin": "staging",
-        "people": 1,
-        "firstNames": {
-          "Rashidi": 1
-        },
-        "lastNames": {
-          "Yekini": 1
-        }
-      },
-      {
         "decade": 1960,
         "origin": "staging",
         "people": 17,
@@ -397,7 +386,6 @@
       "Daniel Amokachi",
       "Daniel James",
       "Danny Shittu",
-      "David George",
       "David James",
       "David Okereke",
       "Dele Adeleye",
@@ -418,15 +406,11 @@
       "Femi Opabunmi",
       "Finidi George",
       "Fisayo Dele-Bashiru",
-      "Francis Adams",
-      "Francis James",
       "Francis Uzoho",
-      "Frank George",
       "Frank Onyeka",
       "Frank Simon",
       "Friday Etim",
       "Garba Lawal",
-      "George Adams",
       "George Ilenikhena",
       "George James",
       "George West",
@@ -443,7 +427,6 @@
       "James Obiorah",
       "Jay-Jay Okocha",
       "Joel Obi",
-      "John Adams",
       "John Mikel",
       "John Ogu",
       "John Utaka",
@@ -479,7 +462,6 @@
       "Onyekachi Apam",
       "Paul James",
       "Paul Onuachu",
-      "Peter Ambrose",
       "Peter Etebo",
       "Peter Odemwingie",
       "Peter Rufai",

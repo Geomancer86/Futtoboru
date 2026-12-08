@@ -29,6 +29,8 @@ public class ClubEconomy {
     private double overheads = 1.0;
     private double friendlyChance;
     private double friendlyGuarantee;
+    /** ECO65-PH3 (placeholder, D30): a domestic visitor's guarantee as a share of what the home club pays a foreign one */
+    private double domesticGuaranteeShare = 0.1;
     private double friendlyGateShare;
     private String confidence;
     private List<String> sources = List.of();
@@ -47,6 +49,35 @@ public class ClubEconomy {
         e.friendlyAdmissionPence = 1;
         e.friendlyCrowd = 0.15;
         e.confidence = "placeholder";
+        return e;
+    }
+
+    /**
+     * ECO65-PH2: this economy as {@code club} runs on it: the club's own members' money a year
+     * ({@link Club#getSubscriptions()}, a squad's {@code subscriptions} in the start pack) in place of the standing's
+     * one figure; this row itself when the club has none. A copy, so the shared row is never changed.
+     */
+    public ClubEconomy forClub(Club club) {
+        if (club == null || club.getSubscriptions() == null) {
+            return this;
+        }
+        ClubEconomy e = new ClubEconomy();
+        e.standing = standing;
+        e.startingBalance = startingBalance;
+        e.leagueAdmissionPence = leagueAdmissionPence;
+        e.cupAdmissionPence = cupAdmissionPence;
+        e.friendlyAdmissionPence = friendlyAdmissionPence;
+        e.friendlyCrowd = friendlyCrowd;
+        e.friendlyCrowdMax = friendlyCrowdMax;
+        e.subscriptions = club.getSubscriptions();
+        e.overheads = overheads;
+        e.friendlyChance = friendlyChance;
+        e.friendlyGuarantee = friendlyGuarantee;
+        e.domesticGuaranteeShare = domesticGuaranteeShare;
+        e.friendlyGateShare = friendlyGateShare;
+        e.confidence = confidence;
+        e.sources = sources;
+        e.admissionSteps = admissionSteps.clone();
         return e;
     }
 
@@ -213,6 +244,48 @@ public class ClubEconomy {
 
     public void setFriendlyGateShare(double friendlyGateShare) {
         this.friendlyGateShare = friendlyGateShare;
+    }
+
+    public double getDomesticGuaranteeShare() {
+        return domesticGuaranteeShare;
+    }
+
+    public void setDomesticGuaranteeShare(double domesticGuaranteeShare) {
+        this.domesticGuaranteeShare = domesticGuaranteeShare;
+    }
+
+    /**
+     * A side from a country of the home club's own {@code friendlyReach} group (countries.json: "british-isles" for the
+     * home nations) is not a foreign visitor (D80: the group is data; placeholder, D30).
+     */
+    private static boolean foreign(Club home, Club visitor) {
+        String h = home.getCountry() != null ? home.getCountry().getDataId() : null;
+        String v = visitor != null && visitor.getCountry() != null ? visitor.getCountry().getDataId() : null;
+        return h != null && v != null
+                && !com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.countriesWithinReach(h, v);
+    }
+
+    /**
+     * ECO65-PH3 (D31, the same for AI clubs): the guarantee, in shillings, {@code visitor} takes for a friendly at
+     * {@code home}. A home club with its own figure ({@link Club#getForeignGuarantee()}, scaled by its division) pays
+     * that to a foreign side and {@code domesticGuaranteeShare} of it to a home-nations side; any other pairing keeps
+     * this row's {@code friendlyGuarantee}.
+     */
+    public double guaranteeAt(Club home, Club visitor) {
+        if (home == null || home.getForeignGuarantee() == null) {
+            return friendlyGuarantee;
+        }
+        double foreignShillings = home.getForeignGuarantee().doubleValue();
+        return foreign(home, visitor) ? foreignShillings : foreignShillings * domesticGuaranteeShare;
+    }
+
+    /** {@link #visitorsTake(BigDecimal)} with the guarantee of this pairing ({@link #guaranteeAt}) */
+    public BigDecimal visitorsTake(BigDecimal gate, Club home, Club visitor) {
+        BigDecimal guarantee = BigDecimal.valueOf(guaranteeAt(home, visitor)).divide(BigDecimal.valueOf(20), 2,
+                RoundingMode.HALF_UP);
+        BigDecimal share = (gate != null ? gate : BigDecimal.ZERO).multiply(BigDecimal.valueOf(friendlyGateShare))
+                .setScale(2, RoundingMode.HALF_UP);
+        return guarantee.max(share);
     }
 
     /** G-13: what the visitors take from a gate of {@code gate} pounds: the larger of guarantee and share, in pounds */

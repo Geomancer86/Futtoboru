@@ -14,7 +14,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * only: no amount in the books changes.
  * <p>
  * ECO-07 (D73): the series is the UK one of {@code gamedata/core/price_index.json} ({@link PriceIndex}, country
- * {@link PriceIndex#UK}); "today" is its last record (2025). The anchors are still the rounded ERA_ECONOMY_MONEY 3.1
+ * {@link PriceIndex#reference()}); "today" is its last record (2025). The anchors are still the rounded ERA_ECONOMY_MONEY 3.1
  * values (1888 = 100, straight lines between them); the research card replaces them in data, without code change.
  */
 public final class TodayValue {
@@ -24,18 +24,18 @@ public final class TodayValue {
 
     /** @return the UK price index of {@code year} (clamped to the series' ends) */
     static double index(int year) {
-        return PriceIndex.table().level(PriceIndex.UK, year);
+        return PriceIndex.table().level(PriceIndex.reference(), year);
     }
 
     /** @return how many present-day pounds one pound of {@code year} is worth (about 150 in 1888); 1 without a series */
     public static double multiplier(int year) {
         PriceIndex.Table t = PriceIndex.table();
-        LocalDate today = t.lastDay(PriceIndex.UK);
+        LocalDate today = t.lastDay(PriceIndex.reference());
         if (today == null) {
             return 1;
         }
-        double then = t.level(PriceIndex.UK, year);
-        return then > 0 ? t.level(PriceIndex.UK, today, null) / then : 1;
+        double then = t.level(PriceIndex.reference(), year);
+        return then > 0 ? t.level(PriceIndex.reference(), today, null) / then : 1;
     }
 
     /** @return {@code amount} of {@code year} in present-day pounds, whole pounds, half up (null as nothing) */

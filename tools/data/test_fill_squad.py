@@ -30,6 +30,12 @@ def run(staging, seed=1, to=14, **kw):
     return fs.fill("tclub", "1888-89", to, seed, staging, fs.CORE, **kw)
 
 
+def test_slug_folds_accents_to_ascii():
+    assert fs.slug("Ríos") == "rios"
+    assert fs.slug("José Ángel") == "jose-angel"
+    assert fs.slug("O'Neill") == "oneill"
+
+
 def test_deterministic_and_seed_changes_men(staging):
     assert run(staging) == run(staging)
     assert [p["id"] for p in run(staging, seed=2)["people"]] != [p["id"] for p in run(staging)["people"]]

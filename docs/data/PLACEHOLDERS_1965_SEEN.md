@@ -6,22 +6,20 @@ Visibility: **A** the secretary reads the number on screen; **B** a rule or rate
 
 Rows are ranked by visibility, then by area (money first). Research (RP-31) should take the A rows from the top.
 
-## A shown on screen (40 rows, 366 records)
+## A shown on screen (38 rows, 405 records)
 
 | Area | File | Field | Current value | n | Note |
 |---|---|---|---|---:|---|
-| economy | `season-1965-66/seasons/1965-66/economy.json` | subscriptions (league) | 500 | 1 | season-ticket and members' money, a line of the ledger |
-| economy | `season-1965-66/seasons/1965-66/economy.json` | friendlyGuarantee (league) | 500 | 1 | guarantee a visiting club asks for a friendly (shown in the offer) |
 | economy | `season-1965-66/seasons/1965-66/economy.json` | friendlyAdmissionPence (league) | 36 | 1 | friendly price (shown on the fixture gate) |
 | economy | `season-1965-66/seasons/1965-66/squads.json` | balance (per club) | 41200..98800 gbp | 22 | opening bank balance of 22 of the 22 Div 1 clubs is a generated placeholder (D30) |
 | economy | `season-1965-66/seasons/1965-66/squads.json` | wageBill (per club) | 43300..97200 gbp | 21 | yearly wage bill (pounds; Div 1 centred on the Everton 1964-65 accounts); StartingTerms.fitToBill scales every man's wage to it, so it sets all contract figures |
+| economy | `season-1965-66/seasons/1965-66/squads.json` | subscriptions (per club) | 44400..99600 gbp | 21 | season-ticket and members' money a year, a line of the ledger (estimates between the Everton 1964-65 and Port Vale 1965-66 anchors) |
+| economy | `season-1965-66/seasons/1965-66/squads.json` | foreignGuarantee (per club) | 1076..1076 gbp | 22 | guarantee a foreign visiting side takes for a friendly (shown in the offer); Exeter City's printed 650 pounds (Division 3, 1965) scaled by division, an estimate for every Div 1 club |
 | economy | `core/finances/rules.json` | secretary-wage | secretary-wage=1.5 | 1 | the secretary's own pay, shown on his contract and the ledger |
 | economy | `core/finances/rules.json` | expense bands (kit, trainer, groundsman, medical, insurance, training, entertainment, admin) | kit-min=0.025, kit-max=0.06, trainer-min=1, trainer-max=2 ... | 16 | min/max shares and wages of the monthly ledger lines (gbp, scaled by the price index) |
 | economy | `core/finances/rules.json` | overdraft limits | overdraft-margin=1, overdraft-ground-share=0.1, overdraft-guarantee-le | 5 | how far the bank lets the club go below zero; shown in the finance screen |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | seasonWageMin (league) | 100 | 1 | lowest weekly wage in shillings on offer for a League man; contract screen and wage bill |
-| contracts | `season-1965-66/seasons/1965-66/contracts.json` | seasonWageMax (league) | 2000 | 1 | highest weekly wage band (shillings); where the committee vote starts |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | summerWageMin (league) | 100 | 1 | close-season pay floor |
-| contracts | `season-1965-66/seasons/1965-66/contracts.json` | summerWageMax (league) | 1600 | 1 | close-season pay ceiling |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | minimumSquad (league) | 16 | 1 | squad count the secretary is warned about |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | summerPayShare (league) | 1.0 | 1 | share of the season wage paid in summer |
 | contracts | `season-1965-66/seasons/1965-66/squads.json` | manager, president (per club) | 22 clubs | 22 | the two posts of the club named in the notes are generated where no source says so |
@@ -51,7 +49,7 @@ Rows are ranked by visibility, then by area (money first). Research (RP-31) shou
 | career | `core/career/difficulty.json` | all rows in force | 11 rows | 11 | Easy/Normal/Hard modifiers: the difficulty choice on New Game |
 | career | `core/career/backgrounds.json` | all rows in force | 5 rows | 5 | the secretary's background: starting skill, committee and press numbers |
 
-## B drives a shown number (49 rows, 664 records)
+## B drives a shown number (50 rows, 670 records)
 
 | Area | File | Field | Current value | n | Note |
 |---|---|---|---|---:|---|
@@ -60,6 +58,7 @@ Rows are ranked by visibility, then by area (money first). Research (RP-31) shou
 | economy | `season-1965-66/seasons/1965-66/economy.json` | friendlyCrowd (league) | 0.3 | 1 | crowd as a share of capacity at a friendly |
 | economy | `season-1965-66/seasons/1965-66/economy.json` | friendlyCrowdMax (league) | 20000 | 1 | cap on a friendly crowd |
 | economy | `season-1965-66/seasons/1965-66/economy.json` | overheads (league) | 1.0 | 1 | ground-and-office overhead factor of the ledger |
+| economy | `season-1965-66/seasons/1965-66/economy.json` | domesticGuaranteeShare (league) | 0.1 | 1 | share of a foreign visitor's guarantee a home-nations visitor takes (ECO65-PH3) |
 | economy | `core/finances/gate_shares.json` | gate-share-england-1946-08-01 | visitors 0.2, levy 0.04 | 1 | split of a league gate between home and visitors (MatchScheduler) |
 | economy | `core/finances/league_distributions.json` | total, members | 3 rows | 3 | league pool shared out (pools, TV) at the season's end |
 | economy | `core/finances/bank_rate.json` | bank-rate-1965-06-03 | 6% | 1 | Bank Rate: overdraft and loan interest on the balance sheet |
@@ -70,7 +69,7 @@ Rows are ranked by visibility, then by area (money first). Research (RP-31) shou
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | amateurExpenses (league) | 40 | 1 | weekly expenses of an amateur (shillings) |
 | contracts | `season-1965-66/seasons/1965-66/contracts.json` | professionalShare (league) | 1.0 | 1 | share of the squad on professional terms |
 | contracts | `Eastham.java` | lines marked placeholder | lines 29, 35, 37, 40, 43 | 5 | retain-and-transfer rules of the 1963 Eastham ruling |
-| laws | `core/era/events.json` | coded 1950s events, 1951-maximum-wage-fourteen, 1951-white-ball, 1953-maximum-wage-fifteen ... | 7 events | 7 | rules already in force at the start (white ball, valve ball, floodlit ties, wage-cap steps) set the starting laws |
+| laws | `core/era/events.json` | coded 1950s events, 1950-floodlit-matches, 1951-maximum-wage-fourteen, 1951-white-ball ... | 9 events | 9 | rules already in force at the start (white ball, valve ball, floodlit ties, wage-cap steps) set the starting laws |
 | morale | `core/morale/rules.json` | morale moves | picked=1.5, left-out=-3, win=2, loss=-2 ... | 13 | spirit change per pick, win, loss, fine, wage short: shown as the dressing-room word |
 | morale | `DressingRoom.java` | lines marked placeholder | lines 28, 60, 63, 75 | 4 | dressing-room word thresholds |
 | training | `core/training/tuning.json` | group arrivals | origin-massage=1, origin-swedish-drill=1 ... | 37 | fitness, skill and injury steps behind the weekly plan (training screen shows the words) |
@@ -87,7 +86,7 @@ Rows are ranked by visibility, then by area (money first). Research (RP-31) shou
 | committee | `core/committee/rules.json` | confidence and rate | confidence-threshold=40, rate-base=0.15, rate-per-point=0.01, rate-max | 7 | committee confidence threshold and per-point rates (the confidence stars) |
 | committee | `core/committee/rules.json` | derby weights | derby-win-weight=2, derby-defeat-weight=3, derby-letter-days=3 | 3 | how a derby result moves the committee |
 | committee | `CommitteeManager.java` | lines marked placeholder | lines 70, 84, 95, 98, 100, 478, 539, | 9 | vote and confidence numbers |
-| competitions | `season-1965-66/seasons/1965-66/season.json` | editions[].format (cup, Charity Shield, League Cup) | 1 placeholder rules | 1 | rounds, legs and entry of the cups: the fixture list the secretary sees in the first month |
+| competitions | `season-1965-66/seasons/1965-66/season.json` | editions[].format (cup, Charity Shield, League Cup) | 4 placeholder rules | 4 | rounds, legs and entry of the cups: the fixture list the secretary sees in the first month |
 | competitions | `core/competitions.json` | format/ties placeholders in force | fa-charity-shield, fa-cup, football-league-cup | 8 | cup entry and tie rules (replays, extra time) at 1965 |
 | competitions | `core/qualification.json` | edges of qualifying cups (FA Cup entry) | 4 rows | 4 | who enters which cup and in which round |
 | discipline | `core/discipline/rules.json` | FA commission | fa-rate-per-match=0.01, fa-wait-min-days=21, fa-wait-max-days=42, fa-k | 6 | FA commission chance, waits and bans after a violent or abusive act |
@@ -105,13 +104,13 @@ Rows are ranked by visibility, then by area (money first). Research (RP-31) shou
 | travel | `core/travel/tuning.json` | group reserve-friendly | notice-days=2, horizon-days=28 ... | 10 | rail/road times, costs and friendly travel: the away-trip cost line |
 | travel | `core/travel/tuning.json` | group travel | rail-from-season=1888, rail-factor=1.3 ... | 75 | rail/road times, costs and friendly travel: the away-trip cost line |
 
-## C hidden (21 rows, 153 records)
+## C hidden (21 rows, 156 records)
 
 | Area | File | Field | Current value | n | Note |
 |---|---|---|---|---:|---|
 | economy | `season-1965-66/seasons/1965-66/economy.json` | startingBalance (league) | 20000 | 1 | only for a squad without its own balance; squads.json balances stand |
 | economy | `season-1965-66/seasons/1965-66/economy.json` | other, amateur standings | 2 rows | 2 | same fields for non-League and amateur opponents (friendly guests, cup draws) |
-| laws | `core/era/events.json` | league-1966-loans, fa-1966-cup-substitute | 2 events | 2 | due after the first month (loans, the 1966 substitute): not met yet |
+| laws | `core/era/events.json` | figc-1966-foreign-ban, league-1966-loans | 2 events | 2 | due after the first month (loans, the 1966 substitute): not met yet |
 | health | `core/health/tuning.json` | group constitution | illness-spread=0.6, recovery-spread=0.3 ... | 11 | drink, influenza and rumour numbers: news lines, no visible number |
 | health | `core/health/tuning.json` | group drink-habits | shape=2.2, mean=31 ... | 28 | drink, influenza and rumour numbers: news lines, no visible number |
 | health | `core/health/tuning.json` | group drink-rumours | club-chance=0.2, club-gap-days=14 ... | 15 | drink, influenza and rumour numbers: news lines, no visible number |
@@ -121,7 +120,7 @@ Rows are ranked by visibility, then by area (money first). Research (RP-31) shou
 | health | `core/health/tuning.json` | group treatments | doctor-days-share=0.6, doctor-wrong-chance=0.15 ... | 12 | drink, influenza and rumour numbers: news lines, no visible number |
 | health | `core/health/tuning.json` | group vices-form | wobble-from=30, wobble-chance=0.008 ... | 7 | drink, influenza and rumour numbers: news lines, no visible number |
 | health | `core/health/influenza.json` | all rows | 3 rows | 3 | outbreak size and length |
-| atmosphere | `core/era/atmosphere.json` | share / rarity of crowd flavour | 7 rows | 7 | handkerchiefs, embers, flares, squibs: a line of match-day colour, 1888-dated rows still on in 1965 |
+| atmosphere | `core/era/atmosphere.json` | share / rarity of crowd flavour | 10 rows | 10 | handkerchiefs, embers, flares, squibs: a line of match-day colour, 1888-dated rows still on in 1965 |
 | honours | `Honours.java` | lines marked placeholder | lines 26, 35 | 2 | points for honours |
 | match engine | `core/engine/ticks.json, core/engine/trees/*.json` | tick rate, think interval, set-piece trees | 10 files | 11 | ECS timing and the set-piece scripts (corner, free kick, penalty, throw-in, kick-off); not displayed |
 | press | `core/press/papers.json` | all rows in force | 7 rows | 7 | paper tone and palette: the look of the news |

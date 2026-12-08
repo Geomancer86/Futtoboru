@@ -18,6 +18,7 @@ Ids never collide with a person of staging, core or the batch itself.
 """
 import argparse
 import json
+import unicodedata
 import random
 import sys
 from pathlib import Path
@@ -49,6 +50,7 @@ def load(path: Path):
 
 
 def slug(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()  # accents fold to ASCII
     return "".join(c for c in s.lower().replace(" ", "-") if c.isalnum() or c == "-")
 
 

@@ -450,7 +450,11 @@ def test_the_shipped_1965_pack_carries_the_setup_in_pesos():
     manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
     assert manifest["startSeasons"] == ["1965"] and manifest["squadTarget"] == 20 and manifest["level"] == "L1"
     squads = json.loads((pack / "seasons/1965/squads.json").read_text(encoding="utf-8"))
-    assert len(squads) == 82 and all(len(s["players"]) >= 20 for s in squads)  # ARG65-07b: 80 + the 2 Primera D 1966 entrants
+    # ARG65-07b: 80 + the 2 Primera D 1966 entrants; ER66-06c: + the 12 interior clubs of the 1967-72 Nacional
+    assert len(squads) == 94 and all(len(s["players"]) >= 20 for s in squads)
+    interior = {r["club"] for r in json.loads((validate.DEFAULT_ROOT.parents[4] / "docs/data/staging/proposed/"
+                                               "club_setup_ER66-06c.json").read_text(encoding="utf-8"))}
+    assert len(interior) == 12 and interior <= {s["club"] for s in squads}
     assert "1966" in manifest["seasons"] and (pack / "seasons/1966/season.json").exists()
     assert all(s["currency"] == "ars-mn" and s["balance"] > 0 and s["manager"] and s["president"] for s in squads)
 
@@ -730,3 +734,13 @@ def test_fillers_of_a_club_with_a_name_pool_draw_that_countrys_names(tmp_path):
     kirk = bsp._fill({"club": "kirk-fc", "players": []}, "1890", 6, staging, set())["people"]
     plain = bsp._fill({"club": "plain-fc", "players": []}, "1890", 6, staging, set())["people"]
     assert {p["country"] for p in kirk} == {"scotland"} and {p["country"] for p in plain} == {"argentina"}
+
+
+def test_a_rebuild_honours_the_pack_squad_target_and_never_shrinks_a_squad():
+    """FIX-SQUADTARGET: pack.json `squadTarget` is a floor of the build; a pack that sets none adds none."""
+    assert bsp.pack_squad_floor({"squadTarget": 16}) == 16
+    assert bsp.pack_squad_floor({}) == 0 and bsp.pack_squad_floor(None) == 0
+    assert bsp.pack_squad_floor({"squadTarget": 0}) == 0
+    root = Path(__file__).resolve().parents[2] / "futtoboru-core/src/main/resources/gamedata"
+    m = json.loads((root / "season-1893/pack.json").read_text(encoding="utf-8"))
+    assert bsp.pack_squad_floor(m) == 16

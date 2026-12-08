@@ -141,7 +141,38 @@ public final class WeeklyPaper {
 
     /** ARG-PLAY-5: the papers a club's place reads (its country's press, else the default press) */
     public static Press pressOf(Club club, Press press) {
-        return press.forCountry(countryOf(club));
+        return inEra(press.forCountry(countryOf(club)));
+    }
+
+    /**
+     * ENG65-AGENTS: the papers of a press that exist in the current game's era. A paper whose regions are pool regions
+     * of the data, none of them built in the game's season (an 1888 paper in 1965, a 1960s paper in 1888), is left out;
+     * a paper with no regions, or regions the data does not know (a test press), always stays.
+     */
+    static Press inEra(Press press) {
+        SaveGame game = com.rndmodgames.futtoboru.engine.era.EraRules.currentGame();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        if (game == null || db == null || db.getRecruitmentData() == null) {
+            return press;
+        }
+        Map<String, PoolRegion> known = db.getRecruitmentData().getPools();
+        java.util.Set<String> built = new java.util.HashSet<>();
+        for (PoolRegion r : CandidatePools.regions(game, CandidatePools.seasonOf(game))) {
+            built.add(r.dataId());
+        }
+        List<Press.Paper> keep = new ArrayList<>();
+        for (Press.Paper p : press.all()) {
+            boolean known65 = false;
+            boolean live = p.regions().isEmpty();
+            for (String r : p.regions()) {
+                known65 |= known.containsKey(r);
+                live |= built.contains(r);
+            }
+            if (live || !known65) {
+                keep.add(p);
+            }
+        }
+        return keep.size() == press.all().size() ? press : Press.of(keep);
     }
 
     /** @return the data id of the club's country, or null */
