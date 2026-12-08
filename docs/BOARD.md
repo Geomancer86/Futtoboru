@@ -9,6 +9,12 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| CAL-GATE65c / CAL-65f / MATCH-UX-R (Scottish clubs on the 1965 crowd curve; ECS draw tendency for England 1st (+4.4 at 300 games); watch-screen after-report: headless captures at 3 sizes before/after the MATCH-UX round, private HTML for the producer) (WS lanes) | WORKSTATION | `ws/CAL-GATE65c`, `ws/CAL-65f`, `ws/MATCH-UX-R` | 2026-12-08 |
+| H-16b (golden facts 31-60: Scotland, Argentina 1965, more England; same file + gaps ratchet) (WS lane) | WORKSTATION | `ws/H-16b` | 2026-12-08 |
+| FIX-SEED29 (D31: SeededGameTests.sameSeedPlaysTheSameMatchesInAnyOrder red on the batch 29 tree; bisect batch 29 merges, fix the order-dependent draw) (WS lane, Opus) | WORKSTATION | `ws/FIX-SEED29` | 2026-12-08 |
+| H-16a (golden facts, first 30: fan-known 1965-66 checks as JSON + one pytest; failing facts are a ratchet of known gaps that may only shrink) (WS lane) | WORKSTATION | `ws/H-16a` | 2026-12-08 |
+| FIX-J519 (D31 Jenkins #519 reds: SeasonWindowGuardTest English month windows, TurnProfessionalTests gentleman mark + semi-pro offer save round-trip) (WS lane, Opus) | WORKSTATION | `ws/FIX-J519` | 2026-12-08 |
+| MATCH-UX-12 / CAL-GATE65b (capture test as a guard: every shown watch-screen widget inside the window and column at 3 sizes, + MATCH-UX-7 rest: routine free kicks off the Key ticker, goal-row click replays; 1965 expected gate model vs ATT65-REF averages, Div 1 no longer always a sell-out, placeholder) (WS lanes) | WORKSTATION | `ws/MATCH-UX-12`, `ws/CAL-GATE65b` | 2026-12-08 |
 | CAL-GATE65 (H-17 WS half: advisory read of the crowd model vs 1965-66 average gates per club, England + Scotland, test code only D17) (WS lane) | WORKSTATION | `ws/CAL-GATE65` | 2026-12-08 |
 | CAL-65e (ECS 1965 calibration: home edge Scotland/Argentina, England 1st goals, at ecsCap 300; ecsTuning Scotland literal into scoring data, D80) (WS lane, Opus) | WORKSTATION | `ws/CAL-65e` | 2026-12-08 |
 | GAPS-1 (lane gaps: paper line for AI-AI moves, anchored and open market; youth-minded manager trait shapes AI bids (younger targets) and listing (keeps under-21s)) (WS lane) | WORKSTATION | `ws/GAPS-1` | 2026-12-08 |
