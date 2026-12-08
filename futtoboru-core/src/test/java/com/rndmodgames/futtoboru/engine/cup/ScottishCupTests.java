@@ -153,7 +153,8 @@ class ScottishCupTests extends BaseTest {
         Club rangers = g.getAllClubs().stream().filter(c -> "rangers".equals(c.getDataId())).findFirst()
                 .orElseThrow();
         assertTrue(NationalCups.member(sc, rangers));
-        assertTrue(NationalCups.member(fa, rangers), "the FA Cup's own rule decides there");
+        // FIX-CUP-MEMBER (D31, re-pinned): a Scot whose own cup is in the game is no FA member (was: open to all)
+        assertFalse(NationalCups.member(g, fa, rangers), "a Scot enters the Scottish Cup, never the FA Cup");
     }
 
     @Test
