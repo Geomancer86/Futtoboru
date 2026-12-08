@@ -46,6 +46,32 @@
     "notes": "Decided during the first season (ERA_TIMELINE: late Nov 1888). The game already counts 2-1-0 and goal average from the start (baseline league.*), so the message changes no parameter."
   },
   {
+    "id": "trial-1889-gate",
+    "kind": "rule",
+    "authority": "unknown",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "league.trialGate",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.trial-1889-gate",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://github.com/Geomancer86/Futtoboru/blob/develop/docs/design/RECRUITMENT_AND_TRIALS.md"
+    ],
+    "notes": "placeholder (D30): game-design rule moved from code, not researched; authority unresearched (DC-AUTH-UNKNOWN: authority is `unknown`). DC-06r2: from the 1889-90 season a trial match draws a gate (1888 played it behind no turnstile, TS-02b); placeholder (D30) date, moved here from TrialMatches. Unscoped."
+  },
+  {
     "id": "ifab-1889-ball-weight",
     "kind": "ball",
     "authority": "ifab",
@@ -2173,6 +2199,32 @@
     "notes": "DC-04a: from the post-war seasons a member club's secretary has a ballot letter for the annual re-election meeting (ER66-07). Placeholder (D30): the five countries that had it in the game before DC-04a."
   },
   {
+    "id": "fee-1946-instalments",
+    "kind": "rule",
+    "authority": "unknown",
+    "announced": "1946-01-01",
+    "effective": "1946-01-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "league.feeInstalments",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.fee-1946-instalments",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://github.com/Geomancer86/Futtoboru/blob/develop/docs/design/ECONOMY_1965.md"
+    ],
+    "notes": "placeholder (D30): game-design rule moved from code, not researched; authority unresearched (DC-AUTH-UNKNOWN: authority is `unknown`). DC-06r2: from 1946 a large cross-border fee is paid in two halves (CrossBorderFees); the year is a placeholder (D30), moved here from code. Unscoped: read for the move, not a country."
+  },
+  {
     "id": "afa-1946-title-playoff",
     "kind": "rule",
     "authority": "press",
@@ -3897,57 +3949,5 @@
       "https://en.wikipedia.org/wiki/Technical_area"
     ],
     "notes": "VOICE-ERA: the technical area enters the notes to the Laws in 1993 (one secondary source); value 3 = full instructions and signals from the bench."
-  },
-  {
-    "id": "fee-1946-instalments",
-    "kind": "rule",
-    "authority": "unknown",
-    "announced": "1946-01-01",
-    "effective": "1946-01-01",
-    "dateCertainty": "year",
-    "effects": [
-      {
-        "param": "league.feeInstalments",
-        "op": "set",
-        "value": true
-      }
-    ],
-    "message": {
-      "key": "era.fee-1946-instalments",
-      "newsOnly": true
-    },
-    "confidence": "placeholder",
-    "activation": "E",
-    "coded": true,
-    "sources": [
-      "https://github.com/Geomancer86/Futtoboru/blob/develop/docs/design/ECONOMY_1965.md"
-    ],
-    "notes": "placeholder (D30): game-design rule moved from code, not researched; authority unresearched (DC-AUTH-UNKNOWN: authority is `unknown`). DC-06r2: from 1946 a large cross-border fee is paid in two halves (CrossBorderFees); the year is a placeholder (D30), moved here from code. Unscoped: read for the move, not a country."
-  },
-  {
-    "id": "trial-1889-gate",
-    "kind": "rule",
-    "authority": "unknown",
-    "announced": "1889-01-01",
-    "effective": "1889-01-01",
-    "dateCertainty": "year",
-    "effects": [
-      {
-        "param": "league.trialGate",
-        "op": "set",
-        "value": true
-      }
-    ],
-    "message": {
-      "key": "era.trial-1889-gate",
-      "newsOnly": true
-    },
-    "confidence": "placeholder",
-    "activation": "E",
-    "coded": true,
-    "sources": [
-      "https://github.com/Geomancer86/Futtoboru/blob/develop/docs/design/RECRUITMENT_AND_TRIALS.md"
-    ],
-    "notes": "placeholder (D30): game-design rule moved from code, not researched; authority unresearched (DC-AUTH-UNKNOWN: authority is `unknown`). DC-06r2: from the 1889-90 season a trial match draws a gate (1888 played it behind no turnstile, TS-02b); placeholder (D30) date, moved here from TrialMatches. Unscoped."
   }
 ]
