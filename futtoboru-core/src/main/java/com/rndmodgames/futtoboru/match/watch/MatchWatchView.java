@@ -239,8 +239,9 @@ public final class MatchWatchView {
     private boolean statsTalks;
     /** WATCH-QOL: the engine this match is played on, under the clock */
     private final VisLabel engineNote = new WrapLabel();
-    /** WATCH-QOL: the keys, one line under the controls */
-    private final VisLabel keysHint = new WrapLabel();
+    /** MATCH-UX-11: the keys overlay ("?" or F1), built from {@link KeysOverlay#BINDINGS} */
+    private final VisTable keysOverlay = new VisTable();
+    private boolean pausedBeforeKeys;
     /** MD-02b: cycles the name labels (key L) */
     private final VisTextButton labelsButton = new VisTextButton("");
     /** MD-02c: the feed level buttons key / extended / full, in MatchEventLevel order */
@@ -490,6 +491,7 @@ public final class MatchWatchView {
         intro = buildIntro(game);
         statsPanel.setVisible(false);
         pauseMenu.setVisible(false);
+        keysOverlay.setVisible(false);
         frame.setVoiceWords(LanguageModLoader::getValue); // B-19 V5: the speech lines' words
         frame.setNames(new ActorLabels.Names() {
             private final String[] surnames = new String[32];
@@ -936,16 +938,6 @@ public final class MatchWatchView {
         return com.rndmodgames.futtoboru.ui.UiTooltips.tip(note, "watch_engine_tip");
     }
 
-    /** WATCH-QOL: the keys line under the controls, small and wrapped to the column */
-    static VisLabel dressKeysHint(VisLabel hint, String colour) {
-        hint.setText(LanguageModLoader.getValue("uxd9a_keys_hint"));
-        hint.setFontScale(UiTheme.fontScale("small"));
-        hint.setColor(UiTheme.color(colour));
-        hint.setWrap(true);
-        hint.setAlignment(Align.center);
-        return hint;
-    }
-
     /** WATCH-QOL: the tooltip key of each speed button (why pick it) */
     static String speedTipKey(double speed) {
         return speed >= 4 ? "watch_tip_speed_4" : speed >= 2 ? "watch_tip_speed_2" : "watch_tip_speed_1";
@@ -1353,9 +1345,6 @@ public final class MatchWatchView {
             }
         });
         fit(controls.add(tip(resultButton, "tip_ux_watch_result"))).colspan(4).growX().row();
-        // WATCH-QOL: the keys, so the speed and jump keys are found without the menu
-        dressKeysHint(keysHint, themedDock() ? "text.secondary" : "ticker.ink.soft");
-        fit(controls.add(keysHint)).colspan(4).growX().padTop(UiTheme.space("xxs"));
         return controls;
     }
 
@@ -1623,6 +1612,7 @@ public final class MatchWatchView {
         }
         skipIntro();
         pauseMenu.setVisible(false);
+        keysOverlay.setVisible(false);
         holdLeft = 0;
         skipOutro();
         skipHalfTime();
@@ -1647,7 +1637,7 @@ public final class MatchWatchView {
     /** WATCH-QOL: whether the jump to the next incident may start now */
     private boolean canJumpNow() {
         return NextIncident.canJump(intro.active(), skipping, over(), viewer.replaying(), playback.phase(),
-                statsPanel.isVisible() || pauseMenu.isVisible() || halfTimeActive() || outroActive());
+                statsPanel.isVisible() || pauseMenu.isVisible() || keysOverlay.isVisible() || halfTimeActive() || outroActive());
     }
 
     /**
@@ -1765,6 +1755,16 @@ public final class MatchWatchView {
                     skipHalfTime();
                     return true;
                 }
+                if (keysOverlay.isVisible()) { // MATCH-UX-11: Esc or F1 closes it, the other keys wait
+                    if (keycode == Input.Keys.ESCAPE || KeysOverlay.isToggleKey(keycode)) {
+                        closeKeys();
+                    }
+                    return true;
+                }
+                if (KeysOverlay.isToggleKey(keycode) && !over()) {
+                    openKeys();
+                    return true;
+                }
                 if (over()) {
                     return false;
                 }
@@ -1845,6 +1845,20 @@ public final class MatchWatchView {
                 default:
                     return false;
                 }
+            }
+
+            @Override
+            public boolean keyTyped(char character) {
+                if (!KeysOverlay.isToggleChar(character) || over() || shootoutActive() || outroActive()
+                        || halfTimeActive()) {
+                    return false;
+                }
+                if (keysOverlay.isVisible()) {
+                    closeKeys();
+                } else {
+                    openKeys();
+                }
+                return true;
             }
         });
         return in;
@@ -1941,6 +1955,7 @@ public final class MatchWatchView {
         layoutShootout();
         layoutStats();
         layoutPauseMenu();
+        layoutKeys();
         layoutScoreboard();
         layoutPanels(delta);
         dressDock();
@@ -2605,6 +2620,64 @@ public final class MatchWatchView {
         }
         pauseMenu.setVisible(true);
         pauseMenu.pack();
+    }
+
+    // ---- MATCH-UX-11: the keys overlay ----------------------------------------------------------------------------
+
+    /** "?" or F1: the watch screen's keys in one list; the match pauses behind it. Not while the menu or the stats are up. */
+    public void openKeys() {
+        if (keysOverlay.isVisible() || pauseMenu.isVisible() || statsPanel.isVisible() || skipping || over()
+                || intro.active()) {
+            return;
+        }
+        pausedBeforeKeys = viewer.paused();
+        setPaused(true);
+        keysOverlay.clear();
+        keysOverlay.setBackground(tinted("ticker.paper"));
+        keysOverlay.pad(UiTheme.space("md"));
+        VisLabel title = new WrapLabel(LanguageModLoader.getValue(KeysOverlay.TITLE_KEY));
+        title.setFontScale(UiTheme.fontScale("heading"));
+        title.setColor(UiTheme.color("ticker.ink"));
+        keysOverlay.add(rule()).colspan(2).growX().height(UiTheme.size("ticker.rule.heavy")).row();
+        keysOverlay.add(title).colspan(2).center().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
+        keysOverlay.add(rule()).colspan(2).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
+        for (KeysOverlay.Binding b : KeysOverlay.BINDINGS) {
+            VisLabel keys = new VisLabel(b.keys());
+            keys.setColor(UiTheme.color("ticker.ink"));
+            VisLabel words = new WrapLabel(LanguageModLoader.getValue(b.wordsKey()));
+            words.setColor(UiTheme.color("ticker.ink"));
+            keysOverlay.add(keys).left().padRight(UiTheme.space("md")).padBottom(UiTheme.space("xxs"));
+            keysOverlay.add(words).left().growX().padBottom(UiTheme.space("xxs")).row();
+        }
+        if (keysOverlay.getStage() == null) {
+            stage.addActor(keysOverlay);
+        }
+        keysOverlay.setVisible(true);
+        layoutKeys();
+    }
+
+    public void closeKeys() {
+        if (!keysOverlay.isVisible()) {
+            return;
+        }
+        keysOverlay.setVisible(false);
+        setPaused(pausedBeforeKeys);
+    }
+
+    public boolean keysOverlayShown() {
+        return keysOverlay.isVisible();
+    }
+
+    /** centred over the pitch like the menu */
+    private void layoutKeys() {
+        if (!keysOverlay.isVisible()) {
+            return;
+        }
+        keysOverlay.pack();
+        float[] at = PauseMenu.position(stage.getViewport().getWorldWidth(), stage.getViewport().getWorldHeight(),
+                UiTheme.size("ticker.w"), keysOverlay.getWidth(), keysOverlay.getHeight());
+        keysOverlay.setPosition(at[0], at[1]);
+        keysOverlay.toFront();
     }
 
     /** Keeps the menu centred over the pitch. */
