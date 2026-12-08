@@ -1281,6 +1281,23 @@ def test_brains_profile_coverage_and_known_names(pack):
     assert "`stick` must be a number 0..1" in out
 
 
+def test_scoring_rows_need_known_scope_knobs_in_range_and_a_source(pack):
+    """CAL-65d: engine/scoring.json rows name a known country/competition, set a knob in range and give a source."""
+    path = pack / "core" / "engine" / "scoring.json"
+
+    def bad(d):
+        d["rows"][0]["drawPull"] = 0.9
+        d["rows"][1]["country"] = "atlantis"
+        d["rows"][2].pop("source")
+        d["rows"].append({"id": "empty", "from": "1965-07-01", "confidence": "placeholder", "source": "x"})
+    edit(path, bad)
+    out = errors(pack)
+    assert "`drawPull` must be a number -0.5..0.5" in out
+    assert "atlantis" in out
+    assert "`source` must name where the numbers come from" in out
+    assert "sets no knob" in out
+
+
 def test_brains_two_profiles_for_one_line_is_an_error(pack):
     path = pack / "core" / "engine" / "brains.json"
     edit(path, lambda d: d["profiles"]["back"]["lines"].append("HALF"))

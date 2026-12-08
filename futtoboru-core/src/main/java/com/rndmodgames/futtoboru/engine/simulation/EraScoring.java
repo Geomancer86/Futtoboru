@@ -1,7 +1,15 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.charset.StandardCharsets;
 import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Map;
+
+import com.badlogic.gdx.utils.JsonReader;
+import com.badlogic.gdx.utils.JsonValue;
 
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 
@@ -12,8 +20,9 @@ import com.rndmodgames.futtoboru.engine.era.EraRules;
  * 1888 numbers (instant; ECS 3.7-4.1 in England) against the real 2.95-3.15 (England, four divisions) and 3.7 (Scotland). From the first post-war season
  * a match's goal expectation and the home side's edge are scaled here; before it the factors are exactly 1, so every
  * match of 1888-1939 is draw for draw the same. Every club, the player's and the AI's, plays by the same numbers.
- * Numbers are placeholders (D30), measured by {@code Cal65AdvisoryTest} against the real 1965-66 bands (the
- * docs/data/results_1965-66 files, read by that test only, D17).
+ * CAL-65d (D80): the instant result's knobs (goals, home edge, strength exponent, draw pull) are dated rows per
+ * country and competition in {@link #RESOURCE}. Numbers are placeholders (D30), measured by {@code Cal65AdvisoryTest}
+ * against the real 1965 bands (the docs/data results files, read by that test only, D17).
  */
 public final class EraScoring {
 
@@ -21,24 +30,15 @@ public final class EraScoring {
     static LocalDate postwarFrom() {
         return com.rndmodgames.futtoboru.engine.era.EraRules.dateParam(null, null, "league.postwarFrom");
     }
-    /**
-     * placeholder (D30): post-war goal expectation, both sides. Real 1965-66 England: 2.95-3.15 goals a game, draws
-     * 22-28%, home wins 52-55%, home goal share 0.60-0.63 (Cal65AdvisoryTest).
-     */
-    static final double POSTWAR_GOALS = 0.62;
-    /**
-     * placeholder (D30): Scotland's post-war goal expectation. Real 1965-66 Scotland: 3.7 goals a game, draws 16-22%,
-     * home wins 51%, home goal share 0.57-0.59 (Cal65AdvisoryTest).
-     */
-    static final double POSTWAR_GOALS_SCOTLAND = 0.75;
-    /** placeholder (D30): the home side's edge after 1946 (1888-89: 1.18, CAL-00); real 1965-66 home wins 51-55%. */
-    static final double POSTWAR_HOME_ADVANTAGE = 1.21;
 
     /**
-     * placeholder (D30): how hard the attack-against-defence share moves the mean after 1946 (1888-89: 3.0, CAL-00).
-     * Lower: the sides closer, more draws (real 1965-66 England 22-28%).
+     * CAL-65d (D78, D80): the instant result's scoring level per date, country and competition, read from
+     * {@code gamedata/core/engine/scoring.json} (no country or competition literal here). Every row is dated
+     * ({@code from}); the rows that hold on the day are laid one over the other, the general ones first, then the home
+     * club's country, then the match's competition, each setting only the knobs it names. No row before 1946: every
+     * factor is exactly 1 and every 1888-1939 match is draw for draw the same.
      */
-    static final double POSTWAR_STRENGTH_EXPONENT = 2.5;
+    public static final String RESOURCE = "gamedata/core/engine/scoring.json";
 
     /**
      * placeholder (D30): the ECS engine's cover man (second defender) after 1946, metres goal-side of the ball (CAL-E's
@@ -101,26 +101,123 @@ public final class EraScoring {
         return fixture.kickOff() != null ? fixture.kickOff().toLocalDate() : null;
     }
 
-    /** The goal factor of the fixture's day and home country (exactly 1 before 1946). */
+    /** The goal factor of the fixture's day, home country and competition (exactly 1 before 1946). */
     public static double goals(MatchFixture fixture) {
-        return goals(dayOf(fixture), EraRules.countryOf(fixture.home()));
+        return level(fixture).goals;
     }
 
-    /** The goal factor on {@code date} at a club of {@code homeCountry} (exactly 1 before 1946). */
-    static double goals(LocalDate date, String homeCountry) {
-        if (!postwar(date)) {
-            return 1.0;
-        }
-        return "scotland".equals(homeCountry) ? POSTWAR_GOALS_SCOTLAND : POSTWAR_GOALS;
+    /** The goal factor on {@code date} at a club of {@code homeCountry} in {@code competition} (1 before 1946). */
+    static double goals(LocalDate date, String homeCountry, String competition) {
+        return level(date, homeCountry, competition).goals;
     }
 
-    /** The strength exponent: {@code base} before 1946, the post-war one after. */
+    /** The strength exponent: {@code base} before 1946, the data's after (when a row sets one). */
     public static double strengthExponent(MatchFixture fixture, double base) {
-        return postwar(dayOf(fixture)) ? POSTWAR_STRENGTH_EXPONENT : base;
+        double v = level(fixture).strengthExponent;
+        return Double.isNaN(v) ? base : v;
     }
 
-    /** The home side's multiplier: {@code base} before 1946, the post-war edge after. */
+    /** The home side's multiplier: {@code base} before 1946, the data's after (when a row sets one). */
     public static double homeAdvantage(MatchFixture fixture, double base) {
-        return postwar(dayOf(fixture)) ? POSTWAR_HOME_ADVANTAGE : base;
+        double v = level(fixture).homeAdvantage;
+        return Double.isNaN(v) ? base : v;
+    }
+
+    /**
+     * CAL-65d: the draw pull of the fixture's day (0 before 1946): in a later part of the match the side ahead scores
+     * at {@code 1 - pull} of its mean and the side behind at {@code 1 + pull} (more equalisers, more draws; a negative
+     * pull the other way). No new draw is taken, so a pull of 0 leaves every match bit for bit the same.
+     */
+    public static double drawPull(MatchFixture fixture) {
+        return level(fixture).drawPull;
+    }
+
+    /** The knobs of one match; NaN: the engine's own value. */
+    record Level(double goals, double homeAdvantage, double strengthExponent, double drawPull) {
+        static final Level NONE = new Level(1.0, Double.NaN, Double.NaN, 0.0);
+    }
+
+    /** One dated row of scoring.json; NaN for a knob it does not set. */
+    record Row(LocalDate from, String country, String competition, double goals, double homeAdvantage,
+            double strengthExponent, double drawPull) {
+    }
+
+    private static volatile List<Row> rows;
+
+    static Level level(MatchFixture fixture) {
+        return level(dayOf(fixture), EraRules.countryOf(fixture.home()), fixture.competition());
+    }
+
+    static Level level(LocalDate date, String homeCountry, String competition) {
+        return level(rows(), date, homeCountry, competition);
+    }
+
+    /** The knobs {@code rows} give a match on {@code date} (null: 1888-89) at a club of {@code homeCountry}. */
+    static Level level(List<Row> rows, LocalDate date, String homeCountry, String competition) {
+        if (date == null) {
+            return Level.NONE;
+        }
+        double[] v = { Level.NONE.goals, Level.NONE.homeAdvantage, Level.NONE.strengthExponent, Level.NONE.drawPull };
+        // 0 general rows, 1 the home country's, 2 the competition's; each in file order (dated ascending)
+        for (int pass = 0; pass < 3; pass++) {
+            for (Row r : rows) {
+                if (r.from.isAfter(date) || specificity(r) != pass) {
+                    continue;
+                }
+                if (pass == 1 && !r.country.equals(homeCountry) || pass == 2 && !r.competition.equals(competition)) {
+                    continue;
+                }
+                double[] knobs = { r.goals, r.homeAdvantage, r.strengthExponent, r.drawPull };
+                for (int i = 0; i < knobs.length; i++) {
+                    if (!Double.isNaN(knobs[i])) {
+                        v[i] = knobs[i];
+                    }
+                }
+            }
+        }
+        return new Level(v[0], v[1], v[2], v[3]);
+    }
+
+    private static int specificity(Row r) {
+        return r.competition != null ? 2 : r.country != null ? 1 : 0;
+    }
+
+    static List<Row> rows() {
+        List<Row> r = rows;
+        if (r == null) {
+            r = parse(readResource(RESOURCE));
+            rows = r;
+        }
+        return r;
+    }
+
+    /** The rows of a scoring.json text (null or empty: none). */
+    static List<Row> parse(String json) {
+        List<Row> out = new ArrayList<>();
+        if (json == null || json.isBlank()) {
+            return out;
+        }
+        JsonValue root = new JsonReader().parse(json);
+        JsonValue list = root.get("rows");
+        for (JsonValue r = list == null ? null : list.child; r != null; r = r.next) {
+            out.add(new Row(LocalDate.parse(r.getString("from")), r.getString("country", null),
+                    r.getString("competition", null), r.getDouble("goals", Double.NaN),
+                    r.getDouble("homeAdvantage", Double.NaN), r.getDouble("strengthExponent", Double.NaN),
+                    r.getDouble("drawPull", Double.NaN)));
+        }
+        out.sort(java.util.Comparator.comparing(Row::from)); // stable: same day keeps file order
+        return List.copyOf(out);
+    }
+
+    private static String readResource(String path) {
+        ClassLoader cl = Thread.currentThread().getContextClassLoader();
+        if (cl == null) {
+            cl = EraScoring.class.getClassLoader();
+        }
+        try (InputStream in = cl.getResourceAsStream(path)) {
+            return in == null ? null : new String(in.readAllBytes(), StandardCharsets.UTF_8);
+        } catch (IOException e) {
+            return null;
+        }
     }
 }

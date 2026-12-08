@@ -37,6 +37,7 @@
     "price_index.json",
     "detail/presets.json",
     "engine/brains.json",
+    "engine/scoring.json",
     "engine/ticks.json",
     "engine/trees/corner_against.json",
     "engine/trees/corner_for.json",

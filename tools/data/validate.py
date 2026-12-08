@@ -4360,6 +4360,52 @@ def check_era(root: Path, baselines: list, events: list, rep: Report, refs: list
 TICK_USES = {"watched", "unwatched"}
 
 
+SCORING_KNOBS = {"goals": (0.1, 3.0), "homeAdvantage": (0.8, 1.6), "strengthExponent": (0.5, 5.0),
+                 "drawPull": (-0.5, 0.5)}
+
+
+def check_engine_scoring(data, where: str, rep: Report, refs: list):
+    """CAL-65d (D80): engine/scoring.json, the instant result's dated scoring rows: a unique id, a `from` date, an
+    optional `country` and/or `competition` scope, at least one knob in range, a confidence and a source."""
+    rows = data.get("rows") if isinstance(data, dict) else None
+    if not isinstance(rows, list):
+        rep.error(where, "expected an object with a `rows` list")
+        return
+    seen = set()
+    allowed = set(SCORING_KNOBS) | {"id", "from", "country", "competition", "confidence", "source", "notes"}
+    for i, r in enumerate(rows):
+        w = f"{where}.rows[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "expected an object")
+            continue
+        extra = set(r) - allowed
+        if extra:
+            rep.error(w, f"unknown fields {sorted(extra)}")
+        rid = r.get("id")
+        if not isinstance(rid, str) or not rid or rid in seen:
+            rep.error(w, "`id` must be a unique text")
+        seen.add(rid)
+        try:
+            date.fromisoformat(r.get("from"))
+        except (TypeError, ValueError):
+            rep.error(w, "`from` must be a yyyy-mm-dd date")
+        if r.get("country") is not None:
+            refs.append(("country", r["country"], f"{w}.country"))
+        if r.get("competition") is not None:
+            refs.append(("competition", r["competition"], f"{w}.competition"))
+        knobs = [k for k in SCORING_KNOBS if k in r]
+        if not knobs:
+            rep.error(w, f"sets no knob ({sorted(SCORING_KNOBS)})")
+        for k in knobs:
+            lo, hi = SCORING_KNOBS[k]
+            if not is_num(r[k]) or not lo <= r[k] <= hi:
+                rep.error(w, f"`{k}` must be a number {lo}..{hi}")
+        if r.get("confidence") not in CONFIDENCE:
+            rep.error(w, f"`confidence` must be one of {sorted(CONFIDENCE)}")
+        if not isinstance(r.get("source"), str) or not r["source"]:
+            rep.error(w, "`source` must name where the numbers come from")
+
+
 def check_engine_ticks(data, where: str, rep: Report, refs: list):
     """E-19d: engine/ticks.json, the match engine's tick profiles: one `watched`, at most one default `unwatched` (no
     competition; ENG-30HZ: none means every match runs the watched clock), at most one `unwatched` per competition;
@@ -5486,10 +5532,12 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     check_engine_ticks(data, where, rep, refs)
                 elif f == "engine/brains.json":
                     check_engine_brains(data, where, rep)
+                elif f == "engine/scoring.json":
+                    check_engine_scoring(data, where, rep, refs)
                 elif len(parts) == 3 and parts[1] == "trees" and parts[2].endswith(".json"):
                     check_engine_tree(data, where, rep, parts[2][:-5], tree_slots)
                 else:
-                    rep.error(where, "unknown engine file (ticks.json, brains.json, trees/<id>.json)")
+                    rep.error(where, "unknown engine file (ticks.json, brains.json, scoring.json, trees/<id>.json)")
                 continue
             if f == "aliases.json":
                 if not isinstance(data, dict):
