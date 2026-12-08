@@ -57,6 +57,9 @@ public final class SaveMigrations {
         STEPS.put(11, UnaryOperator.identity());
         // DC-02 (D80): v12 -> v13 gives every league, club and domestic competition without a country England's
         STEPS.put(12, SaveMigrations::addCountries);
+        // SUCC-05 (D83): v13 -> v14 adds the optional Person.family; the owner's family is backfilled after the load
+        // (FamilyLife.backfill, SaveCodec)
+        STEPS.put(13, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

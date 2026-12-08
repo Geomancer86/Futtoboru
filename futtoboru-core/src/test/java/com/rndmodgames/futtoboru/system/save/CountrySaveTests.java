@@ -92,7 +92,7 @@ class CountrySaveTests {
         JsonValue climbed = SaveMigrations.migrate(new JsonReader().parse("{saveVersion:12,leagues:[{id:1}]}"), 12, 13);
         assertEquals(13, climbed.getInt("saveVersion"));
         assertEquals("england", climbed.get("leagues").get(0).getString("country"));
-        assertEquals(13, SaveCodec.SAVE_VERSION);
+        assertEquals(14, SaveCodec.SAVE_VERSION);
     }
 
     @Test

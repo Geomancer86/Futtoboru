@@ -1000,6 +1000,12 @@ public class InboxScreenTable extends VisTable {
             replyBox.add(handover).left().growX().pad(UiTheme.space("xs")).row();
         }
 
+        // SUCC-05: a marriage proposed (Marry her / Not yet / Not for me)
+        VisTable family = FamilyLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (family != null) {
+            replyBox.add(family).left().growX().pad(UiTheme.space("xs")).row();
+        }
+
         // ER66-08: the creditors' letter when the player's club faces the winding-up (Pay the price / Let it go)
         VisTable rescue = ClubRescueActions.of(currentGame, ((Futtoboru) game).getGameEngine().era(), message,
                 ((Futtoboru) game).getClubStaffManager(), () -> displayMessageDetail(message));

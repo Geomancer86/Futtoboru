@@ -55,6 +55,36 @@ public final class FamilyRules {
         return num("naming-two-surnames", country, year, 0) != 0;
     }
 
+    /** SUCC-05: the most brothers and sisters drawn at New Game */
+    public static int siblingsMax(String country, int year) {
+        return num("siblings-max", country, year, 3);
+    }
+
+    /** SUCC-05: a brother or sister is born up to this many years before or after the man */
+    public static int siblingAgeGap(String country, int year) {
+        return num("sibling-age-gap", country, year, 8);
+    }
+
+    /** SUCC-05: the bride is up to this many years younger than the man */
+    public static int spouseAgeGap(String country, int year) {
+        return num("spouse-age-gap", country, year, 6);
+    }
+
+    /** SUCC-05: no more children once the wife is past this age */
+    public static int motherAgeMax(String country, int year) {
+        return num("mother-age-max", country, year, 42);
+    }
+
+    /** SUCC-05: no marriage letter after this age */
+    public static int marryOfferAgeLast(String country, int year) {
+        return num("marry-offer-age-last", country, year, 50);
+    }
+
+    /** SUCC-05: days to answer a marriage letter */
+    public static int marriageReplyDays(String country, int year) {
+        return num("marriage-reply-days", country, year, 30);
+    }
+
     public static boolean isPlaceholder(String key, String country, int year) {
         return TABLE.placeholder("family", key, country, year);
     }
