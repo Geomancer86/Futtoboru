@@ -20,3 +20,8 @@ File: `proposed/economy_1965_RP-MON65.json` = `{"rows": [], "anchors": [...]}` (
 
 ## Dead this pass
 Spectator archive page (empty). No refusals.
+
+## Fold (RP-MON65, 2026-12-08)
+- `incoming/RP-MON65/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/economy_1965_RP-MON65.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
