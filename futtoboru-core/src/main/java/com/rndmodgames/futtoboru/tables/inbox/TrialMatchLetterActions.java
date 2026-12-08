@@ -101,7 +101,8 @@ public final class TrialMatchLetterActions {
         for (Player man : men) {
             TrialMatch.Trialist e = t.trialist(man.getId());
             Position pos = man.getPosition();
-            String at = pos != null ? LanguageModLoader.getValue(pos.labelKey(t.getDate().toLocalDate())) : "";
+            String at = pos != null ? com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(pos, // POS-c
+                    com.rndmodgames.futtoboru.engine.positions.PlaceWords.desk(), t.getDate().toLocalDate()) : "";
             VisLabel name = new WrapLabel(TrialDays.fullName(man) + (at.isEmpty() ? "" : ", " + at));
             table.add(name).left().growX().minWidth(UiTheme.space("none"));
             String sideKey = e == null ? "trialmatch_side_none"

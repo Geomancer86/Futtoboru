@@ -587,7 +587,9 @@ public final class TeamSheets {
                 : CommitteeChange.OUT_OF_POSITION.equals(change.getReason())
                 ? "committee_night_reason_out_of_position" : "committee_night_reason_weaker";
         return LanguageModLoader.format("committee_night_line", in != null ? nameOf(in) : "",
-                place != null ? LanguageModLoader.getValue(place.labelKey()) : "",
+                place != null ? com.rndmodgames.futtoboru.engine.positions.PlaceWords.slotNames( // POS-c
+                        sheet.getShape().slots(), com.rndmodgames.futtoboru.engine.country.CountryContext.of(club),
+                        com.rndmodgames.futtoboru.engine.positions.PlaceWords.today()).get(change.getSlot()) : "",
                 LanguageModLoader.format(reasonKey, out != null ? nameOf(out) : "", in != null ? nameOf(in) : ""));
     }
 

@@ -97,11 +97,11 @@ class AiOffersTests extends BaseTest {
         }
     }
 
-    /** Leeds: a weak side with no inside left */
+    /** Leeds: a weak side with no inside forwards (POS-c: in 1965 both inside forwards read as the attacking midfielder) */
     private Club leeds() {
         Club leeds = club("Leeds United");
         for (Position p : SHAPE) {
-            if (p != Position.INSIDE_LEFT) {
+            if (p != Position.INSIDE_LEFT && p != Position.INSIDE_RIGHT) {
                 man(leeds, 6f, p);
             }
         }

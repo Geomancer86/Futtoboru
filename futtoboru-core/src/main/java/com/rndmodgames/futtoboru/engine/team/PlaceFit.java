@@ -22,4 +22,13 @@ public interface PlaceFit {
      *         of his line), or null when nothing says where he plays (no position)
      */
     Position placeFor(Player p, TeamShape shape);
+
+    /**
+     * POS-c: the language keys of the names {@code place} of {@code shape} goes by on {@code day} in {@code country}
+     * (one, or one per distinct place it reads, as a modern 4-2-4's full backs: right back and left back). The default
+     * is the position's own word.
+     */
+    default java.util.List<String> labelKeys(Position place, TeamShape shape, String country, java.time.LocalDate day) {
+        return java.util.List.of(place.labelKey(day));
+    }
 }

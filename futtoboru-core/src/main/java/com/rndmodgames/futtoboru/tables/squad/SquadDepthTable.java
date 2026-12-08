@@ -51,7 +51,7 @@ public class SquadDepthTable extends VisTable {
     private SquadDepth depth;
 
     public SquadDepthTable(Futtoboru game) {
-        this(game, AttributePlaceFit.INSTANCE);
+        this(game, com.rndmodgames.futtoboru.engine.positions.PlacesFit.INSTANCE); // POS-c: the day's place names
     }
 
     /** POS-b: with another {@link PlaceFit} (a dated per-country position resolver). */
@@ -109,7 +109,7 @@ public class SquadDepthTable extends VisTable {
         LocalDate day = current != null && current.getGameDate() != null ? current.getGameDate().toLocalDate() : null;
 
         for (SquadDepth.Line line : depth.lines()) {
-            add(lineSection(line, s, menu, day)).left().growX().padBottom(UiTheme.space("md")).row();
+            add(lineSection(line, s, menu, day, com.rndmodgames.futtoboru.engine.country.CountryContext.of(club))).left().growX().padBottom(UiTheme.space("md")).row();
         }
         if (!depth.unplaced().isEmpty()) {
             add(unplacedSection(depth.unplaced(), menu)).left().growX().row();
@@ -121,7 +121,8 @@ public class SquadDepthTable extends VisTable {
      * (a 2-3-5's backs) lists its men under the line's cue; a line of several (a 4-2-4's full backs and centre-halves)
      * names each place with its own count and cue.
      */
-    private VisTable lineSection(SquadDepth.Line line, TeamShape shape, MainMenuManager menu, LocalDate day) {
+    private VisTable lineSection(SquadDepth.Line line, TeamShape shape, MainMenuManager menu, LocalDate day,
+            String country) {
         VisTable card = Cards.card();
         card.setName(DEPTH_LINE_CARD);
         card.add(Cards.titleLabel(LanguageModLoader.getValue(lineNameKey(line.line(), shape)))).left().row();
@@ -137,7 +138,7 @@ public class SquadDepthTable extends VisTable {
         }
         for (SquadDepth.Place place : line.places()) {
             if (!single) {
-                String name = LanguageModLoader.getValue(place.position().labelKey(day));
+                String name = placeName(place.position(), shape, country, day);
                 VisLabel title = new WrapLabel(name);
                 title.setColor(UiTheme.color("text.primary"));
                 card.add(title).left().padTop(UiTheme.space("xs")).row();
@@ -158,6 +159,18 @@ public class SquadDepthTable extends VisTable {
             }
         }
         return card;
+    }
+
+    /** POS-c: a place's name by the fit (a modern 4-2-4's full backs: "Right Back / Left Back"). */
+    String placeName(Position place, TeamShape shape, String country, LocalDate day) {
+        StringBuilder out = new StringBuilder();
+        for (String key : fit.labelKeys(place, shape, country, day)) {
+            if (out.length() > 0) {
+                out.append(" / ");
+            }
+            out.append(LanguageModLoader.getValue(key));
+        }
+        return out.toString();
     }
 
     private static VisLabel count(int men, int need) {

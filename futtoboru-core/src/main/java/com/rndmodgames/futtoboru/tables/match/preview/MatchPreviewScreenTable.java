@@ -1035,8 +1035,17 @@ public class MatchPreviewScreenTable extends VisTable {
         if (card.eleven().isEmpty()) {
             left.add(CompetitionUi.dim(LanguageModLoader.getValue("opp_eleven_none"))).left().colspan(4).row();
         }
+        // POS-c: their slots' places in the day's words for their country
+        Club mine = game.getSession().getGame() != null ? game.getSession().getGame().getCurrentClub() : null;
+        Long otherId = mine != null && mine.getId().equals(match.getHomeClubId()) ? match.getAwayClubId()
+                : match.getHomeClubId();
+        Club other = otherId != null ? game.getSession().database().getClubById(otherId) : null;
+        List<String> oppSlots = com.rndmodgames.futtoboru.engine.positions.PlaceWords.slotNames(
+                card.eleven().stream().map(OppositionData.Man::slot).collect(java.util.stream.Collectors.toList()),
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(other), dayOf(match));
+        int oppSlot = 0;
         for (OppositionData.Man man : card.eleven()) {
-            VisLabel pos = new WrapLabel(LanguageModLoader.getValue(man.slot().labelKey(dayOf(match)))); // TAC65-13
+            VisLabel pos = new WrapLabel(oppSlots.get(oppSlot++)); // TAC65-13
             pos.setColor(UiTheme.color("text.secondary"));
             left.add(pos).left().width(UiTheme.size("preview.col.pos"));
             // LINK-04: their man's name opens his player page (plain text for an empty place or without a live menu)
@@ -1431,6 +1440,10 @@ public class MatchPreviewScreenTable extends VisTable {
             }
         }
         int place = 0;
+        // POS-c: the slots' places in the day's words for the club's country (CB, RB... in a modern era)
+        List<String> slotNames = com.rndmodgames.futtoboru.engine.positions.PlaceWords.slotNames(
+                eleven.stream().map(MatchPreviewData.Line::slot).collect(java.util.stream.Collectors.toList()),
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), date);
         for (MatchPreviewData.Line line : eleven) {
             int slot = place++;
             boolean marked = nights[0] != null && slot == nights[0].getSlot()
@@ -1459,7 +1472,7 @@ public class MatchPreviewScreenTable extends VisTable {
             }
             man.setName(own ? PREVIEW_MAN_OWN : PREVIEW_MAN_OPP);
             column.add(man).left().width(UiTheme.size("preview.col.name"));
-            VisLabel pos = new WrapLabel(LanguageModLoader.getValue(line.slot().labelKey(date))); // TAC65-13: "Midfield" from 1965
+            VisLabel pos = new WrapLabel(slotNames.get(slot)); // TAC65-13, POS-c: the day's place
             pos.setColor(UiTheme.color("text.secondary"));
             column.add(pos).left().width(UiTheme.size("preview.col.pos"));
             column.add(manStars(save, club, line, judges)).left().width(UiTheme.size("preview.col.rating"));

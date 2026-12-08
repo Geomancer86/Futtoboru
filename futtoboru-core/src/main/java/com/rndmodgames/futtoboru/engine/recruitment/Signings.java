@@ -800,6 +800,10 @@ public final class Signings {
             List<Player> ranked = ranked(game, club,
                     com.rndmodgames.futtoboru.engine.regen.HypeEffects.withTalk(game, club, judges::ability, root),
                     weakest, now);
+            // POS-c (D31): in a modern era a club short of a place of its shape (a centre back) looks for one first
+            ranked = com.rndmodgames.futtoboru.engine.positions.PlaceNeeds.gapFirst(ranked, club,
+                    com.rndmodgames.futtoboru.engine.positions.PlaceNeeds.shortPlace(club,
+                            com.rndmodgames.futtoboru.engine.team.ClubShape.of(game, club), day), day);
             if (ranked.isEmpty()) {
                 // AIP-02: nobody worth an offer: the trainer goes to see a man of the list, else an advert for one
                 if (inCredit(club) && (fill || !scout(game, club, judges, now, root))) {
@@ -933,8 +937,10 @@ public final class Signings {
             }
         }
         Map<Position.Line, Double> out = new EnumMap<>(Position.Line.class);
+        com.rndmodgames.futtoboru.data.TeamShape shape = com.rndmodgames.futtoboru.engine.team.ClubShape.of(club);
         for (Map.Entry<Position.Line, List<Double>> e : byLine.entrySet()) {
-            int slots = LINE_SLOTS.getOrDefault(e.getKey(), 1);
+            // POS-c: a modern shape's own lines (a 4-2-4: four backs, two halves); the old shapes keep the 2-3-5 count
+            int slots = shape.modern() ? Math.max(1, shape.count(e.getKey())) : LINE_SLOTS.getOrDefault(e.getKey(), 1);
             List<Double> v = e.getValue();
             if (v.size() >= slots) {
                 v.sort(Comparator.reverseOrder());

@@ -545,7 +545,7 @@ public final class MatchWatchView {
                 surnames[i] = MatchEvents.surname(game.getCurrentGame(), match, ref);
                 var p = MatchEvents.player(game.getCurrentGame(), match, ref);
                 positions[i] = p == null || p.getPosition() == null ? null
-                        : LanguageModLoader.getValue(p.getPosition().labelKey());
+                        : com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p, team == 0 ? homeClub : awayClub); // POS-c
             }
 
             @Override

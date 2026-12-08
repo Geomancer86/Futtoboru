@@ -258,7 +258,7 @@ public class RetainedListScreenTable extends VisTable {
                 continue;
             }
             rows.add(nameLink(p)).left().width(UiTheme.size("col.label"));
-            rows.add(new WrapLabel(p.getPosition() != null ? text(p.getPosition().labelKey())
+            rows.add(new WrapLabel(p.getPosition() != null ? com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p)
                     : text("position_unknown"))).left();
             rows.add(new WrapLabel(String.valueOf(ContractTerms.age(p, today)))).left();
             rows.add(new WrapLabel(text(ContractType.labelKey(c.getContractType())))).left();
@@ -406,7 +406,7 @@ public class RetainedListScreenTable extends VisTable {
     private void addRow(ContractManager manager, Player p, PlayerContract c, BigDecimal asking, int columns) {
         LocalDate today = game.getSession().getGame().getGameDate().toLocalDate();
         rows.add(nameLink(p)).left().width(UiTheme.size("col.label"));
-        rows.add(new WrapLabel(p.getPosition() != null ? text(p.getPosition().labelKey()) : text("position_unknown")))
+        rows.add(new WrapLabel(com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p)))
                 .left();
         rows.add(new WrapLabel(String.valueOf(ContractTerms.age(p, today)))).left();
         rows.add(new WrapLabel(text(ContractType.labelKey(c.getContractType())))).left();

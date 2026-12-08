@@ -89,7 +89,7 @@ public final class BenchSlots {
         Array<Choice> items = new Array<>();
         Choice selected = null;
         for (Player p : eligible) {
-            Choice c = new Choice(p.getId(), name(p) + position(p));
+            Choice c = new Choice(p.getId(), name(p) + position(p, club));
             items.add(c);
             if (p.getId().equals(current)) {
                 selected = c;
@@ -113,9 +113,9 @@ public final class BenchSlots {
         return box;
     }
 
-    private static String position(Player p) {
+    private static String position(Player p, Club club) {
         return p.getPosition() != null
-                ? " (" + LanguageModLoader.getValue(TeamSheetEditor.abbreviationKey(p.getPosition())) + ")" : "";
+                ? " (" + com.rndmodgames.futtoboru.engine.positions.PlaceWords.abbreviation(p, club) + ")" : ""; // POS-c
     }
 
     private static String name(Player p) {

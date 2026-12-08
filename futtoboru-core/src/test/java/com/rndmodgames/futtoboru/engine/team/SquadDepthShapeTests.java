@@ -83,6 +83,12 @@ class SquadDepthShapeTests {
         assertEquals(SquadDepth.Cue.NONE, backs.get(Position.FULL_BACK).cue(), "a third full back is cover");
         assertEquals(2, backs.get(Position.CENTRE_HALF).need());
         assertEquals(SquadDepth.Cue.BARE, backs.get(Position.CENTRE_HALF).cue(), "two centre-halves, none spare");
+        // POS-c: a 1965 River Plate 4-2-4's depth names its places by the modern places of its country and day
+        java.time.LocalDate river = java.time.LocalDate.of(1965, 4, 4);
+        assertEquals(List.of("position_place_rb", "position_place_lb"), com.rndmodgames.futtoboru.engine.positions.PlacesFit
+                .INSTANCE.labelKeys(Position.FULL_BACK, TeamShape.FOUR_TWO_FOUR, "argentina", river));
+        assertEquals(List.of("position_place_cb"), com.rndmodgames.futtoboru.engine.positions.PlacesFit.INSTANCE
+                .labelKeys(Position.CENTRE_HALF, TeamShape.FOUR_TWO_FOUR, "argentina", river));
 
         Map<Position, SquadDepth.Place> front = places(depth.line(Position.Line.FORWARD));
         assertEquals(3, front.get(Position.STRIKER).men().size(), "the centre-forward counts as a striker");
