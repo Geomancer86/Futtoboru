@@ -2637,6 +2637,9 @@
     "effective": "1955-09-14",
     "dateCertainty": "month",
     "scope": {
+      "countries": [
+        "england"
+      ],
       "competitions": [
         "fa-cup"
       ]
@@ -2667,6 +2670,9 @@
     "effective": "1956-02-22",
     "dateCertainty": "day",
     "scope": {
+      "countries": [
+        "england"
+      ],
       "competitions": [
         "football-league"
       ]
