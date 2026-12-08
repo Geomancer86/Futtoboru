@@ -550,13 +550,21 @@ public final class MatchWatchView {
         }
     }
 
+    /** MATCH-UX-9: the gate on record, else the gate model's expected figure (what the result will be near), never the stale input. */
+    private int expectedGate(com.rndmodgames.futtoboru.system.SaveGame currentGame) {
+        if (match.getAttendance() != null && match.getAttendance() > 0) {
+            return match.getAttendance();
+        }
+        int n = com.rndmodgames.futtoboru.engine.simulation.MatchSimulator.expectedGate(currentGame, match, homeClub);
+        return n > 0 ? n : CrowdSystem.DEFAULT_ATTENDANCE;
+    }
+
     /** F-21: the pre-match scene from the engine's own decisions (kick-off side, ends, gate, ground). */
     private PreMatchScene buildIntro(Futtoboru game) {
         PreMatchScene scene = new PreMatchScene(frame.pitch(), live.firstHalfEnds(), live.kickingOff(),
                 live.tossWinner());
         // E-21-CROWD: the tickets sold for this match over the ground's capacity decide how full the stands are
-        int gate = match.getAttendance() != null && match.getAttendance() > 0 ? match.getAttendance()
-                : live.input().attendance() > 0 ? live.input().attendance() : CrowdSystem.DEFAULT_ATTENDANCE;
+        int gate = expectedGate(game.getCurrentGame());
         frame.setCrowdSize(gate);
         frame.setCrowdNeutral(com.rndmodgames.futtoboru.engine.cup.NeutralVenues.isNeutral(match));
         frame.setCrowdCapacity(com.rndmodgames.futtoboru.match.ecs.view.CrowdLayout.groundCapacity(
@@ -2658,13 +2666,12 @@ public final class MatchWatchView {
         MatchEventLog log = live.events();
         int minute = log.minuteOf(tick);
         String replayTag = LanguageModLoader.getValue("watch_replay_tag");
-        minuteLabel.setText(replayed ? replayTag
-                : aet ? LanguageModLoader.getValue("fix_et_watch_after_extra_time")
+        minuteLabel.setText(aet ? LanguageModLoader.getValue("fix_et_watch_after_extra_time")
                         : over() ? LanguageModLoader.getValue("watch_full_time")
                                 : LanguageModLoader.format("match_goal_minute", minute));
-        scoreboard.set(home, away, replayed ? replayTag
-                : aet ? LanguageModLoader.getValue("fix_et_watch_aet_mark")
-                        : Scoreboard.clockText(minute, secondHalf, over()));
+        String clockLine = aet ? LanguageModLoader.getValue("fix_et_watch_aet_mark")
+                : Scoreboard.clockText(minute, secondHalf, over());
+        scoreboard.set(home, away, replayed ? Scoreboard.withReplayTag(clockLine, replayTag) : clockLine);
     }
 
     /** MD-02a: the strip centred at the top of the pitch, left of the ticker column. */
