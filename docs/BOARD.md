@@ -9,10 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| GP-15b (after GP-15): Argentine @argentina overrides for the remaining chairman asks, board_ask bodies, Committee + Transfers screen words, months 2-6 letters of a Boca 1965 career (WS lane) | WORKSTATION | `ws/GP-15b` | 2026-12-08 |
-| RUL-02 (FUT-05): England goal difference from 1976-77 as a sourced dated era row (goal average before); Scotland's switch date/id checked against a source (WS lane) | WORKSTATION | `ws/RUL-02` | 2026-12-08 |
-| LAWS-65 (FUT-05 PR-12 + GP-13, taken from B3 by WS: B3 next was empty): laws page "New this season" block + League Cup first-round week with source; tactics hint on a law-change day; AI adapts with a paper line (WS lane) | WORKSTATION | `ws/LAWS-65` | 2026-12-08 |
-| GP-15 (FUT-05): Argentine wording pass on the wave cards (pase, socios, comisión asks), English text; language choice on first launch waits for Spanish (D82) (WS lane) | WORKSTATION | `ws/GP-15` | 2026-12-08 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | ENG-SIGHT-b: turn fog and exhibition dark zones on in ECS perception (weights, lamp reach), ENGINE_VERSION bump, goldens re-pinned, E-20/CAL-E bands hold | BOOK3PRO | `b3/ENG-SIGHT-b` | 2026-12-07 |
