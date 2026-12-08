@@ -371,6 +371,15 @@ public final class TeamSheets {
         return frozen;
     }
 
+    /** GP-10: the committee's form for the men, with a small preference for those pushing for a place. */
+    static Map<Long, Double> aiForm(Club club, List<Player> fit, RandomSource rng, Match match, SaveGame game) {
+        Map<Long, Double> form = TeamSelector.form(fit, rng);
+        java.time.LocalDateTime when = match != null && match.getMatchDateTime() != null ? match.getMatchDateTime()
+                : game != null ? game.getGameDate() : null;
+        PushingForPlace.prefer(club, form, when != null ? when.toLocalDate() : null);
+        return form;
+    }
+
     /** An AI club's pick for {@code match}: seeded per match and club, independent of the order of play. */
     static TeamSheet aiPick(Match match, Club club, RandomSource root) {
         return aiPick(match, club, null, root);
@@ -384,7 +393,7 @@ public final class TeamSheets {
         }
         List<Player> fit = available(club);
         RandomSource rng = root != null ? root.fork("teamsheet:" + matchKey(match) + ":" + club.getId()) : null;
-        return committeeSheet(club, fit, TeamSelector.form(fit, rng), match != null && match.getMatchDateTime() != null
+        return committeeSheet(club, fit, aiForm(club, fit, rng, match, game), match != null && match.getMatchDateTime() != null
                 ? match.getMatchDateTime() : game != null ? game.getGameDate() : null);
     }
 
@@ -413,7 +422,7 @@ public final class TeamSheets {
         }
         List<Player> fit = available(club);
         RandomSource rng = root != null ? root.fork("teamsheet:" + matchKey(match) + ":" + club.getId()) : null;
-        return AiTactics.choose(game, match, club, fit, TeamSelector.form(fit, rng), rng);
+        return AiTactics.choose(game, match, club, fit, aiForm(club, fit, rng, match, game), rng);
     }
 
     /** MGR-06: {@link #matchKey} for other packages (the stand-firm stream). */
