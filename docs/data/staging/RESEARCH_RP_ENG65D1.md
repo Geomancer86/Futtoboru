@@ -108,3 +108,7 @@ Note: the pack holds many placeholder-confidence records for men printed on squa
 ## Searched, nothing more needed
 
 All eight clubs under 16 were searched and brought to 16 (or listed above if overlaps are excluded). The 14 clubs at 20+ were not searched (not required).
+
+## Fold (RP-ENG65D1, 2026-12-08)
+- `incoming/RP-ENG65D1/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
