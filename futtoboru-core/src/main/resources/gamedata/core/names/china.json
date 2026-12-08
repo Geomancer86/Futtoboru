@@ -5,21 +5,6 @@
     "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
     "decades": [
       {
-        "decade": 1860,
-        "origin": "staging",
-        "people": 3,
-        "firstNames": {
-          "Liu": 1,
-          "Sun": 1,
-          "Zhang": 1
-        },
-        "lastNames": {
-          "Jian": 1,
-          "Linpeng": 1,
-          "Xiang": 1
-        }
-      },
-      {
         "decade": 1960,
         "origin": "staging",
         "people": 3,
@@ -149,7 +134,6 @@
       "Li Weifeng",
       "Li Xiaopeng",
       "Li Xuepeng",
-      "Liu Jian",
       "Ma Mingyu",
       "Mei Fang",
       "Ou Chuliang",
@@ -161,7 +145,6 @@
       "Shao Jiayi",
       "Su Maozhen",
       "Sun Jihai",
-      "Sun Xiang",
       "Wu Chengying",
       "Xu Yunlong",
       "Yang Chaosheng",
@@ -171,7 +154,6 @@
       "Yu Hanchao",
       "Zeng Cheng",
       "Zhang Enhua",
-      "Zhang Linpeng",
       "Zhao Junzhe",
       "Zhao Peng",
       "Zhao Xuri",

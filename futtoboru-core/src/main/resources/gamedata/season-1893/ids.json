@@ -3,7 +3,7 @@
     90000,
     99999
   ],
-  "next": 90113,
+  "next": 90116,
   "ids": {
     "continent": {},
     "country": {},
@@ -118,7 +118,10 @@
       "carlos-altamira-1873": 90109,
       "mario-weigandt-1872": 90110,
       "fabricio-lloyd-1869": 90111,
-      "nicolas-comber-1870": 90112
+      "nicolas-comber-1870": 90112,
+      "arturo-chiappe-1873": 90113,
+      "juan-wilson-1872": 90114,
+      "alberto-brown-1870": 90115
     },
     "region": {},
     "season": {
@@ -171,9 +174,12 @@
   },
   "retired": {
     "person": [
+      "carlos-altamira-1873",
       "emanuel-johnson-1869",
+      "fabricio-lloyd-1869",
       "israel-smith-1870",
       "jeremiah-robinson-1869",
+      "nicolas-comber-1870",
       "squire-hall-1873"
     ]
   }

@@ -234,7 +234,7 @@
       "arthur-clarke-1870",
       "christopher-hughes-1867",
       "harry-harrison-1870",
-      "carlos-altamira-1873"
+      "arturo-chiappe-1873"
     ],
     "notes": "Quilmes Club XI v Flores, 23 Apr 1893 (4-2), surnames only, The Standard 30 Apr 1893 via CIHF bulletin 41 note 30: Fothergill; Penman, Francis (capt); Tucker, Wilson, Moffatt; Lamont, Moffatt, Muir, Beaumont, Morgan. R-802: ground from the Fulbopedia 1893 season page (Quilmes Old Ground, matches v Railway 7 May and v Flores 18 Jun) https://fulbopedia.miraheze.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1893 . CIHF bulletin 41 also prints 'en Quilmes' for the 20 Aug match and a new field near the railway station from Oct 1893 (not named, not staged). The Standard 7 May and 20 Aug 1893 line-ups are elided in the bulletin: no men added. START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "quilmes-old-ground",
@@ -255,7 +255,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "carlos-altamira-1873": {
+      "arturo-chiappe-1873": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -325,8 +325,8 @@
         "roles": [],
         "source": "generated D65: placeholder band (RAT-02)"
       },
-      "carlos-altamira-1873": {
-        "tier": 3,
+      "arturo-chiappe-1873": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -352,7 +352,7 @@
       "andrew-cook-1865",
       "jonah-phillips-1871",
       "mario-weigandt-1872",
-      "fabricio-lloyd-1869"
+      "juan-wilson-1872"
     ],
     "notes": "R-802: only one man tied to 1893: Juan McKechnie, goalkeeper of the school team 1891-94 (https://en.wikipedia.org/wiki/Alumni_Athletic_Club). No 1893 line-up is printed anywhere reachable (RSSSF, en/es Wikipedia season and Alumni pages, Fulbopedia). Ground: RSSSF prints Lomas 11-0 English High School of 29 Jun 1893 at the school's ground (https://www.rsssf.org/tablesa/arg1893.html). Short of the 11 minimum. START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -412,7 +412,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "fabricio-lloyd-1869": {
+      "juan-wilson-1872": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -492,7 +492,7 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "fabricio-lloyd-1869": {
+      "juan-wilson-1872": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -518,7 +518,7 @@
       "noah-turner-1869",
       "arthur-thompson-1871",
       "horace-baker-1866",
-      "nicolas-comber-1870"
+      "alberto-brown-1870"
     ],
     "ground": "buenos-aires-and-rosario-railway-ground",
     "notes": "PACK-AR93: no 1893 Railway player is printed (RSSSF, en/es Wikipedia season pages name none); the start pack fills the eleven with generated men (D65). generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893. START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
@@ -583,7 +583,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "nicolas-comber-1870": {
+      "alberto-brown-1870": {
         "position": "full-back",
         "source": "placeholder"
       }
@@ -664,7 +664,7 @@
         "roles": [],
         "source": "generated D65: placeholder band (RAT-02)"
       },
-      "nicolas-comber-1870": {
+      "alberto-brown-1870": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"

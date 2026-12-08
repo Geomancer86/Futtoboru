@@ -221,7 +221,7 @@
       "lawrence-lee-1867",
       "josiah-thompson-1865",
       "joseph-shaw-1865",
-      "duncan-paflik-1869"
+      "pablo-brown-1869"
     ],
     "notes": "Only the league's top scorer is named. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground: no source names where the club played in 1891 or 1893 (RSSSF prints only 'Campana' as the club's venue). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "buenos-aires-and-rosario-railway-ground",
@@ -282,7 +282,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "duncan-paflik-1869": {
+      "pablo-brown-1869": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -362,7 +362,7 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "duncan-paflik-1869": {
+      "pablo-brown-1869": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -386,10 +386,10 @@
       "morgan-hill-1863",
       "dennis-evans-1865",
       "wilson-hill-1864",
-      "john-barrios-1864",
-      "haroldo-mackeon-1871",
       "bautista-rossi-1859",
-      "alfredo-mallen-1864"
+      "charles-brown-1864",
+      "francisco-brown-1871",
+      "alejandro-laforia-1868"
     ],
     "notes": "ARG-PLAY-7: no man of the 1891 Buenos Aires F.C. is named on the cited pages; its home is given as Flores Old Ground (en Wikipedia 1891 season). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -441,19 +441,19 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "john-barrios-1864": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "haroldo-mackeon-1871": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "bautista-rossi-1859": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "alfredo-mallen-1864": {
+      "charles-brown-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "francisco-brown-1871": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "alejandro-laforia-1868": {
         "position": "right-wing",
         "source": "placeholder"
       }
@@ -519,22 +519,22 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "john-barrios-1864": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "haroldo-mackeon-1871": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "bautista-rossi-1859": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "alfredo-mallen-1864": {
+      "charles-brown-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "francisco-brown-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alejandro-laforia-1868": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -561,7 +561,7 @@
       "tom-turner-1865",
       "frederic-clarke-1866",
       "peter-hughes-1867",
-      "frank-orion-1866"
+      "pablo-ohaco-1866"
     ],
     "notes": "ARG-PLAY-7: no man of Belgrano F.C. is named on the cited pages; its field Highfield (en Wikipedia 1891 season). START-89b: balance 30 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -625,7 +625,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "frank-orion-1866": {
+      "pablo-ohaco-1866": {
         "position": "half-back",
         "source": "placeholder"
       }
@@ -706,7 +706,7 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "frank-orion-1866": {
+      "pablo-ohaco-1866": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"

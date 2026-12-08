@@ -3,7 +3,7 @@
     830000,
     839999
   ],
-  "next": 830098,
+  "next": 830103,
   "ids": {
     "continent": {},
     "country": {},
@@ -111,7 +111,12 @@
       "haroldo-mackeon-1871": 830094,
       "bautista-rossi-1859": 830095,
       "alfredo-mallen-1864": 830096,
-      "frank-orion-1866": 830097
+      "frank-orion-1866": 830097,
+      "pablo-brown-1869": 830098,
+      "charles-brown-1864": 830099,
+      "francisco-brown-1871": 830100,
+      "alejandro-laforia-1868": 830101,
+      "pablo-ohaco-1866": 830102
     },
     "region": {},
     "season": {
@@ -153,13 +158,18 @@
   },
   "retired": {
     "person": [
+      "alfredo-mallen-1864",
       "amos-king-1867",
       "andrew-edwards-1862",
       "anthony-brown-1867",
+      "duncan-paflik-1869",
+      "frank-orion-1866",
       "griffith-james-1864",
       "griffith-martin-1859",
+      "haroldo-mackeon-1871",
       "isaiah-brown-1865",
       "israel-phillips-1866",
+      "john-barrios-1864",
       "jonas-edwards-1868",
       "jonas-griffiths-1869",
       "squire-moore-1871"

@@ -645,9 +645,9 @@
     "notes": "Generated filler for quilmes-club 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
   },
   {
-    "id": "carlos-altamira-1873",
-    "firstName": "Carlos",
-    "lastName": "Altamira",
+    "id": "arturo-chiappe-1873",
+    "firstName": "Arturo",
+    "lastName": "Chiappe",
     "born": "1873",
     "country": "argentina",
     "confidence": "placeholder",
@@ -840,10 +840,10 @@
     "notes": "Generated man for buenos-aires-english-high-school 1893 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "fabricio-lloyd-1869",
-    "firstName": "Fabricio",
-    "lastName": "Lloyd",
-    "born": "1869",
+    "id": "juan-wilson-1872",
+    "firstName": "Juan",
+    "lastName": "Wilson",
+    "born": "1872",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -1048,9 +1048,9 @@
     "notes": "Generated filler for buenos-aires-and-rosario-railway 1893 (D65, ARG-PLAY-6, tools/data/fill_pack_squads.py): not a real man; name from the game's argentina pool, birth year estimated."
   },
   {
-    "id": "nicolas-comber-1870",
-    "firstName": "Nicolás",
-    "lastName": "Comber",
+    "id": "alberto-brown-1870",
+    "firstName": "Alberto",
+    "lastName": "Brown",
     "born": "1870",
     "country": "argentina",
     "confidence": "placeholder",

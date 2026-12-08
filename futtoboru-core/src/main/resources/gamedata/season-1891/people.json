@@ -561,9 +561,9 @@
     "notes": "Generated man for buenos-aires-and-rosario-railway 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "duncan-paflik-1869",
-    "firstName": "Duncan",
-    "lastName": "Paflik",
+    "id": "pablo-brown-1869",
+    "firstName": "Pablo",
+    "lastName": "Brown",
     "born": "1869",
     "country": "argentina",
     "confidence": "placeholder",
@@ -730,32 +730,6 @@
     "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "john-barrios-1864",
-    "firstName": "John",
-    "lastName": "Barrios",
-    "born": "1864",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "haroldo-mackeon-1871",
-    "firstName": "Haroldo",
-    "lastName": "Mackeon",
-    "born": "1871",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
-    ],
-    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "bautista-rossi-1859",
     "firstName": "Bautista",
     "lastName": "Rossi",
@@ -769,10 +743,36 @@
     "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "alfredo-mallen-1864",
-    "firstName": "Alfredo",
-    "lastName": "Mallen",
+    "id": "charles-brown-1864",
+    "firstName": "Charles",
+    "lastName": "Brown",
     "born": "1864",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "francisco-brown-1871",
+    "firstName": "Francisco",
+    "lastName": "Brown",
+    "born": "1871",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Generated man for buenos-aires-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alejandro-laforia-1868",
+    "firstName": "Alejandro",
+    "lastName": "Laforia",
+    "born": "1868",
     "country": "argentina",
     "confidence": "placeholder",
     "generated": true,
@@ -977,9 +977,9 @@
     "notes": "Generated man for belgrano-football-club 1891 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "frank-orion-1866",
-    "firstName": "Frank",
-    "lastName": "Orión",
+    "id": "pablo-ohaco-1866",
+    "firstName": "Pablo",
+    "lastName": "Ohaco",
     "born": "1866",
     "country": "argentina",
     "confidence": "placeholder",
