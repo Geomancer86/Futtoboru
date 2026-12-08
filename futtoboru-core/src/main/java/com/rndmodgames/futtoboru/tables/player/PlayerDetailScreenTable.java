@@ -1349,6 +1349,14 @@ public class PlayerDetailScreenTable extends VisTable {
         text.add(com.rndmodgames.futtoboru.ui.FillerMark.beside(name, futtoboru.getSession().database().getGameData(),
                 person)).left(); // FILLER-MARK: a made-up man's mark beside the name
         text.row();
+        com.rndmodgames.futtoboru.system.data.GameData recordData = futtoboru.getSession().database() == null ? null
+                : futtoboru.getSession().database().getGameData();
+        if (com.rndmodgames.futtoboru.ui.RecordMarks.generatedMan(person,
+                p -> com.rndmodgames.futtoboru.system.data.Provenance.madeUp(recordData, p.getDataId()),
+                com.rndmodgames.futtoboru.ui.RecordMarks.enabled())) { // QM-01: a quiet "generated" line
+            text.add(com.rndmodgames.futtoboru.ui.RecordMarks.generated()).left();
+            text.row();
+        }
         String age = PersonDisplay.ageText(person, save.getGameDate());
         String position = currentPlayer.getPosition() == null ? LanguageModLoader.getValue("position_unknown")
                 : LanguageModLoader.getValue(currentPlayer.getPosition().labelKey());

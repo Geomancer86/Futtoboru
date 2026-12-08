@@ -76,6 +76,8 @@ public class PreferencesManager {
 	public static final String GAME_RESULTS_DIGEST_PREF = "game.results_digest";
 	/** ARG-PLAY-4: "disabled" hides the "(about £X)" line of a non-£ career; on by default */
 	public static final String GAME_POUND_LINE_PREF = "game.pound_line";
+	/** QM-01 (D82 Q-7): "disabled" hides the quiet record marks (estimated, N of M from the record ...); on by default */
+	public static final String GAME_RECORD_MARKS_PREF = "game.record_marks";
 	/** DESK-01d: prefix of the stop rules, "game.stop.fixtures" ...; "disabled" lets that kind of letter pass a run */
 	public static final String GAME_STOP_PREF = "game.stop.";
 	/** MD-02c: the match feed level, "KEY", "EXTENDED" (default) or "FULL" (MatchEventLevel names) */
@@ -436,6 +438,19 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setPoundLine(on);
 		updateUserPreference(GAME_POUND_LINE_PREF, on ? ENABLED : DISABLED);
+	}
+
+	/** QM-01: the quiet record marks; on by default */
+	public boolean getRecordMarks() {
+
+		return !DISABLED.equals(prefs.getString(GAME_RECORD_MARKS_PREF, null));
+	}
+
+	/** QM-01: saves the record marks switch and applies it at once */
+	public void updateRecordMarks(boolean on) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setRecordMarks(on);
+		updateUserPreference(GAME_RECORD_MARKS_PREF, on ? ENABLED : DISABLED);
 	}
 
 	/** QOL-INBOX: other clubs' results in one weekly digest; on by default */
