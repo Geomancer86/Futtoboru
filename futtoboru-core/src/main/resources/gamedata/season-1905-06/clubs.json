@@ -154,26 +154,6 @@
     "notes": "R-80 minimal record: founded 1905 by Gus and Joseph Mears to play at Stamford Bridge (stamford-bridge), which they had leased since 1904 after the London Athletic Club left. Earliest dated match on the Stamford Bridge page September 1905 v West Bromwich Albion. League status, origin and history not researched here."
   },
   {
-    "id": "chorley",
-    "name": "Chorley",
-    "country": "england",
-    "founded": 1883,
-    "nicknames": [
-      {
-        "name": "The Magpies",
-        "period": false,
-        "sources": [
-          "https://en.wikipedia.org/wiki/Chorley_F.C."
-        ]
-      }
-    ],
-    "sources": [
-      "https://en.wikipedia.org/wiki/Chorley_F.C.",
-      "https://en.wikipedia.org/wiki/Lancashire_League_(football)"
-    ],
-    "notes": "R-433: Chorley, Lancashire. Wikipedia: 'formed in 1883 after switching from rugby to football' (originally a rugby union club founded 1875, blue and white probably in hoops); joined the Lancashire League in 1894 and won it 1896-97 and 1898-99; Dole Lane Ground (notice to quit in 1898-99); nickname the Magpies (black and white stripes, 'at least since 1898'). No name change printed. The page prints no 1897-98 result."
-  },
-  {
     "id": "clapton-orient",
     "name": "Clapton Orient",
     "fullName": "Clapton Orient Football Club",
@@ -388,44 +368,6 @@
       "https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Division_Two"
     ],
     "notes": "R-40: founded 1878 as Broadfield and renamed Port Glasgow Athletic in 1881. Grounds Bardrainney (1878-79), Dubbs Farm (1879-80), Devol Farm (1880-83), Clune Park (1883-1912). One season in the Scottish Football Alliance 1891-92, back in 1893-94 as it became Division Two of the Scottish League; Division Two champions 1901-02 and eight years in Division One; relegated 1909-10; did not seek re-election in 1911 and dissolved January 1912. No Hearts match page names them 1888-96 (only a league-table line in 1893-94), so no men are staged. | R-77: last Division One season 1909-10 (finished bottom on 11 points, relegated); did not apply for re-election to Division Two after 1910-11 and St Johnstone (st-johnstone) took the place for 1911-12."
-  },
-  {
-    "id": "portsmouth",
-    "name": "Portsmouth",
-    "fullName": "Portsmouth Football and Athletic Company",
-    "country": "england",
-    "founded": 1898,
-    "origin": "other",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Portsmouth_F.C.",
-      "https://en.wikipedia.org/wiki/Fratton_Park",
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
-    ],
-    "notes": "R-63: formed 5 Apr 1898 at 12 High Street, Old Portsmouth, as The Portsmouth Football and Athletic Company (chairman John Brickwood; George Lewin Oliver a founder director). Bought a market-garden plot near Goldsmith Avenue, Milton, in 1898; Fratton Park opened to the public 15 Aug 1899; first match a friendly v Southampton on 6 Sep 1899 (2-0, 4,141); first competitive match v Reading on 9 Sep 1899 (2-0). Admitted straight into Southern League Division One for 1899-1900 and finished second to Tottenham (20 wins in 28); third in 1900-01 and Western League Division One winners that year."
-  },
-  {
-    "id": "queens-park-rangers",
-    "name": "Queens Park Rangers",
-    "fullName": "Queens Park Rangers Football Club",
-    "country": "england",
-    "founded": 1882,
-    "origin": "merger",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C.",
-      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
-    ],
-    "notes": "R-63: the club counts 1882 (Christchurch Rangers) as its foundation and a merger with St Jude's (formed 1884) around 1886 as the start of the name; the page is inconsistent (1882 schoolboys or 1886 merger). Professional from 1889; Welford Fields 1886-88, several sites in 1888-89, Barn Elms 1891, Kensal Rise Athletic Ground 1899-1901 (then Latimer Road 1901-02). Elected to Southern League Division One for 1899-1900 (eighth, 12 wins in 28); beat Wolverhampton Wanderers 1-0 away in the 1899-1900 FA Cup."
-  },
-  {
-    "id": "stalybridge-rovers",
-    "name": "Stalybridge Rovers",
-    "country": "england",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Lancashire_League_(football)",
-      "https://www.rsssf.org/tablese/engcombinationhist.html",
-      "https://en.wikipedia.org/wiki/Stalybridge_Celtic_F.C."
-    ],
-    "notes": "R-433: Stalybridge, Cheshire. Combination 1894-95 and Lancashire League 1895-98 (R-430 events); Wikipedia lists 'Stalybridge Rovers' as a Lancashire League member and champions 1900-01 (no membership years). Decision: separate from staged `stalybridge-celtic`: the Celtic page says 'formation is usually given as 1909', possibly 1905 for an amateur club of the same name, and prints no Stalybridge Rovers. No continuity claimed. Confidence: placeholder (founding year, ground, colours not printed)."
   },
   {
     "id": "staple-hill",
