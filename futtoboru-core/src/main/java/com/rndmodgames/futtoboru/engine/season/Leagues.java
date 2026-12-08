@@ -375,6 +375,40 @@ public final class Leagues {
         for (League other : all(game)) {
             if (other != league) {
                 leave(other, club);
+                leaveUnstartedSeason(game, other, club);
+            }
+        }
+    }
+
+    /**
+     * FIX-L1892 (D31): a club that moves on after its old league has already drawn up its next season (the Alliance
+     * meets and rolls over in April; the Second Division elects one of its clubs in May) is struck from that season
+     * before it starts: off its list of clubs, its fixtures in it dropped from every club's list (the others have a
+     * bye that day), so the old league never plays a club now in another. A season the club has played in is left
+     * as it is (its record stands).
+     */
+    static void leaveUnstartedSeason(SaveGame game, League league, Club club) {
+        if (game == null || league == null || league.getEditions() == null || league.getEditions().isEmpty()) {
+            return;
+        }
+        com.rndmodgames.futtoboru.data.CompetitionEdition ed = league.getEditions().get(league.getEditions().size() - 1);
+        Long id = club.getId();
+        if (ed == null || ed.getId() == null || !ed.getFinalStandings().isEmpty()
+                || ed.getParticipantClubsIds() == null || !ed.getParticipantClubsIds().contains(id)) {
+            return;
+        }
+        for (com.rndmodgames.futtoboru.data.Match m : club.getScheduledMatches()) {
+            if (m != null && ed.getId().equals(m.getCompetitionEditionId()) && Boolean.TRUE.equals(m.getIsPlayed())) {
+                return; // it has played in this season
+            }
+        }
+        ed.getParticipantClubsIds().remove(id);
+        ed.setParticipantClubs(ed.getParticipantClubsIds().size());
+        for (Club c : game.getAllClubs()) {
+            if (c != null && c.getScheduledMatches() != null) {
+                c.getScheduledMatches().removeIf(m -> m != null && ed.getId().equals(m.getCompetitionEditionId())
+                        && !Boolean.TRUE.equals(m.getIsPlayed())
+                        && (id.equals(m.getHomeClubId()) || id.equals(m.getAwayClubId())));
             }
         }
     }
