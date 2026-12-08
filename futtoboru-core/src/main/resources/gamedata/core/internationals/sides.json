@@ -113,5 +113,226 @@
       "docs/design/NATIONAL_SIDES.md"
     ],
     "notes": "NAT-01 (D30): placeholder. T3: sourced finalists' 22 for 1966."
+  },
+  {
+    "id": "side-west-germany",
+    "country": "west-germany",
+    "tier": 3,
+    "strength": 0.78,
+    "colours": [
+      "white",
+      "black"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-portugal",
+    "country": "portugal",
+    "tier": 3,
+    "strength": 0.7,
+    "colours": [
+      "red",
+      "green"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-soviet-union",
+    "country": "soviet-union",
+    "tier": 3,
+    "strength": 0.72,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-hungary",
+    "country": "hungary",
+    "tier": 3,
+    "strength": 0.7,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-italy",
+    "country": "italy",
+    "tier": 3,
+    "strength": 0.72,
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-spain",
+    "country": "spain",
+    "tier": 3,
+    "strength": 0.66,
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-brazil",
+    "country": "brazil",
+    "tier": 3,
+    "strength": 0.78,
+    "colours": [
+      "yellow",
+      "green"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-mexico",
+    "country": "mexico",
+    "tier": 3,
+    "strength": 0.45,
+    "colours": [
+      "green",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-france",
+    "country": "france",
+    "tier": 3,
+    "strength": 0.6,
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-chile",
+    "country": "chile",
+    "tier": 3,
+    "strength": 0.55,
+    "colours": [
+      "red",
+      "blue"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-switzerland",
+    "country": "switzerland",
+    "tier": 3,
+    "strength": 0.5,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-north-korea",
+    "country": "north-korea",
+    "tier": 3,
+    "strength": 0.4,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
+  },
+  {
+    "id": "side-bulgaria",
+    "country": "bulgaria",
+    "tier": 3,
+    "strength": 0.5,
+    "colours": [
+      "white",
+      "green"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "H-14a (D30): placeholder strength for the 1966 World Cup background tournament; no squad yet (H-14b generates squads, marked generated)."
   }
 ]
