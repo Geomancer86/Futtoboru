@@ -336,7 +336,7 @@
       "shay-brennan-1937",
       "noel-cantwell-1932",
       "tony-dunne-1941",
-      "bobby-noble-1865",
+      "bobby-noble-1945",
       "paddy-crerand-1939",
       "john-fitzpatrick-newton-heath-1865",
       "bill-foulkes-1932",
@@ -527,7 +527,7 @@
       "harry-redknapp-1865",
       "alan-dickie-1865",
       "tony-scott-west-ham-united-1865",
-      "eddie-presland-1865",
+      "eddie-presland-1943",
       "trevor-dawkins-1865"
     ],
     "notes": "R-809: the 24 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season",
@@ -11880,15 +11880,15 @@
     "club": "clyde",
     "players": [
       "john-wright-1865-3",
-      "harry-glasgow-1865",
+      "harry-glasgow-1939",
       "david-g-m-soutar-1865",
       "john-mchugh-1865",
       "james-fraser-1865-3",
-      "david-white-1865-2",
+      "david-white-1933",
       "sam-hastings-1865",
       "joe-gilroy-1865",
       "kenneth-knox-1865",
-      "alex-bryce-1865",
+      "alex-bryce-1944-2",
       "ian-duncan-stewart-1865",
       "tommy-mcculloch-1865",
       "eddie-mulheron-1865",
@@ -11917,6 +11917,10 @@
       "benjamin-traynor-1944": {
         "position": "wing-half",
         "source": "placeholder"
+      },
+      "david-white-1933": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/David_White_(Scottish_footballer)"
       }
     },
     "ratings": {
@@ -12244,13 +12248,13 @@
       "john-madsen-1865",
       "hugh-mair-strachan-1865",
       "david-craig-watson-1865",
-      "preben-arentoft-1865",
+      "preben-arentoft-1942-2",
       "tommy-halliday-1865",
-      "allan-mcgraw-1865",
+      "allan-mcgraw-1939",
       "jackie-graham-1865",
       "john-boyd-1865",
       "john-smith-1865-4",
-      "joe-harper-1865",
+      "joe-harper-1948-2",
       "walter-borthwick-1865",
       "flemming-nielsen-1865",
       "bert-shearer-1936",
@@ -12430,10 +12434,10 @@
       "george-muir-1865",
       "eric-norman-1865",
       "john-harvey-1865-4",
-      "tommy-gibb-1865",
+      "tommy-gibb-1944-2",
       "joe-hogan-1865-2",
       "thomas-rae-1865-2",
-      "andy-roxburgh-1865",
+      "andy-roxburgh-1943",
       "dave-mcparland-1865",
       "brian-gallagher-1865",
       "jack-campbell-1865",
@@ -12646,9 +12650,9 @@
       "thomas-smith-robertson-1865",
       "kenny-aird-1865",
       "gerry-queen-1865",
-      "archie-gemmill-1865",
+      "archie-gemmill-1947-2",
       "bobby-adamson-1865-2",
-      "jim-clunie-1865",
+      "jim-clunie-1933",
       "alec-mclaughlin-1865",
       "billy-faulds-1865",
       "jim-macdonald-1943",
@@ -12683,6 +12687,10 @@
       "bobby-houston-1941": {
         "position": "wing-half",
         "source": "placeholder"
+      },
+      "jim-clunie-1933": {
+        "position": "centre-half",
+        "source": "https://en.wikipedia.org/wiki/Jim_Clunie"
       }
     },
     "ratings": {

@@ -40,7 +40,9 @@ SEASON = "1965-66"
 TAG = "SQ6566-DATA"
 STAGING = fill_squad.STAGING
 FILES = ("squads_1965-66_RP-H07.json", "squads_1965-66_RP-H07b.json", "squads_1965-66_RP-H08.json",
-         "squads_1965-66_RP-H08b.json", "squads_1965-66_RP-CEL65.json", "squads_1965-66_RP-ENG65D1.json")
+         "squads_1965-66_RP-H08b.json", "squads_1965-66_RP-CEL65.json", "squads_1965-66_RP-ENG65D1.json",
+         "squads_1965-66_RP-ENG65D2.json")
+ENG_BATCHES = ("RP-ENG65D1", "RP-ENG65D2")  # the files whose men UPGRADE a same-club line-up record (rule A)
 # PM rulings that keep a file's man out (the research files stay as fetched): (club, printed) -> reason
 SKIP_MEN = {("everton", "Mike Trebilcock"): "ENG65D1: not added to Everton, he arrives there by his dated anchor "
                                            "(anchor-1965-12-trebilcock-plymouth-everton) from Plymouth Argyle"}
@@ -157,6 +159,8 @@ def _upgrade(r: dict, old: str, people: dict, rows: dict, taken: set, rep: dict,
     birth year (`-2` where another man holds it; the same-man rules may then fold it into an older record). The old id is an applied
     dedupe row, so the pack build aliases it (number kept) and the rename log names it."""
     ex = people.pop(old)
+    tag = r["batch"].removeprefix("RP-")
+    extra = f" Evidence: {r['evidence']}." if tag != "ENG65D1" else ""
     stem = promote_season.PLACEHOLDER_ID.match(old).group("stem")
     base = f"{stem}-{r['born'][:4]}"
     new, n = base, 2
@@ -167,17 +171,36 @@ def _upgrade(r: dict, old: str, people: dict, rows: dict, taken: set, rep: dict,
     rec = dict(ex)
     rec.update(id=new, born=r["born"], confidence="unverified")
     rec["sources"] = ([art] if art else []) + [u for u in ex["sources"] if u != art]
-    rec["notes"] = (ex.get("notes", "") + f" ENG65D1: upgraded from the line-up record {old}: his own article {art} prints born {r['born']} "
-                    f"(infobox and lead agree) and he is in the {r['club']} squad table of 1965-66; replaces the placeholder birth.").strip()
+    rec["notes"] = (ex.get("notes", "") + f" {tag}: upgraded from the line-up record {old}: his own article {art} prints born {r['born']} "
+                    f"(infobox and lead agree) and he is in the {r['club']} squad table of 1965-66; replaces the placeholder birth.{extra}").strip()
     people[new] = rec
     _rekey(rows, old, new)
     slot, _band = slot_band(r["position"])
     if slot:
         rows[r["club"]].setdefault("positions", {})[new] = {"position": slot, "source": r.get("pos_src") or art or "placeholder"}
     drows.append({"keep": new, "drop": old, "confidence": "certain", "sources": [art] if art else [], "applied": True,
-                  "notes": f"ENG65D1: same man; the line-up record's placeholder birth is replaced by {r['born']} from his own article, the id takes the year."})
+                  "notes": f"{tag}: same man; the line-up record's placeholder birth is replaced by {r['born']} from his own article, the id takes the year."})
     rep["upgraded"].append((r["club"], r["printed"], old, new))
     return new
+
+
+def _enrich(r: dict, pid: str, people: dict, rows: dict) -> None:
+    """ENG65D2: a man whose own article gives two birth dates (Gilroy): the line-up record keeps its id and its placeholder birth;
+    it gains the article as a source, the position and the dates seen. No second record."""
+    ex = people[pid]
+    art = r["sources"][-1] if r["sources"] else None
+    if art and art in ex["sources"]:
+        return False  # applied by an earlier run
+    if art:
+        ex["sources"] = [art] + list(ex["sources"])
+    tag = r["batch"].removeprefix("RP-")
+    ex["notes"] = (ex.get("notes", "") + f" {tag}: own article {art} places him in the {r['club']} squad of 1965-66 but prints two birth "
+                   f"dates ({'; '.join(map(str, r['seen']))}): the birth stays the placeholder (D30); source and position added. "
+                   f"Evidence: {r['evidence']}.").strip()
+    slot, _band = slot_band(r["position"])
+    if slot:
+        rows[r["club"]].setdefault("positions", {})[pid] = {"position": slot, "source": r.get("pos_src") or art or "placeholder"}
+    return True
 
 
 # ENG65D1 rule B: men who start 1965-66 at the club they LEFT. Each row: the kept record, the club he starts at, the club he joined
@@ -326,7 +349,9 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
 
         tag = _tag(club, r["printed"])
         if tag in by_tag and (by_tag[tag] in row["players"] or by_tag[tag] in in_squads):  # a mover stands at his selling club now
-            continue  # applied by an earlier run
+            # applied by an earlier run, unless the tagged record is still a line-up record an ENG65D file now upgrades
+            if not (r["batch"] in ENG_BATCHES and by_tag[tag] in people and _is_lineup(people[by_tag[tag]])):
+                continue
         key = (fa._plain(r["printed"].split()[0]), fa._plain(r["printed"].split()[-1]))
         if key in placed and placed[key] != club:
             hold(f"the same name is already placed at {placed[key]} (his earlier line-up): not kept at two clubs")
@@ -334,10 +359,18 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
         slot, band = slot_band(r["position"])
         link, why_link = None, None
         arow = {"printed": r["printed"], "birth_date": r["born"], "birth_dates_seen": r["seen"]}
-        if r["batch"] == "RP-ENG65D1" and _FULL.match(str(r["born"] or "")):
+        if r["batch"] in ENG_BATCHES and (_FULL.match(str(r["born"] or "")) or (r["batch"] != "RP-ENG65D1" and r["seen"])):
             # ENG65D1 rule A: a line-up record of the club's squad names the same man: UPGRADE it, never add a second record
             same = [m for m in row["players"] if people.get(m) and people[m].get("generated") is not True and _name_hit(r["printed"], people[m])]
+            if r["batch"] != "RP-ENG65D1" and _FULL.match(str(r["born"] or "")):  # ENG65D2: a nickname form (Jim/Jimmy) with the same surname and the same full date is a second candidate
+                last = fa._plain(r["printed"].split()[-1])
+                same += [m for m in row["players"] if m not in same and people.get(m) and people[m].get("generated") is not True
+                         and last in [fa._plain(t) for t in people[m].get("lastName", "").split()] and people[m].get("born") == r["born"]]
             lineups = [m for m in same if _is_lineup(people[m])]
+            if r["batch"] != "RP-ENG65D1" and len(same) > 1:
+                hold(f"near-miss: {len(same)} same-man candidates at the club ({', '.join(same)}), none upgraded")
+                rep["near"].append((club, r["printed"], same))
+                continue
             if len(lineups) > 1:
                 hold(f"near-miss: {len(lineups)} same-name line-up records at the club ({', '.join(lineups)}), not upgraded")
                 rep["near"].append((club, r["printed"], lineups))
@@ -346,8 +379,18 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
                 hold(f"near-miss: a line-up record ({lineups[0]}) and another same-name man at the club ({', '.join(m for m in same if m != lineups[0])}), not upgraded")
                 rep["near"].append((club, r["printed"], same))
                 continue
+            if lineups and not _FULL.match(str(r["born"] or "")):  # two birth dates seen: enrich, keep the placeholder birth
+                if _enrich(r, lineups[0], people, rows):
+                    rep["upgraded"].append((club, r["printed"], lineups[0], lineups[0]))
+                    cs["upgraded"] += 1
+                    rep["enriched"] = rep.get("enriched", 0) + 1
+                placed[key] = club
+                continue
             if lineups:
                 new = _upgrade(r, lineups[0], people, rows, taken, rep, wd_rows, key)
+                for t_, p_ in list(by_tag.items()):  # a later file's same-man entry finds the renamed record by its tag
+                    if p_ == lineups[0]:
+                        by_tag[t_] = new
                 in_squads.pop(lineups[0], None)
                 in_squads[new] = club
                 placed[key] = club

@@ -21285,5 +21285,146 @@
     ],
     "notes": "DEDUPE65: same man (same name, same full birth date 1941-01-19); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Fred_Pickering, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only everton, in no squad/staff/officials file; the squad man's record merged into the older one.",
     "applied": true
+  },
+  {
+    "keep": "eddie-presland-1943",
+    "drop": "eddie-presland-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eddie_Presland"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1943-03-27 from his own article, the id takes the year."
+  },
+  {
+    "keep": "bobby-noble-1945",
+    "drop": "bobby-noble-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Noble_(footballer,_born_1945)"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1945-12-18 from his own article, the id takes the year."
+  },
+  {
+    "keep": "alex-bryce-1944-2",
+    "drop": "alex-bryce-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Bryce_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1944-05-22 from his own article, the id takes the year."
+  },
+  {
+    "keep": "david-white-1933",
+    "drop": "david-white-1865-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_White_(Scottish_footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1933-08-23 from his own article, the id takes the year."
+  },
+  {
+    "keep": "harry-glasgow-1939",
+    "drop": "harry-glasgow-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Glasgow"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1939-06-20 from his own article, the id takes the year."
+  },
+  {
+    "keep": "andy-roxburgh-1943",
+    "drop": "andy-roxburgh-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Roxburgh"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1943-08-05 from his own article, the id takes the year."
+  },
+  {
+    "keep": "tommy-gibb-1944-2",
+    "drop": "tommy-gibb-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Gibb"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1944-12-13 from his own article, the id takes the year."
+  },
+  {
+    "keep": "allan-mcgraw-1939-2",
+    "drop": "allan-mcgraw-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_McGraw"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1939-07-29 from his own article, the id takes the year."
+  },
+  {
+    "keep": "joe-harper-1948-2",
+    "drop": "joe-harper-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Harper_(footballer)"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1948-01-11 from his own article, the id takes the year."
+  },
+  {
+    "keep": "preben-arentoft-1942-2",
+    "drop": "preben-arentoft-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preben_Arentoft"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1942-11-01 from his own article, the id takes the year."
+  },
+  {
+    "keep": "archie-gemmill-1947-2",
+    "drop": "archie-gemmill-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Gemmill"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1947-03-24 from his own article, the id takes the year."
+  },
+  {
+    "keep": "jim-clunie-1933-2",
+    "drop": "jim-clunie-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Clunie"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1933-09-04 from his own article, the id takes the year."
+  },
+  {
+    "keep": "allan-mcgraw-1939",
+    "drop": "allan-mcgraw-1939-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Allan_McGraw"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1939-07-29); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Allan_McGraw, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only greenock-morton, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "jim-clunie-1933",
+    "drop": "jim-clunie-1933-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Clunie",
+      "https://www.wikidata.org/wiki/Q177315"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (st-mirren) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1933-09-04); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Jim_Clunie, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
   }
 ]

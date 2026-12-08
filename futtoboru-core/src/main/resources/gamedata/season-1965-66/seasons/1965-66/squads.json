@@ -1931,7 +1931,7 @@
       "shay-brennan-1937",
       "noel-cantwell-1932",
       "tony-dunne-1941",
-      "bobby-noble-u",
+      "bobby-noble-1945",
       "paddy-crerand-1939",
       "john-fitzpatrick-newton-heath-u",
       "bill-foulkes-1932",
@@ -1973,7 +1973,7 @@
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
       },
-      "bobby-noble-u": {
+      "bobby-noble-1945": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
       },
@@ -2103,7 +2103,7 @@
           "cupApps": 7
         }
       },
-      "bobby-noble-u": {
+      "bobby-noble-1945": {
         "R": 0.3831,
         "confidence": 0.16,
         "roles": [],
@@ -3130,7 +3130,7 @@
       "harry-redknapp-u",
       "alan-dickie-u",
       "tony-scott-west-ham-united-u",
-      "eddie-presland-u",
+      "eddie-presland-1943",
       "trevor-dawkins-u"
     ],
     "notes": "R-809: the 24 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season ECO65-ANCHOR: balance 71000 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 80900 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 82900 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
@@ -3204,7 +3204,7 @@
         "position": "left-wing",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
       },
-      "eddie-presland-u": {
+      "eddie-presland-1943": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
       },
@@ -18630,15 +18630,15 @@
     "club": "clyde",
     "players": [
       "john-wright-u",
-      "harry-glasgow-u",
+      "harry-glasgow-1939",
       "david-g-m-soutar-u",
       "john-mchugh-u",
       "james-fraser-u",
-      "david-white-u",
+      "david-white-1933",
       "sam-hastings-u",
       "joe-gilroy-u",
       "kenneth-knox-u",
-      "alex-bryce-u",
+      "alex-bryce-1944-2",
       "ian-duncan-stewart-u",
       "tommy-mcculloch-u",
       "eddie-mulheron-u",
@@ -18668,27 +18668,27 @@
         "position": "wing-half",
         "source": "placeholder"
       },
+      "david-white-1933": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/David_White_(Scottish_footballer)"
+      },
       "john-wright-u": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "harry-glasgow-u": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "david-g-m-soutar-u": {
+      "harry-glasgow-1939": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "john-mchugh-u": {
+      "david-g-m-soutar-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "james-fraser-u": {
+      "john-mchugh-u": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "david-white-u": {
+      "james-fraser-u": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -18704,7 +18704,7 @@
         "position": "left-wing",
         "source": "placeholder"
       },
-      "alex-bryce-u": {
+      "alex-bryce-1944-2": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -19234,13 +19234,13 @@
       "john-madsen-u",
       "hugh-mair-strachan-u",
       "david-craig-watson-u",
-      "preben-arentoft-u",
+      "preben-arentoft-1942-2",
       "tommy-halliday-u",
-      "allan-mcgraw-u",
+      "allan-mcgraw-1939",
       "jackie-graham-u",
       "john-boyd-u",
       "jock-smith-1865",
-      "joe-harper-u",
+      "joe-harper-1948-2",
       "walter-borthwick-u",
       "flemming-nielsen-u",
       "bert-shearer-1936",
@@ -19294,7 +19294,7 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "preben-arentoft-u": {
+      "preben-arentoft-1942-2": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -19302,7 +19302,7 @@
         "position": "left-wing",
         "source": "placeholder"
       },
-      "allan-mcgraw-u": {
+      "allan-mcgraw-1939": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -19318,7 +19318,7 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "joe-harper-u": {
+      "joe-harper-1948-2": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -19536,10 +19536,10 @@
       "george-muir-u",
       "eric-norman-u",
       "john-harvey-u",
-      "tommy-gibb-u",
+      "tommy-gibb-1944-2",
       "joe-hogan-u",
       "thomas-rae-u",
-      "andy-roxburgh-u",
+      "andy-roxburgh-1943",
       "dave-mcparland-u",
       "brian-gallagher-u",
       "jack-campbell-u",
@@ -19590,7 +19590,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "tommy-gibb-u": {
+      "tommy-gibb-1944-2": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -19602,7 +19602,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "andy-roxburgh-u": {
+      "andy-roxburgh-1943": {
         "position": "left-wing",
         "source": "placeholder"
       },
@@ -19946,9 +19946,9 @@
       "thomas-smith-robertson-u",
       "kenny-aird-u",
       "gerry-queen-u",
-      "archie-gemmill-u",
+      "archie-gemmill-1947-2",
       "bobby-adamson-u",
-      "jim-clunie-u",
+      "jim-clunie-1933",
       "alec-mclaughlin-u",
       "billy-faulds-u",
       "jim-macdonald-1943",
@@ -19983,6 +19983,10 @@
       "bobby-houston-1941": {
         "position": "wing-half",
         "source": "placeholder"
+      },
+      "jim-clunie-1933": {
+        "position": "centre-half",
+        "source": "https://en.wikipedia.org/wiki/Jim_Clunie"
       },
       "james-thorburn-u": {
         "position": "half-back",
@@ -20020,7 +20024,7 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "archie-gemmill-u": {
+      "archie-gemmill-1947-2": {
         "position": "full-back",
         "source": "placeholder"
       },
@@ -20028,16 +20032,12 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "jim-clunie-u": {
+      "alec-mclaughlin-u": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "alec-mclaughlin-u": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "billy-faulds-u": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
