@@ -26,10 +26,12 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  *                       attacking downhill changes at half time with the ends.
  * @param sight          ENG-SIGHT-a: fog visibility and the unlit patches of an exhibition night ({@link Sight#CLEAR}:
  *                       nothing limits sight; null is read as clear). Zero effect until ENG-SIGHT-b.
+ * @param abandonWhy     ENG-FOGSTOP: why the referee stops it at {@code abandonAtMinute} ("darkness", "fog"); null for
+ *                       a lamp failure or no stop. For the viewer's caption only: no system reads it, not hashed
  */
 public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballCarryShare, int halfMinutes, Side home,
         Side away, boolean neutral, int attendance, Wind wind, Toss toss, int abandonAtMinute, double slopeGrade,
-        Sight sight) {
+        Sight sight, String abandonWhy) {
 
     /**
      * ECS-WIND: the wind over the ground, constant through the match. Down the ground it blows along the pitch toward
@@ -185,13 +187,13 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
     public EcsMatchInput(String matchKey, PitchConditions pitch, double ballCarryShare, int halfMinutes, Side home,
             Side away, boolean neutral, int attendance, Wind wind, Toss toss, int abandonAtMinute, double slopeGrade) {
         this(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind, toss, abandonAtMinute,
-                slopeGrade, Sight.CLEAR);
+                slopeGrade, Sight.CLEAR, null);
     }
 
     /** ENG-SIGHT-a: the same match with this sight (null: clear). */
     public EcsMatchInput withSight(Sight s) {
         return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind,
-                toss, abandonAtMinute, slopeGrade, s);
+                toss, abandonAtMinute, slopeGrade, s, abandonWhy);
     }
 
     /** PITCH-01b: the steepest fall a ground may have (5 m over the shortest Laws pitch of 100 yd, rounded up). */
@@ -207,7 +209,7 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
     /** PITCH-01b: the same match on a ground that falls {@code grade} m per m toward the EAST goal (negative: WEST). */
     public EcsMatchInput withSlope(double grade) {
         return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind,
-                toss, abandonAtMinute, grade, sight);
+                toss, abandonAtMinute, grade, sight, abandonWhy);
     }
 
     /** Played out (no abandonment). */
@@ -219,7 +221,13 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
     /** E-05 (S10): the same match stopped at {@code minute} (0 = played out). */
     public EcsMatchInput withAbandon(int minute) {
         return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind,
-                toss, minute, slopeGrade, sight);
+                toss, minute, slopeGrade, sight, abandonWhy);
+    }
+
+    /** ENG-FOGSTOP: the same match with the why of its referee's stop (null: none, or a lamp failure). */
+    public EcsMatchInput withAbandonWhy(String why) {
+        return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, wind,
+                toss, abandonAtMinute, slopeGrade, sight, why);
     }
 
     /** On a still day, the engine tossing its own coin (E-23). */
@@ -231,7 +239,7 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
     /** ECS-WIND: the same match with this wind and toss. */
     public EcsMatchInput withWind(Wind w, Toss t) {
         return new EcsMatchInput(matchKey, pitch, ballCarryShare, halfMinutes, home, away, neutral, attendance, w, t,
-                abandonAtMinute, slopeGrade, sight);
+                abandonAtMinute, slopeGrade, sight, abandonWhy);
     }
 
     /** With the default attendance. */

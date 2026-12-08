@@ -40,6 +40,11 @@ public final class PlayStateComponent implements Component, HashedComponent {
      * once by the engine from its input; read by the viewer only; not hashed.
      */
     public long abandonAtTick;
+    /**
+     * ENG-FOGSTOP: why the referee abandons it ("darkness", "fog"; null: a lamp failure or played out). Set once by the
+     * engine from its input; read by the viewer only (its caption); not hashed.
+     */
+    public String abandonWhy;
     /** The laws system has set up the first kick-off. */
     public boolean started;
     /** {@link #STOPPED}, {@link #IN_PLAY} or {@link #FULL_TIME}. */

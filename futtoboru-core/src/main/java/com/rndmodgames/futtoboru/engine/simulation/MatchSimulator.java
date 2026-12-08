@@ -89,17 +89,20 @@ public class MatchSimulator {
         private final String matchKey;
         private final boolean neutral;
         private final MatchFixture fixture;
-        /** ENG-DARKSTOP: the minute the referee stops it for bad light, 0 = none */
+        /** ENG-DARKSTOP: the minute the referee stops it for bad light (ENG-FOGSTOP: or fog), 0 = none */
         private final int darkMinute;
+        /** ENG-FOGSTOP: why the referee stops it ({@link DarkStops#WHY} or {@link FogStops#WHY}), null = no stop */
+        private final String stopWhy;
 
         private Prepared(Match match, Club homeClub, Club awayClub, String matchKey, boolean neutral,
                 MatchFixture fixture) {
-            this(match, homeClub, awayClub, matchKey, neutral, fixture, 0);
+            this(match, homeClub, awayClub, matchKey, neutral, fixture, 0, null);
         }
 
         private Prepared(Match match, Club homeClub, Club awayClub, String matchKey, boolean neutral,
-                MatchFixture fixture, int darkMinute) {
+                MatchFixture fixture, int darkMinute, String stopWhy) {
             this.darkMinute = darkMinute;
+            this.stopWhy = darkMinute > 0 ? stopWhy : null;
             this.match = match;
             this.homeClub = homeClub;
             this.awayClub = awayClub;
@@ -124,9 +127,24 @@ public class MatchSimulator {
             return fixture;
         }
 
-        /** ENG-DARKSTOP: the minute the referee stops this match for bad light, 0 when it is played out. */
+        /** ENG-DARKSTOP: the minute the referee stops this match for bad light, 0 when it is played out (or fogbound). */
         public int darkMinute() {
+            return DarkStops.WHY.equals(stopWhy) ? darkMinute : 0;
+        }
+
+        /** ENG-FOGSTOP: the minute the referee stops this match for fog, 0 when it is played out (or stopped for dark). */
+        public int fogMinute() {
+            return FogStops.WHY.equals(stopWhy) ? darkMinute : 0;
+        }
+
+        /** ENG-FOGSTOP: the minute the referee stops this match (bad light or fog), 0 when it is played out. */
+        public int stopMinute() {
             return darkMinute;
+        }
+
+        /** ENG-FOGSTOP: why the referee stops it ({@link DarkStops#WHY}, {@link FogStops#WHY}), null when he does not. */
+        public String stopWhy() {
+            return stopWhy;
         }
     }
 
@@ -168,7 +186,8 @@ public class MatchSimulator {
                 neutral, match.getHomeSheet(), match.getAwaySheet(), match.getHomeInjuries(), match.getAwayInjuries(),
                 InjuryRules.current(), match.getEngineSnapshot(), competitionDataId(currentGame, match),
                 abandonMinuteOf(match)).withAnachronism(WorldOptions.anachronism(currentGame))
-                .withVenue(neutral ? match.getVenue() : null).withExhibition(match.getExhibition());
+                .withVenue(neutral ? match.getVenue() : null).withExhibition(match.getExhibition())
+                .withAbandonWhy(DarkStops.stopped(match) ? match.getAbandonedWhy() : null); // ENG-FOGSTOP: the caption
         // TAC-08: the readings the match was played with (none before TAC-08: played and replayed without)
         com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding[] read =
                 com.rndmodgames.futtoboru.engine.tactics.SideUnderstanding.decodePair(match.getUnderstanding());
@@ -339,13 +358,25 @@ public class MatchSimulator {
         int dark = abandon > 0 ? 0 : DarkStops.decide(atmosphere, match, homeClub, neutral,
                 neutral ? NeutralVenues.stadiumOf(match, currentGame) : homeClub.getStadium(),
                 root.fork("darkstop:" + matchKey));
+        // ENG-FOGSTOP: the fog may thicken until the referee cannot see both goals, on a stream of its own (the dark
+        // draws are as before); at most one stop a match: the earlier of the two
+        int fog = abandon > 0 ? 0 : FogStops.decide(atmosphere, match, homeClub, weather,
+                root.fork("fogstop:" + matchKey));
+        String stopWhy = null;
+        if (fog > 0 && (dark == 0 || fog < dark)) {
+            dark = fog;
+            stopWhy = FogStops.WHY;
+        } else if (dark > 0) {
+            stopWhy = DarkStops.WHY;
+        }
         MatchFixture fixture = new MatchFixture(matchKey, homeClub, awayClub, match.getMatchDateTime(),
                 weather, neutral, homeSheet, awaySheet, match.getHomeInjuries(), match.getAwayInjuries(), injuryRules,
                 null, competitionDataId(currentGame, match), abandon > 0 ? abandon : dark)
                 .withAnachronism(WorldOptions.anachronism(currentGame)).withVenue(neutral ? match.getVenue() : null)
                 .withUnderstanding(homeUnderstanding, awayUnderstanding)
-                .withExhibition(match.getExhibition()); // ENG-SIGHT-a: the lamps' unlit patches
-        return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture, dark);
+                .withExhibition(match.getExhibition()) // ENG-SIGHT-a: the lamps' unlit patches
+                .withAbandonWhy(stopWhy); // ENG-FOGSTOP: the viewer's caption
+        return new Prepared(match, homeClub, awayClub, matchKey, neutral, fixture, dark, stopWhy);
     }
 
     /**
@@ -653,7 +684,7 @@ public class MatchSimulator {
                 kicks = kicks == null ? null : kicks.stream().filter(k -> k.minute() < abandon).toList();
             }
             match.setAbandonedAtMinute(abandon);
-            match.setAbandonedWhy(p.darkMinute > 0 ? DarkStops.WHY : null); // ENG-DARKSTOP: the light failed
+            match.setAbandonedWhy(p.stopWhy); // ENG-DARKSTOP: the light failed; ENG-FOGSTOP: or the fog came down
         } else {
             match.setAbandonedAtMinute(null);
             match.setAbandonedWhy(null);

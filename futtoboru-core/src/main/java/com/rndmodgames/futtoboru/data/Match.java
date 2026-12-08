@@ -284,6 +284,9 @@ public class Match implements Serializable {
     /** ENG-DARKSTOP: the score ("2-1", home first) when the last void meeting was stopped; null: none. */
     private String darkVoidScore;
 
+    /** ENG-FOGSTOP: why the last void meeting was stopped ("darkness" or "fog"); null: none, or darkness (older saves). */
+    private String darkVoidWhy;
+
     /** POL-DARKGATE: the stopped meeting's gate and the home club's choice about it; null: none. */
     private DarkGate darkGate;
 
@@ -1099,6 +1102,14 @@ public class Match implements Serializable {
 
     public void setDarkVoidScore(String darkVoidScore) {
         this.darkVoidScore = darkVoidScore;
+    }
+
+    public String getDarkVoidWhy() {
+        return darkVoidWhy;
+    }
+
+    public void setDarkVoidWhy(String darkVoidWhy) {
+        this.darkVoidWhy = darkVoidWhy;
     }
 
     public DarkGate getDarkGate() {

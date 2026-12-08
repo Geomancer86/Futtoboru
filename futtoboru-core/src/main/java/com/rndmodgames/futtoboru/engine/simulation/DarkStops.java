@@ -214,9 +214,22 @@ public final class DarkStops {
         return match.getDarkVoids() != null ? match.getDarkVoids() : 0;
     }
 
-    /** True when the referee stopped this played match for bad light. */
+    /**
+     * True when the referee stopped this played match for bad light, or (ENG-FOGSTOP) for fog: the two stops share
+     * every rule that follows.
+     */
     public static boolean stopped(Match match) {
-        return match != null && WHY.equals(match.getAbandonedWhy()) && match.getAbandonedAtMinute() != null;
+        return match != null && isStopWhy(match.getAbandonedWhy()) && match.getAbandonedAtMinute() != null;
+    }
+
+    /** ENG-FOGSTOP: true for the why of a referee's stop ({@link #WHY} darkness, {@link FogStops#WHY} fog). */
+    public static boolean isStopWhy(String why) {
+        return WHY.equals(why) || FogStops.WHY.equals(why);
+    }
+
+    /** ENG-FOGSTOP: true when the why is fog (any other stop reads as darkness, as every stop before fog did). */
+    static boolean fog(String why) {
+        return FogStops.WHY.equals(why);
     }
 
     /** The competition's rule: the minute from which a stopped match keeps its score, 0 = always replayed. */
@@ -246,6 +259,7 @@ public final class DarkStops {
      */
     public static LocalDate voidAndReplay(SaveGame game, Match match, Club home, Club away, Consumer<Message> letters) {
         int minute = match.getAbandonedAtMinute();
+        String why = fog(match.getAbandonedWhy()) ? FogStops.WHY : WHY; // ENG-FOGSTOP: read before the play is cleared
         String score = (match.getHomeGoals() != null ? match.getHomeGoals() : 0) + "-"
                 + (match.getAwayGoals() != null ? match.getAwayGoals() : 0);
         LocalDate today = match.getMatchDateTime().toLocalDate();
@@ -253,13 +267,14 @@ public final class DarkStops {
         match.setDarkVoids(voids(match) + 1);
         match.setDarkVoidMinute(minute);
         match.setDarkVoidScore(score);
-        LocalDate replay = Postponements.postponeFor(game, match, today, WHY);
+        match.setDarkVoidWhy(why);
+        LocalDate replay = Postponements.postponeFor(game, match, today, why);
         Log.info(Log.ENGINE_MATCH, "DarkStops", name(home) + " v " + name(away) + " on " + today
-                + " stopped for bad light at " + minute + "' (" + score + "), replay " + replay);
+                + " stopped for " + why + " at " + minute + "' (" + score + "), replay " + replay);
         Club mine = game.getCurrentClub();
         if (letters != null && mine != null && mine.getId() != null
                 && (mine.getId().equals(home.getId()) || mine.getId().equals(away.getId()))) {
-            letters.accept(voidLetter(match, home, away, today, minute, score, replay));
+            letters.accept(voidLetter(match, home, away, today, minute, score, replay, why));
         }
         return replay;
     }
@@ -315,9 +330,13 @@ public final class DarkStops {
         match.setAbandonedWhy(null);
     }
 
-    /** The player's letter: the referee stopped it for bad light at minute N, it does not count, the replay's day. */
+    /**
+     * The player's letter: the referee stopped it for bad light (ENG-FOGSTOP: or fog, {@code why}) at minute N, it does
+     * not count, the replay's day.
+     */
     static Message voidLetter(Match match, Club home, Club away, LocalDate day, int minute, String score,
-            LocalDate replay) {
+            LocalDate replay, String why) {
+        boolean fog = fog(why);
         String what = replay == null ? ""
                 : "\n\n" + LanguageModLoader.format(match.getMatchType() != null
                         && match.getMatchType() == Match.LEAGUE_MATCH ? "msg_postponed_league" : "msg_postponed_cup",
@@ -326,9 +345,12 @@ public final class DarkStops {
         m.setCategory(MessageCategory.MATCH);
         m.setMessageType(Postponements.MSG_POSTPONED);
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(LanguageModLoader.format("darkstop_void_title", name(home), name(away), GameFormat.mediumDate(day)));
-        m.setPlainTextMessage(LanguageModLoader.format("darkstop_void_body", GameFormat.integer(minute), score,
-                name(home), name(away)) + what);
+        String titleKey = fog ? "fogstop_void_title" : "darkstop_void_title";
+        String bodyKey = fog ? "fogstop_void_body" : "darkstop_void_body";
+        String title = LanguageModLoader.format(titleKey, name(home), name(away), GameFormat.mediumDate(day));
+        String body = LanguageModLoader.format(bodyKey, GameFormat.integer(minute), score, name(home), name(away));
+        m.setTitle(title);
+        m.setPlainTextMessage(body + what);
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
@@ -340,10 +362,12 @@ public final class DarkStops {
      */
     public static String resultLine(Match match) {
         if (stopped(match)) {
-            return LanguageModLoader.format("darkstop_score_stands", GameFormat.integer(match.getAbandonedAtMinute()));
+            return LanguageModLoader.format(fog(match.getAbandonedWhy()) ? "fogstop_score_stands"
+                    : "darkstop_score_stands", GameFormat.integer(match.getAbandonedAtMinute()));
         }
         if (match != null && match.getDarkVoidMinute() != null) {
-            return LanguageModLoader.format("darkstop_replay_line", GameFormat.integer(match.getDarkVoidMinute()),
+            return LanguageModLoader.format(fog(match.getDarkVoidWhy()) ? "fogstop_replay_line"
+                    : "darkstop_replay_line", GameFormat.integer(match.getDarkVoidMinute()),
                     match.getDarkVoidScore() != null ? match.getDarkVoidScore() : "");
         }
         return null;
