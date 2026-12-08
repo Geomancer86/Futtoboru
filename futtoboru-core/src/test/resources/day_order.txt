@@ -60,6 +60,7 @@ recruitment.signings
 recruitment.trialmatch
 matchday.watch
 training
+clubs.renames
 trainer.hiring
 spirits
 words

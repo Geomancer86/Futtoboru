@@ -205,7 +205,7 @@ public final class CommitteeSelection {
                 && day.isBefore(since.plusDays(rules.get(CommitteeNight.NEW_POST_DAYS).longValue()))) {
             return null;
         }
-        if (day != null && day.toLocalDate().isBefore(SeasonCalendar.forDate(day).leagueOpening()
+        if (day != null && day.toLocalDate().isBefore(CommitteeManager.openingOfPlayedSeason(day)
                 .plusDays(rules.get(CommitteeNight.NEW_SEASON_DAYS).longValue()))) {
             return null;
         }

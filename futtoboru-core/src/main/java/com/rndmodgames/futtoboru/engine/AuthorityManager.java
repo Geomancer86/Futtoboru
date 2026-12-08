@@ -1543,14 +1543,25 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
      * letters are as they were.
      */
     private boolean roundLetterOnly(Competition cup, CompetitionEdition edition) {
-        return com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(cup)
+        return (com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(cup) || foreignCup(cup, edition))
+                && !drawConcernsPlayer(currentGame, cup, edition);
+    }
+
+    /**
+     * FIX-CUP-MEMBER (D31): true for another association's cup on the default calendar (the FA Cup for River Plate's
+     * manager) that his club is not in: its draws send him no letter at all, not one per tie nor one per round.
+     */
+    private boolean foreignCup(Competition cup, CompetitionEdition edition) {
+        Club own = currentGame != null ? currentGame.getCurrentClub() : null;
+        return own != null && !com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(cup)
+                && !com.rndmodgames.futtoboru.engine.cup.NationalCups.member(currentGame, cup, own)
                 && !drawConcernsPlayer(currentGame, cup, edition);
     }
 
     /** SCO-CUP: the letter of a round drawn, its ties one per line (home first, then the date) */
     private void roundDrawnLetter(Competition cup, CompetitionEdition edition, String roundName, List<Match> ties) {
         MessageManager messageManager = game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null;
-        if (messageManager == null || ties == null || ties.isEmpty()) {
+        if (messageManager == null || ties == null || ties.isEmpty() || foreignCup(cup, edition)) {
             return;
         }
         StringBuilder lines = new StringBuilder();
@@ -1924,7 +1935,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 }
                 Club home = currentGame.getClubById(match.getHomeClubId());
                 Club away = currentGame.getClubById(match.getAwayClubId());
-                Message drawn = home != null && away != null ? messageManager.createCupDrawResultMessage(cup, home,
+                Message drawn = home != null && away != null && !roundLetter ? messageManager.createCupDrawResultMessage(cup, home,
                         away, match.getMatchDateTime(),
                         com.rndmodgames.futtoboru.engine.cup.CupRounds.name(edition, 2, 2 * round2Ties)) : null;
                 if (drawn != null) {
@@ -2280,8 +2291,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 awayClub.getScheduledMatches().add(match);
             }
             
-            // Create cup draw message
-            if (homeClub != null && awayClub != null) {
+            // Create cup draw message (FIX-CUP-MEMBER: none for another association's cup)
+            if (homeClub != null && awayClub != null && !foreignCup(cup, edition)) {
                 Message drawMessage = messageManager.createCupDrawResultMessage(
                     cup, homeClub, awayClub, nextRoundDate, roundName
                 );
@@ -2992,8 +3003,11 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             return;
         }
         String text;
-        if (com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(cup)
-                && !com.rndmodgames.futtoboru.engine.cup.NationalCups.member(cup, own)) {
+        boolean member = com.rndmodgames.futtoboru.engine.cup.NationalCups.member(currentGame, cup, own);
+        if (!member && !com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(cup)) {
+            return; // FIX-CUP-MEMBER (D31): another association's cup (the FA Cup for River Plate) sends no letter
+        }
+        if (!member) {
             // SCO-CUP: the why line of a cup abroad (an English club and the Scottish Cup)
             com.rndmodgames.futtoboru.data.Country country = cup.getCountryId() != null
                     ? DatabaseLoader.getInstance().getCountryById(cup.getCountryId()) : null;

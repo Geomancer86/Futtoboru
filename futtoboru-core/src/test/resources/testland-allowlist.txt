@@ -1,0 +1,3 @@
+# DC-01 (D80): what still needs Java before a new country runs from data alone. One gap name per line, then why.
+# The list may only get SHORTER: TestlandSeasonTest fails on a gap that is not listed and on a listed gap that is closed.
+world-is-only-testland  a Testland career still gets Scottish clubs (abercorn, celtic...) in its world: the SCO-1890 league founding / club arrivals add them although Scotland is not a selected country (DC-03: founding and arrivals read the career countries)
