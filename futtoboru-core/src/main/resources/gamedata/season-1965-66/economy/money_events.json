@@ -1,0 +1,170 @@
+[
+  {
+    "id": "money-wc66-grant-aston-villa",
+    "club": "aston-villa",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 46100,
+    "kind": "grant",
+    "reason": "World Cup 1966 ground works grant (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell."
+  },
+  {
+    "id": "money-wc66-loan-aston-villa",
+    "club": "aston-villa",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 9900,
+    "kind": "loan",
+    "principal": 9900,
+    "years": 1,
+    "reason": "World Cup 1966 ground works loan (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell. years 1 is a placeholder: repayment terms unsourced (D30)."
+  },
+  {
+    "id": "money-wc66-grant-everton",
+    "club": "everton",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 48360,
+    "kind": "grant",
+    "reason": "World Cup 1966 ground works grant (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell."
+  },
+  {
+    "id": "money-wc66-loan-everton",
+    "club": "everton",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 10740,
+    "kind": "loan",
+    "principal": 10740,
+    "years": 1,
+    "reason": "World Cup 1966 ground works loan (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell. years 1 is a placeholder: repayment terms unsourced (D30)."
+  },
+  {
+    "id": "money-wc66-grant-manchester-united",
+    "club": "newton-heath",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 39940,
+    "kind": "grant",
+    "reason": "World Cup 1966 ground works grant (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell."
+  },
+  {
+    "id": "money-wc66-loan-manchester-united",
+    "club": "newton-heath",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 9760,
+    "kind": "loan",
+    "principal": 9760,
+    "years": 1,
+    "reason": "World Cup 1966 ground works loan (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell. years 1 is a placeholder: repayment terms unsourced (D30)."
+  },
+  {
+    "id": "money-wc66-grant-middlesbrough",
+    "club": "middlesbrough",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 42900,
+    "kind": "grant",
+    "reason": "World Cup 1966 ground works grant (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell."
+  },
+  {
+    "id": "money-wc66-loan-middlesbrough",
+    "club": "middlesbrough",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 30500,
+    "kind": "loan",
+    "principal": 30500,
+    "years": 1,
+    "reason": "World Cup 1966 ground works loan (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell. years 1 is a placeholder: repayment terms unsourced (D30)."
+  },
+  {
+    "id": "money-wc66-grant-sheffield-wednesday",
+    "club": "sheffield-wednesday",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 78700,
+    "kind": "grant",
+    "reason": "World Cup 1966 ground works grant (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell."
+  },
+  {
+    "id": "money-wc66-loan-sheffield-wednesday",
+    "club": "sheffield-wednesday",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 17700,
+    "kind": "loan",
+    "principal": 17700,
+    "years": 1,
+    "reason": "World Cup 1966 ground works loan (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell. years 1 is a placeholder: repayment terms unsourced (D30)."
+  },
+  {
+    "id": "money-wc66-grant-sunderland",
+    "club": "sunderland",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 61300,
+    "kind": "grant",
+    "reason": "World Cup 1966 ground works grant (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell."
+  },
+  {
+    "id": "money-wc66-loan-sunderland",
+    "club": "sunderland",
+    "date": "1966-08-04",
+    "confidence": "low",
+    "sources": [
+      "https://api.parliament.uk/historic-hansard/written-answers/1966/aug/04/football-clubs-world-cup-matches"
+    ],
+    "amount": 3600,
+    "kind": "loan",
+    "principal": 3600,
+    "years": 1,
+    "reason": "World Cup 1966 ground works loan (Ministry)",
+    "notes": "Hansard answer date; payment date unprinted. Staged unverified (RP-MON65), low here. HC Deb 4 Aug 1966 c169W, Denis Howell. years 1 is a placeholder: repayment terms unsourced (D30)."
+  }
+]

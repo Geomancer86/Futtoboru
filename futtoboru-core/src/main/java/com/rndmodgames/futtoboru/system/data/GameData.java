@@ -207,6 +207,7 @@ public class GameData {
                 "brewery", "works", "railway", "school", "athletic")));
         ENUMS.put("link_relation", new TreeSet<>(Arrays.asList("founded-by", "landlord", "patron", "absorbed",
                 "meeting-place", "section-of", "works-team-of")));
+        ENUMS.put("money_event_kind", new TreeSet<>(Arrays.asList("grant", "loan", "other"))); // MONEY-EVENTS
         ENUMS.put("link_channel", new TreeSet<>(Arrays.asList("ground", "members", "money", "standing", "jobs")));
         ENUMS.put("place_kind", new TreeSet<>(Arrays.asList("city", "town", "village", "district")));
         // RG-1a: where a name pool's decade comes from (same list as tools/data/validate.py)
@@ -833,6 +834,10 @@ public class GameData {
         spec("member_club", "id", "str!", "country", "ref:country!", "from", "date!", "baseSocios", "int!",
                 "duesPence", "int!", "duesTop", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
+        // MONEY-EVENTS (FUT-05 G6): a dated real club money event (MoneyEvents): grant, loan or other, signed amount
+        spec("club_money_event", "id", "str!", "club", "ref:club!", "date", "date!", "amount", "num!", "kind",
+                "enum:money_event_kind!", "principal", "num", "repaymentPerSeason", "num", "years", "int", "reason",
+                "str", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ECO-12 (D73, ECONOMY_1965): a country's dated admission (AdmissionTables); `monthly` steps toward the next
         spec("admission_price", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
                 "price", "num!", "monthly", "bool", "region", "str", "clubs", "refs?:club", "until", "date", "confidence",
@@ -947,6 +952,7 @@ public class GameData {
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
         PACK_FILES.put("finances/league_distributions.json", new String[] { "league_distribution", null });
         PACK_FILES.put("finances/member_clubs.json", new String[] { "member_club", null });
+        PACK_FILES.put("economy/money_events.json", new String[] { "club_money_event", null }); // MONEY-EVENTS
         PACK_FILES.put("finances/admission.json", new String[] { "admission_price", null });
         PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
         PACK_FILES.put("transfers/anchors.json", new String[] { "transfer_anchor", null });
