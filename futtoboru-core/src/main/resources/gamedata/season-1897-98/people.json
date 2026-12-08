@@ -740,21 +740,6 @@
     "notes": "R-45: named in the printed line-up of the London Hearts match page(s) cited (full name as printed; the site's disambiguation numbers such as [28] dropped). No birth year found, 1865 is a placeholder (Burnley precedent)."
   },
   {
-    "id": "david-mcpherson-1872",
-    "firstName": "David",
-    "lastName": "McPherson",
-    "born": "1872-08",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
-      "https://www.londonhearts.com/scotland/games/18920319.html",
-      "https://www.rsssf.org/tabless/scot-intres1890.html",
-      "https://www.rsssf.org/tabless/scot-intres1900.html"
-    ],
-    "notes": "Full name as sourced: David Murray McPherson. Clubs named in the cap sources: Kilmarnock. Scotland caps in the 1888-92 Home Championship (1): 19 Mar 1892 v Ireland (3-2, Belfast). Debut for Scotland on 19 Mar 1892. Birth month derived from the age printed on London Hearts at the match (year-month only, about a month of error)."
-  },
-  {
     "id": "david-pearson-1865",
     "firstName": "David",
     "lastName": "Pearson",
@@ -1199,7 +1184,7 @@
     "id": "harry-hadley-1877",
     "firstName": "Harry",
     "lastName": "Hadley",
-    "born": "1877",
+    "born": "1877-10-26",
     "country": "england",
     "confidence": "unverified",
     "sources": [

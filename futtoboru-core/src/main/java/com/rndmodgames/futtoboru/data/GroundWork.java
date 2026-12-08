@@ -13,6 +13,8 @@ public class GroundWork implements Serializable {
     private LocalDateTime readyOn;
     private int costPence;
     private int places;
+    /** GP-09c: places the ground lost while the work went on (given back when it is ready); 0 in older saves */
+    private int dipped;
 
     public GroundWork() {
     }
@@ -44,5 +46,14 @@ public class GroundWork implements Serializable {
     /** @return the places (people) the work adds to the ground's capacity */
     public int getPlaces() {
         return places;
+    }
+
+    /** @return the places lost to the works until they are ready (GP-09c) */
+    public int getDipped() {
+        return dipped;
+    }
+
+    public void setDipped(int dipped) {
+        this.dipped = dipped;
     }
 }

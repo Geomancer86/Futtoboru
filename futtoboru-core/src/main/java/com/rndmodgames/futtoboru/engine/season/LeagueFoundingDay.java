@@ -329,6 +329,9 @@ public final class LeagueFoundingDay {
         }
         ClubIdentities identities = ClubIdentities.loadDefault();
         for (Club club : founders) {
+            if (save.getClubById(club.getId()) == null) {
+                leaveMenInGame(save, club);
+            }
             if (save.addClub(club)) {
                 // what every club of a new game gets on its first day (NewCareerBuilder step 12b)
                 CommitteeManager.ensure(save, club, ctx.random());
@@ -355,6 +358,9 @@ public final class LeagueFoundingDay {
             if (club == null || f.founders().contains(id) || out.contains(club) || Leagues.of(save, club) != null) {
                 continue;
             }
+            if (save.getClubById(club.getId()) == null) {
+                leaveMenInGame(save, club);
+            }
             if (save.addClub(club)) {
                 if (identities == null) {
                     identities = ClubIdentities.loadDefault();
@@ -370,6 +376,63 @@ public final class LeagueFoundingDay {
                     + " clubs outside the " + f.competitionDataId() + " enter the world on " + now.toLocalDate());
         }
         return out;
+    }
+
+    /**
+     * FIX-DOUBLEREG (D31): a club entering the world from the data brings its squad as of the day, but a man of it
+     * already in the game (registered at a club that arrived earlier, CLUB-ARRIVALS, or a free agent) stays where the
+     * save has him: he leaves this club's squad with its contract, never two registrations (John Waterston, at St
+     * Bernard's from its 1889 arrival, is also in Hearts' 1890 squad). {@link #fillShort} tops a squad left short up. A
+     * pack man waiting in a pool as a candidate joins his club instead, as an arrival's does.
+     *
+     * @return how many men were left out
+     */
+    static int leaveMenInGame(SaveGame save, Club club) {
+        if (club.getPlayers() == null || club.getPlayers().isEmpty()) {
+            return 0;
+        }
+        java.util.Set<Long> taken = new java.util.HashSet<>();
+        if (save.getAllClubs() != null) {
+            for (Club c : save.getAllClubs()) {
+                if (c != null && c != club && c.getPlayers() != null) {
+                    for (com.rndmodgames.futtoboru.data.Player p : c.getPlayers()) {
+                        if (p != null && p.getId() != null) {
+                            taken.add(p.getId());
+                        }
+                    }
+                }
+            }
+        }
+        if (save.getFreeAgents() != null) {
+            for (com.rndmodgames.futtoboru.data.Player p : save.getFreeAgents()) {
+                if (p != null && p.getId() != null) {
+                    taken.add(p.getId());
+                }
+            }
+        }
+        List<com.rndmodgames.futtoboru.data.Player> out = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.Player p : club.getPlayers()) {
+            if (p != null && p.getId() != null && taken.contains(p.getId())) {
+                out.add(p);
+            }
+        }
+        for (com.rndmodgames.futtoboru.data.Player p : out) {
+            club.getPlayers().remove(p);
+            club.getPlayerContracts().removeIf(k -> p.getId().equals(k.getPlayerId()));
+            Log.info(Log.ENGINE_AUTHORITY, "LeagueFoundingDay", club.getName() + ": " + p.getId()
+                    + " is already registered in the game, left out of its squad");
+        }
+        java.util.Set<Long> joining = new java.util.HashSet<>();
+        for (com.rndmodgames.futtoboru.data.Player p : club.getPlayers()) {
+            if (p != null && p.getId() != null) {
+                joining.add(p.getId());
+            }
+        }
+        if (save.getCandidates() != null) {
+            save.getCandidates().removeIf(c -> c != null && c.getPlayer() != null
+                    && joining.contains(c.getPlayer().getId()));
+        }
+        return out.size();
     }
 
     /**

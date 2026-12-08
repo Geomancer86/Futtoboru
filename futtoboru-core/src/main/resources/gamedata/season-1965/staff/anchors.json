@@ -1,0 +1,47 @@
+[
+  {
+    "id": "staff-1965-boca-juniors-secretary-rossi",
+    "date": "1965-04-18",
+    "dateCertainty": "day",
+    "club": "boca-juniors",
+    "role": "secretary",
+    "outgoing": "aristobulo-deambrossi-1917",
+    "incoming": "nestor-rossi-1925",
+    "incomingName": "Néstor Rossi",
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+    ],
+    "notes": "STAFF-ANCHOR (RP-ARG65M): Deambrossi's printed tenure ends 5 de abril de 1965, Rossi's starts 18 de abril de 1965 (the 13 days between are printed for nobody); the change is made on Rossi's day. Single es.wikipedia page."
+  },
+  {
+    "id": "staff-1965-rosario-central-secretary-bagnulo",
+    "date": "1965-06-27",
+    "dateCertainty": "day",
+    "club": "rosario-central",
+    "role": "secretary",
+    "outgoing": "jose-damico-1914",
+    "incoming": "victor-hugo-bagnulo-1915",
+    "incomingName": "Víctor Hugo Bagnulo",
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "notes": "STAFF-ANCHOR (RP-ARG65M): D'Amico's cycle ends 20/06/1965; Bagnulo's printed cycle is 27/06/1965 - 27/06/1965 (debut 27/06/1965 vs Atlanta, lost 1-2). Single es.wikipedia page."
+  },
+  {
+    "id": "staff-1965-rosario-central-secretary-casullo",
+    "date": "1965-09-26",
+    "dateCertainty": "day",
+    "club": "rosario-central",
+    "role": "secretary",
+    "outgoing": "victor-hugo-bagnulo-1915",
+    "incoming": "jose-maria-casullo-1911",
+    "incomingName": "José María Casullo",
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "notes": "STAFF-ANCHOR (RP-ARG65M): Casullo's printed cycle is 26/09/1965 - 19/12/1965. Single es.wikipedia page."
+  }
+]

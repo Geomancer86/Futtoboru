@@ -5,6 +5,7 @@ import java.time.LocalDateTime;
 import java.util.Arrays;
 
 import com.badlogic.ashley.core.ComponentMapper;
+import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
 import com.rndmodgames.futtoboru.match.ecs.DrawPass;
 import com.rndmodgames.futtoboru.match.ecs.FrameContext;
@@ -20,6 +21,7 @@ import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallSystem;
 import com.rndmodgames.futtoboru.match.ecs.body.ContactRecord;
 import com.rndmodgames.futtoboru.match.ecs.body.ContactSystem;
+import com.rndmodgames.futtoboru.match.ecs.laws.OfficialComponent;
 
 /**
  * VFX-01 (E-21d, rule 3): turns what the match did into view events for {@link ParticlePass}, read only, once per
@@ -58,6 +60,7 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
     private final ViewFrame view;
     private final InterpolationPass interpolation;
     private final ComponentMapper<IdentityComponent> ids = ComponentMapper.getFor(IdentityComponent.class);
+    private final ComponentMapper<OfficialComponent> officials = ComponentMapper.getFor(OfficialComponent.class);
     private final ComponentMapper<BallComponent> balls = ComponentMapper.getFor(BallComponent.class);
     private long lastTick = Long.MIN_VALUE;
     private int lastGroundContacts = -1;
@@ -69,6 +72,8 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
     private double cold;
     private final AtmosphereEmitters atmosphere;
     private final Fireworks fireworks;
+    private final PressPhotographers press = new PressPhotographers();
+    private final Squibs squibs;
 
     public VfxEventPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_EVENTS);
@@ -76,6 +81,7 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
         this.interpolation = interpolation;
         this.atmosphere = new AtmosphereEmitters(view);
         this.fireworks = new Fireworks(view);
+        this.squibs = new Squibs(view);
         Arrays.fill(breathSlot, Long.MIN_VALUE);
         Arrays.fill(lastMotionTick, Long.MIN_VALUE);
     }
@@ -97,7 +103,36 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
         if (on && live) {
             atmosphere.emit();
             fireworks.emit();
+            press.emit(view);
+            squibs.emit();
+            refereeLooksAtHisWatch(); // VIEW-DARKCUE
         }
+    }
+
+    /** VIEW-DARKCUE: the "light is going" cue of this view (tests; the caption is drawn by {@link LabelPass}). */
+    DarknessCue darknessCue() {
+        return atmosphere.darknessCue();
+    }
+
+    /** VIEW-DARKCUE: at a glance beat of the dusk the referee holds the raised-arm pose (watch, then sky). View only. */
+    private void refereeLooksAtHisWatch() {
+        double now = view.viewSeconds();
+        if (!atmosphere.darknessCue().glance(now)) {
+            return;
+        }
+        for (int i = 0; i < interpolation.size(); i++) {
+            Entity e = interpolation.get(i).entity;
+            OfficialComponent o = officials.get(e);
+            if (o != null && o.isReferee()) {
+                view.cues().start(ids.get(e).index, PoseCues.Cue.SIGNAL, Double.NaN, now);
+                return;
+            }
+        }
+    }
+
+    /** VIEW-SQUIBS: the away end's squibs of this view (tests). */
+    Squibs squibs() {
+        return squibs;
     }
 
     /** E-06: the occasion display of this view (tests). */

@@ -582,6 +582,38 @@ class FinancesScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** GP-11, at 960x540 and 1280x720: the season forecast lists its lines with their whys, the end balance and a warning */
+    @Test
+    void theSeasonForecastCardFitsAndWarnsBelowZero() {
+        world.game.setGameStartDate(LocalDateTime.of(1888, 9, 3, 0, 0));
+        Club club = world.club(0);
+        club.setClubBalance(new BigDecimal("10"));
+        for (int w = 0; w < 4; w++) { // running costs far above the money in hand
+            LocalDateTime at = LocalDateTime.of(1888, 9, 8, 12, 0).plusWeeks(w);
+            ClubExpenses e = new ClubExpenses(club.getId(), at, at.plusWeeks(1), "WEEKLY");
+            e.setOtherExpenses(new BigDecimal("500"));
+            club.getExpensesHistory().add(e);
+        }
+        for (float[] size : new float[][] { { 960, 540, 1 }, { 1280, 720, 1 } }) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                Group card = screen.findActor(FinancesScreenTable.SEASON_CARD);
+                assertNotNull(card, where + ": the season forecast card");
+                String all = text(card);
+                assertTrue(all.contains(LanguageModLoader.getValue("finances_season_end")), where + ": " + all);
+                assertNotNull(card.findActor("finance-season-running"), where + ": a running costs line");
+                assertNotNull(card.findActor("finance-season-basis-running"), where + ": the quiet basis mark (MON-65a)");
+                assertNotNull(card.findActor(FinancesScreenTable.SEASON_WARNING), where + ": the warning below zero");
+                assertFalse(all.contains("{"), where + ": " + all);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     // --------------------------------------------------------------------------------------------- helpers
 
     private static Stage stage() {

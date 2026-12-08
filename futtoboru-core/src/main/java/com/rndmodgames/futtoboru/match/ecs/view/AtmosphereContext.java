@@ -68,6 +68,9 @@ public record AtmosphereContext(LocalDate day, LocalTime kickOff, String region,
         if (m.getOccasion() != null) {
             kinds.add(m.getOccasion());
         }
+        if (AwayExcursion.of(m)) {
+            kinds.add(AwayExcursion.KIND);
+        }
         LocalDate day = m.getMatchDateTime() == null ? null : m.getMatchDateTime().toLocalDate();
         int hour = m.getKickOffHour() != null ? m.getKickOffHour()
                 : m.getMatchDateTime() != null ? m.getMatchDateTime().getHour() : 15;

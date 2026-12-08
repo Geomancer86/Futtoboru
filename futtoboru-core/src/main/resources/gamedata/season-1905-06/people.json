@@ -570,20 +570,6 @@
     "notes": "R-83: named in a printed line-up of londonhearts.com match pages (queens-park; 1904-05); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
   {
-    "id": "alex-robertson-1865-4",
-    "firstName": "Alex",
-    "lastName": "Robertson",
-    "born": "1878",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season",
-      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season",
-      "https://en.wikipedia.org/wiki/Alex_Robertson_(Scottish_footballer)"
-    ],
-    "notes": "R-82: name as printed on https://en.wikipedia.org/wiki/1903%E2%80%9304_Manchester_United_F.C._season for this club in 1903-04; birth not given, placeholder 1865; nationality from the page flag, else club country (England). R-82: name as printed on https://en.wikipedia.org/wiki/1904%E2%80%9305_Manchester_United_F.C._season for this club in 1904-05; birth not given, placeholder 1865; nationality from the page flag, else club country (England)."
-  },
-  {
     "id": "alex-spiers-1865",
     "firstName": "Alex",
     "lastName": "Spiers",
@@ -13024,10 +13010,10 @@
     "notes": "Generated man for st-bernards 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "horatio-thomas-1877",
-    "firstName": "Horatio",
-    "lastName": "Thomas",
-    "born": "1877",
+    "id": "james-burrows-1878",
+    "firstName": "James",
+    "lastName": "Burrows",
+    "born": "1878",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -13050,10 +13036,10 @@
     "notes": "Generated man for bolton-wanderers 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "squire-walker-1880",
-    "firstName": "Squire",
-    "lastName": "Walker",
-    "born": "1880",
+    "id": "arthur-shreeve-1884",
+    "firstName": "Arthur",
+    "lastName": "Shreeve",
+    "born": "1884",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -13102,10 +13088,10 @@
     "notes": "Generated man for notts-county 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "job-james-1880",
-    "firstName": "Job",
-    "lastName": "James",
-    "born": "1880",
+    "id": "martin-walker-1877",
+    "firstName": "Martin",
+    "lastName": "Walker",
+    "born": "1877",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -13115,10 +13101,10 @@
     "notes": "Generated man for notts-county 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "martin-walker-1877",
-    "firstName": "Martin",
-    "lastName": "Walker",
-    "born": "1877",
+    "id": "joe-duffy-1882",
+    "firstName": "Joe",
+    "lastName": "Duffy",
+    "born": "1882",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -13284,10 +13270,10 @@
     "notes": "Generated man for bradford-city 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "jabez-morris-1884",
-    "firstName": "Jabez",
-    "lastName": "Morris",
-    "born": "1884",
+    "id": "jimmy-ball-1881",
+    "firstName": "Jimmy",
+    "lastName": "Ball",
+    "born": "1881",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -13297,10 +13283,10 @@
     "notes": "Generated man for bradford-city 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "theophilus-cooper-1887",
-    "firstName": "Theophilus",
-    "lastName": "Cooper",
-    "born": "1887",
+    "id": "heinz-kugler-1885",
+    "firstName": "Heinz",
+    "lastName": "Kugler",
+    "born": "1885",
     "country": "germany",
     "confidence": "placeholder",
     "generated": true,
@@ -13440,19 +13426,6 @@
     "notes": "Generated man for chesterfield-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "simeon-hall-1880",
-    "firstName": "Simeon",
-    "lastName": "Hall",
-    "born": "1880",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
-    ],
-    "notes": "Generated man for chesterfield-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "dennis-lewis-1877",
     "firstName": "Dennis",
     "lastName": "Lewis",
@@ -13479,9 +13452,22 @@
     "notes": "Generated man for chesterfield-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "augustus-morris-1880",
-    "firstName": "Augustus",
-    "lastName": "Morris",
+    "id": "harry-marr-1883",
+    "firstName": "Harry",
+    "lastName": "Marr",
+    "born": "1883",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+    ],
+    "notes": "Generated man for chesterfield-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "albert-whiting-1880",
+    "firstName": "Albert",
+    "lastName": "Whiting",
     "born": "1880",
     "country": "england",
     "confidence": "placeholder",
@@ -13492,9 +13478,9 @@
     "notes": "Generated man for chesterfield-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "griffith-thompson-1884",
-    "firstName": "Griffith",
-    "lastName": "Thompson",
+    "id": "dick-tulloch-1884",
+    "firstName": "Dick",
+    "lastName": "Tulloch",
     "born": "1884",
     "country": "england",
     "confidence": "placeholder",
@@ -13609,19 +13595,6 @@
     "notes": "Generated man for crystal-palace 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "jeremiah-shaw-1877",
-    "firstName": "Jeremiah",
-    "lastName": "Shaw",
-    "born": "1877",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Crystal_Palace_F.C."
-    ],
-    "notes": "Generated man for crystal-palace 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "tom-morgan-1885",
     "firstName": "Tom",
     "lastName": "Morgan",
@@ -13661,23 +13634,23 @@
     "notes": "Generated man for crystal-palace 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "isaac-watson-1883",
-    "firstName": "Isaac",
-    "lastName": "Watson",
-    "born": "1883",
+    "id": "billy-hopkins-1884",
+    "firstName": "Billy",
+    "lastName": "Hopkins",
+    "born": "1884",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Southampton_F.C."
+      "https://en.wikipedia.org/wiki/Crystal_Palace_F.C."
     ],
-    "notes": "Generated man for southampton 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for crystal-palace 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "augustus-williams-1880",
-    "firstName": "Augustus",
-    "lastName": "Williams",
-    "born": "1880",
+    "id": "isaac-watson-1883",
+    "firstName": "Isaac",
+    "lastName": "Watson",
+    "born": "1883",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -13817,6 +13790,19 @@
     "notes": "Generated man for southampton 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "sam-rouse-1880",
+    "firstName": "Sam",
+    "lastName": "Rouse",
+    "born": "1880",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southampton_F.C."
+    ],
+    "notes": "Generated man for southampton 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "aaron-smith-1874",
     "firstName": "Aaron",
     "lastName": "Smith",
@@ -13934,9 +13920,22 @@
     "notes": "Generated man for portsmouth 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "emanuel-davis-1882",
-    "firstName": "Emanuel",
-    "lastName": "Davis",
+    "id": "jonathan-ward-1880",
+    "firstName": "Jonathan",
+    "lastName": "Ward",
+    "born": "1880",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portsmouth_F.C."
+    ],
+    "notes": "Generated man for portsmouth 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "charles-aytoun-1882",
+    "firstName": "Charles",
+    "lastName": "Aytoun",
     "born": "1882",
     "country": "england",
     "confidence": "placeholder",
@@ -13947,23 +13946,10 @@
     "notes": "Generated man for portsmouth 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "simeon-prince-1884",
-    "firstName": "Simeon",
-    "lastName": "Prince",
-    "born": "1884",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Portsmouth_F.C."
-    ],
-    "notes": "Generated man for portsmouth 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jonathan-ward-1880",
-    "firstName": "Jonathan",
-    "lastName": "Ward",
-    "born": "1880",
+    "id": "harry-watson-1883",
+    "firstName": "Harry",
+    "lastName": "Watson",
+    "born": "1883",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -14029,19 +14015,6 @@
     "firstName": "Mark",
     "lastName": "Thomas",
     "born": "1879",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/King%27s_Lynn_Town_F.C."
-    ],
-    "notes": "Generated man for kings-lynn 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "israel-harrison-1882",
-    "firstName": "Israel",
-    "lastName": "Harrison",
-    "born": "1882",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -14129,6 +14102,19 @@
     "notes": "Generated man for kings-lynn 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "jack-benbow-1878",
+    "firstName": "Jack",
+    "lastName": "Benbow",
+    "born": "1878",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/King%27s_Lynn_Town_F.C."
+    ],
+    "notes": "Generated man for kings-lynn 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "hugh-edwards-1884",
     "firstName": "Hugh",
     "lastName": "Edwards",
@@ -14159,19 +14145,6 @@
     "firstName": "Alexander",
     "lastName": "Wilson",
     "born": "1882",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C."
-    ],
-    "notes": "Generated man for bristol-rovers 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "emanuel-green-1878",
-    "firstName": "Emanuel",
-    "lastName": "Green",
-    "born": "1878",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -14285,23 +14258,23 @@
     "notes": "Generated man for bristol-rovers 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "nathaniel-wood-1878",
-    "firstName": "Nathaniel",
-    "lastName": "Wood",
-    "born": "1878",
+    "id": "jack-mckinnon-1881",
+    "firstName": "Jack",
+    "lastName": "McKinnon",
+    "born": "1881",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+      "https://en.wikipedia.org/wiki/Bristol_Rovers_F.C."
     ],
-    "notes": "Generated man for crewe-alexandra 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for bristol-rovers 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "griffith-hughes-1877",
-    "firstName": "Griffith",
-    "lastName": "Hughes",
-    "born": "1877",
+    "id": "nathaniel-wood-1878",
+    "firstName": "Nathaniel",
+    "lastName": "Wood",
+    "born": "1878",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -14441,6 +14414,19 @@
     "notes": "Generated man for crewe-alexandra 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "edward-nicholls-1878",
+    "firstName": "Edward",
+    "lastName": "Nicholls",
+    "born": "1878",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "Generated man for crewe-alexandra 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "herbert-hall-1884",
     "firstName": "Herbert",
     "lastName": "Hall",
@@ -14519,19 +14505,6 @@
     "notes": "Generated man for kettering 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "sampson-cook-1879",
-    "firstName": "Sampson",
-    "lastName": "Cook",
-    "born": "1879",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Kettering_Town_F.C."
-    ],
-    "notes": "Generated man for kettering 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "sidney-taylor-1873",
     "firstName": "Sidney",
     "lastName": "Taylor",
@@ -14584,10 +14557,23 @@
     "notes": "Generated man for kettering 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "griffith-morris-1882",
-    "firstName": "Griffith",
-    "lastName": "Morris",
-    "born": "1882",
+    "id": "john-corbett-1883",
+    "firstName": "John",
+    "lastName": "Corbett",
+    "born": "1883",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kettering_Town_F.C."
+    ],
+    "notes": "Generated man for kettering 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "george-ashworth-1878",
+    "firstName": "George",
+    "lastName": "Ashworth",
+    "born": "1878",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -14623,19 +14609,6 @@
     "notes": "Generated man for bishop-auckland 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "simeon-allen-1878",
-    "firstName": "Simeon",
-    "lastName": "Allen",
-    "born": "1878",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
-    ],
-    "notes": "Generated man for bishop-auckland 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "joshua-thomas-1881",
     "firstName": "Joshua",
     "lastName": "Thomas",
@@ -14653,19 +14626,6 @@
     "firstName": "Walter",
     "lastName": "Parker",
     "born": "1877",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
-    ],
-    "notes": "Generated man for bishop-auckland 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "simeon-hill-1883",
-    "firstName": "Simeon",
-    "lastName": "Hill",
-    "born": "1883",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -14753,6 +14713,32 @@
     "notes": "Generated man for bishop-auckland 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "joseph-pearson-1887",
+    "firstName": "Joseph",
+    "lastName": "Pearson",
+    "born": "1887",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
+    ],
+    "notes": "Generated man for bishop-auckland 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joe-lavery-1879",
+    "firstName": "Joe",
+    "lastName": "Lavery",
+    "born": "1879",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C."
+    ],
+    "notes": "Generated man for bishop-auckland 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "rowland-davis-1877",
     "firstName": "Rowland",
     "lastName": "Davis",
@@ -14818,45 +14804,6 @@
     "notes": "Generated man for west-ham-united 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "jonas-evans-1883",
-    "firstName": "Jonas",
-    "lastName": "Evans",
-    "born": "1883",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
-    ],
-    "notes": "Generated man for west-ham-united 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "emanuel-baker-1882",
-    "firstName": "Emanuel",
-    "lastName": "Baker",
-    "born": "1882",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
-    ],
-    "notes": "Generated man for west-ham-united 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "israel-hughes-1883",
-    "firstName": "Israel",
-    "lastName": "Hughes",
-    "born": "1883",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
-    ],
-    "notes": "Generated man for west-ham-united 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "arthur-lee-1879",
     "firstName": "Arthur",
     "lastName": "Lee",
@@ -14909,23 +14856,49 @@
     "notes": "Generated man for west-ham-united 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "morris-johnson-1881",
-    "firstName": "Morris",
-    "lastName": "Johnson",
-    "born": "1881",
+    "id": "alf-gorman-1883",
+    "firstName": "Alf",
+    "lastName": "Gorman",
+    "born": "1883",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+      "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
     ],
-    "notes": "Generated man for new-brompton 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for west-ham-united 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "horatio-wilson-1879",
-    "firstName": "Horatio",
-    "lastName": "Wilson",
-    "born": "1879",
+    "id": "archie-reynolds-1875",
+    "firstName": "Archie",
+    "lastName": "Reynolds",
+    "born": "1875",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+    ],
+    "notes": "Generated man for west-ham-united 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joseph-betteley-1885",
+    "firstName": "Joseph",
+    "lastName": "Betteley",
+    "born": "1885",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
+    ],
+    "notes": "Generated man for west-ham-united 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "morris-johnson-1881",
+    "firstName": "Morris",
+    "lastName": "Johnson",
+    "born": "1881",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -14952,19 +14925,6 @@
     "firstName": "Edmund",
     "lastName": "Evans",
     "born": "1879",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Gillingham_F.C."
-    ],
-    "notes": "Generated man for new-brompton 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "sampson-turner-1883",
-    "firstName": "Sampson",
-    "lastName": "Turner",
-    "born": "1883",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -15039,10 +14999,10 @@
     "notes": "Generated man for new-brompton 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "simeon-king-1883",
-    "firstName": "Simeon",
-    "lastName": "King",
-    "born": "1883",
+    "id": "rees-moore-1878",
+    "firstName": "Rees",
+    "lastName": "Moore",
+    "born": "1878",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -15052,10 +15012,36 @@
     "notes": "Generated man for new-brompton 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "rees-moore-1878",
-    "firstName": "Rees",
-    "lastName": "Moore",
+    "id": "bill-simpson-1882",
+    "firstName": "Bill",
+    "lastName": "Simpson",
+    "born": "1882",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "Generated man for new-brompton 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oakey-agnew-1878",
+    "firstName": "Oakey",
+    "lastName": "Agnew",
     "born": "1878",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gillingham_F.C."
+    ],
+    "notes": "Generated man for new-brompton 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "sam-baker-1875",
+    "firstName": "Sam",
+    "lastName": "Baker",
+    "born": "1875",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -15117,36 +15103,10 @@
     "notes": "Generated man for northampton-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "allen-moore-1880",
-    "firstName": "Allen",
-    "lastName": "Moore",
-    "born": "1880",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Northampton_Town_F.C."
-    ],
-    "notes": "Generated man for northampton-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "leonard-clarke-1881",
     "firstName": "Leonard",
     "lastName": "Clarke",
     "born": "1881",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Northampton_Town_F.C."
-    ],
-    "notes": "Generated man for northampton-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "theophilus-wilson-1883",
-    "firstName": "Theophilus",
-    "lastName": "Wilson",
-    "born": "1883",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -15221,6 +15181,32 @@
     "notes": "Generated man for northampton-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "alf-orr-1877",
+    "firstName": "Alf",
+    "lastName": "Orr",
+    "born": "1877",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northampton_Town_F.C."
+    ],
+    "notes": "Generated man for northampton-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "herbert-morgan-1878",
+    "firstName": "Herbert",
+    "lastName": "Morgan",
+    "born": "1878",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northampton_Town_F.C."
+    ],
+    "notes": "Generated man for northampton-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "henry-jackson-1878",
     "firstName": "Henry",
     "lastName": "Jackson",
@@ -15238,19 +15224,6 @@
     "firstName": "Matthew",
     "lastName": "Smith",
     "born": "1886",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
-    ],
-    "notes": "Generated man for tottenham-hotspur 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jonas-taylor-1878",
-    "firstName": "Jonas",
-    "lastName": "Taylor",
-    "born": "1878",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -15312,19 +15285,6 @@
     "notes": "Generated man for tottenham-hotspur 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "israel-brown-1882",
-    "firstName": "Israel",
-    "lastName": "Brown",
-    "born": "1882",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
-    ],
-    "notes": "Generated man for tottenham-hotspur 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "wilson-cooper-1883",
     "firstName": "Wilson",
     "lastName": "Cooper",
@@ -15377,6 +15337,32 @@
     "notes": "Generated man for tottenham-hotspur 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "tommy-sagar-1879",
+    "firstName": "Tommy",
+    "lastName": "Sagar",
+    "born": "1879",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
+    ],
+    "notes": "Generated man for tottenham-hotspur 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "william-gregory-1882",
+    "firstName": "William",
+    "lastName": "Gregory",
+    "born": "1882",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
+    ],
+    "notes": "Generated man for tottenham-hotspur 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "amos-edwards-1882",
     "firstName": "Amos",
     "lastName": "Edwards",
@@ -15416,49 +15402,10 @@
     "notes": "Generated man for fulham 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "horatio-cooper-1878",
-    "firstName": "Horatio",
-    "lastName": "Cooper",
-    "born": "1878",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
-    ],
-    "notes": "Generated man for fulham 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "john-phillips-1880",
     "firstName": "John",
     "lastName": "Phillips",
     "born": "1880",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
-    ],
-    "notes": "Generated man for fulham 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "augustus-jackson-1876",
-    "firstName": "Augustus",
-    "lastName": "Jackson",
-    "born": "1876",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
-    ],
-    "notes": "Generated man for fulham 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jonas-brown-1884",
-    "firstName": "Jonas",
-    "lastName": "Brown",
-    "born": "1884",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -15533,6 +15480,45 @@
     "notes": "Generated man for fulham 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "clem-mcalpine-1880",
+    "firstName": "Clem",
+    "lastName": "McAlpine",
+    "born": "1880",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for fulham 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jimmy-harper-1885",
+    "firstName": "Jimmy",
+    "lastName": "Harper",
+    "born": "1885",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for fulham 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "james-prince-1884",
+    "firstName": "James",
+    "lastName": "Prince",
+    "born": "1884",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for fulham 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "abraham-jones-1885",
     "firstName": "Abraham",
     "lastName": "Jones",
@@ -15546,36 +15532,10 @@
     "notes": "Generated man for queens-park-rangers 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "phillip-morris-1884",
-    "firstName": "Phillip",
-    "lastName": "Morris",
-    "born": "1884",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
-    ],
-    "notes": "Generated man for queens-park-rangers 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "ebenezer-robinson-1879",
     "firstName": "Ebenezer",
     "lastName": "Robinson",
     "born": "1879",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
-    ],
-    "notes": "Generated man for queens-park-rangers 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "israel-hill-1883",
-    "firstName": "Israel",
-    "lastName": "Hill",
-    "born": "1883",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -15689,23 +15649,36 @@
     "notes": "Generated man for queens-park-rangers 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "evan-wood-1879",
-    "firstName": "Evan",
-    "lastName": "Wood",
-    "born": "1879",
+    "id": "billy-garside-1881",
+    "firstName": "Billy",
+    "lastName": "Garside",
+    "born": "1881",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+      "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
     ],
-    "notes": "Generated man for brentford 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for queens-park-rangers 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "jeremiah-evans-1878",
-    "firstName": "Jeremiah",
-    "lastName": "Evans",
+    "id": "tommy-gresham-1878",
+    "firstName": "Tommy",
+    "lastName": "Gresham",
     "born": "1878",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C."
+    ],
+    "notes": "Generated man for queens-park-rangers 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "evan-wood-1879",
+    "firstName": "Evan",
+    "lastName": "Wood",
+    "born": "1879",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -15745,19 +15718,6 @@
     "firstName": "Levi",
     "lastName": "Williams",
     "born": "1875",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
-    ],
-    "notes": "Generated man for brentford 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "job-taylor-1883",
-    "firstName": "Job",
-    "lastName": "Taylor",
-    "born": "1883",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -15845,23 +15805,36 @@
     "notes": "Generated man for brentford 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "john-cooper-1879",
-    "firstName": "John",
-    "lastName": "Cooper",
+    "id": "william-plackett-1879",
+    "firstName": "William",
+    "lastName": "Plackett",
     "born": "1879",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C."
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
     ],
-    "notes": "Generated man for brighton-and-hove-albion 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for brentford 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "theophilus-hall-1886",
-    "firstName": "Theophilus",
-    "lastName": "Hall",
-    "born": "1886",
+    "id": "andy-wynn-1882",
+    "firstName": "Andy",
+    "lastName": "Wynn",
+    "born": "1882",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "Generated man for brentford 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "john-cooper-1879",
+    "firstName": "John",
+    "lastName": "Cooper",
+    "born": "1879",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -15962,19 +15935,6 @@
     "notes": "Generated man for brighton-and-hove-albion 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "simeon-cook-1883",
-    "firstName": "Simeon",
-    "lastName": "Cook",
-    "born": "1883",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C."
-    ],
-    "notes": "Generated man for brighton-and-hove-albion 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "samuel-hughes-1880",
     "firstName": "Samuel",
     "lastName": "Hughes",
@@ -15988,10 +15948,10 @@
     "notes": "Generated man for brighton-and-hove-albion 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "job-brown-1882",
-    "firstName": "Job",
-    "lastName": "Brown",
-    "born": "1882",
+    "id": "charles-browell-1886",
+    "firstName": "Charles",
+    "lastName": "Browell",
+    "born": "1886",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -16001,30 +15961,30 @@
     "notes": "Generated man for brighton-and-hove-albion 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "simeon-brown-1882",
-    "firstName": "Simeon",
-    "lastName": "Brown",
-    "born": "1882",
+    "id": "oscar-clennell-1886",
+    "firstName": "Oscar",
+    "lastName": "Clennell",
+    "born": "1886",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
+      "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C."
     ],
-    "notes": "Generated man for swindon-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for brighton-and-hove-albion 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "simeon-turner-1877",
-    "firstName": "Simeon",
-    "lastName": "Turner",
+    "id": "jack-aitken-1877",
+    "firstName": "Jack",
+    "lastName": "Aitken",
     "born": "1877",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
+      "https://en.wikipedia.org/wiki/Brighton_%26_Hove_Albion_F.C."
     ],
-    "notes": "Generated man for swindon-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for brighton-and-hove-albion 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "charles-clark-1878",
@@ -16070,19 +16030,6 @@
     "firstName": "Fred",
     "lastName": "Harris",
     "born": "1884",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
-    ],
-    "notes": "Generated man for swindon-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jonas-wright-1882",
-    "firstName": "Jonas",
-    "lastName": "Wright",
-    "born": "1882",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -16147,6 +16094,45 @@
     "id": "leonard-green-1877",
     "firstName": "Leonard",
     "lastName": "Green",
+    "born": "1877",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
+    ],
+    "notes": "Generated man for swindon-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "kenneth-makepeace-1885",
+    "firstName": "Kenneth",
+    "lastName": "Makepeace",
+    "born": "1885",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
+    ],
+    "notes": "Generated man for swindon-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "philip-robinson-1882",
+    "firstName": "Philip",
+    "lastName": "Robinson",
+    "born": "1882",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swindon_Town_F.C."
+    ],
+    "notes": "Generated man for swindon-town 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "tom-graham-1877",
+    "firstName": "Tom",
+    "lastName": "Graham",
     "born": "1877",
     "country": "england",
     "confidence": "placeholder",
@@ -16300,9 +16286,9 @@
     "notes": "Generated man for staple-hill 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "augustus-jackson-1881",
-    "firstName": "Augustus",
-    "lastName": "Jackson",
+    "id": "jesse-whittingham-1881",
+    "firstName": "Jesse",
+    "lastName": "Whittingham",
     "born": "1881",
     "country": "england",
     "confidence": "placeholder",
@@ -16703,19 +16689,6 @@
     "notes": "Generated man for barrow 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "phillip-parker-1885",
-    "firstName": "Phillip",
-    "lastName": "Parker",
-    "born": "1885",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Barrow_A.F.C."
-    ],
-    "notes": "Generated man for barrow 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "dan-hill-1884",
     "firstName": "Dan",
     "lastName": "Hill",
@@ -16781,23 +16754,23 @@
     "notes": "Generated man for barrow 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "abraham-lee-1877",
-    "firstName": "Abraham",
-    "lastName": "Lee",
-    "born": "1877",
+    "id": "wally-davidson-1881",
+    "firstName": "Wally",
+    "lastName": "Davidson",
+    "born": "1881",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Millwall_F.C."
+      "https://en.wikipedia.org/wiki/Barrow_A.F.C."
     ],
-    "notes": "Generated man for millwall-athletic 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+    "notes": "Generated man for barrow 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "israel-smith-1883",
-    "firstName": "Israel",
-    "lastName": "Smith",
-    "born": "1883",
+    "id": "abraham-lee-1877",
+    "firstName": "Abraham",
+    "lastName": "Lee",
+    "born": "1877",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -16928,6 +16901,19 @@
     "firstName": "Jesse",
     "lastName": "Lewis",
     "born": "1883",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millwall_F.C."
+    ],
+    "notes": "Generated man for millwall-athletic 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "george-caldwell-1877",
+    "firstName": "George",
+    "lastName": "Caldwell",
+    "born": "1877",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -17301,19 +17287,6 @@
     "notes": "Generated man for plymouth-argyle 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "phillip-thomas-1878",
-    "firstName": "Phillip",
-    "lastName": "Thomas",
-    "born": "1878",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Plymouth_Argyle_F.C."
-    ],
-    "notes": "Generated man for plymouth-argyle 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
     "id": "sidney-prince-1881",
     "firstName": "Sidney",
     "lastName": "Prince",
@@ -17396,6 +17369,19 @@
     "firstName": "Fred",
     "lastName": "Thomas",
     "born": "1881",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plymouth_Argyle_F.C."
+    ],
+    "notes": "Generated man for plymouth-argyle 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jack-geddes-1877",
+    "firstName": "Jack",
+    "lastName": "Geddes",
+    "born": "1877",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -17717,19 +17703,6 @@
     "notes": "Generated man for watford 1905-06 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "horatio-turner-1884",
-    "firstName": "Horatio",
-    "lastName": "Turner",
-    "born": "1884",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Ardwick_A.F.C."
-    ],
-    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
-  },
-  {
     "id": "fred-smith-1884",
     "firstName": "Fred",
     "lastName": "Smith",
@@ -17755,34 +17728,6 @@
       "https://en.wikipedia.org/wiki/Barnsley_F.C."
     ],
     "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
-  },
-  {
-    "id": "griffith-cooper-1878",
-    "firstName": "Griffith",
-    "lastName": "Cooper",
-    "born": "1878",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
-    ],
-    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
-    "birthArea": "lancashire"
-  },
-  {
-    "id": "theophilus-thomas-1883",
-    "firstName": "Theophilus",
-    "lastName": "Thomas",
-    "born": "1883",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://www.rsssf.org/tablese/englancashirehist.html"
-    ],
-    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
-    "birthArea": "lancashire"
   },
   {
     "id": "reuben-smith-1877",
@@ -17875,19 +17820,6 @@
     "generated": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Bury_F.C."
-    ],
-    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
-  },
-  {
-    "id": "simeon-morris-1885",
-    "firstName": "Simeon",
-    "lastName": "Morris",
-    "born": "1885",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Chelsea_F.C."
     ],
     "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
   },
@@ -18014,19 +17946,6 @@
     "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
   },
   {
-    "id": "theophilus-parker-1877",
-    "firstName": "Theophilus",
-    "lastName": "Parker",
-    "born": "1877",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Leicester_City_F.C."
-    ],
-    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
-  },
-  {
     "id": "arthur-davies-1882",
     "firstName": "Arthur",
     "lastName": "Davies",
@@ -18095,20 +18014,6 @@
     ],
     "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
     "birthArea": "lancashire"
-  },
-  {
-    "id": "clement-baker-1877",
-    "firstName": "Clement",
-    "lastName": "Baker",
-    "born": "1877",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
-    ],
-    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the derby-nottingham pool region; not a real man; name from the game's pool, birth year estimated.",
-    "birthArea": "england-other"
   },
   {
     "id": "herbert-johnson-1883",
@@ -18221,20 +18126,6 @@
     "birthArea": "england-other"
   },
   {
-    "id": "emanuel-wilson-1880",
-    "firstName": "Emanuel",
-    "lastName": "Wilson",
-    "born": "1880",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Sunderland_A.F.C."
-    ],
-    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the north-east pool region; not a real man; name from the game's pool, birth year estimated.",
-    "birthArea": "england-other"
-  },
-  {
     "id": "adam-baker-1879",
     "firstName": "Adam",
     "lastName": "Baker",
@@ -18334,6 +18225,102 @@
     "id": "nicholas-morgan-1883",
     "firstName": "Nicholas",
     "lastName": "Morgan",
+    "born": "1883",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+    ],
+    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "harry-byrne-1879",
+    "firstName": "Harry",
+    "lastName": "Byrne",
+    "born": "1879",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the birmingham pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "fred-dyer-1880",
+    "firstName": "Fred",
+    "lastName": "Dyer",
+    "born": "1880",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ardwick_A.F.C."
+    ],
+    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
+  },
+  {
+    "id": "bill-riley-1884",
+    "firstName": "Bill",
+    "lastName": "Riley",
+    "born": "1884",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aston_Villa_F.C."
+    ],
+    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the birmingham pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "england-other"
+  },
+  {
+    "id": "charlie-davison-1879",
+    "firstName": "Charlie",
+    "lastName": "Davison",
+    "born": "1879",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barnsley_F.C."
+    ],
+    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the england pool region; not a real man; name from the game's pool, birth year estimated."
+  },
+  {
+    "id": "peter-hardman-1882",
+    "firstName": "Peter",
+    "lastName": "Hardman",
+    "born": "1882",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C."
+    ],
+    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "percy-hynds-1881",
+    "firstName": "Percy",
+    "lastName": "Hynds",
+    "born": "1881",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "Generated free man for the 1905-06 start (START-89b, D65, placeholder D30): released at a 1905 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "lancashire"
+  },
+  {
+    "id": "ted-cope-1883",
+    "firstName": "Ted",
+    "lastName": "Cope",
     "born": "1883",
     "country": "england",
     "confidence": "placeholder",

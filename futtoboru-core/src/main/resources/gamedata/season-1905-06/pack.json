@@ -16,6 +16,7 @@
     "1905-06"
   ],
   "files": [
+    "aliases.json",
     "clubs.json",
     "grounds.json",
     "people.json",

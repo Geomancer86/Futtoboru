@@ -19,10 +19,10 @@ import com.rndmodgames.futtoboru.match.watch.StatPanelLayout.Panel;
 class StatPanelLayoutTest {
 
     @Test
-    void defaultsShowTwoPanelsAtTheEdgesNotTheMiddle() {
+    void defaultsStartHiddenAtTheEdgesNotTheMiddle() {
         StatPanelLayout l = new StatPanelLayout();
-        assertTrue(l.isShown(Panel.POSSESSION));
-        assertTrue(l.isShown(Panel.SHOTS));
+        assertFalse(l.isShown(Panel.POSSESSION)); // MATCH-UX-6: the strip carries the numbers; panels are opt-in
+        assertFalse(l.isShown(Panel.SHOTS));
         assertFalse(l.isShown(Panel.MEN));
         for (Panel p : Panel.values()) {
             float f = l.fractionX(p);

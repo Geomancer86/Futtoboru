@@ -86,6 +86,7 @@ public final class LabelPass extends EntitySystem implements DrawPass {
     private final int[] speechAges = new int[SpeechLines.MAX];
     private final String[] speechText = new String[SpeechLines.MAX];
     private int speechCount;
+    private String darkCaption;
 
     public LabelPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_LABELS);
@@ -100,6 +101,8 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         carrier = -1;
         hover = -1;
         ballOutline();
+        drawCaption();
+        drawDarknessCaption();
         Arrays.fill(officialLabels, null);
         ActorLabels.Names names = view.names();
         if (names == null) {
@@ -169,7 +172,7 @@ public final class LabelPass extends EntitySystem implements DrawPass {
             return;
         }
         Batch batch = view.batch();
-        TextureRegion white = view.art().white();
+        TextureRegion white = view.draws() ? view.art().white() : null;
         ViewCamera cam = view.viewCamera();
         if (view.draws()) {
             batch.begin();
@@ -202,6 +205,48 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         }
     }
 
+    /**
+     * VIEW-DARKCUE: the one-time "The light is going" line, centred high on the view, words from the bundle through
+     * {@link ViewFrame#voiceWords()} (none set: nothing).
+     */
+    private void drawDarknessCaption() {
+        darkCaption = null;
+        java.util.function.UnaryOperator<String> words = view.voiceWords();
+        DarknessCue cue = view.darknessCue();
+        if (words == null || cue == null) {
+            return;
+        }
+        float a = cue.captionAlpha(view.viewSeconds());
+        if (a <= 0f) {
+            return;
+        }
+        String text = words.apply(DarknessCue.CAPTION_KEY);
+        if (text == null) {
+            return;
+        }
+        darkCaption = text;
+        if (!view.draws()) {
+            return;
+        }
+        Batch batch = view.batch();
+        TextureRegion white = view.art().white();
+        float w = PixelFont.width(text);
+        float x = Math.round((view.viewCamera().viewWidth() - w) / 2.0);
+        float y = Math.round(view.viewCamera().viewHeight() * 0.86);
+        batch.begin();
+        ViewColors.set(batch, INK, 0.6f * a);
+        batch.draw(white, x - 3, y - 3, w + 6, PixelFont.GLYPH_H + 6);
+        ViewColors.set(batch, PAPER, a);
+        PixelFont.draw(batch, white, text, x, y);
+        ViewColors.white(batch);
+        batch.end();
+    }
+
+    /** VIEW-DARKCUE: the caption shown in the last frame, or null (headless tests). */
+    public String darknessCaption() {
+        return darkCaption;
+    }
+
     /** The collected entry of side {@code team}'s man of original slot {@code slot}, -1 when not on screen. */
     private int speaker(int team, int slot) {
         for (int i = 0; i < players; i++) {
@@ -221,6 +266,48 @@ public final class LabelPass extends EntitySystem implements DrawPass {
     public int speechCount() {
         return speechCount;
     }
+
+    private String captionText;
+
+    /** VIEW-SUBS: the caption of the substitution on screen in the last frame ("Substitution: Smith on for Jones"), or null. */
+    public String substitutionCaption() {
+        return captionText;
+    }
+
+    /** VIEW-SUBS: writes the caption of a change at a dead ball, in ink on a paper strip, near the foot of the view. */
+    private void drawCaption() {
+        captionText = null;
+        if (view.replaying()) {
+            return;
+        }
+        double now = view.viewSeconds();
+        String text = view.subs().caption(now, view.voiceWords());
+        if (text == null) {
+            return;
+        }
+        captionText = text;
+        if (!view.draws()) {
+            return;
+        }
+        float a = view.subs().captionAlpha(now);
+        ViewCamera cam = view.viewCamera();
+        Batch batch = view.batch();
+        TextureRegion white = view.art().white();
+        String shown = PixelFont.normalise(text);
+        int w = PixelFont.width(shown);
+        float x = Math.round(cam.orthoWidth() / 2 - w / 2.0);
+        float y = Math.round(cam.orthoHeight() * CAPTION_AT);
+        batch.begin();
+        ViewColors.set(batch, PAPER, 0.85f * a);
+        batch.draw(white, x - 4, y - 3, w + 8, 12);
+        ViewColors.set(batch, INK, a);
+        PixelFont.draw(batch, white, shown, x, y);
+        ViewColors.white(batch);
+        batch.end();
+    }
+
+    /** Share of the view's height the substitution caption stands at. placeholder (D30) */
+    static final double CAPTION_AT = 0.16;
 
     /**
      * C-14: a 1 px dark outline round the ball, drawn after the dusk grade with the labels, so the ball keeps its edge

@@ -1256,6 +1256,9 @@ public class FuttoboruGameEngine {
         // CALL-UP (D44): a Home Championship day takes the chosen men of every club away; letter a week before
         step("internationals.callups", () -> com.rndmodgames.futtoboru.engine.internationals.CallUps.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // H-14b (D82 Q-10): the 1966 World Cup squads leave their clubs, and come back with a name
+        step("internationals.worldcup", () -> com.rndmodgames.futtoboru.engine.internationals.WorldCupCallUps.daily(
+                gameInstance.getCurrentGame(), newDate, messageManager));
 
         // Check Game Scripts (may create new scheduled messages)
         step("scripts", scriptsManager::checkGameScripts);
@@ -1409,6 +1412,10 @@ public class FuttoboruGameEngine {
         // GRD-01a: a ground work whose date has come is built; the secretary gets a letter
         step("ground-works", () -> com.rndmodgames.futtoboru.engine.grounds.GroundWorks.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // GP-09c: AI clubs whose gates fill the ground start the chairman's extension works
+        step("ground-extension", () -> com.rndmodgames.futtoboru.engine.grounds.GroundExtension.aiWeekly(
+                gameInstance.getCurrentGame(), com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(),
+                newDate, messageManager));
         // GRD-03a: leases come up for renewal in June; searches end; unanswered notices are paid
         step("ground-lease", () -> com.rndmodgames.futtoboru.engine.grounds.GroundLeases.daily(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));

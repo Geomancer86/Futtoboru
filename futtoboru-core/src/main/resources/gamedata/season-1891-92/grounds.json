@@ -21,6 +21,15 @@
     ]
   },
   {
+    "id": "broxburn-shamrock-ground",
+    "name": "Broxburn Shamrock ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Broxburn_Shamrock_F.C."
+    ],
+    "notes": "START-89: generated ground for broxburn-shamrock 1891-92 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "gigg-lane",
     "name": "Gigg Lane",
     "description": "Bury's ground, leased from the Earl of Derby's estate before 1885-86; first match 12 September 1885 (4-3 v Wigan).",

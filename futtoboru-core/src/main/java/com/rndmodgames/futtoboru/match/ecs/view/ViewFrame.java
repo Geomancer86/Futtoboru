@@ -78,6 +78,7 @@ public final class ViewFrame implements FrameContext {
     private final double[] tossEra = { 1, 0, 0 };
     private AtmosphereContext atmosphere;
     private AtmosphereEra atmosphereEra = AtmosphereEra.EMPTY;
+    private String groundCountry;
     private EraLook eraLook = EraLook.VICTORIAN;
     /** FUT-03 D-15: goal nets fitted (from the era table), drawn behind the frames. */
     private boolean nets;
@@ -88,6 +89,7 @@ public final class ViewFrame implements FrameContext {
     private final SetPieceRunUp runUp = new SetPieceRunUp();
     private final BallAids ballAids = new BallAids();
     private final TrainerLife trainers = new TrainerLife();
+    private final SubstitutionLife subs = new SubstitutionLife();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private final ViewJuice juice = new ViewJuice();
     private final VfxEvents vfx = new VfxEvents();
@@ -470,6 +472,19 @@ public final class ViewFrame implements FrameContext {
         return atmosphereEra;
     }
 
+    /**
+     * VIEW-PAPELITOS: the home ground's country id ("argentina"), or null when unknown (the context's region then
+     * stands). The watch screen still feeds "england" as the context region for the older looks, so a look that needs
+     * the real country asks here.
+     */
+    public String groundCountry() {
+        return groundCountry;
+    }
+
+    public void setGroundCountry(String country) {
+        this.groundCountry = country;
+    }
+
     public void setAtmosphere(AtmosphereContext atmosphere, AtmosphereEra era) {
         this.atmosphere = atmosphere;
         this.atmosphereEra = era == null ? AtmosphereEra.EMPTY : era;
@@ -517,6 +532,18 @@ public final class ViewFrame implements FrameContext {
         return runUp;
     }
 
+    /** VIEW-DARKCUE: the "light is going" cue of this view; null until the atmosphere emitters exist. */
+    public DarknessCue darknessCue() {
+        return darknessCue;
+    }
+
+    /** VIEW-DARKCUE: set by the atmosphere emitters, which own the cue. */
+    public void setDarknessCue(DarknessCue cue) {
+        this.darknessCue = cue;
+    }
+
+    private DarknessCue darknessCue;
+
     /** Action poses (kick, header, throw-in, keeper dive ...): view state fed from the tick's records (F-20). */
     public PoseCues cues() {
         return cues;
@@ -552,6 +579,11 @@ public final class ViewFrame implements FrameContext {
 
     public void setVfxSeed(long seed) {
         this.vfxSeed = seed;
+    }
+
+    /** VIEW-SUBS: the benches, the walks on and off at a substitution and their caption (view state). */
+    public SubstitutionLife subs() {
+        return subs;
     }
 
     /** ANIM-02: the two trainers (view state; walk on to a man who is down and help him off). */

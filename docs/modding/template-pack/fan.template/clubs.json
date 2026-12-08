@@ -1,0 +1,82 @@
+[
+ {
+  "id": "testland-ashby",
+  "name": "Ashby Town",
+  "country": "testland",
+  "founded": 1880,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-barlow",
+  "name": "Barlow Rovers",
+  "country": "testland",
+  "founded": 1881,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-crook",
+  "name": "Crook United",
+  "country": "testland",
+  "founded": 1882,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-dixon",
+  "name": "Dixon Athletic",
+  "country": "testland",
+  "founded": 1883,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-eccles",
+  "name": "Eccles City",
+  "country": "testland",
+  "founded": 1884,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-fenton",
+  "name": "Fenton Wanderers",
+  "country": "testland",
+  "founded": 1885,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-gill",
+  "name": "Gill Albion",
+  "country": "testland",
+  "founded": 1886,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-hulme",
+  "name": "Hulme Rangers",
+  "country": "testland",
+  "founded": 1887,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ }
+]

@@ -15,7 +15,11 @@ import java.util.List;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubExpenses;
 import com.rndmodgames.futtoboru.data.Match;
@@ -124,8 +128,10 @@ public class FinancesScreenTable extends VisTable {
                                 com.rndmodgames.futtoboru.engine.club.BoardTraits.chairmanOf(club)))));
                 line.setName(TRANSFER_BUDGET_NAME);
                 this.add(line).left().growX().padLeft(gap).padRight(gap).row();
+                this.add(purseCard(club)).left().growX().padLeft(gap).padRight(gap).row(); // GP-09b
             }
         }
+        this.add(seasonForecastCard(club)).left().growX().pad(gap).row(); // GP-11
         this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
         this.add(WeeklyChart.card(club, getCurrentSeasonStart(), currentGame.getGameDate())).left().growX().pad(gap)
                 .row(); // FIN-CHART
@@ -506,6 +512,55 @@ public class FinancesScreenTable extends VisTable {
     /** TRAVEL-01: name of the standing travel policy button, for the flow test */
     public static final String WAGE_BUDGET_NAME = "finance-wage-budget";
     public static final String TRANSFER_BUDGET_NAME = "finance-transfer-budget";
+    public static final String PURSE_NAME = "finance-purse";
+    static final String ASK_PREFIX = "finances_ask_";
+    public static final String ASK_MONEY_NAME = "finance-ask-money";
+    public static final String ASK_GROUND_NAME = "finance-ask-ground";
+
+    /** GP-09b: what is left of the purse, and the two asks of the chairman (more money for a signing, the ground) */
+    private VisTable purseCard(Club club) {
+        com.rndmodgames.futtoboru.system.data.GameData data = DatabaseLoader.getInstance().getGameData();
+        com.rndmodgames.futtoboru.engine.finances.TransferBudget.Purse purse =
+                com.rndmodgames.futtoboru.engine.finances.TransferBudget.purse(currentGame, club, data);
+        VisTable t = new VisTable(true);
+        java.time.LocalDate day = currentGame.getGameDate().toLocalDate();
+        VisLabel line = new WrapLabel(LanguageModLoader.format("finances_purse_line",
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, com.rndmodgames.futtoboru.engine.finances.BookMoney
+                        .toBooks(club, purse.spent(), day)),
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, com.rndmodgames.futtoboru.engine.finances.BookMoney
+                        .toBooks(club, purse.left().max(java.math.BigDecimal.ZERO), day))));
+        line.setName(PURSE_NAME);
+        t.add(line).left().growX().colspan(2).row();
+        for (String kind : new String[] { com.rndmodgames.futtoboru.engine.finances.TransferBudget.MONEY,
+                com.rndmodgames.futtoboru.engine.finances.TransferBudget.GROUND }) {
+            com.rndmodgames.futtoboru.data.BoardBook book = club.getBoard();
+            boolean money = com.rndmodgames.futtoboru.engine.finances.TransferBudget.MONEY.equals(kind);
+            int asked = money ? book.getMoneyAskedSeason() : book.getGroundAskedSeason();
+            boolean done = asked == com.rndmodgames.futtoboru.engine.committee.CommitteeManager
+                    .footballYear(currentGame.getGameDate());
+            String askText = LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(ASK_PREFIX, kind));
+            VisTextButton ask = new VisTextButton(askText);
+            ask.setName(money ? ASK_MONEY_NAME : ASK_GROUND_NAME);
+            ask.setDisabled(done);
+            ask.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (!ask.isDisabled()) {
+                        com.rndmodgames.futtoboru.engine.finances.TransferBudget.request(currentGame, club, kind, data,
+                                game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null);
+                        updateDynamicComponents();
+                    }
+                }
+            });
+            t.add(ask).left();
+            String last = book.getLastRequest();
+            if (done && last != null && last.startsWith(kind + ":")) {
+                t.add(new WrapLabel(LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(ASK_PREFIX, last.replace(':', '_'))))).left().growX();
+            }
+            t.row();
+        }
+        return t;
+    }
     public static final String TRAVEL_POLICY_NAME = "finance-travel-policy";
 
     /**
@@ -698,6 +753,74 @@ public class FinancesScreenTable extends VisTable {
             line.setName(MEMBERS_BOARD);
             line.setColor(UiTheme.color("text.secondary"));
             card.add(line).left().growX().colspan(3).row();
+        }
+        return card;
+    }
+
+    /** GP-11 card name; its lines are {@code finance-season-<id>}, the warning {@link #SEASON_WARNING} */
+    public static final String SEASON_CARD = "finance-season-forecast";
+    public static final String SEASON_WARNING = "finance-season-warning";
+    private static final java.util.Map<String, String[]> SEASON_KEYS = java.util.Map.of(
+            "gate", new String[] { "finances_season_gate", "finances_season_gate_why" },
+            "gate_guess", new String[] { "finances_season_gate_guess", "finances_season_gate_guess_why" },
+            "dues", new String[] { "finances_season_dues", "finances_season_dues_why" },
+            "wages", new String[] { "finances_season_wages", "finances_season_wages_why" },
+            "running", new String[] { "finances_season_running", "finances_season_running_why" },
+            "fees", new String[] { "finances_season_fees", "finances_season_fees_why" },
+            "cup", new String[] { "finances_season_cup", "finances_season_cup_why" },
+            "paid", new String[] { "finances_season_paid", "finances_season_paid_why" });
+
+    private static final java.util.Map<String, String> BASIS_KEYS = java.util.Map.of(
+            "sourced", "finances_season_basis_sourced", "placeholder", "finances_season_basis_placeholder",
+            "books", "finances_season_basis_books");
+
+    /** GP-11: today to the season's end, each line with its why, the end balance and a warning below zero */
+    private VisTable seasonForecastCard(Club club) {
+        VisTable card = Cards.card();
+        card.setName(SEASON_CARD);
+        Cards.section(card, LanguageModLoader.getValue("finances_season_heading"), 2);
+        if (currentGame == null || currentGame.getGameDate() == null || club.getId() == null) {
+            return card;
+        }
+        com.rndmodgames.futtoboru.engine.finances.SeasonForecast.Forecast f = com.rndmodgames.futtoboru.engine.finances.SeasonForecast
+                .of(currentGame, club, currentGame.getGameDate().toLocalDate(), this::books);
+        card.add(Cards.tinted(LanguageModLoader.format("finances_season_intro", GameFormat.integer(f.weeksLeft())),
+                "text.secondary")).colspan(2).left().growX().row();
+        for (com.rndmodgames.futtoboru.engine.finances.SeasonForecast.Line l : f.lines()) {
+            String id = l.id();
+            VisLabel name = new WrapLabel(LanguageModLoader.getValue(SEASON_KEYS.get(id)[0])
+                    + (l.included() ? "" : " " + LanguageModLoader.getValue(l.id().equals(com.rndmodgames.futtoboru.engine.finances.SeasonForecast.PAID)
+                            ? "finances_season_in_balance" : "finances_season_excluded")));
+            name.setName("finance-season-" + id);
+            card.add(name).left().growX().padTop(UiTheme.space("xxs"));
+            amount(card, l.amount(), !l.included() ? "text.secondary"
+                    : l.amount().signum() < 0 ? "state.negative" : "state.positive");
+            card.row();
+            VisLabel why = new WrapLabel(LanguageModLoader.format(SEASON_KEYS.get(id)[1],
+                    l.args().toArray()));
+            why.setColor(UiTheme.color("text.secondary"));
+            card.add(why).colspan(2).left().growX().row();
+            if (l.basis() != null && !l.id().equals(com.rndmodgames.futtoboru.engine.finances.SeasonForecast.PAID)) { // MON-65a: a quiet mark, how firm the rate is (D82)
+                VisLabel mark = new WrapLabel(LanguageModLoader.getValue(BASIS_KEYS.get(l.basis())));
+                mark.setName("finance-season-basis-" + id);
+                mark.setColor(UiTheme.color("text.secondary"));
+                mark.setFontScale(UiTheme.fontScale("small"));
+                card.add(mark).colspan(2).left().growX().row();
+            }
+        }
+        card.addSeparator().colspan(2);
+        card.add(new WrapLabel(LanguageModLoader.getValue("finances_season_change"))).left().growX();
+        amount(card, f.total(), f.total().signum() < 0 ? "state.negative" : "state.positive");
+        card.row();
+        card.add(new WrapLabel(LanguageModLoader.getValue("finances_season_end"))).left().growX();
+        amount(card, f.endBalance(), f.overdrawn() ? "state.negative" : "text.primary");
+        card.row();
+        if (f.overdrawn()) {
+            VisLabel warn = new WrapLabel(LanguageModLoader.format("finances_season_warning",
+                    books(f.endBalance().abs())));
+            warn.setName(SEASON_WARNING);
+            warn.setColor(UiTheme.color("state.negative"));
+            card.add(warn).colspan(2).left().growX().row();
         }
         return card;
     }

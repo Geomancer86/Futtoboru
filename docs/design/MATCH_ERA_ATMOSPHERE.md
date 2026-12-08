@@ -95,10 +95,16 @@ several kinds (an exhibition that is also a `friendly`): the resolver tries the 
 `goal-toss-hats`, `goal-toss-sticks`, `goal-toss-handkerchiefs`, `crowd-favours`, `crowd-rattles`, `crowd-bugles`,
 `pipe-haze`, `cigarette-embers`, `cigars-stand`, `match-flares`, `breath-vapour`, `chimney-smoke`, `train-steam`, `fog`,
 `town-lamps`, `pitch-lamps`, `lamp-moths`, `whitewashed-ball`, `fireworks-display`, `fireworks-squibs`, `umpires-with-flags`,
-`referee-linesmen`, `reporter-pigeon`, `wall-watchers`, `women-in-crowd`, `band`, `goal-handshake`, `darkness-cue`, and (VIEW-CROWD65) `crowd-hats`, `crowd-scarves`, `crowd-rosettes`, and (GALA-02, rows on `event: gala`) `bunting`, `flags`, `gala-track`: placeholder share curves for the props on the crowd
+`referee-linesmen`, `reporter-pigeon`, `wall-watchers`, `women-in-crowd`, `band`, `goal-handshake`, `darkness-cue`, and (VIEW-CROWD65) `crowd-hats`, `crowd-scarves`, `crowd-rosettes`, and (GALA-02, rows on `event: gala`) `bunting`, `flags`, `gala-track`, and (VIEW-PRESSMEN) `press-photographers` from 1900, whose share curve (0.25 in 1900 to 1 from 1950) is the era scale of the men at each goal line, the match size scaling it again, and `press-bulb` from 1930 (the flash is a bulb from that row, magnesium before): and (VIEW-ADVERTS) `adverts` from 1900 (made-up brands in `gfx/adverts.json`, none in 1888) and (VIEW-ADVERTS-2) `adverts-boards` from 1960 (pitch-side boards) and (VIEW-GANTRY, no event: from 22 Aug 1964, England) `tv-gantry` and (VIEW-HAWKERS) `hawkers`, `hawkers-cards`, `hawkers-programmes`: vendors walking the far terrace aisles (pies and drinks, match cards, programmes; generic wares, no brands; busy before the start and at the interval, thin in play, gone at full time; `HawkerLife`, drawn by `TouchlinePass`): placeholder share curves for the props on the crowd
 (hats thin out, scarves and rosettes grow; the `crowd-rattles` rarity sets how many of an end wave one at a goal).
-`goal-toss-paper`, `flares-smoke-bombs`, `glowing-insects` are **named in the catalogue with no active row**, so a later
+`flares-smoke-bombs`, `glowing-insects` are **named in the catalogue with no active row**, so a later
 decade or region can add one deliberately and a test can assert "no England row for these" (4.7).
+`goal-toss-paper` (VIEW-PAPELITOS) has one active row, `region: ["argentina"]`, `from: 1950` (placeholder year, D30; research
+pending): at a home goal a shower of torn paper (white, the home club's colours, sky blue) falls from the home end (-x, the
+end `CrowdLayout` gives the home crowd) onto the pitch edge and the track strip, lies there and thins over four minutes of view
+time. The scrap count is 10 % of the `particles` pool `cap` x `density` (x1.5 on a big goal, x rarity), never over a quarter of the
+cap alive at once, so low quality (module off) throws none. The watch screen still feeds region `england` to the older looks, so
+the paper asks `ViewFrame.groundCountry()` (the home club's `country`, set by `MatchViewer.setAtmosphere`) and falls back to the region.
 
 ### 1.5 Reading it: `AtmosphereEra`
 New view-side class `match/ecs/view/AtmosphereEra` (pure, no state, no `Random`):
@@ -147,8 +153,11 @@ the game starts". Region is `england` throughout.
 | `women-in-crowd` | 1888-04-01 | - | any | share 0.05-0.10, stand-weighted | medium | Lewis estimate |
 | `band` | 1888-04-01 | - | `ground-opening`, `gala`, `cup-tie-big` | rare | high | Castle Ground 1889; Goodison 1892 |
 | `goal-handshake` | 1888-04-01 | - | any | common | low | restrained celebrations (D-08) |
+| `hawkers` | 1888-04-01 | - | any | common, England only | placeholder | pies and drinks sold on the terraces; research pending, no Scotland row until sourced |
+| `hawkers-cards` | 1890 | - | any | common, England only | placeholder | match cards; start year a guess, research pending |
+| `hawkers-programmes` | 1900 | - | any | common, England only | placeholder | printed programmes; start year a guess, research pending |
 
-**No row, so never in England 1888-1900:** `goal-toss-paper`, `flares-smoke-bombs`, `glowing-insects`, `crowd-bugles`,
+**No row, so never in England 1888-1900:** `goal-toss-paper` (its one row is Argentina only), `flares-smoke-bombs`, `glowing-insects`, `crowd-bugles`,
 `pitch-lamps` for any event but `exhibition`, `fireworks-display` for any event but `ground-opening` or `gala`.
 
 Open data work (D42, not blocking): a Manchester/Lancashire fog series for E-07; a period source for umpire flags; day-sourced
@@ -403,9 +412,11 @@ mood lift for the host (placeholder +1 for a fortnight), a newspaper line, and a
 produce the same letters and the same press line but are not watched.
 
 ### 4.6 Supporters' squibs (later row)
-`fireworks-squibs`, `from 1893`, `event away-excursion`, `status: later`, `rarity: rare`: a crack and a puff in the away
-corner, never aerial. Not built until the producer flips the row; the table already holds it, so flipping `status` is one
-edit. It needs an away-excursion concept (a visiting crowd flag on a big away trip); out of scope here.
+`fireworks-squibs`, `from 1893`, `event away-excursion`, `status: active` (placeholder, VIEW-SQUIBS), `rarity: rare`: a
+crack and a puff in the away pocket (behind the +x goal), never aerial, at kick-off and after each away goal (`Squibs`).
+`AwayExcursion` stamps the `away-excursion` kind from match facts, pure and unseeded: from 1893, a league or cup match
+(not neutral, not a friendly) that is a derby, or a cup tie 40 km or more apart, or a league trip 120 km or more
+(`GroundPlaces.km`); thresholds placeholder (D30). Positions and delays are hashes of the vfx seed. No sound.
 
 ### 4.7 Anachronism tests
 A unit test iterates the catalogue and asserts: no active England row for `goal-toss-paper`, `flares-smoke-bombs`,

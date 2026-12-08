@@ -38,6 +38,7 @@ era.levy
 injuries.recover
 injuries.influenza
 internationals.callups
+internationals.worldcup
 scripts
 authority.schedule
 continental.cups
@@ -75,6 +76,7 @@ press.ai
 press.letters
 board.asks
 ground-works
+ground-extension
 ground-lease
 turf
 gatemen

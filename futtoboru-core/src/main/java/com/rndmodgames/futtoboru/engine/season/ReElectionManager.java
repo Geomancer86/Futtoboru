@@ -667,6 +667,22 @@ public class ReElectionManager {
     }
 
     /**
+     * FIX-PACK98-DIV1 (D31): an applicant that is already a member when the meeting sits is no candidate. The test
+     * matches are played between the vote's opening and the meeting (which waits for them): a Second Division club
+     * that applied and then went up by test match (Accrington, 1898) was elected again, filled one of the new places
+     * and left the First Division one club short of its size.
+     */
+    static void dropMembers(SaveGame save, League league, ReElection vote) {
+        if (save == null || league == null) {
+            return;
+        }
+        vote.getApplicantIds().removeIf(id -> {
+            Club c = save.getClubById(id);
+            return c != null && Leagues.lists(league, c);
+        });
+    }
+
+    /**
      * ALL-01c: the vote as it stands on the day of the meeting, after the earlier league's meeting moved clubs: a
      * retiring member that has gone to another league is no longer up for re-election, an applicant now in a league
      * withdraws (from a lower league only: a League applicant may come from the Alliance), the clubs the earlier
@@ -696,6 +712,7 @@ public class ReElectionManager {
             }
         }
         settleOwnApplication(league, vote, lower); // ALL-01d
+        dropMembers(save(), league, vote); // FIX-PACK98-DIV1
         if (rule != null && rule.getChairs() != null) {
             int sitting = 0;
             for (Club c : league.getLeagueClubs()) {

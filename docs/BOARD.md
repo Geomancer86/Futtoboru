@@ -9,40 +9,15 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| CAL-GATE65 (H-17 WS half: advisory read of the crowd model vs 1965-66 average gates per club, England + Scotland, test code only D17) (WS lane) | WORKSTATION | `ws/CAL-GATE65` | 2026-12-08 |
-| CAL-65e (ECS 1965 calibration: home edge Scotland/Argentina, England 1st goals, at ecsCap 300; ecsTuning Scotland literal into scoring data, D80) (WS lane, Opus) | WORKSTATION | `ws/CAL-65e` | 2026-12-08 |
-| GAPS-1 (lane gaps: paper line for AI-AI moves, anchored and open market; youth-minded manager trait shapes AI bids (younger targets) and listing (keeps under-21s)) (WS lane) | WORKSTATION | `ws/GAPS-1` | 2026-12-08 |
-| GP-09c (ground works: the chairman's yes to "extend the ground" starts dated works with a cost and weeks; capacity rises on completion, gates follow; AI boards extend by money and crowds) (WS lane) | WORKSTATION | `ws/GP-09c` | 2026-12-08 |
-| H-14c / MATCH-UX-4b (1966 World Cup screen: groups, tables, bracket, called-up men, from the Competitions list; D46 fix: team-sheet stars widen by the manager's own judgement via PerceptionStars) (WS lanes) | WORKSTATION | `ws/H-14c`, `ws/MATCH-UX-4b` | 2026-12-08 |
-| H-10a (D82 Q-9 start-day squads, WS half: dated moves as a season-pack record type; Historical mode applies each real 1965-66 move on its date between AI clubs, the player's club gets an offer letter instead; Living/Sandbox ignore) (WS lane) | WORKSTATION | `ws/H-10a` | 2026-12-08 |
-| GP-09b (chairman card rest: transfer budget line beside the wage budget, bids check it, asks both ways in 1965 words, AI managers' traits as data; AI same) (WS lane) | WORKSTATION | `ws/GP-09b` | 2026-12-08 |
-| MATCH-UX-7 / MATCH-UX-10 (watch screen headline line over the pitch for the last key event; click a timeline mark or goal row to replay that incident) (WS lane) | WORKSTATION | `ws/MATCH-UX-7` | 2026-12-08 |
-| GP-11 (WS half: season money forecast on the Finances screen: expected gates, wages, transfer balance, cup income to season end, with a why per line) (WS lane) | WORKSTATION | `ws/GP-11` | 2026-12-08 |
-| MATCH-UX-2 / MATCH-UX-5 (watch dock: orders collapse to one Orders button with a pop-out; Subs n/m from the era's laws with the competition why on the Substitute button) (WS lane) | WORKSTATION | `ws/MATCH-UX-2` | 2026-12-08 |
-| MATCH-UX-8 (watch screen compact half-time/full-time cards: score, scorers + minutes, 6 key stats; plus D31 the scoreboard 26 px over the ticker column at 960x540) (WS lane) | WORKSTATION | `ws/MATCH-UX-8` | 2026-12-08 |
-| GP-08a (statistics pages for every division: scorers, form over six, crowds, discipline; England 4, Scotland 2, Argentina; from stored match logs) (WS lane) | WORKSTATION | `ws/GP-08a` | 2026-12-08 |
-| MATCH-UX-4 / MATCH-UX-11 (watch screen live team sheets toggle T: both XIs, position, condition bar, match words + stars D46; keys overlay ? / F1, keys line goes) (WS lanes, B3 had not claimed) | WORKSTATION | `ws/MATCH-UX-4`, `ws/MATCH-UX-11` | 2026-12-08 |
-| H-14b / CAL-65d (1966 World Cup call-ups from the player's squad, absence, fame on return, AI clubs too; instant-result 1965 calibration: Argentina scoring factor as data, draw share England 1-2/Scotland 2 toward the bands, placeholder) (WS lanes) | WORKSTATION | `ws/H-14b`, `ws/CAL-65d` | 2026-12-08 |
-| MATCH-UX-6 (watch screen thin stats strip under the scoreboard, movable panels start hidden, live possession/percent values) (WS lane) | WORKSTATION | `ws/MATCH-UX-6` | 2026-12-08 |
-| ER66-06c / ECO65-PH2 / FIX-POOL-1865 + ARG-NAMEPOOL-91 / FIX-ARG65-POOLS / WAGE-NOCAP (research PM slots) | WORKSTATION | `ws/ER66-06c`, `ws/ECO65-PH2`, `ws/FIX-POOL-1865`, `ws/FIX-ARG65-POOLS` | 2026-12-07 |
-| ER66-07 (re-election vote, shown) / ER66-08 (Third Lanark folds 1967; AI folds, player rescues) / ER66-09 (penalty shoot-out 1970-71, instant + ECS) (WS lanes) | WORKSTATION | `ws/ER66-07`, `ws/ER66-08`, `ws/ER66-09` | 2026-12-07 |
-| CAL65-FIX (D78: tune 1965 instant + ECS scoring to the real band, Opus) (WS lane) | WORKSTATION | `ws/CAL65-FIX` | 2026-12-07 |
-| REVIEW65 (1965 review pass: done/bugs/QoL/UI/missing → review.html, read-only, WS PM) | WORKSTATION | (no branch) | 2026-12-07 |
-| PACK-96 / PACK-97 / C2-18c / C2-18d / W65-13 (research PM lanes) | WORKSTATION | `ws/PACK-96`, `ws/PACK-97`, `ws/C2-18c`, `ws/C2-18d`, `ws/W65-13` | 2026-12-06 |
-| SEASON-2.5 plan (WS PM, 5 Dec): fixes-only patch `v0.6.2` on 15 Dec, then Season 3 pack 1890-91; proposal in futtoboru-private `season-2-5/ROADMAP_PROPOSAL.md` (recommended options taken) | WORKSTATION | (PM, docs) | 2026-12-05 |
+| LAWS-65 (FUT-05 PR-12 + GP-13, taken from B3 by WS: B3 next was empty): laws page "New this season" block + League Cup first-round week with source; tactics hint on a law-change day; AI adapts with a paper line (WS lane) | WORKSTATION | `ws/LAWS-65` | 2026-12-08 |
+| GP-15 (FUT-05): Argentine wording pass on the wave cards (pase, socios, comisión asks), English text; language choice on first launch waits for Spanish (D82) (WS lane) | WORKSTATION | `ws/GP-15` | 2026-12-08 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | ENG-SIGHT-b: turn fog and exhibition dark zones on in ECS perception (weights, lamp reach), ENGINE_VERSION bump, goldens re-pinned, E-20/CAL-E bands hold | BOOK3PRO | `b3/ENG-SIGHT-b` | 2026-12-07 |
-| VIEW-SUBS (B3 next #3): substitutes in the viewer (1965+) - bench per side, sub on / man off at a dead ball, caption; inside match/ecs/view only (no MatchWatchView edit while the TAC65 lock holds) | BOOK3PRO | `b3/VIEW-SUBS` | 2026-12-07 |
-| FIX-SCOTFINAL (D31): ScottishSeasonBotTest - 1891 Scottish Cup final played 1891-02-09 not its calendar day 1891-02-07 on develop after FIX-LINDEBT3 (scratch/walkover scheduling?); also develop's England digests/fixture count drift | BOOK3PRO | `b3/FIX-SCOTFINAL` | 2026-12-07 |
-| VIEW-SUBS: substitutes' bench and walk-on/off with caption (1965+) - green, waits | BOOK3PRO | `b3/VIEW-SUBS` | 2026-12-07 |
-| VIEW-PRESSMEN: goal-line press photographers, magnesium/bulb flash (1900+), built on VIEW-SUBS - green, waits | BOOK3PRO | `b3/VIEW-PRESSMEN` | 2026-12-07 |
-| VIEW-SQUIBS: away-excursion squibs (1893+) - green, waits | BOOK3PRO | `b3/VIEW-SQUIBS` | 2026-12-07 |
-| VIEW-GANTRY: TV camera gantry on the main stand (from 22 Aug 1964) - green, waits | BOOK3PRO | `b3/VIEW-GANTRY` | 2026-12-07 |
-| VIEW-PAPELITOS: Argentine home-goal paper shower (1950+) - green, waits | BOOK3PRO | `b3/VIEW-PAPELITOS` | 2026-12-07 |
-| VIEW-ADVERTS: made-up era adverts on stands (1900+) - green, waits | BOOK3PRO | `b3/VIEW-ADVERTS` | 2026-12-07 |
 | ENG-SIGHT-b: fog and dark zones on in ECS perception (ecs-0.53) - green, waits | BOOK3PRO | `b3/ENG-SIGHT-b` | 2026-12-07 |
 | ENG-SPIRITS: spirits in ECS via dayFactor (needs ecs-0.54 at merge) - green, waits | BOOK3PRO | `b3/ENG-SPIRITS` | 2026-12-07 |
+| FIX-SCRATCHPRO-M (producer 8 Dec): only amateur or non-League clubs scratch an away cup tie for the fare, pro League clubs travel on credit; FIX-SCRATCHPRO (on FIX-SCOTFINAL) re-pinned on develop (ScottishSeasonBotTest, parity) | BOOK3PRO | `b3/FIX-SCRATCHPRO-M` | 2026-12-08 |
+| ENG-DARKSTOP: IFAB 1889 - the referee may stop a match for darkness; replay or score stands by competition data; ECS + Classic, AI too; ecs-0.55 | BOOK3PRO | `b3/ENG-DARKSTOP` | 2026-12-08 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -53,6 +28,14 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
+| HON-a + POL-24 | "estimated" mark from the data label on the ground card, Finances and contract band; a Settings switch to hide marks (quiet marks, D82) | Sonnet | FUT-05 Q-7 |
+| HON-b | "15 of 20 men from the record" on the club page; a mark on a generated man's own page (H-15) | Sonnet | FUT-05 Q-7 |
+| HON-c | New Career card: sourced / generated / placeholder share per country from the gate report (V-15) | Sonnet | DOC-01 merged |
+| POL-23 | slow sweep on a 1965 world (long names, 24-club tables) at three sizes; findings fixed at the widget | Sonnet | FUT-05 |
+| POL-25 | finish entity links: opposition XI, officials, watch-screen men, names in letters | Sonnet | FUT-05 |
+| POL-26 | Continue names what stopped it; reply buttons show "answered" in place | Sonnet | FUT-05 |
+| POL-27/28 | full-time panel: one primary next click, a.e.t./aggregate wording; Fixtures spacing, home/away mark, today line | Sonnet | FUT-05 |
+| GP-16 | first-time help line per letter kind ("what this is / if you do nothing") from one data file; no tutorial mode | Sonnet | FUT-05 |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**

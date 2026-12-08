@@ -517,12 +517,12 @@
       "leonhard-seiderer-1895",
       "viktor-hierlander-1900",
       "hans-sutor-1895",
-      "sampson-johnson-1890"
+      "hermann-eschenlohr-1898"
     ],
     "notes": "R-109: XI of the 1920 final (1920-06-13; the English Wikipedia season page https://en.wikipedia.org/wiki/1920_German_football_championship). Eleven men of the final only, not a full season squad. START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "sportpark-ronhof-fuerth",
     "positions": {
-      "sampson-johnson-1890": {
+      "hermann-eschenlohr-1898": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -572,8 +572,8 @@
       }
     },
     "ratings": {
-      "sampson-johnson-1890": {
-        "tier": 2,
+      "hermann-eschenlohr-1898": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -1067,7 +1067,7 @@
       "jack-tindall-1865",
       "gerry-fell-1898",
       "henry-edwards-1891",
-      "jeremiah-parker-1898"
+      "harry-barrass-1892"
     ],
     "notes": "R-571: men a fetched page places at this club in 1919-20; not a full squad. Sources: https://query.wikidata.org/sparql (P54 full statements p:P54/ps:P54 with P580/P582, club label per club, birth P569) R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Oakwell START-89b: balance 420 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "oakwell",
@@ -1076,7 +1076,7 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jeremiah-parker-1898": {
+      "harry-barrass-1892": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -1143,8 +1143,8 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "jeremiah-parker-1898": {
-        "tier": 2,
+      "harry-barrass-1892": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -3996,8 +3996,8 @@
       "bernard-morgan-1901",
       "bernard-wilson-1891",
       "daniel-davis-1894",
-      "israel-parker-1892",
-      "alexander-jackson-1893"
+      "alexander-jackson-1893",
+      "joseph-kirsop-1892"
     ],
     "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Boleyn_Ground START-89b: balance 420 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "boleyn-ground-upton-park",
@@ -4014,11 +4014,11 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "israel-parker-1892": {
-        "position": "right-wing",
+      "alexander-jackson-1893": {
+        "position": "inside-right",
         "source": "placeholder"
       },
-      "alexander-jackson-1893": {
+      "joseph-kirsop-1892": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -4027,7 +4027,7 @@
         "source": "placeholder"
       },
       "jack-tresadern-1890": {
-        "position": "centre-forward",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "ted-hufton-1892": {
@@ -4035,7 +4035,7 @@
         "source": "placeholder"
       },
       "george-kay-1891": {
-        "position": "inside-left",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "dan-woodards-1886": {
@@ -4043,7 +4043,7 @@
         "source": "placeholder"
       },
       "jack-young-1895": {
-        "position": "left-wing",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "george-butcher-1890": {
@@ -4059,11 +4059,11 @@
         "source": "placeholder"
       },
       "dick-leafe-1891": {
-        "position": "right-wing",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "william-cope-1884": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
@@ -4083,12 +4083,12 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "israel-parker-1892": {
-        "tier": 3,
+      "alexander-jackson-1893": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "alexander-jackson-1893": {
+      "joseph-kirsop-1892": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -4112,9 +4112,9 @@
       "frank-vallis-1896",
       "tommy-howarth-1890",
       "paul-clarke-1894",
-      "emanuel-turner-1899",
       "dan-roberts-1895",
-      "william-taylor-1892"
+      "william-taylor-1892",
+      "george-barnett-1898"
     ],
     "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. Ground source: https://en.wikipedia.org/wiki/Ashton_Gate_Stadium START-89b: balance 420 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "ashton-gate",
@@ -4123,15 +4123,15 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "emanuel-turner-1899": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "dan-roberts-1895": {
         "position": "right-wing",
         "source": "placeholder"
       },
       "william-taylor-1892": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-barnett-1898": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -4144,7 +4144,7 @@
         "source": "placeholder"
       },
       "bill-pocock-1884": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       },
       "john-nicholson-1865": {
@@ -4152,7 +4152,7 @@
         "source": "placeholder"
       },
       "john-wren-1894": {
-        "position": "inside-left",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "jonah-wilcox-1894": {
@@ -4160,7 +4160,7 @@
         "source": "placeholder"
       },
       "archie-bown-1882": {
-        "position": "left-wing",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "laurie-banfield-1889": {
@@ -4176,21 +4176,16 @@
         "source": "placeholder"
       },
       "frank-vallis-1896": {
-        "position": "right-wing",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "tommy-howarth-1890": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
     "ratings": {
       "paul-clarke-1894": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "emanuel-turner-1899": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -4202,6 +4197,11 @@
       },
       "william-taylor-1892": {
         "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "george-barnett-1898": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -4413,7 +4413,7 @@
       "cornelius-jones-1896",
       "samuel-davis-1887",
       "jacob-king-1898",
-      "allen-edwards-1894"
+      "stan-menlove-1892"
     ],
     "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Edgeley_Park START-89b: balance 420 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "edgeley-park",
@@ -4430,7 +4430,7 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "allen-edwards-1894": {
+      "stan-menlove-1892": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -4499,7 +4499,7 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "allen-edwards-1894": {
+      "stan-menlove-1892": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -4960,12 +4960,12 @@
       "bertie-davis-1897",
       "jack-spaven-nottingham-forest-1865",
       "percy-barratt-nottingham-forest-1865",
-      "jeremiah-thompson-1893"
+      "albert-bower-1892"
     ],
     "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/City_Ground START-89b: balance 420 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "city-ground-nottingham",
     "positions": {
-      "jeremiah-thompson-1893": {
+      "albert-bower-1892": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -5031,8 +5031,8 @@
       }
     },
     "ratings": {
-      "jeremiah-thompson-1893": {
-        "tier": 3,
+      "albert-bower-1892": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -5411,7 +5411,7 @@
       "frank-mckenzie-1896",
       "evan-moore-1890",
       "ellis-jackson-1898",
-      "allen-cook-1900"
+      "arnold-campbell-1895"
     ],
     "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. Ground source: https://en.wikipedia.org/wiki/Millmoor START-89b: balance 420 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "millmoor",
@@ -5424,7 +5424,7 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "allen-cook-1900": {
+      "arnold-campbell-1895": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -5492,8 +5492,8 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "allen-cook-1900": {
-        "tier": 3,
+      "arnold-campbell-1895": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -5513,16 +5513,16 @@
       "richard-hill-1893",
       "douglas-thomson-1891",
       "joe-wilson-1883",
-      "griffith-roberts-1899",
-      "levi-ward-1895"
+      "levi-ward-1895",
+      "william-meredith-1895"
     ],
     "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
-      "griffith-roberts-1899": {
-        "position": "left-wing",
+      "levi-ward-1895": {
+        "position": "goalkeeper",
         "source": "placeholder"
       },
-      "levi-ward-1895": {
+      "william-meredith-1895": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -5539,42 +5539,42 @@
         "source": "placeholder"
       },
       "walter-davis-1888": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "jim-mcalpine-1887": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "bert-hall-1882": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "william-voisey-1891": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "richard-hill-1893": {
+      "jim-mcalpine-1887": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "douglas-thomson-1891": {
+      "bert-hall-1882": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "william-voisey-1891": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "richard-hill-1893": {
         "position": "inside-left",
         "source": "placeholder"
       },
+      "douglas-thomson-1891": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
       "joe-wilson-1883": {
-        "position": "goalkeeper",
+        "position": "left-wing",
         "source": "placeholder"
       }
     },
     "ratings": {
-      "griffith-roberts-1899": {
+      "levi-ward-1895": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "levi-ward-1895": {
-        "tier": 2,
+      "william-meredith-1895": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -6150,8 +6150,8 @@
       "ted-watson-1895",
       "matthew-hall-1898",
       "archibald-james-1895",
-      "theophilus-smith-1898",
-      "nathaniel-watson-1893"
+      "nathaniel-watson-1893",
+      "walter-edwards-1892"
     ],
     "notes": "R-573: men a fetched page places at this club in 1919-20; not a full squad. Sources: Wikidata P54 full statements (query.wikidata.org) with the men's item pages; other sources on each man. R-707: men a fetched Wikipedia page places at this club in 1919-20 (Wikipedia infobox rows with a career span covering 1919-20, or the season squad table); not a full squad. START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -6163,11 +6163,11 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "theophilus-smith-1898": {
-        "position": "left-wing",
+      "nathaniel-watson-1893": {
+        "position": "goalkeeper",
         "source": "placeholder"
       },
-      "nathaniel-watson-1893": {
+      "walter-edwards-1892": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -6176,31 +6176,31 @@
         "source": "placeholder"
       },
       "james-armstrong-1892": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "shirley-abbott-1889": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "joseph-armstrong-1892": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "frank-stringfellow-1888": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "ernie-thompson-1892": {
+      "shirley-abbott-1889": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "ed-robson-1890": {
+      "joseph-armstrong-1892": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "frank-stringfellow-1888": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ernie-thompson-1892": {
         "position": "centre-forward",
         "source": "placeholder"
       },
+      "ed-robson-1890": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
       "ted-watson-1895": {
-        "position": "goalkeeper",
+        "position": "left-wing",
         "source": "placeholder"
       }
     },
@@ -6215,12 +6215,12 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "theophilus-smith-1898": {
-        "tier": 3,
+      "nathaniel-watson-1893": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "nathaniel-watson-1893": {
+      "walter-edwards-1892": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -6967,31 +6967,23 @@
   {
     "club": "west-stanley",
     "players": [
-      "augustus-phillips-1899",
       "samuel-johnson-1897",
-      "clement-brown-1896",
       "frederick-phillips-1892",
       "arthur-clarke-1895",
       "nathan-thomas-1891",
       "wilson-brown-1896",
-      "israel-thomas-1898",
       "samuel-lee-1897",
       "albert-turner-1892",
       "joseph-edwards-1892",
-      "gilbert-turner-1894"
+      "gilbert-turner-1894",
+      "james-newton-1899",
+      "edgar-cross-1897",
+      "jack-whitfield-1894"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
-      "augustus-phillips-1899": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "samuel-johnson-1897": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "clement-brown-1896": {
-        "position": "half-back",
         "source": "placeholder"
       },
       "frederick-phillips-1892": {
@@ -7010,10 +7002,6 @@
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "israel-thomas-1898": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "samuel-lee-1897": {
         "position": "inside-left",
         "source": "placeholder"
@@ -7029,21 +7017,23 @@
       "gilbert-turner-1894": {
         "position": "goalkeeper",
         "source": "placeholder"
+      },
+      "james-newton-1899": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "edgar-cross-1897": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jack-whitfield-1894": {
+        "position": "goalkeeper",
+        "source": "placeholder"
       }
     },
     "ratings": {
-      "augustus-phillips-1899": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "samuel-johnson-1897": {
         "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "clement-brown-1896": {
-        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
@@ -7067,11 +7057,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "israel-thomas-1898": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "samuel-lee-1897": {
         "tier": 3,
         "roles": [],
@@ -7088,6 +7073,21 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "gilbert-turner-1894": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "james-newton-1899": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edgar-cross-1897": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jack-whitfield-1894": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -7103,14 +7103,14 @@
       "edmund-king-1892",
       "nathaniel-hall-1895",
       "wilson-edwards-1891",
-      "phillip-jackson-1893",
       "robert-griffiths-1896",
-      "allen-james-1894",
       "lawrence-clarke-1894",
       "sydney-white-1896",
       "james-evans-1891",
       "andrew-jones-1896",
-      "noah-brown-1893"
+      "noah-brown-1893",
+      "alfred-pagnam-1894",
+      "andy-butler-1891"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -7130,16 +7130,8 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "phillip-jackson-1893": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "robert-griffiths-1896": {
         "position": "half-back",
-        "source": "placeholder"
-      },
-      "allen-james-1894": {
-        "position": "centre-forward",
         "source": "placeholder"
       },
       "lawrence-clarke-1894": {
@@ -7160,6 +7152,14 @@
       },
       "noah-brown-1893": {
         "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alfred-pagnam-1894": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "andy-butler-1891": {
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -7184,17 +7184,7 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "phillip-jackson-1893": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "robert-griffiths-1896": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "allen-james-1894": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -7221,6 +7211,16 @@
       },
       "noah-brown-1893": {
         "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alfred-pagnam-1894": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "andy-butler-1891": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -7233,7 +7233,6 @@
     "players": [
       "morris-morgan-1891",
       "philip-baker-1896",
-      "sampson-smith-1898",
       "daniel-cooper-1899",
       "fred-jackson-1898",
       "josiah-edwards-1896",
@@ -7242,7 +7241,8 @@
       "peter-turner-1897",
       "ellis-evans-1897",
       "simon-james-1894",
-      "edmund-jackson-1899"
+      "edmund-jackson-1899",
+      "bertie-goodwin-1892"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -7252,10 +7252,6 @@
       },
       "philip-baker-1896": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "sampson-smith-1898": {
-        "position": "half-back",
         "source": "placeholder"
       },
       "daniel-cooper-1899": {
@@ -7293,6 +7289,10 @@
       "edmund-jackson-1899": {
         "position": "goalkeeper",
         "source": "placeholder"
+      },
+      "bertie-goodwin-1892": {
+        "position": "half-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -7303,11 +7303,6 @@
       },
       "philip-baker-1896": {
         "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "sampson-smith-1898": {
-        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
@@ -7353,6 +7348,11 @@
       },
       "edmund-jackson-1899": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bertie-goodwin-1892": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }

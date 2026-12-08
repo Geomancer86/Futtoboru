@@ -1,0 +1,52 @@
+[
+ {
+  "standing": "league",
+  "startingBalance": 300,
+  "leagueAdmissionPence": 6,
+  "cupAdmissionPence": 4,
+  "friendlyAdmissionPence": 3,
+  "friendlyCrowd": 0.3,
+  "friendlyCrowdMax": 2000,
+  "subscriptions": 40,
+  "overheads": 1.0,
+  "friendlyChance": 0.7,
+  "friendlyGuarantee": 30,
+  "friendlyGateShare": 0.5,
+  "admissionSteps": [
+   2,
+   3,
+   4,
+   6
+  ],
+  "confidence": "placeholder",
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "fictional"
+ },
+ {
+  "standing": "other",
+  "startingBalance": 100,
+  "leagueAdmissionPence": 6,
+  "cupAdmissionPence": 4,
+  "friendlyAdmissionPence": 3,
+  "friendlyCrowd": 0.3,
+  "friendlyCrowdMax": 2000,
+  "subscriptions": 40,
+  "overheads": 1.0,
+  "friendlyChance": 0.7,
+  "friendlyGuarantee": 30,
+  "friendlyGateShare": 0.5,
+  "admissionSteps": [
+   2,
+   3,
+   4,
+   6
+  ],
+  "confidence": "placeholder",
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "fictional"
+ }
+]

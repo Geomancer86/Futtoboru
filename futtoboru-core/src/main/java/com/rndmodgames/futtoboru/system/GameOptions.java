@@ -531,7 +531,8 @@ public final class GameOptions {
                 || Signings.MSG_VOTE.equals(type) || Registrations.MSG_REGISTERED.equals(type)
                 || Registrations.MSG_COUNCIL.equals(type) || TeamSheets.MSG_SWAP.equals(type)
                 || TeamSheets.MSG_COMMITTEE_NIGHT.equals(type)
-                || com.rndmodgames.futtoboru.engine.internationals.CallUps.MSG_CALL_UP.equals(type)) {
+                || com.rndmodgames.futtoboru.engine.internationals.CallUps.MSG_CALL_UP.equals(type)
+                || com.rndmodgames.futtoboru.engine.internationals.WorldCupCallUps.MSG.equals(type)) {
             return StopRule.PLAYERS;
         }
         if (ContractManager.MESSAGE_RETAINED_LIST.equals(type) || ContractManager.MESSAGE_REPLIES.equals(type)

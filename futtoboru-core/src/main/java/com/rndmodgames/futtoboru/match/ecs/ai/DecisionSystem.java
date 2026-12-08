@@ -182,7 +182,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
                     // B-17: the captain (the best leader on the field) shifts the side's stance at a dead ball, at
                     // the think rate (stateless and cheap: a stoppage lasts longer than one think)
                     c.phases[t].stance = Captain.stance(play.goals(tactics[t].team) - play.goals(other),
-                            Captain.minute(tick, play.halfTicks), c.bestLeadership(t));
+                            Captain.minute(tick, play.halfTicks), c.bestLeadership(t), c.p.levelAttackMinute);
                 }
                 if (play.half == 2) { // F-16: the half-time talk
                     TeamTalk.Effect talk = tactics[t].applyTalk(play.goals(tactics[t].team) - play.goals(other));

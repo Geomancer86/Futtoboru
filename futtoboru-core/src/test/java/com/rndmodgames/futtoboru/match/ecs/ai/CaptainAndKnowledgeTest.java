@@ -43,6 +43,21 @@ class CaptainAndKnowledgeTest {
     }
 
     @Test
+    void aLevelSideGoesAtThemOnlyWhenTheEraRowSaysSo() {
+        double never = new AiParams().levelAttackMinute;
+        assertEquals(TeamPhaseComponent.STANCE_BALANCED, Captain.stance(0, 120, 1.0, never), "default: never (1888)");
+        assertEquals(TeamPhaseComponent.STANCE_BALANCED, Captain.stance(0, 50, 0.5, 55), "level, not late yet");
+        assertEquals(TeamPhaseComponent.STANCE_ATTACK, Captain.stance(0, 55, 0.5, 55), "level from the row's minute");
+        assertEquals(TeamPhaseComponent.STANCE_HOLD, Captain.stance(1, 70, 0.5, 55), "ahead: as before");
+        assertEquals(TeamPhaseComponent.STANCE_ATTACK, Captain.stance(-1, 60, 0.5, 55), "behind: as before");
+        double row = com.rndmodgames.futtoboru.engine.simulation.EraScoring.ecsTuning(
+                java.time.LocalDate.of(1965, 10, 2), "england", "football-league").get("ai.levelAttackMinute");
+        assertTrue(row < 90, "CAL-65f: the 1965 First Division row sets it");
+        assertTrue(com.rndmodgames.futtoboru.engine.simulation.EraScoring.ecsTuning(java.time.LocalDate.of(1965, 10, 2),
+                "england", "football-league-second").get("ai.levelAttackMinute") == null, "other leagues unchanged");
+    }
+
+    @Test
     void aBetterLeaderReadsTheGameSooner() {
         assertEquals(45, Captain.actsFrom(Captain.LATE_MINUTE, 1.0), 1e-12);
         assertEquals(75, Captain.actsFrom(Captain.LATE_MINUTE, 0.0), 1e-12);

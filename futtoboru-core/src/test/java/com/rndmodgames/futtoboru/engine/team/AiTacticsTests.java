@@ -261,6 +261,29 @@ class AiTacticsTests extends BaseTest {
         assertEquals(AiTactics.identity(everton), AiTactics.identity(loaded));
     }
 
+    /** FIX-SCOT88 (D31): a side that has lost in every shape of the day still fields eleven (GP-05a drops none then). */
+    @Test
+    void aSideLosingInEveryShapeStillFieldsEleven() {
+        SaveGame game = NewGameFixture.newGame(application);
+        Club everton = club(game, "everton");
+        Club stoke = club(game, "stoke");
+        for (TeamShape shape : TeamShape.values()) {
+            for (int i = 0; i < com.rndmodgames.futtoboru.engine.report.ShapeRecords.MIN_JUDGED; i++) {
+                Match m = match(everton, stoke, 914_000L + shape.ordinal() * 10 + i, DAY.minusWeeks(1));
+                m.setHomeSheet(new TeamSheet(everton.getId(), shape, null));
+                m.setAwaySheet(new TeamSheet(stoke.getId(), TeamShape.TWO_THREE_FIVE, null));
+                m.setHomeGoals(0);
+                m.setAwayGoals(5);
+                m.setIsPlayed(true);
+                com.rndmodgames.futtoboru.engine.report.ShapeRecords.afterMatch(game, m);
+            }
+            assertTrue(com.rndmodgames.futtoboru.engine.report.ShapeRecords.losing(game, everton, shape), shape.label());
+        }
+        assertTrue(TeamSheets.available(everton).size() >= 11);
+        TeamSheet sheet = TeamSheets.aiPick(match(everton, stoke, 915_000L, DAY), everton, game, RandomSource.seeded(7));
+        assertEquals(11, sheet.selectedCount(), "eleven men, not an empty sheet");
+    }
+
     // ---------------------------------------------------------------------------------------------- helpers
 
     private static void addResults(Club club, Club other, LocalDateTime from, int n, int goalsFor, int goalsAgainst) {
