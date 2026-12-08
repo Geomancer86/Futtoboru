@@ -250,7 +250,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/Motions.java` | 40, 62, 66, 68, 70, 104, 393 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/committee/TabledMotions.java` | 43, 60, 62, 64, 70, 73 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/contracts/AiRetainedList.java` | 30 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/contracts/ContractManager.java` | 80, 83, 85, 689, 1122, 1828 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/contracts/ContractManager.java` | 80, 83, 85, 689, 1122, 1834 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/contracts/ContractTerms.java` | 28, 30, 36, 38, 41, 43, 48, 98, 180, 209, 211, 214, 219, 221, 224, 227 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/contracts/Eastham.java` | 29, 35, 37, 40, 43 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/contracts/EngagementTerm.java` | 25, 27 |
@@ -266,11 +266,11 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/CharityCupData.java` | 11 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/CharityCups.java` | 48 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/ContinentalBackground.java` | 24, 30, 33, 36, 63, 86, 188 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/ContinentalCups.java` | 56, 57, 60, 70, 73, 76, 79, 192, 220, 229, 608, 623, 771, 798 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/ContinentalCups.java` | 56, 57, 60, 70, 73, 76, 79, 192, 220, 229, 618, 633, 781, 808 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/ContinentalGate.java` | 25, 57 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/ContinentalGroups.java` | 37, 225 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/ContinentalPress.java` | 50, 52, 54, 341 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/CupBracketManager.java` | 496, 511, 545, 627 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/CupBracketManager.java` | 508, 523, 557, 639 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/CupEntry.java` | 37, 39, 41, 43, 118, 119 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/CupGroups.java` | 37 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/cup/CupGroupStage.java` | 63 |
