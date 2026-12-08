@@ -44,21 +44,56 @@ def test_placeholder_markers():
         assert people[r["president"]].get("generated", False) is (r["presidentSource"]["kind"] != "sourced")  # PR-01a
         assert people[r["president"]]["confidence"] == "placeholder"
         assert "ARG65-03" in grounds[r["ground"]]["notes"]
-        assert people[r["manager"]]["confidence"] == "placeholder"
+        m = people[r["manager"]]  # VERIFY-STAFF65: a man checked on his own article has a full birth date and `unverified`
+        assert m["confidence"] == ("unverified" if len(m["born"]) == 10 else "placeholder")
 
 
 def test_sourced_dts_kept_and_1966_only_men_not_used():
     clubs, setup, people, _g = _state()
-    src = fp.sourced_managers(fp.PROPOSED, set(clubs))
-    assert len(src) == 7
+    src = fp.manager_choice(fp.PROPOSED, set(clubs))
+    assert len(src) == 8  # MGR65-DATA: Boca (Deambrossi), Rosario Central (D'Amico), Ferro (Dellacha) + 5 single-name clubs
     for c, row in src.items():
         m = people[setup[c]["manager"]]
         assert setup[c]["managerSource"]["kind"] == "sourced"
         assert f"{m['firstName']} {m['lastName']}" == row["nameAsPrinted"]
         assert "generated" not in m
-    for c in ("san-lorenzo-de-almagro", "rosario-central", "newells-old-boys"):  # rows start in 1966
+    for c in ("san-lorenzo-de-almagro", "racing-club-avellaneda", "newells-old-boys"):  # several undated 1965 men: conflict
         assert setup[c]["managerSource"]["kind"] == "generated"
-    assert sum(1 for r in setup.values() if r["managerSource"]["kind"] == "generated") == 75
+    assert sum(1 for r in setup.values() if r["managerSource"]["kind"] == "generated") == 74
+
+
+def test_in_post_at_start_dated_and_year_rows():
+    assert fp.in_post_at_start({"from": "31 de julio de 1963", "to": "5 de abril de 1965"})
+    assert not fp.in_post_at_start({"from": "18 de abril de 1965", "to": "2 de octubre de 1966"})  # after 1 Jan 1965
+    assert fp.in_post_at_start({"from": "26/04/1964", "to": "20/06/1965"})
+    assert not fp.in_post_at_start({"from": "27/06/1965", "to": "27/06/1965"})
+    assert fp.in_post_at_start({"from": "1965", "to": "1966"}) and fp.in_post_at_start({"from": "1964", "to": "1965"})
+    assert not fp.in_post_at_start({"from": "1963", "to": "1964"}) and not fp.in_post_at_start({"from": "1966", "to": None})
+
+
+def test_65m_real_conflict_and_ids():
+    clubs, setup, people, _g = _state()
+    real, conflicts, spoken = fp.sourced_managers_65m(fp.PROPOSED, set(clubs))
+    assert {c: r["nameAsPrinted"] for c, r in real.items()} == {
+        "boca-juniors": "Aristóbulo Deambrossi", "rosario-central": "José D'Amico", "river-plate-buenos-aires": "Renato Cesarini",
+        "club-atletico-independiente": "Manuel Giudice", "velez-sarsfield": "Jorge Ismael Ruiz", "estudiantes-la-plata": "Osvaldo Zubeldía",
+        "club-atletico-lanus": "Julio Areso", "ferro-carril-oeste": "Pedro Dellacha"}
+    assert set(conflicts) == {"racing-club-avellaneda", "san-lorenzo-de-almagro", "newells-old-boys"}
+    assert not set(real) & set(conflicts) and (set(real) | set(conflicts)) <= spoken
+    for c, r in real.items():  # every real man carries his own printed source and a placeholder birth year (D30)
+        m = people[setup[c]["manager"]]
+        assert m["sources"][:len(r["source"])] == r["source"] and setup[c]["managerSource"]["sources"] == r["source"]
+        assert m["confidence"] == ("unverified" if len(m["born"]) == 10 else "placeholder")  # VERIFY-STAFF65
+    pack_ids = {p["id"] for p in _read(PACK / "people.json")}
+    ids = _read(PACK / "ids.json")
+    retired = set(ids["retired"]["person"])
+    numbers = list(ids["ids"]["person"].values())
+    assert len(numbers) == len(set(numbers))
+    for old in ("nestor-rossi-1911", "nestor-rossi-1916", "aristobulo-deambrossi-1911", "jose-damico-1911", "victor-hugo-bagnulo-1919"):
+        assert old in retired and old in ids["ids"]["person"] and old not in pack_ids  # VERIFY-STAFF65: aliased to the corrected id
+    for gone in ("nestor-rossi-1911", "juan-jose-pizzuti-1911", "enrique-daniel-vera-1916", "roberto-garcia-1907"):
+        assert gone in retired and gone in ids["ids"]["person"] and gone not in pack_ids  # retired append-only, never reused
+    assert not retired & pack_ids
 
 
 def test_covers_1965():

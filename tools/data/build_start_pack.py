@@ -1163,6 +1163,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     need["person"] = {keep.get(r, r) for r in need["person"]}
     for row in setup.values():  # ARG65-04: the director tecnico and the comision president are people of the pack
         need["person"].update(row[k] for k in ("manager", "president", "chairman") if row.get(k))
+    # VERIFY-STAFF65: the men of the pack's hand-added dated staff changes (staff/anchors.json, STAFF-ANCHOR, carried over
+    # byte for byte) stay people of the pack
+    for a in json.loads(carried.get("staff/anchors.json", b"[]").decode("utf-8")):
+        need["person"].update(a[k] for k in ("outgoing", "incoming") if isinstance(a, dict) and a.get(k))
     # ER66-06c (FIX-POOL-1865, D31): a staged competition the pack already held stays in it (season-1893's Argentine
     # levels 2-4 and the 1967 Metropolitano and Nacional are no 1893 edition's competition; a rebuild dropped them)
     staged_comps = {r.get("id") for r in _read(staging / "competitions.json") or [] if isinstance(r, dict)}

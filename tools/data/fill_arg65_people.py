@@ -37,6 +37,9 @@ SEED = 1965
 STAGING = fill_squad.STAGING
 PROPOSED = STAGING / "proposed"
 MANAGER_FILES = ("managers_RP-17a.json", "managers_RP-17b.json")
+MANAGER_FILE_65M = "managers_1965_RP-ARG65M.json"  # MGR65-DATA: the per-club picture of the 1965 Primera A (it overrides 17a/b)
+START = (1965, 1, 1)  # the pack's start day (season.json `start`)
+_MONTHS = {m: i + 1 for i, m in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split())}
 SETUP = "club_setup_ARG65-03.json"
 CURRENCY = "ars-mn"
 SOURCE = fill_arg65.SOURCE
@@ -90,6 +93,64 @@ def sourced_managers(proposed: Path = PROPOSED, clubs=None) -> dict:
                 continue
             if c not in out or _years(r["from"])[-1] >= _years(out[c]["from"])[-1]:
                 out[c] = r
+    return out
+
+
+def _date(text):
+    """(y, m, d) of a printed full date ('5 de abril de 1965', '26/04/1964'), or None for a year-only or missing value."""
+    t = str(text or "").strip().lower()
+    m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4})", t)
+    if m:
+        return int(m[3]), int(m[2]), int(m[1])
+    m = re.fullmatch(r"(\d{1,2}) de (\w+) de (\d{4})", t)
+    if m and m[2] in _MONTHS:
+        return int(m[3]), _MONTHS[m[2]], int(m[1])
+    return None
+
+
+def in_post_at_start(row: dict) -> bool:
+    """MGR65-DATA: a printed tenure counts only if from <= the start day <= to. Full dates compare to 1 Jan 1965; a
+    year-only bound is read by year (a year-only from 1965 stays possible: no day is printed; a `to` of 1965 holds)."""
+    f, t = _date(row.get("from")), _date(row.get("to"))
+    fy, ty = _years(row.get("from")), _years(row.get("to"))
+    if not fy:
+        return False
+    if f is not None:
+        if f > START:
+            return False
+    elif fy[-1] > YEAR:
+        return False
+    if t is not None:
+        return t >= START
+    return not ty or ty[-1] >= YEAR
+
+
+def sourced_managers_65m(proposed: Path = PROPOSED, clubs=None) -> tuple:
+    """MGR65-DATA: (club -> the single RP-ARG65M row whose tenure covers the start day, conflicts: club -> its rows,
+    the clubs the file speaks for). Several covering men (undated rows of one club) are a conflict: none is taken, the
+    club stays generated. A club whose rows none covers is generated too."""
+    path = proposed / MANAGER_FILE_65M
+    found, spoken = {}, set()
+    if path.exists():
+        for r in _read(path)["rows"]:
+            c = r.get("club")
+            if (clubs is not None and c not in clubs) or not r.get("nameAsPrinted"):
+                continue
+            spoken.add(c)
+            if in_post_at_start(r):
+                found.setdefault(c, []).append(r)
+    out = {c: rows[0] for c, rows in found.items() if len(rows) == 1}
+    conflicts = {c: rows for c, rows in found.items() if len(rows) > 1}
+    return out, conflicts, spoken
+
+
+def manager_choice(proposed: Path = PROPOSED, clubs=None) -> dict:
+    """club -> the row naming the real director tecnico (RP-ARG65M where it speaks, else RP-17a/b); conflict clubs absent."""
+    out = sourced_managers(proposed, clubs)
+    real, _conflicts, spoken = sourced_managers_65m(proposed, clubs)
+    for c in spoken:
+        out.pop(c, None)
+    out.update(real)
     return out
 
 
@@ -175,6 +236,66 @@ def apply_presidents(staging: Path = STAGING, write: bool = True) -> dict:
     return {"changed": changed, "conflicts": conflicts}
 
 
+def apply_managers(staging: Path = STAGING, write: bool = True) -> dict:
+    """MGR65-DATA: bring each club's director tecnico in line with `manager_choice`: a real man replaces a generated one
+    (or another real man whose printed tenure differs), a conflict club goes back to a generated man. The replaced man
+    leaves staging people and is listed in withdrawn.json (the pack build retires his number, append-only). A NEW person
+    by name as printed, never matched to an existing man on name + year. A second run changes nothing."""
+    people = _read(staging / "people.json")
+    taken = {p["id"] for p in people}
+    core_people = fill_squad.CORE / "people.json"
+    if core_people.exists():
+        taken |= {p["id"] for p in _read(core_people)}
+    retired = set()
+    reg = fill_squad.CORE.parent / "season-1965" / "ids.json"
+    if reg.exists():
+        retired = set((_read(reg).get("retired") or {}).get("person") or [])
+    setup_path = staging / "proposed" / SETUP
+    setup = _read(setup_path)
+    cl = {r["club"] for r in setup}
+    choice = manager_choice(staging / "proposed", cl)
+    _real, conflicts, _sp = sourced_managers_65m(staging / "proposed", cl)
+    pool = names.load("argentina")
+    wpath = staging / "proposed" / "withdrawn.json"
+    wd = _read(wpath) if wpath.exists() else {}
+    changed = {}
+    for row in setup:
+        club, src, r = row["club"], row["managerSource"], choice.get(row["club"])
+        if r:
+            if src.get("kind") == "sourced" and src.get("from") == r.get("from") and src.get("to") == r.get("to") \
+                    and list(src.get("sources") or []) == list(r["source"]):
+                continue
+            first, last = split_name(r["nameAsPrinted"])
+            rng = random.Random(f"fill_arg65_managers|{club}|{SEED}")
+            born = YEAR - rng.randint(38, 58)
+            p = _new_person(taken | retired, first, last, born,
+                            f"Director tecnico of {club} in post at the 1965 start as printed by {r['source'][0]} "
+                            f"('{r['nameAsPrinted']}', {r.get('from')} to {r.get('to')}); new person by name as printed, never "
+                            f"matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated {born}: "
+                            f"placeholder (D30).", list(r["source"]), False)
+            new_src = {"kind": "sourced", "from": r.get("from"), "to": r.get("to"), "sources": list(r["source"]),
+                       "confidence": r.get("confidence", "single-source")}
+            why = f"{club} director tecnico replaced by the RP-ARG65M man in post at the 1965 start (MGR65-DATA)"
+        elif club in conflicts and src.get("kind") == "sourced":
+            rng = random.Random(f"fill_arg65_managers|{club}|{SEED}|restored")
+            p = _gen_man(rng, taken | retired, pool, f"Generated director tecnico of {club} {SEASON} (MGR65-DATA, D30): not a "
+                         f"real man; RP-ARG65M prints several undated 1965 men for the club (conflict).", rng.randint(38, 58))
+            new_src = {"kind": "generated", "confidence": "placeholder", "sources": [SOURCE]}
+            why = f"{club} RP-ARG65M prints several undated 1965 men: conflict, generated man restored (MGR65-DATA)"
+        else:
+            continue
+        taken.add(p["id"])
+        wd.setdefault("person", {})[row["manager"]] = why
+        people = [x for x in people if x["id"] != row["manager"]] + [p]
+        row["manager"], row["managerSource"] = p["id"], new_src
+        changed[club] = p["id"]
+    if write and changed:
+        st.write_people(staging / "people.json", people)
+        st.write(setup_path, setup)
+        st.write(wpath, wd)
+    return {"changed": changed, "conflicts": conflicts}
+
+
 def _restore_conflicted(staging: Path, setup: list, people: list, taken: set, conflicts: dict):
     """A club whose sourced president became a conflict (one source naming two men for the term) goes back to a
     generated president: a NEW man (never a retired number's name), the sourced man leaves staging people.
@@ -243,7 +364,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
     rows = {r["club"]: r for r in squads}
     setup_path = staging / "proposed" / SETUP
     old = {r["club"]: r for r in _read(setup_path)} if setup_path.exists() else {}
-    sourced = sourced_managers(staging / "proposed", set(clubs))
+    sourced = manager_choice(staging / "proposed", set(clubs))
     out = []
     for club in clubs:
         if club in old and old[club].get("manager") in by_id and old[club].get("president") in by_id:
@@ -319,6 +440,8 @@ def main(argv=None) -> int:
     res = build(write=not a.dry_run)
     pres = apply_presidents(write=not a.dry_run)
     print(f"PR-01a: {len(pres['changed'])} presidents changed ({', '.join(pres['changed'])}); conflicts: {sorted(pres['conflicts'])}")
+    mg = apply_managers(write=not a.dry_run)
+    print(f"MGR65-DATA: {len(mg['changed'])} managers changed ({', '.join(mg['changed'])}); conflicts: {sorted(mg['conflicts'])}")
     srcd = sum(1 for r in res.values() if r["managerSource"]["kind"] == "sourced")
     print(f"{len(res)} clubs: {srcd} sourced DTs, {len(res) - srcd} generated; bands "
           + ", ".join(f"{b[0]}={sum(1 for r in res.values() if r['band'] == b[0])}" for b in BANDS))

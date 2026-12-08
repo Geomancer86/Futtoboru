@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 212327,
+  "next": 212334,
   "ids": {
     "continent": {},
     "country": {},
@@ -2322,7 +2322,14 @@
       "ricardo-soriva-1922": 212323,
       "rodolfo-sued-1923": 212324,
       "santiago-saccol-1899": 212325,
-      "alberto-j-armando-1900": 212326
+      "alberto-j-armando-1900": 212326,
+      "aristobulo-deambrossi-1911": 212327,
+      "gabriel-pontoni-1925": 212328,
+      "jose-damico-1911": 212329,
+      "pedro-dellacha-1924": 212330,
+      "jose-maria-casullo-1911": 212331,
+      "nestor-rossi-1916": 212332,
+      "victor-hugo-bagnulo-1919": 212333
     },
     "region": {},
     "season": {
@@ -2383,6 +2390,7 @@
   },
   "retired": {
     "person": [
+      "alberto-j-armando-1900",
       "anibal-ernesto-bravo-1937",
       "anibal-menendez-1938",
       "antonio-rafael-tapia-1945",
@@ -2398,6 +2406,7 @@
       "carlos-pizarro-1937",
       "domingo-artime-1938",
       "emilio-reynoso-1941",
+      "enrique-daniel-vera-1916",
       "fabian-giordano-1938",
       "fermin-paez-1937",
       "gabriel-sandoval-1940",
@@ -2410,10 +2419,12 @@
       "jorge-contreras-1921",
       "jorge-omar-tapia-1944",
       "jose-luis-palacios-1902",
+      "juan-jose-pizzuti-1911",
       "julio-cesar-gomez-1937",
       "luis-franco-1944",
       "miguel-reynoso-1941",
       "nestor-navarro-1939",
+      "nestor-rossi-1911",
       "nicolas-funes-1938",
       "orlando-olmos-1944",
       "osvaldo-ariel-suarez-1942",
@@ -2425,6 +2436,7 @@
       "ramiro-leiva-1945",
       "ricardo-daniel-arias-1941",
       "ricardo-daniel-vidal-1939",
+      "roberto-garcia-1907",
       "rodolfo-godoy-1941",
       "rodolfo-romano-1941",
       "roque-antonio-gimenez-1943",
@@ -2434,7 +2446,10 @@
       "vicente-arias-1942",
       "victor-nunez-1943",
       "victor-prieto-1939",
-      "alberto-j-armando-1900"
+      "aristobulo-deambrossi-1911",
+      "jose-damico-1911",
+      "victor-hugo-bagnulo-1919",
+      "nestor-rossi-1916"
     ]
   }
 }
