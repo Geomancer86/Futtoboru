@@ -4,13 +4,13 @@
     "players": [
       "miguel-angel-santoro-1942",
       "ruben-navarro-1933",
-      "raul-decaria-1865",
+      "raul-decaria-1939",
       "roberto-ferreiro-1935",
       "david-acevedo-1937",
       "juan-carlos-guzman-1941",
       "raul-bernao-1941",
       "osvaldo-mura-1942",
-      "luis-suarez-1865",
+      "luis-suarez-1938-2",
       "roque-avallay-1945",
       "raul-savoy-1940",
       "jose-paflik-1865",
@@ -73,7 +73,7 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Roque_Avallay"
       },
-      "luis-suarez-1865": {
+      "luis-suarez-1938-2": {
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Luis_Eduardo_Su%C3%A1rez"
       },
@@ -92,6 +92,10 @@
       "vicente-de-la-mata-1944": {
         "position": "half-back",
         "source": "https://es.wikipedia.org/wiki/Vicente_de_la_Mata_(hijo)"
+      },
+      "raul-decaria-1939": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Decaria"
       }
     },
     "ratings": {},
