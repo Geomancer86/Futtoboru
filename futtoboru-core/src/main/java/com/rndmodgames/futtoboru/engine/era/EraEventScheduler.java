@@ -57,8 +57,71 @@ public final class EraEventScheduler {
             Message m = build(e, today);
             messages.deliverMessage(m);
             out.add(m);
+            for (Message extra : followUps(game, e, today)) { // GP-13: a tactics hint and one club's answer
+                messages.deliverMessage(extra);
+                out.add(extra);
+            }
         }
         return out;
+    }
+
+    /** GP-13: the hint's key suffix and the answer's, both optional language keys of an event ({@code <key>.hint.title}) */
+    public static final String HINT = ".hint";
+    public static final String RESPONSE = ".response";
+    public static final String HINT_TYPE = "ERA_HINT";
+
+    /**
+     * GP-13: on the day a law changes, a letter of what it means for the team sheet ({@code <key>.hint.title/.body}) and
+     * a news line of how one AI club answered ({@code <key>.response.title/.body}, {0} = the club): both only when the
+     * bundle words them, so an event with no hint sends nothing more. The AI reads the same rule through the era
+     * parameters; the club named is the first other club of the player's league in a day-stable order.
+     */
+    static List<Message> followUps(SaveGame game, EraProfile.Event e, LocalDate today) {
+        List<Message> out = new ArrayList<>();
+        if (e.messageKey() == null) {
+            return out;
+        }
+        if (LanguageModLoader.hasValue(e.messageKey() + HINT + TITLE)) {
+            Message m = build(e, today);
+            m.setCategory(MessageCategory.LEAGUE);
+            m.setMessageType(HINT_TYPE);
+            m.setSender(null);
+            m.setTitle(LanguageModLoader.getValue(e.messageKey() + HINT + TITLE));
+            m.setPlainTextMessage(LanguageModLoader.getValue(e.messageKey() + HINT + BODY));
+            out.add(m);
+        }
+        String club = LanguageModLoader.hasValue(e.messageKey() + RESPONSE + TITLE) ? respondingClub(game, e) : null;
+        if (club != null) {
+            Message m = build(e, today);
+            m.setCategory(MessageCategory.LEAGUE);
+            m.setMessageType(HINT_TYPE);
+            m.setSender(null);
+            m.setTitle(LanguageModLoader.format(e.messageKey() + RESPONSE + TITLE, club));
+            m.setPlainTextMessage(LanguageModLoader.format(e.messageKey() + RESPONSE + BODY, club));
+            out.add(m);
+        }
+        return out;
+    }
+
+    /** the AI club that answers a rule change: a stable pick (by the event's id) among the other clubs of the player's league */
+    static String respondingClub(SaveGame game, EraProfile.Event e) {
+        com.rndmodgames.futtoboru.data.Club mine = game.getCurrentClub();
+        com.rndmodgames.futtoboru.data.League league = mine == null ? null
+                : com.rndmodgames.futtoboru.engine.season.Leagues.of(game, mine);
+        if (league == null || league.getLeagueClubs() == null) {
+            return null;
+        }
+        List<String> names = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.Club c : league.getLeagueClubs()) {
+            if (c != null && c != mine && c.getName() != null) {
+                names.add(c.getName());
+            }
+        }
+        if (names.isEmpty()) {
+            return null;
+        }
+        java.util.Collections.sort(names);
+        return names.get(Math.floorMod(e.id().hashCode(), names.size()));
     }
 
     private static final String TITLE = ".title";

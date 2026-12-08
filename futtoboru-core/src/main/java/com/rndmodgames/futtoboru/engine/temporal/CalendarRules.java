@@ -80,6 +80,9 @@ public final class CalendarRules {
          * belongs to the latest round day before it; that round's ties take [round day, extra days...] in bracket order
          */
         final List<MonthDay> tieDays;
+        /** LAWS-65: where the round days come from, and how sure (read after construction from the data) */
+        String roundDaysSource;
+        String roundDaysConfidence;
 
         Cup(String competition, DayRule opens, DayRule firstDraw, boolean openDraw, int drawDaysAfterRound,
                 DayRule finalDay, MonthDay properFrom, int daysBetweenRounds, DayOfWeek earlyRoundsOn,
@@ -124,6 +127,21 @@ public final class CalendarRules {
 
         public String getCompetition() {
             return competition;
+        }
+
+        /** LAWS-65: the source (a URL or file) the data gives for the cup's round days; null when it names none */
+        public String getRoundDaysSource() {
+            return roundDaysSource;
+        }
+
+        /** LAWS-65: how sure the data is of the round days (verified, unverified, placeholder); null when unsaid */
+        public String getRoundDaysConfidence() {
+            return roundDaysConfidence;
+        }
+
+        /** LAWS-65: the first round's month-day when the season names its rounds' days, else null */
+        public MonthDay firstRoundDay() {
+            return roundDays.isEmpty() ? null : roundDays.get(0);
         }
 
         /** Each round drawn after the round before is decided (true), or paired by the first draw's bracket */
@@ -459,13 +477,16 @@ public final class CalendarRules {
             }
             Cup d = base.cup(null);
             String early = c.getString("earlyRoundsOn", null);
-            cups.add(new Cup(competition, dayRule(c.get("opens"), d.opens), dayRule(c.get("firstDraw"), d.firstDraw),
+            Cup made = new Cup(competition, dayRule(c.get("opens"), d.opens), dayRule(c.get("firstDraw"), d.firstDraw),
                     "open-draw".equals(c.getString("laterDraws", "open-draw")),
                     c.getInt("drawDaysAfterRound", d.drawDaysAfterRound), dayRule(c.get("final"), d.finalDay),
                     c.has("properFrom") ? monthDay(c.getString("properFrom")) : d.properFrom,
                     c.getInt("daysBetweenRounds", d.daysBetweenRounds), weekday(early, d.earlyRoundsOn),
                     c.getInt("maxEarlyRounds", d.maxEarlyRounds), monthDays(c.get("roundDays")),
-                    monthDays(c.get("groupDays")), monthDays(c.get("legPairs")), monthDays(c.get("tieDays"))));
+                    monthDays(c.get("groupDays")), monthDays(c.get("legPairs")), monthDays(c.get("tieDays")));
+            made.roundDaysSource = c.getString("roundDaysSource", null);
+            made.roundDaysConfidence = c.getString("roundDaysConfidence", null);
+            cups.add(made);
         }
         if (list == null) {
             cups.addAll(base.cups.values());

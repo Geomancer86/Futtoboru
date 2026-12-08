@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.engine.era.LawsPage.Change;
 import com.rndmodgames.futtoboru.engine.era.LawsPage.Laws;
 import com.rndmodgames.futtoboru.engine.era.LawsPage.Line;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
@@ -74,6 +75,7 @@ public class LawsScreenTable extends VisTable {
                 GameFormat.longDate(today)));
         intro.setWrap(true);
         content.add(intro).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(pad).padBottom(pad).row();
+        addNewThisSeason(save, today, pad);
         int index = 0;
         for (Group group : groups(save, today)) {
             VisTable card = card(group, index);
@@ -84,8 +86,97 @@ public class LawsScreenTable extends VisTable {
         content.add().height(UiTheme.space("lg")).row();
     }
 
+    /** LAWS-65: the names of the pieces of the "New this season" block, for the headless tests */
+    public static final String NEW_NAME = "laws-new-";
+    public static final String CUP_LINE_NAME = "laws-cup-first-round-";
+
+    /** LAWS-65 (PR-12, GP-13): what is new this season (era events that take effect in it) and each cup's first-round week */
+    private void addNewThisSeason(SaveGame save, LocalDate today, float pad) {
+        String country = countryOf(save);
+        List<String[]> scopes = scopes(save);
+        List<String> ids = new ArrayList<>();
+        for (String[] s : scopes) {
+            if (s[0] != null) {
+                ids.add(s[0]);
+            }
+        }
+        List<LawsPage.NewLaw> news = LawsPage.newThisSeason(today, country, ids);
+        List<String> cupLines = new ArrayList<>();
+        var calendar = SeasonCalendar.forSeason(LawsPage.seasonStartYear(today), country);
+        for (String[] s : scopes) {
+            if (!"cup".equals(s[2])) {
+                continue;
+            }
+            LocalDate first = calendar.cupFirstRound(s[0]);
+            var rules = calendar.cupRules(s[0]);
+            if (first == null || rules == null) {
+                continue;
+            }
+            String none = LanguageModLoader.getValue("season_laws_no_source");
+            cupLines.add(LanguageModLoader.format("season_laws_cup_first_round", s[1],
+                    GameFormat.mediumDate(first.minusDays(first.getDayOfWeek().getValue() - 1L)),
+                    rules.getRoundDaysSource() == null ? none : rules.getRoundDaysSource(),
+                    rules.getRoundDaysConfidence() == null ? none : rules.getRoundDaysConfidence()));
+        }
+        if (news.isEmpty() && cupLines.isEmpty()) {
+            return;
+        }
+        VisTable block = Cards.card();
+        block.setName(NEW_NAME + "block");
+        block.add(Cards.titleLabel(LanguageModLoader.getValue("season_laws_new_title"))).left().growX().row();
+        block.addSeparator().padBottom(UiTheme.space("xs")).row();
+        int n = 0;
+        for (LawsPage.NewLaw law : news) {
+            VisLabel label = wrapped(LanguageModLoader.format("season_laws_new_line", GameFormat.mediumDate(law.from()),
+                    LanguageModLoader.getValue(law.key() + ".title"),
+                    law.source() == null ? LanguageModLoader.getValue("season_laws_no_source") : law.source()));
+            label.setName(NEW_NAME + n++);
+            block.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        }
+        n = 0;
+        for (String line : cupLines) {
+            VisLabel label = wrapped(line);
+            label.setName(CUP_LINE_NAME + n++);
+            block.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        }
+        content.add(block).left().padLeft(pad).padBottom(pad).row();
+    }
+
+    /** the country of the club's league (the club's own, else the league's) */
+    static String countryOf(SaveGame save) {
+        String country = EraRules.countryOf(save.getCurrentClub());
+        for (String[] s : scopes(save)) {
+            if (country == null && "league".equals(s[2])) {
+                country = EraRules.competitionScope(s[0])[0];
+            }
+        }
+        return country;
+    }
+
     /** the scopes of the page: the club's league, the cups of its country, its friendlies; equal laws share a card */
     static List<Group> groups(SaveGame save, LocalDate today) {
+        String country = countryOf(save);
+        List<String[]> scopes = scopes(save);
+        List<Group> groups = new ArrayList<>();
+        for (String[] s : scopes) {
+            Laws laws = LawsPage.build(today, s[0], country, "league".equals(s[2]));
+            Group same = null;
+            for (Group g : groups) {
+                if (g.laws().sameAs(laws)) {
+                    same = g;
+                }
+            }
+            if (same != null) {
+                same.names().add(s[1]);
+            } else {
+                groups.add(new Group(new ArrayList<>(List.of(s[1])), laws));
+            }
+        }
+        return groups;
+    }
+
+    /** the scopes {data id, name, kind}: the club's league, the cups of its country, its friendlies */
+    static List<String[]> scopes(SaveGame save) {
         Club club = save.getCurrentClub();
         String country = EraRules.countryOf(club);
         List<String[]> scopes = new ArrayList<>(); // {data id, name, kind}
@@ -109,22 +200,7 @@ public class LawsScreenTable extends VisTable {
             }
         }
         scopes.add(new String[] { null, LanguageModLoader.getValue("season_laws_friendlies"), "friendly" });
-        List<Group> groups = new ArrayList<>();
-        for (String[] s : scopes) {
-            Laws laws = LawsPage.build(today, s[0], country, "league".equals(s[2]));
-            Group same = null;
-            for (Group g : groups) {
-                if (g.laws().sameAs(laws)) {
-                    same = g;
-                }
-            }
-            if (same != null) {
-                same.names().add(s[1]);
-            } else {
-                groups.add(new Group(new ArrayList<>(List.of(s[1])), laws));
-            }
-        }
-        return groups;
+        return scopes;
     }
 
     private VisTable card(Group group, int index) {

@@ -45,6 +45,23 @@ class LawsScreenLayoutTest extends SaveScreenHarness {
         }
     }
 
+    /** LAWS-65: the 1888-89 page has a "New this season" block (the League's points system of November 1888) with its source. */
+    @Test
+    void theNewThisSeasonBlockListsTheSeasonsLawsWithTheirSource() {
+        for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+            openScreen(size[0], size[1]);
+            open(GameScreenId.LAWS);
+            String where = "laws " + size[0] + "x" + size[1];
+            assertNotNull(find(LawsScreenTable.NEW_NAME + "block"), where + ": the block");
+            assertNotNull(find(LawsScreenTable.NEW_NAME + "0"), where + ": its first line");
+            String page = text(stage().getRoot());
+            assertTrue(page.contains("New this season"), page);
+            assertTrue(page.contains("(source: "), where + "\n" + page);
+            assertFalse(page.contains("season_laws_"), where + ": a raw key\n" + page);
+            assertSound(where);
+        }
+    }
+
     @Test
     void theLawsEntryHasAStableScreenNumber() {
         assertEquals(50003, GameScreenId.LAWS.id());
