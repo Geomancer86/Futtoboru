@@ -542,8 +542,11 @@ class FullSeasonTests extends BaseTest {
             if (path.endsWith("R")) {
                 LocalDate tie = tieDays.get(path.substring(0, path.length() - 1));
                 assertNotNull(tie, "replay " + path + " of a tie");
-                long after = java.time.temporal.ChronoUnit.DAYS.between(tie, d);
-                assertTrue(after >= 2 && after <= 7, "replay " + path + " in the week after the tie: " + tie + " -> " + d);
+                // POST-01: a replay put off by frost is judged on the day it was fixed (FIX-SCRATCHPRO: Derby now
+                // travel, and their replay with Wrexham, fixed for 25 Feb 1889, was called off twice to the 27th)
+                LocalDate fixed = m.getPostponedFrom() != null ? m.getPostponedFrom().toLocalDate() : d;
+                long after = java.time.temporal.ChronoUnit.DAYS.between(tie, fixed);
+                assertTrue(after >= 2 && after <= 7, "replay " + path + " in the week after the tie: " + tie + " -> " + fixed);
                 assertNotEquals(DayOfWeek.SUNDAY, d.getDayOfWeek(), "no football on Sunday: " + path);
             } else if (m.getRound() <= first.cupEdition.getQualifyingRounds()) {
                 // FIX-CUPBOT: the qualifying round is played midweek before the first round proper; FIX-CUPDRAW: in
