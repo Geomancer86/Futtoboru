@@ -51,7 +51,9 @@ def test_sourced_kept_and_generated_marked_with_v2_positions():
     # batch 13 re-pin: the RP-05/05b/05c fold put real Division 3-4 men where fillers stood (was generated >= 1800)
     # FIX-32B re-pin: SQ6566-DATA put 139 real men (RP-H07/H07b/H08) where 140 fillers stood (1098+1537 -> 1237+1397,
     # 2635 -> 2634 men); DEDUPE65's 6 merges are sourced into sourced (no count change). Was sourced >= 1000, generated >= 1500.
-    assert sourced >= 1200 and generated >= 1350 and sourced + generated == 2634
+    # ENG65D1-DATA: Baker (Arsenal) and Britt (West Ham) start at their selling clubs, so Forest and Blackburn are each one
+    # man short (listed gaps, no filler added): 2634 -> 2632.
+    assert sourced >= 1200 and generated >= 1350 and sourced + generated == 2632
 
 
 def test_no_other_season_men_added():
