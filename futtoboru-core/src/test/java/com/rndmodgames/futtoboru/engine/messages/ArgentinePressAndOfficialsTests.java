@@ -16,15 +16,18 @@ import java.util.List;
 import java.util.Set;
 import java.util.stream.Stream;
 
+import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.officials.MatchOfficials;
 import com.rndmodgames.futtoboru.engine.officials.Official;
 import com.rndmodgames.futtoboru.engine.officials.OfficialsPool;
+import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
 /**
@@ -37,13 +40,29 @@ class ArgentinePressAndOfficialsTests {
 
     private static final String ARGENTINA = "argentina";
     private static final List<String> ENGLISH_PAPERS = List.of("northern-football-gazette", "mill-towns-pioneer",
-            "mersey-sporting-herald", "midland-football-argus", "metropolitan-football-review");
+            "mersey-sporting-herald", "midland-football-argus", "metropolitan-football-review",
+            // ENG65-AGENTS: the 1960s papers of the 1965-66 pack (the default load reads every pack; a game of an
+            // era prints only its own, see WeeklyPaper.inEra)
+            "northern-saturday-sports", "red-rose-football-final", "midland-saturday-football-mail",
+            "metropolitan-saturday-final", "western-football-herald", "scottish-saturday-sports-post",
+            "ulster-football-sun");
 
     static Press press;
 
     @BeforeAll
     static void load() {
         press = Press.from(GameData.loadDefault());
+        // batch 24: WeeklyPaper.pressOf filters by the current game's era (ENG65-AGENTS); a game an earlier test left
+        // in EraRules (an 1888 one) dropped the 1960s papers here, so these checks run with no current game
+        before = EraRules.currentGame();
+        EraRules.useGame(null);
+    }
+
+    static SaveGame before;
+
+    @AfterAll
+    static void restore() {
+        EraRules.useGame(before);
     }
 
     private static List<String> ids(Press p) {

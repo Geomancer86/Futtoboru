@@ -37,22 +37,26 @@ import com.rndmodgames.localization.LanguageModLoader;
  * <ol>
  * <li><b>Metropolitano</b> ({@code argentine-metropolitano}): the Primera's clubs in two zones (seeded snake from the
  * year before's final table: placeholder, the 1967 zone lists are of the real 22 clubs, D30), home and away in the zone
- * on Sundays from the first Sunday on or after 3 March; the top two of each zone to semi-finals (first v the other
+ * on Sundays from the first Sunday on or after the year's printed opening (ER66-06c: 3 March 1967, 1 March 1968, 21
+ * February 1969, 20 March 1970, 5 March 1971, 25 February 1972), plus one interzonal match a round between the two
+ * clubs their zones rest (RSSSF arg67, counted in both zone tables; pairs by the schedule, the real derbies are not
+ * modelled: placeholder); the top two of each zone to semi-finals (first v the other
  * zone's second, at the first's ground, the Wednesday after) and a one-match final on a neutral ground the Sunday
  * after (6 August 1967 at El Gasometro, San Lorenzo's ground: sourced for 1967, later years reuse it). A drawn semi or
  * final goes to the club placed higher in the Metropolitano table (the tie rule is not printed: placeholder). The
  * Primera league's edition of the year holds it: its zones ({@link CompetitionEdition#getSections()}), its final table
  * (finalists first, then the zone tables merged) for the pyramid's moves, and its champion.</li>
  * <li><b>Nacional</b> ({@code argentine-nacional}): 16 clubs, the first six of each zone (12, the sourced count) and
- * four more for the interior's places (no interior club is in the game: the next best of the Metropolitano, the same
- * placeholder as {@link ForeignLeagues#editions}); one round, all against all, on Sundays from the first Sunday on or
- * after 8 September (17 December 1967 the last day). Its edition sits in the {@code argentine-nacional} competition
+ * the interior's clubs the year's page prints ({@link #INTERIOR}, ER66-06c; 1969: 13 + 5), the next best of the
+ * Metropolitano for one missing from the world; one round, all against all, on Sundays from the year's printed opening
+ * (8 September 1967 ... 13 October 1972; Sunday and Wednesday when Sundays would run past 22 December). The 1970-72
+ * formats (Metropolitano one table; Nacional zones of 10-14 and knock-out) are not modelled (placeholder, D30). Its edition sits in the {@code argentine-nacional} competition
  * record, so the history lists it with its table and champion.</li>
  * </ol>
  * Zone, final and Nacional matches are league matches (the club rows of the Primera table count them; they go back to
  * zero after the final and after the Nacional), tagged by bracket path ({@code MZ}, {@code MSF}, {@code MF},
- * {@code NAC}). Promotion and relegation: the pyramid's links read the Primera edition's final table (no 1967+ link is
- * sourced yet: nobody moves, as before).
+ * {@code NAC}; interzonal {@code MZI}). Promotion and relegation: the pyramid's links read the Primera edition's final
+ * table (ER66-06c: the printed counts per year, 1967-72; the Reclasificatorio is not played).
  */
 public final class ArgentineSplitYear {
 
@@ -70,6 +74,8 @@ public final class ArgentineSplitYear {
     static final int NACIONAL_CLUBS = 16;
 
     static final String ZONE = "MZ";
+    /** ER66-06c: an interzonal match (a zone match for both zones' tables: it starts with {@link #ZONE}) */
+    static final String INTERZONAL = "MZI";
     static final String SEMI = "MSF";
     static final String FINAL = "MF";
     static final String NAC = "NAC";
@@ -115,11 +121,13 @@ public final class ArgentineSplitYear {
         LocalDate opening = split.firstOpening(year);
         LocalDate last = opening;
         Long metroId = competitionId(game, METRO);
+        List<List<List<long[]>>> zoneDays = new ArrayList<>();
         for (int z = 0; z < ZONES; z++) {
             CupSection section = new CupSection(z + 1, zones.get(z), 2, ZONE_QUALIFY);
             section.setRows(table(game, section.getClubIds(), List.of()));
             sections.add(section);
             List<List<long[]>> days = CupGroups.matchdays(section);
+            zoneDays.add(days);
             int n = 1;
             for (int d = 0; d < days.size(); d++) {
                 LocalDate day = opening.plusWeeks(d);
@@ -129,6 +137,11 @@ public final class ArgentineSplitYear {
                 }
             }
         }
+        int n = 1;
+        for (long[] f : interzonal(zones, zoneDays)) {
+            LocalDate day = opening.plusWeeks(f[2]);
+            made.add(match(game, f[0], f[1], day, metroId, edition.getId(), INTERZONAL + n++));
+        }
         edition.setSections(sections);
         edition.setStartDate(opening.atStartOfDay());
         edition.setEndDate(last.plusDays(7).atTime(23, 0)); // the final's day
@@ -136,6 +149,46 @@ public final class ArgentineSplitYear {
         Log.info(Log.ENGINE_AUTHORITY, "ArgentineSplitYear", edition.getName() + ": Metropolitano zones of "
                 + zones.get(0).size() + " and " + zones.get(1).size() + ", " + made.size() + " matches from " + opening);
         return made;
+    }
+
+    /**
+     * ER66-06c: the interzonal match of each round (RSSSF arg67 "Intergroup": one a round, 22 rounds, each club two,
+     * home and away against the same club, e.g. Racing v Independiente rounds 10 and 21; es Wikipedia: "un partido por
+     * fecha llamado interzonal"). An odd zone rests one club a round: the two clubs resting meet, the first leg at the
+     * first zone's club on even rounds (the other's on odd), the return the other way round. Pairs by the schedule:
+     * the real pairs were the derbies ("los respectivos clasicos"), not modelled (placeholder, D30). Even or unequal
+     * zones rest nobody on some rounds: no interzonal then.
+     *
+     * @return {home, away, round index} per interzonal match
+     */
+    static List<long[]> interzonal(List<List<Long>> zones, List<List<List<long[]>>> zoneDays) {
+        List<long[]> out = new ArrayList<>();
+        if (zones.size() != 2 || zoneDays.size() != 2 || zoneDays.get(0).size() != zoneDays.get(1).size()) {
+            return out;
+        }
+        int days = zoneDays.get(0).size();
+        int half = days / 2;
+        for (int d = 0; d < days; d++) {
+            Long a = resting(zones.get(0), zoneDays.get(0).get(d));
+            Long b = resting(zones.get(1), zoneDays.get(1).get(d));
+            if (a == null || b == null) {
+                continue;
+            }
+            int leg = d < half ? d : d - half;
+            boolean aHome = (leg % 2 == 0) == (d < half);
+            out.add(aHome ? new long[] { a, b, d } : new long[] { b, a, d });
+        }
+        return out;
+    }
+
+    /** the one club of the zone with no match on the day, or null (none, or more than one) */
+    private static Long resting(List<Long> zone, List<long[]> day) {
+        List<Long> idle = new ArrayList<>(zone);
+        for (long[] f : day) {
+            idle.remove(Long.valueOf(f[0]));
+            idle.remove(Long.valueOf(f[1]));
+        }
+        return idle.size() == 1 ? idle.get(0) : null;
     }
 
     /** the clubs by the last final table of the league (best first), the rest by id */
@@ -196,9 +249,7 @@ public final class ArgentineSplitYear {
         int year = metro.getStartDate().getYear();
         List<Match> zone = matches(game, metro.getSections(), m -> metro.getId().equals(m.getCompetitionEditionId())
                 && m.getBracketPath() != null && m.getBracketPath().startsWith(ZONE));
-        for (CupSection s : metro.getSections()) {
-            s.setRows(table(game, s.getClubIds(), played(zone, s.getClubIds())));
-        }
+        zoneTables(game, metro.getSections(), zone);
         if (zone.isEmpty() || !allPlayed(zone)) {
             return;
         }
@@ -287,10 +338,76 @@ public final class ArgentineSplitYear {
                         rows.get(0).getPoints(), rows.size() > 1 ? name(game, rows.get(1).getClubId()) : "-"));
     }
 
+    /**
+     * ER66-06c: each zone's table from its own and its interzonal matches (RSSSF arg67 prints every club on 22 matches:
+     * 20 in the zone and its 2 interzonal ones, which count in each club's own zone table).
+     */
+    static void zoneTables(SaveGame game, List<CupSection> sections, List<Match> zone) {
+        List<Long> all = new ArrayList<>();
+        for (CupSection s : sections) {
+            all.addAll(s.getClubIds());
+        }
+        List<LeagueStandingRow> full = table(game, all, played(zone, all));
+        for (CupSection s : sections) {
+            List<LeagueStandingRow> own = new ArrayList<>();
+            for (LeagueStandingRow r : full) {
+                if (s.getClubIds().contains(r.getClubId())) {
+                    own.add(r);
+                }
+            }
+            s.setRows(renumber(own));
+        }
+    }
+
     // ------------------------------------------------------------------------------------------------ the Nacional
 
-    /** @return the clubs of the year's Nacional: the first six of each zone, then the next best to sixteen */
+    /**
+     * ER66-06c: the interior's clubs of each year's Nacional by data id, as es Wikipedia "Campeonato Nacional
+     * <year> (Argentina)" prints them: 1967 and 1968 the four Torneo Regional clubs, 1969 the five; 1970-72 the four
+     * "plazas fijas" (the Regional's clubs of those years, 2, 7 and 4, are not in the game's Nacional of 16:
+     * placeholder, D30). A club missing from the world gives its place to the Metropolitano's next best.
+     */
+    static final Map<Integer, List<String>> INTERIOR = Map.of(
+            1967, List.of("club-atletico-central-cordoba-santiago-del-estero", "chaco-for-ever",
+                    "san-lorenzo-mar-del-plata-1965", "club-atletico-san-martin-mendoza"),
+            1968, List.of("club-atletico-belgrano", "club-huracan-ingeniero-white",
+                    "club-sportivo-independiente-rivadavia", "club-atletico-san-martin-tucuman"),
+            1969, List.of("club-sportivo-desamparados", "san-lorenzo-mar-del-plata-1965",
+                    "club-atletico-san-martin-tucuman", "club-atletico-san-martin-mendoza", "talleres-cordoba"),
+            1970, List.of("gimnasia-y-esgrima-de-mendoza", "kimberley-mar-del-plata", "club-atletico-san-martin-tucuman",
+                    "talleres-cordoba"),
+            1971, List.of("club-atletico-belgrano", "gimnasia-y-esgrima-de-mendoza", "kimberley-mar-del-plata",
+                    "club-atletico-san-martin-tucuman"),
+            1972, List.of("club-atletico-belgrano", "san-lorenzo-mar-del-plata-1965", "club-atletico-san-martin-tucuman",
+                    "club-atletico-san-martin-mendoza"));
+
+    /** ER66-06c: the Metropolitano's places in the Nacional where the page prints another count than 12 (1969: 13) */
+    static final Map<Integer, Integer> METRO_PLACES = Map.of(1969, 13);
+
+    /** @return the interior clubs of {@code year}'s Nacional that are in the world (game ids, the printed order) */
+    static List<Long> interiorClubs(SaveGame game, int year) {
+        List<Long> out = new ArrayList<>();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        for (String dataId : INTERIOR.getOrDefault(year, INTERIOR.get(1967))) {
+            Club data = db != null ? db.getClubByDataId(dataId) : null;
+            Club c = data != null && data.getId() != null ? game.getClubById(data.getId()) : null;
+            if (c != null && !out.contains(c.getId())) {
+                out.add(c.getId());
+            }
+        }
+        return out;
+    }
+
+    /** @return the clubs of the year's Nacional with no interior club in the world: six of each zone, then to sixteen */
     static List<Long> nacionalClubs(CompetitionEdition metro) {
+        return nacionalClubs(metro, NACIONAL_PER_ZONE * ZONES, List.of(), NACIONAL_CLUBS);
+    }
+
+    /**
+     * ER66-06c: the Nacional's clubs: the first six of each zone, the Metropolitano's next best to {@code metroPlaces},
+     * then the interior's clubs; a printed interior club missing from the world gives its place to the next best.
+     */
+    static List<Long> nacionalClubs(CompetitionEdition metro, int metroPlaces, List<Long> interior, int size) {
         List<Long> out = new ArrayList<>();
         for (CupSection s : metro.getSections()) {
             for (Long id : top(s, NACIONAL_PER_ZONE)) {
@@ -299,8 +416,22 @@ public final class ArgentineSplitYear {
                 }
             }
         }
-        for (LeagueStandingRow r : merged(metro.getSections())) { // the interior's four places (placeholder, D30)
-            if (out.size() >= NACIONAL_CLUBS) {
+        List<LeagueStandingRow> merged = merged(metro.getSections());
+        for (LeagueStandingRow r : merged) {
+            if (out.size() >= metroPlaces) {
+                break;
+            }
+            if (!out.contains(r.getClubId())) {
+                out.add(r.getClubId());
+            }
+        }
+        for (Long id : interior) {
+            if (out.size() < size && !out.contains(id)) {
+                out.add(id);
+            }
+        }
+        for (LeagueStandingRow r : merged) { // a missing interior club's place (placeholder, D30)
+            if (out.size() >= size) {
                 break;
             }
             if (!out.contains(r.getClubId())) {
@@ -316,7 +447,9 @@ public final class ArgentineSplitYear {
         if (record == null || split == null) {
             return;
         }
-        List<Long> clubs = nacionalClubs(metro);
+        int metroPlaces = METRO_PLACES.getOrDefault(year, NACIONAL_PER_ZONE * ZONES);
+        int size = metroPlaces + INTERIOR.getOrDefault(year, INTERIOR.get(1967)).size();
+        List<Long> clubs = nacionalClubs(metro, metroPlaces, interiorClubs(game, year), size);
         CompetitionEdition ed = new CompetitionEdition();
         ed.setId(game.getIdAllocator().nextId());
         ed.setName(record.getName() + " " + year);
@@ -327,13 +460,16 @@ public final class ArgentineSplitYear {
         List<List<long[]>> days = CupGroups.matchdays(all);
         List<Match> made = new ArrayList<>();
         int n = 1;
+        LocalDate lastDay = opening;
         for (int d = 0; d < days.size(); d++) {
+            LocalDate day = split.secondRoundDay(year, d, days.size());
+            lastDay = day.isAfter(lastDay) ? day : lastDay;
             for (long[] f : days.get(d)) {
-                made.add(match(game, f[0], f[1], opening.plusWeeks(d), record.getId(), ed.getId(), NAC + "M" + n++));
+                made.add(match(game, f[0], f[1], day, record.getId(), ed.getId(), NAC + "M" + n++));
             }
         }
         ed.setStartDate(opening.atStartOfDay());
-        ed.setEndDate(opening.plusWeeks(Math.max(0, days.size() - 1L)).atTime(23, 0));
+        ed.setEndDate(lastDay.atTime(23, 0));
         if (record.getEditions() == null) {
             record.setEditions(new ArrayList<>());
         }

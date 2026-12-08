@@ -64,9 +64,11 @@ class ForeignLeaguesTests {
         Season real = ForeignLeagues.season(SEED, 1966);
         Season a = ForeignLeagues.season(SEED, 1967);
         assertTrue(a.generated());
-        // C2-18d: the 1966 link of argentina-afa takes the Primera B champions up (nobody goes down)
+        // C2-18d, ER66-06c: the 1966 link of argentina-afa takes Primera B's first two up (Union and Deportivo Espanol
+        // went up; the game's table order picks the second: placeholder), nobody goes down
         assertEquals(real.clubs(), a.clubs().subList(0, real.clubs().size()));
-        assertEquals(List.of("club-atletico-union-santa-fe"), a.clubs().subList(real.clubs().size(), a.clubs().size()));
+        assertEquals(List.of("club-atletico-union-santa-fe", "argentino-de-quilmes"),
+                a.clubs().subList(real.clubs().size(), a.clubs().size()));
         int n = a.clubs().size();
         assertEquals(n * (n - 1), a.results().size());
         Set<String> pairs = new HashSet<>();
@@ -86,7 +88,10 @@ class ForeignLeaguesTests {
         assertTrue(differs);
         // it keeps going
         assertTrue(ForeignLeagues.season(SEED, 1968).generated());
-        assertEquals(a.clubs(), ForeignLeagues.season(SEED, 1968).clubs());
+        // ER66-06c: after 1967 two go down and two come up (the printed counts): 22 again, 20 of them stay
+        List<String> y68 = ForeignLeagues.season(SEED, 1968).clubs();
+        assertEquals(a.clubs().size(), y68.size());
+        assertEquals(a.clubs().size() - 2, a.clubs().stream().filter(y68::contains).count());
         assertNotNull(ForeignLeagues.season(SEED, 1968).champion());
     }
 

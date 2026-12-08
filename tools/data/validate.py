@@ -338,6 +338,7 @@ SPECS = {
                 "southernHemisphere": ("bool", False),
                 # FIX-ARG-MATCHDAY: clubs of countries in one group are within reach of a friendly (FriendlyReach)
                 "friendlyReach": ("str", False),
+                "namesFrom": ("ref:country", False),  # ENG65-POOLS (D80): whose name pool its men take
                 # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
                 # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
                 "currencySymbol": ("str", False), "currencyCode": ("str", False),
@@ -544,7 +545,7 @@ SPECS = {
     "squad": {"club": ("ref:club", True), "ground": ("ref:ground", False), "balance": ("num", False),
               # ARG65-04: the money of `balance`/`wageBill` (default gbp), the director tecnico, the comision president
               "currency": ("ref:currency", False), "manager": ("ref:person", False), "president": ("ref:person", False),
-              "wageBill": ("num", False), "socios": ("int", False),
+              "wageBill": ("num", False), "subscriptions": ("num", False), "foreignGuarantee": ("num", False), "socios": ("int", False),
               "players": ("refs:person", True), "notes": ("str", False),
               # VAL-03: sourced moves of men between squads of this season (the exception to "one squad per man")
               "moves": ("list:squad_move", False),
@@ -583,9 +584,10 @@ SPECS = {
                "awayGoals": ("int", False), "walkover": ("ref:club", False), "attendance": ("int", False),
                "venue": ("str", False), "source": ("str", True), "notes": ("str", False)},
     # G-04: one-season engagements of a season, per club standing; money in shillings a week (docs/DATA_MODEL.md)
-    "contract_band": {"standing": ("enum:club_standing", True), "clubs": ("refs:club", False),
+    "contract_band": {"standing": ("enum:club_standing", True), "country": ("str", False), "clubs": ("refs:club", False),
                       "professionalShare": ("num", True), "seasonWageMin": ("num", True),
-                      "seasonWageMax": ("num", True), "summerWageMin": ("num", True), "summerWageMax": ("num", True),
+                      "seasonWageMax": ("numornone", True), "summerWageMin": ("num", True),
+                      "summerWageMax": ("numornone", True),
                       "summerPayShare": ("num", True), "amateurExpenses": ("num", True),
                       "minimumSquad": ("int", True), "squadSize": ("int", True),
                       "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
@@ -596,7 +598,7 @@ SPECS = {
                 "friendlyAdmissionPence": ("num", True), "friendlyCrowd": ("num", True),
                 "friendlyCrowdMax": ("int", True),
                 "subscriptions": ("num", True), "overheads": ("num", True), "friendlyChance": ("num", True),
-                "friendlyGuarantee": ("num", False), "friendlyGateShare": ("num", False),
+                "friendlyGuarantee": ("num", False), "domesticGuaranteeShare": ("num", False), "friendlyGateShare": ("num", False),
                 "admissionSteps": ("nums", False),
                 "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): registration rules by date, wages, origin backstories and
@@ -662,7 +664,8 @@ SPECS = {
     # country (D28 Q13), `upbringing` = the football culture he learned the game in (Q14), `people` = real men first (Q2);
     # ARG-POOL: `community` = the country a man born here takes his names and home language from (a British community
     # abroad), `careerCountries` = the region is built only in careers that include one of them (absent: every career);
-    # FIX-ARG65-POOLS: `from`/`until` = the seasons (start years) the region is built in (absent: always)
+    # FIX-ARG65-POOLS: `from`/`until` = the seasons (start years) the region is built in (absent: always);
+    # ENG65-POOLS: `communities` = share of the men born here who take that country's names (a family from there)
     "pool_region": {"id": ("str", True), "name": ("str", True), "country": ("ref:country", True),
                     "area": ("ref:area", False), "places": ("strs", True), "clubs": ("refs:club", True),
                     "size": ("int", True), "monthly": ("int", True), "sourceKinds": ("enums:source_kind", True),
@@ -670,7 +673,7 @@ SPECS = {
                     "foreignBorn": ("shares:country", False), "upbringing": ("obj:upbringing", True),
                     "people": ("list:pool_person", False), "community": ("ref:country", False),
                     "careerCountries": ("refs:country", False), "from": ("int", False), "until": ("int", False),
-                    "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+                    "communities": ("shares:country", False), "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-05 (RECRUITMENT_AND_TRIALS.md 3.3): a paper the secretary may advertise in (cost in pence, expected replies,
     # replies arriving replyMinDays..replyMaxDays later) and an agent who sells names (fee per man, men a letter, how
     # many attribute points he talks them up)
@@ -956,6 +959,7 @@ SPECS.update({
     "pyramid": {"id": ("str", True), "name": ("str", False), "body": ("str", True), "country": ("ref:country", True),
                 "levels": ("list:pyramid_level", True), "links": ("list:pyramid_link", False),
                 "feeders": ("strs", False), "lapses": ("list:division_lapse", False),
+                "movesByTable": ("bool", False),  # ER66-06c (D80): auto links move clubs by the table, no votes
                 "sources": ("strs", True), "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
     "pyramid_level": {**_DATED, "level": ("int", True), "divisions": ("refs:competition", True),
                       "formedBy": ("obj:division_formation", False), "notes": ("str", False)},
@@ -1894,6 +1898,8 @@ def check_value(v, typ: str, where: str, rep: Report, refs: list):
         (isinstance(v, int) and not isinstance(v, bool)) or bad("a whole number")
     elif typ == "num":
         (isinstance(v, (int, float)) and not isinstance(v, bool)) or bad("a number")
+    elif typ == "numornone":  # WAGE-NOCAP: a number, or the word "none" (no maximum at all)
+        (v == "none" or isinstance(v, (int, float)) and not isinstance(v, bool)) or bad('a number or "none"')
     elif typ == "bool":
         isinstance(v, bool) or bad("true/false")
     elif typ == "date":
@@ -2886,6 +2892,9 @@ def check_pools(data, where: str, rep: Report):
         fb = r.get("foreignBorn")
         if isinstance(fb, dict) and sum(x for x in fb.values() if is_num(x)) >= 1:
             rep.error(f"{w}.foreignBorn", "the shares must add up to less than 1")
+        cm = r.get("communities")
+        if isinstance(cm, dict) and sum(x for x in cm.values() if is_num(x)) >= 1:
+            rep.error(f"{w}.communities", "the shares must add up to less than 1")
         if is_int(r.get("from")) and is_int(r.get("until")) and r["until"] < r["from"]:
             rep.error(w, f"`until` {r['until']} is before `from` {r['from']}")
         up = r.get("upbringing")
@@ -2964,11 +2973,13 @@ def check_press_papers(data, where: str, rep: Report):
                 for p in v:
                     if isinstance(p, str) and re.search(r"\{(?![0-3]\})", p):
                         rep.error(f"{w}.{k}", f"`{p}`: only {{0}}..{{3}} may be used")
-    # DC-03c: England's papers name their country; the default press is the first paper's country (own check below)
-    if isinstance(data, list) and data and fallbacks != 1 and not (isinstance(data[0], dict) and data[0].get("country")):
+    # DC-03c: England's papers name their country; the default press is the first paper's country (own check below);
+    # a season pack adds regional papers to the core fallback (ENG65-AGENTS)
+    pack_extra = where.startswith("season-")  # its papers join a press whose own paper the core gives
+    if isinstance(data, list) and data and fallbacks != 1 and not pack_extra             and not (isinstance(data[0], dict) and data[0].get("country")):
         rep.error(where, f"exactly one paper must have no `regions` (the fallback), found {fallbacks}")
     for country, n in own.items():
-        if n < 1:
+        if n < 1 and not pack_extra:
             rep.error(where, f"the press of `{country}` needs a paper with no `regions` (its own paper)")
 
 
@@ -3127,7 +3138,7 @@ def check_economies(data: list, where: str, rep: Report):
             v = e.get(f)
             if isinstance(v, (int, float)) and not isinstance(v, bool) and v < 0:
                 rep.error(rw, f"`{f}` {v} is negative")
-        for f in ("friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare"):
+        for f in ("friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare", "domesticGuaranteeShare"):
             v = e.get(f)
             if isinstance(v, (int, float)) and not isinstance(v, bool) and not 0 <= v <= 1:
                 rep.error(rw, f"`{f}` {v} is outside 0-1")
@@ -3149,7 +3160,7 @@ def check_contract_bands(data: list, where: str, rep: Report):
         if not isinstance(b, dict):
             continue
         rw = f"{where}[{i}]"
-        seen[b.get("standing")] += 1
+        seen[(b.get("standing"), b.get("country"))] += 1
         for f in ("professionalShare", "summerPayShare"):
             v = b.get(f)
             if isinstance(v, (int, float)) and not isinstance(v, bool) and not 0 <= v <= 1:
@@ -3169,9 +3180,9 @@ def check_contract_bands(data: list, where: str, rep: Report):
             rep.error(rw, f"`minimumSquad` {m} is above `squadSize` {s}")
         if b.get("clubs") and b.get("standing") != "amateur":
             rep.error(rw, "only the `amateur` band lists clubs")
-    for standing, n in seen.items():
+    for (standing, country), n in seen.items():
         if n > 1:
-            rep.error(where, f"standing `{standing}` has {n} bands")
+            rep.error(where, f"standing `{standing}`{' of ' + country if country else ''} has {n} bands")
 def parse_date(v) -> date | None:
     """A whole calendar date yyyy-mm-dd, or None."""
     if not isinstance(v, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", v):

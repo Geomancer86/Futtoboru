@@ -86,18 +86,36 @@ class ArgentinePyramidTests {
     }
 
     @Test
-    void the1966RolloverMovesOneClubPerLink() {
+    void the1966RolloverMovesTwoUpToThePrimeraAndOneClubPerLowerLink() {
         Map<Integer, List<String>> tables = new LinkedHashMap<>();
         tables.put(1, table("p", 20));
         tables.put(2, table("b", 22));
         tables.put(3, table("c", 18));
         tables.put(4, table("d", 22));
         Map<Integer, List<String>> next = PyramidRollover.next(afa.links(), 1966, tables);
-        assertEquals(21, next.get(1).size());
-        assertEquals("b1", next.get(1).get(20));
-        assertEquals(22, next.get(2).size());
+        // ER66-06c: Union and Deportivo Espanol went up (the 1967 Metropolitano's 22 clubs)
+        assertEquals(22, next.get(1).size());
+        assertEquals(List.of("b1", "b2"), next.get(1).subList(20, 22));
+        assertEquals(21, next.get(2).size());
         assertEquals(18, next.get(3).size());
         assertEquals(21, next.get(4).size());
+    }
+
+    /** ER66-06c: the printed counts after each Metropolitano (es Wikipedia, Campeonato Metropolitano 1967-72) */
+    @Test
+    void theMetropolitanoYearsMoveThePrintedCounts() {
+        int[][] counts = { { 1967, 22, 2, 2 }, { 1968, 22, 2, 2 }, { 1969, 22, 1, 0 }, { 1970, 21, 3, 1 },
+                { 1971, 19, 2, 1 }, { 1972, 18, 2, 1 } };
+        for (int[] c : counts) {
+            Map<Integer, List<String>> tables = new LinkedHashMap<>();
+            tables.put(1, table("p", c[1]));
+            tables.put(2, table("b", 20));
+            Map<Integer, List<String>> next = PyramidRollover.next(afa.links(), c[0], tables);
+            assertEquals(c[1] - c[2] + c[3], next.get(1).size(), c[0] + " Primera");
+            assertTrue(!next.get(1).contains("p" + c[1]), c[0] + ": the last goes down");
+            assertEquals(c[3] > 0, next.get(1).contains("b1"), c[0] + ": B's first goes up when one goes up");
+            assertEquals(20 - c[3] + c[2], next.get(2).size(), c[0] + " Primera B");
+        }
     }
 
     @Test
@@ -139,6 +157,9 @@ class ArgentinePyramidTests {
         assertEquals(3, PyramidRollCall.governing("argentina-afa", 1965).size()); // A-B, B-C, C-D
         assertNull(PyramidRollCall.governing("argentina-afa", 1964));
         assertNull(PyramidRollCall.governing("england-fl", 1965), "England keeps its votes");
+        // ER66-06c: Argentina's relegation links (1967 on) and the down-only 1969 link are moved here too
+        assertEquals(1, PyramidRollCall.governing("argentina-afa", 1967).size());
+        assertEquals(1, PyramidRollCall.governing("argentina-afa", 1969).size());
         assertNull(PyramidRollCall.governing(null, 1965));
     }
 }

@@ -329,6 +329,8 @@ public class GameData {
                 "selectableByDefault", "bool", "southernHemisphere", "bool",
                 // FIX-ARG-MATCHDAY: countries of one group play friendlies with each other (FriendlyReach)
                 "friendlyReach", "str",
+                // ENG65-POOLS (D80): a country with no name pool of its own whose men take another's (CandidatePools)
+                "namesFrom", "ref:country",
                 // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
                 "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num",
                 // W65-01 (WORLD_1965 5.4): a dated state, its successors, names by date, its AI leagues' calendar
@@ -416,6 +418,9 @@ public class GameData {
         // C2-01 (D73, COMPETITIONS_V2 §2): same specs as tools/data/validate.py; rules in CompetitionsV2Checks
         spec("pyramid", "id", "str!", "name", "str", "body", "str!", "country", "ref:country!",
                 "levels", "list:pyramid_level!", "links", "list:pyramid_link", "feeders", "strs",
+                // ER66-06c (D80): its automatic up/down links move clubs by the final table even with a down link
+                // (no votes; PyramidRollCall), e.g. Argentina's Primera from 1967
+                "movesByTable", "bool",
                 "lapses", "list:division_lapse", "sources", "strs!",
                 "confidence", "enum:data_confidence!", "notes", "str");
         spec("pyramid_level", "from", "seasonkey!", "until", "seasonkey", "level", "int!",
@@ -590,7 +595,7 @@ public class GameData {
                 "notes", "str");
         // E-01 positions / dribbling: keyed by a person id of `players` (checked in checkSquadRoles)
         spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "currency", "ref:currency",
-                "manager", "ref:person", "president", "ref:person", "wageBill", "num", "socios", "int", "players", "refs:person!",
+                "manager", "ref:person", "president", "ref:person", "wageBill", "num", "subscriptions", "num", "foreignGuarantee", "num", "socios", "int", "players", "refs:person!",
                 "notes", "str", "moves", "list:squad_move", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
                 "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq", "fame", "map:squad_fame");
         spec("squad_rating", "tier", "int", "R", "num", "confidence", "num", "roles", "enums:rating_role!", "source",
@@ -614,8 +619,8 @@ public class GameData {
                 "ref:club!", "homeGoals", "int", "awayGoals", "int", "walkover", "ref:club", "attendance", "int",
                 "venue", "str", "source", "str!", "notes", "str");
         // G-04: one-season engagements of a season per club standing, money in shillings a week (DATA_MODEL.md)
-        spec("contract_band", "standing", "enum:club_standing!", "clubs", "refs:club", "professionalShare", "num!",
-                "seasonWageMin", "num!", "seasonWageMax", "num!", "summerWageMin", "num!", "summerWageMax", "num!",
+        spec("contract_band", "standing", "enum:club_standing!", "country", "str", "clubs", "refs:club", "professionalShare", "num!",
+                "seasonWageMin", "num!", "seasonWageMax", "numornone!", "summerWageMin", "num!", "summerWageMax", "numornone!",
                 "summerPayShare", "num!", "amateurExpenses", "num!", "minimumSquad", "int!", "squadSize", "int!",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         // G-12a: a club standing's money outside its players' wages: starting balance and subscriptions in pounds,
@@ -623,7 +628,7 @@ public class GameData {
         spec("economy", "standing", "enum:club_standing!", "startingBalance", "num!", "leagueAdmissionPence", "num!",
                 "cupAdmissionPence", "num!", "friendlyAdmissionPence", "num!", "friendlyCrowd", "num!",
                 "friendlyCrowdMax", "int!", "subscriptions", "num!", "overheads", "num!", "friendlyChance", "num!",
-                "friendlyGuarantee", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
+                "friendlyGuarantee", "num", "domesticGuaranteeShare", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
                 "startSeasons", "strs", "hiddenStart", "bool", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
@@ -657,7 +662,8 @@ public class GameData {
                 "strs!", "clubs", "refs:club!", "size", "int!", "monthly", "int!", "sourceKinds", "enums:source_kind!",
                 "originClubs", "refs:origin-club", "localClubs", "strs!", "foreignBorn", "shares:country",
                 "upbringing", "obj:upbringing!", "people", "list:pool_person", "community", "ref:country",
-                "careerCountries", "refs:country", "from", "int", "until", "int", "confidence", "enum:data_confidence!",
+                "careerCountries", "refs:country", "from", "int", "until", "int", "communities", "shares:country",
+                "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // R-05 (RECRUITMENT_AND_TRIALS.md 3.3): a paper to advertise in, an agent who sells names
         spec("newspaper", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "founded",
@@ -2372,6 +2378,9 @@ public class GameData {
         case "num":
             expect(v.isNumber(), v, where, "a number");
             break;
+        case "numornone": // WAGE-NOCAP: a number, or the word "none" (no maximum at all)
+            expect(v.isNumber() || v.isString() && "none".equals(v.asString()), v, where, "a number or \"none\"");
+            break;
         case "bool":
             expect(v.isBoolean(), v, where, "true/false");
             break;
@@ -2987,7 +2996,7 @@ public class GameData {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is negative");
             }
         }
-        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare" }) {
+        for (String f : new String[] { "friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare", "domesticGuaranteeShare" }) {
             JsonValue v = b.get(f);
             if (v != null && v.isNumber() && (v.asDouble() < 0 || v.asDouble() > 1)) {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is outside 0-1");
@@ -3657,6 +3666,9 @@ public class GameData {
             }
             if (v.has("foreignBorn") && sum(v.get("foreignBorn")) >= 1) {
                 report.error(where + ".foreignBorn", "the shares must add up to less than 1");
+            }
+            if (v.has("communities") && sum(v.get("communities")) >= 1) { // ENG65-POOLS
+                report.error(where + ".communities", "the shares must add up to less than 1");
             }
         } else if ("upbringing".equals(specName)) {
             JsonValue c = v.get("chance");

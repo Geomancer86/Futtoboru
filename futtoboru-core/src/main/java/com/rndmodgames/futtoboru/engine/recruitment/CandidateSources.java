@@ -187,7 +187,7 @@ public final class CandidateSources {
 
     /** the club's own pool, else (now and then) a region the secretary knows or a Scottish one */
     private static String letterRegion(SaveGame game, Club club, RandomSource rng) {
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         double u = rng.nextDouble();
         double v = rng.nextDouble();
         int pick = rng.nextInt(1 << 16);
@@ -434,7 +434,7 @@ public final class CandidateSources {
         }
         Observers.Observer o = tippers.get(rng.nextInt(tippers.size()));
         List<String> network = o.judgement().getNetwork();
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         String region = network.isEmpty() ? (own != null ? own.dataId() : null)
                 : rng.nextDouble() < 0.7 ? network.get(0) : network.get(rng.nextInt(network.size()));
         // he weighs a few men he knows of and names the one he likes best, by his own (biased) eye
@@ -509,7 +509,7 @@ public final class CandidateSources {
         if (rng.nextDouble() >= AGENT_A_WEEK || data().getAgents().isEmpty()) {
             return;
         }
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         if (own != null && SCOTLAND.equals(own.country())) {
             return; // the agents sell Scots to English clubs
         }
@@ -532,7 +532,7 @@ public final class CandidateSources {
         }
         int season = CandidatePools.poolSeason(game, now.toLocalDate());
         String country = club.getCountry() != null ? club.getCountry().getDataId() : null;
-        PoolRegion own = CandidatePools.regionOf(club);
+        PoolRegion own = CandidatePools.regionOf(game, club);
         if (country == null && own != null) {
             country = own.country();
         }

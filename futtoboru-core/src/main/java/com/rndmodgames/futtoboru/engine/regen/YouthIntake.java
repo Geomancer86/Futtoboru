@@ -189,7 +189,7 @@ public final class YouthIntake {
             if (club == ours || club.getId() == null || !simulated(game, club)) {
                 continue;
             }
-            PoolRegion region = CandidatePools.homeRegionOf(club);
+            PoolRegion region = CandidatePools.homeRegionOf(game, club);
             if (region == null || !open(entries, region.dataId(), year, sourcedOnly)) {
                 continue;
             }

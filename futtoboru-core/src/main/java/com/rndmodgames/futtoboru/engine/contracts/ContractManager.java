@@ -1777,12 +1777,24 @@ public class ContractManager {
 
     public static ContractBand bandOf(SaveGame g, Club club, int season) {
         String standing = afaProfessional(club, season) ? ContractBand.LEAGUE : leagueStanding(g, club, season, false);
+        // FIX-PRESEASON-BAND (D31): before the League has its clubs (a fresh career's close season, April to July
+        // before the new season is drawn up) a club the club's own league doesn't place is a League club when the
+        // data season lists it, never "other"; a club listed nowhere stays "other". AI clubs read the same path.
+        if (ContractBand.OTHER.equals(standing) && !hasLeagueClubs(g)) {
+            standing = leagueStanding(g, club, season, true);
+        }
         ContractBand band = ContractBand.forStanding(DatabaseLoader.getInstance().getContractBands(season),
-                club != null ? club.getDataId() : null, standing);
+                club != null ? club.getDataId() : null, standing, bandCountry(g, club));
         // ARG-PLAY-3 (D71 Q4): a strictly amateur body's club pays no one, whatever its data band says
         if (club != null && com.rndmodgames.futtoboru.engine.era.Amateurism.strict(g, club,
                 ContractCalendar.nextSeasonStart(club, season - 1).toLocalDate())) {
             return com.rndmodgames.futtoboru.engine.finances.BookMoney.termsBand(club, band.amateurOnly());
+        }
+        // WAGE-NOCAP: a band the data gives no maximum ("none") reads the top of the club's own wage band instead
+        // (before the legal cap below, which stays as it is)
+        if (band.isSeasonWageUncapped() || band.isSummerWageUncapped()) {
+            band = UncappedWages.resolve(band, com.rndmodgames.futtoboru.engine.committee.CommitteeManager
+                    .standingNow(g, club), ContractCalendar.nextSeasonStart(club, season - 1).toLocalDate(), null);
         }
         // RULE-WAGE: a League club's band stops at the League's maximum wage (none before 1901: the same band)
         ContractBand capped = ContractBand.LEAGUE.equals(band.getStanding())
@@ -1808,6 +1820,17 @@ public class ContractManager {
     static boolean afaProfessional(Club club, int season) {
         return club != null && com.rndmodgames.futtoboru.engine.era.EraRules.on(java.time.LocalDate.ofYearDay(season, 1),
                 com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), PROFESSIONAL_FLAG);
+    }
+
+    /**
+     * WAGE-NOCAP-SCO: the country of the club's league (a Scottish League club: "scotland", Chester Report 1968 para
+     * 185, no maximum wage ever), else null. {@link ContractBand#forStanding(List, String, String, String)} reads a
+     * band carrying that country only when the season's data gives one (D80: which countries have their own bands is
+     * data), else the common band. A club outside every league keeps the band of its standing. AI clubs alike (D31).
+     */
+    static String bandCountry(SaveGame g, Club club) {
+        com.rndmodgames.futtoboru.data.League l = com.rndmodgames.futtoboru.engine.season.Leagues.of(g, club);
+        return l != null ? l.getCountryDataId() : null;
     }
 
     /**

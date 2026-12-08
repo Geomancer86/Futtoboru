@@ -3,18 +3,19 @@
     "standing": "league",
     "professionalShare": 1.0,
     "seasonWageMin": 100,
-    "seasonWageMax": 2000,
+    "seasonWageMax": "none",
     "summerWageMin": 100,
-    "summerWageMax": 1600,
+    "summerWageMax": "none",
     "summerPayShare": 1.0,
     "amateurExpenses": 40,
     "minimumSquad": 16,
     "squadSize": 30,
     "confidence": "placeholder",
     "sources": [
-      "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt"
+      "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt",
+      "https://the1888letter.com/?p=3992"
     ],
-    "notes": "1965-66: every field placeholder (D30). Shillings a week. ECO65-ANCHOR: the floor of 100s (5 pounds a week, season and close season alike) is an estimate; the 5/8/9 pound minimums (apprentice, at 18, at 19) are printed for 1967 (Chester Report 1968, paras 222/230), none printed for 1965-66. The maximum wage went in January 1961, so a League man's wage above the floor is the club's own: up to 100 pounds a week (2000s, placeholder; Haynes 100 pounds in 1961), every man of the squad a full-time professional paid all year. A squad's own wageBill (squads.json) scales its men's wages to that bill at the start (StartingTerms.fitToBill). Amateur expenses 2 pounds a week (placeholder)."
+    "notes": "1965-66: sourced fields seasonWageMax, summerWageMax; the rest placeholder (D30). Shillings a week. ECO65-PH2: no ceiling. The Football League has had no maximum wage since January 1961 and its wages are set by contract (Chester Report 1968, paras 117/118/165: 'wages have now found their competitive level in each division'); the Scottish League 'has never had a maximum wage' (para 185). The report was printed in 1968 and describes 1961 onward, so it covers 1965-66 for England and Scotland. The game's legal cap is the era rule (WageCap: none after 18 Jan 1961); WAGE-NOCAP: \"none\" is the value of its own (no maximum at all, season and close season alike: no close-season maximum either, the 20 / 15 pound split of 1960 went with the maximum). The game reads the top of the offer band and the committee vote from the club's own wage band (recruitment/wages.json, leading / middling / small, UncappedWages), not from this file. Historical note only: the highest printed wage of the period was Johnny Haynes's 100 pounds a week at Fulham in 1961 (unverified). The game's legal cap is the era rule (WageCap: none after 18 Jan 1961). ECO65-ANCHOR: the floor of 100s (5 pounds a week, season and close season alike) is an estimate; the 5/8/9 pound minimums (apprentice, at 18, at 19) are printed for 1967 (Chester Report 1968, paras 222/230), none printed for 1965-66. Every man of the squad a full-time professional paid all year. A squad's own wageBill (squads.json) scales its men's wages to that bill at the start (StartingTerms.fitToBill). Amateur expenses 2 pounds a week (placeholder). ECO65-PH3 (RP-31e, a blog, unverified): a printed top-flight wage point of the season before: Gordon Banks (Leicester City, Division 1) 40 pounds a week at the start of 1964-65, raised to 60 pounds in Dec 1964 (800s then 1,200s a week); a data point only, no value changed."
   },
   {
     "standing": "other",
@@ -32,6 +33,25 @@
       "https://bluecorrespondent.co.uk/1888-89/august1888.html"
     ],
     "notes": "START65-09 (placeholder, D30): 1965-66 figures, unsourced (RP-31 not run). Shillings a week. Clubs outside the League (Southern League, Northern Premier, the Scottish non-League sides): part-time men on 2-10 pounds a week, half the squad on part-time terms, the rest amateurs on a pound of expenses. Replaces the 1888-89 values carried over by START-89."
+  },
+  {
+    "standing": "other",
+    "country": "scotland",
+    "professionalShare": 1.0,
+    "seasonWageMin": 100,
+    "seasonWageMax": "none",
+    "summerWageMin": 100,
+    "summerWageMax": "none",
+    "summerPayShare": 1.0,
+    "amateurExpenses": 40,
+    "minimumSquad": 16,
+    "squadSize": 30,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_League",
+      "https://en.wikipedia.org/wiki/Scotch_Professors"
+    ],
+    "notes": "WAGE-NOCAP-SCO: the Scottish League's own wage band: no maximum wage (\"none\": the game reads the top of the club's own wage band, recruitment/wages.json); minimum, shares and squad sizes as the League band of this season (placeholder, D30). Source for no maximum: Chester Report 1968 para 185 (the Scottish League 'has never had a maximum wage'). Read only by clubs of a Scottish league (ContractManager.bandOf); Scottish clubs outside the League and English non-League clubs keep the `other` band. No such row before 1893: the SFA legalised professionalism that year, so earlier Scottish clubs were nominally amateur and keep `other`."
   },
   {
     "standing": "amateur",

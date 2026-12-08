@@ -95,6 +95,16 @@
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
       ]
     },
+    "chaco-for-ever": {
+      "hook": "The black-and-white club of Resistencia, founded in 1913, two seasons in the top flight (1989-91).",
+      "history": [
+        "Chaco For Ever was founded on 27 July 1913 in Resistencia, Chaco, by Alfredo López Lotero, Humberto Brignole and Justino Soto, who broke away from Club Sarmiento. It plays in black and white at the Estadio Juan Alberto García.",
+        "It won the Nacional B in 1988-89, played the Primera División in 1989-90 and 1990-91, won the Argentino A in 1995-96, and returned to the Primera B Nacional in December 2021 by beating Gimnasia y Tiro 1-0 in the final."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+      ]
+    },
     "club-almagro": {
       "hook": "The tricolour club that rose in 1937 and fell in 1938.",
       "history": [
@@ -133,6 +143,26 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta",
         "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Atlanta"
+      ]
+    },
+    "club-atletico-belgrano": {
+      "hook": "The sky-blue club of Alberdi in Córdoba, founded by children in 1905.",
+      "history": [
+        "Belgrano of Córdoba was officially founded on 19 March 1905 on a vacant lot in the village of La Toma, now the Alberdi district, by a group of children (among them the five Lascano brothers) and an adult woman, Rosario Soria de Lascano. It wears sky blue with white and plays at the Julio César Villagra, the Gigante de Alberdi (capacity 38,500, opened 17 March 1929).",
+        "It was the first champion of the Liga Cordobesa in 1933, entered the national championship in 1968 and reached the Primera División for the first time in 1991. Its greatest rival is Talleres."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+      ]
+    },
+    "club-atletico-central-cordoba-santiago-del-estero": {
+      "hook": "The Ferroviario of Santiago del Estero, Copa Argentina winner in 2024.",
+      "history": [
+        "Central Córdoba was founded on 3 June 1919 in Santiago del Estero, at the corner of Av. Belgrano and Sarmiento, by a group that included Alfredo Terrera and Cruciano Figueroa. It plays in black and white at the Estadio Alfredo Terrera (opened 21 October 1946) and, for most home matches, at the Estadio Único Madre de Ciudades (opened 4 March 2021). Its rivals are Güemes and Mitre.",
+        "It won the Torneo Federal A in 2018 and the 2024 Copa Argentina (1-0 against Vélez), the first title of its history, which put it into the Copa Libertadores and Copa Sudamericana of 2025."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
       ]
     },
     "club-atletico-colegiales-argentina": {
@@ -217,6 +247,16 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
       ]
     },
+    "club-atletico-san-martin-tucuman": {
+      "hook": "El Santo of Tucumán, founded in 1909 by 14 young men of the south of the city, in red and white.",
+      "history": [
+        "San Martín de Tucumán signed its founding act on 2 November 1909; its 14 founders were young men of the city's populous south. It plays in red and white at La Ciudadela, opened on 24 March 1932, and is called El Santo.",
+        "It won the Copa de la República in 1944, the Torneo Argentino B in 2004-05 and the Primera B Nacional in 2007-08, and played the Primera División in 1988-89, 1992-93, 2008-09 and 2018-19."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+      ]
+    },
     "club-atletico-san-telmo": {
       "hook": "The blue-and-sky-blue Candombero, founded in the barrio of San Telmo in 1904, one top-flight season (1976).",
       "history": [
@@ -288,6 +328,16 @@
         "https://en.wikipedia.org/wiki/1923_Argentine_Primera_Divisi%C3%B3n"
       ]
     },
+    "club-sportivo-independiente-rivadavia": {
+      "hook": "La Lepra of Mendoza, a blue club founded in 1913 and Copa Argentina winner in 2025.",
+      "history": [
+        "Independiente Rivadavia of Mendoza dates itself to 24 January 1913 and took its present form in the merger with Club Sportivo Rivadavia on 4 January 1919; it began as Club Belgrano in 1902. It plays in blue at the Estadio Bautista Gargantini, opened on 5 April 1925.",
+        "It holds 25 Liga Mendocina titles, won the Torneo Regional in 1980, reached the Primera División in 2023 and won the Copa Argentina on 5 November 2025, beating Argentinos Juniors on penalties."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+      ]
+    },
     "club-tristan-suarez": {
       "hook": "El Lechero of Tristán Suárez, Ezeiza, blue and white, in the Primera Nacional since 2021.",
       "history": [
@@ -350,6 +400,16 @@
       "sources": [
         "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste",
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1931_(Argentina)"
+      ]
+    },
+    "gimnasia-y-esgrima-de-mendoza": {
+      "hook": "The white-and-black club of Mendoza, founded in 1908, 20 times champion of the Liga Mendocina.",
+      "history": [
+        "Gimnasia y Esgrima de Mendoza was founded on 30 August 1908 in the city of Mendoza by members of the Club de Pelota, itself the heir of a Club de Esgrima of 1890. It plays in white and black and is known as the Lobo del Parque.",
+        "It has won the Mendoza league 20 times between 1922 and 2001, took part in the national championship in the years 1967-85, won the Torneo Argentino B in 2005-06 and 2013-14, and plays at the Estadio Víctor Antonio Legrotaglie, opened on 25 March 1934."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
       ]
     },
     "gimnasia-y-esgrima-la-plata": {
@@ -447,6 +507,16 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Sportivo_Dock_Sud",
         "https://en.wikipedia.org/wiki/1922_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "talleres-cordoba": {
+      "hook": "A railway workshops club of Córdoba that took Blackburn Rovers' stripes.",
+      "history": [
+        "Talleres was founded on 12 October 1913 in Córdoba by workers of the Ferrocarril Central Córdoba workshops; the first meeting was on 4 October, but the date was moved to the 12th to settle a dispute with the Liga Cordobesa. Tomás Lawson was the first president, with Ángel Savatelli, the writer Juan Filloy and José María Sánchez among the founders. Lawson adopted the vertical stripes of Blackburn Rovers, which gave the club its blue and white.",
+        "It began as Atlético Talleres Central Córdoba, merged with Olimpo Infantil in 1913 and took the name Club Atlético Talleres in 1918. As Central Córdoba it won the Liga Cordobesa in 1915 and 1916, was expelled in 1917 after a dispute over a goalkeeper's injury, and returned in 1918 as Talleres to win that year's league. Its Barrio Jardín stadium opened only in 1931."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
       ]
     },
     "talleres-remedios-de-escalada": {

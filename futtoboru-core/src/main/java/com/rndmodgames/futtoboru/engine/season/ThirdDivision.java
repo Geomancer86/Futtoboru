@@ -249,7 +249,7 @@ public final class ThirdDivision {
                     LanguageModLoader.format(promoted ? "third_moves_own_up_title" : "third_moves_own_down_title",
                             own.getName(), season),
                     LanguageModLoader.format(promoted ? "third_moves_own_up_text" : "third_moves_own_down_text",
-                            own.getName(), second.getName(), sectionName)));
+                            own.getName(), second.getName(), sectionName) + "\n\n" + whyOwn(series, mine, promoted, second, section)));
         }
     }
 
@@ -269,6 +269,18 @@ public final class ThirdDivision {
             }
         }
         return null;
+    }
+
+    /** FIX-SQUADTARGET: the why line of the player's own move: the rule and the table place. */
+    private static String whyOwn(TestMatchSeries series, TestMatchTie mine, boolean promoted, League second,
+            League section) {
+        int n = series.getTies().size();
+        if (promoted) {
+            int size = Math.max(1, section != null && section.getLeagueClubs() != null ? section.getLeagueClubs().size() : 1);
+            return MoveWhy.line("move_why_third_up", 0, Math.max(1, mine.getSecondPlace()), size);
+        }
+        int size = Math.max(1, second.getLeagueClubs().size());
+        return MoveWhy.line("move_why_down" + (n == 1 ? "_one" : ""), n == 1 ? 0 : n, Math.max(1, mine.getFirstPlace()), size);
     }
 
     private static String name(SaveGame game, Long id) {

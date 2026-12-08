@@ -17880,6 +17880,19 @@
     "notes": "R-135: 1945 South American Championship squad of bolivia (club printed 'The Strongest'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
+    "id": "alberto-aguirre-1907",
+    "firstName": "Alberto",
+    "lastName": "Aguirre",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of chaco-for-ever 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "alberto-andres-marcovecchio-1893",
     "firstName": "Alberto Andres",
     "lastName": "Marcovecchio",
@@ -35167,6 +35180,19 @@
     "knownAs": "Alfredo"
   },
   {
+    "id": "alfredo-anton-1923",
+    "firstName": "Alfredo",
+    "lastName": "Antón",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of san-lorenzo-mar-del-plata-1965 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "alfredo-arias-1939",
     "firstName": "Alfredo",
     "lastName": "Arias",
@@ -51509,6 +51535,19 @@
     "notes": "R-232: Copa Libertadores 1998, Final, first leg, Barcelona (1998-08-12). Birth not sourced: placeholder; nationality not printed (country of his club)."
   },
   {
+    "id": "angel-strembel-1914",
+    "firstName": "Ángel",
+    "lastName": "Strembel",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-san-martin-mendoza 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "angel-torres-1952",
     "firstName": "Ángel",
     "lastName": "Torres",
@@ -56537,6 +56576,19 @@
     "generated": true
   },
   {
+    "id": "antonio-moreno-1915",
+    "firstName": "Antonio",
+    "lastName": "Moreno",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-atletico-san-martin-mendoza 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "antonio-mota-1939",
     "firstName": "Antonio",
     "lastName": "Mota",
@@ -57413,6 +57465,19 @@
       "https://en.wikipedia.org/wiki/1942_South_American_Championship_squads"
     ],
     "notes": "R-135: 1942 South American Championship squad of peru (no club printed). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "antonio-zozaya-1908",
+    "firstName": "Antonio",
+    "lastName": "Zozaya",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-huracan-ingeniero-white 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "antonios-nikopolidis-1865",
@@ -69254,6 +69319,19 @@
     "notes": "Born year unknown (1865 placeholder, Burnley precedent). Argentina half-back in the 1905 Copa Lipton."
   },
   {
+    "id": "arturo-laferrara-1912",
+    "firstName": "Arturo",
+    "lastName": "Laferrara",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of gimnasia-y-esgrima-de-mendoza 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "arturo-lopez-1935",
     "firstName": "Arturo",
     "lastName": "López",
@@ -74894,6 +74972,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for 9-de-julio-merlo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "bartolome-lopez-1915",
+    "firstName": "Bartolomé",
+    "lastName": "López",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of san-lorenzo-mar-del-plata-1965 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "bartolome-lopez-1938",
@@ -166830,6 +166921,19 @@
     "notes": "R-344: named in the 2025-26 squad table of levante-ud (https://en.wikipedia.org/wiki/2025%E2%80%9326_Levante_UD_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read)."
   },
   {
+    "id": "diego-perducca-1908",
+    "firstName": "Diego",
+    "lastName": "Perducca",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-sportivo-desamparados 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "diego-perez-1980",
     "firstName": "Diego",
     "lastName": "Pérez",
@@ -188254,6 +188358,19 @@
     "notes": "R-173: 1962 World Cup squad of Uruguay (shirt 18), club as printed Nacional; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
+    "id": "eliseo-anton-1922",
+    "firstName": "Eliseo",
+    "lastName": "Antón",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-san-martin-tucuman 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "eliseo-brown-1865",
     "firstName": "Eliseo",
     "lastName": "Brown",
@@ -194306,6 +194423,19 @@
       "https://en.wikipedia.org/wiki/1941_South_American_Championship_squads"
     ],
     "notes": "R-135: 1941 South American Championship squad of ecuador (no club printed). No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "enrique-rial-1920",
+    "firstName": "Enrique",
+    "lastName": "Rial",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-belgrano 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "enrique-rojo-1865",
@@ -287411,6 +287541,19 @@
       "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_squads"
     ],
     "notes": "R-186: 1970 World Cup squad of Peru (shirt 4), club as printed 'Universitario'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "hector-cucchiaroni-1924",
+    "firstName": "Héctor",
+    "lastName": "Cucchiaroni",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of kimberley-mar-del-plata 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "hector-de-bourgoing-1934",
@@ -404853,6 +404996,19 @@
     "notes": "R-176: birth 1940-01-18 from Wikidata Q3810502 (exact English label 'José Argoitia', occupation footballer, birth year 1906 to 1944; the club list holds athletic-club, a club a staged page places him at). Printed in the XI as José Argoitia. Country as the team's country (nationality not read)."
   },
   {
+    "id": "jose-arregui-1916",
+    "firstName": "José",
+    "lastName": "Arregui",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of kimberley-mar-del-plata 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "jose-arruza-1865",
     "firstName": "José",
     "lastName": "Arruza",
@@ -405874,6 +406030,19 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-288: in the XI or bench printed for the FIFA Club World Cup final 2014 (San Lorenzo as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "jose-diano-1918",
+    "firstName": "José",
+    "lastName": "Diano",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-sportivo-independiente-rivadavia 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "jose-domingo-legarreta-1865",
@@ -418685,6 +418854,19 @@
     "notes": "R-343: first-team squad of 2025 printed on the season page (club platense), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (ARG)."
   },
   {
+    "id": "juan-iraneta-1916",
+    "firstName": "Juan",
+    "lastName": "Irañeta",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-sportivo-desamparados 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "juan-jesus-1991",
     "firstName": "Juan",
     "lastName": "Jesus",
@@ -420657,6 +420839,19 @@
     "notes": "R-170: 1959 South American Championship (Argentina) squad of chile (club printed 'Colo Colo'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
+    "id": "juan-spadaro-1903",
+    "firstName": "Juan",
+    "lastName": "Spadaro",
+    "born": "1903",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-huracan-ingeniero-white 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "juan-taverna-1865",
     "firstName": "Juan",
     "lastName": "Taverna",
@@ -420886,6 +421081,19 @@
       "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1945"
     ],
     "notes": "R-135: Primera División 1945 joint top scorer (Green Cross, 17 goals); nationality not printed, staged as chile. No birth read: 1865 placeholder (Burnley precedent)."
+  },
+  {
+    "id": "juan-zubeldia-1926",
+    "firstName": "Juan",
+    "lastName": "Zubeldía",
+    "born": "1926",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-atletico-san-martin-tucuman 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "juan-zubiaurre-1936",
@@ -423140,6 +423348,19 @@
     "notes": "R-241: in the XI or bench printed for copa-libertadores-2001-final-first-leg-cruz-azul-v-boca-juni (2001-06-20) (Cruz Azul). Birth not sourced yet: placeholder; nationality not printed (country of his club)."
   },
   {
+    "id": "julio-pizzuti-1923",
+    "firstName": "Julio",
+    "lastName": "Pizzuti",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-atletico-central-cordoba-santiago-del-estero 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "julio-prieto-1865",
     "firstName": "Julio",
     "lastName": "Prieto",
@@ -423272,6 +423493,19 @@
       "https://en.wikipedia.org/wiki/2014_Copa_Libertadores_Finals"
     ],
     "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2014 (Nacional (Paraguay) as printed). Country = club country, not nationality. Birth not sourced (placeholder 1865)."
+  },
+  {
+    "id": "julio-sastre-1923",
+    "firstName": "Julio",
+    "lastName": "Sastre",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of gimnasia-y-esgrima-de-mendoza 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "julio-sergio-1865",
@@ -445656,6 +445890,19 @@
       "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_squads"
     ],
     "notes": "R-297: 2018 FIFA World Cup squad of Nigeria (shirt 6, DF; club Mainz 05 (GER) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
+  },
+  {
+    "id": "leon-batagliero-1910",
+    "firstName": "León",
+    "lastName": "Batagliero",
+    "born": "1910",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of club-atletico-central-cordoba-santiago-del-estero 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "leon-boullemier-1865",
@@ -473865,6 +474112,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for all-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 81.0 (START65-02)."
+  },
+  {
+    "id": "mario-orlandini-1902",
+    "firstName": "Mario",
+    "lastName": "Orlandini",
+    "born": "1902",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of chaco-for-ever 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "mario-ortiz-1936",
@@ -512127,6 +512387,19 @@
     "notes": "R-288: in the XI or bench printed for the Copa Libertadores finals 2011 (Peñarol as printed). Birth 1987-06-08 from Wikidata Q2006157 (SPARQL, exact English label 'Nicolás Freitas', footballer, full club statements p:P54/ps:P54 include Club Atlético Peñarol, S.C. Internacional); Wikipedia article title assumed from the name. Country = club country, not nationality."
   },
   {
+    "id": "nicolas-frumento-1907",
+    "firstName": "Nicolas",
+    "lastName": "Frumento",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of the comision directiva of talleres-cordoba 1965 (ER66-06c, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "nicolas-fuentes-1941",
     "firstName": "Nicolás",
     "lastName": "Fuentes",
@@ -523130,6 +523403,19 @@
       "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
     ],
     "notes": "R-173: 1962 World Cup squad of Colombia (shirt 11), club as printed Once Caldas; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
+  },
+  {
+    "id": "oscar-loustau-1924",
+    "firstName": "Óscar",
+    "lastName": "Loustau",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of talleres-cordoba 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "oscar-mackrill-1865",
@@ -578809,6 +579095,19 @@
       "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
     ],
     "notes": "R-161: 1954 World Cup squad of Uruguay (club printed 'Nacional'); birth as printed on the squads page (en.wikipedia). R-164: 1955, 1956 South American Championship squad of uruguay (club printed 'Nacional'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "roberto-libonatti-1909",
+    "firstName": "Roberto",
+    "lastName": "Libonatti",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-sportivo-independiente-rivadavia 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "roberto-linares-1865",
@@ -661666,6 +661965,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for comunicaciones-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 34.2 (START65-02)."
+  },
+  {
+    "id": "vicente-pedernera-1913",
+    "firstName": "Vicente",
+    "lastName": "Pedernera",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of club-atletico-belgrano 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "vicente-pernia-1949",

@@ -25,12 +25,17 @@ public class ContractBand {
     private static final BigDecimal SHILLINGS_PER_POUND = BigDecimal.valueOf(20);
 
     private String standing;
+    /** WAGE-NOCAP-SCO: set on a band that only the clubs of that country's league read ("scotland"); null = every club */
+    private String country;
     private List<String> clubs = new ArrayList<>();
     private double professionalShare;
     private BigDecimal seasonWageMin = BigDecimal.ZERO;
     private BigDecimal seasonWageMax = BigDecimal.ZERO;
     private BigDecimal summerWageMin = BigDecimal.ZERO;
     private BigDecimal summerWageMax = BigDecimal.ZERO;
+    /** WAGE-NOCAP: the data says "none" (no maximum at all): the max is the club's own band, not a number of the data */
+    private boolean seasonWageUncapped;
+    private boolean summerWageUncapped;
     private double summerPayShare;
     private BigDecimal amateurExpenses = BigDecimal.ZERO;
     private int minimumSquad = 11;
@@ -105,7 +110,30 @@ public class ContractBand {
      * {@code amateur} band when it lists the club, else the band of that standing, from {@code bands} or built in.
      */
     public static ContractBand forStanding(List<ContractBand> bands, String clubDataId, String standing) {
-        List<ContractBand> all = bands == null || bands.isEmpty() ? defaults() : bands;
+        return forStanding(bands, clubDataId, standing, null);
+    }
+
+    /**
+     * WAGE-NOCAP-SCO: like {@link #forStanding(List, String, String)}, but a club of {@code country} (a Scottish League
+     * club: "scotland") first reads the band of its standing that carries that {@code country}, when the season gives
+     * one (the Scottish League never had a maximum wage); else the band every club of the standing reads. A band
+     * carrying a country is never read by a club of another country.
+     */
+    public static ContractBand forStanding(List<ContractBand> bands, String clubDataId, String standing, String country) {
+        if (country != null && bands != null && clubDataId != null) {
+            boolean amateurListed = false;
+            for (ContractBand b : bands) {
+                amateurListed |= AMATEUR.equals(b.standing) && b.clubs.contains(clubDataId);
+            }
+            String own = standing != null ? standing : OTHER;
+            for (ContractBand b : bands) {
+                if (!amateurListed && country.equals(b.country) && (own.equals(b.standing)
+                        || OTHER.equals(b.standing) && !AMATEUR.equals(own))) {
+                    return b;
+                }
+            }
+        }
+        List<ContractBand> all = bands == null || bands.isEmpty() ? defaults() : countryFree(bands);
         if (clubDataId != null) {
             for (ContractBand b : all) {
                 if (AMATEUR.equals(b.standing) && b.clubs.contains(clubDataId)) {
@@ -125,6 +153,16 @@ public class ContractBand {
             }
         }
         return defaults().get(0);
+    }
+
+    private static List<ContractBand> countryFree(List<ContractBand> bands) {
+        List<ContractBand> out = new ArrayList<>();
+        for (ContractBand b : bands) {
+            if (b.country == null) {
+                out.add(b);
+            }
+        }
+        return out.isEmpty() ? defaults() : out;
     }
 
     /** The share of the season wage a man with summer pay gets in the close season (mid band / mid band). */
@@ -149,12 +187,33 @@ public class ContractBand {
         b.seasonWageMax = seasonWageMax.min(cap);
         b.summerWageMin = summerWageMin.min(cap);
         b.summerWageMax = summerWageMax.min(cap);
+        b.seasonWageUncapped = seasonWageUncapped;
+        b.summerWageUncapped = summerWageUncapped;
         b.summerPayShare = summerPayShare;
         b.amateurExpenses = amateurExpenses;
         b.minimumSquad = minimumSquad;
         b.squadSize = squadSize;
         b.confidence = confidence;
         b.sources = sources;
+        return b;
+    }
+
+    /**
+     * WAGE-NOCAP: a band whose data gives no maximum ("none") has no number to read as its top: this is a copy whose
+     * uncapped maxima are the given tops (pounds a week; the club's own wage band, {@code UncappedWages}), the flags
+     * kept. The same band when neither maximum is uncapped.
+     */
+    public ContractBand withUncappedTops(BigDecimal seasonTop, BigDecimal summerTop) {
+        if (!seasonWageUncapped && !summerWageUncapped) {
+            return this;
+        }
+        ContractBand b = cappedAt(seasonWageMax.max(summerWageMax).max(seasonTop).max(summerTop));
+        if (seasonWageUncapped) {
+            b.seasonWageMax = seasonTop.max(seasonWageMin);
+        }
+        if (summerWageUncapped) {
+            b.summerWageMax = summerTop.max(summerWageMin);
+        }
         return b;
     }
 
@@ -188,6 +247,8 @@ public class ContractBand {
             return this;
         }
         ContractBand b = cappedAt(BigDecimal.ZERO);
+        b.seasonWageUncapped = false;
+        b.summerWageUncapped = false;
         b.professionalShare = 0;
         b.summerPayShare = 0;
         return b;
@@ -195,6 +256,15 @@ public class ContractBand {
 
     public String getStanding() {
         return standing;
+    }
+
+    /** @return the country whose league clubs alone read this band, or null for a band every club of the standing reads */
+    public String getCountry() {
+        return country;
+    }
+
+    public void setCountry(String country) {
+        this.country = country;
     }
 
     public void setStanding(String standing) {
@@ -232,6 +302,23 @@ public class ContractBand {
 
     public void setSeasonWageMax(BigDecimal seasonWageMax) {
         this.seasonWageMax = seasonWageMax;
+    }
+
+    /** WAGE-NOCAP: true when the data gives the season wage no maximum ("none"); the max is then the club's band */
+    public boolean isSeasonWageUncapped() {
+        return seasonWageUncapped;
+    }
+
+    public void setSeasonWageUncapped(boolean seasonWageUncapped) {
+        this.seasonWageUncapped = seasonWageUncapped;
+    }
+
+    public boolean isSummerWageUncapped() {
+        return summerWageUncapped;
+    }
+
+    public void setSummerWageUncapped(boolean summerWageUncapped) {
+        this.summerWageUncapped = summerWageUncapped;
     }
 
     public BigDecimal getSummerWageMin() {
