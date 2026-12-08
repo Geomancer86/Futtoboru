@@ -86,17 +86,18 @@ public final class NationalCups {
         return from == null || startYear >= from;
     }
 
-    /** The season (start year) a date belongs to for the cup: its country's for its own calendar, else England's */
+    /**
+     * The season (start year) a date belongs to for the cup: its own country's calendar (D80 DC-03a2: a country with
+     * no calendar of its own, England's explicit shell entry included, reads the seasons' base calendar)
+     */
     public static int seasonOf(Competition cup, LocalDate date) {
-        return ownCalendar(cup) ? SeasonCalendar.startYearOf(date, countryOf(cup))
-                : SeasonCalendar.defaultStartYearOf(date);
+        return SeasonCalendar.startYearOf(date, countryOf(cup));
     }
 
     /** The cup's calendar of the season starting in {@code startYear} */
     public static SeasonCalendar calendar(Competition cup, int startYear) {
         String id = cup != null ? cup.getDataId() : null;
-        return ownCalendar(cup) ? SeasonCalendar.forSeason(startYear, countryOf(cup)).withCup(id)
-                : SeasonCalendar.forSeason(startYear).withCup(id);
+        return SeasonCalendar.forSeason(startYear, countryOf(cup)).withCup(id);
     }
 
     /** The cup's calendar of the season a date belongs to (the FA Cup: {@link SeasonCalendar#forCupDate}) */
