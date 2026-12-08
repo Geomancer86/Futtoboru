@@ -2303,7 +2303,8 @@ public class DatabaseLoader {
             // FIX-STOKE: reserves on expenses, a League club's wages within what its ground takes (no draw)
             boolean league = leagueClubs.contains(club.getDataId());
             if (sq.has("wageBill")) { // START65-09: the squad's own yearly bill (1965-66 pack) sets its wages
-                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fitToBill(club, band, sq.decimal("wageBill"));
+                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fitToBill(club, band,
+                        billInPounds(data, club, sq.ref("currency"), sq.decimal("wageBill"), start.toLocalDate()));
             } else {
                 com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fit(club, band,
                         com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear),
@@ -2703,6 +2704,21 @@ public class DatabaseLoader {
     /** @return a Club by data id (aliases followed) or null */
     public Club getClubByDataId(String dataId) {
         return clubsByDataId.get(canonical(GameData.CLUB, dataId));
+    }
+
+    /**
+     * FIX-START-TERMS-MN (D31): a start squad's yearly wage bill in engine pounds. Contracts are fitted in pounds and
+     * {@code BookMoney.assign} turns them into the club's money once; a bill the pack states in its own money (m$n)
+     * is divided by that money's rate first, so it is converted once and not twice. Pounds (or no rate) unchanged.
+     */
+    public static java.math.BigDecimal billInPounds(GameData data, Club club, String currency, java.math.BigDecimal bill,
+            java.time.LocalDate day) {
+        if (bill == null || currency == null || club.getCountry() == null) {
+            return bill;
+        }
+        java.math.BigDecimal rate = com.rndmodgames.futtoboru.engine.finances.BookMoney
+                .perPound(club.getCountry().getDataId(), currency, data, day);
+        return rate == null ? bill : bill.divide(rate, 6, java.math.RoundingMode.HALF_UP);
     }
 
     /** ARG65-08: the books the loaded pack's squads state in their own money, by club data id */
