@@ -304,16 +304,17 @@
   },
   {
     "id": "club-atletico-independiente-ground",
-    "name": "Independiente ground",
+    "name": "La Doble Visera",
     "capacity": 63000,
     "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
     ],
     "floodlights": {
       "date": "1960-01-01",
       "confidence": "placeholder"
     },
-    "notes": "Generated ground for club-atletico-independiente 1965 (ARG65-03, D30): capacity 63000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "notes": "Generated ground for club-atletico-independiente 1965 (ARG65-03, D30): capacity 63000 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. ARG65-SQ-DATA: named 'La Doble Visera' as the RP-ARG65G source prints the ground for 1965; capacity stays the band placeholder (no 1965 figure printed)."
   },
   {
     "id": "club-atletico-lanus-ground",
@@ -911,16 +912,17 @@
   },
   {
     "id": "river-plate-buenos-aires-ground",
-    "name": "River Plate ground",
+    "name": "Monumental",
     "capacity": 60500,
     "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://es.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
     ],
     "floodlights": {
       "date": "1960-01-01",
       "confidence": "placeholder"
     },
-    "notes": "Generated ground for river-plate-buenos-aires 1965 (ARG65-03, D30): capacity 60500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "notes": "Generated ground for river-plate-buenos-aires 1965 (ARG65-03, D30): capacity 60500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. ARG65-SQ-DATA: named 'Monumental' as the RP-ARG65G source prints the ground for 1965; capacity stays the band placeholder (no 1965 figure printed)."
   },
   {
     "id": "rosario-central-ground",

@@ -8,10 +8,8 @@ Q03 | Ron Yeats is a right-wing in the Liverpool 1965-66 squad (placeholder posi
 Q04 | Jimmy Greaves is a full-back in the Tottenham 1965-66 squad (placeholder position); he was a forward
 Q06 | Billy McNeill is a full-back in the Celtic 1965-66 squad (placeholder position); he was a centre-half
 G13 | Boca Juniors ground is named "Boca Juniors ground" (generic), not La Bombonera (Estadio de Boca Juniors in 1965)
-G14 | River Plate ground is named "River Plate ground" (generic), not the Monumental
 G15 | Racing Club ground is named "Racing Club ground" (generic), not El Cilindro (Estadio Presidente Peron)
-G16 | Independiente ground is named "Independiente ground" (generic), not La Doble Visera (1928 ground)
-P11 | Luis Artime (striker, Independiente 1965/66-67) is not in the Independiente 1965 squad and not in people.json
-Q07 | Antonio Rattin is a full-back in the Boca 1965 squad (placeholder position); he was a holding midfielder
 Q09 | Billy Bremner is a right-wing in the Leeds 1965-66 squad (placeholder position); he was a midfielder
 Q12 | Ray Wilson is a half-back in the Everton 1965-66 squad (placeholder position); he was a left-back
+M11 | Racing 1965 manager is a generated man: RP-ARG65M prints several undated 1965 men for Racing (MGR65-DATA conflict), so Pizzuti (1965-69) is not placed
+M13 | Boca 1965 manager is Deambrossi (RP-ARG65M, in post at the 1965 start, MGR65-DATA); the fact expects Nestor Rossi (1965-66): dates to reconcile

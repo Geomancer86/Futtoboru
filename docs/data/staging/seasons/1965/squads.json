@@ -44,6 +44,50 @@
       "tomas-rolan-barrios-1936": {
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Tom%C3%A1s_Rolan"
+      },
+      "miguel-angel-santoro-1942": {
+        "position": "goalkeeper",
+        "source": "https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Santoro"
+      },
+      "roberto-ferreiro-1935": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/Roberto_Ferreiro"
+      },
+      "david-acevedo-1937": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/David_Acevedo"
+      },
+      "raul-savoy-1940": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Savoy"
+      },
+      "osvaldo-mura-1942": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Osvaldo_Mura"
+      },
+      "raul-bernao-1941": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Bernao"
+      },
+      "roque-avallay-1945": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Roque_Avallay"
+      },
+      "luis-suarez-1865": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Luis_Eduardo_Su%C3%A1rez"
+      },
+      "miguel-mori-1943": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Miguel_Mori"
+      },
+      "ruben-navarro-1933": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/Rub%C3%A9n_Marino_Navarro"
+      },
+      "mario-rodriguez-1937": {
+        "position": "centre-forward",
+        "source": "https://es.wikipedia.org/wiki/Mario_Rodr%C3%ADguez_Varela"
       }
     },
     "ratings": {},
@@ -387,6 +431,18 @@
       "norberto-santiago-raffo-1939": {
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Norberto_Raffo"
+      },
+      "oscar-calics-1939": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/Oscar_Calics"
+      },
+      "mario-chaldu-1942": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Mario_Chaldú"
+      },
+      "roberto-zarate-1932": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Roberto_Z%C3%A1rate"
       }
     },
     "ratings": {
@@ -541,6 +597,34 @@
       "ruben-magdalena-1865": {
         "position": "centre-half",
         "source": "https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena"
+      },
+      "silvio-marzolini-1940": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/Silvio_Marzolini"
+      },
+      "antonio-rattin-1937": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+      },
+      "antonio-roma-1932": {
+        "position": "goalkeeper",
+        "source": "https://es.wikipedia.org/wiki/Antonio_Roma"
+      },
+      "carmelo-simeone-1934": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/Carmelo_Simeone"
+      },
+      "alfredo-rojas-1937": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Alfredo_Rojas"
+      },
+      "alberto-gonzalez-1941": {
+        "position": "left-wing",
+        "source": "https://es.wikipedia.org/wiki/Alberto_Mario_Gonz%C3%A1lez"
+      },
+      "federico-jorge-sacchi-1936": {
+        "position": "centre-half",
+        "source": "https://es.wikipedia.org/wiki/Federico_Sacchi"
       }
     },
     "ratings": {
@@ -1026,6 +1110,10 @@
       "jorge-ginarte-1940": {
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Jorge_Ginarte"
+      },
+      "hector-facundo-1937": {
+        "position": "right-wing",
+        "source": "https://es.wikipedia.org/wiki/H%C3%A9ctor_Facundo"
       }
     },
     "ratings": {
@@ -1194,6 +1282,10 @@
       "fernando-david-parenti-1941": {
         "position": "half-back",
         "source": "https://es.wikipedia.org/wiki/Fernando_Parenti"
+      },
+      "martin-pando-1934": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Mart%C3%ADn_Pando"
       }
     },
     "ratings": {
@@ -1874,6 +1966,10 @@
       "juan-fernando-sarrachini-donati-1946": {
         "position": "half-back",
         "source": "https://es.wikipedia.org/wiki/Juan_Sarrachini"
+      },
+      "raul-belen-1931": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Bel%C3%A9n"
       }
     },
     "ratings": {
@@ -2240,6 +2336,14 @@
       "luis-pentrelli-1932-2": {
         "position": "half-back",
         "source": "https://es.wikipedia.org/wiki/Luis_Pentrelli"
+      },
+      "roberto-perfumo-1942": {
+        "position": "centre-half",
+        "source": "https://es.wikipedia.org/wiki/Roberto_Perfumo"
+      },
+      "jose-pastoriza-1942": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Pastoriza"
       }
     },
     "ratings": {
@@ -2337,6 +2441,38 @@
       "luis-artime-1938-2": {
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Luis_Artime"
+      },
+      "jose-ramos-delgado-1935": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Ramos_Delgado"
+      },
+      "vladislao-cap-1934": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/Vladislao_Cap"
+      },
+      "amadeo-carrizo-1926": {
+        "position": "goalkeeper",
+        "source": "https://es.wikipedia.org/wiki/Amadeo_Carrizo"
+      },
+      "ermindo-onega-1940": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Ermindo_Onega"
+      },
+      "alberto-sainz-1937": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/Alberto_Sainz"
+      },
+      "hugo-gatti-1944": {
+        "position": "goalkeeper",
+        "source": "https://es.wikipedia.org/wiki/Hugo_Gatti"
+      },
+      "jorge-solari-1941": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Jorge_Solari"
+      },
+      "jose-varacka-1932": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Varacka"
       }
     },
     "ratings": {
@@ -2597,6 +2733,10 @@
       "rodolfo-jose-fischer-eichler-1944": {
         "position": "centre-forward",
         "source": "https://es.wikipedia.org/wiki/Rodolfo_Fischer"
+      },
+      "roberto-telch-1943": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Roberto_Telch"
       }
     },
     "ratings": {

@@ -631,6 +631,10 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
         if link is not None and in_squads.get(link) == club:
             cs["linked_in_squad"] += 1
             rep["linked"].append((club, r["printed"], link))
+            slot = map_position(r["position"])
+            if slot and link not in row.setdefault("positions", {}):  # his article's position, not a drawn placeholder
+                row["positions"][link] = {"position": slot, "source": r["article_url"]}
+                rep["positioned"] = rep.get("positioned", 0) + 1
             continue
         if link is not None and link in in_squads:
             hold(f"linked record {link} is in the squad of {in_squads[link]}")
@@ -704,11 +708,41 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
         if cs["added"] + cs["linked_added"] and SQ_TAG not in rows[c].get("notes", ""):
             rows[c]["notes"] = (rows[c].get("notes", "") + f" {SQ_TAG}: men of the AFA 1965 line-ups confirmed on their own "
                                 f"article replace generated fillers (RP-ARG65S2-S5).").strip()
-    if write and rep["retired"]:
+    if write and (rep["retired"] or rep.get("positioned")):
         st.write_people(staging / "people.json", list(people.values()))
         st.write(sq_path, squads)
         st.write(wpath, wd)
     return rep
+
+
+GROUNDS_65G = "grounds_1965_RP-ARG65G.json"
+# RP-ARG65G: a club's ground named as the source prints it for 1965 (not a later name): River's "Monumental" (1938), Independiente's
+# "La Doble Visera" (the 1928 ground). Boca's page prints only its present name (Alberto J. Armando, 1986) and Racing's no 1965 name
+# (El Cilindro is not printed): those stay the generated "<club> ground" until a source names them.
+GROUND_NAMES_65 = {"river-plate-buenos-aires": "Monumental", "club-atletico-independiente": "La Doble Visera"}
+
+
+def apply_ground_names(staging: Path = STAGING, write: bool = True) -> dict:
+    """Rename the generated ground of each club in GROUND_NAMES_65 (needs its RP-ARG65G row; the row's page joins the ground's
+    sources). Capacity stays the band placeholder (no 1965 figure printed). A second run changes nothing."""
+    path = staging / "proposed" / GROUNDS_65G
+    rows = {r["club"]: r for r in _read(path)["rows"]} if path.exists() else {}
+    setup = {r["club"]: r for r in _read(staging / "proposed" / SETUP)}
+    grounds = _read(staging / "grounds.json")
+    by_id = {g["id"]: g for g in grounds}
+    changed = {}
+    for club, name in GROUND_NAMES_65.items():
+        row, g = rows.get(club), by_id.get((setup.get(club) or {}).get("ground"))
+        if not row or not g or g["name"] == name:
+            continue
+        g["name"] = name
+        g["sources"] = list(g.get("sources") or []) + [s for s in row["sources"] if s not in (g.get("sources") or [])]
+        g["notes"] = (g.get("notes", "") + f" ARG65-SQ-DATA: named '{name}' as the RP-ARG65G source prints the ground for 1965; "
+                      f"capacity stays the band placeholder (no 1965 figure printed).").strip()
+        changed[club] = name
+    if write and changed:
+        st.write(staging / "grounds.json", grounds)
+    return changed
 
 
 def main(argv=None) -> int:
@@ -721,6 +755,7 @@ def main(argv=None) -> int:
     mg = apply_managers(write=not a.dry_run)
     print(f"MGR65-DATA: {len(mg['changed'])} managers changed ({', '.join(mg['changed'])}); conflicts: {sorted(mg['conflicts'])}")
     sm = apply_squad_men(write=not a.dry_run)
+    print(f"ground names (RP-ARG65G): {apply_ground_names(write=not a.dry_run)}")
     print(f"{SQ_TAG}: {len(sm['added'])} new men, {len(sm['linked'])} linked, {len(sm['retired'])} fillers retired, {len(sm['held'])} held")
     for c, why in ((c, f"{p}: {w}") for c, p, w in sm["held"]):
         print(f"  held {c}: {why}")
