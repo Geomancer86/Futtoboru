@@ -11,7 +11,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
-| FIX-CARRY90 (D31: develop red Carry90RolloverTests.theIrishFoundersMenAreEngagedFromTheFoundingDay; + @Tag slow on POL-26 StopLineAndAnsweredLayoutTest) | BOOK3PRO | `b3/FIX-CARRY90` | 2026-12-08 |
+| POL-27/28 (full-time panel: one primary next click, a.e.t./aggregate wording; Fixtures spacing, home/away mark, today line) | BOOK3PRO | `b3/POL-27` | 2026-12-08 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -26,7 +26,6 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 | HON-c | New Career card: sourced / generated / placeholder share per country from the gate report (V-15) | Sonnet | DOC-01 merged |
 | POL-23 | slow sweep on a 1965 world (long names, 24-club tables) at three sizes; findings fixed at the widget | Sonnet | FUT-05 |
 | POL-25 | finish entity links: opposition XI, officials, watch-screen men, names in letters | Sonnet | FUT-05 |
-| POL-27/28 | full-time panel: one primary next click, a.e.t./aggregate wording; Fixtures spacing, home/away mark, today line | Sonnet | FUT-05 |
 | GP-16 | first-time help line per letter kind ("what this is / if you do nothing") from one data file; no tutorial mode | Sonnet | FUT-05 |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
