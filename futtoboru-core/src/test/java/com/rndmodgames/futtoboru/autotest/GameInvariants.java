@@ -94,8 +94,13 @@ public final class GameInvariants {
             Long id = Long.valueOf(k[0]);
             Match m = played.get(id);
             if (m == null) {
-                if (scheduledById(game).containsKey(id)) {
-                    fail(where, "match " + id + " of " + day + " was not played on its day");
+                Match left = scheduledById(game).get(id);
+                if (left != null && voidedForDarkness(left, day)) {
+                    continue; // ENG-DARKSTOP: played, stopped for bad light, voided and rearranged by the League's rule
+                }
+                if (left != null) {
+                    fail(where, "match " + id + " of " + day + " was not played on its day: " + describe(game, left)
+                            + ", postponed from " + left.getPostponedFrom() + " (" + left.getPostponedWhy() + ")");
                 }
                 continue; // cancelled (a friendly that clashed), no longer anywhere
             }
@@ -134,6 +139,18 @@ public final class GameInvariants {
         for (Map.Entry<Long, Integer> e : seen.entrySet()) {
             check(e.getValue() == 2, where, "match " + e.getKey() + " is in " + e.getValue() + " played lists, not 2");
         }
+    }
+
+    /**
+     * FIX-UNPLAYED90: a fixture played on {@code day}, stopped by the referee for bad light before its score could
+     * stand and voided (DarkStops.voidAndReplay): it is back in the scheduled lists, unplayed, on a later day with the
+     * why "darkness". Not a match left unplayed.
+     */
+    static boolean voidedForDarkness(Match m, LocalDate day) {
+        return com.rndmodgames.futtoboru.engine.simulation.DarkStops.voids(m) > 0
+                && com.rndmodgames.futtoboru.engine.simulation.DarkStops.WHY.equals(m.getPostponedWhy())
+                && m.getDarkVoidMinute() != null && !Boolean.TRUE.equals(m.getIsPlayed())
+                && m.getMatchDateTime() != null && m.getMatchDateTime().toLocalDate().isAfter(day);
     }
 
     /** A match in words: id, kind, clubs, date, competition, round, score, played flag. */
@@ -669,6 +686,13 @@ public final class GameInvariants {
                         && m.getMatchDateTime().toLocalDate().equals(e.getPeriodStart().toLocalDate())
                         && com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(m.getAwayTravelPence())
                                 .compareTo(e.getOtherExpenses()) == 0) {
+                    return true;
+                }
+                // FIX-UNPLAYED90: the journey to a match stopped for bad light and voided was made and paid on its
+                // first day; the void clears the match's travel (DarkStops.clearPlay), the replay books its own
+                if (c.getId().equals(m.getAwayClubId()) && m.getDarkVoids() != null && m.getDarkVoids() > 0
+                        && m.getPostponedFrom() != null
+                        && m.getPostponedFrom().toLocalDate().equals(e.getPeriodStart().toLocalDate())) {
                     return true;
                 }
                 if (c.getId().equals(m.getHomeClubId()) && m.getMatchType() != null
