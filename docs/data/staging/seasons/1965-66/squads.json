@@ -4027,142 +4027,104 @@
       "andy-davidson-1932",
       "ken-houghton-1939",
       "ken-wagstaff-1942",
-      "keith-punton-1934",
-      "nobby-kinsella-1947",
-      "roy-phillips-1941",
-      "bobby-sewell-1933",
-      "leonard-byrom-1941",
-      "alan-nichols-1941",
-      "des-newman-1935",
-      "graham-harvey-1945",
-      "mike-clish-1942",
-      "don-byrne-1934",
-      "joe-huxford-1938",
-      "bert-douglas-1935",
-      "john-vowden-1940"
+      "mick-brown-1939",
+      "mike-williams-1944",
+      "maurice-swan-1938",
+      "paddy-greenwood-1946",
+      "alan-jarvis-1943",
+      "mike-milner-1939",
+      "len-sharpe-1932",
+      "chris-simpkin-1944",
+      "gerry-summers-1933",
+      "norman-corner-1943",
+      "terry-heath-1943",
+      "ray-henderson-1937",
+      "billy-wilkinson-1943"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers.",
     "positions": {
-      "keith-punton-1934": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "nobby-kinsella-1947": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "roy-phillips-1941": {
+      "maurice-swan-1938": {
         "position": "goalkeeper",
-        "source": "placeholder"
+        "source": "https://en.wikipedia.org/wiki/Maurice_Swan"
       },
-      "bobby-sewell-1933": {
-        "position": "centre-half",
-        "source": "placeholder"
+      "mike-williams-1944": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
       },
-      "leonard-byrom-1941": {
+      "mick-brown-1939": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Mick_Brown_(footballer)"
+      },
+      "dennis-butler-1943": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Dennis_Butler_(footballer,_born_1943)"
+      },
+      "les-collinson-1935": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
+      },
+      "andy-davidson-1932": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Andy_Davidson_(footballer)"
+      },
+      "paddy-greenwood-1946": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Paddy_Greenwood"
+      },
+      "mike-milner-1939": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Mike_Milner"
+      },
+      "len-sharpe-1932": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
+      },
+      "chris-simpkin-1944": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Chris_Simpkin"
+      },
+      "gerry-summers-1933": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Gerry_Summers"
+      },
+      "ian-butler-1944": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Ian_Butler_(footballer)"
+      },
+      "chris-chilton-1943": {
         "position": "centre-forward",
-        "source": "placeholder"
+        "source": "https://en.wikipedia.org/wiki/Chris_Chilton"
       },
-      "alan-nichols-1941": {
-        "position": "striker",
-        "source": "placeholder"
+      "norman-corner-1943": {
+        "position": "centre-forward",
+        "source": "https://en.wikipedia.org/wiki/Norman_Corner"
       },
-      "des-newman-1935": {
-        "position": "full-back",
-        "source": "placeholder"
+      "terry-heath-1943": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Terry_Heath"
       },
-      "graham-harvey-1945": {
-        "position": "wing-half",
-        "source": "placeholder"
+      "ray-henderson-1937": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Ray_Henderson_(footballer)"
       },
-      "mike-clish-1942": {
-        "position": "right-wing",
-        "source": "placeholder"
+      "ken-houghton-1939": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Ken_Houghton"
       },
-      "don-byrne-1934": {
-        "position": "inside-right",
-        "source": "placeholder"
+      "ken-wagstaff-1942": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Ken_Wagstaff"
       },
-      "joe-huxford-1938": {
-        "position": "inside-left",
-        "source": "placeholder"
+      "billy-wilkinson-1943": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Billy_Wilkinson_(English_footballer)"
       },
-      "bert-douglas-1935": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "john-vowden-1940": {
-        "position": "full-back",
-        "source": "placeholder"
+      "alan-jarvis-1943": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Alan_Jarvis"
       }
     },
-    "ratings": {
-      "keith-punton-1934": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "nobby-kinsella-1947": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roy-phillips-1941": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-sewell-1933": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "leonard-byrom-1941": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-nichols-1941": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "des-newman-1935": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "graham-harvey-1945": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mike-clish-1942": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "don-byrne-1934": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "joe-huxford-1938": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bert-douglas-1935": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "john-vowden-1940": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      }
-    },
+    "ratings": {},
     "ground": "anlaby-road-hull"
   },
   {

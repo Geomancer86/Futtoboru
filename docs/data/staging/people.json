@@ -11808,14 +11808,16 @@
     "country": "wales",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Jarvis",
       "https://www.wikidata.org/wiki/Q24007311",
       "https://www.londonhearts.com/scotland/games/19661022.html",
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
       "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)",
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=275",
-      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "R-183: birth 1943-08-04 from Wikidata Q24007311 (exact English label, footballer, club in his Wikidata club list: Hull City). Named in: press-1966-1022-wales-v-scotland; press-1967-0412-northern-ireland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-183: birth 1943-08-04 from Wikidata Q24007311 (exact English label, footballer, club in his Wikidata club list: Hull City). Named in: press-1966-1022-wales-v-scotland; press-1967-0412-northern-ireland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man alan-jarvis-1943-2 (placed at hull-city in 1965-66): same name, same full birth date 1943-08-04. Birth source: https://en.wikipedia.org/wiki/Alan_Jarvis (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H09): 'Alan Jarvis' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1943-08-04 on his own article (https://en.wikipedia.org/wiki/Alan_Jarvis). {SQ6566 hull-city Alan Jarvis}"
   },
   {
     "id": "alan-johnson-1947",
@@ -12457,19 +12459,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for cowdenbeath 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 9.4 (START65-02)."
-  },
-  {
-    "id": "alan-nichols-1941",
-    "firstName": "Alan",
-    "lastName": "Nichols",
-    "born": "1941-09-01",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "alan-nichols-1947",
@@ -48910,9 +48899,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Andy_Davidson_(footballer)"
+      "https://en.wikipedia.org/wiki/Andy_Davidson_(footballer)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1932-07-13, same 1965-66 club; position from the article."
   },
   {
     "id": "andy-dibble-1965",
@@ -82007,19 +81997,6 @@
     "notes": "Generated filler for forfar-athletic 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "bert-douglas-1935",
-    "firstName": "Bert",
-    "lastName": "Douglas",
-    "born": "1935-08-02",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
     "id": "bert-downing-1941",
     "firstName": "Bert",
     "lastName": "Downing",
@@ -98616,6 +98593,19 @@
     "notes": "R-599: full name and a career span printed on a fetched Wikipedia list covering the season at bury; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
+    "id": "billy-wilkinson-1943",
+    "firstName": "Billy",
+    "lastName": "Wilkinson",
+    "born": "1943-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Billy_Wilkinson_(English_footballer)"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Billy Wilkinson' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1943-03-24 on his own article (https://en.wikipedia.org/wiki/Billy_Wilkinson_(English_footballer)). {SQ6566 hull-city Billy Wilkinson}"
+  },
+  {
     "id": "billy-wilkinson-sheffield-united-1865",
     "firstName": "Billy",
     "lastName": "Wilkinson",
@@ -106179,19 +106169,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for southport-central 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 25.8 (START65-02)."
-  },
-  {
-    "id": "bobby-sewell-1933",
-    "firstName": "Bobby",
-    "lastName": "Sewell",
-    "born": "1933-04-24",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "bobby-shearer-1909",
@@ -130085,9 +130062,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Chris_Chilton"
+      "https://en.wikipedia.org/wiki/Chris_Chilton",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1943-06-25, same 1965-66 club; position from the article."
   },
   {
     "id": "chris-crowe-1939",
@@ -130868,6 +130846,19 @@
       "https://en.wikipedia.org/wiki/1968%E2%80%9369_Scottish_League_Cup_final_(April)"
     ],
     "notes": "R-183: birth 1942-05-06 from Wikidata Q5108044 (exact English label, footballer, club in his Wikidata club list: Hibernian). Named in: press-1969-0405-scottish-league-cup-final-hibernian-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "chris-simpkin-1944",
+    "firstName": "Chris",
+    "lastName": "Simpkin",
+    "born": "1944-04-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Chris_Simpkin"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Chris Simpkin' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1944-04-24 on his own article (https://en.wikipedia.org/wiki/Chris_Simpkin). {SQ6566 hull-city Chris Simpkin}"
   },
   {
     "id": "chris-sinclair-1970",
@@ -160892,9 +160883,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Dennis_Butler_(footballer,_born_1943)"
+      "https://en.wikipedia.org/wiki/Dennis_Butler_(footballer,_born_1943)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1943-03-07, same 1965-66 club; position from the article."
   },
   {
     "id": "dennis-byrne-1934",
@@ -163283,19 +163275,6 @@
       "https://www.wikidata.org/wiki/Q5263469"
     ],
     "notes": "R-169: birth 1939-12-12, birthplace Durban from Wikidata Q5263469 (exact English label unless noted, footballer, club in his Wikidata club list). born in South Africa; staged england (the club side, as Eddie Stuart in R-162)."
-  },
-  {
-    "id": "des-newman-1935",
-    "firstName": "Des",
-    "lastName": "Newman",
-    "born": "1935-11-20",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "des-robson-1938",
@@ -170748,19 +170727,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for chesterfield-fc 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 10.2 (START65-02)."
-  },
-  {
-    "id": "don-byrne-1934",
-    "firstName": "Don",
-    "lastName": "Byrne",
-    "born": "1934-06-01",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "don-clamp-1935",
@@ -259387,6 +259353,19 @@
     "notes": "Generated filler for doncaster-rovers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 44.5 (START65-02)."
   },
   {
+    "id": "gerry-summers-1933",
+    "firstName": "Gerry",
+    "lastName": "Summers",
+    "born": "1933-10-04",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Gerry_Summers"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Gerry Summers' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1933-10-04 on his own article (https://en.wikipedia.org/wiki/Gerry_Summers). {SQ6566 hull-city Gerry Summers}"
+  },
+  {
     "id": "gerry-taggart-1970",
     "firstName": "Gerry",
     "lastName": "Taggart",
@@ -266942,19 +266921,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for swindon-town 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 46.9 (START65-02)."
-  },
-  {
-    "id": "graham-harvey-1945",
-    "firstName": "Graham",
-    "lastName": "Harvey",
-    "born": "1945-03-10",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "graham-hay-1965",
@@ -304997,9 +304963,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Ian_Butler_(footballer)"
+      "https://en.wikipedia.org/wiki/Ian_Butler_(footballer)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1944-02-01, same 1965-66 club; position from the article."
   },
   {
     "id": "ian-buxton-1938",
@@ -371256,19 +371223,6 @@
     "notes": "Generated filler for notts-county 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 29.7 (START65-02)."
   },
   {
-    "id": "joe-huxford-1938",
-    "firstName": "Joe",
-    "lastName": "Huxford",
-    "born": "1938-04-19",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
     "id": "joe-ince-darlington-1865",
     "firstName": "Joe",
     "lastName": "Ince",
@@ -394493,19 +394447,6 @@
     "firstName": "John",
     "lastName": "Viljoen",
     "born": "1940-02-27",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
-    "id": "john-vowden-1940",
-    "firstName": "John",
-    "lastName": "Vowden",
-    "born": "1940-01-18",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,
@@ -429485,19 +429426,6 @@
     "notes": "R-183: birth 1943-03-11 from Wikidata Q6384900 (exact English label, footballer, club in his Wikidata club list: Rotherham United). Named in: press-1967-0412-northern-ireland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). Merged duplicate keith-pring-1943. R-178: birth 1943-03-11 from Wikidata Q6384900 (exact English label, footballer, club in his Wikidata club list matching: Rotherham United). Named in: press-1966-0522-chile-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
-    "id": "keith-punton-1934",
-    "firstName": "Keith",
-    "lastName": "Punton",
-    "born": "1934-02-01",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
     "id": "keith-reece-1943",
     "firstName": "Keith",
     "lastName": "Reece",
@@ -430345,9 +430273,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Ken_Houghton"
+      "https://en.wikipedia.org/wiki/Ken_Houghton",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1939-10-18, same 1965-66 club; position from the article."
   },
   {
     "id": "ken-howe-1935",
@@ -430810,9 +430739,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Ken_Wagstaff"
+      "https://en.wikipedia.org/wiki/Ken_Wagstaff",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1942-11-24, same 1965-66 club; position from the article."
   },
   {
     "id": "ken-williams-1934",
@@ -444328,6 +444258,18 @@
     "notes": "R-134: birth 1922-05-03 from Wikidata Q591663 (exact English label, footballer, club in his club list unless noted below). Wikidata gives no birthplace; country by his caps."
   },
   {
+    "id": "len-sharpe-1932",
+    "firstName": "Len",
+    "lastName": "Sharpe",
+    "born": "1932-11-29",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Len Sharpe' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1932-11-29 on his own article (https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season). {SQ6566 hull-city Len Sharpe}"
+  },
+  {
     "id": "len-shilton-1943",
     "firstName": "Len",
     "lastName": "Shilton",
@@ -445797,19 +445739,6 @@
       "https://www.wikidata.org/wiki/Q6525138"
     ],
     "notes": "R-106: birth 1899-11-04 from Wikidata (https://www.wikidata.org/wiki/Q6525138, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1923%E2%80%9324_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1924%E2%80%9325_Huddersfield_Town_A.F.C._season, https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season. Nationality defaults to England unless a page prints one."
-  },
-  {
-    "id": "leonard-byrom-1941",
-    "firstName": "Leonard",
-    "lastName": "Byrom",
-    "born": "1941-05-12",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "leonard-carter-1893",
@@ -448140,9 +448069,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/Les_Collinson"
+      "https://en.wikipedia.org/wiki/Les_Collinson",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
     ],
-    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
+    "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read). SQ6566-DATA: his own article added (RP-H09): same name, same full birth date 1935-12-02, same 1965-66 club; position from the article."
   },
   {
     "id": "les-colman-1935",
@@ -485005,6 +484935,19 @@
     "notes": "R-88: named in a printed line-up of londonhearts.com match pages (dunfermline-athletic; 1912-13); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
   {
+    "id": "maurice-swan-1938",
+    "firstName": "Maurice",
+    "lastName": "Swan",
+    "born": "1938-09-27",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Maurice_Swan"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Maurice Swan' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1938-09-27 on his own article (https://en.wikipedia.org/wiki/Maurice_Swan). {SQ6566 hull-city Maurice Swan}"
+  },
+  {
     "id": "maurice-sweenie-1941",
     "firstName": "Maurice",
     "lastName": "Sweenie",
@@ -491628,6 +491571,19 @@
     "notes": "Generated filler for aldershot 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 15.6 (START65-02)."
   },
   {
+    "id": "mick-brown-1939",
+    "firstName": "Mick",
+    "lastName": "Brown",
+    "born": "1939-07-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Mick_Brown_(footballer)"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Mick Brown' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1939-07-11 on his own article (https://en.wikipedia.org/wiki/Mick_Brown_(footballer)). {SQ6566 hull-city Mick Brown}"
+  },
+  {
     "id": "mick-burns-1908",
     "firstName": "Mick",
     "lastName": "Burns",
@@ -495108,19 +495064,6 @@
     "notes": "R-163: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (Clyde left-half); named in: press-1958-0426-scottish-cup-final-clyde-hibernian. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
-    "id": "mike-clish-1942",
-    "firstName": "Mike",
-    "lastName": "Clish",
-    "born": "1942-04-22",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
     "id": "mike-collard-1940",
     "firstName": "Mike",
     "lastName": "Collard",
@@ -495780,6 +495723,19 @@
     "notes": "R-216: birth 1967-02-20 from Wikidata Q3313456 (exact English label, footballer, a club of the match in his Wikidata club list: Oldham Athletic A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Oldham Athletic 1989-90."
   },
   {
+    "id": "mike-milner-1939",
+    "firstName": "Mike",
+    "lastName": "Milner",
+    "born": "1939-09-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Mike_Milner"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Mike Milner' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1939-09-21 on his own article (https://en.wikipedia.org/wiki/Mike_Milner). {SQ6566 hull-city Mike Milner}"
+  },
+  {
     "id": "mike-o-grady-1942",
     "firstName": "Mike",
     "lastName": "O'Grady",
@@ -496149,6 +496105,18 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-231: Wikidata birth date (SPARQL, exact English label, footballer, with Leicester City F.C. in his Wikidata club list as the page places him there); Wikipedia article title assumed from the name (a disambiguated title may differ). Country = the nation of his club (nationality not read). Seen at: leicester-fosse 1996-97."
+  },
+  {
+    "id": "mike-williams-1944",
+    "firstName": "Mike",
+    "lastName": "Williams",
+    "born": "1944-10-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Mike Williams' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1944-10-23 on his own article (https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season). {SQ6566 hull-city Mike Williams}"
   },
   {
     "id": "mike-windischmann-1965",
@@ -514916,19 +514884,6 @@
     "notes": "R-347: named in the 2025-26 squad table of le-havre-ac (https://fr.wikipedia.org/wiki/Saison_2025-2026_du_Havre_Athletic_Club). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read)."
   },
   {
-    "id": "nobby-kinsella-1947",
-    "firstName": "Nobby",
-    "lastName": "Kinsella",
-    "born": "1947-01-13",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
-  },
-  {
     "id": "nobby-lawton-1940",
     "firstName": "Nobby",
     "lastName": "Lawton",
@@ -516602,6 +516557,19 @@
       "https://www.englandstats.com/matches.php?mid=47"
     ],
     "notes": "R-61: capped for England in the Home Championship 1892-93 to 1899-1900 (1): 25 Feb 1893 v Ireland (Wellington Road (Perry Barr)) for Cambridge University."
+  },
+  {
+    "id": "norman-corner-1943",
+    "firstName": "Norman",
+    "lastName": "Corner",
+    "born": "1943-02-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Norman_Corner"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Norman Corner' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1943-02-16 on his own article (https://en.wikipedia.org/wiki/Norman_Corner). {SQ6566 hull-city Norman Corner}"
   },
   {
     "id": "norman-creek-1898",
@@ -528413,6 +528381,19 @@
       "https://www.wikidata.org/wiki/Q28528617"
     ],
     "notes": "R-503: printed with his full name in the grimsby-town line-up of the cited Liverpool 1898-99 First Division match page(s) (lfchistory.net, free); no birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
+  },
+  {
+    "id": "paddy-greenwood-1946",
+    "firstName": "Paddy",
+    "lastName": "Greenwood",
+    "born": "1946-10-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Paddy_Greenwood"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Paddy Greenwood' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1946-10-17 on his own article (https://en.wikipedia.org/wiki/Paddy_Greenwood). {SQ6566 hull-city Paddy Greenwood}"
   },
   {
     "id": "paddy-kelly-1865",
@@ -559730,6 +559711,19 @@
     "notes": "Generated filler for coventry-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 77.3 (START65-02)."
   },
   {
+    "id": "ray-henderson-1937",
+    "firstName": "Ray",
+    "lastName": "Henderson",
+    "born": "1937-03-31",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Ray_Henderson_(footballer)"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Ray Henderson' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1937-03-31 on his own article (https://en.wikipedia.org/wiki/Ray_Henderson_(footballer)). {SQ6566 hull-city Ray Henderson}"
+  },
+  {
     "id": "ray-hodgkinson-1938",
     "firstName": "Ray",
     "lastName": "Hodgkinson",
@@ -589986,19 +589980,6 @@
       "https://www.wikidata.org/wiki/Q3445807"
     ],
     "notes": "R-139: birth 1920-04-18 from Wikidata Q3445807 (exact English label, footballer, plausible club in his club list); named in: Wales 1948-10-23; Wales 1949-03-09; Wales 1949-05-15; Wales 1949-05-26; Wales 1949-11-09; Wales 1949-11-23; ...."
-  },
-  {
-    "id": "roy-phillips-1941",
-    "firstName": "Roy",
-    "lastName": "Phillips",
-    "born": "1941-07-20",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hull-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 86.7 (START65-02)."
   },
   {
     "id": "roy-pritchard-1925",
@@ -629488,6 +629469,19 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for exeter-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 28.9 (START65-02)."
+  },
+  {
+    "id": "terry-heath-1943",
+    "firstName": "Terry",
+    "lastName": "Heath",
+    "born": "1943-11-17",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+      "https://en.wikipedia.org/wiki/Terry_Heath"
+    ],
+    "notes": "SQ6566-DATA (RP-H09): 'Terry Heath' named for hull-city in 1965-66. Evidence: named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree. born 1943-11-17 on his own article (https://en.wikipedia.org/wiki/Terry_Heath). {SQ6566 hull-city Terry Heath}"
   },
   {
     "id": "terry-hennessey-1942",

@@ -9475,170 +9475,104 @@
       "andy-davidson-1932",
       "ken-houghton-1939",
       "ken-wagstaff-1942",
-      "keith-punton-1934",
-      "nobby-kinsella-1947",
-      "roy-phillips-1941",
-      "bobby-sewell-1933",
-      "leonard-byrom-1941",
-      "alan-nichols-1941",
-      "des-newman-1935",
-      "graham-harvey-1945",
-      "mike-clish-1942",
-      "don-byrne-1934",
-      "joe-huxford-1938",
-      "bert-douglas-1935",
-      "john-vowden-1940"
+      "mick-brown-1939",
+      "mike-williams-1944",
+      "maurice-swan-1938",
+      "paddy-greenwood-1946",
+      "alan-jarvis-1943",
+      "mike-milner-1939",
+      "len-sharpe-1932",
+      "chris-simpkin-1944",
+      "gerry-summers-1933",
+      "norman-corner-1943",
+      "terry-heath-1943",
+      "ray-henderson-1937",
+      "billy-wilkinson-1943"
     ],
-    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 26600 gbp is a placeholder (D30): generated; wage bill 85000 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30); members money 44900 gbp is a placeholder (D30): estimate: wage bill x 0.528, the England Division 3 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 650 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.000, England Division 3's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-05: membership from https://en.wikipedia.org/wiki/List_of_Hull_City_A.F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers. ECO65-ANCHOR: balance 26600 gbp is a placeholder (D30): generated; wage bill 85000 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30); members money 44900 gbp is a placeholder (D30): estimate: wage bill x 0.528, the England Division 3 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 650 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.000, England Division 3's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
-      "keith-punton-1934": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "nobby-kinsella-1947": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "roy-phillips-1941": {
+      "maurice-swan-1938": {
         "position": "goalkeeper",
-        "source": "placeholder"
+        "source": "https://en.wikipedia.org/wiki/Maurice_Swan"
       },
-      "bobby-sewell-1933": {
-        "position": "centre-half",
-        "source": "placeholder"
+      "mike-williams-1944": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
       },
-      "leonard-byrom-1941": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "alan-nichols-1941": {
-        "position": "striker",
-        "source": "placeholder"
-      },
-      "des-newman-1935": {
+      "mick-brown-1939": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "graham-harvey-1945": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "mike-clish-1942": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "don-byrne-1934": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "joe-huxford-1938": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "bert-douglas-1935": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "john-vowden-1940": {
-        "position": "full-back",
-        "source": "placeholder"
+        "source": "https://en.wikipedia.org/wiki/Mick_Brown_(footballer)"
       },
       "dennis-butler-1943": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "ian-butler-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "chris-chilton-1943": {
-        "position": "half-back",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Dennis_Butler_(footballer,_born_1943)"
       },
       "les-collinson-1935": {
-        "position": "goalkeeper",
-        "source": "placeholder"
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
       },
       "andy-davidson-1932": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Andy_Davidson_(footballer)"
+      },
+      "paddy-greenwood-1946": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Paddy_Greenwood"
+      },
+      "mike-milner-1939": {
         "position": "half-back",
-        "source": "placeholder"
+        "source": "https://en.wikipedia.org/wiki/Mike_Milner"
+      },
+      "len-sharpe-1932": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
+      },
+      "chris-simpkin-1944": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Chris_Simpkin"
+      },
+      "gerry-summers-1933": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Gerry_Summers"
+      },
+      "ian-butler-1944": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Ian_Butler_(footballer)"
+      },
+      "chris-chilton-1943": {
+        "position": "centre-forward",
+        "source": "https://en.wikipedia.org/wiki/Chris_Chilton"
+      },
+      "norman-corner-1943": {
+        "position": "centre-forward",
+        "source": "https://en.wikipedia.org/wiki/Norman_Corner"
+      },
+      "terry-heath-1943": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Terry_Heath"
+      },
+      "ray-henderson-1937": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Ray_Henderson_(footballer)"
       },
       "ken-houghton-1939": {
-        "position": "right-wing",
-        "source": "placeholder"
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Ken_Houghton"
       },
       "ken-wagstaff-1942": {
-        "position": "inside-right",
-        "source": "placeholder"
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Ken_Wagstaff"
+      },
+      "billy-wilkinson-1943": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Billy_Wilkinson_(English_footballer)"
+      },
+      "alan-jarvis-1943": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Alan_Jarvis"
       }
     },
-    "ratings": {
-      "keith-punton-1934": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "nobby-kinsella-1947": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "roy-phillips-1941": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-sewell-1933": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "leonard-byrom-1941": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alan-nichols-1941": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "des-newman-1935": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "graham-harvey-1945": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "mike-clish-1942": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "don-byrne-1934": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "joe-huxford-1938": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bert-douglas-1935": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "john-vowden-1940": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      }
-    },
+    "ratings": {},
     "ground": "anlaby-road-hull",
     "balance": 26600,
     "wageBill": 85000,
