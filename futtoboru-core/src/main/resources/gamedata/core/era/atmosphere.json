@@ -745,6 +745,22 @@
       "confidence": "placeholder",
       "sources": [],
       "note": "a vendor sells printed programmes. Start year is a guess, research pending. Placeholder (D30)"
+    },
+    {
+      "id": "hawkers-short-jackets",
+      "effect": "hawkers-short-jackets",
+      "from": "1950",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "vendors wear a short white jacket and carry a tray box in front of them instead of the long pale coat, apron and neck-strap tray. Start year is a guess, research pending. Placeholder (D30)"
     }
   ]
 }

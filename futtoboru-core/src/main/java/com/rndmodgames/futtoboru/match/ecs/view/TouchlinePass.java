@@ -39,8 +39,6 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
     static final double PEOPLE_M = 1.1;
     /** The constable and the telegraph boy walk on the bank side of the rope. */
     static final double BANK_PATH_M = 2.35;
-    /** VIEW-HAWKERS: the pale coat tint of a vendor. placeholder (D30) */
-    static final int HAWKER_COAT = 0xE4E0D2;
     static final double CONSTABLE_MPS = 1.1;
     static final double BOY_MPS = 5.0;
     /** Telegraph boy: seconds idle at the press table, then at the pole. */
@@ -71,6 +69,8 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
     private ActorSprites builtSprites;
     /** People: [person][0 idle, 1 moving][scale 1..2][dir][frame]. */
     private ActorSprites.Sprite[][][][][] people;
+    /** VIEW-HAWKERS-ART: vendors [ware][short jacket][scale 1..2][dir][frame] (the "hawkers" sheet kind). */
+    private ActorSprites.Sprite[][][][][][] vendors;
     /** Props: [prop][frame]. */
     private ActorSprites.Sprite[][] props;
     private ActorSprites.Sprite rope;
@@ -380,10 +380,11 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
         return new HawkerLife.Plan(AtmosphereEmitters.allowed(view, "hawkers"),
                 AtmosphereEmitters.allowed(view, "hawkers-cards"),
                 AtmosphereEmitters.allowed(view, "hawkers-programmes"),
-                Math.min(HawkerLife.MAX, Math.round(view.quality().knob(MODULE, "figures"))));
+                Math.min(HawkerLife.MAX, Math.round(view.quality().knob(MODULE, "figures"))),
+                AtmosphereEmitters.allowed(view, "hawkers-short-jackets"));
     }
 
-    /** The vendors on the far terrace: a figure in a pale coat with a tray of his ware at his chest (placeholder art). */
+    /** The vendors on the far terrace: baked figures with their tray (a code-drawn coat and tray without the sheet). */
     private void hawkers(Batch batch, TextureRegion white, double hl, double hw, double t) {
         HawkerLife.Plan plan = hawkerPlan();
         if (plan == HawkerLife.Plan.NONE) {
@@ -391,15 +392,34 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
         }
         ViewCamera cam = view.viewCamera();
         int mag = cam.magnification();
+        int i = 0;
         for (HawkerLife.Hawker h : HawkerLife.figures(plan, hawkerPhase(), view.vfxSeed(), hl, hw, fill(), t)) {
-            person(batch, white, BOY, h.x(), h.y(), h.z(), true, h.dir(), t, HAWKER_COAT);
-            float k = SpriteScale.texel(SpriteScale.choose(cam.scale(h.y()), mag, 1, cam.pixelsPerMetre())) / (float) mag;
-            ViewColors.set(batch, h.ware().tint, 1f);
-            batch.draw(white, SpriteScale.snap(cam.screenX(h.x(), h.y()), mag) - 3 * k,
-                    SpriteScale.snap(cam.screenY(h.y(), h.z() + 0.8), mag), 6 * k, 2 * k);
-            ViewColors.white(batch);
+            int choice = SpriteScale.choose(cam.scale(h.y()), mag, 2, cam.pixelsPerMetre());
+            float texel = SpriteScale.figureSize(cam.scale(h.y()), mag, 2, cam.pixelsPerMetre());
+            double sx = cam.screenX(h.x(), h.y());
+            double sy = cam.screenY(h.y(), h.z());
+            ActorSprites.Sprite[] frames = vendors == null ? null
+                    : vendors[h.ware().ordinal()][h.shortJacket() ? 1 : 0][SpriteScale.sheet(choice)][h.dir()];
+            if (frames != null && frames.length > 0) {
+                SpriteScale.draw(batch, frames[hawkerFrame(t, i, frames.length)], sx, sy, texel, mag);
+                ViewColors.white(batch);
+            } else {
+                float k = texel * SpriteScale.sheet(choice) / (float) mag;
+                ViewColors.set(batch, HawkerArt.coat(h.shortJacket()), 1f);
+                batch.draw(white, SpriteScale.snap(sx, mag) - 2 * k, SpriteScale.snap(sy, mag), 4 * k, 8 * k);
+                ViewColors.set(batch, h.ware().tint, 1f);
+                batch.draw(white, SpriteScale.snap(sx, mag) - 3 * k,
+                        SpriteScale.snap(cam.screenY(h.y(), h.z() + 0.8), mag), 6 * k, 2 * k);
+                ViewColors.white(batch);
+            }
             pieces++;
+            i++;
         }
+    }
+
+    /** The walk frame of vendor {@code i} at view time {@code t}: the same 8 fps cycle as the other walkers. */
+    static int hawkerFrame(double t, int i, int frames) {
+        return Math.floorMod((int) Math.floor(t * 8 + i * 0.7), frames);
     }
 
     private void bird(Batch batch, TextureRegion white, double hl, double hw, double t) {
@@ -427,6 +447,22 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
             props[i] = CrowdPass.frames(sprites, "touchline", "prop/" + PROPS[i] + "/", 1);
         }
         rope = sprites.sprite("touchline", "prop/rope/0", 1);
+        vendors = new ActorSprites.Sprite[HawkerLife.Ware.values().length][2][3][ActorSprites.DIRECTIONS][][];
+        boolean anyVendor = false;
+        for (HawkerLife.Ware w : HawkerLife.Ware.values()) {
+            for (int j = 0; j < 2; j++) {
+                for (int s = 1; s <= 2; s++) {
+                    for (int d = 0; d < ActorSprites.DIRECTIONS; d++) {
+                        vendors[w.ordinal()][j][s][d] = CrowdPass.frames(sprites, HawkerArt.KIND,
+                                HawkerArt.prefix(w, j == 1, d), s);
+                        anyVendor |= vendors[w.ordinal()][j][s][d].length > 0;
+                    }
+                }
+            }
+        }
+        if (!anyVendor) {
+            vendors = null;
+        }
         people = new ActorSprites.Sprite[PEOPLE.length][2][3][ActorSprites.DIRECTIONS][];
         boolean any = false;
         for (int p = 0; p < PEOPLE.length; p++) {

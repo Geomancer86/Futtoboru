@@ -24,6 +24,7 @@ integer xorshift noise seeded by name, PNGs without timestamp or text chunks. `-
 | player / keeper (standing, incl. outline) | 6 x 12 px; cell 20 x 17 | 10 x 21 px; cell 38 x 31 |
 | officials (O2, bowler hat) | ~7 x 13; cell 11 x 15 | ~12 x 22; cell 17 x 24 |
 | touchline people (doll) | cell 10 x 14 | cell 16 x 25 |
+| terrace vendors (`hawkers_*`, VIEW-HAWKERS-ART) | cell ~12 x 14 | cell ~16 x 23 |
 | ball BA2 (`ground` / `high`) | 5 / 7 px | 9 / 13 px |
 | crowd CR1, props T1 | 1x only (cell 6 x 14; props packed) | scale the 1x art by 2 |
 

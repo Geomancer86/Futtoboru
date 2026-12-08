@@ -60,6 +60,19 @@ PEOPLE = {  # touchline people drawn with the doll (T1); looks are period impres
     "constable": {"role": "police", "hat": "helmet", "jacket": (28, 32, 58), "trousers": (28, 32, 58),
                   "hatc": (28, 32, 58), "anims": ("idle", "walk")},
 }
+# VIEW-HAWKERS-ART: terrace vendors, one figure per ware and era (the Java names are HawkerArt.name). The ware colours are
+# HawkerLife.Ware tints (0x9A6A3A pies, 0x5A6A70 drinks, 0xD8D0B8 cards, 0xC8B890 programmes). Placeholder looks (D30).
+WARE_RGB = {"pies": (0x9A, 0x6A, 0x3A), "drinks": (0x5A, 0x6A, 0x70), "cards": (0xD8, 0xD0, 0xB8),
+            "programmes": (0xC8, 0xB8, 0x90)}
+HAWKER_ERAS = {  # the 1888 man: a long pale coat, an apron, a flat cap, a tray on a neck strap; the 1960s man: a short
+    # white jacket and a box held in front of him
+    "": {"hat": "cap", "coat": "long", "apron": True, "item": "tray", "jacket": (198, 194, 178),
+         "trousers": (84, 78, 70), "hatc": (62, 56, 50)},
+    "-short": {"hat": "cap", "coat": "short", "apron": False, "item": "box", "jacket": (236, 236, 230),
+               "trousers": (52, 54, 62), "hatc": (58, 60, 66)},
+}
+HAWKERS = {f"hawker-{w}{e}": dict(look, role="vendor", ware=w, anims=("walk",))
+           for e, look in HAWKER_ERAS.items() for w in WARE_RGB}
 CREAM, PAD, BOOT = PAL["cream"], (192, 166, 118), (58, 40, 28)
 KEEPER_CAP = (40, 40, 46)    # G2: same kit plus a dark cap
 DIR4_OF = {"S": "S", "SE": "E", "E": "E", "NE": "N", "N": "N", "NW": "N", "W": "W", "SW": "W"}
@@ -217,7 +230,9 @@ def people_colour(key: tuple, tone: int, look: dict):
     c = {"jacket": look["jacket"], "front": CREAM, "trousers": look["trousers"], "boot": BOOT, "foot": BOOT,
          "skin": look["skin"], "beard": look["skin"], "hair": look["hair"], "tache": look["hair"] if look["tache"] else look["skin"],
          "hat": look.get("hatc", (30, 30, 30)), "cap": look.get("hatc", (30, 30, 30)),
-         "peak": mul(look.get("hatc", (30, 30, 30)), 0.8), "bucket": PAL["iron"], "sponge": PAL["sponge"]}.get(m)
+         "peak": mul(look.get("hatc", (30, 30, 30)), 0.8), "bucket": PAL["iron"], "sponge": PAL["sponge"],
+         "apron": (246, 244, 236), "tray": PAL["wood_dk"], "strap": PAL["soot"], "pie": WARE_RGB["pies"],
+         "bottle": WARE_RGB["drinks"], "card": WARE_RGB["cards"], "prog": WARE_RGB["programmes"]}.get(m)
     if c is None:
         raise ValueError(f"unknown material {key}")
     return ramp(c)[tone]
@@ -472,6 +487,36 @@ def people_sheet(lay: Layout) -> list:
     return paint(lay, colour)
 
 
+_HAWKERS: dict = {}
+
+
+def hawkers_layout(scale: int) -> Layout:
+    """The vendors' own sheet (their trays are wider than the touchline people's cell)."""
+    if scale not in _HAWKERS:
+        S = PPM * scale
+        rows, anims = [], {}
+        for name, lk in HAWKERS.items():
+            fps, loop = ANIM["walk"]
+            anims[f"{name}/walk"] = {"frames": doll.FRAMES["walk"], "fps": fps, "loop": loop, "dirs": 8}
+            for f in range(doll.FRAMES["walk"]):
+                rows.append([(f"{name}/walk/{doll.DIRS[d]}/{f}", doll.render("walk", f, d, S, lk)) for d in range(8)])
+        lay = uniform_layout(f"hawkers_{scale}x", rows)
+        lay.animations = anims
+        _HAWKERS[scale] = lay
+    return _HAWKERS[scale]
+
+
+def hawkers_sheet(lay: Layout) -> list:
+    looks = {}
+    for name, lk in HAWKERS.items():
+        r = Rng("hawkers:" + name)
+        looks[name] = dict(lk, skin=r.pick(grids.SKIN), hair=r.pick(grids.HAIR), tache=r.next() % 3 != 0)
+
+    def colour(n, f, p, x, y):
+        return people_colour(p[0], p[1], looks[n.split("/")[0]])
+    return paint(lay, colour)
+
+
 def crowd_layout() -> Layout:
     rows, anims = [], {}
     for v in range(len(grids.CROWD_VARIANTS)):
@@ -570,6 +615,8 @@ def outputs() -> dict[str, bytes]:
         add(ol, f"officials_{scale}x.png", img_sheet(ol), "officials", scale)
         pl = people_layout(scale)
         add(pl, f"people_{scale}x.png", people_sheet(pl), "people", scale)
+        hl = hawkers_layout(scale)
+        add(hl, f"hawkers_{scale}x.png", hawkers_sheet(hl), "hawkers", scale)
         bl = ball_layout(scale)
         add(bl, f"ball_{scale}x.png", img_sheet(bl), "ball", scale)
     cl = crowd_layout()
