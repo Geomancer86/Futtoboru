@@ -50,6 +50,25 @@ public final class ManagerStanding {
         return f.getStanding();
     }
 
+    /** He takes the top post at the club in this year (his years in it count from here). */
+    public static void appoint(Person man, Long clubId, int year) {
+        man.managerFansOrCreate(clubId).setSinceYear(year);
+    }
+
+    /** @return the years he has held the post at the club in {@code year}: live from the appointment, never stored */
+    public static int yearsAt(Person man, Long clubId, int year) {
+        ManagerFans f = man.managerFansOrCreate(clubId);
+        if (f.getSinceYear() == null) {
+            f.setSinceYear(year); // first seen in the post: counted from now
+        }
+        return Math.max(0, year - f.getSinceYear());
+    }
+
+    /** Recomputes his standing from the live record (honours, derbies, years since appointment): every read goes through here. */
+    public static FanStanding live(Person man, Long clubId, String country, int year) {
+        return refresh(man, clubId, honoursAt(man, clubId), yearsAt(man, clubId, year), country, year);
+    }
+
     /** @return his standing points at the club (0 when none) */
     public static double pointsAt(Person man, Long clubId) {
         ManagerFans f = man == null ? null : man.managerFansAt(clubId);
@@ -86,7 +105,7 @@ public final class ManagerStanding {
         } else {
             f.setDerbyLosses(f.getDerbyLosses() + 1);
         }
-        refresh(man, clubId, honoursAt(man, clubId), f.getYears(), country, year);
+        live(man, clubId, country, year);
     }
 
     /** @return the honours he won at the club (his honour rows are {@code ...;...;clubId;...}) */

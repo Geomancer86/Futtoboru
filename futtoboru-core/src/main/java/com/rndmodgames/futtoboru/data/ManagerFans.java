@@ -16,6 +16,8 @@ public class ManagerFans implements Serializable {
     private Integer derbyLosses;
     private Integer honours;
     private Integer years;
+    /** the year he took the post at this club: his years in it are counted live from here */
+    private Integer sinceYear;
 
     public FanStanding getStanding() {
         if (standing == null) {
@@ -46,6 +48,14 @@ public class ManagerFans implements Serializable {
 
     public void setHonours(int v) {
         honours = v;
+    }
+
+    public Integer getSinceYear() {
+        return sinceYear;
+    }
+
+    public void setSinceYear(Integer v) {
+        sinceYear = v;
     }
 
     public int getYears() {

@@ -54,4 +54,15 @@ class ManagerStandingTests {
         assertEquals(0, stranger);
         assertEquals(5, exPlayer); // his own playing standing (10) at half
     }
+
+    @Test
+    void yearsInPostCountLiveFromTheAppointmentWithNoSuccession() {
+        Person p = new Person();
+        ManagerStanding.appoint(p, CLUB, YEAR);
+        ManagerStanding.live(p, CLUB, COUNTRY, YEAR);
+        double start = ManagerStanding.pointsAt(p, CLUB);
+        ManagerStanding.live(p, CLUB, COUNTRY, YEAR + 2);
+        assertEquals(2, p.managerFansAt(CLUB).getYears());
+        assertEquals(start + 2 * SuccessionRules.fanStanding("year", COUNTRY, YEAR), ManagerStanding.pointsAt(p, CLUB), 1e-9);
+    }
 }

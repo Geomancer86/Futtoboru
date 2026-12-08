@@ -305,6 +305,7 @@ public final class Succession {
         man.setPreviousClubId(old.getPreviousClubId());
         man.setCurrentClubId(club != null ? club.getId() : null);
         if (club != null) {
+            com.rndmodgames.futtoboru.engine.career.ManagerStanding.appoint(man, club.getId(), year);
             // MGR-03b: he takes the top post under the club's rung today
             man.setContractTitle(com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(game, club));
         }
@@ -355,7 +356,7 @@ public final class Succession {
         double playerPoints = 0;
         if (club != null) {
             fanPoints = com.rndmodgames.futtoboru.engine.career.ManagerStanding
-                    .refresh(old, club.getId(), honours, gone.getSeasons(), country, year).getPoints();
+                    .live(old, club.getId(), country, year).getPoints();
             if (man != null) {
                 for (com.rndmodgames.futtoboru.data.Player p : club.getPlayers()) {
                     if (p.getPerson() == man && p.getFans() != null) {
