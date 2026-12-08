@@ -116,6 +116,8 @@ def key_of(rec):
         return ("field-value", rec.get("id"), rec.get("field"),
                 json.dumps(rec.get("value"), sort_keys=True, ensure_ascii=False),
                 json.dumps(rec.get("printed"), ensure_ascii=False))
+    if rec.get("standing") and rec.get("country") and not rec.get("id") and not rec.get("club"):
+        return ("band", rec.get("standing"), rec.get("country"))  # WAGE-NOCAP-SCO: a country-scoped band
     return rec.get("id") or rec.get("club") or rec.get("standing")  # season economy/contracts bands: one per standing
 
 
@@ -722,7 +724,11 @@ def cmd_status(args) -> int:
 
 # ---------------------------------------------------------------------------------------------------------- validate
 def rec_key(rec):
-    return rec.get("id") or rec.get("club") or rec.get("standing")  # season economy/contracts bands: one per standing
+    # season economy/contracts bands: one per standing and country (WAGE-NOCAP-SCO: a country-scoped band sits beside
+    # the unscoped one of the same standing)
+    if not rec.get("id") and not rec.get("club") and rec.get("standing") and rec.get("country"):
+        return rec.get("standing") + "@" + rec.get("country")
+    return rec.get("id") or rec.get("club") or rec.get("standing")
 
 
 def founding_clubs(core: Path, season: str) -> set:
