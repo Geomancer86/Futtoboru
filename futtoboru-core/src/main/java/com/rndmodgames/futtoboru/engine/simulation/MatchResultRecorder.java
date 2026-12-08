@@ -134,8 +134,14 @@ public class MatchResultRecorder {
         // ENG-DARKSTOP: stopped for bad light before the competition lets the score stand: it does not count, the
         // fixture is replayed (every club alike; the player's club gets the why letter)
         if (DarkStops.replayDue(game, match)) {
+            // POL-DARKGATE: the stopped meeting's gate, read before the void clears the crowd; the home club chooses
+            com.rndmodgames.futtoboru.data.DarkGate gate =
+                    com.rndmodgames.futtoboru.engine.finances.DarkGates.snapshot(match, homeClub);
+            java.time.LocalDate stopDay = match.getMatchDateTime().toLocalDate();
             DarkStops.voidAndReplay(game, match, homeClub, awayClub,
                     messageManager != null ? messageManager::deliverMessage : null);
+            com.rndmodgames.futtoboru.engine.finances.DarkGates.open(game, match, homeClub, gate, stopDay,
+                    messageManager);
             return;
         }
 

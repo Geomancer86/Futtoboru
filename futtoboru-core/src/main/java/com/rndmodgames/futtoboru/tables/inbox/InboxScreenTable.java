@@ -863,6 +863,11 @@ public class InboxScreenTable extends VisTable {
         if (petition != null) {
             messageDetailTable.add(petition).left().pad(UiTheme.space("xs")).row();
         }
+        // POL-DARKGATE: a stopped match's gate (Keep it / Hand it back / Pass-out checks for the replay)
+        VisTable darkGate = DarkGateLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (darkGate != null) {
+            messageDetailTable.add(darkGate).left().growX().pad(UiTheme.space("xs")).row();
+        }
         // DEPTH-PRESS: the committee's tabled motion (Support / Oppose / Amend) and the reporter's letter
         VisTable tabledPress = TabledPressLetterActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
