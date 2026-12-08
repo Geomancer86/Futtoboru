@@ -821,7 +821,7 @@ public final class ContinentalCups {
 
     /** GP-12: the season key of a day ("1965-66" for any day from July 1965 to June 1966). */
     static String seasonKeyOf(LocalDate day) {
-        int y = day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1;
+        int y = day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1; // SEASON-WINDOW-OK: the continental data keys July-June in every career
         return y + "-" + String.format("%02d", (y + 1) % 100);
     }
 
