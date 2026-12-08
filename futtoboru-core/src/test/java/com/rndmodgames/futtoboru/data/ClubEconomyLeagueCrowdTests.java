@@ -33,4 +33,16 @@ class ClubEconomyLeagueCrowdTests extends com.rndmodgames.futtoboru.BaseTest {
         ClubEconomy old = ClubEconomy.forStanding(DatabaseLoader.getInstance().getEconomies(1888, false), "league");
         assertEquals(0, old.leagueCrowd(BigDecimal.valueOf(50000), 1), "1888: the ground's share stands");
     }
+
+    @Test
+    void the1965OtherRowCarriesTheScottishCurveAndStays1888Flat() {
+        ClubEconomy other = ClubEconomy.forStanding(DatabaseLoader.getInstance().getEconomies(1965, false), "other");
+        // CAL-GATE65c: Rangers' members' money (26,200 pounds) draws a big crowd, a tiny Second Division club a small one
+        double big = other.leagueCrowd(BigDecimal.valueOf(26200), 1);
+        double small = other.leagueCrowd(BigDecimal.valueOf(2900), 2);
+        org.junit.jupiter.api.Assertions.assertTrue(big > 10000 && big < 30000, "Rangers-size crowd: " + big);
+        org.junit.jupiter.api.Assertions.assertTrue(small > 1000 && small < 4000, "Berwick-size crowd: " + small);
+        ClubEconomy old = ClubEconomy.forStanding(DatabaseLoader.getInstance().getEconomies(1890, false), "other");
+        assertEquals(0, old.leagueCrowd(BigDecimal.valueOf(26200), 1), "1890: the Scottish gates stay on the older rule");
+    }
 }
