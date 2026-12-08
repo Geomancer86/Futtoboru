@@ -46,12 +46,24 @@ public final class SeasonForecast {
     public static final String DUES = "dues";
     public static final String RUNNING = "running";
     public static final String CUP = "cup";
+    /** MON-65a: transfer money already paid or taken this season; shown, never added (it is in the balance) */
+    public static final String PAID = "paid";
+
+    /** MON-65a: where a line's rate comes from; the screen marks it quietly (D82) */
+    public static final String BASIS_SOURCED = "sourced";
+    public static final String BASIS_PLACEHOLDER = "placeholder";
+    /** the club's own books or contracts, not a rate table */
+    public static final String BASIS_BOOKS = "books";
 
     /**
      * One line: {@code amount} is signed (income plus, spending minus); {@code included} false lines are shown but
      * left out of the total; {@code args} are the why's figures, already in the club's money and format.
      */
-    public record Line(String id, BigDecimal amount, boolean included, List<String> args) {
+    public record Line(String id, BigDecimal amount, boolean included, List<String> args, String basis) {
+
+        public Line(String id, BigDecimal amount, boolean included, List<String> args) {
+            this(id, amount, included, args, BASIS_BOOKS);
+        }
     }
 
     /** The forecast: its lines, the total of the included ones, the balance today and at the season's end. */
@@ -71,7 +83,16 @@ public final class SeasonForecast {
     public record Inputs(BigDecimal balance, int weeksLeft, int homeLeft, BigDecimal avgAttendance,
             BigDecimal ticketPrice, BigDecimal guessPerMatch, BigDecimal weeklyWages, BigDecimal weeklyDues,
             BigDecimal weeklyRunning, BigDecimal feesOut, int feesOutCount, BigDecimal feesIn, int feesInCount,
-            int cupTies, BigDecimal cupGate) {
+            int cupTies, BigDecimal cupGate, String rateBasis, BigDecimal paidSoFar, int paidCount) {
+
+        public Inputs(BigDecimal balance, int weeksLeft, int homeLeft, BigDecimal avgAttendance, BigDecimal ticketPrice,
+                BigDecimal guessPerMatch, BigDecimal weeklyWages, BigDecimal weeklyDues, BigDecimal weeklyRunning,
+                BigDecimal feesOut, int feesOutCount, BigDecimal feesIn, int feesInCount, int cupTies,
+                BigDecimal cupGate) {
+            this(balance, weeksLeft, homeLeft, avgAttendance, ticketPrice, guessPerMatch, weeklyWages, weeklyDues,
+                    weeklyRunning, feesOut, feesOutCount, feesIn, feesInCount, cupTies, cupGate, BASIS_PLACEHOLDER,
+                    BigDecimal.ZERO, 0);
+        }
     }
 
     private SeasonForecast() {
@@ -79,6 +100,11 @@ public final class SeasonForecast {
 
     private static BigDecimal nz(BigDecimal v) {
         return v != null ? v : BigDecimal.ZERO;
+    }
+
+    /** the gate price's basis: the dated economy row's label, a placeholder unless it says otherwise */
+    private static String basisOf(Inputs in) {
+        return BASIS_SOURCED.equals(in.rateBasis()) ? BASIS_SOURCED : BASIS_PLACEHOLDER;
     }
 
     /** Pure: the lines and totals from the inputs, money written by {@code fmt} (the club's own format). */
@@ -90,11 +116,12 @@ public final class SeasonForecast {
                 BigDecimal perMatch = in.avgAttendance().multiply(in.ticketPrice());
                 lines.add(new Line(GATE, perMatch.multiply(BigDecimal.valueOf(in.homeLeft())), true,
                         List.of(GameFormat.integer(in.homeLeft()), GameFormat.integer(in.avgAttendance().intValue()),
-                                fmt.apply(in.ticketPrice()))));
+                                fmt.apply(in.ticketPrice())), basisOf(in)));
             } else {
                 BigDecimal perMatch = nz(in.guessPerMatch());
                 lines.add(new Line(GATE_GUESS, perMatch.multiply(BigDecimal.valueOf(in.homeLeft())), true,
-                        List.of(GameFormat.integer(in.homeLeft()), fmt.apply(perMatch))));
+                        List.of(GameFormat.integer(in.homeLeft()), fmt.apply(perMatch)),
+                        BASIS_PLACEHOLDER));
             }
         }
         if (nz(in.weeklyDues()).signum() > 0) {
@@ -120,7 +147,11 @@ public final class SeasonForecast {
         }
         if (in.cupTies() > 0 && in.cupGate() != null) { // never in the total: the run may end tomorrow
             lines.add(new Line(CUP, in.cupGate().multiply(BigDecimal.valueOf(in.cupTies())), false,
-                    List.of(GameFormat.integer(in.cupTies()), fmt.apply(in.cupGate()))));
+                    List.of(GameFormat.integer(in.cupTies()), fmt.apply(in.cupGate())), basisOf(in)));
+        }
+        if (in.paidCount() > 0) {
+            lines.add(new Line(PAID, nz(in.paidSoFar()), false,
+                    List.of(GameFormat.integer(in.paidCount()), fmt.apply(nz(in.paidSoFar()).abs()))));
         }
         BigDecimal balance = nz(in.balance());
         return new Forecast(lines, total, balance, balance.add(total), weeks);
@@ -194,11 +225,15 @@ public final class SeasonForecast {
 
         BigDecimal price = null;
         BigDecimal guess = null;
+        String basis = BASIS_PLACEHOLDER;
         if (!home.isEmpty()) {
             Match next = home.get(0);
             LocalDate day = next.getMatchDateTime().toLocalDate();
             try {
-                BigDecimal pounds = GatePrice.salePounds(club, ClubEconomies.of(game, club, day), next, day);
+                com.rndmodgames.futtoboru.data.ClubEconomy economy = ClubEconomies.of(game, club, day);
+                String label = economy != null ? economy.getConfidence() : null;
+                basis = label != null && !"placeholder".equalsIgnoreCase(label) ? BASIS_SOURCED : BASIS_PLACEHOLDER;
+                BigDecimal pounds = GatePrice.salePounds(club, economy, next, day);
                 price = BookMoney.toBooks(club, pounds, day);
             } catch (RuntimeException e) {
                 price = null; // no table for the day: the price the books show
@@ -240,11 +275,23 @@ public final class SeasonForecast {
 
         BigDecimal feesOut = BigDecimal.ZERO;
         BigDecimal feesIn = BigDecimal.ZERO;
+        BigDecimal paidSoFar = BigDecimal.ZERO;
+        int paidCount = 0;
         int outCount = 0;
         int inCount = 0;
         if (game != null && game.getApproaches() != null) {
             for (Approach a : game.getApproaches()) {
                 for (FeeInstalment x : a.getFeeInstalments()) {
+                    if (x.isPaid() && x.getPaidOn() != null && !x.getPaidOn().toLocalDate().isBefore(start)
+                            && !x.getPaidOn().toLocalDate().isAfter(today)) {
+                        if (club.getId().equals(a.getClub())) {
+                            paidSoFar = paidSoFar.subtract(nz(x.getBuyerPaid()));
+                            paidCount++;
+                        } else if (club.getId().equals(a.getOwnClub())) {
+                            paidSoFar = paidSoFar.add(nz(x.getSellerGot()));
+                            paidCount++;
+                        }
+                    }
                     if (x.isPaid() || x.getDue() == null || x.getDue().isAfter(end)) {
                         continue;
                     }
@@ -278,7 +325,7 @@ public final class SeasonForecast {
 
         Inputs in = new Inputs(club.getClubBalance(), weeks, home.size(), attendance, attendance != null ? price : null,
                 guess, ContractTerms.wageBill(club, false), dues, running, feesOut, outCount, feesIn, inCount,
-                cupTies, cupGate);
+                cupTies, cupGate, basis, paidSoFar, paidCount);
         return compute(in, fmt);
     }
 }
