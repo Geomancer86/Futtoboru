@@ -1,0 +1,186 @@
+{
+  "batch": "RP-H07",
+  "season": "1965-66",
+  "rules": "values only from fetched pages; no Wikidata; birth date from the man's own linked article (infobox and lead agree, category agrees); person_id only where name + full sourced date + club match an existing pack/staging record",
+  "clubs": [
+    {
+      "club": "liverpool",
+      "players": [
+        {
+          "printed": "William Molyneux",
+          "first": "William",
+          "last": "Molyneux",
+          "born": "1944-01-10",
+          "position": "GK",
+          "evidence": "named in the 1965-66 Squad list (goalkeepers); article: 1 league app, in 1964-65, none in 1965-66",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season",
+            "https://en.wikipedia.org/wiki/Billy_Molyneux"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Thomas Lowry",
+          "first": "Thomas",
+          "last": "Lowry",
+          "born": "1945-08-26",
+          "position": "DF",
+          "evidence": "named in the 1965-66 Squad list (defenders); not in the appearances table; article: only first-team game 26 Apr 1965, infobox span 1964-1966",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season",
+            "https://en.wikipedia.org/wiki/Thomas_Lowry_(footballer)"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Gordon Wallace",
+          "first": "Gordon",
+          "last": "Wallace",
+          "born": "1944-06-13",
+          "position": "MF",
+          "evidence": "named in the 1965-66 Squad list (midfielders); not in the appearances table; article: Reserves 1965-67, infobox senior span 1962-67",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season",
+            "https://en.wikipedia.org/wiki/Gordon_Wallace_(footballer,_born_1944)"
+          ],
+          "person_id": null,
+          "note": "overlap: staging has gordon-wallace-1943 born 1943-06-20 (different full date): NOT linked, listed for PM"
+        }
+      ]
+    },
+    {
+      "club": "portsmouth",
+      "players": [
+        {
+          "printed": "Cliff Portwood",
+          "first": "Clifford",
+          "last": "Portwood",
+          "born": "1937-10-17",
+          "position": "winger / inside forward",
+          "evidence": "career table Portsmouth 1965-66 Second Division: league 31 apps 8 goals; FA Cup 2 apps 1 goal; League Cup 1 app; total 34 apps 9 goals",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Cliff_Portwood"
+          ],
+          "person_id": null
+        }
+      ]
+    },
+    {
+      "club": "carlisle-united",
+      "players": [
+        {
+          "printed": "Terry Caldwell",
+          "first": "Terence",
+          "last": "Caldwell",
+          "born": "1938-12-05",
+          "position": "DF",
+          "evidence": "infobox span Carlisle United 1961-1970 (344 league apps); no 1965-66 season statement on the page: span evidence only",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Terry_Caldwell"
+          ],
+          "person_id": null
+        }
+      ]
+    },
+    {
+      "club": "cardiff-city",
+      "players": [
+        {
+          "printed": "Lyn Davies",
+          "first": "Lyn",
+          "last": "Davies",
+          "born": "1947-09-29",
+          "position": "GK",
+          "evidence": "named in the 1965-66 squad table; article: Cardiff 1965-1968, 16 league apps",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season",
+            "https://en.wikipedia.org/wiki/Lyn_Davies"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Peter Rodrigues",
+          "first": "Peter",
+          "last": "Rodrigues",
+          "born": "1944-01-21",
+          "position": "DF (full back)",
+          "evidence": "named in the 1965-66 squad table; article infobox Cardiff 1961-1965 (span ends before the season: squad table is the evidence)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season",
+            "https://en.wikipedia.org/wiki/Peter_Rodrigues"
+          ],
+          "person_id": "peter-rodrigues-1944",
+          "note": "pack/staging record peter-rodrigues-1944 has the same full date; article club Cardiff City matches"
+        },
+        {
+          "printed": "Barrie Hole",
+          "first": "Barrie",
+          "last": "Hole",
+          "born": "1942-09-16",
+          "position": "MF",
+          "evidence": "named in the 1965-66 squad table; article: Cardiff 1959-1966, 208 league apps",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season",
+            "https://en.wikipedia.org/wiki/Barrie_Hole"
+          ],
+          "person_id": "barrie-hole-1942",
+          "note": "staging record has the same full date; club Cardiff City matches"
+        },
+        {
+          "printed": "John Charles",
+          "first": "John",
+          "last": "Charles",
+          "born": "1931-12-27",
+          "position": "FW / CB",
+          "evidence": "named in the 1965-66 squad table; article: Cardiff 1963-1966, 69 league apps",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season",
+            "https://en.wikipedia.org/wiki/John_Charles"
+          ],
+          "person_id": "john-charles-1931",
+          "note": "staging record has the same full date; club Cardiff City matches"
+        },
+        {
+          "printed": "Bobby Ferguson",
+          "first": "Bobby",
+          "last": "Ferguson",
+          "born": "1938-01-08",
+          "position": "DF (left back)",
+          "evidence": "named in the 1965-66 squad table; article: joined Cardiff 31 Dec 1965, Cardiff 1965-1969",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season",
+            "https://en.wikipedia.org/wiki/Bobby_Ferguson_(footballer_born_1938)"
+          ],
+          "person_id": null,
+          "note": "pack has bobby-ferguson-1945 (1945-03-01), a different man: NOT linked"
+        },
+        {
+          "printed": "David Carver",
+          "first": "David",
+          "last": "Carver",
+          "born": "1944-04-16",
+          "position": "DF",
+          "evidence": "named in the 1965-66 squad table; article: signed Jan 1966, Cardiff 1966-1973",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season",
+            "https://en.wikipedia.org/wiki/David_Carver_(footballer)"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Pat Murphy",
+          "first": "Pat",
+          "last": "Murphy",
+          "born": "1947-12-19",
+          "position": "MF (right half)",
+          "evidence": "named in the 1965-66 squad table; article: Cardiff 1965-1966, 1 league app",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season",
+            "https://en.wikipedia.org/wiki/Pat_Murphy_(Welsh_footballer)"
+          ],
+          "person_id": null
+        }
+      ]
+    }
+  ]
+}
