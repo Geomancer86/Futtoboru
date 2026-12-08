@@ -137,6 +137,8 @@ public class SettingsScreen implements Screen {
     static final String TODAY_VALUE = "today_value";
     /** ARG-PLAY-4: the "(about £X)" line of a non-£ career */
     static final String POUND_LINE = "pound_line";
+    /** QM-01: the quiet record marks (estimated, N of M from the record, generated, not confirmed) */
+    static final String RECORD_MARKS = "record_marks";
     /** QOL-INBOX: other clubs' results in one weekly digest (on) or one letter each (off) */
     static final String RESULTS_DIGEST = "results_digest";
     static final String FOLLOW_MODE = "follow_mode";
@@ -332,6 +334,8 @@ public class SettingsScreen implements Screen {
                 Boolean.toString(GameOptions.todayValue()));
         model.add(TAB_GAMEPLAY, POUND_LINE, Boolean.toString(GameOptions.DEFAULT_POUND_LINE),
                 Boolean.toString(GameOptions.poundLine()));
+        model.add(TAB_GAMEPLAY, RECORD_MARKS, Boolean.toString(GameOptions.DEFAULT_RECORD_MARKS),
+                Boolean.toString(GameOptions.recordMarks()));
         model.add(TAB_GAMEPLAY, RESULTS_DIGEST, Boolean.toString(GameOptions.DEFAULT_RESULTS_DIGEST),
                 Boolean.toString(GameOptions.resultsDigest()));
         model.add(TAB_GAMEPLAY, AUTOSAVE, GameOptions.DEFAULT_AUTOSAVE_MODE.name(), GameOptions.autosaveMode().name());
@@ -619,6 +623,7 @@ public class SettingsScreen implements Screen {
         row(pane, TODAY_VALUE, text("settings_today_value"), toggle(TODAY_VALUE), text("settings_today_value_help"));
         // ARG-PLAY-4: "(about £X)" under sums in a peso (non-£) career
         row(pane, POUND_LINE, text("settings_pound_line"), toggle(POUND_LINE), text("settings_pound_line_help"));
+        row(pane, RECORD_MARKS, text("settings_record_marks"), toggle(RECORD_MARKS), text("settings_record_marks_help"));
         // QOL-INBOX: other grounds' results in one weekly "Back numbers" item, or one letter each as before
         row(pane, RESULTS_DIGEST, text("settings_results_digest"), toggle(RESULTS_DIGEST),
                 text("settings_results_digest_help"));
@@ -1452,6 +1457,9 @@ public class SettingsScreen implements Screen {
             break;
         case POUND_LINE:
             game.preferences.updatePoundLine(Boolean.parseBoolean(value));
+            break;
+        case RECORD_MARKS:
+            game.preferences.updateRecordMarks(Boolean.parseBoolean(value));
             break;
         case RESULTS_DIGEST:
             game.preferences.updateResultsDigest(Boolean.parseBoolean(value));
