@@ -255,6 +255,11 @@ public final class MatchWatchView {
     /** STAT-WIDGETS: the movable stat panels over the pitch, their saved layout and the button of their menu (key P) */
     private final StatPanelLayout panelLayout;
     private StatPanels panels;
+    /** MATCH-UX-7: the headline over the pitch (the last key event, large, fading) */
+    private final MatchHeadline headline = new MatchHeadline();
+    private final VisLabel headlineLabel = new WrapLabel();
+    /** MATCH-UX-10: the clips of the goals replayed so far, by the tick of the goal (the newest few) */
+    private final java.util.LinkedHashMap<Long, ReplayBuffer> incidentClips = new java.util.LinkedHashMap<>();
     /** MATCH-UX-6: the thin stats strip under the timeline */
     private final StatsStrip strip;
     private final VisTextButton panelsButton = new VisTextButton("");
@@ -485,12 +490,14 @@ public final class MatchWatchView {
         stage.addActor(scoreboard);
         timeline = new MatchTimeline(live.events()); // FUT-03 D-13: goals, cards, injuries and the interval under it
         stage.addActor(timeline);
+        timeline.onPick(m -> replayIncident(m.tick()));
         strip = new StatsStrip();
         stage.addActor(strip);
         panels = new StatPanels(stage.getRoot(), panelLayout, this::savePanels, homeClub.getName(), awayClub.getName(),
                 surnameOf);
         buildBanner();
         buildReplayCard();
+        buildHeadline();
         buildMinuteCard();
         intro = buildIntro(game);
         statsPanel.setVisible(false);
@@ -1681,8 +1688,85 @@ public final class MatchWatchView {
             clip.copyLast(viewer.recorder(), ReplayPlate.ticks(live.world().tickSeconds()));
             hasClip = true;
         }
+        if (fresh && lastGoalTick != Long.MIN_VALUE) {
+            ReplayBuffer keep = new ReplayBuffer(ReplayBuffer.DEFAULT_TICKS);
+            keep.copyFrom(clip);
+            incidentClips.put(lastGoalTick, keep);
+            while (incidentClips.size() > MAX_INCIDENT_CLIPS) {
+                incidentClips.remove(incidentClips.keySet().iterator().next());
+            }
+        }
         viewer.startGoalReplay(clip, ReplayPlate.speed(ShellOptions.reducedMotion()));
         refreshReplayButton();
+    }
+
+    private static final int MAX_INCIDENT_CLIPS = 8;
+    /** MATCH-UX-10: the replay of an incident starts this long (match ticks) before it */
+    private static final long INCIDENT_LEAD_TICKS = 3L * 30;
+
+    /**
+     * MATCH-UX-10: replays the incident of {@code tick} (a click on a timeline mark): the clip kept for that goal, or
+     * the live recorder when the incident is still in its last 20 s. Same gate as the R key; the clock stays.
+     * Returns whether a replay started.
+     */
+    public boolean replayIncident(long tick) {
+        if (tick < 0 || skipping || done || intro.active() || playback.phase() != ClipPlayback.Phase.LIVE) {
+            return false;
+        }
+        autoReplayTick = -1;
+        if (viewer.replaying()) {
+            stopReplay();
+        }
+        ReplayBuffer source = incidentClips.get(tick);
+        if (source != null) {
+            clip.copyFrom(source);
+        } else {
+            ReplayBuffer rec = viewer.recorder();
+            if (rec.size() < 2 || rec.tickAt(0) > tick) {
+                return false; // gone from the ring and never kept
+            }
+            clip.copyLast(rec, rec.size());
+        }
+        hasClip = true;
+        viewer.startGoalReplay(clip, ReplayPlate.speed(ShellOptions.reducedMotion()));
+        if (!viewer.replaying()) {
+            return false;
+        }
+        viewer.seekReplay(tick, INCIDENT_LEAD_TICKS);
+        timeline.select(tick);
+        refreshReplayButton();
+        return true;
+    }
+
+    /** MATCH-UX-7: the large line over the pitch, under the strip; ink on newsprint like the other plates */
+    private void buildHeadline() {
+        headlineLabel.setFontScale(UiTheme.fontScale("display"));
+        headlineLabel.setColor(UiTheme.color("ticker.goal"));
+        headlineLabel.setAlignment(com.badlogic.gdx.utils.Align.center);
+        headlineLabel.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.disabled);
+        headlineLabel.setVisible(false);
+        stage.addActor(headlineLabel);
+    }
+
+    /** MATCH-UX-7: where the headline is: centred on the pitch, under the stats strip, never over the scoreboard. */
+    private void layoutHeadline() {
+        double now = shownTickLimit() * live.world().tickSeconds();
+        float a = headline.alpha(now);
+        boolean on = a > 0f && !skipping && !intro.active() && !statsPanel.isVisible() && !viewer.replaying();
+        headlineLabel.setVisible(on);
+        if (!on) {
+            return;
+        }
+        float worldW = stage.getViewport().getWorldWidth();
+        float maxW = Math.max(40f, Math.min(scoreboard.getWidth(), pitchWidth(worldW)));
+        headlineLabel.setText(headline.text());
+        headlineLabel.setWidth(maxW);
+        headlineLabel.pack();
+        headlineLabel.setWidth(maxW);
+        headlineLabel.setHeight(headlineLabel.getPrefHeight());
+        headlineLabel.getColor().a = a;
+        headlineLabel.setPosition(Math.round(scoreboardX(worldW, maxW)),
+                Math.round(strip.getY() - headlineLabel.getHeight() - UiTheme.space("sm")));
     }
 
     private void stopReplay() {
@@ -1954,6 +2038,7 @@ public final class MatchWatchView {
         updateBanner();
         layoutSkipLine();
         layoutReplayCard();
+        layoutHeadline();
         layoutMinuteCard();
         layoutIntro();
         layoutShootout();
@@ -2099,6 +2184,10 @@ public final class MatchWatchView {
             if (frame.moment().onEvent(e, frame.viewSeconds(), shakeAllowed ? frame.shake() : null)) {
                 String who = e.ownGoal() ? null : surnameOf.apply(e.actor());
                 bannerSub.setText(who == null ? e.minute() + "'" : who + "  " + e.minute() + "'");
+            }
+            if (!skipping) {
+                headline.show(MatchHeadline.textOf(e, e.actor() < 0 || e.ownGoal() ? null : surnameOf.apply(e.actor())),
+                        e.tick() * live.world().tickSeconds());
             }
             if (e.type() == MatchEventType.GOAL) {
                 lastGoalTick = e.tick();
@@ -2774,6 +2863,9 @@ public final class MatchWatchView {
         scoreboard.setPosition(Math.round(scoreboardX(worldW, scoreboard.getWidth())),
                 Math.round(worldH - scoreboard.getHeight() - UiTheme.space("sm")));
         timeline.sync(eventsRead);
+        if (!viewer.replaying()) {
+            timeline.select(-1L); // MATCH-UX-10: the mark lights only while its replay plays
+        }
         timeline.setSize(scoreboard.getWidth(), timeline.getPrefHeight());
         timeline.setPosition(scoreboard.getX(), scoreboard.getY() - timeline.getHeight());
         float stripW = Math.min(scoreboard.getWidth(), pitchWidth(worldW)); // never into the ticker column
