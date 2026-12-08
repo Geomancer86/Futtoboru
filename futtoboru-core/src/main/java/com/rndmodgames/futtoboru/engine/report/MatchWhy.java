@@ -81,6 +81,8 @@ public final class MatchWhy {
     public static final String SIGHT = "sight";
     /** ENG-SIGHT-c: the {@code sight:} code's mark of an order that held the shift back. */
     static final String HELD = "held";
+    /** ORD-FOG: the {@code sight:} code's order for the murk: "keep it on the ground", "play our usual game". */
+    static final String MURK_GROUND = "ground", MURK_USUAL = "usual";
     /** ENG-SIGHT-c: the least shift, in thousandths, that makes a side's adaptation a cause (D30: placeholder). */
     public static final int SIGHT_MIN_PERMILLE = 250;
     /** The first code of an ECS match's list (no words): its other causes are told "on paper". */
@@ -315,7 +317,12 @@ public final class MatchWhy {
         if (s == null || s.permille() < SIGHT_MIN_PERMILLE) {
             return null;
         }
-        return SIGHT + ":" + s.cause().code + (s.held() ? ":" + HELD : "");
+        // ORD-FOG: the secretary's order for the murk, when one was given, names the why
+        return SIGHT + ":" + s.cause().code + switch (s.order()) {
+            case GROUND -> ":" + MURK_GROUND;
+            case USUAL -> ":" + MURK_USUAL;
+            case CAPTAIN -> s.held() ? ":" + HELD : "";
+        };
     }
 
     /**
@@ -510,6 +517,20 @@ public final class MatchWhy {
                 return null;
             }
             boolean held = parts.length > 2 && HELD.equals(parts[2]);
+            if (parts.length > 2 && MURK_GROUND.equals(parts[2])) { // ORD-FOG
+                return LanguageModLoader.getValue(switch (cause) {
+                    case FOG -> "match_why_sight_fog_ground";
+                    case DARK -> "match_why_sight_dark_ground";
+                    case DUSK -> "match_why_sight_dusk_ground";
+                });
+            }
+            if (parts.length > 2 && MURK_USUAL.equals(parts[2])) {
+                return LanguageModLoader.getValue(switch (cause) {
+                    case FOG -> "match_why_sight_fog_usual";
+                    case DARK -> "match_why_sight_dark_usual";
+                    case DUSK -> "match_why_sight_dusk_usual";
+                });
+            }
             return LanguageModLoader.getValue(switch (cause) {
                 case FOG -> held ? "match_why_sight_fog_held" : "match_why_sight_fog";
                 case DARK -> held ? "match_why_sight_dark_held" : "match_why_sight_dark";
