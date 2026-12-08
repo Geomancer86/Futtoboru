@@ -10,8 +10,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Item | Machine | Branch | Since |
 |---|---|---|---|
 | LAWS-65 (FUT-05 PR-12 + GP-13, taken from B3 by WS: B3 next was empty): laws page "New this season" block + League Cup first-round week with source; tactics hint on a law-change day; AI adapts with a paper line (WS lane) | WORKSTATION | `ws/LAWS-65` | 2026-12-08 |
-| MOD-DOC (FUT-05 PR-10, taken from B3 by WS): MODDING.md data-pack + archive sections, a template pack cut from Testland (WS lane) | WORKSTATION | `ws/MOD-DOC` | 2026-12-08 |
-| MON-65a (FUT-05 MON-65, WS share): season money forecast on Finances for 1965 (English + Argentine money), anchors marked as sourced/placeholder (WS lane) | WORKSTATION | `ws/MON-65a` | 2026-12-08 |
 | GP-15 (FUT-05): Argentine wording pass on the wave cards (pase, socios, comisión asks), English text; language choice on first launch waits for Spanish (D82) (WS lane) | WORKSTATION | `ws/GP-15` | 2026-12-08 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
