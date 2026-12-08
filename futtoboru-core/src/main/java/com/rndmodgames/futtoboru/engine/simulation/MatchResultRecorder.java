@@ -298,6 +298,44 @@ public class MatchResultRecorder {
         return null;
     }
 
+    /**
+     * FIX-LINDEBT3: a cup tie one club scratched ({@code engine.cup.CupScratch}): not played (no sheets, gate, fares,
+     * injuries or result letter), recorded as a walkover to {@code winner}, who goes into the next round. The score
+     * stays 0-0 on the record with {@link Match#getWalkoverClubId()} naming the club that went through.
+     *
+     * @return true when the walkover was recorded
+     */
+    public boolean recordWalkover(Match match, Club winner) {
+        SaveGame game = game();
+        if (game == null || match == null || winner == null || Boolean.TRUE.equals(match.getIsPlayed())) {
+            return false;
+        }
+        Club homeClub = game.getClubById(match.getHomeClubId());
+        Club awayClub = game.getClubById(match.getAwayClubId());
+        if (homeClub == null || awayClub == null
+                || (!winner.getId().equals(homeClub.getId()) && !winner.getId().equals(awayClub.getId()))) {
+            return false;
+        }
+        match.setWalkoverClubId(winner.getId());
+        match.setHomeGoals(0);
+        match.setAwayGoals(0);
+        match.setIsPlayed(Boolean.TRUE);
+        if (match.getCompetitionEditionId() != null) {
+            new CupBracketManager(game, gameInstance).advanceWinner(match);
+        }
+        moveToPlayed(match, homeClub);
+        moveToPlayed(match, awayClub);
+        for (Club other : game.getAllClubs()) {
+            if (other != null && other != homeClub && other != awayClub && other.getScheduledMatches() != null) {
+                other.getScheduledMatches().removeIf(m -> m == match
+                        || (m != null && m.getId() != null && m.getId().equals(match.getId())));
+            }
+        }
+        Log.info(Log.ENGINE_CUP, "MatchResultRecorder", "Walkover: " + homeClub.getName() + " v " + awayClub.getName()
+                + ", " + winner.getName() + " through");
+        return true;
+    }
+
     private static boolean isRecorded(Match match, Club club) {
         if (club.getPlayedMatches() == null) {
             return false;

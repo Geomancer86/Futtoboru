@@ -104,6 +104,8 @@ public class Match implements Serializable {
     private Integer guaranteePence;
     /** TRAVEL-01: minutes the away side came in late (0: on time); null until the journey was made */
     private Integer awayLateMinutes;
+    /** FIX-LINDEBT3: the club given the tie when the other scratched (CupScratch); null for a match played. */
+    private Long walkoverClubId;
     /** MATCH-02: the word each captain carried into the second half ({@link IntervalWord} name); null: none. */
     private String homeIntervalWord;
     private String awayIntervalWord;
@@ -505,6 +507,14 @@ public class Match implements Serializable {
 
     public void setAwayLateMinutes(Integer awayLateMinutes) {
         this.awayLateMinutes = awayLateMinutes;
+    }
+
+    public Long getWalkoverClubId() {
+        return walkoverClubId;
+    }
+
+    public void setWalkoverClubId(Long walkoverClubId) {
+        this.walkoverClubId = walkoverClubId;
     }
 
     public String getAwayWord() {

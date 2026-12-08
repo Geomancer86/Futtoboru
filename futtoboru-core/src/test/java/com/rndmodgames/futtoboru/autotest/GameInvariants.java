@@ -193,6 +193,19 @@ public final class GameInvariants {
                 off += com.rndmodgames.futtoboru.engine.recruitment.AmateurismoMarron.POINTS_OFF;
             }
         }
+        // FIX-LINDEBT3: a bribery scandal (Hazards, W-10) takes its points off too: "<day> bribery-scandal <club>"
+        // with ";points=n" in the hazard log, on a day of this edition
+        String suffix = " " + com.rndmodgames.futtoboru.engine.era.Hazards.SCANDAL + " " + club.getId();
+        for (Map.Entry<String, String> e : game.getHazardLog().entrySet()) {
+            if (club.getId() == null || !e.getKey().endsWith(suffix)) {
+                continue;
+            }
+            java.time.LocalDate day = java.time.LocalDate.parse(e.getKey().substring(0, e.getKey().indexOf(' ')));
+            java.util.regex.Matcher m = java.util.regex.Pattern.compile("(?:^|;)points=(\\d+)").matcher(e.getValue());
+            if (m.find() && (edition.getStartDate() == null || !day.isBefore(edition.getStartDate().toLocalDate()))) {
+                off += Integer.parseInt(m.group(1));
+            }
+        }
         return off;
     }
 
@@ -263,6 +276,18 @@ public final class GameInvariants {
             }
             check(gf == ga, where + " " + league.getName(), "goals for " + gf + " != goals against " + ga);
         }
+    }
+
+    /** the club's under-the-table cases with a verdict, for a failure's message */
+    private static String verdictsOf(SaveGame game, Club c) {
+        StringBuilder out = new StringBuilder();
+        for (com.rndmodgames.futtoboru.data.recruitment.UnderTheTable u : game.getUnderTheTable()) {
+            if (u != null && c.getId() != null && c.getId().equals(u.getClub()) && u.getVerdict() != null) {
+                out.append('[').append(u.getVerdict()).append(" made ").append(u.getMade()).append(" inquiry ")
+                        .append(u.getInquiry()).append(" due ").append(u.getDue()).append(']');
+            }
+        }
+        return out.toString();
     }
 
     static boolean inEdition(Match m, CompetitionEdition edition) {

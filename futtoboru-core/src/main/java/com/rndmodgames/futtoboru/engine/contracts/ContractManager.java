@@ -1269,6 +1269,12 @@ public class ContractManager {
                 p = localMan(g, club, season, locals++, day, root, door, line);
             }
             sign(g, club, p, band, season, start, root);
+            // FIX-LINDEBT3 (D31): engaged, he leaves every club's shortlist at once: keepEleven signs after the day's
+            // prune, and a listed free agent stayed listed while in a squad until the next morning
+            Long signedId = idOf(p);
+            if (signedId != null && g.getShortlist() != null) {
+                g.getShortlist().removeIf(e -> signedId.equals(e.getPlayer()));
+            }
             signed.add(p);
         }
         if (tookFree) {
