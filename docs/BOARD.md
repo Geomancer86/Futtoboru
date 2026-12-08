@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| FIX-DOUBLEREG (D31: ScottishSeasonBotTest seed 1888, 1890-04-30: player 1367 registered at St Bernard's and at Heart of Midlothian, batch 30+31 tree) (WS lane, Opus) | WORKSTATION | `ws/FIX-DOUBLEREG` | 2026-12-08 |
 | MATCH-UX-13 (D31 after-report defects: dock below the fold at 1280x720/960x540, transport labels cut at 960, column header clipped, team-sheet rating words + keys overlay keys truncated, scoreboard off-centre at 1920, half-time card capture, Substitute 0/0 in a 1965-66 match) (WS lane) | WORKSTATION | `ws/MATCH-UX-13` | 2026-12-08 |
 | FIX-SCOT88 (D31: ScotlandStartEnglandUnchangedTest English 1888 digest mismatch; ScottishSeasonBotTest 1888 friendly fields 0 men) (WS lane, Opus) | WORKSTATION | `ws/FIX-SCOT88` | 2026-12-08 |
 | CAL-65g (ECS 1965: levelAttackMinute for England 4th + Scotland 2nd draws; trim Div 1 home edge after CAL-65f (+4 home wins)) (WS lane, Opus) | WORKSTATION | `ws/CAL-65g` | 2026-12-08 |
