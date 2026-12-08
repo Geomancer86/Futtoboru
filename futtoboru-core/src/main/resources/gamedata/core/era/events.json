@@ -1067,6 +1067,27 @@
     "coded": true
   },
   {
+    "id": "press-1900-combination-play",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-combination-play",
+      "silent": true
+    },
+    "confidence": "placeholder",
+    "activation": "T",
+    "earliest": "1888-01-01",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Combination_game"
+    ],
+    "notes": "DC-06w2 (D80, D30 placeholder): the end of the dribbling game's era, read by the match stats' pass line (MatchStatsTable.passWhyLine, PASS-WHY: seasons before this year get the dribbling line). Combination play had spread by 1900; no single sourced date. Changes no parameter; silent: never sent as news."
+  },
+  {
     "id": "press-1900-shin-pads-common",
     "kind": "equipment",
     "authority": "press",
@@ -1097,27 +1118,6 @@
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
     ],
     "notes": "Timeline: smaller and inside the stockings by c.1900. The 0.9 target and the 15-season spread are a design estimate (BKP section 2), not sourced."
-  },
-  {
-    "id": "press-1900-combination-play",
-    "kind": "rule",
-    "authority": "press",
-    "announced": "1900-01-01",
-    "effective": "1900-01-01",
-    "dateCertainty": "year",
-    "effects": [],
-    "message": {
-      "key": "era.press-1900-combination-play",
-      "silent": true
-    },
-    "confidence": "placeholder",
-    "activation": "T",
-    "earliest": "1888-01-01",
-    "coded": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Combination_game"
-    ],
-    "notes": "DC-06w2 (D80, D30 placeholder): the end of the dribbling game's era, read by the match stats' pass line (MatchStatsTable.passWhyLine, PASS-WHY: seasons before this year get the dribbling line). Combination play had spread by 1900; no single sourced date. Changes no parameter; silent: never sent as news."
   },
   {
     "id": "league-1901-maximum-wage",
@@ -2736,6 +2736,37 @@
     "notes": "ER65-03 placeholder (D30): FA Cup ties may be played under lights from 1955-56; the first is usually given as Kidderminster Harriers v Brierley Hill Alliance, a preliminary-round replay of 14 September 1955 (not in the cited page, verify)."
   },
   {
+    "id": "sfl-1956-floodlit-matches",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-01-01",
+    "effective": "1956-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.floodlitMatches",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1956-floodlit-matches",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floodlight"
+    ],
+    "notes": "FIX-ERA-FLOODLIT placeholder (D30): the English floodlit events are scoped to england (Argentina's 1950 row pre-set the flag in an unscoped read); Scotland kept the flag from 1956 when they were unscoped, so this row keeps it. The year is a stand-in until research dates the Scottish League's first night match."
+  },
+  {
     "id": "league-1956-floodlit-matches",
     "kind": "authority",
     "authority": "football-league",
@@ -2768,38 +2799,7 @@
       "https://en.wikipedia.org/wiki/Fratton_Park"
     ],
     "notes": "ER65-03 (D73): the Football League, which had refused to sanction floodlit play since the 1930s, sees its first match under lights at Fratton Park, Portsmouth v Newcastle United, 22 February 1956 (Floodlight page). The day the League's permission was given is not sourced; the first match is used."
-  },  {
-    "id": "sfl-1956-floodlit-matches",
-    "kind": "authority",
-    "authority": "press",
-    "announced": "1956-01-01",
-    "effective": "1956-01-01",
-    "dateCertainty": "year",
-    "scope": {
-      "countries": [
-        "scotland"
-      ]
-    },
-    "effects": [
-      {
-        "param": "league.floodlitMatches",
-        "op": "set",
-        "value": true
-      }
-    ],
-    "message": {
-      "key": "era.sfl-1956-floodlit-matches",
-      "newsOnly": true
-    },
-    "confidence": "placeholder",
-    "activation": "Q",
-    "coded": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Floodlight"
-    ],
-    "notes": "FIX-ERA-FLOODLIT placeholder (D30): the English floodlit events are scoped to england (Argentina's 1950 row pre-set the flag in an unscoped read); Scotland kept the flag from 1956 when they were unscoped, so this row keeps it. The year is a stand-in until research dates the Scottish League's first night match."
   },
-
   {
     "id": "afa-1957-relegation-averages",
     "kind": "rule",
