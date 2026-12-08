@@ -484,6 +484,7 @@ public final class TrainerHiring {
             s.getApplicants().add(man.getId());
             s.getAsks().add(askOf(club, man, s.getPost()));
         }
+        ensureModestMan(game, club, s, post, today, root, stream);
         Club from = Profession.TRAINER.equals(s.getPost()) ? poachTarget(game, club, s) : null; // TRN-02: trainers
         if (from != null && root.fork("trn:poach:" + keyOf(club) + ":" + today.toLocalDate()).nextDouble() < POACH_CHANCE) {
             Person man = StaffRoles.trainerOf(game, from);
@@ -492,6 +493,55 @@ public final class TrainerHiring {
             s.setPoached(man.getId(), from.getId());
         }
         s.setApplicantsIn(true);
+    }
+
+    /** @return true when the wage (engine pence a week) is within the committee's band, the one the secretary may agree alone */
+    static boolean withinBand(Club club, int askPence) {
+        return com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, Shortlists.pounds(askPence))
+                .compareTo(Committee.bandWeekly(club)) <= 0;
+    }
+
+    /** @return the dearest wage (engine pence a week, sixpences) within the club's band; a sixpence at the least */
+    static int bandAsk(Club club) {
+        BigDecimal pounds = com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(club, Committee.bandWeekly(club));
+        int pence = pounds.multiply(BigDecimal.valueOf(240)).intValue() / SIXPENCE * SIXPENCE;
+        pence = Math.max(SIXPENCE, pence);
+        while (pence > SIXPENCE && !withinBand(club, pence)) {
+            pence -= SIXPENCE;
+        }
+        return pence;
+    }
+
+    /**
+     * STAFF-HIRE-2 (D31): a short list always holds one man the committee accepts without a vote: when no applicant asks
+     * within the club's band, an older or local man content with the band is added (his ask is the band, read from the
+     * club's own committee and money, no era or country literal). Any club alike: the AI's search is this draw too.
+     */
+    private static void ensureModestMan(SaveGame game, Club club, TrainerSearch s, Profession post, LocalDateTime today,
+            RandomSource root, String stream) {
+        for (int ask : s.getAsks()) {
+            if (withinBand(club, ask)) {
+                return;
+            }
+        }
+        Person man = StaffRoles.generate(game, club, post, today, root, stream + ":modest");
+        s.getApplicants().add(man.getId());
+        s.getAsks().add(Math.min(askOf(club, man, s.getPost()), bandAsk(club)));
+    }
+
+    /**
+     * STAFF-HIRE-2: why the committee turned a man down and what it would pay: his ask, the most it pays a week
+     * (the band, in the club's money) and a word to look for a cheaper man.
+     */
+    public static String refusalText(SaveGame game, Club club, String post, Long personId, Outcome out) {
+        TrainerSearch s = searchOf(game, club, post);
+        int i = s != null && personId != null ? s.getApplicants().indexOf(personId) : -1;
+        BigDecimal band = out != null && out.vote() != null && out.vote().bandWeekly() != null ? out.vote().bandWeekly()
+                : Committee.bandWeekly(club);
+        String ask = i < 0 ? "-" : com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, Shortlists.pounds(s.getAsks().get(i))));
+        return LanguageModLoader.format("staff_hire_refused", ask,
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(band));
     }
 
     /**
