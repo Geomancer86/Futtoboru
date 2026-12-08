@@ -16,6 +16,13 @@ public class SuccessionOffer implements Serializable {
     public static final String RETIRED = "retired";
     public static final String DIED = "died";
     public static final String JOBLESS = "jobless";
+    /** SUCC-07: the player hands the club over of his own choice, at any age */
+    public static final String HANDOVER = "handover";
+
+    /** SUCC-07: the old man's fate after a hand-over: a seat on the committee, a post elsewhere, or retirement */
+    public static final String FATE_COMMITTEE = "committee";
+    public static final String FATE_ELSEWHERE = "elsewhere";
+    public static final String FATE_RETIRED = "retired";
 
     private String reason;
     private LocalDateTime date;
@@ -27,6 +34,8 @@ public class SuccessionOffer implements Serializable {
     private boolean forced;
     /** FIX-SUCCESSION-CHOICE: the player ended the career here; the save opens on the career summary */
     private boolean ended;
+    /** SUCC-07: what becomes of the old man (a {@code FATE_*}); null means retired. Optional in saves. */
+    private String fate;
 
     public SuccessionOffer() {
     }
@@ -85,5 +94,13 @@ public class SuccessionOffer implements Serializable {
 
     public void setEnded(boolean ended) {
         this.ended = ended;
+    }
+
+    public String getFate() {
+        return fate != null ? fate : FATE_RETIRED;
+    }
+
+    public void setFate(String fate) {
+        this.fate = fate;
     }
 }

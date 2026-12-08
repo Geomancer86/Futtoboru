@@ -51,6 +51,15 @@ public final class Succession {
     /** the committee ends it at this age */
     public static final int FORCED_AT = 73;
     public static final int CANDIDATES = 3;
+    /** SUCC-07 (placeholder, until SUCC-01's succession.json): a hand-over before this age costs the legacy a share */
+    public static final int HANDOVER_FREE_AT = 60;
+    /** SUCC-07 (placeholder): the share of the legacy an early hand-over loses, percent */
+    public static final int EARLY_HANDOVER_COST_PERCENT = 50;
+    /** SUCC-07 (placeholder): the goodwill a man who stays on the committee leaves his successor */
+    public static final int COMMITTEE_SEAT_TRUST = 1;
+    /** SUCC-07 (placeholder): an AI top-post man of this age to 59 may hand over of his own choice, per month */
+    public static final int AI_HANDOVER_MIN_AGE = 50;
+    static final double AI_HANDOVER_PER_MONTH = 0.001;
     /** a predecessor needs this much fame to leave a legacy; the bonus is a fifth of the excess, at most */
     public static final int LEGACY_MIN_FAME = 60;
     public static final int LEGACY_FAME_MAX = 6;
@@ -98,6 +107,61 @@ public final class Succession {
         return old != null && old.getReputation() >= LEGACY_MIN_FAME ? Math.min(LEGACY_FAME_MAX, Math.max(1, excess / 5)) : 0;
     }
 
+    /** SUCC-07: true when the pending offer is a hand-over before {@link #HANDOVER_FREE_AT}: the legacy pays a share */
+    public static boolean earlyHandover(SaveGame game) {
+        SuccessionOffer offer = game == null ? null : game.getSuccession();
+        Person old = game == null ? null : game.getOwner();
+        return offer != null && SuccessionOffer.HANDOVER.equals(offer.getReason()) && old != null
+                && age(old, game.getGameDate()) < HANDOVER_FREE_AT;
+    }
+
+    /** SUCC-07: the legacy fame the owner's pending offer would leave: {@link #legacyFame} less the early share */
+    public static int legacyFor(SaveGame game) {
+        int fame = legacyFame(game == null ? null : game.getOwner());
+        return earlyHandover(game) ? fame * (100 - EARLY_HANDOVER_COST_PERCENT) / 100 : fame;
+    }
+
+    /** SUCC-07: the why line of an early hand-over ("the legacy pays a share"), null when it costs nothing */
+    public static String handoverCostLine(SaveGame game) {
+        if (!earlyHandover(game)) {
+            return null;
+        }
+        Person old = game.getOwner();
+        return LanguageModLoader.format("succession_handover_cost", age(old, game.getGameDate()), HANDOVER_FREE_AT,
+                EARLY_HANDOVER_COST_PERCENT, legacyFame(old), legacyFor(game));
+    }
+
+    /**
+     * SUCC-07: the player opens a voluntary hand-over of the club (any age, only with a club). It only opens the
+     * choice: nothing changes until he takes a man ({@link #choose}); "Stay on" ({@link #decline}) closes it. No letter.
+     *
+     * @return the offer, or null when he has no club
+     */
+    public static SuccessionOffer handOver(SaveGame game) {
+        Person owner = game == null ? null : game.getOwner();
+        if (owner == null || owner.getId() == null || owner.isRetired() || owner.getCurrentClubId() == null) {
+            return null;
+        }
+        if (game.getSuccession() != null) {
+            return game.getSuccession();
+        }
+        SuccessionOffer offer = new SuccessionOffer(SuccessionOffer.HANDOVER, game.getGameDate(), owner.getId(),
+                owner.getCurrentClubId(), false);
+        game.setSuccession(offer);
+        return offer;
+    }
+
+    /** SUCC-07: the player's pick of the old man's fate on the pending offer; @return false when none or unknown */
+    public static boolean setFate(SaveGame game, String fate) {
+        SuccessionOffer offer = game == null ? null : game.getSuccession();
+        if (offer == null || offer.isEnded() || !(SuccessionOffer.FATE_COMMITTEE.equals(fate)
+                || SuccessionOffer.FATE_ELSEWHERE.equals(fate) || SuccessionOffer.FATE_RETIRED.equals(fate))) {
+            return false;
+        }
+        offer.setFate(fate);
+        return true;
+    }
+
     /** the committee confidence that goes with it: half, at least one when there is a legacy */
     public static int legacyTrust(int fame) {
         return fame <= 0 ? 0 : Math.max(1, fame / 2);
@@ -135,6 +199,9 @@ public final class Succession {
         game.setSuccession(offer);
         boolean died = SuccessionOffer.DIED.equals(reason);
         boolean jobless = SuccessionOffer.JOBLESS.equals(reason);
+        if (SuccessionOffer.HANDOVER.equals(reason)) {
+            return handOver(game);
+        }
         String text = LanguageModLoader.format(died ? "succession_offer_text_died" : jobless ? "succession_offer_text_jobless"
                 : "succession_offer_text_retired",
                 owner.getLastname() != null ? owner.getLastname() : owner.getName())
@@ -157,6 +224,9 @@ public final class Succession {
     public static String reasonKey(String kind, String reason) {
         boolean died = SuccessionOffer.DIED.equals(reason);
         boolean jobless = SuccessionOffer.JOBLESS.equals(reason);
+        if (SuccessionOffer.HANDOVER.equals(reason)) {
+            return "why".equals(kind) ? "succession_offer_why_handover" : "succession_reason_handover";
+        }
         if ("why".equals(kind)) {
             return died ? "succession_offer_why_died" : jobless ? "succession_offer_why_jobless" : "succession_offer_why_retired";
         }
@@ -241,6 +311,8 @@ public final class Succession {
         int year = CommitteeManager.seasonOf(game, today);
         Club club = old.getCurrentClubId() != null ? game.getClubById(old.getCurrentClubId()) : null;
         boolean successful = !SuccessionOffer.JOBLESS.equals(offer.getReason());
+        String fate = offer.getFate();
+        boolean handover = SuccessionOffer.HANDOVER.equals(offer.getReason());
 
         game.assignId(man);
         game.getAllPersons().add(man);
@@ -274,7 +346,10 @@ public final class Succession {
                 }
             }
         }
-        old.setRetiredSeason(year);
+        // SUCC-07: after a hand-over he may look for a post elsewhere instead of retiring
+        if (!(handover && SuccessionOffer.FATE_ELSEWHERE.equals(fate))) {
+            old.setRetiredSeason(year);
+        }
         old.setPreviousClubId(club != null ? club.getId() : old.getPreviousClubId());
         old.setCurrentClubId(null);
         old.setSuccessorId(man.getId());
@@ -287,11 +362,14 @@ public final class Succession {
             // MGR-03b: he takes the top post under the club's rung today
             man.setContractTitle(com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(game, club));
         }
-        int fame = successful ? legacyFame(old) : 0;
+        int fame = successful ? legacyFor(game) : 0;
         if (fame > 0) {
             int made = SecretaryFame.move(man, fame);
             FameLog.add(man, year, made, List.of(FAME_PREDECESSOR));
             man.setLegacyTrust(legacyTrust(fame));
+        }
+        if (handover && SuccessionOffer.FATE_COMMITTEE.equals(fate)) {
+            man.setLegacyTrust(man.getLegacyTrust() + COMMITTEE_SEAT_TRUST);
         }
         game.setOwner(man);
         game.setSuccession(null);
@@ -369,12 +447,45 @@ public final class Succession {
             // MGR-03b: every top post's man (a secretary, a legacy secretary-manager) by the same age rule
             if (p != null && p != owner && p.getId() != null && !p.isRetired()
                     && com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(p.getPrimaryProfession())) {
-                retireAi(game, p, today, root, staff);
+                if (!retireAi(game, p, today, root, staff)) {
+                    handOverAi(game, p, today, root, staff);
+                }
             }
         }
         if (owner != null && owner.getId() != null && !owner.isRetired()) {
             player(game, owner, today, root, messages);
         }
+    }
+
+    /**
+     * SUCC-07 (D31): an AI top-post man of {@link #AI_HANDOVER_MIN_AGE} to 59 may hand his club over of his own choice,
+     * by the same rule as the player (the post falls vacant for the usual vacancy flow). A seeded draw picks his fate:
+     * a seat on the committee (stays at the club's side, retired), a post elsewhere (he stays in the market), or retirement.
+     *
+     * @return true when he handed over
+     */
+    static boolean handOverAi(SaveGame game, Person p, LocalDateTime today, RandomSource root, ClubStaffManager staff) {
+        int age = age(p, today);
+        if (age < AI_HANDOVER_MIN_AGE || age >= HANDOVER_FREE_AT || p.getCurrentClubId() == null) {
+            return false;
+        }
+        RandomSource rng = root.fork("succession-ai-handover:" + p.getId() + ":" + today.getYear() + "-" + today.getMonthValue());
+        if (rng.nextDouble() >= AI_HANDOVER_PER_MONTH) {
+            return false;
+        }
+        Club club = game.getClubById(p.getCurrentClubId());
+        if (club != null) {
+            staff.vacatePostsOf(club, p);
+            p.setPreviousClubId(club.getId());
+        }
+        p.setCurrentClubId(null);
+        boolean elsewhere = rng.nextDouble() < 0.5;
+        if (!elsewhere) {
+            p.setRetiredSeason(CommitteeManager.seasonOf(game, today));
+        }
+        Log.info(Log.ENGINE_JOBS, "Succession", fullName(p) + " (" + age + ") hands over" + (club != null ? " " + club.getName() : "")
+                + (elsewhere ? ", looks for a post elsewhere" : ", retires from the desk"));
+        return true;
     }
 
     /** an AI secretary of 60 or more may retire or die this month; @return true when he left */
