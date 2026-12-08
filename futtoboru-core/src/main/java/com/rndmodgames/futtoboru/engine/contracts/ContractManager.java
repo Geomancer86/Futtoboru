@@ -1775,7 +1775,7 @@ public class ContractManager {
     }
 
     public static ContractBand bandOf(SaveGame g, Club club, int season) {
-        String standing = leagueStanding(g, club, season, false);
+        String standing = afaProfessional(club, season) ? ContractBand.LEAGUE : leagueStanding(g, club, season, false);
         ContractBand band = ContractBand.forStanding(DatabaseLoader.getInstance().getContractBands(season),
                 club != null ? club.getDataId() : null, standing);
         // ARG-PLAY-3 (D71 Q4): a strictly amateur body's club pays no one, whatever its data band says
@@ -1792,6 +1792,21 @@ public class ContractManager {
         ContractBand own = com.rndmodgames.futtoboru.engine.finances.BookMoney.termsBand(club, capped);
         return WageCap.capped(own, WageCap.forCountryClub(club, ContractCalendar.nextSeasonStart(club, season - 1)
                 .toLocalDate()));
+    }
+
+    /** FIX-ARG-LONG: the first season of the AFA's professional league (Liga Argentina de Football, 1931) */
+    public static final int AFA_PROFESSIONAL_FROM = 1931;
+
+    /**
+     * FIX-ARG-LONG (D31): true for an Argentine club from the professional era (1931 on): its engagements follow the
+     * League band (a squad of sixteen at the least), not England's Alliance band that {@link #leagueStanding} gives
+     * every club outside the Football League's top division (an AI Primera club fell to fourteen men over three
+     * seasons). Read by country, not by league, so the band is the same before the Argentine leagues are drawn up.
+     * The 1891 and 1893 careers (amateur, before 1931) and every other country are unchanged (placeholder, D30).
+     */
+    static boolean afaProfessional(Club club, int season) {
+        return club != null && club.getCountry() != null && "argentina".equals(club.getCountry().getDataId())
+                && season >= AFA_PROFESSIONAL_FROM;
     }
 
     /**
