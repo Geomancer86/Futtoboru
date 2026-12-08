@@ -121,7 +121,7 @@ public final class CommitteeNight {
         }
         // D37-5: nor in the first month of the season
         if (day != null && day.toLocalDate().isBefore(
-                SeasonCalendar.forDate(day).leagueOpening().plusDays(rules.get(NEW_SEASON_DAYS).longValue()))) {
+                CommitteeManager.openingOfPlayedSeason(day).plusDays(rules.get(NEW_SEASON_DAYS).longValue()))) {
             return null;
         }
         double rate = Math.min(rules.get(RATE_MAX),
