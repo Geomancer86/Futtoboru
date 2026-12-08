@@ -70,6 +70,7 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
     private final AtmosphereEmitters atmosphere;
     private final Fireworks fireworks;
     private final PressPhotographers press = new PressPhotographers();
+    private final Squibs squibs;
 
     public VfxEventPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_EVENTS);
@@ -77,6 +78,7 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
         this.interpolation = interpolation;
         this.atmosphere = new AtmosphereEmitters(view);
         this.fireworks = new Fireworks(view);
+        this.squibs = new Squibs(view);
         Arrays.fill(breathSlot, Long.MIN_VALUE);
         Arrays.fill(lastMotionTick, Long.MIN_VALUE);
     }
@@ -99,7 +101,13 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
             atmosphere.emit();
             fireworks.emit();
             press.emit(view);
+            squibs.emit();
         }
+    }
+
+    /** VIEW-SQUIBS: the away end's squibs of this view (tests). */
+    Squibs squibs() {
+        return squibs;
     }
 
     /** E-06: the occasion display of this view (tests). */

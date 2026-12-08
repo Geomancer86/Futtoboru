@@ -56,12 +56,17 @@ public final class VfxCatalog {
         /** E-06: sparks falling from a burst; optional. */
         FIREWORK_SPARKS,
         /** VIEW-PRESSMEN: the cloud of a magnesium flash powder, and the glint of a bulb flash; optional. */
-        PRESS_MAGNESIUM, PRESS_BULB;
+        PRESS_MAGNESIUM, PRESS_BULB,
+
+        /** VIEW-SQUIBS: the crack of a supporters' squib in the away end; optional. */
+        SQUIB_CRACK,
+        /** VIEW-SQUIBS: the puff of smoke it leaves; optional. */
+        SQUIB_SMOKE;
 
         /** The atmosphere events may be missing from a catalogue (nothing is drawn for them). */
         boolean optional() {
             return this == HAZE || this == EMBER || this == FLARE || name().startsWith("FIREWORK")
-                    || name().startsWith("PRESS");
+                    || name().startsWith("PRESS") || name().startsWith("SQUIB");
         }
     }
 
