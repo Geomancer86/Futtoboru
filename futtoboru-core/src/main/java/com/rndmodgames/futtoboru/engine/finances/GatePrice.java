@@ -183,7 +183,7 @@ public final class GatePrice {
         return Math.max(0, Math.min(2, pull));
     }
 
-    private static double pointsAMatch(Club club) {
+    public static double pointsAMatch(Club club) {
         if (club == null || club.getMatchesPlayed() == null || club.getMatchesPlayed() < MIN_PLAYED
                 || club.getPoints() == null) {
             return NEUTRAL_PULL;
