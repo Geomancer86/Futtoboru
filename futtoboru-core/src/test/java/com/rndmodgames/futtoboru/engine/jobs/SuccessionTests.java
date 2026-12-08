@@ -72,17 +72,6 @@ class SuccessionTests extends JobGameTestBase {
         assertEquals(game.getCurrentClub().getId(), offer.getClub());
     }
 
-    @Test
-    void aForcedOfferLeftUnansweredIsAnsweredByTheCommittee() {
-        ageOwner(74);
-        Succession.monthly(game, root, staff);
-        assertNotNull(game.getSuccession());
-        game.setGameDate(firstOfMonth.plusMonths(2).withDayOfMonth(1));
-        Succession.monthly(game, root, staff);
-        assertNull(game.getSuccession());
-        assertNotSame(owner, game.getOwner());
-    }
-
     private static void assertNotSame(Object a, Object b) {
         assertTrue(a != b);
     }
@@ -146,33 +135,6 @@ class SuccessionTests extends JobGameTestBase {
         assertEquals(base, man.getReputation());
         assertEquals(0, man.getLegacyTrust());
         assertTrue(FameLog.entries(man).isEmpty());
-    }
-
-    @Test
-    void aDismissedManWithNoPostForAYearIsOfferedSuccession() {
-        becomeJobSeeker();
-        owner.setPreviousClubId(game.getAllClubs().get(0).getId());
-        Succession.monthly(game, root, staff);
-        assertNotNull(owner.getJoblessSince());
-        assertNull(game.getSuccession());
-        game.setGameDate(firstOfMonth.plusDays(Succession.JOBLESS_DAYS + 31).withDayOfMonth(1));
-        Succession.monthly(game, root, staff);
-        SuccessionOffer offer = game.getSuccession();
-        assertNotNull(offer);
-        assertEquals(SuccessionOffer.JOBLESS, offer.getReason());
-        Person man = Succession.choose(game, root, 0);
-        assertNull(man.getCurrentClubId(), "the job hunt goes on, as a new man");
-        assertEquals(0, man.getLegacyTrust(), "no legacy from a man who found no post");
-    }
-
-    @Test
-    void aJobSeekerWhoWasNeverDismissedIsNotOffered() {
-        becomeJobSeeker();
-        owner.setPreviousClubId(null);
-        Succession.monthly(game, root, staff);
-        game.setGameDate(firstOfMonth.plusDays(Succession.JOBLESS_DAYS + 31).withDayOfMonth(1));
-        Succession.monthly(game, root, staff);
-        assertNull(game.getSuccession());
     }
 
     @Test

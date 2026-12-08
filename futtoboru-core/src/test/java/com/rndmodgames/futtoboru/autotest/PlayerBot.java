@@ -340,6 +340,13 @@ public final class PlayerBot {
                 openDraws();
                 continue;
             }
+            if (action == FuttoboruGameEngine.SUCCESSION_ACTION) {
+                // FIX-SUCCESSION-CHOICE: the bot, as the player, carries on as the committee's first man
+                presses++;
+                com.rndmodgames.futtoboru.engine.jobs.Succession.choose(game(), app.random(), 0,
+                        engine().getMessageManager());
+                continue;
+            }
             noteFitMen(fitBefore);
             presses++;
             if (action == FuttoboruGameEngine.MATCH_PREVIEW_ACTION) {

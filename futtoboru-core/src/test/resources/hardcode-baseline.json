@@ -1,6 +1,6 @@
 {
   "note": "DC-01 ratchet: per-file hardcode counts, may only go down. Lower with -Dhardcode.write=true.",
-  "total": 36,
+  "total": 35,
   "files": {
     "com/rndmodgames/futtoboru/engine/committee/CommitteeSelection.java": 1,
     "com/rndmodgames/futtoboru/engine/country/CountryContext.java": 1,
@@ -14,7 +14,6 @@
     "com/rndmodgames/futtoboru/engine/grounds/LimitedCompanies.java": 1,
     "com/rndmodgames/futtoboru/engine/internationals/CallUps.java": 2,
     "com/rndmodgames/futtoboru/engine/jobs/ClubStaffManager.java": 1,
-    "com/rndmodgames/futtoboru/engine/jobs/Succession.java": 1,
     "com/rndmodgames/futtoboru/engine/recruitment/OutlawLeagues.java": 1,
     "com/rndmodgames/futtoboru/engine/team/ReserveCompetitions.java": 1,
     "com/rndmodgames/futtoboru/engine/travel/Tours.java": 1,

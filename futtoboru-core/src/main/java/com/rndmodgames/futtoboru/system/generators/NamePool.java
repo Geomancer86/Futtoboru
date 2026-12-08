@@ -137,6 +137,16 @@ public final class NamePool {
         return Collections.unmodifiableList(new ArrayList<>(decades.keySet()));
     }
 
+    /** @return true when some decade of the pool holds both this first name and this last name */
+    public boolean holds(String first, String last) {
+        for (Decade d : decades.values()) {
+            if (java.util.Arrays.asList(d.first).contains(first) && java.util.Arrays.asList(d.last).contains(last)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** @return true when "first last" is a sourced man's name the generator must re-draw */
     public boolean isBarred(String first, String last) {
         return barred.contains(key(first + " " + last));

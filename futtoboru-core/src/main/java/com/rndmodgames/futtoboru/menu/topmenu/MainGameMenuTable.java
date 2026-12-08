@@ -78,6 +78,8 @@ public class MainGameMenuTable extends VisTable {
     /** DESK-01d: match day in one press: the match is played, the day goes on and the result is told by the ticker */
     VisTextButton playAndContinueButton = new VisTextButton(LanguageModLoader.getValue("play_match_and_continue"));
     VisTextButton drawButton = new VisTextButton(LanguageModLoader.getValue("mandatory_draw"));  // Mandatory draw button
+    /** FIX-SUCCESSION-CHOICE: opens the full-screen succession choice (or the career summary) */
+    VisTextButton successionButton = new VisTextButton(LanguageModLoader.getValue("succession_topbar_button"));
     /** UX-01: returns to the page Back left (Alt+Right, the mouse's forward button) */
     VisTextButton forwardButton = new VisTextButton(LanguageModLoader.getValue("nav_forward"));
     VisTextButton backButton = new VisTextButton(LanguageModLoader.getValue("back"));  // U-04b: Back on drill-down screens (also Esc)
@@ -741,10 +743,49 @@ public class MainGameMenuTable extends VisTable {
             
             break;
             
+        case FuttoboruGameEngine.SUCCESSION_ACTION:
+            // FIX-SUCCESSION-CHOICE: the player's man is going; nothing moves on until he chooses
+            if (successionButton.getListeners().size <= 1) {
+                successionButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        openSuccessionChoice();
+                    }
+                });
+            }
+            setActions(successionButton, successionButton);
+            openSuccessionChoice();
+            break;
+
         default:
             Log.warn(Log.UI_MENU, "GAME ACTION " + nextGameAction + " NOT IMPLEMENTED!");
             rebuildActions();
         }
+    }
+
+    /**
+     * FIX-SUCCESSION-CHOICE: the full-screen choice over the whole stage (once): carry on as one of the committee's
+     * men, or end the career on its summary. Opened by itself when the engine waits on it.
+     */
+    public void openSuccessionChoice() {
+        Stage stage = getStage();
+        if (stage == null || stage.getRoot().findActor(
+                com.rndmodgames.futtoboru.tables.person.SuccessionChoiceScreen.NAME) != null) {
+            return;
+        }
+        Futtoboru futtoboru = (Futtoboru) game;
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
+        if (save == null || save.getSuccession() == null) {
+            return;
+        }
+        stage.addActor(new com.rndmodgames.futtoboru.tables.person.SuccessionChoiceScreen(save, futtoboru.random(),
+                futtoboru.getGameEngine().getMessageManager(), () -> {
+                    if (mainMenuManager != null) {
+                        mainMenuManager.openDesk();
+                    }
+                    setMainContainerButton();
+                }, () -> confirmUnsavedProgress(stage,
+                        () -> Gdx.app.postRunnable(() -> futtoboru.changeScreen(Futtoboru.MENU_SCREEN)))));
     }
 
     /** Q-01 / PT1-08: "Make the draw" (the bar's one main button, or Space): opens the draw, or makes it there. */
@@ -1129,6 +1170,10 @@ public class MainGameMenuTable extends VisTable {
         }
         if (contains(drawButton)) {
             openMandatoryDraw();
+            return true;
+        }
+        if (contains(successionButton)) {
+            openSuccessionChoice();
             return true;
         }
         return false;
@@ -1563,7 +1608,7 @@ public class MainGameMenuTable extends VisTable {
             openLetter(stop.letter());
         } else if (stop.kind() == AutoAdvanceStop.Kind.MATCH_DAY) {
             matchPreview();
-        } else if (stop.kind() == AutoAdvanceStop.Kind.DRAW) {
+        } else if (stop.kind() == AutoAdvanceStop.Kind.DRAW || stop.kind() == AutoAdvanceStop.Kind.SUCCESSION) {
             pressPrimary();
         }
     }
@@ -1586,6 +1631,7 @@ public class MainGameMenuTable extends VisTable {
         } else {
             int next = ((Futtoboru) game).getGameEngine().getNextGameAction();
             over = shownStop.kind() == AutoAdvanceStop.Kind.DRAW ? next != FuttoboruGameEngine.DRAW_ACTION
+                    : shownStop.kind() == AutoAdvanceStop.Kind.SUCCESSION ? next != FuttoboruGameEngine.SUCCESSION_ACTION
                     : shownStop.kind() == AutoAdvanceStop.Kind.MATCH_DAY && next == FuttoboruGameEngine.CONTINUE_GAME_ACTION;
         }
         if (over) {
