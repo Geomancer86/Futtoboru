@@ -92,6 +92,8 @@
       "foreignSigningsAllowed": true,
       "modernPoints": false,
       "fifaMembers": false,
+      "feeInstalments": false,
+      "trialGate": false,
       "decimalPounds": false,
       "membersBallot": false,
       "professionalLeague": false

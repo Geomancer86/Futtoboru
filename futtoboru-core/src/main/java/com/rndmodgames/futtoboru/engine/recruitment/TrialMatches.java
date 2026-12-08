@@ -85,7 +85,7 @@ public final class TrialMatches {
     /** tenths added to the mark per goal he scored (placeholder, D30) */
     static final int GOAL_TENTHS = 5;
     /** TS-02b: the first season the trial match draws a gate (1888 played it behind no turnstile) */
-    public static final int GATE_FROM = 1889;
+    public static final String GATE_FLAG = "league.trialGate"; // DC-06r2: dated row in core/era/events.json
     /** TS-02b: the gate at a typical club, in engine pounds, scaled by its stature (placeholder, D30) */
     static final BigDecimal GATE_POUNDS = new BigDecimal("19.00");
     /** TS-02b: the price of a place, sixpence, for the crowd the gate stands for (placeholder, D30) */
@@ -544,9 +544,9 @@ public final class TrialMatches {
         return null;
     }
 
-    /** @return true when the season's trial match draws a gate (from {@link #GATE_FROM}) */
+    /** @return true when the season's trial match draws a gate (from {@link #GATE_FLAG}) */
     public static boolean hasGate(int season) {
-        return season >= GATE_FROM;
+        return com.rndmodgames.futtoboru.engine.era.EraRules.on(java.time.LocalDate.of(season, 1, 1), null, GATE_FLAG);
     }
 
     /**

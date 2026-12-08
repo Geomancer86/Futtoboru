@@ -3897,5 +3897,57 @@
       "https://en.wikipedia.org/wiki/Technical_area"
     ],
     "notes": "VOICE-ERA: the technical area enters the notes to the Laws in 1993 (one secondary source); value 3 = full instructions and signals from the bench."
+  },
+  {
+    "id": "fee-1946-instalments",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1946-01-01",
+    "effective": "1946-01-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "league.feeInstalments",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.fee-1946-instalments",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "placeholder (D30)"
+    ],
+    "notes": "DC-06r2: from 1946 a large cross-border fee is paid in two halves (CrossBorderFees); the year is a placeholder (D30), moved here from code. Unscoped: read for the move, not a country."
+  },
+  {
+    "id": "trial-1889-gate",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "league.trialGate",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.trial-1889-gate",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "placeholder (D30)"
+    ],
+    "notes": "DC-06r2: from the 1889-90 season a trial match draws a gate (1888 played it behind no turnstile, TS-02b); placeholder (D30) date, moved here from TrialMatches. Unscoped."
   }
 ]
