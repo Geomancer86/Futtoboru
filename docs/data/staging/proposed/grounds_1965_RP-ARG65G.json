@@ -1,0 +1,389 @@
+{
+  "_comment": "RP-ARG65G: 1965 grounds of Argentine Primera A (18) and part of Primera B from Wikipedia (es, one en) stadium pages. No page prints a capacity for a year covering 1965, so capacity is null in every row; nearby dated figures are in notes. Opening dates as printed; conflicts kept.",
+  "rows": [
+    {
+      "club": "boca-juniors",
+      "ground": "estadio-alberto-j-armando",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+      ],
+      "note": "Opened 25 May 1940 (printed). No capacity printed for 1965 or any year covering it (page read to the stated offset). Only 1996 (57,000) and 2020s (57,200) figures plus an undated infobox 58,840: none used. Highest attendance in the match tables 60,000 (Argentina v Bolivia, 9 Sep 1973), not called a record. Floodlights: works 1951 to 1953 added the lighting (year not stated for first use). Page read to char 100000 of 255131 only. Existing season-1965 61,500 is a generated placeholder; no source here supports it.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "river-plate-buenos-aires",
+      "ground": "estadio-monumental-antonio-vespucio-liberti",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
+      ],
+      "note": "Opened 25 May 1938 (lead) or 26 May 1938 (infobox): page inconsistent. No capacity printed for 1965 or any year covering it (page read to the stated offset). Only 1958 figure 30,000 (a stand completed, not clearly the whole ground; not used). Record: no reliable figure; estimates near 100,000 on 17 Aug 1975 (River v Racing), so recordAttendance left null. No floodlight year. Page read to char 100000 of 298559.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "racing-club-avellaneda",
+      "ground": "estadio-presidente-peron",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "about 120000 on 1 November 1967 (Copa Intercontinental v Celtic; estimate credited to Revisionismo Futbol)",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Presidente_Per%C3%B3n"
+      ],
+      "note": "Opened 3 Sep 1950 (printed). No dated capacity: 'originalmente ... mas de 120 000'; 70,000 after 1995-97; 55,880 now. New floodlight towers inaugurated 19 Dec 1966 ('nuevas': earlier lights implied, year not printed).",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "club-atletico-independiente",
+      "ground": "la-doble-visera-1928",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+      ],
+      "note": "La Doble Visera opened 1928 (es and en pages agree; es page: only the Herminio Sande stand survived into the 2009 stadium). No 1950s-70s capacity, record or floodlight year printed. 1965 use of the 1928 ground is implied by the 1928-2009 gap, not stated for 1965. Dead: es Estadio_Libertadores_de_America_(1928) and Estadio_Doble_Visera 404.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "san-lorenzo-de-almagro",
+      "ground": "el-gasometro-avenida-la-plata",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_El_Gas%C3%B3metro"
+      ],
+      "note": "Opened 7 May 1916 (lead; history section calls the opener an official match, inconsistent), closed 2 Dec 1979 (v Boca 0-0). Infobox 75,000 undated (not used); no 1965 capacity, record or floodlight year. Pedro Bidegain page (current ground) holds nothing on the old ground.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "velez-sarsfield",
+      "ground": "estadio-jose-amalfitani",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Jos%C3%A9_Amalfitani"
+      ],
+      "note": "Opened 1943 (22 April lead, 11 April history: inconsistent). No 1965 capacity: 49,540 is after the 1977-78 World Cup works. Highest figure seen 51,000 (24 Aug 1994), not called a record. Floodlights inaugurated 6 Dec 1969 (year 1969 > 1965, so no lights in 1965 is not stated). Page read to char 100000 of 199746.",
+      "floodlightsFrom": 1969
+    },
+    {
+      "club": "club-atletico-huracan",
+      "ground": "estadio-tomas-adolfo-duco",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Tom%C3%A1s_Adolfo_Duc%C3%B3"
+      ],
+      "note": "First match 7 Sep 1947; official inauguration 11 Nov 1949 (both printed). No 1965 capacity (2024: 48,314; undated 'nominal' 80,000, 'autorizada' 66,314). More than 80,000 at the 7 Sep 1947 match v Boca, not called a record. No floodlight mention.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "estudiantes-la-plata",
+      "ground": "estadio-de-estudiantes-1-y-57",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+      ],
+      "note": "Ground of 1907-2005 (page: opened 25 Dec 1907; named Hirschi from Aug 1970). Original capacity about 28,000, later 23,200, both undated; 1960 fire destroyed the wooden stand, concrete covered stand used 1962 to 2007. No record. Floodlights: five towers 1937 (first match v Penarol).",
+      "floodlightsFrom": 1937
+    },
+    {
+      "club": "gimnasia-y-esgrima-la-plata",
+      "ground": "estadio-juan-carmelo-zerillo",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Juan_Carmelo_Zerillo"
+      ],
+      "note": "Opened 26 April 1924 (lead; history says 27 April). Late 1940s: capacity above 20,000 (printed 'superara las 20.000'; a floor, not a figure). 1990s reforms max 21,500 (undated). No 1965 figure, record or floodlight year.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "newells-old-boys",
+      "ground": "estadio-marcelo-bielsa-coloso-del-parque",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+      ],
+      "note": "Opened 23 July 1911. Capacity: 10,000 (1918), 30,000 (1930), about 32,000 (c. 1973 after the 1971-73 works). 1965 lies between 1930 and 1973: not a printed year, kept in note only. No record or floodlight year; no 1965 figure.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "rosario-central",
+      "ground": "estadio-gigante-de-arroyito",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
+      ],
+      "note": "Opened 14 Nov 1926. 'Algo mas de 36 000' after the 1927-29 works; curves built 1957 and 1963, joined 1968; 46,755 after the 1978 remodel. No 1965 capacity, record or floodlight year. Page read to char 100000 of 150663.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "argentinos-juniors",
+      "ground": "estadio-argentinos-juniors-medanos-y-boyaca",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona"
+      ],
+      "note": "En page: the stadium on Medanos and Boyaca opened 27 April 1940 (v Barracas Central 2-1); rebuilt and reopened 26 Dec 2003. Only the current 25,110 capacity (2024); no record, no floodlight year. es page Estadio_Diego_Armando_Maradona is a disambiguation; es Estadio_Diego_Armando_Maradona_(Buenos_Aires) 404.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "club-atletico-atlanta",
+      "ground": "estadio-don-leon-kolbowski",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Don_Le%C3%B3n_Kolbowski"
+      ],
+      "note": "Ceremony 25 May 1960, first official match 5 June 1960 (v Argentinos Juniors 1-3). Capacity only 9,390 under current regulations (more than half the real capacity: not used). Floodlights decided 1962, inaugurated January 1963 (mercury vapour; quartz lamps 1967). No record.",
+      "floodlightsFrom": 1963
+    },
+    {
+      "club": "banfield-athletic-club",
+      "ground": "estadio-florencio-sola",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Florencio_Sola"
+      ],
+      "note": "Opened 6 Oct 1940 (v Independiente); former name 'Estadio del Club Atletico Banfield' 1940-1977. Only 34,901 (current sectors). No record, no floodlight year.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "chacarita-juniors",
+      "ground": "estadio-chacarita-juniors",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Chacarita_Juniors"
+      ],
+      "note": "Opened 8 July 1945 (v River Plate of Uruguay). 18,000 'at that moment' (before the 2005 closure) is not a 1965 figure; 19,000 now. No record, no floodlight year.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "ferro-carril-oeste",
+      "ground": "estadio-ricardo-etcheverri",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Ricardo_Etcheverri"
+      ],
+      "note": "Opened 8 Dec 1904 (infobox) or 1905 (category and former-name range 1905-1995): sources conflict, both kept. Only undated 24,442 / 13,064. New concrete platea first used 15 Aug 1971. No record, no floodlight year.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "club-atletico-lanus",
+      "ground": "estadio-ciudad-de-lanus",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Lan%C3%BAs"
+      ],
+      "note": "Opened 24 Feb 1929 (v Boca 1-0), named 'Estadio Ciudad de Lanus' 1929-2004 (a 1929 ground, so almost certainly the 1965 ground, but the page does not say 1965). Only 47,090 now and about 50,000 at an undated earlier time. No record, no floodlight year.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "platense",
+      "ground": "estadio-manuela-pedraza-y-cramer",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Ciudad_de_Vicente_L%C3%B3pez"
+      ],
+      "note": "Page says Platense played at Manuela Pedraza y Cramer 'hasta 1971' (opening year, capacity not on the page; the ground's own page not reached). New ground Ciudad de Vicente Lopez opened 22 July 1979: that is not the 1965 ground. 1965 ground is implied (before 1971), not stated for 1965. Dead: es Estadio_de_Platense_(Manuela_Pedraza_y_Cramer) 404.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "all-boys",
+      "ground": "estadio-islas-malvinas",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Islas_Malvinas"
+      ],
+      "note": "Opened 28 Sep 1963 (infobox; v Riestra), two side stands, no capacity. Page does not state where All Boys played in 1965; the old ground on Segurola/Indio/Sanabria/Miranda was used 'hasta 1959'. About 12,000 late 1980s; 21,000 now. Floodlights 2008.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "club-almagro",
+      "ground": "estadio-tres-de-febrero",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Tres_de_Febrero"
+      ],
+      "note": "Opened 7 April 1956. 19,000 is the figure after the 2000 remodel. No 1965 capacity, record or floodlight year (new lighting in the 2000 works).",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "colon-santa-fe",
+      "ground": "estadio-brigadier-general-estanislao-lopez",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Brigadier_General_Estanislao_L%C3%B3pez"
+      ],
+      "note": "Opened 9 July 1946 (v Boca 2-1, about 10,000 in). Capacity rose to 20,000 after the first cement stand, printed for 1952 (not covering 1965; a 1975 expansion is mentioned without a number). Floodlights first used 2 April 1949 (5-1 v Huracan). Record not stated (32,500 on 20 May 2009 is the highest figure seen). Page read to char 100000 of 131546.",
+      "floodlightsFrom": 1949
+    },
+    {
+      "club": "club-atletico-union-santa-fe",
+      "ground": "estadio-15-de-abril",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_15_de_Abril"
+      ],
+      "note": "Opened 28 April 1929. Page: 'llego a tener una capacidad para 30 000 personas' in the 1940s-1970s decades (undated; seats installed in the 1960s and 1970s reduced it). No 1965 figure. Floodlight towers: decided 3 Nov 1931, first night match 12 Dec 1931. No record.",
+      "floodlightsFrom": 1931
+    },
+    {
+      "club": "club-atletico-temperley",
+      "ground": "estadio-alfredo-beranger",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Alfredo_Beranger"
+      ],
+      "note": "Opened 13 April 1924. Capacity 26,500 (infobox, undated) and 18,000 (2026). Concrete stand 1947; platea 1957. Floodlights 2005. No record.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "club-atletico-tigre",
+      "ground": "estadio-jose-dellagiovanna",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Jos%C3%A9_Dellagiovanna"
+      ],
+      "note": "Opened 20 Sep 1936 (first official match 27 Sep 1936). Only current 26,282. New floodlight towers 1983 (earlier lights not dated). No record.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "nueva-chicago",
+      "ground": "estadio-nueva-chicago",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Nueva_Chicago"
+      ],
+      "note": "Opened 27 Oct 1940 (infobox) or 14 June 1969 (lead): page inconsistent, both kept. Capacity 15,000 after the 1942 cement stand, sector figures 1943-1958 (stands only); no 1965 total. Floodlights December 1956 (first night match v San Lorenzo). No record.",
+      "floodlightsFrom": 1956
+    },
+    {
+      "club": "club-atletico-sarmiento-junin",
+      "ground": "estadio-eva-peron-junin",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": "22000 on 8 September 1974 (v River Plate; page: record up to that moment)",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Eva_Per%C3%B3n"
+      ],
+      "note": "Opened 9 July 1951 (official). Capacity at opening 15,514 in stands, 21,180 total with perimeter (1951); after the 1980 north covered terrace 13,574 stands, 19,240 total (1980). 1965 falls between: no printed 1965 figure, neither used. Record 22,000 on 8 Sep 1974 v River Plate, 'record up to that moment'. Lights from opening (first test 23 Jan 1951).",
+      "floodlightsFrom": 1951
+    },
+    {
+      "club": "club-deportivo-moron",
+      "ground": "estadio-francisco-urbano",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Nuevo_Francisco_Urbano"
+      ],
+      "note": "Old Estadio Francisco Urbano opened 21 April 1956 as the club's own home (page does not confirm it for 1965; no capacity for it). The Nuevo Francisco Urbano opened 26 July 2013: not the 1965 ground.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "central-cordoba-rosario",
+      "ground": "estadio-gabino-sosa",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Gabino_Sosa"
+      ],
+      "note": "Club on the site since 1907; stadium reopened 25 April 1959; first stands early 1920s, replaced April 1931; named Gabino Sosa in 1969. 17,000 undated. No record, no floodlight year.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "club-atletico-defensores-de-belgrano",
+      "ground": "estadio-juan-pasquale",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Juan_Pasquale"
+      ],
+      "note": "Opened 25 May 1910 (infobox) or 21 July 1912 (history): inconsistent, both kept. 9,000 only from 2007. No record, no floodlight year.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "club-atletico-san-telmo",
+      "ground": "estadio-osvaldo-baletto",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Osvaldo_Baletto"
+      ],
+      "note": "Opened 24 Oct 1929 (infobox) or 24 Nov 1929 (body): both kept. Wooden stands 1957-1968, new platea 1963. Capacity 10,500 / 10,000 now only. No record, no floodlight year.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "arsenal-de-sarandi",
+      "ground": "primer-estadio-de-arsenal-sarandi",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Julio_Humberto_Grondona"
+      ],
+      "note": "First stadium opened 22 Aug 1964, capacity 5,900 with no year stated (may not be 1965; kept in note only). Current Julio Humberto Grondona opened 7 Aug 2004: not the 1965 ground. No record, no floodlight year.",
+      "floodlightsFrom": null
+    },
+    {
+      "club": "villa-dalmine",
+      "ground": "estadio-villa-dalmine",
+      "capacity": null,
+      "capacityYear": null,
+      "recordAttendance": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Villa_D%C3%A1lmine"
+      ],
+      "note": "Opened 20 June 1961 (v Atlanta). 12,000 (cited to a 2014 page) and 11,250 are undated. Original lights not dated; reinaugurated 21 Sep 2012. No record.",
+      "floodlightsFrom": null
+    }
+  ]
+}
