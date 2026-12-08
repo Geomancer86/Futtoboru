@@ -1908,3 +1908,4 @@
 - 2026-12-07 · DECISION · D80 (producer, relayed by playability): a new country is data only, England a country like any other; DC-01..06 cards; DC-01 + DC-02 started; playtest bugs first (D31)
 - 2026-12-07 · DONE · FIX-FACUP-252 merged: Welsh clubs of English leagues load in a companion world (Cardiff, Swansea, Newport, Wrexham); the 1965-66 FA Cup resolves all 252; Wales stays greyed
 - 2026-12-07 · DONE · DC-01 merged (D80): HardcodeRatchetGuardTest (baseline 206 country/competition literals + era constants in 75 files; may only go down: lower with -Dhardcode.write=true) + Testland (a fictional data-only country plays a season; allowlist: world-is-only-testland); guards 10 + 11 in CLAUDE.md/BUILD.md
+- 2026-12-07 · DONE · DC-02 merged (D80): CountryContext resolver (club/league/competition/edition/home), League.country saved, SAVE_VERSION 13 with migration (null = england), 3 fallbacks routed; DC-03a/b/c started
