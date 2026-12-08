@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ContractType;
 import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
@@ -1582,7 +1583,7 @@ public class ContractManager {
         RandomSource rng = root.fork("contracts:local:" + season + ":" + club.getId() + ":" + n);
         Country country = club.getCountry();
         if (country == null) {
-            country = DatabaseLoader.getInstance().getCountryByDataId("england");
+            country = DatabaseLoader.getInstance().getCountryByDataId(CountryContext.economyDefault());
         }
         Regens.Pick regen = door == null || country == null ? null
                 : door.roll(country.getDataId(), null, need == null ? null : pos -> Regens.onLine(pos, need), season,

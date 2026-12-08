@@ -54,8 +54,6 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  */
 public final class TransferMarkets {
 
-    /** the default market's country (a data id) */
-    public static final String DEFAULT_COUNTRY = "england";
     public static final String RESOURCE = "gamedata/core/transfers/markets.json";
     public static final String SPEC = "transfer_market";
 
@@ -65,7 +63,7 @@ public final class TransferMarkets {
             double feeSpan, String deadline, String foreignImport, Integer foreignYears, Integer foreignQuota,
             List<String> foreignCounts, String confidence, int contractYears, Double signingOnMax, double playerShare,
             String exitAllowed, Integer exitAge, boolean outsideFifa, Integer foreignOnField,
-            int professionalLevels, Integer defectorBarMonths) {
+            int professionalLevels, Integer defectorBarMonths, boolean defaultMarket) {
 
         /** @return TRF-04: the longest engagement a club may sign under this row, in seasons (1 = one season) */
         public int maxSeasons() {
@@ -151,18 +149,39 @@ public final class TransferMarkets {
         return at;
     }
 
-    /** @return {@code country}'s row on {@code day}, else England's (the default market) */
+    /**
+     * DC-03b (D80): the country (data id) whose rows are the default market, the one row flagged {@code default} in
+     * the data; null when no row is.
+     */
+    public static String defaultCountry(Map<String, List<Market>> markets) {
+        for (List<Market> rows : markets.values()) {
+            for (Market m : rows) {
+                if (m.defaultMarket()) {
+                    return m.country();
+                }
+            }
+        }
+        return null;
+    }
+
+    /** @return {@link #defaultCountry(Map)} of the loaded data */
+    public static String defaultCountry() {
+        return defaultCountry(all());
+    }
+
+    /** @return {@code country}'s row on {@code day}, else the default market's (the country the data flags) */
     public static Market at(Map<String, List<Market>> markets, String country, LocalDate day) {
         Market m = of(markets, country, day);
+        String fallback = defaultCountry(markets);
         if (m == null) {
-            m = of(markets, DEFAULT_COUNTRY, day);
+            m = of(markets, fallback, day);
         }
-        if (m == null) { // a day before England's first row: its first row
-            List<Market> england = markets.get(DEFAULT_COUNTRY);
-            m = england == null || england.isEmpty() ? null : england.get(0);
+        if (m == null) { // a day before the default's first row: its first row
+            List<Market> rows = fallback == null ? null : markets.get(fallback);
+            m = rows == null || rows.isEmpty() ? null : rows.get(0);
         }
         if (m == null) {
-            throw new IllegalStateException("no `" + DEFAULT_COUNTRY + "` row in " + RESOURCE);
+            throw new IllegalStateException("no default market row (`default: true`) in " + RESOURCE);
         }
         return m;
     }
@@ -172,12 +191,12 @@ public final class TransferMarkets {
         return at(all(), country, day);
     }
 
-    /** @return England's market on {@code day} (the default) */
-    public static Market england(LocalDate day) {
-        return at(DEFAULT_COUNTRY, day);
+    /** @return the default market on {@code day} (England's in the shipped data) */
+    public static Market defaultMarket(LocalDate day) {
+        return at(defaultCountry(), day);
     }
 
-    /** @return the market a club trades under on {@code day}: its country's, else England's */
+    /** @return the market a club trades under on {@code day}: its country's, else the default's */
     public static Market forClub(Club club, LocalDate day) {
         Country c = club != null ? club.getCountry() : null;
         return at(c != null ? c.getDataId() : null, day);
@@ -197,7 +216,7 @@ public final class TransferMarkets {
                 str(f, "exitAllowed") != null ? str(f, "exitAllowed") : "OPEN", integer(f, "exitAge"),
                 f.apply("outsideFifa") != null && f.apply("outsideFifa").asBoolean(), integer(f, "foreignOnField"),
                 integer(f, "professionalLevels") != null ? integer(f, "professionalLevels") : 0,
-                integer(f, "defectorBarMonths"));
+                integer(f, "defectorBarMonths"), f.apply("default") != null && f.apply("default").asBoolean());
     }
 
     private static String str(Function<String, JsonValue> f, String field) {
