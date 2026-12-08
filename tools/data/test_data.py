@@ -1162,6 +1162,19 @@ def test_scoring_two_rows_one_country_one_day_is_an_error(pack):
     assert "two scoring rows start on" in errors(pack)
 
 
+def test_scoring_competition_rows_draw_pull_range_and_a_knob(pack):
+    """CAL-65d/e: a row may scope a known competition, set only some knobs (or only `ecs`), a draw pull in range."""
+    scoring_edit(pack, lambda r: r.append({"id": "t-league", "from": "1965-07-01", "competition": "football-league",
+                                           "drawPull": 0.2, "ecs": {"ai.coverBehindMinM": 3.0},
+                                           "confidence": "placeholder", "sources": []}))
+    assert errors(pack) == ""
+    scoring_edit(pack, lambda r: r[-1].update({"competition": "atlantis-cup", "drawPull": 0.9}))
+    e = errors(pack)
+    assert "unknown competition `atlantis-cup`" in e and "must be a number -0.5..0.5" in e
+    scoring_edit(pack, lambda r: [r[-1].pop(k) for k in ("drawPull", "ecs")])
+    assert "sets no knob" in errors(pack)
+
+
 def test_scoring_unsourced_non_placeholder_is_an_error(pack):
     scoring_edit(pack, lambda r: r[0].update({"confidence": "high"}))
     assert "no source" in errors(pack)

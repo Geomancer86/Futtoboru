@@ -76,7 +76,13 @@ class Cal65AdvisoryTest extends BaseTest {
         PHASES.put("1965", arg);
     }
 
-    record Pairing(LocalDate date, String home, String away, int hg, int ag) {
+    /** CAL-65d: league label to its competition data id (the fixture's competition, as in a league match). */
+    private static final Map<String, String> COMPETITIONS = Map.of("England first", "football-league",
+            "England second", "football-league-second", "England third", "football-league-third", "England fourth",
+            "football-league-fourth", "Scotland first", "scottish-league", "Scotland second", "scottish-league-second",
+            "Argentina Primera", "argentine-primera-division");
+
+    record Pairing(LocalDate date, String home, String away, int hg, int ag, String competition) {
     }
 
     @AfterAll
@@ -125,7 +131,7 @@ class Cal65AdvisoryTest extends BaseTest {
         PlayerAttributeGenerator attributes = new PlayerAttributeGenerator();
         Map<String, List<Pairing>> real = new LinkedHashMap<>();
         for (Map.Entry<String, String> e : leagues.entrySet()) {
-            List<Pairing> pairs = read(e.getValue());
+            List<Pairing> pairs = read(e.getValue(), COMPETITIONS.get(e.getKey()));
             assertFalse(pairs.isEmpty(), "no results in " + e.getValue());
             real.put(e.getKey(), pairs);
             for (Pairing p : pairs) {
@@ -212,7 +218,7 @@ class Cal65AdvisoryTest extends BaseTest {
                 sheets.get(p.home()), sheets.get(p.away()),
                 MatchInjuries.roll(InstantMatchEngine.onField(sheets.get(p.home()), home), rules, hurt.fork("home")),
                 MatchInjuries.roll(InstantMatchEngine.onField(sheets.get(p.away()), away), rules, hurt.fork("away")),
-                rules);
+                rules, null, p.competition());
         RandomSource rng = root.fork("match:" + key);
         if (ecs == null) {
             return () -> {
@@ -286,7 +292,7 @@ class Cal65AdvisoryTest extends BaseTest {
     }
 
     /** The finished games of a results file; a blank date is spread over the 1965-66 season. */
-    private static List<Pairing> read(String file) throws IOException {
+    private static List<Pairing> read(String file, String competition) throws IOException {
         Path csv = Path.of("../docs/data/" + file);
         if (!Files.exists(csv)) {
             csv = Path.of("docs/data/" + file);
@@ -304,7 +310,8 @@ class Cal65AdvisoryTest extends BaseTest {
             String[] c = rows.get(i);
             LocalDate date = c[0].isBlank() ? LocalDate.of(1965, 8, 21).plusDays(i * 250L / rows.size())
                     : LocalDate.parse(c[0]);
-            out.add(new Pairing(date, c[1], c[2], Integer.parseInt(c[3]), Integer.parseInt(c[4])));
+            out.add(new Pairing(date, c[1], c[2], Integer.parseInt(c[3]), Integer.parseInt(c[4]),
+                    competition));
         }
         return out;
     }

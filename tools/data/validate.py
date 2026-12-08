@@ -297,8 +297,9 @@ SPECS = {
                   "power": ("str", False), "clubOps": ("list:era_club_op", False)},
     "era_club_op": {"op": ("enum:era_club_op", True), "club": ("ref:club", True), "rescue": ("obj:era_rescue", False)},
     "era_rescue": {"letter": ("str", True), "cost": ("num", True)},
-    "era_scoring": {"id": ("str", True), "from": ("str", True), "country": ("str", False), "goals": ("num", True),
-                    "homeAdvantage": ("num", True), "strengthExponent": ("num", True), "ecs": ("any", False),
+    "era_scoring": {"id": ("str", True), "from": ("str", True), "country": ("str", False),
+                    "competition": ("str", False), "goals": ("num", False), "homeAdvantage": ("num", False),
+                    "strengthExponent": ("num", False), "drawPull": ("num", False), "ecs": ("any", False),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "note": ("str", False)},
     "era_street_lamp": {"id": ("str", True), "kind": ("str", True), "from": ("any", True), "to": ("any", False),
                         "rgb": ("str", True), "brightness": ("num", True), "confidence": ("enum:data_confidence", True),
@@ -3407,11 +3408,16 @@ def check_street_lamps(files: list, rep: Report):
                 rep.error(wa, f"street lamp rows overlap in time (also {wb})")
 
 
-def check_scoring(files: list, countries: set, rep: Report):
-    """CAL-DATA: era/scoring.json rows (the engines' scoring level by date and country): a `from` date yyyy-mm-dd, a
-    known country or none (the default), goals / homeAdvantage / strengthExponent above 0, `ecs` an object of
-    dotted tuning paths to numbers, a source unless estimate/placeholder, and no two rows of one country on one day.
-    EraScoring.parse repeats these checks."""
+SCORING_KNOBS = {"goals": (0.1, 3.0), "homeAdvantage": (0.8, 1.6), "strengthExponent": (0.5, 5.0),
+                 "drawPull": (-0.5, 0.5)}
+
+
+def check_scoring(files: list, countries: set, competitions: set, rep: Report):
+    """CAL-DATA, CAL-65d/e: era/scoring.json rows (the engines' scoring level by date, country and competition): a
+    `from` date yyyy-mm-dd, a known country and/or competition or none (the default), at least one knob (goals /
+    homeAdvantage / strengthExponent / drawPull in range, or `ecs`, an object of dotted tuning paths to numbers), a
+    source unless estimate/placeholder, and no two rows of one scope on one day. EraScoring.parse repeats these
+    checks."""
     import re
     seen: dict[str, str] = {}
     starts: dict[tuple, str] = {}
@@ -3440,10 +3446,17 @@ def check_scoring(files: list, countries: set, rep: Report):
             country = row.get("country")
             if isinstance(country, str) and country not in countries:
                 rep.error(f"{w}.country", f"unknown country `{country}`")
-            for f in ("goals", "homeAdvantage", "strengthExponent"):
-                if is_num(row.get(f)) and not row[f] > 0:
+            competition = row.get("competition")
+            if isinstance(competition, str) and competition not in competitions:
+                rep.error(f"{w}.competition", f"unknown competition `{competition}`")
+            for f, (lo, hi) in SCORING_KNOBS.items():
+                if is_num(row.get(f)) and f != "drawPull" and not row[f] > 0:
                     rep.error(f"{w}.{f}", "must be above 0")
+                elif is_num(row.get(f)) and not lo <= row[f] <= hi:
+                    rep.error(f"{w}.{f}", f"must be a number {lo}..{hi}")
             ecs = row.get("ecs")
+            if not any(f in row for f in SCORING_KNOBS) and not ecs:
+                rep.error(w, f"sets no knob ({', '.join(sorted(SCORING_KNOBS))} or ecs)")
             if ecs is not None:
                 if not isinstance(ecs, dict):
                     rep.error(f"{w}.ecs", "must be an object of tuning paths to numbers")
@@ -3455,7 +3468,7 @@ def check_scoring(files: list, countries: set, rep: Report):
                             rep.error(f"{w}.ecs.{k}", "must be a number")
             check_sourced(row, w, rep)
             if isinstance(frm, str):
-                key = (frm, country)
+                key = (frm, country, competition)
                 if key in starts:
                     rep.error(w, f"two scoring rows start on {frm} for {country or 'the default'} (also {starts[key]})")
                 starts[key] = w
@@ -5772,7 +5785,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_atmosphere(era_atmo, set(ids["country"]) | set(ids["area"]), rep, refs)
     check_exhibitions(era_exh, rep, refs)
     check_street_lamps(era_lamps, rep)
-    check_scoring(era_scoring, set(ids["country"]), rep)
+    check_scoring(era_scoring, set(ids["country"]), set(ids["competition"]), rep)
     check_occasions(era_occ, rep, refs)
 
     # aliases: an old id must be gone, its target must exist
