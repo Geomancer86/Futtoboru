@@ -106,16 +106,18 @@
   },
   {
     "id": "boca-juniors-ground",
-    "name": "Boca Juniors ground",
+    "name": "Estadio de Boca Juniors",
     "capacity": 61500,
     "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://en.wikipedia.org/wiki/La_Bombonera",
+      "https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-la-bombonera"
     ],
     "floodlights": {
       "date": "1960-01-01",
       "confidence": "placeholder"
     },
-    "notes": "Generated ground for boca-juniors 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it."
+    "notes": "Generated ground for boca-juniors 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. ARG65-SQ-DATA: named 'Estadio de Boca Juniors' as the RP-ARG65G source prints the ground for 1965; capacity stays the band placeholder (no 1965 figure printed). PR-01b: official name in 1965 was 'Estadio de Boca Juniors' (en infobox 1940-86; 'Camilo Cichero' from 1986, 'Alberto J. Armando' from 27 Dec 2000); known as 'La Bombonera'. No capacity printed for 1960-70; placeholder."
   },
   {
     "id": "brown-de-adrogue-1965-ground",
