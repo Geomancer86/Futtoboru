@@ -99,6 +99,26 @@ class EraKitTest {
     }
 
     @Test
+    void a1965ArgentineMatchWearsItsOwnColoursOnThe1960sSheet() {
+        String season = MatchWatchView.kitSeason(LocalDateTime.of(1965, 5, 2, 15, 30));
+        assertEquals("1964-65", season);
+        KitColours.Resolution r = KitColours.resolve(INDEX, season, "river-plate-buenos-aires",
+                "brown-de-adrogue-1965");
+        assertEquals("1964-65", r.homeSeason(), "River's own 1960s sheet, not 1888-89");
+        assertFalse(r.homePlain());
+        assertEquals(0xE8E4D6, r.homeShirt(), "white, red sash");
+        assertTrue(r.awayPlain(), "Brown has no kit yet: plain kit labelled with the match's season");
+        assertTrue(r.describe().contains("plain kit " + season) && !r.describe().contains("1888-89"), r.describe());
+        assertEquals(0xC8102E, KitColours.main(KitColours.shirt(INDEX.kit("1964-65", "river-plate-buenos-aires", 1))
+                .subList(1, 2)));
+        assertEquals(0x1C3F94, KitColours.shirtColour(INDEX, season, "boca-juniors"));
+        assertEquals(0xC8102E, KitColours.shirtColour(INDEX, season, "club-atletico-independiente"));
+        assertEquals(0x7AB7E0, KitColours.shirtColour(INDEX, season, "racing-club-avellaneda"));
+        assertEquals(0x1C3F94, KitColours.shirtColour(INDEX, season, "san-lorenzo-de-almagro"));
+        assertEquals(0xC8102E, KitColours.shirtColour(INDEX, season, "estudiantes-la-plata"));
+    }
+
+    @Test
     void aFixtureOf1891DrawsKitsOf1891OrEarlier() {
         LocalDateTime kickOff = LocalDateTime.of(1891, 10, 3, 15, 30);
         assertEquals("1891-92", MatchWatchView.kitSeason(kickOff));
