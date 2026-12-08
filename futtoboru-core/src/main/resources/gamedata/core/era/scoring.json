@@ -61,11 +61,12 @@
       "drawPull": 0.25,
       "ecs": {
         "action.diveReachMinM": 0.37,
-        "action.diveReachMaxM": 0.58
+        "action.diveReachMaxM": 0.58,
+        "ai.levelAttackMinute": 55
       },
       "confidence": "placeholder",
       "sources": [],
-      "note": "Instant (CAL-65d): docs/data/results_1965-66_first.csv (Cal65AdvisoryTest). ECS (CAL-65e): First Division keepers a little shorter than the general post-war row (2.96 to ~3.17 goals a game, real 3.15)."
+      "note": "Instant (CAL-65d): docs/data/results_1965-66_first.csv (Cal65AdvisoryTest). ECS (CAL-65e): First Division keepers a little shorter than the general post-war row (2.96 to ~3.17 goals a game, real 3.15). ECS (CAL-65f): a level side goes at them from the 55th minute (ai.levelAttackMinute), draws 26.7 % to ~23.3 % (real 22.3) at ~3.21 goals a game."
     },
     {
       "id": "postwar-football-league-second",
