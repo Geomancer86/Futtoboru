@@ -168,6 +168,7 @@ class MatchWatchCaptureTest extends BaseTest {
                 mid = true;
                 frames(view, 10);
                 written.addAll(capture(view, stage, live, "2_mid_first_half", header));
+                assertKeysOverlayFits(view, stage);
             }
             if (!goal && live.events().count(MatchEventType.GOAL) > 0) {
                 goal = true;
@@ -203,6 +204,27 @@ class MatchWatchCaptureTest extends BaseTest {
         for (String name : written) {
             assertTrue(Files.size(OUT.resolve(name)) > 0, name);
         }
+    }
+
+    /** MATCH-UX-11: the keys overlay lies inside the window at every size, then closes */
+    private static void assertKeysOverlayFits(MatchWatchView view, Stage stage) throws ReflectiveOperationException {
+        for (int[] size : SIZES) {
+            view.resize(size[0], size[1]);
+            view.render(0f);
+            view.openKeys();
+            view.render(0f);
+            assertTrue(view.keysOverlayShown(), "the keys overlay opens at " + size[0] + "x" + size[1]);
+            Actor overlay = (Actor) field(view, "keysOverlay");
+            Vector2 lo = overlay.localToStageCoordinates(new Vector2(0, 0));
+            String where = "keys overlay " + size[0] + "x" + size[1] + " at " + lo + " " + overlay.getWidth() + "x"
+                    + overlay.getHeight();
+            assertTrue(lo.x >= -0.5f && lo.y >= -0.5f && lo.x + overlay.getWidth() <= stage.getWidth() + 0.5f
+                    && lo.y + overlay.getHeight() <= stage.getHeight() + 0.5f, where + " outside the window");
+            view.closeKeys();
+            assertTrue(!view.keysOverlayShown(), "the keys overlay closes");
+        }
+        view.resize(SIZES[0][0], SIZES[0][1]);
+        view.render(0f);
     }
 
     private static void frames(MatchWatchView view, int n) {
