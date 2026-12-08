@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.data.jobs.JobApplication;
 import com.rndmodgames.futtoboru.data.jobs.Predecessor;
 import com.rndmodgames.futtoboru.data.jobs.SuccessionOffer;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
@@ -30,9 +31,12 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * CAREER-12 (D66 Q8): succession. When the player's secretary retires (of his own choice from {@link #MAY_RETIRE_AT},
- * asked to from {@link #ASKED_AT}, the committee ending it at {@link #FORCED_AT}), dies, or has had no post for
- * {@link #JOBLESS_DAYS} after a dismissal, the career goes on in the same save as a new man the committee names (three
- * to choose from: background, fame from the club's standing, skills starting low). The old man stays in the world,
+ * asked to from {@link #ASKED_AT}, the committee ending it at {@link #FORCED_AT}) or dies, the career may go on in the
+ * same save as a new man the committee names (three to choose from: background, fame from the club's standing, skills
+ * starting low), or end on the career summary. FIX-SUCCESSION-CHOICE ("the game should follow me"): the player's man is
+ * never replaced without his choice: a forced offer waits on him ({@link #awaitsPlayer}: the day does not move on) and
+ * is never answered by the committee; a dismissal leaves him out of work on the job market, never followed by another
+ * man. The letters go through the {@code MessageManager}, URGENT, with the why line (age, reason). The old man stays in the world,
  * retired; his record goes in {@code SaveGame.predecessors}; a successful one leaves the new man a small name and
  * committee-trust bonus, shown as a why line. Skills are per man and do not pass. AI secretaries retire by the same
  * age rule and their clubs appoint a successor through the usual vacancy flow ({@code StaffRoles}, {@link SecretaryMoves}).
@@ -46,10 +50,6 @@ public final class Succession {
     public static final int ASKED_AT = 70;
     /** the committee ends it at this age */
     public static final int FORCED_AT = 73;
-    /** days without a post (after a dismissal) before the career passes to another man */
-    public static final int JOBLESS_DAYS = 365;
-    /** a forced offer left unanswered this long is answered by the committee (its first name) */
-    public static final int AUTO_DAYS = 45;
     public static final int CANDIDATES = 3;
     /** a predecessor needs this much fame to leave a legacy; the bonus is a fifth of the excess, at most */
     public static final int LEGACY_MIN_FAME = 60;
@@ -74,6 +74,15 @@ public final class Succession {
     public static int age(Person p, LocalDateTime day) {
         return p == null || p.getBirthDate() == null || day == null ? 0
                 : (int) ChronoUnit.YEARS.between(p.getBirthDate(), day);
+    }
+
+    /**
+     * FIX-SUCCESSION-CHOICE: true while the player must answer: a forced offer (he is 73, or has died) or a career he
+     * ended. The day does not move on; the full-screen choice (or the career summary) is shown.
+     */
+    public static boolean awaitsPlayer(SaveGame game) {
+        SuccessionOffer offer = game == null ? null : game.getSuccession();
+        return offer != null && (offer.isForced() || offer.isEnded());
     }
 
     /** @return true when the player's secretary may retire of his own choice and nothing is pending */
@@ -103,6 +112,14 @@ public final class Succession {
      * @return the offer
      */
     public static SuccessionOffer offer(SaveGame game, String reason, boolean forced) {
+        return offer(game, reason, forced, null);
+    }
+
+    /**
+     * As {@link #offer(SaveGame, String, boolean)}, the letter delivered through {@code messages} (the inbox and the
+     * log; null: added to the inbox directly, logged the same).
+     */
+    public static SuccessionOffer offer(SaveGame game, String reason, boolean forced, MessageManager messages) {
         Person owner = game == null ? null : game.getOwner();
         if (owner == null || owner.getId() == null) {
             return null;
@@ -118,13 +135,22 @@ public final class Succession {
         game.setSuccession(offer);
         boolean died = SuccessionOffer.DIED.equals(reason);
         boolean jobless = SuccessionOffer.JOBLESS.equals(reason);
-        letter(game, died ? "succession_offer_title_died" : jobless ? "succession_offer_title_jobless"
-                : "succession_offer_title_retired",
-                LanguageModLoader.format(died ? "succession_offer_text_died" : jobless ? "succession_offer_text_jobless"
-                        : "succession_offer_text_retired",
-                        owner.getLastname() != null ? owner.getLastname() : owner.getName()),
-                MessagePriority.URGENT);
+        String text = LanguageModLoader.format(died ? "succession_offer_text_died" : jobless ? "succession_offer_text_jobless"
+                : "succession_offer_text_retired",
+                owner.getLastname() != null ? owner.getLastname() : owner.getName())
+                + "\n\n" + whyLine(owner, reason, game.getGameDate())
+                + (forced ? "\n\n" + LanguageModLoader.getValue("succession_letter_choice") : "");
+        letter(game, messages, died ? "succession_offer_title_died" : jobless ? "succession_offer_title_jobless"
+                : "succession_offer_title_retired", text, MessagePriority.URGENT);
+        Log.info(Log.ENGINE_JOBS, "Succession", fullName(owner) + " (" + age(owner, game.getGameDate()) + ", " + reason
+                + (forced ? ", forced" : "") + "): the committee names its men; the player chooses");
         return offer;
+    }
+
+    /** FIX-SUCCESSION-CHOICE: the letter's why line: "Why: John Smith, aged 74 (retired)." */
+    public static String whyLine(Person man, String reason, LocalDateTime day) {
+        return LanguageModLoader.format("succession_letter_why", fullName(man), age(man, day),
+                LanguageModLoader.getValue(reasonKey("reason", reason)));
     }
 
     /** the bundle key for a reason: {@code "why"} (the card's line) or {@code "reason"} (a word in the history) */
@@ -140,7 +166,7 @@ public final class Succession {
     /** He stays on (only an offer that is not forced). The letters of this age are not sent again. */
     public static boolean decline(SaveGame game) {
         SuccessionOffer offer = game == null ? null : game.getSuccession();
-        if (offer == null || offer.isForced()) {
+        if (offer == null || offer.isForced() || offer.isEnded()) {
             return false;
         }
         game.setSuccession(null);
@@ -159,18 +185,18 @@ public final class Succession {
         }
         Club club = offer.getClub() != null ? game.getClubById(offer.getClub()) : null;
         Person old = game.getOwner();
+        // FIX-SUCCESSION-CHOICE (D80): the club's country (else his own) and the name pool of the men's birth decade
+        // (NameGenerator falls back to the default country's pool only when the country has none)
         Country country = club != null && club.getCountry() != null ? club.getCountry()
                 : old != null ? old.getCountry() : null;
-        if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
-                || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
-            country = DatabaseLoader.getInstance().getCountryByDataId("england");
-        }
         int rank = club != null ? SecretaryMoves.rank(game, club) : 0;
         List<String> used = new ArrayList<>();
         for (int i = 0; i < CANDIDATES; i++) {
             RandomSource rng = root.fork("succession:" + offer.getPerson() + ":" + offer.getDate().toLocalDate() + ":" + i);
             Person p = new Person();
-            String[] name = NameGenerator.generateName(country, rng);
+            LocalDateTime born = offer.getDate().minusYears(CANDIDATE_MIN_AGE + rng.nextInt(CANDIDATE_AGE_SPAN))
+                    .minusDays(rng.nextInt(365));
+            String[] name = NameGenerator.generateName(country, born.getYear(), rng.fork("name"));
             p.setName(name[0]);
             p.setLastname(name[1]);
             p.setCountry(country);
@@ -183,8 +209,7 @@ public final class Succession {
             p.setBackgroundId(Backgrounds.idOrDefault(bg));
             p.setReputation(Math.max(0, Math.min(100,
                     Backgrounds.startFame(Backgrounds.of(p)) + FAME_PER_RANK * rank)));
-            LocalDateTime day = offer.getDate();
-            p.setBirthDate(day.minusYears(CANDIDATE_MIN_AGE + rng.nextInt(CANDIDATE_AGE_SPAN)).minusDays(rng.nextInt(365)));
+            p.setBirthDate(born);
             if (old != null) {
                 p.setPrimaryProfession(old.getPrimaryProfession());
             }
@@ -200,10 +225,15 @@ public final class Succession {
      * @return the new man, now the game's owner, or null when nothing is pending or the index is wrong
      */
     public static Person choose(SaveGame game, RandomSource root, int index) {
+        return choose(game, root, index, null);
+    }
+
+    /** As {@link #choose(SaveGame, RandomSource, int)}, the letter through {@code messages} (null: straight to the inbox). */
+    public static Person choose(SaveGame game, RandomSource root, int index, MessageManager messages) {
         SuccessionOffer offer = game == null ? null : game.getSuccession();
         Person old = game == null ? null : game.getOwner();
         List<Person> men = candidates(game, root);
-        if (offer == null || old == null || index < 0 || index >= men.size()) {
+        if (offer == null || offer.isEnded() || old == null || index < 0 || index >= men.size()) {
             return null;
         }
         Person man = men.get(index);
@@ -265,10 +295,42 @@ public final class Succession {
         }
         game.setOwner(man);
         game.setSuccession(null);
-        letter(game, "succession_done_title", LanguageModLoader.format("succession_done_text",
+        letter(game, messages, "succession_done_title", LanguageModLoader.format("succession_done_text",
                 fullName(man), fullName(old), club != null ? club.getName() : "-"), MessagePriority.NORMAL);
-        Log.info(Log.ENGINE_JOBS, "Succession", fullName(old) + " (" + offer.getReason() + ") is followed by " + fullName(man));
+        Log.info(Log.ENGINE_JOBS, "Succession", fullName(old) + " (" + offer.getReason() + ") is followed by "
+                + fullName(man) + ", the player's choice");
         return man;
+    }
+
+    /**
+     * FIX-SUCCESSION-CHOICE: the player ends the career instead of naming a successor: the man leaves his post
+     * (retired, or dead), his record stays as it was, and the offer is kept, marked ended, so the save opens on the
+     * career summary and the day never moves on again.
+     *
+     * @return true when the career ended now
+     */
+    public static boolean endCareer(SaveGame game) {
+        SuccessionOffer offer = game == null ? null : game.getSuccession();
+        Person old = game == null ? null : game.getOwner();
+        if (offer == null || offer.isEnded() || old == null || old.getId() == null) {
+            return false;
+        }
+        LocalDateTime today = game.getGameDate();
+        Club club = old.getCurrentClubId() != null ? game.getClubById(old.getCurrentClubId()) : null;
+        withdrawApplications(game, old);
+        if (club != null) {
+            for (Long post : new ArrayList<>(club.getStaff().keySet())) {
+                if (old.getId().equals(club.getStaffId(post))) {
+                    club.setStaffId(post, null);
+                }
+            }
+            old.setPreviousClubId(club.getId());
+        }
+        old.setCurrentClubId(null);
+        old.setRetiredSeason(CommitteeManager.seasonOf(game, today));
+        offer.setEnded(true);
+        Log.info(Log.ENGINE_JOBS, "Succession", fullName(old) + " (" + offer.getReason() + ") ends the career, the player's choice");
+        return true;
     }
 
     private static void withdrawApplications(SaveGame game, Person old) {
@@ -288,10 +350,15 @@ public final class Succession {
 
     /**
      * On the 1st of a month: AI secretaries of 60 and over retire (or die) by the age rule and their posts fall vacant
-     * for the usual vacancy flow; the player's secretary is written to by age, may die, and has a pending forced offer
-     * answered by the committee after {@link #AUTO_DAYS}. Nothing on any other day.
+     * for the usual vacancy flow; the player's secretary is written to by age and may die; a pending offer waits on
+     * the player (never answered for him). Nothing on any other day.
      */
     public static void monthly(SaveGame game, RandomSource root, ClubStaffManager staff) {
+        monthly(game, root, staff, null);
+    }
+
+    /** As {@link #monthly(SaveGame, RandomSource, ClubStaffManager)}, the player's letters through {@code messages}. */
+    public static void monthly(SaveGame game, RandomSource root, ClubStaffManager staff, MessageManager messages) {
         if (game == null || game.getGameDate() == null || game.getGameDate().getDayOfMonth() != 1 || root == null
                 || game.getAllPersons() == null) {
             return;
@@ -306,7 +373,7 @@ public final class Succession {
             }
         }
         if (owner != null && owner.getId() != null && !owner.isRetired()) {
-            player(game, owner, today, root);
+            player(game, owner, today, root, messages);
         }
     }
 
@@ -336,23 +403,22 @@ public final class Succession {
         return true;
     }
 
-    private static void player(SaveGame game, Person owner, LocalDateTime today, RandomSource root) {
+    private static void player(SaveGame game, Person owner, LocalDateTime today, RandomSource root,
+            MessageManager messages) {
         SuccessionOffer pending = game.getSuccession();
         if (pending != null) {
-            if (pending.isForced() && pending.getDate() != null
-                    && ChronoUnit.DAYS.between(pending.getDate(), today) >= AUTO_DAYS) {
-                choose(game, root, 0); // the committee names its first man
+            if (SuccessionOffer.JOBLESS.equals(pending.getReason()) && !pending.isEnded()) {
+                // FIX-SUCCESSION-CHOICE: an older save's "out of work too long" offer is withdrawn: a dismissed man
+                // stays himself, on the job market
+                game.setSuccession(null);
+                Log.info(Log.ENGINE_JOBS, "Succession", fullName(owner) + ": the out-of-work succession offer is withdrawn");
             }
-            return;
+            return; // FIX-SUCCESSION-CHOICE: an offer waits on the player; the committee never answers it for him
         }
-        // out of work: counted from when he was first seen so (a man dismissed; a new game's job seeker is not offered)
+        // out of work (a dismissal): he stays himself, on the job market; the days are only counted
         if (owner.getCurrentClubId() == null && !game.isCommitteeInCharge()) {
             if (owner.getJoblessSince() == null) {
                 owner.setJoblessSince(today);
-            } else if (dismissedBefore(game, owner)
-                    && ChronoUnit.DAYS.between(owner.getJoblessSince(), today) >= JOBLESS_DAYS) {
-                offer(game, SuccessionOffer.JOBLESS, true);
-                return;
             }
         } else {
             owner.setJoblessSince(null);
@@ -363,20 +429,18 @@ public final class Succession {
         }
         RandomSource rng = root.fork("succession-death:" + owner.getId() + ":" + today.getYear() + "-" + today.getMonthValue());
         if (rng.nextDouble() < DEATH_PER_YEAR * (age - (MAY_RETIRE_AT - 1))) {
-            offer(game, SuccessionOffer.DIED, true);
+            offer(game, SuccessionOffer.DIED, true, messages);
         } else if (age >= FORCED_AT) {
-            offer(game, SuccessionOffer.RETIRED, true);
+            offer(game, SuccessionOffer.RETIRED, true, messages);
         } else if (age >= ASKED_AT && owner.getRetirementLetter() < 2) {
             owner.setRetirementLetter(2);
-            letter(game, "succession_asked_title", LanguageModLoader.format("succession_asked_text", age), MessagePriority.URGENT);
+            letter(game, messages, "succession_asked_title", LanguageModLoader.format("succession_asked_text", age),
+                    MessagePriority.URGENT);
         } else if (owner.getRetirementLetter() < 1) {
             owner.setRetirementLetter(1);
-            letter(game, "succession_may_title", LanguageModLoader.format("succession_may_text", age), MessagePriority.NORMAL);
+            letter(game, messages, "succession_may_title", LanguageModLoader.format("succession_may_text", age),
+                    MessagePriority.NORMAL);
         }
-    }
-
-    private static boolean dismissedBefore(SaveGame game, Person owner) {
-        return owner.getPreviousClubId() != null || !game.careerRecord().getDismissedBy().isEmpty();
     }
 
     // ------------------------------------------------------------------------------------------------ letters
@@ -385,20 +449,32 @@ public final class Succession {
         return ((p.getName() != null ? p.getName() : "") + " " + (p.getLastname() != null ? p.getLastname() : "")).trim();
     }
 
-    private static void letter(SaveGame game, String titleKey, String text, MessagePriority priority) {
+    /**
+     * A letter to the player through the {@code MessageManager} (the inbox and the log). The title carries his name,
+     * so a second man's letter of the same kind is never taken for a duplicate.
+     */
+    private static void letter(SaveGame game, MessageManager messages, String titleKey, String text,
+            MessagePriority priority) {
         Message message = new Message();
         message.setId(game.nextLetterId());
         message.setMessageTime(game.getGameDate());
         message.setCategory(MessageCategory.JOB);
         message.setPriority(priority);
         message.setMessageType(MSG_TYPE);
-        message.setTitle(LanguageModLoader.getValue(titleKey));
+        Person owner = game.getOwner();
+        String title = LanguageModLoader.getValue(titleKey);
+        message.setTitle(owner != null ? title + " (" + fullName(owner) + ")" : title);
         message.setPlainTextMessage(text);
         message.setIsRead(false);
         message.setIsDeleted(false);
+        if (messages != null) {
+            messages.deliverMessage(message);
+            return;
+        }
         if (game.getAllMessages() == null) {
             game.setAllMessages(new ArrayList<>());
         }
         game.getAllMessages().add(message);
+        Log.info(Log.ENGINE_MESSAGES, "Succession", "Delivered message ID " + message.getId() + ": " + message.getTitle());
     }
 }

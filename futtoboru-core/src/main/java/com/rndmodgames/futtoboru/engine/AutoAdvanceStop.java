@@ -15,6 +15,8 @@ public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
     public enum Kind {
         /** a mandatory draw is waiting */
         DRAW,
+        /** FIX-SUCCESSION-CHOICE: the player's man is going; the choice of his successor waits */
+        SUCCESSION,
         /** the player's club plays today */
         MATCH_DAY,
         /** a new letter needs an answer */
@@ -56,6 +58,8 @@ public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
         switch (kind) {
         case DRAW:
             return "continue_stop_draw";
+        case SUCCESSION:
+            return "continue_stop_succession";
         case MATCH_DAY:
             return day != null ? "continue_stop_match_day_on" : "continue_stop_match_day";
         case REPLY_NEEDED:
@@ -87,6 +91,6 @@ public record AutoAdvanceStop(Kind kind, Message letter, LocalDate day) {
 
     /** POL-26: true when the stop line has an item to open: the letter, or the match day or draw screen. */
     public boolean opensSomething() {
-        return letter != null || kind == Kind.MATCH_DAY || kind == Kind.DRAW;
+        return letter != null || kind == Kind.MATCH_DAY || kind == Kind.DRAW || kind == Kind.SUCCESSION;
     }
 }

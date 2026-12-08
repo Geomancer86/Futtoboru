@@ -270,6 +270,10 @@ public final class CommitteeHoliday {
             }
             FuttoboruGameEngine engine = app.getGameEngine();
             int action = engine.getNextGameAction();
+            if (action == FuttoboruGameEngine.SUCCESSION_ACTION) {
+                stopWith(End.STUCK); // FIX-SUCCESSION-CHOICE: the holiday never chooses a successor for him
+                return null;
+            }
             if (action == FuttoboruGameEngine.DRAW_ACTION) {
                 desk.openDraws();
                 continue;

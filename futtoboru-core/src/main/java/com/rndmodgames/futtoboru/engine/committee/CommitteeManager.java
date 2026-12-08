@@ -122,7 +122,7 @@ public final class CommitteeManager {
             return;
         }
         SecretaryFame.monthly(game); // CAREER-02: out of work, a name slowly fades
-        com.rndmodgames.futtoboru.engine.jobs.Succession.monthly(game, root, staff); // CAREER-12: retirements, succession
+        com.rndmodgames.futtoboru.engine.jobs.Succession.monthly(game, root, staff, messages); // CAREER-12: retirements, succession
         Map<Long, List<Club>> tables = new HashMap<>();
         for (Club club : new ArrayList<>(game.getAllClubs())) {
             if (club != null && club.getId() != null

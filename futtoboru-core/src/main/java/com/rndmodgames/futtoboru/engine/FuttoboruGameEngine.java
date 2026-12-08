@@ -81,6 +81,8 @@ public class FuttoboruGameEngine {
     public static final int MATCH_PREVIEW_ACTION = 2;
     public static final int MATCH_RESULT_ACTION = 3;
     public static final int DRAW_ACTION = 4;  // Mandatory draw screen (blocks time advancement)
+    /** FIX-SUCCESSION-CHOICE: the player's man is going (73, or dead) or his career ended: the full-screen choice */
+    public static final int SUCCESSION_ACTION = 5;
 
     public FuttoboruGameEngine(Game parent,
                                ScriptsManager scriptsManager,
@@ -222,6 +224,9 @@ public class FuttoboruGameEngine {
         if (action == DRAW_ACTION) {
             return AutoAdvanceStop.of(AutoAdvanceStop.Kind.DRAW);
         }
+        if (action == SUCCESSION_ACTION) {
+            return AutoAdvanceStop.of(AutoAdvanceStop.Kind.SUCCESSION);
+        }
         // playtest 4 Dec (sitting 3, bug 11): on match day a letter that needs an answer today (the ground call of a
         // frozen or flooded morning) comes before the match: the run stops on the letter, not on "match day"
         if (action != CONTINUE_GAME_ACTION) {
@@ -298,6 +303,11 @@ public class FuttoboruGameEngine {
     public int getNextGameAction() {
         
         SaveGame currentGame = gameInstance.getCurrentGame();
+
+        // FIX-SUCCESSION-CHOICE: nothing moves on until the player names his successor or ends the career
+        if (com.rndmodgames.futtoboru.engine.jobs.Succession.awaitsPlayer(currentGame)) {
+            return SUCCESSION_ACTION;
+        }
         
         /**
          * Check for mandatory messages that block time advancement
@@ -1144,6 +1154,11 @@ public class FuttoboruGameEngine {
         if (hasMandatoryUnreadDrawMessages()) {
             Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "BLOCKING continueGame() - mandatory unread draw message exists");
             return DayAdvance.blocked(current); // Do not advance game until draw message is read
+        }
+        // FIX-SUCCESSION-CHOICE: the player's man is never replaced for him; the day waits on his choice
+        if (com.rndmodgames.futtoboru.engine.jobs.Succession.awaitsPlayer(gameInstance.getCurrentGame())) {
+            Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "BLOCKING continueGame() - the succession waits on the player");
+            return DayAdvance.blocked(current);
         }
         
         /**

@@ -25,6 +25,8 @@ public class SuccessionOffer implements Serializable {
     private Long club;
     /** false: he may stay on (a retirement of his own choice, or the committee's asking); true: the career must go on */
     private boolean forced;
+    /** FIX-SUCCESSION-CHOICE: the player ended the career here; the save opens on the career summary */
+    private boolean ended;
 
     public SuccessionOffer() {
     }
@@ -75,5 +77,13 @@ public class SuccessionOffer implements Serializable {
 
     public void setForced(boolean forced) {
         this.forced = forced;
+    }
+
+    public boolean isEnded() {
+        return ended;
+    }
+
+    public void setEnded(boolean ended) {
+        this.ended = ended;
     }
 }
