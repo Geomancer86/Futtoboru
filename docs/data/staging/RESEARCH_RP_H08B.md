@@ -20,3 +20,8 @@ New: Thomson Allan (b. 1946-10-05, goalkeeper), Alan Cousin (1938-03-07, striker
 
 ## Overlaps with staging (name only, not linked)
 Same-name staging ids exist for Craig, Auld, Wood, Willoughby, Watson, Wilson (davie-wilson-1939), Jensen, Barry, Gordon, Kerrigan, Sharp (frank-sharp-1899, a different era), Allan, Duncan, Cousin, Stevenson, Stein; listed per man in the JSON.
+
+## Fold (RP-H08b, 2026-12-08)
+- `incoming/RP-H08b/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/squads_1965-66_RP-H08b.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
