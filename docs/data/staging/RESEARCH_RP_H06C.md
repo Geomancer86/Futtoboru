@@ -21,3 +21,8 @@ Output: `proposed/chairmen_1965_66_RP-H06C.json` (person null, no birth dates). 
 
 ## Method note
 Web searches rarely return a chairmen list for these clubs; the season-article infobox is cheap (one fetch) but exists for only some clubs. One request per step. No Wikidata, no curl.
+
+## Fold (RP-H06C, 2026-12-08)
+- `incoming/RP-H06C/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/chairmen_1965_66_RP-H06C.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
