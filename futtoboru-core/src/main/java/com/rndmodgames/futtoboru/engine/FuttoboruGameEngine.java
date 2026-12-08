@@ -1348,6 +1348,11 @@ public class FuttoboruGameEngine {
         // G-09: every club's training day (week plan or week away, condition, training injuries, AI weeks away)
         // RF-02: training takes its context from the session (no static lookups inside engine/training)
         step("training", () -> com.rndmodgames.futtoboru.engine.training.Training.daily(trainingContext(), newDate));
+        // CLUB-RENAME-LIVE: a dated rename falling today takes effect (first of the month), news or a letter
+        step("clubs.renames", () -> com.rndmodgames.futtoboru.engine.club.ClubRenames.daily(
+                gameInstance.getCurrentGame(), gameInstance.getSession().database() != null
+                        ? gameInstance.getSession().database().getGameData() : null,
+                newDate, messageManager::deliverMessage));
         // TRN-01/02: trainers given notice, applicants arriving, men engaged; an AI club may change its trainer
         step("trainer.hiring", () -> com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.daily(
                 gameInstance.getCurrentGame(), newDate, gameInstance.random()));

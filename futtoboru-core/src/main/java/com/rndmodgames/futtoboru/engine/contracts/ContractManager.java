@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ContractType;
 import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
@@ -1582,7 +1583,7 @@ public class ContractManager {
         RandomSource rng = root.fork("contracts:local:" + season + ":" + club.getId() + ":" + n);
         Country country = club.getCountry();
         if (country == null) {
-            country = DatabaseLoader.getInstance().getCountryByDataId("england");
+            country = DatabaseLoader.getInstance().getCountryByDataId(CountryContext.economyDefault());
         }
         Regens.Pick regen = door == null || country == null ? null
                 : door.roll(country.getDataId(), null, need == null ? null : pos -> Regens.onLine(pos, need), season,
@@ -1794,8 +1795,8 @@ public class ContractManager {
                 .toLocalDate()));
     }
 
-    /** FIX-ARG-LONG: the first season of the AFA's professional league (Liga Argentina de Football, 1931) */
-    public static final int AFA_PROFESSIONAL_FROM = 1931;
+    /** FIX-ARG-LONG: the era flag of the AFA's professional league (Liga Argentina de Football, 1931), dated in events.json (DC-04a) */
+    public static final String PROFESSIONAL_FLAG = "league.professionalLeague";
 
     /**
      * FIX-ARG-LONG (D31): true for an Argentine club from the professional era (1931 on): its engagements follow the
@@ -1805,8 +1806,8 @@ public class ContractManager {
      * The 1891 and 1893 careers (amateur, before 1931) and every other country are unchanged (placeholder, D30).
      */
     static boolean afaProfessional(Club club, int season) {
-        return club != null && club.getCountry() != null && "argentina".equals(club.getCountry().getDataId())
-                && season >= AFA_PROFESSIONAL_FROM;
+        return club != null && com.rndmodgames.futtoboru.engine.era.EraRules.on(java.time.LocalDate.ofYearDay(season, 1),
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), PROFESSIONAL_FLAG);
     }
 
     /**

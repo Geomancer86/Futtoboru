@@ -87,7 +87,7 @@ public final class WageCap {
     }
 
     private static BigDecimal resolve(EraProfile profile, LocalDate day) {
-        TransferMarkets.Market market = TransferMarkets.england(day);
+        TransferMarkets.Market market = TransferMarkets.defaultMarket(day);
         String param = market.wageCapParam();
         if (param == null) {
             return NONE;

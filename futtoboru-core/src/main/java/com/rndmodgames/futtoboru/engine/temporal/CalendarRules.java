@@ -288,6 +288,19 @@ public final class CalendarRules {
         byCountry = m;
     }
 
+    /** D80 DC-03a2: the countries whose calendar is the seasons' own {@code calendar} block (England: a shell entry in data) */
+    private static volatile java.util.Set<String> baseCountries = java.util.Set.of();
+
+    /** DatabaseLoader: the countries a season record's shell {@code countryCalendars} entry names as the base calendar's */
+    public static void installBase(java.util.Set<String> countries) {
+        baseCountries = countries == null ? java.util.Set.of() : java.util.Set.copyOf(countries);
+    }
+
+    /** D80 DC-03a2: true when the data names this country's calendar as the seasons' base {@code calendar} (England) */
+    public static boolean isBase(String countryDataId) {
+        return countryDataId != null && baseCountries.contains(countryDataId);
+    }
+
     /** LOAD-02: true when the game data gives the season starting in {@code startYear} a calendar of its own */
     public static boolean declares(int startYear) {
         return bySeason.containsKey(startYear);
@@ -371,7 +384,7 @@ public final class CalendarRules {
         DayRule closes = DEFAULTS.leagueCloses;
         DayOfWeek midweek = DEFAULTS.midweek;
         List<MonthDay> noMatch = DEFAULTS.noLeagueOn;
-        MonthDay founding = DEFAULTS.founding;
+        MonthDay founding = null; // D80 DC-03a2: the league block says it (`founding`); no code date for a data game
         List<MonthDay> extra = new ArrayList<>();
         MonthDay breakFrom = null;
         MonthDay breakTo = null;

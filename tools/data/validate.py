@@ -483,6 +483,8 @@ SPECS = {
                "start": ("datetime", True), "sources": ("strs", True), "countries": ("refs:country", True),
                "editions": ("list:edition", True), "calendar": ("obj:calendar", False),
                "countryCalendars": ("list:calendar", False),
+               # DC-04b: a calendar-year start that ticks the other countries reads their companion seasons (was year >= 1946)
+               "companions": ("bool", False),
                # W65-11 (WORLD_1965 Q8): the world pack decides each country's tier (country id -> T1..T4)
                "countryTiers": ("countrytiers", False),
                # START-89b: men free on the start day (released at the retained lists)
@@ -769,6 +771,8 @@ SPECS = {
                         # TRF-10: may a man of this body sign abroad (AGE with exitAge); a body outside FIFA
                         "exitAllowed": ("enum:exit_allowed", False), "exitAge": ("int", False),
                         "outsideFifa": ("bool", False),
+                        # DC-03b: the one default market, read by a country without a row of its own
+                        "default": ("bool", False),
                         # TRF-12: the most foreign players a club may field in one team sheet (absent = no limit)
                         "foreignOnField": ("int", False),
                         # TRF-13: how deep professionalism reaches while two bodies run the game (absent = 0, all)
@@ -2691,8 +2695,9 @@ def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
         deadline = r.get("deadline")
         if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
             rep.error(f"{w}.deadline", "must be MM-DD")
-    if data and "england" not in countries:
-        rep.error(where, "`england` (the default market) has no row")
+    defaults = [r for r, _w in recs(data, where) if r.get("default")]
+    if data and len(defaults) != 1:  # DC-03b: the default market is data, not a country name in the code
+        rep.error(where, f"exactly one row must carry `default: true` (the default market), found {len(defaults)}")
 
 
 def check_currency_rules(rec: dict, spec_name: str, where: str, rep: Report):
@@ -2959,7 +2964,8 @@ def check_press_papers(data, where: str, rep: Report):
                 for p in v:
                     if isinstance(p, str) and re.search(r"\{(?![0-3]\})", p):
                         rep.error(f"{w}.{k}", f"`{p}`: only {{0}}..{{3}} may be used")
-    if isinstance(data, list) and data and fallbacks != 1:
+    # DC-03c: England's papers name their country; the default press is the first paper's country (own check below)
+    if isinstance(data, list) and data and fallbacks != 1 and not (isinstance(data[0], dict) and data[0].get("country")):
         rep.error(where, f"exactly one paper must have no `regions` (the fallback), found {fallbacks}")
     for country, n in own.items():
         if n < 1:

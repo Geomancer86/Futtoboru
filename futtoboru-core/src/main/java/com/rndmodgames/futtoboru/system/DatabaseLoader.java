@@ -989,6 +989,7 @@ public class DatabaseLoader {
                 new HashMap<>();
         Map<String, java.util.NavigableMap<Integer, com.rndmodgames.futtoboru.engine.cup.NeutralVenues.Rules>> neutral =
                 new HashMap<>();
+        java.util.Set<String> base = new java.util.HashSet<>();
         Map<String, Integer[]> earliest = new HashMap<>(); // PACK-91: country -> {first key, its start day's season}
         for (DataRecord r : data.all(GameData.SEASON)) {
             int startYear = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.defaultStartYearOf(
@@ -1006,6 +1007,7 @@ public class DatabaseLoader {
                     continue; // unknown country (reported by GameData)
                 }
                 if (shellCalendar(c)) {
+                    base.add(country); // D80 DC-03a2: England's explicit entry: its calendar is the seasons' own block
                     // START65-09: an entry with no rules of its own (the 1965-66 England shell, notes only) is no own
                     // calendar: read as one it took the code defaults, FA Cup included, and moved the FA Cup of every
                     // English career (an 1888 start too) onto a country calendar (NationalCups.ownCalendar)
@@ -1042,6 +1044,7 @@ public class DatabaseLoader {
             own.putIfAbsent(first[1], own.get(first[0]));
         });
         com.rndmodgames.futtoboru.engine.temporal.CalendarRules.install(calendars, countryCalendars);
+        com.rndmodgames.futtoboru.engine.temporal.CalendarRules.installBase(base);
         com.rndmodgames.futtoboru.engine.cup.NeutralVenues.install(neutral);
         useContractYear(data);
         Log.info(Log.DATA_LOADING, "Season calendars: " + calendars.keySet() + "; neutral grounds: " + neutral.keySet());
@@ -1555,8 +1558,6 @@ public class DatabaseLoader {
         }
     }
 
-    /** FIX-ARG65-WORLD (placeholder, D30): companion seasons are read for calendar-year starts from this year on */
-    private static final int COMPANION_FROM_YEAR = 1946;
     /** FIX-ARG65-WORLD: a companion season starts within this many days of the career's start */
     private static final long COMPANION_REACH_DAYS = 366;
 
@@ -1569,7 +1570,7 @@ public class DatabaseLoader {
      */
     private void loadCompanions(GameData data, Season start, IdAllocator dataIds, RandomSource rng) {
         DataRecord startRecord = data.get(GameData.SEASON, start.getDataId());
-        if (startRecord == null || start.getStartDate().getYear() < COMPANION_FROM_YEAR
+        if (startRecord == null || !startRecord.bool("companions", false)
                 || !isCalendarYearRecord(startRecord)) {
             return;
         }
@@ -2303,7 +2304,8 @@ public class DatabaseLoader {
             // FIX-STOKE: reserves on expenses, a League club's wages within what its ground takes (no draw)
             boolean league = leagueClubs.contains(club.getDataId());
             if (sq.has("wageBill")) { // START65-09: the squad's own yearly bill (1965-66 pack) sets its wages
-                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fitToBill(club, band, sq.decimal("wageBill"));
+                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fitToBill(club, band,
+                        billInPounds(data, club, sq.ref("currency"), sq.decimal("wageBill"), start.toLocalDate()));
             } else {
                 com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fit(club, band,
                         com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear),
@@ -2703,6 +2705,21 @@ public class DatabaseLoader {
     /** @return a Club by data id (aliases followed) or null */
     public Club getClubByDataId(String dataId) {
         return clubsByDataId.get(canonical(GameData.CLUB, dataId));
+    }
+
+    /**
+     * FIX-START-TERMS-MN (D31): a start squad's yearly wage bill in engine pounds. Contracts are fitted in pounds and
+     * {@code BookMoney.assign} turns them into the club's money once; a bill the pack states in its own money (m$n)
+     * is divided by that money's rate first, so it is converted once and not twice. Pounds (or no rate) unchanged.
+     */
+    public static java.math.BigDecimal billInPounds(GameData data, Club club, String currency, java.math.BigDecimal bill,
+            java.time.LocalDate day) {
+        if (bill == null || currency == null || club.getCountry() == null) {
+            return bill;
+        }
+        java.math.BigDecimal rate = com.rndmodgames.futtoboru.engine.finances.BookMoney
+                .perPound(club.getCountry().getDataId(), currency, data, day);
+        return rate == null ? bill : bill.divide(rate, 6, java.math.RoundingMode.HALF_UP);
     }
 
     /** ARG65-08: the books the loaded pack's squads state in their own money, by club data id */

@@ -34,7 +34,8 @@
       "minutes": 90,
       "addedTime": false,
       "handballIntentOnly": false,
-      "benchOrders": 0
+      "benchOrders": 0,
+      "cardsInLaws": false
     },
     "ball": {
       "radiusM": 0.111,
@@ -88,7 +89,20 @@
       "averageSeasons": 0,
       "foreignOnField": 0,
       "reelection": "VOTE",
-      "foreignSigningsAllowed": true
+      "foreignSigningsAllowed": true,
+      "modernPoints": false,
+      "fifaMembers": false,
+      "decimalPounds": false,
+      "membersBallot": false,
+      "professionalLeague": false,
+      "strikeFrom": "1948-11-01",
+      "strikeTo": "1949-06-01",
+      "outlawAmnestyFrom": "1954-10-15",
+      "postwarFrom": "1946-07-01",
+      "modernWordsFrom": "1965-07-01",
+      "modernBookFromSeason": 1958,
+      "ballTrainingFromYear": 1895,
+      "groundDisputeYear": 1891
     },
     "tie": {
       "decider": "REPLAY"
