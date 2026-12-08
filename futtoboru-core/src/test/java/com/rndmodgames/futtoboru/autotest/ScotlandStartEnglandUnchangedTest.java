@@ -39,7 +39,10 @@ class ScotlandStartEnglandUnchangedTest extends BaseTest {
     // move it: develop drift only. Develop 3ce6e7ccc already gave 22a627c0e6a83b95/128/128 (moved after DC-04a 31f4b1c97);
     // batch 29's GAPS-1 merge (a3e62de02: youth-minded managers lean young in AiOffers, AI-to-AI transfers, H-10a/GP-02
     // with it) gives a70ddaf2ba87a011/129/129 (bisected on first-parent develop); start and fixtures digests unchanged
-    static final String PLAYED_DIGEST = "a70ddaf2ba87a011/129/129";
+    // FIX-START-HOLIDAY re-pin (was a70ddaf2ba87a011/129/129): close-season days before the desk day are lighter (instant
+    // results, no open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened), so the pre-season
+    // AI market that GAPS-1 had moved no longer runs before the desk day
+    static final String PLAYED_DIGEST = "6ca8695ec85a9cde/128/128";
     static final String FIXTURES_DIGEST = "a556eb7bf3c3a148/132";
 
     @AfterAll
