@@ -376,47 +376,23 @@ public final class Leagues {
         }
         for (League other : all(game)) {
             if (other != league) {
-                leave(other, club);
-                leaveUnstartedSeason(game, other, club);
-            }
-        }
-    }
-
-    /**
-     * FIX-L1892 (D31): a club that moves on after its old league has already drawn up its next season (the Alliance
-     * meets and rolls over in April; the Second Division elects one of its clubs in May) is struck from that season
-     * before it starts: off its list of clubs, its fixtures in it dropped from every club's list (the others have a
-     * bye that day), so the old league never plays a club now in another. A season the club has played in is left
-     * as it is (its record stands).
-     */
-    static void leaveUnstartedSeason(SaveGame game, League league, Club club) {
-        if (game == null || league == null || league.getEditions() == null || league.getEditions().isEmpty()) {
-            return;
-        }
-        com.rndmodgames.futtoboru.data.CompetitionEdition ed = league.getEditions().get(league.getEditions().size() - 1);
-        Long id = club.getId();
-        if (ed == null || ed.getId() == null || !ed.getFinalStandings().isEmpty()
-                || ed.getParticipantClubsIds() == null || !ed.getParticipantClubsIds().contains(id)) {
-            return;
-        }
-        for (com.rndmodgames.futtoboru.data.Match m : club.getScheduledMatches()) {
-            if (m != null && ed.getId().equals(m.getCompetitionEditionId()) && Boolean.TRUE.equals(m.getIsPlayed())) {
-                return; // it has played in this season
-            }
-        }
-        ed.getParticipantClubsIds().remove(id);
-        ed.setParticipantClubs(ed.getParticipantClubsIds().size());
-        for (Club c : game.getAllClubs()) {
-            if (c != null && c.getScheduledMatches() != null) {
-                c.getScheduledMatches().removeIf(m -> m != null && ed.getId().equals(m.getCompetitionEditionId())
-                        && !Boolean.TRUE.equals(m.getIsPlayed())
-                        && (id.equals(m.getHomeClubId()) || id.equals(m.getAwayClubId())));
+                leave(game, other, club);
             }
         }
     }
 
     /** The club leaves the league (and stops playing in it). @return true when it was listed */
     public static boolean leave(League league, Club club) {
+        return leave(null, league, club);
+    }
+
+    /**
+     * The one leave path (FIX-SECTION-VOTE, FIX-L1892, D31): the club comes off the league's list and, when it was
+     * listed or still sits in one of the league's unfinished seasons (the old league drew up its next season before
+     * the club was elected away), {@link #expunge}s it. {@code game} (may be null) lets the expunge reach opponents
+     * that are no longer the league's members.
+     */
+    public static boolean leave(SaveGame game, League league, Club club) {
         if (league == null || club == null || club.getId() == null || league.getLeagueClubs() == null) {
             return false;
         }
@@ -425,35 +401,52 @@ public final class Leagues {
         if (club.getCurrentLeague() == league) {
             club.setCurrentLeague(null);
         }
-        if (removed) {
-            expunge(league, club);
+        if (removed || seatedInUnfinished(league, id)) {
+            expunge(game, league, club);
         }
         return removed;
     }
 
+    static int expunge(League league, Club club) {
+        return expunge(null, league, club);
+    }
+
     /**
      * FIX-SECTION-VOTE (D31): a club that leaves a league takes its unplayed fixtures in it along (they are expunged
-     * from both sides' lists) and leaves the league's unfinished seasons (participants and sections), so the tables
-     * and the season's completion count the same clubs and no orphan fixture is left to play. Its played games stay
-     * on the record. AI and player clubs alike.
+     * from both sides' lists: a league match against one of the league's clubs, or any fixture of one of the league's
+     * unfinished seasons, FIX-L1892) and leaves the league's unfinished seasons (participants and sections), so the
+     * tables and the season's completion count the same clubs and no orphan fixture is left to play. A season the
+     * club has already played in keeps it seated (its record stands, FIX-L1892). AI and player clubs alike.
      */
-    static int expunge(League league, Club club) {
+    static int expunge(SaveGame game, League league, Club club) {
         int gone = 0;
         Long id = club.getId();
+        java.util.Set<Long> unfinished = new java.util.HashSet<>();
+        if (league.getEditions() != null) {
+            for (CompetitionEdition e : league.getEditions()) {
+                if (e != null && e.getId() != null && e.getFinalStandings().isEmpty()) {
+                    unfinished.add(e.getId());
+                }
+            }
+        }
         if (club.getScheduledMatches() != null) {
             for (Match m : new ArrayList<>(club.getScheduledMatches())) {
-                if (m == null || Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchType() == null
-                        || m.getMatchType() != Match.LEAGUE_MATCH) {
+                if (m == null || Boolean.TRUE.equals(m.getIsPlayed())) {
                     continue;
                 }
                 Long otherId = id.equals(m.getHomeClubId()) ? m.getAwayClubId()
                         : id.equals(m.getAwayClubId()) ? m.getHomeClubId() : null;
                 Club other = memberById(league, otherId);
-                if (other == null) {
+                boolean ofLeague = other != null && m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH;
+                boolean ofSeason = m.getCompetitionEditionId() != null && unfinished.contains(m.getCompetitionEditionId());
+                if (!ofLeague && !ofSeason) {
                     continue; // not a fixture of this league (the club's other league, or a stale entry)
                 }
+                if (other == null && game != null && otherId != null) {
+                    other = game.getClubById(otherId);
+                }
                 club.getScheduledMatches().remove(m);
-                if (other.getScheduledMatches() != null) {
+                if (other != null && other.getScheduledMatches() != null) {
                     other.getScheduledMatches().remove(m);
                 }
                 gone++;
@@ -461,7 +454,7 @@ public final class Leagues {
         }
         if (league.getEditions() != null) {
             for (CompetitionEdition e : league.getEditions()) {
-                if (e == null || !e.getFinalStandings().isEmpty()) {
+                if (e == null || !e.getFinalStandings().isEmpty() || playedIn(club, e)) {
                     continue;
                 }
                 if (e.getParticipantClubsIds() != null && e.getParticipantClubsIds().remove(id)) {
@@ -475,6 +468,36 @@ public final class Leagues {
             }
         }
         return gone;
+    }
+
+    /** FIX-L1892: the club still sits in one of the league's unfinished seasons */
+    private static boolean seatedInUnfinished(League league, Long id) {
+        if (league.getEditions() != null) {
+            for (CompetitionEdition e : league.getEditions()) {
+                if (e != null && e.getFinalStandings().isEmpty() && e.getParticipantClubsIds() != null
+                        && e.getParticipantClubsIds().contains(id)) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    /** FIX-L1892: the club has played a match of this season (its record there stands) */
+    private static boolean playedIn(Club club, CompetitionEdition e) {
+        if (e.getId() == null) {
+            return false;
+        }
+        for (List<Match> list : java.util.Arrays.asList(club.getScheduledMatches(), club.getPlayedMatches())) {
+            if (list != null) {
+                for (Match m : list) {
+                    if (m != null && e.getId().equals(m.getCompetitionEditionId()) && Boolean.TRUE.equals(m.getIsPlayed())) {
+                        return true;
+                    }
+                }
+            }
+        }
+        return false;
     }
 
     private static Club memberById(League league, Long id) {
