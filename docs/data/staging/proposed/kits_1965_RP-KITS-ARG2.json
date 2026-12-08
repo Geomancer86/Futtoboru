@@ -84,18 +84,6 @@
     "note": "IDENTITY: the pack/staging id club-atletico-defensores-unidos is the Zárate club (staging clubs.json notes R-357: Zárate; 1966 season list reuses that id). Page: 'Tiene su sede en la ciudad de Zárate, en la Provincia de Buenos Aires.' Liga Zarateña to 1965, AFA debut 1966. Early history: colour adopted by influence of Carlos Molina (undated)."
   },
   {
-    "club": "club-atletico-defensores-unidos",
-    "shirt": "celeste, bordes blancos",
-    "shorts": null,
-    "socks": null,
-    "pattern": "edges (RSSSF)",
-    "era": "current (RSSSF page 'last updated 14 Mar 2026'; no 1965 date printed)",
-    "quote": "Defensores Unidos Zárate, Bs. As. sky blue, white edges white sky blue (RSSSF, via summariser)",
-    "source": "https://rsssf.org/colours/argentina.html",
-    "confidence": "low",
-    "note": "Agrees with the es.wikipedia row; kept as a second source."
-  },
-  {
     "club": "club-atletico-union-santa-fe",
     "shirt": "rojiblanca, rayas verticales (bastones)",
     "shorts": null,
@@ -106,18 +94,6 @@
     "source": "https://es.wikipedia.org/wiki/Historia_del_Uniforme_del_Club_Atl%C3%A9tico_Uni%C3%B3n_(Santa_Fe)",
     "confidence": "medium",
     "note": "DATED SOURCE FOR 1965 (record only): 'Historia del Uniforme' page. Its 1960-63, 1964, 1965, 1966 ... entries are image-only (no text); supplier table '1962-1966 Casa García', '1967-1970 Mondo Giovanne'. Page says red and white vertical stripes since 1907 with 1978 the only non-striped home shirt; summariser read chars 0-100000 of 251168. Search snippet (not fetched): first kits were white with black cuffs (1907). The first-pass row 'camisa blanca, pantalón y medias negras' is not supported by this page."
-  },
-  {
-    "club": "club-atletico-union-santa-fe",
-    "shirt": "roja y blanca, rayas",
-    "shorts": null,
-    "socks": null,
-    "pattern": "stripes (RSSSF)",
-    "era": "current (RSSSF page 'last updated 14 Mar 2026'; no 1965 date printed)",
-    "quote": "Unión Santa Fe, Santa Fe red & white stripes blue red (RSSSF, via summariser)",
-    "source": "https://rsssf.org/colours/argentina.html",
-    "confidence": "low",
-    "note": "Agrees with es.wikipedia history; second source kept."
   },
   {
     "club": "club-tristan-suarez",

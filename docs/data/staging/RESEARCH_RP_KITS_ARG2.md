@@ -17,3 +17,10 @@ Output: `proposed/kits_1965_RP-KITS-ARG2.json` (RP-KITS-ARG row shape plus an op
 
 ## Counts
 Neutral targets: 9 untried -> 6 rows, 3 searched no text; 18 dead -> 14 rows, 4 searched no usable text. Plus Defensores Unidos (2), Union (2), Atlas (1). Rows with colours: 21 of 25; era dated 1965-ish: none (all current, undated, or founding-year).
+
+## Fold (RP-KITS-ARG2, 2026-12-08)
+- `incoming/RP-KITS-ARG2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/kits_1965_RP-KITS-ARG2.json`: 23 new, 0 identical, 2 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/kits_1965_RP-KITS-ARG2.json: `club-atletico-defensores-unidos` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/kits_1965_RP-KITS-ARG2.json: `club-atletico-union-santa-fe` differs from the top-level record (top-level kept, sources/notes merged)
