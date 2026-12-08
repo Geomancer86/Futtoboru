@@ -745,6 +745,22 @@
       "confidence": "placeholder",
       "sources": [],
       "note": "VIEW-ADVERTS-2: low advertising boards round the pitch between the touchlines and goal lines and the crowd, made-up brands only (gfx/adverts.json); gaps at the benches, photographers and the tunnel; share = how many board bays are filled. None before 1960 (1888 rule: no boards). Placeholder (D30)"
+    },
+    {
+      "id": "tv-gantry",
+      "effect": "tv-gantry",
+      "from": "1964-08-22",
+      "to": null,
+      "region": [
+        "england"
+      ],
+      "event": null,
+      "share": [[1964,0.3],[1966,0.4],[1975,0.9]],
+      "rarity": "sparse",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "VIEW-GANTRY: a camera gantry on the main stand roof (a scaffold tower where there is no covered main stand) from the first Match of the Day (BBC, 22 Aug 1964); share = base chance, scaled by ground capacity and big ties in TvGantry. Years and curve placeholder (D30)"
     }
   ]
 }
