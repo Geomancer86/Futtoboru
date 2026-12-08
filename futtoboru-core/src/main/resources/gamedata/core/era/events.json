@@ -2941,6 +2941,52 @@
     "notes": "ER65-03 (D73): from 1965-66 a Football League side names one substitute, who may replace an injured man. The first came on on the opening day, 21 August 1965: Keith Peacock of Charlton Athletic for the injured goalkeeper Mick Rose at Bolton (Keith Peacock page). The injury-only wording is from the gap analysis (verify). Scoped to the League family (the Third Divisions and later the Fourth); the FA Cup, the European cups and the World Cup keep 0."
   },
   {
+    "id": "league-1965-cup-one-substitute-injury",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1965-08-21",
+    "effective": "1965-08-21",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "INJURY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.league-1965-cup-one-substitute-injury"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+    ],
+    "notes": "RUL-01 (Council FUT-05, D30 placeholder): the League Cup follows the League's one injury substitute from the League's own first day, 21 August 1965 (league-1965-one-substitute-injury); no source found that dates the Cup's own first substitute. Number 12 as the League."
+  },
+  {
     "id": "figc-1965-injured-keeper",
     "kind": "rule",
     "authority": "press",
@@ -3093,6 +3139,102 @@
       "https://en.wikipedia.org/wiki/Archie_Gemmill"
     ],
     "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): Scottish football names one substitute from 1966-67: Archie Gemmill (St Mirren) came on for Jim Clunie on 13 August 1966 in a League Cup tie at Shawfield, 'the first tactical substitute in Scottish football history' (Archie Gemmill page). 1965-66 had none (Q3). The reason ANY follows 'tactical' (verify whether injury-only came first); the Scottish Cup taking it the same season and the number 12 are placeholders. The Scottish League Cup has no competition id yet: add it here when COMPETITIONS_V2 does."
+  },
+  {
+    "id": "sfl-1966-league-cup-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1966-08-13",
+    "effective": "1966-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1966-league-cup-substitute"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Gemmill"
+    ],
+    "notes": "RUL-01 (Council FUT-05): the Scottish League Cup names one substitute from 13 August 1966, the day of the first one: Archie Gemmill for Jim Clunie in a League Cup tie at Shawfield (Archie Gemmill page). The date is sourced; the reason ANY and number 12 follow sfl-1966-one-substitute (placeholders)."
+  },
+  {
+    "id": "sfl-1966-second-division-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1966-08-13",
+    "effective": "1966-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league-second"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1966-second-division-substitute"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Gemmill"
+    ],
+    "notes": "RUL-01 (D30 placeholder): the Second Division takes the one substitute with the First Division and the League Cup from 1966-67 (sfl-1966-one-substitute); no source dates a Second Division one separately."
   },
   {
     "id": "league-1966-loans",
@@ -3317,6 +3459,36 @@
       "https://en.wikipedia.org/wiki/1967%E2%80%9368_Scottish_Division_Two"
     ],
     "notes": "ER66-08 (Q-ER66-3): winding-up order 7 June 1967 (Lord Fraser, Court of Session; a builder's petition of over 2,000 pounds, liabilities 40,000 pounds over liquid assets); the Scottish League announced on 26 June that the club's membership had ceased. Third Lanark finished 11th of 20 in Division Two 1966-67 (34 points), so the fold is between seasons, not mid-season (the ERA_RULES page's 'Division 1 mid-season' was wrong); no replacement: 1967-68 Division Two had 19 clubs. New op `clubOps[].op = club.dissolved` (ends a club on its effective day; any club id). PLACEHOLDER (D30): the rescue letter day (3 April 1967) and cost (40,000 pounds, the sourced liabilities over assets; never less than the books' debt plus 1,000) are game numbers, not history: Wikipedia names only a later purchase of the company name."
+  },
+  {
+    "id": "league-1967-cup-substitute-any-reason",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1967-08-19",
+    "effective": "1967-08-19",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      }
+    ],
+    "message": {
+      "key": "era.league-1967-cup-substitute-any-reason"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "notes": "RUL-01 (D30 placeholder): the League Cup's substitute may replace a man for any reason from the day the League's does (league-1966-substitute-any-reason)."
   },
   {
     "id": "league-1966-substitute-any-reason",
