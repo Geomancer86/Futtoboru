@@ -1,0 +1,22 @@
+{
+  "batch": "RP-ARG65DT",
+  "season": "1965",
+  "source_batch": "RP-ARG65M",
+  "source": "es.wikipedia.org coach article, fetched once; values as printed",
+  "identities": [
+    {
+      "printed": "Víctor Hugo Bagnulo",
+      "role": "manager",
+      "pack_person_id": "victor-hugo-bagnulo-u",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/Hugo_Bagnulo",
+      "full_name": "Víctor Hugo Bagnulo Fernández",
+      "birth_date": "1915-07-23",
+      "birthplace": "Montevideo, Uruguay",
+      "position": "manager",
+      "club_span_quoted": "coaching table: Rosario Central (Argentina) 1965",
+      "birth_dates_seen": ["1915-07-23 (article text)", "1916 (category tag Nacidos en 1916, year only)"],
+      "note": "text prints 23 July 1915; only the category tag says 1916 (year only, no full date); pack anchor already ties him to Rosario Central from 1965-06-27"
+    }
+  ]
+}
