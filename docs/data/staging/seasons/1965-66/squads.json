@@ -5,7 +5,6 @@
       "gordon-west-1943",
       "tommy-wright-1944",
       "ray-wilson-1934",
-      "jim-gabriel-1865",
       "brian-labone-1940",
       "brian-harris-1935",
       "alex-scott-1936",
@@ -13,7 +12,7 @@
       "colin-harvey-1944",
       "derek-temple-1938",
       "fred-pickering-1941",
-      "jimmy-gabriel-1865",
+      "jimmy-gabriel-1940",
       "john-hurst-1947",
       "sandy-brown-everton-1865",
       "johnny-morrissey-1940",
@@ -27,7 +26,8 @@
       "derek-smith-1865",
       "gerry-glover-1865",
       "frank-darcy-1865",
-      "george-heslop-1865"
+      "george-heslop-1865",
+      "graham-muir-1945"
     ],
     "ground": "goodison-park",
     "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm GOLDEN65-FIX-ENG: mike-trebilcock-1944 moved to plymouth-argyle for the opening day (his transfer anchor dates the move: 31 Dec 1965 to Everton).",
@@ -39,6 +39,17 @@
       "fred-pickering-1941": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Fred_Pickering"
+      },
+      "graham-muir-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "graham-muir-1945": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     }
   },
@@ -12178,7 +12189,6 @@
       "billy-lamont-1865",
       "sam-forrest-1865-2",
       "pat-holton-1865",
-      "andrew-bowman-1865",
       "jim-small-1865",
       "robert-mccann-1865",
       "david-currie-1865",
@@ -12193,7 +12203,8 @@
       "billy-miller-1939",
       "willie-gowans-1943",
       "ron-penman-1935",
-      "bobby-gilzean-1936"
+      "bobby-gilzean-1936",
+      "pat-craig-1945"
     ],
     "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Hamilton_Academical_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08 replace generated fillers.",
     "ground": "hamilton-academical-ground-1965",
@@ -12212,6 +12223,10 @@
       },
       "bobby-gilzean-1936": {
         "position": "full-back",
+        "source": "placeholder"
+      },
+      "pat-craig-1945": {
+        "position": "wing-half",
         "source": "placeholder"
       }
     },
@@ -12232,6 +12247,11 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bobby-gilzean-1936": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pat-craig-1945": {
         "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"

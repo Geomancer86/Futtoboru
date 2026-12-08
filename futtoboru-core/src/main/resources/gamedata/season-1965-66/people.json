@@ -2423,18 +2423,6 @@
     "notes": "RP-02: birth 1941-11-11 as printed by the StatsCrew 1965-66 Newcastle United roster page (birthplace Chepstow, Wales); name as printed there. Country is the birthplace country (nationality not read)."
   },
   {
-    "id": "andrew-bowman-u",
-    "firstName": "Andrew",
-    "lastName": "Bowman",
-    "born": "1939-08-21",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
-    ],
-    "notes": "SQ6566-DATA (RP-H08): 'Andrew Bowman' named for hamilton-academical in 1965-66. Evidence: named in the hamilton-academical line-up on londonhearts in: 1965-08-25. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hamilton-academical Andrew Bowman} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder andrew-bowman-1865."
-  },
-  {
     "id": "andrew-johnston-michie-u",
     "firstName": "Andrew Johnston",
     "lastName": "Michie",
@@ -2504,9 +2492,10 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q4760453",
-      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final",
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "R-171: birth 1934-03-07 from Wikidata Q4760453 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-171: birth 1934-03-07 from Wikidata Q4760453 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). FIX-GABRIEL: same man as andrew-bowman-1865 (Andy Bowman (Wikidata Q4760453, born 1934-03-07) and the line-up name Andrew Bowman are one man: Andy is the nickname of Andrew, both stand in the same Hamilton Academical squad, no source gives a second Bowman (the line-up record carried only the staging placeholder year).) The record andrew-bowman-1865 is merged into this one."
   },
   {
     "id": "andy-boyd-1929",
@@ -16441,6 +16430,19 @@
     "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales). ENG65D1: upgraded from the line-up record graham-moore-1865: his own article https://en.wikipedia.org/wiki/Graham_Moore_(footballer) prints born 1941-03-07 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
+    "id": "graham-muir-1945",
+    "firstName": "Graham",
+    "lastName": "Muir",
+    "born": "1945-10-09",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
+    ],
+    "notes": "Generated filler for everton 1965-66 (FIX-GABRIEL, tools/data/fill_sq6566_squads.py: refills the slot of a merged twin): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 89.1 (START65-02)."
+  },
+  {
     "id": "graham-neale-1938",
     "firstName": "Graham",
     "lastName": "Neale",
@@ -19193,20 +19195,6 @@
     "notes": "R-182: birth 1937-11-23, birthplace Clitheroe from Wikidata Q8995251 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
   },
   {
-    "id": "jim-gabriel-1940",
-    "firstName": "Jim",
-    "lastName": "Gabriel",
-    "born": "1940-10-10",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.londonhearts.com/scotland/games/19601022.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
-      "https://www.wikidata.org/wiki/Q676161"
-    ],
-    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Everton). Named in: press-1960-1022-wales-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
-  },
-  {
     "id": "jim-gardner-1947",
     "firstName": "Jim",
     "lastName": "Gardner",
@@ -20068,16 +20056,20 @@
     "notes": "RP-05b: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
   },
   {
-    "id": "jimmy-gabriel-u",
+    "id": "jimmy-gabriel-1940",
     "firstName": "Jimmy",
     "lastName": "Gabriel",
-    "born": "1942-09-10",
-    "country": "england",
-    "confidence": "placeholder",
+    "born": "1940-10-10",
+    "country": "scotland",
+    "confidence": "unverified",
     "sources": [
-      "http://www.evertonresults.com/196566summary.htm"
+      "https://en.wikipedia.org/wiki/Jimmy_Gabriel",
+      "http://www.evertonresults.com/196566summary.htm",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
+      "https://www.wikidata.org/wiki/Q676161"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default. FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder jimmy-gabriel-1865."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default. FIX-GABRIEL: same man as jim-gabriel-1865 (Jim Gabriel (Wikidata Q676161, born 1940-10-10, Dundee; Everton, Southampton, Scotland) and the squad-table Jimmy Gabriel are one man: the Everton wing-half of the 1966 FA Cup final; his own article prints born 1940-10-10 (ENG65D2).) The record jim-gabriel-1865 is merged into this one. ENG65D2: upgraded from the line-up record jimmy-gabriel-1865: his own article https://en.wikipedia.org/wiki/Jimmy_Gabriel prints born 1940-10-10 (infobox and lead agree) and he is in the everton squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Everton 1960-1967 (256 apps, (33) goals; span covers 1965-66; honours list FA Cup \"1965-66\"; article prose gives 304 games/37 goals, table and text disagree); no 1965-66 season figures printed."
   },
   {
     "id": "jimmy-gillies-1912",
@@ -27863,6 +27855,19 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for crystal-palace 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 69.5 (START65-02)."
+  },
+  {
+    "id": "pat-craig-1945",
+    "firstName": "Pat",
+    "lastName": "Craig",
+    "born": "1945-12-28",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
+    ],
+    "notes": "Generated filler for hamilton-academical 1965-66 (FIX-GABRIEL, tools/data/fill_sq6566_squads.py: refills the slot of a merged twin): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 24.2 (START65-02)."
   },
   {
     "id": "pat-dunne-1943",

@@ -21426,5 +21426,37 @@
     ],
     "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (st-mirren) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1933-09-04); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Jim_Clunie, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
     "applied": true
+  },
+  {
+    "keep": "jimmy-gabriel-1865",
+    "drop": "jim-gabriel-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Gabriel",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237"
+    ],
+    "applied": true,
+    "notes": "FIX-GABRIEL: same man standing twice in the everton squad of 1965-66 under a nickname pair; Jim Gabriel (Wikidata Q676161, born 1940-10-10, Dundee; Everton, Southampton, Scotland) and the squad-table Jimmy Gabriel are one man: the Everton wing-half of the 1966 FA Cup final; his own article prints born 1940-10-10 (ENG65D2)."
+  },
+  {
+    "keep": "andy-bowman-1934",
+    "drop": "andrew-bowman-1865",
+    "confidence": "certain",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+    ],
+    "applied": true,
+    "notes": "FIX-GABRIEL: same man standing twice in the hamilton-academical squad of 1965-66 under a nickname pair; Andy Bowman (Wikidata Q4760453, born 1934-03-07) and the line-up name Andrew Bowman are one man: Andy is the nickname of Andrew, both stand in the same Hamilton Academical squad, no source gives a second Bowman (the line-up record carried only the staging placeholder year)."
+  },
+  {
+    "keep": "jimmy-gabriel-1940",
+    "drop": "jimmy-gabriel-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Gabriel"
+    ],
+    "applied": true,
+    "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1940-10-10 from his own article, the id takes the year."
   }
 ]

@@ -32,6 +32,8 @@ sys.path.insert(0, str(HERE))
 import fill_arg65  # noqa: E402
 import fill_arg65_people as fa  # noqa: E402
 import fill_squad  # noqa: E402
+import fill_start65_squads as f65  # noqa: E402
+import name_pool as names  # noqa: E402
 import gen_fill  # noqa: E402
 import promote_season  # noqa: E402
 import staging as st  # noqa: E402
@@ -290,6 +292,94 @@ def apply_movers(staging: Path, people: dict, rows: dict, in_squads: dict, wd: d
         rep["movers"].append((m["man"], m["start"], m["dest"]))
 
 
+# FIX-GABRIEL (D31): one man standing twice in a squad under a nickname pair (guard: test_squad_namesakes.py). The `drop`
+# record merges into `keep` (applied dedupe row: the pack build aliases the id, number kept; the rename log names it) and the
+# freed squad slot is refilled with ONE generated filler banded by the club's strength percentile (gen_fill.rating_for), so
+# the squad keeps its size. `country` (when given) replaces the kept record's country. A re-fill finds `drop` gone and skips.
+TWINS = (
+    {"club": "everton", "keep": "jimmy-gabriel-1865", "drop": "jim-gabriel-1865", "country": "scotland",
+     "sources": ["https://en.wikipedia.org/wiki/Jimmy_Gabriel"],
+     "note": "Jim Gabriel (Wikidata Q676161, born 1940-10-10, Dundee; Everton, Southampton, Scotland) and the squad-table Jimmy Gabriel "
+             "are one man: the Everton wing-half of the 1966 FA Cup final; his own article prints born 1940-10-10 (ENG65D2)."},
+    {"club": "hamilton-academical", "keep": "andy-bowman-1934", "drop": "andrew-bowman-1865", "country": "scotland",
+     "sources": [],
+     "note": "Andy Bowman (Wikidata Q4760453, born 1934-03-07) and the line-up name Andrew Bowman are one man: Andy is the nickname of "
+             "Andrew, both stand in the same Hamilton Academical squad, no source gives a second Bowman "
+             "(the line-up record carried only the staging placeholder year)."},
+)
+
+
+def _refill_one(staging: Path, people: dict, row: dict, club: str, taken: set, clubs: dict) -> str:
+    """One generated filler for `club` in the way fill_start65_squads makes it (names pool of the club's country, birth decade,
+    banded by the club's strength percentile), deterministic per club and squad; never a name the squad already holds."""
+    import random
+    sp = staging / "proposed" / "club_strength_1965-66.json"
+    pct = gen_fill.load_strength(sp).get(club)
+    if pct is None:
+        raise SystemExit(f"{club} has no percentile in {sp.name}")
+    country = (clubs.get(club) or {}).get("country", "england")
+    pool = names.load(country)
+    positions = row.setdefault("positions", {})
+    ratings = row.setdefault("ratings", {})
+    total_w = sum(f65.TEMPLATE.values())
+    given = {s: 0.0 for s in f65.TEMPLATE}
+    unpositioned = 0
+    for m in row["players"]:
+        slot = (positions.get(m) or {}).get("position")
+        if slot in given:
+            given[slot] += 1
+        else:
+            unpositioned += 1
+    for s in given:
+        given[s] += unpositioned * f65.TEMPLATE[s] / total_w
+    rng = random.Random(f"fill_sq6566_twins|{club}|{len(row['players'])}")
+    lasts = {fa._plain((people.get(m) or {}).get("lastName", "")) for m in row["players"]}
+    while True:
+        age = rng.randint(gen_fill.MIN_AGE - 2, 33)
+        first, last = names.draw(pool, f65.YEAR - age, rng)
+        pid = f"{f65.slug(first)}-{f65.slug(last)}-{f65.YEAR - age}"
+        if pid not in taken and fa._plain(last) not in lasts:
+            break
+    taken.add(pid)
+    rec = {"id": pid, "firstName": first, "lastName": last, "born": str(f65.YEAR - age), "country": country,
+           "confidence": "placeholder", "generated": True, "sources": [f65.SOURCE],
+           "notes": f"Generated filler for {club} {SEASON} (FIX-GABRIEL, tools/data/fill_sq6566_squads.py: refills the slot of a merged twin): "
+                    f"not a real man; name from the game's {country} pool (core/names, RG-1b), birth date estimated, "
+                    f"rating banded by the club's strength percentile {pct * 100:.1f} (START65-02)."}
+    rec["born"] = gen_fill.birth_for(rec, SEASON) or rec["born"]
+    people[pid] = rec
+    row["players"].append(pid)
+    slot = f65.next_slot(given)
+    positions[pid] = {"position": slot, "source": gen_fill.POSITION_SOURCE}
+    ratings[pid] = gen_fill.rating_for(pid, SEASON, pct)
+    return pid
+
+
+def apply_twins(staging: Path, people: dict, rows: dict, in_squads: dict, by_tag: dict, drows: list, rep: dict, taken: set, clubs: dict) -> None:
+    for t in TWINS:
+        keep, drop, row = t["keep"], t["drop"], rows.get(t["club"])
+        if row is None or keep not in people or drop not in people or keep not in row["players"] or drop not in row["players"]:
+            continue  # absent, or merged by an earlier run
+        k, d = people[keep], people[drop]
+        k["sources"] = list(k["sources"]) + [u for u in list(t["sources"]) + list(d["sources"]) if u not in k["sources"]]
+        if t.get("country"):
+            k["country"] = t["country"]
+        k["notes"] = (k.get("notes", "") + f" FIX-GABRIEL: same man as {drop} ({t['note']}) The record {drop} is merged into this one.").strip()
+        row["players"] = [m for m in row["players"] if m != drop]
+        for key in ("positions", "ratings"):
+            (row.get(key) or {}).pop(drop, None)
+        people.pop(drop)
+        in_squads.pop(drop, None)
+        for tg, pid in list(by_tag.items()):
+            if pid == drop:
+                by_tag[tg] = keep
+        drows.append({"keep": keep, "drop": drop, "confidence": "certain", "sources": list(t["sources"]) + list(d["sources"])[:2], "applied": True,
+                      "notes": f"FIX-GABRIEL: same man standing twice in the {t['club']} squad of {SEASON} under a nickname pair; {t['note']}"})
+        filler = _refill_one(staging, people, row, t["club"], taken, clubs)
+        in_squads[filler] = t["club"]
+        rep.setdefault("twins", []).append((t["club"], keep, drop, filler))
+
+
 def _tag(club: str, printed: str) -> str:
     return "{SQ6566 " + f"{club} {printed}" + "}"
 
@@ -314,6 +404,8 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
         for m in re.findall(r"\{SQ6566 [^}]+\}", p.get("notes") or ""):
             by_tag[m] = p["id"]
     rep = {"clubs": {}, "held": [], "linked": [], "added": [], "retired": {}, "overlaps": []}
+    wd_rows = st_read(proposed / "dedupe.json") if (proposed / "dedupe.json").exists() else []
+    apply_twins(staging, people, rows, in_squads, by_tag, wd_rows, rep, taken, clubs)
     placed = {}  # (first word, surname) of a man added or linked -> club (the same man never joins two clubs)
     for tg, pid in by_tag.items():
         c, _, printed = tg[len("{SQ6566 "):-1].partition(" ")
@@ -327,8 +419,7 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
         return sum(1 for m in row["players"] if m in people and people[m].get("generated") is not True
                    and _FULL.match(str(people[m].get("born"))) and people[m].get("confidence") not in ("placeholder", "generated"))
 
-    dpath = proposed / "dedupe.json"
-    wd_rows = st_read(dpath) if dpath.exists() else []  # applied merge rows the upgrades and the movers add (the pack build writes the aliases)
+    dpath = proposed / "dedupe.json"  # wd_rows: the applied merge rows the twins, upgrades and movers add (the pack build writes the aliases)
     rep["near"], rep["upgraded"], rep["movers"] = [], [], []
     real0 = {c: real(rw) for c, rw in rows.items()}
     apply_movers(staging, people, rows, in_squads, wd, wd_rows, rep, taken)
@@ -504,11 +595,11 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
         cs["real_after"] = real(rows[c])
         if cs["added"] + cs["linked"] and TAG not in rows[c].get("notes", ""):
             rows[c]["notes"] = (rows[c].get("notes", "") + f" {TAG}: men found by RP-H07/H07b/H08/H08b replace generated fillers.").strip()
-    if write and (rep["retired"] or rep["linked"] or rep["upgraded"] or rep["movers"]):
+    if write and (rep["retired"] or rep["linked"] or rep["upgraded"] or rep["movers"] or rep.get("twins")):
         st.write_people(staging / "people.json", list(people.values()))
         st.write(sq_path, squads)
         st.write(wpath, wd)
-        if rep["upgraded"] or rep["movers"]:
+        if rep["upgraded"] or rep["movers"] or rep.get("twins"):
             st.write(dpath, wd_rows)
             st.repoint_merged(staging)  # the replaced line-up ids in every other staged file too
     return rep
@@ -530,6 +621,8 @@ def main(argv=None) -> int:
           f"{len(rep['near'])} near-misses")
     for c, p, o, n in rep["upgraded"]:
         print(f"  upgraded {c}: {p}: {o} -> {n}")
+    for c, k, d, f in rep.get("twins", []):
+        print(f"  twin {c}: {d} merged into {k}; slot refilled by the generated {f}")
     for man, a, b in rep["movers"]:
         print(f"  mover {man}: starts at {a}, joins {b}")
     for c, p, ids in rep["near"]:

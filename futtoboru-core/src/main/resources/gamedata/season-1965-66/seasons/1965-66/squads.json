@@ -5,7 +5,6 @@
       "gordon-west-1943",
       "tommy-wright-1944",
       "ray-wilson-1934",
-      "jim-gabriel-1940",
       "brian-labone-1940",
       "brian-harris-1935",
       "alex-scott-1936",
@@ -13,7 +12,7 @@
       "colin-harvey-1944",
       "derek-temple-1938",
       "fred-pickering-1941",
-      "jimmy-gabriel-u",
+      "jimmy-gabriel-1940",
       "john-hurst-1947",
       "sandy-brown-everton-u",
       "johnny-morrissey-1940",
@@ -27,7 +26,8 @@
       "derek-smith-u",
       "gerry-glover-u",
       "frank-darcy-u",
-      "george-heslop-u"
+      "george-heslop-u",
+      "graham-muir-1945"
     ],
     "ground": "goodison-park",
     "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm GOLDEN65-FIX-ENG: mike-trebilcock-1944 moved to plymouth-argyle for the opening day (his transfer anchor dates the move: 31 Dec 1965 to Everton). ECO65-ANCHOR: balance 71600 gbp is a placeholder (D30): estimate: 0.25 of the year's income, everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets); the accounts print no cash balance (placeholder, D30); wage bill 76687 gbp is sourced (the printed players' wages line: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)); members money 78572 gbp is sourced (Everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): season ticket sales 78,572 pounds); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
@@ -39,6 +39,10 @@
       "fred-pickering-1941": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Fred_Pickering"
+      },
+      "graham-muir-1945": {
+        "position": "full-back",
+        "source": "placeholder"
       },
       "ray-wilson-1934": {
         "position": "full-back",
@@ -52,20 +56,16 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jim-gabriel-1940": {
+      "brian-labone-1940": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "brian-labone-1940": {
+      "brian-harris-1935": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "brian-harris-1935": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "alex-scott-1936": {
-        "position": "full-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "alex-young-1937": {
@@ -80,7 +80,7 @@
         "position": "left-wing",
         "source": "placeholder"
       },
-      "jimmy-gabriel-u": {
+      "jimmy-gabriel-1940": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -137,13 +137,12 @@
         "source": "placeholder"
       }
     },
-    "balance": 71600,
-    "wageBill": 76687,
-    "subscriptions": 78572,
-    "foreignGuarantee": 21520,
-    "manager": "harry-catterick-1917",
-    "president": "george-forster-1909",
     "ratings": {
+      "graham-muir-1945": {
+        "tier": 5,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
       "gordon-west-1943": {
         "R": 0.3998,
         "confidence": 0.8,
@@ -267,7 +266,7 @@
           "cupApps": 5
         }
       },
-      "jimmy-gabriel-u": {
+      "jimmy-gabriel-1940": {
         "R": 0.6553,
         "confidence": 0.8,
         "roles": [],
@@ -432,7 +431,13 @@
           "cupApps": 0
         }
       }
-    }
+    },
+    "balance": 71600,
+    "wageBill": 76687,
+    "subscriptions": 78572,
+    "foreignGuarantee": 21520,
+    "manager": "harry-catterick-1917",
+    "president": "george-forster-1909"
   },
   {
     "club": "sheffield-wednesday",
@@ -19094,7 +19099,6 @@
       "billy-lamont-u",
       "sam-forrest-u",
       "pat-holton-u",
-      "andrew-bowman-u",
       "jim-small-u",
       "robert-mccann-u",
       "david-currie-u",
@@ -19109,7 +19113,8 @@
       "billy-miller-1939",
       "willie-gowans-1943",
       "ron-penman-1935",
-      "bobby-gilzean-1936"
+      "bobby-gilzean-1936",
+      "pat-craig-1945"
     ],
     "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Hamilton_Academical_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08 replace generated fillers. ARG65-04: balance 7000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 9300 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
     "ground": "hamilton-academical-ground-1965",
@@ -19130,6 +19135,10 @@
         "position": "full-back",
         "source": "placeholder"
       },
+      "pat-craig-1945": {
+        "position": "wing-half",
+        "source": "placeholder"
+      },
       "andy-bowman-1934": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -19146,52 +19155,48 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "andrew-bowman-u": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "jim-small-u": {
-        "position": "full-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "robert-mccann-u": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "david-currie-u": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "stan-anderson-u": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "willie-forsyth-u": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "john-gilmour-u": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "john-frye-u": {
+      "david-currie-u": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "stan-anderson-u": {
         "position": "half-back",
+        "source": "placeholder"
+      },
+      "willie-forsyth-u": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-gilmour-u": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-frye-u": {
+        "position": "full-back",
         "source": "placeholder"
       },
       "william-douglas-hinshelwood-u": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "bobby-gaughan-u": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "allan-king-u": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "bobby-gaughan-u": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "allan-king-u": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
       "robert-alexander-u": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -19212,6 +19217,11 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bobby-gilzean-1936": {
+        "tier": 1,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "pat-craig-1945": {
         "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
