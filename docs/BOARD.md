@@ -23,16 +23,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | ENG-SIGHT-b: turn fog and exhibition dark zones on in ECS perception (weights, lamp reach), ENGINE_VERSION bump, goldens re-pinned, E-20/CAL-E bands hold | BOOK3PRO | `b3/ENG-SIGHT-b` | 2026-12-07 |
-| VIEW-SUBS (B3 next #3): substitutes in the viewer (1965+) - bench per side, sub on / man off at a dead ball, caption; inside match/ecs/view only (no MatchWatchView edit while the TAC65 lock holds) | BOOK3PRO | `b3/VIEW-SUBS` | 2026-12-07 |
-| FIX-SCOTFINAL (D31): ScottishSeasonBotTest - 1891 Scottish Cup final played 1891-02-09 not its calendar day 1891-02-07 on develop after FIX-LINDEBT3 (scratch/walkover scheduling?); also develop's England digests/fixture count drift | BOOK3PRO | `b3/FIX-SCOTFINAL` | 2026-12-07 |
-| VIEW-SUBS: substitutes' bench and walk-on/off with caption (1965+) - green, waits | BOOK3PRO | `b3/VIEW-SUBS` | 2026-12-07 |
-| VIEW-PRESSMEN: goal-line press photographers, magnesium/bulb flash (1900+), built on VIEW-SUBS - green, waits | BOOK3PRO | `b3/VIEW-PRESSMEN` | 2026-12-07 |
-| VIEW-SQUIBS: away-excursion squibs (1893+) - green, waits | BOOK3PRO | `b3/VIEW-SQUIBS` | 2026-12-07 |
-| VIEW-GANTRY: TV camera gantry on the main stand (from 22 Aug 1964) - green, waits | BOOK3PRO | `b3/VIEW-GANTRY` | 2026-12-07 |
-| VIEW-PAPELITOS: Argentine home-goal paper shower (1950+) - green, waits | BOOK3PRO | `b3/VIEW-PAPELITOS` | 2026-12-07 |
-| VIEW-ADVERTS: made-up era adverts on stands (1900+) - green, waits | BOOK3PRO | `b3/VIEW-ADVERTS` | 2026-12-07 |
 | ENG-SIGHT-b: fog and dark zones on in ECS perception (ecs-0.53) - green, waits | BOOK3PRO | `b3/ENG-SIGHT-b` | 2026-12-07 |
 | ENG-SPIRITS: spirits in ECS via dayFactor (needs ecs-0.54 at merge) - green, waits | BOOK3PRO | `b3/ENG-SPIRITS` | 2026-12-07 |
+| FIX-SCRATCHPRO-M (producer 8 Dec): only amateur or non-League clubs scratch an away cup tie for the fare, pro League clubs travel on credit; FIX-SCRATCHPRO (on FIX-SCOTFINAL) re-pinned on develop (ScottishSeasonBotTest, parity) | BOOK3PRO | `b3/FIX-SCRATCHPRO-M` | 2026-12-08 |
+| ENG-DARKSTOP: IFAB 1889 - the referee may stop a match for darkness; replay or score stands by competition data; ECS + Classic, AI too; ecs-0.55 | BOOK3PRO | `b3/ENG-DARKSTOP` | 2026-12-08 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
