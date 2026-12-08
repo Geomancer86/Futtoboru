@@ -20,3 +20,8 @@ Wikipedia season page prints a 25-man squad (no appearances). Not in the pack: L
 ## Season article 404 (club searched, no page)
 Bury, Ipswich Town, Wolverhampton Wanderers, Charlton Athletic, Crystal Palace, Preston North End.
 Not searched at all: Rotherham, Middlesbrough, Plymouth, Norwich, Coventry, Bolton, Derby, Southampton, Northampton, Millwall.
+
+## Fold (RP-H07, 2026-12-08)
+- `incoming/RP-H07/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/squads_1965-66_RP-H07.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
