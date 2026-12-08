@@ -227,3 +227,8 @@ English Div 2, 3, 4 and Scottish Div Two (pack table above only; no research). C
 - 1960-70 ground-wide capacity printed: English 3 of 22 (West Brom ~50,000 in 1964, Sunderland 40,310 in 1966, Blackpool 30,000 "late 1960s"); Scottish 0 of 18.
 - Record attendance with date and match: English 21 of 22; Scottish 16 of 18 (Clyde page has none; Hamilton not read; some Scottish dates are year-only).
 - 1965 name confirmed: all 36 pages read (Northampton, Hamilton dead); renames affecting 1965: Hillsborough (Owlerton until 1914), Pittodrie Park (Stadium 1968), Ibrox Park (Stadium 1997), Tynecastle Park (Stadium 1996-2017).
+
+## Fold (RP-H03, 2026-12-08)
+- `incoming/RP-H03/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_1965_66_RP-H03.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
