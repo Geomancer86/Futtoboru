@@ -153,6 +153,9 @@ public final class Poaching {
             men.removeIf(m -> !canPay(game, rival, (int) Math.ceil(Math.max(1,
                     ContractBand.shillings(homes.get(m.getId()).getContractForPlayer(m.getId()).getWeeklyWage()))
                     * RAISE_MIN), day));
+            // GP-01a (D31): the asking price the player's screens show: never a man his club will not sell, nor one
+            // whose price the club cannot pay (no fee asked: unchanged)
+            men.removeIf(m -> !AskingPrice.aiMayBuy(game, rival, homes.get(m.getId()), m, day));
             if (men.isEmpty()) {
                 continue;
             }

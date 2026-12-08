@@ -835,6 +835,10 @@ public class GameData {
         // ECO-07 (D73, ECONOMY_1965 §4.3): a country's price level on a day, in that day's money (PriceIndex)
         spec("price_index", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
                 "index", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // GP-01a (FUT-05 Q-4): a market's asking-price model from a day (AskingPrice); placeholder numbers (D30)
+        spec("transfer_fee_model", "id", "str!", "country", "ref:country!", "from", "date!", "basePounds", "num!",
+                "ratingPower", "num!", "levelScale", "nums!", "noLeagueScale", "num!", "yearLeftShare", "num!",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // TRF-16: a dated real move an AI buyer makes in Historical (HistoricalAnchors); ids are data ids, not refs: the
         // men and clubs may live in a pack or staging only, and an anchor whose man or club is absent is skipped
         spec("transfer_anchor", "id", "str!", "date", "date!", "dateCertainty", "str", "person", "str!", "from", "str!",
@@ -929,6 +933,7 @@ public class GameData {
         PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
         PACK_FILES.put("transfers/anchors.json", new String[] { "transfer_anchor", null });
         PACK_FILES.put("transfers/markets.json", new String[] { "transfer_market", null });
+        PACK_FILES.put("transfers/fee_models.json", new String[] { "transfer_fee_model", null });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("health/tuning.json", new String[] { "vice_tuning", null });
