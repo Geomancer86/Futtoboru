@@ -60,7 +60,7 @@ class Club1965NamesTests {
         "aberdeen", "Aberdeen", "celtic", "Celtic", "clyde", "Clyde", "dundee", "Dundee",
         "dundee-united", "Dundee United", "dunfermline-athletic", "Dunfermline Athletic", "falkirk", "Falkirk",
         "hamilton-academical", "Hamilton Academical", "heart-of-midlothian", "Heart of Midlothian",
-        "hibernian", "Hibernian", "kilmarnock", "Kilmarnock", "greenock-morton", "Greenock Morton",
+        "hibernian", "Hibernian", "kilmarnock", "Kilmarnock", "greenock-morton", "Morton",
         "motherwell", "Motherwell", "partick-thistle", "Partick Thistle", "rangers", "Rangers",
         "st-johnstone", "St Johnstone", "st-mirren", "St Mirren", "stirling-albion-fc", "Stirling Albion",
         "ayr-united", "Ayr United", "airdrieonians", "Airdrieonians", "queen-of-the-south", "Queen of the South",

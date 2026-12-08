@@ -1113,7 +1113,24 @@
       "https://en.wikipedia.org/wiki/Greenock_Morton_F.C.",
       "https://londonhearts.com/scores/games/189011291.html"
     ],
-    "notes": "R-34 minimal record: Founded 1874 as Morton Football Club (Wikipedia). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched."
+    "notes": "R-34 minimal record: Founded 1874 as Morton Football Club (Wikipedia). Needed as a Hearts opponent in 1889-95; ground, history and origins not researched.",
+    "nameHistory": [
+      {
+        "name": "Morton",
+        "from": 1874,
+        "to": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Greenock_Morton_F.C."
+        ]
+      },
+      {
+        "name": "Greenock Morton",
+        "from": 1994,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Greenock_Morton_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "raith-rovers",
