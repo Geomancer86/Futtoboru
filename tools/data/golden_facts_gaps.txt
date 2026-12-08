@@ -5,5 +5,4 @@ C03 | Goodison Park 1965 capacity is the 35500 strength-band placeholder; record
 C04 | Celtic Park 1965 capacity is the 45500 strength-band placeholder; record crowd 83,500 (1938) | GOLDEN65-FIX-ENG searched: Celtic Park: en.wikipedia Celtic_Park prints an undated 80,000 only
 C05 | Ibrox 1965 capacity is the 44000 strength-band placeholder; record crowd 118,567 (1939) | GOLDEN65-FIX-ENG searched: Ibrox: en.wikipedia Ibrox_Stadium prints an undated 'cut to approximately 80,000' only
 Q06 | Billy McNeill is a full-back in the Celtic 1965-66 squad (placeholder position); his en.wikipedia article prints only 'Defender' for his career (centre-half for his school only), so no centre-half is written (GOLDEN65-FIX-ENG)
-G13 | Boca Juniors ground is named "Boca Juniors ground" (generic), not La Bombonera (Estadio de Boca Juniors in 1965)
 G15 | Racing Club ground is named "Racing Club ground" (generic), not El Cilindro (Estadio Presidente Peron)

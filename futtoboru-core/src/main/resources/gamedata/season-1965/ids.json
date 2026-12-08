@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 212503,
+  "next": 212507,
   "ids": {
     "continent": {},
     "country": {},
@@ -2498,7 +2498,11 @@
       "luis-raul-cardoso-1919": 212499,
       "nicolas-palma-1912": 212500,
       "roberto-resquin-1919": 212501,
-      "vicente-de-la-mata-1914": 212502
+      "vicente-de-la-mata-1914": 212502,
+      "adolfo-boerio-1915": 212503,
+      "alberto-j-armando-1899": 212504,
+      "laureano-duran-1914": 212505,
+      "mariano-mangano-1900": 212506
     },
     "region": {},
     "season": {
@@ -2578,6 +2582,7 @@
       "anibal-ernesto-larrosa-1941",
       "anibal-ernesto-lucero-1943",
       "anibal-ernesto-mendizabal-1945",
+      "anibal-ernesto-zarate-1901",
       "anibal-menendez-1938",
       "anibal-torres-1939",
       "antonio-rafael-leiva-1939",
@@ -2598,6 +2603,7 @@
       "bartolome-crespo-1940",
       "bartolome-echeverria-1945",
       "bernardo-palumbo-1943",
+      "bernardo-roldan-1906",
       "bruno-costa-1944",
       "bruno-echeverria-1943",
       "carlos-alberto-campos-1939",
@@ -2695,6 +2701,7 @@
       "marcelo-martinez-1944",
       "marcelo-reynoso-1937",
       "mario-alfredo-mansilla-1938",
+      "mario-etchegaray-1919",
       "mario-marino-1945",
       "mario-prospitti-1943",
       "mauricio-guerrero-1938",
@@ -2749,6 +2756,7 @@
       "rodolfo-casas-1937",
       "rodolfo-godoy-1941",
       "rodolfo-romano-1941",
+      "rodolfo-sued-1923",
       "roque-antonio-gimenez-1943",
       "roque-antonio-pernia-1944",
       "roque-antonio-santillan-1939",
