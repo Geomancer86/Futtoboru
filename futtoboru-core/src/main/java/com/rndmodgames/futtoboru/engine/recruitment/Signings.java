@@ -428,7 +428,8 @@ public final class Signings {
     static boolean gateRefuses(SaveGame game, Club club, Player p, LocalDate day) {
         Long held = Registrations.registeredElsewhere(game, p, club, CandidatePools.poolSeason(game, day));
         Club from = held != null ? game.getClubById(held) : null;
-        return from != null && !TransferGates.allowed(p, from, club, day);
+        return from != null && (!TransferGates.allowed(p, from, club, day)
+                || Pase.blocks(game, from, club, p, day)); // ARG-RULES: his club's pase, sold or released first
     }
 
     // ------------------------------------------------------------------------------------------------ why not (WHYNOT)
@@ -439,6 +440,7 @@ public final class Signings {
     public static final String WHY_TOO_YOUNG = "signing_why_too_young";
     public static final String WHY_WAITING = "signing_why_waiting";
     public static final String WHY_ELSEWHERE = "signing_why_elsewhere";
+    public static final String WHY_PASE = "signing_why_pase";
     public static final String WHY_NO_PROFESSIONALS = "signing_why_no_professionals";
 
     /**
@@ -462,7 +464,11 @@ public final class Signings {
         if (openOffer(game, club.getId(), man.getId()) != null) {
             return WHY_WAITING;
         }
-        if (Registrations.registeredElsewhere(game, man, club, CandidatePools.poolSeason(game, day)) != null) {
+        Long held = Registrations.registeredElsewhere(game, man, club, CandidatePools.poolSeason(game, day));
+        if (held != null && Pase.blocks(game, game.getClubById(held), club, man, day)) {
+            return WHY_PASE; // ARG-RULES: the club owns his pase
+        }
+        if (held != null) {
             return WHY_ELSEWHERE; // another club's registered man this season: an approach, not an offer form
         }
         return null;
