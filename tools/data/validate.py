@@ -3538,7 +3538,7 @@ def check_body_links(files, authority_ids: set, rep: Report):
 
 # CONT-01 (CONTINENTAL_CUPS 2.1, D75): gamedata/<pack>/continental/<id>.json, one object per cross-border competition
 CONTINENTAL_FIELDS = {"id", "name", "organiser", "scope", "kind", "from", "seasonKey", "editions", "confidence", "sources",
-                      "notes", "calendar", "ties", "field", "rules", "gate", "stages", "names", "trophyPlayoffs"}
+                      "notes", "calendar", "ties", "field", "rules", "gate", "stages", "names", "trophyPlayoffs", "stars"}
 # ER66-04: a competition's dated name/organiser blocks (the Fairs Cup becomes the UEFA Cup) and its one-off trophy matches
 CONTINENTAL_NAME_FIELDS = {"from", "name", "organiser", "confidence", "sources", "notes"}
 CONTINENTAL_PLAYOFF_FIELDS = {"date", "home", "away", "score", "winner", "venue", "city", "confidence", "sources", "notes"}
@@ -3629,6 +3629,8 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         check_continental_names(data["names"], first_start, f"{where}.names", rep)
     if "trophyPlayoffs" in data:
         check_continental_playoffs(data["trophyPlayoffs"], f"{where}.trophyPlayoffs", rep)
+    if "stars" in data:  # GP-12: the named men of a foreign entrant's squad
+        check_continental_stars(data["stars"], f"{where}.stars", rep)
     eds = data.get("editions")
     if not isinstance(eds, list):
         rep.error(f"{where}.editions", "expected a list (empty until history lands)")
@@ -3688,6 +3690,52 @@ def check_continental(data, where: str, name: str, rep: Report, refs: list) -> s
         elif not start <= d.year <= start + (1 if "-" in s else 0):
             rep.error(f"{w}.final.date", f"{d} is outside the season `{s}`")
     return cid
+
+
+CONTINENTAL_STAR_POSITIONS = {"GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
+                              "INSIDE_LEFT", "LEFT_WING"}
+
+
+def check_continental_stars(blocks, where: str, rep: Report):
+    """GP-12: stars: blocks of {club (a slug), from (a season key), confidence, sources, players[]}; a player has a
+    name, lastname, one of the eight places and a birth date (the rest of the squad is generated)."""
+    if not isinstance(blocks, list) or not blocks:
+        rep.error(where, "expected a non-empty list of star blocks")
+        return
+    for i, b in enumerate(blocks):
+        w = f"{where}[{i}]"
+        if not isinstance(b, dict):
+            rep.error(w, "expected an object")
+            continue
+        for k in b:
+            if k not in {"club", "from", "confidence", "sources", "notes", "players"}:
+                rep.error(f"{w}.{k}", "unknown field")
+        if not isinstance(b.get("club"), str) or not ID_RE.match(b["club"]):
+            rep.error(f"{w}.club", "expected a lower-case club id (the data id, or the slug of its name)")
+        if not isinstance(b.get("from"), str) or not re.match(r"^\d{4}(-\d{2})?$", b["from"]):
+            rep.error(f"{w}.from", "expected a season key")
+        if b.get("confidence") not in ERA_CONFIDENCE:
+            rep.error(f"{w}.confidence", f"expected one of {sorted(ERA_CONFIDENCE)}")
+        if not isinstance(b.get("sources"), list) or (not b["sources"] and b.get("confidence") != "placeholder"):
+            rep.error(f"{w}.sources", "at least one source (or confidence placeholder)")
+        players = b.get("players")
+        if not isinstance(players, list) or not players:
+            rep.error(f"{w}.players", "expected a non-empty list")
+            continue
+        for j, p in enumerate(players):
+            pw = f"{w}.players[{j}]"
+            if not isinstance(p, dict):
+                rep.error(pw, "expected an object")
+                continue
+            for k in ("name", "lastname"):
+                if not isinstance(p.get(k), str) or not p[k].strip():
+                    rep.error(f"{pw}.{k}", "required")
+            if p.get("position") not in CONTINENTAL_STAR_POSITIONS:
+                rep.error(f"{pw}.position", f"expected one of {sorted(CONTINENTAL_STAR_POSITIONS)}")
+            try:
+                date.fromisoformat(p.get("born"))
+            except (TypeError, ValueError):
+                rep.error(f"{pw}.born", "expected a date YYYY-MM-DD")
 
 
 def check_continental_field(blocks, where: str, rep: Report, refs: list):
