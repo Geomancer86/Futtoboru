@@ -91,7 +91,9 @@ class FixArg65WorldTests extends BaseTest {
     void faCup1965HasItsRealEntrants() {
         SaveGame game = start(List.of("argentina", "england", "scotland"));
         int entrants = 0;
-        for (Competition cup : game.getAllCups()) {
+        // FIX-COMPANION-SEASON: the FA Cup joins the game by its script on England's 1965-66 calendar, not on day one
+        assertTrue(game.getAllCups().stream().noneMatch(c -> "fa-cup".equals(c.getDataId())), "no FA Cup yet");
+        for (Competition cup : DatabaseLoader.getInstance().getCompetitions()) {
             if ("fa-cup".equals(cup.getDataId())) {
                 for (CompetitionEdition e : cup.getEditions()) {
                     entrants = Math.max(entrants, e.getParticipantClubsIds().size());
