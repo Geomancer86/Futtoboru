@@ -972,3 +972,12 @@ def test_carry_positions_three_season_limit_and_no_overwrite(tmp_path):
     got = cp.carry_rows("1899-1900", tmp_path)
     assert [(r["person"], r["position"]) for r in got] == [("after", "half-back"), ("near", "forward")]
     assert all(r["confidence"] == "low" and "carried from" in r["note"] for r in got)
+
+def test_a_start_mode_rebuild_of_a_follow_on_pack_is_refused(tmp_path):
+    """RAT90-DATA guard: build() without follow_on on a pack whose manifest says follow-on stops, naming the flag."""
+    (tmp_path / "season-1894-95").mkdir()
+    (tmp_path / "season-1894-95" / "pack.json").write_text(json.dumps({"name": "Season 1894-95 (follow-on season)"}),
+                                                           encoding="utf-8")
+    with pytest.raises(SystemExit) as e:
+        bsp.build("1894-95", "season-1894-95", tmp_path, bsp.DEFAULT_STAGING, follow_on=False)
+    assert "--follow-on" in str(e.value) and "season-1894-95" in str(e.value)
