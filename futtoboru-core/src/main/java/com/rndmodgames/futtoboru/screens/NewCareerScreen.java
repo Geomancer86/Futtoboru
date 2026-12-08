@@ -582,6 +582,15 @@ public class NewCareerScreen implements Screen {
                 why.setName("research-why");
                 why.setWrap(true);
                 into.add(why).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+                // FIX-NAMED-COUNT: the top division apart, so the background lower divisions don't hide it
+                for (ResearchDepth.Top top : research.tops()) {
+                    Label topLine = new WrapLabel(LanguageModLoader.format("research_depth_top", top.name(),
+                            Integer.toString(top.squadsNamed()), Integer.toString(top.clubs())),
+                            skin.smallDimStyle);
+                    topLine.setName("research-top");
+                    topLine.setWrap(true);
+                    into.add(topLine).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+                }
             }
         }
         // START-1892: what the League looks like when the career begins (divisions and clubs, from the data)
