@@ -70,7 +70,7 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
     /** People: [person][0 idle, 1 moving][scale 1..2][dir][frame]. */
     private ActorSprites.Sprite[][][][][] people;
     /** VIEW-HAWKERS-ART: vendors [ware][short jacket][scale 1..2][dir][frame] (the "hawkers" sheet kind). */
-    private ActorSprites.Sprite[][][][][][] vendors;
+    private ActorSprites.Sprite[][][][][] vendors;
     /** Props: [prop][frame]. */
     private ActorSprites.Sprite[][] props;
     private ActorSprites.Sprite rope;
@@ -447,7 +447,7 @@ public class TouchlinePass extends EntitySystem implements DrawPass {
             props[i] = CrowdPass.frames(sprites, "touchline", "prop/" + PROPS[i] + "/", 1);
         }
         rope = sprites.sprite("touchline", "prop/rope/0", 1);
-        vendors = new ActorSprites.Sprite[HawkerLife.Ware.values().length][2][3][ActorSprites.DIRECTIONS][][];
+        vendors = new ActorSprites.Sprite[HawkerLife.Ware.values().length][2][3][ActorSprites.DIRECTIONS][];
         boolean anyVendor = false;
         for (HawkerLife.Ware w : HawkerLife.Ware.values()) {
             for (int j = 0; j < 2; j++) {
