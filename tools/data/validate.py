@@ -2395,7 +2395,7 @@ def check_stature_tuning(data, where: str, rep: Report):
     check_vice_tuning(data, where, rep, STATURE_TUNING_GROUPS)
 
 
-BOARD_TRAIT_GROUPS = ("chairman-weight", "manager-weight", "transfer-share", "ask", "ask-confidence-yes",
+BOARD_TRAIT_GROUPS = ("budget-leeway", "request-money-confidence", "request-ground-confidence", "request", "ai-offer-rate", "chairman-weight", "manager-weight", "transfer-share", "ask", "ask-confidence-yes",
                       "ask-confidence-plead", "ask-confidence-no")
 
 

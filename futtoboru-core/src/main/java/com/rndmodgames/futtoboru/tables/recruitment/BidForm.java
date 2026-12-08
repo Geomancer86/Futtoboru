@@ -12,6 +12,10 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.engine.finances.BookMoney;
+import com.rndmodgames.futtoboru.engine.finances.TransferBudget;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.engine.recruitment.AskingPrice;
 import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.OpenBid;
@@ -35,6 +39,11 @@ public final class BidForm {
     public static final String ANSWER = "bid-answer";
     /** the button that sends the bid */
     public static final String SEND = "bid-send";
+    public static final String PURSE = "bid-purse";
+
+    private static GameData data() {
+        return DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null;
+    }
 
     /** a step of the fee: this many percent of the asking price */
     static final int STEP_PERCENT = 5;
@@ -115,6 +124,18 @@ public final class BidForm {
                     TransferMoney.sellerText(buyer, seller, s.counter, day)));
             c.setColor(UiTheme.color("text.secondary"));
             t.add(c).left().colspan(3).growX().row();
+        }
+        TransferBudget.Purse purse = TransferBudget.purse(save, buyer, data()); // GP-09b: the purse beside the offer
+        if (purse != null) {
+            TransferBudget.Verdict v = TransferBudget.verdict(save, buyer,
+                    com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(s.offer), data());
+            String key = v == TransferBudget.Verdict.OK ? "gp09b_purse_ok" : v == TransferBudget.Verdict.WARN
+                    ? "gp09b_purse_warn" : "gp09b_purse_refuse";
+            VisLabel purseLine = new WrapLabel(LanguageModLoader.format(key,
+                    BookMoney.text(buyer, BookMoney.toBooks(buyer, purse.left().max(java.math.BigDecimal.ZERO), today.toLocalDate()))));
+            purseLine.setName(PURSE);
+            purseLine.setColor(UiTheme.color(v == TransferBudget.Verdict.OK ? "text.secondary" : "accent"));
+            t.add(purseLine).left().colspan(3).growX().row();
         }
         if (s.answer != null) {
             t.add(answerLabel(s.answer, true)).left().colspan(3).growX().row();

@@ -15,7 +15,11 @@ import java.util.List;
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubExpenses;
 import com.rndmodgames.futtoboru.data.Match;
@@ -124,6 +128,7 @@ public class FinancesScreenTable extends VisTable {
                                 com.rndmodgames.futtoboru.engine.club.BoardTraits.chairmanOf(club)))));
                 line.setName(TRANSFER_BUDGET_NAME);
                 this.add(line).left().growX().padLeft(gap).padRight(gap).row();
+                this.add(purseCard(club)).left().growX().padLeft(gap).padRight(gap).row(); // GP-09b
             }
         }
         this.add(seasonForecastCard(club)).left().growX().pad(gap).row(); // GP-11
@@ -507,6 +512,55 @@ public class FinancesScreenTable extends VisTable {
     /** TRAVEL-01: name of the standing travel policy button, for the flow test */
     public static final String WAGE_BUDGET_NAME = "finance-wage-budget";
     public static final String TRANSFER_BUDGET_NAME = "finance-transfer-budget";
+    public static final String PURSE_NAME = "finance-purse";
+    static final String ASK_PREFIX = "finances_ask_";
+    public static final String ASK_MONEY_NAME = "finance-ask-money";
+    public static final String ASK_GROUND_NAME = "finance-ask-ground";
+
+    /** GP-09b: what is left of the purse, and the two asks of the chairman (more money for a signing, the ground) */
+    private VisTable purseCard(Club club) {
+        com.rndmodgames.futtoboru.system.data.GameData data = DatabaseLoader.getInstance().getGameData();
+        com.rndmodgames.futtoboru.engine.finances.TransferBudget.Purse purse =
+                com.rndmodgames.futtoboru.engine.finances.TransferBudget.purse(currentGame, club, data);
+        VisTable t = new VisTable(true);
+        java.time.LocalDate day = currentGame.getGameDate().toLocalDate();
+        VisLabel line = new WrapLabel(LanguageModLoader.format("finances_purse_line",
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, com.rndmodgames.futtoboru.engine.finances.BookMoney
+                        .toBooks(club, purse.spent(), day)),
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, com.rndmodgames.futtoboru.engine.finances.BookMoney
+                        .toBooks(club, purse.left().max(java.math.BigDecimal.ZERO), day))));
+        line.setName(PURSE_NAME);
+        t.add(line).left().growX().colspan(2).row();
+        for (String kind : new String[] { com.rndmodgames.futtoboru.engine.finances.TransferBudget.MONEY,
+                com.rndmodgames.futtoboru.engine.finances.TransferBudget.GROUND }) {
+            com.rndmodgames.futtoboru.data.BoardBook book = club.getBoard();
+            boolean money = com.rndmodgames.futtoboru.engine.finances.TransferBudget.MONEY.equals(kind);
+            int asked = money ? book.getMoneyAskedSeason() : book.getGroundAskedSeason();
+            boolean done = asked == com.rndmodgames.futtoboru.engine.committee.CommitteeManager
+                    .footballYear(currentGame.getGameDate());
+            String askText = LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(ASK_PREFIX, kind));
+            VisTextButton ask = new VisTextButton(askText);
+            ask.setName(money ? ASK_MONEY_NAME : ASK_GROUND_NAME);
+            ask.setDisabled(done);
+            ask.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (!ask.isDisabled()) {
+                        com.rndmodgames.futtoboru.engine.finances.TransferBudget.request(currentGame, club, kind, data,
+                                game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null);
+                        updateDynamicComponents();
+                    }
+                }
+            });
+            t.add(ask).left();
+            String last = book.getLastRequest();
+            if (done && last != null && last.startsWith(kind + ":")) {
+                t.add(new WrapLabel(LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(ASK_PREFIX, last.replace(':', '_'))))).left().growX();
+            }
+            t.row();
+        }
+        return t;
+    }
     public static final String TRAVEL_POLICY_NAME = "finance-travel-policy";
 
     /**

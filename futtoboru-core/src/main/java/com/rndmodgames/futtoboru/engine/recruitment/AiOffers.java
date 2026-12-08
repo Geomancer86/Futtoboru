@@ -15,6 +15,8 @@ import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.recruitment.Approach;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.finances.TransferBudget;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetail;
@@ -72,7 +74,7 @@ public final class AiOffers {
                 continue;
             }
             RandomSource rng = root.fork("recruit:offer:" + CandidateSources.clubKey(rival) + ":" + day);
-            if (rng.nextDouble() >= OFFER_A_WEEK) {
+            if (rng.nextDouble() >= OFFER_A_WEEK * TransferBudget.bidRate(game, rival, DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null)) { // GP-09b: the manager's trait
                 continue;
             }
             bid(game, rival, now, rng, root);
@@ -168,6 +170,11 @@ public final class AiOffers {
                 : OpenBid.aiFee(game, rival, own, p, day, root);
         if (fee == null || fee <= 0 || TransferFees.overCap(rival, own, fee, day)
                 || !TransferFees.affords(rival, offered * 12, fee)) {
+            return null;
+        }
+        if (TransferBudget.verdict(game, rival, Shortlists.pounds(fee), // GP-09b: an AI chairman holds his purse too
+                DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null)
+                == TransferBudget.Verdict.REFUSE) {
             return null;
         }
         String why = why(rival, own, p, t.need(), t.place(), fee, day);
