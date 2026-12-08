@@ -49,7 +49,7 @@ class PyramidScreensLayoutTest extends SaveScreenHarness {
 
     @Test
     void theMovedScreensOpenAndFitAtBothSizes() {
-        League first = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League first = Leagues.topOf(game, "england-fl");
         League second = second();
         assertNull(second.getLevel());
         assertEquals(2, Leagues.levelOf(game, second));

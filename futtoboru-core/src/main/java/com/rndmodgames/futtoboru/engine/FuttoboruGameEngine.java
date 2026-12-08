@@ -1402,6 +1402,10 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(),
                 com.rndmodgames.futtoboru.engine.messages.PressRules.currentPress(), newDate,
                 com.rndmodgames.futtoboru.engine.messages.PressRules.current(), messageManager));
+        // GP-09a: the chairman's ask of his manager (the player's by letter, an AI club's answered by its manager's trait)
+        step("board.asks", () -> com.rndmodgames.futtoboru.engine.club.BoardAsks.daily(
+                gameInstance.getCurrentGame(), com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(),
+                newDate, messageManager));
         // GRD-01a: a ground work whose date has come is built; the secretary gets a letter
         step("ground-works", () -> com.rndmodgames.futtoboru.engine.grounds.GroundWorks.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));

@@ -16,6 +16,8 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.recruitment.StaffRoles;
+import com.rndmodgames.futtoboru.engine.team.PushingForPlace;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -67,6 +69,7 @@ public final class InboxBudget {
         }
         quietWeek(game, today);
         applyCap(game, today);
+        reservesPushing(game, today);
     }
 
     /** @return the Monday that starts the week of {@code day} */
@@ -81,6 +84,9 @@ public final class InboxBudget {
     public static boolean isProtected(Message m) {
         if (m == null) {
             return true;
+        }
+        if (com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.MSG_RIVAL.equals(m.getMessageType())) {
+            return false; // POL-18: a rival's trainer change is news (a JOB letter by category), one per club: it folds
         }
         if (Boolean.TRUE.equals(m.getNeedsReply()) || Boolean.TRUE.equals(m.getIsMandatory())
                 || m.getPriority() == MessagePriority.URGENT || m.getCategory() == MessageCategory.JOB
@@ -176,10 +182,18 @@ public final class InboxBudget {
     static String digestBody(SaveGame game, Message digest) {
         List<Message> folded = foldedInto(game, digest);
         StringBuilder body = new StringBuilder(LanguageModLoader.getValue("inbox_digest_intro"));
+        int rivals = 0;
         for (Message m : folded) {
+            if (com.rndmodgames.futtoboru.engine.jobs.TrainerHiring.MSG_RIVAL.equals(m.getMessageType())) {
+                rivals++; // POL-18: one line for all the rivals' trainer changes of the week
+                continue;
+            }
             String title = m.getTitle() != null ? m.getTitle() : LanguageModLoader.getValue("inbox_no_title");
             body.append('\n').append(LanguageModLoader.format("inbox_digest_line",
                     GameFormat.mediumDate(m.getMessageTime()), title));
+        }
+        if (rivals > 0) {
+            body.append('\n').append(LanguageModLoader.format("inbox_digest_rivals", rivals));
         }
         // RES-01: the second eleven's results of the week, one line each (never a letter per match)
         Club club = game.getCurrentClub();
@@ -190,10 +204,48 @@ public final class InboxBudget {
                 body.append('\n').append(reserveLine(game, r));
             }
         }
+        body.append(pushingLines(game, digest));
         if (!folded.isEmpty()) {
             body.append("\n\n").append(LanguageModLoader.format("inbox_digest_footer", folded.size()));
         }
         return body.toString();
+    }
+
+    /** GP-10: the trainer's "pushing for a place" lines of this digest (empty when it carries none). */
+    static String pushingLines(SaveGame game, Message digest) {
+        Club club = game.getCurrentClub();
+        if (club == null || digest.getMessageTime() == null || !Boolean.TRUE.equals(digest.getIsPushing())) {
+            return "";
+        }
+        StringBuilder out = new StringBuilder();
+        List<PushingForPlace.Push> men = PushingForPlace.of(club, digest.getMessageTime().toLocalDate());
+        if (!men.isEmpty()) {
+            out.append("\n\n").append(LanguageModLoader.getValue("push_intro"));
+            for (PushingForPlace.Push p : men) {
+                out.append('\n').append(PushingForPlace.line(p));
+            }
+        }
+        return out.toString();
+    }
+
+    /**
+     * GP-10: on a Monday the trainer reports on the reserves in the week's digest: the men pushing for a place (the
+     * second eleven's results of the week are already in it). Once a week; the digest comes back to the top.
+     */
+    public static Message reservesPushing(SaveGame game, LocalDate today) {
+        if (game == null || today == null || today.getDayOfWeek() != DayOfWeek.MONDAY || game.getCurrentClub() == null
+                || PushingForPlace.of(game.getCurrentClub(), today).isEmpty()) {
+            return null;
+        }
+        Message digest = digestOf(game, weekStart(today), today);
+        if (Boolean.TRUE.equals(digest.getIsPushing())) {
+            return digest;
+        }
+        digest.setIsPushing(true);
+        digest.setActionScreen(GameScreenId.MAIN_SQUAD);
+        digest.setPlainTextMessage(digestBody(game, digest));
+        digest.setIsRead(false);
+        return digest;
     }
 
     /** RES-01: "Second eleven, Sat 6 Oct: 3-1 at home to Bolton Wanderers' reserves" */

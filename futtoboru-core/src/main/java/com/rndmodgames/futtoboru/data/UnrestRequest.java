@@ -15,6 +15,8 @@ public class UnrestRequest implements Serializable {
     public static final String RELEASE = "RELEASE";
     /** He says he will go home. */
     public static final String HOME = "HOME";
+    /** GP-02: he asks to be sold (answers: list him, or refuse). */
+    public static final String TRANSFER = "TRANSFER";
 
     private Long id;
     private Long clubId;

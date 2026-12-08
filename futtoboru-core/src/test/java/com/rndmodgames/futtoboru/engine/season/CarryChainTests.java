@@ -52,12 +52,12 @@ class CarryChainTests extends BaseTest {
     private void build() {
         world = new EngineTestWorld(new Futtoboru(1893L), 40);
         world.league.setName("Football League");
-        world.league.setDataId(Leagues.FOOTBALL_LEAGUE);
+        world.league.setDataId("football-league");
         world.league.getLeagueClubs().removeAll(world.clubs.subList(FIRST, world.clubs.size()));
         for (Club c : world.clubs) {
             c.setCommittee(AnnualMeetingTests.committee(60, 4));
         }
-        second = league(SecondDivision.DATA_ID, "Football League Second Division", 2, FIRST, SECOND);
+        second = league("football-league-second", "Football League Second Division", 2, FIRST, SECOND);
         alliance = league(FoundingRule.ALLIANCE, "Football Alliance", 3, FIRST + SECOND, ALLIANCE);
         world.game.setGameDate(LocalDateTime.of(1893, 4, 20, 12, 0));
     }
@@ -79,12 +79,12 @@ class CarryChainTests extends BaseTest {
 
     @Test
     void theSecondDivisionsSizeFollowsTheEra() {
-        assertNull(ReElectionManager.secondDivisionSize(EraRules.at(LocalDate.of(1891, 9, 5), Leagues.FOOTBALL_LEAGUE)),
+        assertNull(ReElectionManager.secondDivisionSize(EraRules.at(LocalDate.of(1891, 9, 5), "football-league")),
                 "one division in 1891-92: no Second Division size");
         assertEquals(12, ReElectionManager.secondDivisionSize(
-                EraRules.at(SeasonCalendar.forSeason(1892).leagueOpening(), Leagues.FOOTBALL_LEAGUE)), "12 in 1892-93");
+                EraRules.at(SeasonCalendar.forSeason(1892).leagueOpening(), "football-league")), "12 in 1892-93");
         assertEquals(15, ReElectionManager.secondDivisionSize(
-                EraRules.at(SeasonCalendar.forSeason(1893).leagueOpening(), Leagues.FOOTBALL_LEAGUE)), "15 in 1893-94");
+                EraRules.at(SeasonCalendar.forSeason(1893).leagueOpening(), "football-league")), "15 in 1893-94");
     }
 
     @Test
@@ -94,10 +94,10 @@ class CarryChainTests extends BaseTest {
         Club sd = world.club(FIRST);
         Club ally = world.club(FIRST + SECOND);
         Club outsider = world.club(39);
-        assertTrue(Leagues.inPyramid(world.game, first, Leagues.ENGLAND_FL));
-        assertTrue(Leagues.inPyramid(world.game, sd, Leagues.ENGLAND_FL));
-        assertFalse(Leagues.inPyramid(world.game, ally, Leagues.ENGLAND_FL));
-        assertFalse(Leagues.inPyramid(world.game, outsider, Leagues.ENGLAND_FL));
+        assertTrue(Leagues.inPyramid(world.game, first, "england-fl"));
+        assertTrue(Leagues.inPyramid(world.game, sd, "england-fl"));
+        assertFalse(Leagues.inPyramid(world.game, ally, "england-fl"));
+        assertFalse(Leagues.inPyramid(world.game, outsider, "england-fl"));
 
         assertEquals(ContractBand.LEAGUE, ContractManager.standingOf(world.game, first, 1893));
         assertEquals(ContractBand.LEAGUE, ContractManager.standingOf(world.game, sd, 1893),

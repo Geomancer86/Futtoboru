@@ -1303,15 +1303,16 @@ public class DatabaseLoader {
                 edition.setDataId(e.id());
                 edition.setName(e.str("name"));
                 edition.setUrlSource(e.first("sources"));
+                List<String> leftOut = new ArrayList<>();
                 for (String clubId : e.refs("participants")) {
                     Club club = clubsByDataId.get(clubId);
                     if (club == null) {
-                        Log.error(Log.DATA_LOADING, "GameData", e.where()
-                                + ": club `" + clubId + "` has no squad in season " + season.getDataId() + ", left out");
+                        leftOut.add(clubId);
                         continue;
                     }
                     edition.getParticipantClubsIds().add(club.getId());
                 }
+                logLeftOut(e, season.getDataId(), leftOut);
                 sourcedQualifying(e, edition);
                 startEditions.add(canonical(GameData.EDITION, edition.getDataId()));
                 competition.getEditions().add(edition);
@@ -1664,15 +1665,16 @@ public class DatabaseLoader {
             edition.setDataId(e.id());
             edition.setName(e.str("name"));
             edition.setUrlSource(e.first("sources"));
+            List<String> leftOut = new ArrayList<>();
             for (String clubId : e.refs("participants")) {
                 Club club = clubsByDataId.get(clubId);
                 if (club == null) {
-                    Log.error(Log.DATA_LOADING, "GameData", e.where() + ": club `" + clubId
-                            + "` has no squad in season " + r.id() + ", left out");
+                    leftOut.add(clubId);
                     continue;
                 }
                 edition.getParticipantClubsIds().add(club.getId());
             }
+            logLeftOut(e, r.id(), leftOut);
             sourcedQualifying(e, edition);
             startEditions.add(canonical(GameData.EDITION, edition.getDataId()));
             companionEditions.add(canonical(GameData.EDITION, edition.getDataId()));
@@ -2808,11 +2810,13 @@ public class DatabaseLoader {
     }
 
     /**
-     * RG-1b: the name pool of a country (core/names/&lt;country&gt;.json), else England's, else null (no pools loaded).
+     * RG-1b: the name pool of a country (core/names/&lt;country&gt;.json), else the default country's
+     * (DC-06w, D80: the one {@code transfers/markets.json} flags {@code default: true}), else null (no pools loaded).
      */
     public com.rndmodgames.futtoboru.system.generators.NamePool getNamePool(Country country) {
         com.rndmodgames.futtoboru.system.generators.NamePool pool = country == null ? null : namePools.get(country.getDataId());
-        return pool != null ? pool : namePools.get("england");
+        return pool != null ? pool
+                : namePools.get(com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault());
     }
 
     /** @return the last names the generator uses for a country (empty when there are none) */
@@ -2855,5 +2859,13 @@ public class DatabaseLoader {
 
     public void setMainAuthority(Authority mainAuthority) {
         this.mainAuthority = mainAuthority;
+    }
+
+    /** POL-29: clubs with no squad in a season are left out of its edition: one summary line (log file), never stderr */
+    private static void logLeftOut(DataRecord edition, String season, List<String> leftOut) {
+        if (!leftOut.isEmpty()) {
+            Log.error(Log.DATA_LOADING, "GameData", edition.where() + ": " + leftOut.size() + " clubs have no squad in season "
+                    + season + ", left out: " + leftOut);
+        }
     }
 }

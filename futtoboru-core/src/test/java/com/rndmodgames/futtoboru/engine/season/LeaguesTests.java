@@ -65,21 +65,21 @@ class LeaguesTests {
     @Test
     void theFootballLeagueIsFoundByIdNotByPlace() {
         League alliance = league("Football Alliance", "football-alliance", club("Bootle"));
-        League fl = league("The Football League", Leagues.FOOTBALL_LEAGUE, club("Preston"));
+        League fl = league("The Football League", "football-league", club("Preston"));
 
-        assertSame(fl, Leagues.topOf(game, Leagues.ENGLAND_FL), "by id, though it is not the first league");
+        assertSame(fl, Leagues.topOf(game, "england-fl"), "by id, though it is not the first league");
         assertSame(alliance, Leagues.byDataId(game, "football-alliance"));
-        assertTrue(Leagues.isTopOf(game, fl, Leagues.ENGLAND_FL));
-        assertFalse(Leagues.isTopOf(game, alliance, Leagues.ENGLAND_FL));
+        assertTrue(Leagues.isTopOf(game, fl, "england-fl"));
+        assertFalse(Leagues.isTopOf(game, alliance, "england-fl"));
         assertEquals("football-alliance", Leagues.dataIdOf(game, alliance));
     }
 
     @Test
     void anOldLeagueWithoutAnIdIsMatchedByItsCompetitionElseItIsTheFootballLeague() {
-        Competition record = competition("The Football League", Leagues.FOOTBALL_LEAGUE);
+        Competition record = competition("The Football League", "football-league");
         League named = league("The Football League", null, club("Preston"));
-        assertEquals(Leagues.FOOTBALL_LEAGUE, Leagues.declaredIdOf(game, named), "by the game's competition name");
-        assertSame(named, Leagues.topOf(game, Leagues.ENGLAND_FL));
+        assertEquals("football-league", Leagues.declaredIdOf(game, named), "by the game's competition name");
+        assertSame(named, Leagues.topOf(game, "england-fl"));
         assertSame(record, Leagues.competitionOf(game, named));
         assertEquals(record.getId(), Leagues.competitionIdOf(game, named));
 
@@ -88,15 +88,15 @@ class LeaguesTests {
         League only = new League();
         only.setLeagueClubs(new ArrayList<>());
         old.getMainAuthority().getLeagues().add(only);
-        assertSame(only, Leagues.topOf(old, Leagues.ENGLAND_FL), "the first league of an old save is the Football League");
+        assertSame(only, Leagues.topOf(old, "england-fl"), "the first league of an old save is the Football League");
         assertSame(only, Leagues.ofMatchCompetition(old, null), "a match without a competition id is the League's");
-        assertNull(Leagues.topOf(new SaveGame(), Leagues.ENGLAND_FL), "none before it is founded");
+        assertNull(Leagues.topOf(new SaveGame(), "england-fl"), "none before it is founded");
     }
 
     @Test
     void aClubIsInOneLeagueAtATime() {
         Club stoke = club("Stoke");
-        League fl = league("The Football League", Leagues.FOOTBALL_LEAGUE, stoke, club("Preston"));
+        League fl = league("The Football League", "football-league", stoke, club("Preston"));
         League alliance = league("Football Alliance", "football-alliance", club("Bootle"));
         stoke.setCurrentLeague(fl);
 
@@ -124,13 +124,13 @@ class LeaguesTests {
         Club bootle = club("Bootle");
         Club outsider = club("Halliwell");
         league("Football Alliance", "football-alliance", bootle);
-        league("The Football League", Leagues.FOOTBALL_LEAGUE, preston);
+        league("The Football League", "football-league", preston);
 
         assertTrue(ContractManager.isLeagueClub(game, preston));
         assertFalse(ContractManager.isLeagueClub(game, bootle), "an Alliance club is not in the Football League");
         assertFalse(ContractManager.isLeagueClub(game, outsider));
-        assertTrue(Leagues.lists(Leagues.topOf(game, Leagues.ENGLAND_FL), preston));
-        assertTrue(Leagues.formed(game, Leagues.ENGLAND_FL));
+        assertTrue(Leagues.lists(Leagues.topOf(game, "england-fl"), preston));
+        assertTrue(Leagues.formed(game, "england-fl"));
     }
 
     @Test
@@ -139,7 +139,7 @@ class LeaguesTests {
         Club bootle = club("Bootle");
         Club outsider = club("Halliwell");
         League alliance = league("Football Alliance", "football-alliance", bootle);
-        League fl = league("The Football League", Leagues.FOOTBALL_LEAGUE, preston);
+        League fl = league("The Football League", "football-league", preston);
         Person owner = new Person();
         owner.setId(nextId++);
         game.setOwner(owner);

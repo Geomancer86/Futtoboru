@@ -108,6 +108,16 @@ class EraGameDataTests {
     }
 
     @Test
+    void floodlitMatchesReachEnglandScotlandAndArgentinaIn1965() {
+        EraProfile p = EraProfile.loadDefault();
+        LocalDate d = LocalDate.of(1965, 9, 1);
+        assertTrue(p.at(d, "england", "football-league").getBoolean("league.floodlitMatches"));
+        assertTrue(p.at(d, "scotland", null).getBoolean("league.floodlitMatches"));
+        assertTrue(p.at(d, "argentina", null).getBoolean("league.floodlitMatches"));
+        assertFalse(p.at(LocalDate.of(1955, 9, 13), "england", "fa-cup").getBoolean("league.floodlitMatches"));
+    }
+
+    @Test
     void loadingTwiceGivesTheSameProfile() {
         EraProfile a = GameData.loadDefault().era();
         EraProfile b = GameData.loadDefault().era();

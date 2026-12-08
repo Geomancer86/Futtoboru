@@ -48,7 +48,7 @@ class SecondDivisionBallotTests extends BaseTest {
     private void build(long seed, int outsiders, Divisions split, Long cupHolder) {
         world = new EngineTestWorld(new Futtoboru(seed), MEMBERS + outsiders);
         world.league.setName("Football League");
-        world.league.setDataId(Leagues.FOOTBALL_LEAGUE);
+        world.league.setDataId("football-league");
         world.league.getLeagueClubs().removeAll(world.clubs.subList(MEMBERS, MEMBERS + outsiders));
         rm().setRules(l -> new ReElectionRule(4, 1888, 1900, 7));
         if (split != null) {
@@ -415,9 +415,9 @@ class SecondDivisionBallotTests extends BaseTest {
         // RULE-DIV: the shipped era gives 1892-93 two divisions (league-1892-second-division), so the 1892 meeting fills
         // twelve Second Division chairs; one division before it. Without that word: one ballot, nothing new saved.
         assertEquals(new Divisions(ReElectionManager.DEFAULT_SECOND_DIVISION_CLUBS, false), ReElectionManager
-                .divisionsOf(EraRules.at(LocalDateTime.of(1892, 9, 3, 0, 0).toLocalDate(), Leagues.FOOTBALL_LEAGUE)));
+                .divisionsOf(EraRules.at(LocalDateTime.of(1892, 9, 3, 0, 0).toLocalDate(), "football-league")));
         assertEquals(Divisions.NONE, ReElectionManager
-                .divisionsOf(EraRules.at(LocalDateTime.of(1891, 9, 5, 0, 0).toLocalDate(), Leagues.FOOTBALL_LEAGUE)));
+                .divisionsOf(EraRules.at(LocalDateTime.of(1891, 9, 5, 0, 0).toLocalDate(), "football-league")));
         build(5, 8, Divisions.NONE, null);
         rm().setSizes((l, d) -> 16);
         ReElection vote = open();

@@ -45,7 +45,19 @@ public final class ReplyMarks {
     /** True when {@code m} is marked, not deleted, not lapsed and not answered. */
     public static boolean awaiting(SaveGame game, Message m, LocalDate today) {
         return m != null && Boolean.TRUE.equals(m.getNeedsReply()) && !Boolean.TRUE.equals(m.getIsDeleted())
-                && !lapsed(m, today) && !answered(game, m);
+                && !lapsed(m, today) && !quietUntilLapse(game, m, today) && !answered(game, m);
+    }
+
+    /**
+     * GP-06: an AI club's bid for the player's man ({@code Approach.isOffer}) does not stop "Continue" while it waits:
+     * it is on the Home card, and its letter needs an answer on its last day only (the day it lapses).
+     */
+    static boolean quietUntilLapse(SaveGame game, Message m, LocalDate today) {
+        if (!Poaching.MSG_APPROACH.equals(m.getMessageType()) || m.getReplyBy() == null) {
+            return false;
+        }
+        Approach a = approachOf(game, m);
+        return a != null && a.isOffer() && m.getReplyBy().toLocalDate().isAfter(today);
     }
 
     /**
@@ -112,6 +124,9 @@ public final class ReplyMarks {
         }
         if (com.rndmodgames.futtoboru.engine.committee.TabledMotions.MSG_TABLED.equals(type)) {
             return com.rndmodgames.futtoboru.engine.committee.TabledMotions.answered(game, m); // DEPTH-PRESS
+        }
+        if (com.rndmodgames.futtoboru.engine.club.BoardAsks.MSG_ASK.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.club.BoardAsks.answered(game, m); // GP-09a
         }
         if (PressLetters.MSG_REPORTER.equals(type)) {
             return PressLetters.answered(game, m); // DEPTH-PRESS

@@ -38,6 +38,19 @@ public final class NextIncident {
         return -1;
     }
 
+    /** MATCH-UX-3: the tick of the first incident after {@code afterTick}, or -1 when the log holds none yet */
+    public static long nextTick(MatchEventLog log, long afterTick) {
+        if (log == null) {
+            return -1;
+        }
+        for (int i = 0; i < log.size(); i++) {
+            if (log.tick(i) > afterTick && isIncident(log.type(i))) {
+                return log.tick(i);
+            }
+        }
+        return -1;
+    }
+
     /**
      * Whether the button (key N) does anything now: while the match is played on screen or run on between two clips;
      * never over the pre-match scene, a skip, a replay or lead-in, an open panel or menu, or after full time.

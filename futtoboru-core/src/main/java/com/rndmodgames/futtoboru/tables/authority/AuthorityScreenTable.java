@@ -431,6 +431,10 @@ public class AuthorityScreenTable extends VisTable {
             title.setColor(UiTheme.color("text.heading"));
             com.rndmodgames.futtoboru.ui.FillerMark.source(title, e.confidence(), e.sources()); // FILLER-MARK
             t.add(title).left().row();
+            if (com.rndmodgames.futtoboru.ui.RecordMarks.notConfirmed(e.confidence(),
+                    com.rndmodgames.futtoboru.ui.RecordMarks.enabled())) { // QM-01
+                t.add(com.rndmodgames.futtoboru.ui.RecordMarks.notConfirmedLabel()).left().row();
+            }
             String status = c.inForce() ? text("authority_in_force")
                     : LanguageModLoader.format("authority_takes_effect", GameFormat.mediumDate(e.effective()));
             t.add(CompetitionUi.dim(text(BODY_KEY + e.authority()) + "  |  "
@@ -458,8 +462,17 @@ public class AuthorityScreenTable extends VisTable {
             t.add(wrapped(new WrapLabel(text(RULE_KEY + r.getKind().dataId())))).width(UiTheme.size("col.club")).left().top();
             t.add(wrapped(CompetitionUi.dim(text(APPLIES_KEY + (r.getAppliesTo() == null ? "all" : r.getAppliesTo())))))
                 .width(UiTheme.size("col.long")).left().top();
-            t.add(com.rndmodgames.futtoboru.ui.FillerMark.source(wrapped(new WrapLabel(ruleFigure(r))), r.getConfidence(), // FILLER-MARK
-                    r.getSources())).width(UiTheme.size("col.long")).left().top();
+            VisLabel figure = com.rndmodgames.futtoboru.ui.FillerMark.source(wrapped(new WrapLabel(ruleFigure(r))), // FILLER-MARK
+                    r.getConfidence(), r.getSources());
+            if (com.rndmodgames.futtoboru.ui.RecordMarks.notConfirmed(r.getConfidence(),
+                    com.rndmodgames.futtoboru.ui.RecordMarks.enabled())) { // QM-01: a quiet line under the figure
+                VisTable cell = new VisTable();
+                cell.add(figure).left().growX().row();
+                cell.add(com.rndmodgames.futtoboru.ui.RecordMarks.notConfirmedLabel()).left();
+                t.add(cell).width(UiTheme.size("col.long")).left().top();
+            } else {
+                t.add(figure).width(UiTheme.size("col.long")).left().top();
+            }
             t.add(CompetitionUi.dim(LanguageModLoader.format("authority_rule_since", GameFormat.mediumDate(r.getFrom())))).left().top();
             t.row();
             shown++;
@@ -548,7 +561,7 @@ public class AuthorityScreenTable extends VisTable {
     static League topLeague(SaveGame game) {
         // FIX-ARG-WORLD: the top league of the player's own country (an Argentine club reads the AAFL's season)
         String country = clubCountry(game);
-        League fl = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League fl = Leagues.topOf(game, Leagues.legacyPyramid());
         if (fl != null && (country == null || fl.getCountryDataId() == null || country.equals(fl.getCountryDataId()))) {
             return fl;
         }

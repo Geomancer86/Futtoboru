@@ -229,6 +229,7 @@
     "art.thumb.w": 128,
     "art.thumb.h": 72,
     "ticker.w": 320,
+    "transport.h": 44,
     "ticker.line.w": 290,
     "ticker.rule": 1,
     "ticker.rule.heavy": 3,

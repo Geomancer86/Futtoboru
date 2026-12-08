@@ -12,6 +12,16 @@
     "notes": "Minimal record. Runners-up of the 1898-99 Challenge Cup (1-4 to First Vienna, 5 Mar 1899, Jesuitenwiese); beat FC 98 3-1 in the semi-final. Founding year not read."
   },
   {
+    "id": "andover",
+    "name": "Andover",
+    "fullName": "Andover F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Division Two South-West 1898-99 (sixth of six)."
+  },
+  {
     "id": "bedminster",
     "name": "Bedminster",
     "fullName": "Bedminster F.C.",
@@ -43,6 +53,27 @@
       "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
     ],
     "notes": "R-63: table-only record. Joined Division One 1898-99 (tenth); resigned in 1899-1900 after 22 matches (record expunged). Opponents of Southampton in the first match at The Dell, 3 Sep 1898."
+  },
+  {
+    "id": "cowes",
+    "name": "Cowes",
+    "fullName": "Cowes F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Isle of Wight club; champions of Division Two South-West 1898-99 (10 wins in 10) and promoted by beating Royal Artillery 4-1 in the test match; resigned from Division One in 1899-1900 after 13 matches."
+  },
+  {
+    "id": "eastleigh-athletic",
+    "name": "Eastleigh Athletic",
+    "fullName": "Eastleigh Athletic F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Division Two South-West 1898-99 (fifth of six)."
   },
   {
     "id": "first-vienna-fc",
@@ -77,6 +108,26 @@
       "https://www.stevesfootballstats.uk/fa_cup_1896-97.html"
     ],
     "notes": "R-439: Jarrow (town from the name). 3 FA Cup ties in 1895-96, 1896-97 as printed on the qualifying pages. Wikipedia Jarrow_F.C. (read 2026-12-03): the page describes an original club of 1894 that disbanded in 1902 (earlier names Jarrow Croft, Jarrow Croft Villa, Palmers Jarrow in the page text, no years read); the current club continues Jarrow Croft Villa. It prints no 1893-97 FA Cup tie, so which Jarrow club played the 1895-97 ties is not stated: no founding set. Placeholder: the page read does not state a founding year for the 1893-97 club. confidence placeholder."
+  },
+  {
+    "id": "ryde",
+    "name": "Ryde",
+    "fullName": "Ryde F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Isle of Wight club; second in Division Two South-West 1898-99, left the league at the season's end."
+  },
+  {
+    "id": "sandown-bay",
+    "name": "Sandown Bay",
+    "fullName": "Sandown Bay F.C.",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "R-63: table-only record. Division Two South-West 1898-99 (fourth of six); the section was liquidated at season's end."
   },
   {
     "id": "shepherds-bush",

@@ -260,6 +260,10 @@ public final class AiTactics {
             if (!(keepBase && shape == base.getShape()) && !reshapeCandidate(shape, season, country)) {
                 continue; // ERA-25 / TAC65-04: not a shape of the day for a committee
             }
+            // GP-05a: a shape with a clearly losing record is dropped while another is on offer (placeholder, D30)
+            if (com.rndmodgames.futtoboru.engine.report.ShapeRecords.losing(game, club, shape)) {
+                continue;
+            }
             TeamSheet sheet = TeamSelector.pick(club.getId(), shape, base.legacyStyle(), fit, form);
             double overall = TeamStrength.of(sheet, squad).overall();
             if (keepBase && shape == base.getShape()) {

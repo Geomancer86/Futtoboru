@@ -230,6 +230,9 @@ public final class GameOptions {
     /** ARG-PLAY-4 (D71 Q3): a faint "(about £X)" under sums that matter in a non-£ career; on by default */
     public static final boolean DEFAULT_POUND_LINE = true;
     private static volatile boolean poundLine = DEFAULT_POUND_LINE;
+    /** QM-01 (D82 Q-7): the quiet record marks ("estimated", "N of M men from the record" ...); on by default */
+    public static final boolean DEFAULT_RECORD_MARKS = true;
+    private static volatile boolean recordMarks = DEFAULT_RECORD_MARKS;
     /** QOL-INBOX: other clubs' results go into one weekly "Back numbers" digest (on) or arrive one letter each (off) */
     public static final boolean DEFAULT_RESULTS_DIGEST = true;
     private static volatile boolean resultsDigest = DEFAULT_RESULTS_DIGEST;
@@ -432,6 +435,15 @@ public final class GameOptions {
         return poundLine;
     }
 
+    /** QM-01: true when the quiet record marks show */
+    public static boolean recordMarks() {
+        return recordMarks;
+    }
+
+    public static void setRecordMarks(boolean on) {
+        recordMarks = on;
+    }
+
     public static void setPoundLine(boolean on) {
         poundLine = on;
     }
@@ -556,6 +568,7 @@ public final class GameOptions {
         lsdStyle = preferences.getLsdStyle();
         todayValue = preferences.getTodayValue();
         poundLine = preferences.getPoundLine();
+        recordMarks = preferences.getRecordMarks();
         resultsDigest = preferences.getResultsDigest();
         feedLevel = preferences.getFeedLevel();
         labelMode = preferences.getLabelMode();

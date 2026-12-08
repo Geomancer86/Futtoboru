@@ -1144,6 +1144,42 @@ def test_street_lamps_unlisted_file_is_an_error(pack):
     assert errors(pack)
 
 
+# CAL-DATA engine scoring level by date and country (era/scoring.json)
+def scoring_edit(pack, fn):
+    edit(pack / "core" / "era" / "scoring.json", lambda d: fn(d["rows"]))
+
+
+def test_scoring_bad_values_are_errors(pack):
+    scoring_edit(pack, lambda r: r[0].update({"from": "1946", "goals": 0, "country": "atlantis",
+                                              "ecs": {"cover": "x"}}))
+    e = errors(pack)
+    assert "yyyy-mm-dd" in e and "must be above 0" in e and "unknown country `atlantis`" in e
+    assert "not a tuning path" in e and "must be a number" in e
+
+
+def test_scoring_two_rows_one_country_one_day_is_an_error(pack):
+    scoring_edit(pack, lambda r: r[1].pop("country"))
+    assert "two scoring rows start on" in errors(pack)
+
+
+def test_scoring_competition_rows_draw_pull_range_and_a_knob(pack):
+    """CAL-65d/e: a row may scope a known competition, set only some knobs (or only `ecs`), a draw pull in range."""
+    scoring_edit(pack, lambda r: r.append({"id": "t-league", "from": "1965-07-01", "competition": "football-league",
+                                           "drawPull": 0.2, "ecs": {"ai.coverBehindMinM": 3.0},
+                                           "confidence": "placeholder", "sources": []}))
+    assert errors(pack) == ""
+    scoring_edit(pack, lambda r: r[-1].update({"competition": "atlantis-cup", "drawPull": 0.9}))
+    e = errors(pack)
+    assert "unknown competition `atlantis-cup`" in e and "must be a number -0.5..0.5" in e
+    scoring_edit(pack, lambda r: [r[-1].pop(k) for k in ("drawPull", "ecs")])
+    assert "sets no knob" in errors(pack)
+
+
+def test_scoring_unsourced_non_placeholder_is_an_error(pack):
+    scoring_edit(pack, lambda r: r[0].update({"confidence": "high"}))
+    assert "no source" in errors(pack)
+
+
 # E-02 atmosphere era gate table (era/atmosphere.json)
 def atmo_edit(pack, fn):
     edit(pack / "core" / "era" / "atmosphere.json", lambda d: fn(d["rows"]))
@@ -1279,33 +1315,6 @@ def test_brains_profile_coverage_and_known_names(pack):
     assert "hold: unknown key `SWEEPER`" in out
     assert "unknown knob `pressHeight`" in out
     assert "`stick` must be a number 0..1" in out
-
-
-def test_scoring_rows_need_known_scope_knobs_in_range_and_a_source(pack):
-    """CAL-65d: engine/scoring.json rows name a known country/competition, set a knob in range and give a source."""
-    path = pack / "core" / "engine" / "scoring.json"
-
-    def bad(d):
-        d["rows"][0]["drawPull"] = 0.9
-        d["rows"][1]["country"] = "atlantis"
-        d["rows"][2].pop("source")
-        d["rows"].append({"id": "empty", "from": "1965-07-01", "confidence": "placeholder", "source": "x"})
-    edit(path, bad)
-    out = errors(pack)
-    assert "`drawPull` must be a number -0.5..0.5" in out
-    assert "atlantis" in out
-    assert "`source` must name where the numbers come from" in out
-    assert "sets no knob" in out
-
-
-def test_scoring_ecs_block_maps_paths_to_numbers(pack):
-    """CAL-65e: a scoring row's `ecs` block maps ECS parameter paths to numbers and alone counts as a knob."""
-    path = pack / "core" / "engine" / "scoring.json"
-    edit(path, lambda d: d["rows"].append({"id": "ecs-only", "from": "1965-07-01", "ecs": {"ai.coverBehindMinM": 3.0},
-                                           "confidence": "placeholder", "source": "x"}))
-    assert errors(pack) == ""
-    edit(path, lambda d: d["rows"][-1].update(ecs={"cover": "far"}))
-    assert "`ecs` must map ECS parameter paths" in errors(pack)
 
 
 def test_brains_two_profiles_for_one_line_is_an_error(pack):

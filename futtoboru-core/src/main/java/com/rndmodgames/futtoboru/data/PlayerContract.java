@@ -177,6 +177,10 @@ public class PlayerContract implements Serializable {
     private LocalDateTime appealHearing;
     /** TRF-05: the fee the tribunal fixed, in pence (null = not heard yet); a rival's fee for him is this one */
     private Integer tribunalFeePence;
+    /** GP-01a: his club's "will not sell" holds until this day (null = none). Optional in saves. */
+    private LocalDateTime notForSaleUntil;
+    /** GP-01a: the reason of the held answer (AskingPrice.Refusal name). Optional in saves. */
+    private String notForSaleWhy;
 
     // ========================================
     // CONSTRUCTORS
@@ -876,6 +880,22 @@ public class PlayerContract implements Serializable {
 
     public void setTribunalFeePence(Integer tribunalFeePence) {
         this.tribunalFeePence = tribunalFeePence;
+    }
+
+    /** GP-01a: until this day his club's "will not sell" stands, whatever changes (null = no answer held) */
+    public LocalDateTime getNotForSaleUntil() {
+        return notForSaleUntil;
+    }
+
+    /** GP-01a: the reason of the held "will not sell" (an AskingPrice reason name), or null */
+    public String getNotForSaleWhy() {
+        return notForSaleWhy;
+    }
+
+    /** GP-01a: holds his club's "will not sell" until {@code until} for {@code why}; null clears it */
+    public void holdNotForSale(LocalDateTime until, String why) {
+        this.notForSaleUntil = until;
+        this.notForSaleWhy = until == null ? null : why;
     }
 
     public boolean isOpenToOffers() {

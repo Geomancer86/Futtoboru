@@ -100,14 +100,14 @@ class TransferMarketsTests {
         for (int year = 1888; year <= 1970; year++) {
             for (int month : new int[] { 1, 5, 9 }) {
                 LocalDate day = LocalDate.of(year, month, 1);
-                EraProfile.Resolved old = profile.at(day, null, Leagues.FOOTBALL_LEAGUE);
+                EraProfile.Resolved old = profile.at(day, null, "football-league");
                 boolean retain = old.has(TransferFees.PARAM_RETAIN) && old.getBoolean(TransferFees.PARAM_RETAIN);
                 assertEquals(retain, TransferFees.retainAndTransfer(day), day + ": retain and transfer");
                 double cap = old.has(TransferFees.PARAM_CAP) ? old.getDouble(TransferFees.PARAM_CAP) : 0;
                 assertEquals(cap > 0 ? Integer.valueOf((int) Math.round(cap * 240)) : null, TransferFees.capPence(day),
                         day + ": fee cap");
             }
-            EraProfile.Resolved sep = profile.at(LocalDate.of(year, 9, 1), null, Leagues.FOOTBALL_LEAGUE);
+            EraProfile.Resolved sep = profile.at(LocalDate.of(year, 9, 1), null, "football-league");
             double pounds = sep.has(WageCap.PARAM) ? sep.getDouble(WageCap.PARAM) : 0;
             BigDecimal expected = pounds > 0 ? ContractBand.ofShillings((int) Math.round(pounds * 20)) : null;
             BigDecimal cap = WageCap.forSeason(year);

@@ -1,0 +1,128 @@
+{
+  "description": "CAL-DATA (CAL65-FIX, D78), CAL-65d/e (D80): the scoring level of both engines by date, country and competition. Both engines are tuned on 1888-89 (CAL-00, E-20); a day before every row (or no day) plays the engine's own numbers (goal factor 1, CAL-00's home edge and strength exponent, no draw pull, no ECS tuning), so 1888-1939 stay draw for draw the same. A row holds from its `from` day; the rows that hold are laid over one another: rows with no country or competition first, then the home club's `country`, then the match's `competition` (each in `from` order), each setting only the knobs it names (an `ecs` path likewise). goals: the instant result's goal expectation factor (1 = 1888-89); homeAdvantage: the home side's form multiplier (engine 1.18); strengthExponent: how hard the attack-against-defence share moves the mean (engine 3.0); drawPull: after the first half the side ahead scores at 1 - pull of its mean and the side behind at 1 + pull; `ecs`: PhysicsParams tuning paths laid over the clock's calibration (engine/ticks.json). Numbers are placeholders (D30), measured by Cal65AdvisoryTest against the docs/data results files (test code only, D17).",
+  "rows": [
+    {
+      "id": "postwar",
+      "from": "1946-07-01",
+      "goals": 0.62,
+      "homeAdvantage": 1.21,
+      "strengthExponent": 2.5,
+      "drawPull": 0.0,
+      "ecs": {
+        "ai.coverBehindMinM": 2.8,
+        "action.diveReachMinM": 0.4,
+        "action.diveReachMaxM": 0.62,
+        "action.awayNoiseGain": 0.6
+      },
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "real 1965-66 England: 2.95-3.15 goals a game, draws 22-28%, home wins 52-55%, home goal share 0.60-0.63; home edge 1.18 and exponent 3.0 before (CAL-00); cover floor tighter than CAL-E's 4.0, gloved keepers reach further (ticks.json 0.22/0.45), away noise up from 0.45 Instant (CAL-65d): docs/data/results_1965-66_first.csv .. results_1965-66_fourth.csv (Cal65AdvisoryTest)."
+    },
+    {
+      "id": "postwar-scotland",
+      "from": "1946-07-01",
+      "country": "scotland",
+      "goals": 0.75,
+      "homeAdvantage": 1.21,
+      "strengthExponent": 2.5,
+      "ecs": {
+        "ai.coverBehindMinM": 3.5,
+        "action.diveReachMinM": 0.22,
+        "action.diveReachMaxM": 0.45,
+        "action.awayNoiseGain": 0.4
+      },
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "real 1965-66 Scotland: 3.7 goals a game, draws 16-22%, home wins 51%, home goal share 0.57-0.59; keeps the clock's keeper Instant (CAL-65d): docs/data/scottish_results_1965-66.csv (Cal65AdvisoryTest); docs/data/scottish_results_1965-66_second.csv (Cal65AdvisoryTest). ECS: keeps the clock's keeper (engine/ticks.json 0.22/0.45, set here since the rows stack)."
+    },
+    {
+      "id": "postwar-argentina",
+      "from": "1946-07-01",
+      "country": "argentina",
+      "goals": 0.46,
+      "homeAdvantage": 1.1,
+      "strengthExponent": 1.8,
+      "drawPull": 0.42,
+      "ecs": {
+        "action.diveReachMinM": 0.75,
+        "action.diveReachMaxM": 1.0,
+        "action.diveCatchFactor": 0.8,
+        "action.awayNoiseGain": 0.25
+      },
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "Instant (CAL-65d): docs/data/results_1965_argentina.csv (Cal65AdvisoryTest). ECS (CAL-65e): away noise 0.25 takes the home edge to the real 38 % home wins; the keeper reaches further and holds more to bring the goals toward 2.3."
+    },
+    {
+      "id": "postwar-football-league",
+      "from": "1946-07-01",
+      "competition": "football-league",
+      "goals": 0.625,
+      "drawPull": 0.25,
+      "ecs": {
+        "action.diveReachMinM": 0.37,
+        "action.diveReachMaxM": 0.58
+      },
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "Instant (CAL-65d): docs/data/results_1965-66_first.csv (Cal65AdvisoryTest). ECS (CAL-65e): First Division keepers a little shorter than the general post-war row (2.96 to ~3.17 goals a game, real 3.15)."
+    },
+    {
+      "id": "postwar-football-league-second",
+      "from": "1946-07-01",
+      "competition": "football-league-second",
+      "goals": 0.645,
+      "homeAdvantage": 1.34,
+      "strengthExponent": 1.6,
+      "drawPull": 0.5,
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "Instant (CAL-65d): docs/data/results_1965-66_second.csv (Cal65AdvisoryTest)."
+    },
+    {
+      "id": "postwar-football-league-third",
+      "from": "1946-07-01",
+      "competition": "football-league-third",
+      "goals": 0.6,
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "Instant (CAL-65d): docs/data/results_1965-66_third.csv (Cal65AdvisoryTest)."
+    },
+    {
+      "id": "postwar-football-league-fourth",
+      "from": "1946-07-01",
+      "competition": "football-league-fourth",
+      "goals": 0.64,
+      "homeAdvantage": 1.25,
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "Instant (CAL-65d): docs/data/results_1965-66_fourth.csv (Cal65AdvisoryTest)."
+    },
+    {
+      "id": "postwar-scottish-league",
+      "from": "1946-07-01",
+      "competition": "scottish-league",
+      "homeAdvantage": 1.13,
+      "strengthExponent": 2.8,
+      "drawPull": -0.3,
+      "ecs": {
+        "action.diveReachMinM": 0.3,
+        "action.diveReachMaxM": 0.53
+      },
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "Instant (CAL-65d): docs/data/scottish_results_1965-66.csv (Cal65AdvisoryTest). ECS (CAL-65e): Scottish First Division keepers reach further than the clock's (4.01 to ~3.64 goals a game, real 3.69)."
+    },
+    {
+      "id": "postwar-scottish-league-second",
+      "from": "1946-07-01",
+      "competition": "scottish-league-second",
+      "goals": 0.78,
+      "homeAdvantage": 1.18,
+      "drawPull": 0.2,
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "Instant (CAL-65d): docs/data/scottish_results_1965-66_second.csv (Cal65AdvisoryTest)."
+    }
+  ]
+}

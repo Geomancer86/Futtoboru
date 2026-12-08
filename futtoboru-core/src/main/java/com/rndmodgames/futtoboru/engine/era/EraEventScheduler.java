@@ -24,6 +24,9 @@ public final class EraEventScheduler {
 
     public static final String MESSAGE_TYPE = "ERA_EVENT";
 
+    /** The era-event authority of a rule whose owner is not researched yet (data enum value {@code unknown}). */
+    public static final String UNKNOWN_AUTHORITY = "unknown";
+
     private final EraProfile era;
     private final MessageManager messages;
 
@@ -48,6 +51,9 @@ public final class EraEventScheduler {
             if (start != null && e.announced().isBefore(start)) {
                 continue; // history before the game began: folded into the baseline, not sent
             }
+            if (e.silent()) {
+                continue; // DC-06w2: an engine-only row (a placeholder era boundary) is never news
+            }
             Message m = build(e, today);
             messages.deliverMessage(m);
             out.add(m);
@@ -66,7 +72,8 @@ public final class EraEventScheduler {
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(MESSAGE_TYPE);
-        m.setSender(e.authority());
+        // DC-AUTH-UNKNOWN: an event whose owner is unresearched names no body (no "the FA announces"); the secretary relays it
+        m.setSender(UNKNOWN_AUTHORITY.equals(e.authority()) ? null : e.authority());
         m.setActionData(e.id());
         m.setPriority(e.mandatory() ? MessagePriority.URGENT
                 : "LOW".equals(e.priority()) ? MessagePriority.LOW : MessagePriority.NORMAL);

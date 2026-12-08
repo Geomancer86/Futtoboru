@@ -120,6 +120,11 @@ public final class Scoreboard extends VisTable {
                 Math.max(1, minute));
     }
 
+    /** MATCH-UX-9: the clock line kept during a replay, a small tag beside it ("2nd half, 55 min  [REPLAY]") */
+    public static String withReplayTag(String clockLine, String tag) {
+        return (clockLine == null ? "" : clockLine) + "  [" + tag + "]";
+    }
+
     /** the chip's colour: the shirt's (a copy), or the neutral grey for a club with no kit sheet */
     public static Color chipColour(Color kit) {
         return kit != null ? kit.cpy() : UiTheme.color(NO_KIT);

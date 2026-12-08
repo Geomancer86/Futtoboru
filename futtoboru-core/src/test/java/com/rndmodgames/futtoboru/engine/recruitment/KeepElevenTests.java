@@ -138,6 +138,33 @@ class KeepElevenTests extends BaseTest {
     }
 
     @Test
+    void aFreeAgentRegisteredWithAnotherClubThisSeasonIsPassedBy() {
+        // FIX-REG-GAP (D31): Derby's man of May 1892, released, was engaged by Stoke's keep-eleven with no
+        // registration; Liverpool's approach then took Stoke's consent while Derby's registration stood
+        SaveGame g = world(1, 2, 3, 4, 5, 6, 7, 8, 9, 10); // no goalkeeper
+        Club c = g.getAllClubs().get(0);
+        Club derby = new Club();
+        derby.setId(g.getIdAllocator().nextId());
+        derby.setName("Derby");
+        g.getAllClubs().add(derby);
+        Player held = man(g, "Heldman", Position.GOALKEEPER);
+        g.getFreeAgents().add(held);
+        int season = CandidatePools.poolSeason(g, SEPT.toLocalDate());
+        com.rndmodgames.futtoboru.data.recruitment.Registration r =
+                new com.rndmodgames.futtoboru.data.recruitment.Registration(held.getId(), derby.getId(), season,
+                        SEPT.minusMonths(3));
+        r.setStatus(com.rndmodgames.futtoboru.data.recruitment.Registration.APPROVED);
+        r.setProfessional(true);
+        g.getRegistrations().add(r);
+        assertTrue(Registrations.heldByRegistration(g, held, c, SEPT.toLocalDate()));
+        List<Player> men = ContractManager.keepEleven(g, c, SEPT.toLocalDate(), RandomSource.seeded(7L));
+        assertEquals(1, men.size(), "a local man keeps the eleven");
+        assertTrue(!men.contains(held) && !c.getPlayers().contains(held), "Derby's registered man is not engaged");
+        assertTrue(g.getFreeAgents().contains(held), "he waits for a consented registration");
+        assertTrue(!Registrations.heldByRegistration(g, held, derby, SEPT.toLocalDate()), "his own club holds him");
+    }
+
+    @Test
     void elevenMenWhoCannotFieldASideSignTheMissingLine() {
         SaveGame g = world(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 10); // eleven, no goalkeeper
         Club c = g.getAllClubs().get(0);

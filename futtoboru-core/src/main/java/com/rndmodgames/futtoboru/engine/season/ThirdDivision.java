@@ -40,8 +40,6 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public final class ThirdDivision {
 
-    /** The data id prefix of the Third Division sections (football-league-third, -third-north, -third-south). */
-    public static final String PREFIX = "football-league-third";
     /** The rule file with the latitudes of the clubs' towns. */
     static final String RULE = PyramidSeason.LATITUDES;
 
@@ -60,7 +58,8 @@ public final class ThirdDivision {
     /** @return true when the league is a Third Division section (by its data id) */
     public static boolean isSection(SaveGame game, League league) {
         String id = league != null ? Leagues.dataIdOf(game, league) : null;
-        return id != null && id.startsWith(PREFIX);
+        // DC-06w2 (D80): a level-3 division of the legacy pyramid (the Third Division, its North and South sections)
+        return id != null && Integer.valueOf(3).equals(Pyramids.levelOf(Leagues.legacyPyramid(), id));
     }
 
     /** @return the game's Third Division sections that are not lapsed, in the authority's order */

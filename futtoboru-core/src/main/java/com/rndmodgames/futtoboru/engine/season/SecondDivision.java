@@ -32,7 +32,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * LG-1892d (and the Alliance part of LG-1892e): the Football League's Second Division, formed by the game's own vote
  * (D-1 A', docs/design/LEAGUE_1892.md §3-4). When the League's annual meeting has held its second ballot
  * ({@link ReElectionManager}, the era's {@code league.secondDivisionClubs} &gt; 0), the Second Division becomes a second
- * league of the main authority (data id {@link #DATA_ID}, level 2, its rule file {@code rules/football-league-second.json}
+ * league of the main authority (data id {@link #dataId}, level 2, its rule file {@code rules/football-league-second.json}
  * until LG-1892a brings the record into core). Its members are ballot two's winners, then, for any chair still
  * empty, the failed First Division members that no ballot took (never out without a vote: design §5). Every member
  * joins through {@link Leagues#join} (the one-league rule: it leaves the Alliance). Fewer than {@code minimumClubs} (8,
@@ -54,8 +54,11 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public final class SecondDivision {
 
-    /** The Second Division's data id (design §4). */
-    public static final String DATA_ID = "football-league-second";
+    /** The Second Division's data id (design §4); DC-06w2 (D80): the legacy pyramid's first level-2 division. */
+    public static String dataId() {
+        return Pyramids.firstAt(Leagues.legacyPyramid(), 2);
+    }
+
     /** The era parameter of the Second Division's re-election places (D30: default the rule file's 4). */
     public static final String REELECTION = "league.secondDivisionReElection";
 
@@ -73,7 +76,7 @@ public final class SecondDivision {
 
     /** @return the Second Division of the game, or null before it is formed */
     public static League of(SaveGame game) {
-        return Leagues.byDataId(game, DATA_ID);
+        return Leagues.byDataId(game, dataId());
     }
 
     /** @return the era's {@code league.secondDivisionReElection} on a day, or null when it says nothing */
@@ -81,14 +84,14 @@ public final class SecondDivision {
         if (day == null) {
             return null;
         }
-        EraProfile.Resolved era = EraRules.at(day, Leagues.FOOTBALL_LEAGUE);
+        EraProfile.Resolved era = EraRules.at(day, Leagues.legacyTop());
         return era.has(REELECTION) ? Math.max(0, era.getInt(REELECTION)) : null;
     }
 
     static int minimumClubs() {
         // C2-09: the level record's `formedBy: vote` minimum wins; else the rule file's; else 8
-        return PyramidSeason.minimumClubs(Pyramids.formation(DATA_ID),
-                RuleFile.integer(RuleFile.of(DATA_ID), "minimumClubs"), MIN_CLUBS);
+        return PyramidSeason.minimumClubs(Pyramids.formation(dataId()),
+                RuleFile.integer(RuleFile.of(dataId()), "minimumClubs"), MIN_CLUBS);
     }
 
     static int allianceMinimumClubs() {
@@ -98,31 +101,31 @@ public final class SecondDivision {
     /** C2-09: the pyramid's `lapses` entry for the Alliance in this season wins; else the rule file's; else 6. */
     static int allianceMinimumClubs(int year) {
         return PyramidSeason.lapseMinimum(Pyramids.lapse(FoundingRule.ALLIANCE, year),
-                RuleFile.integer(RuleFile.of(DATA_ID), "allianceMinimumClubs"), ALLIANCE_MIN_CLUBS);
+                RuleFile.integer(RuleFile.of(dataId()), "allianceMinimumClubs"), ALLIANCE_MIN_CLUBS);
     }
 
     /** C2-09: the {@code election} that fills the Second Division's chairs in the season starting in year, or null. */
     static PyramidSeason.Mechanism election(int year) {
-        String pyramid = Leagues.pyramidOfDivision(DATA_ID);
-        Integer level = Pyramids.levelOf(pyramid, DATA_ID);
+        String pyramid = Leagues.pyramidOfDivision(dataId());
+        Integer level = Pyramids.levelOf(pyramid, dataId());
         PyramidSeason.Link link = level != null ? PyramidSeason.exitLink(pyramid, level, year, "election") : null;
         return link != null ? link.exit("election") : null;
     }
 
     private static String name() {
-        JsonValue file = RuleFile.of(DATA_ID);
+        JsonValue file = RuleFile.of(dataId());
         String n = RuleFile.text(file, "name");
         return n != null ? n : NAME;
     }
 
     private static int level() {
         return level(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData(),
-                RuleFile.integer(RuleFile.of(DATA_ID), "level"));
+                RuleFile.integer(RuleFile.of(dataId()), "level"));
     }
 
     /** GD-PACK2: the competition record's own {@code level} wins; else the rule file's; else 2. */
     public static int level(com.rndmodgames.futtoboru.system.data.GameData data, Integer fromRule) {
-        Integer d = data == null ? null : data.competitionLevel(DATA_ID);
+        Integer d = data == null ? null : data.competitionLevel(dataId());
         if (d != null) {
             return d;
         }
@@ -204,12 +207,12 @@ public final class SecondDivision {
         League league = new League();
         league.setId(game.getIdAllocator().nextId());
         league.setName(name());
-        league.setDataId(DATA_ID);
-        league.setPyramidId(Leagues.pyramidOfDivision(DATA_ID)); // C2-05a
+        league.setDataId(dataId());
+        league.setPyramidId(Leagues.pyramidOfDivision(dataId())); // C2-05a
         league.setLevel(level());
         // C2-06: its own dated `table` block, else the League's rules
         league.setRules(com.rndmodgames.futtoboru.engine.era.TableRules.leagueRules(
-                com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.leagueMonthsStart(year), DATA_ID,
+                com.rndmodgames.futtoboru.engine.contracts.SeasonWindow.leagueMonthsStart(year), dataId(),
                 fl.getRules() != null ? fl.getRules() : CompetitionRules.createHistoricalRules()));
         league.setLeagueClubs(new ArrayList<>());
         league.setCountry(fl.getCountry());
@@ -217,7 +220,7 @@ public final class SecondDivision {
             Competition record = new Competition();
             record.setId(game.getIdAllocator().nextId());
             record.setName(league.getName());
-            record.setDataId(DATA_ID);
+            record.setDataId(dataId());
             record.setCompetitionType(Competition.COMPETITION_LEAGUE);
             record.setCountryId(league.getCountry() != null ? league.getCountry().getId() : null); // DC-02
             game.getAllLeagues().add(record);

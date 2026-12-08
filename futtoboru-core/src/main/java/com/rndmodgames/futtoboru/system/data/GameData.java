@@ -195,6 +195,8 @@ public class GameData {
         ENUMS.put("club_standing", new TreeSet<>(Arrays.asList("league", "other", "amateur")));
         // R-02 / R-11a (same lists as tools/data/validate.py)
         ENUMS.put("injury_kind", new TreeSet<>(Arrays.asList("knock", "passenger", "carried-off")));
+        // RS-01: a division in sections: the section winners play off, or each section's winner is its own
+        ENUMS.put("section_champion", new TreeSet<>(Arrays.asList("play-off", "sections")));
         // G-10: the fan-love meter's rules (same list as tools/data/validate.py)
         ENUMS.put("fan_rule_kind", new TreeSet<>(Arrays.asList("appearance", "goal", "derby-goal", "cup-tie-won",
                 "cup-final-won", "absence", "band", "hysteresis", "legend-damping", "jitter")));
@@ -432,7 +434,7 @@ public class GameData {
                 // ER66-06c (D80): its automatic up/down links move clubs by the final table even with a down link
                 // (no votes; PyramidRollCall), e.g. Argentina's Primera from 1967
                 "movesByTable", "bool",
-                "lapses", "list:division_lapse", "sources", "strs!",
+                "lapses", "list:division_lapse", "nationalCup", "ref:competition", "sources", "strs!",
                 "confidence", "enum:data_confidence!", "notes", "str");
         spec("pyramid_level", "from", "seasonkey!", "until", "seasonkey", "level", "int!",
                 "divisions", "refs:competition!", "formedBy", "obj:division_formation", "notes", "str");
@@ -533,7 +535,7 @@ public class GameData {
         spec("place_population", "year", "int!", "population", "int!", "confidence", "enum:data_confidence!",
                 "sources", "strs", "notes", "str");
         spec("nickname", "name", "str!", "from", "int", "to", "int", "period", "bool", "sources", "strs!");
-        spec("club_name", "name", "str!", "from", "int!", "to", "int", "sources", "strs!");
+        spec("club_name", "name", "str!", "from", "int!", "to", "int", "rename", "bool", "sources", "strs!");
         spec("history_club", "hook", "str!", "history", "strs!", "seasons", "seasontexts", "sources", "strs!");
         spec("history_person", "bio", "str!", "sources", "strs!");
         spec("ground", "id", "str!", "name", "str!", "opened", "int", "capacity", "int", "value", "num",
@@ -574,7 +576,12 @@ public class GameData {
                 "startAt", "str");
         spec("edition", "id", "str!", "competition", "ref:competition!", "name", "str!", "participants",
                 "refs:club!", "sources", "strs!", "notes", "str", "neutralVenues", "obj:neutral_venues",
-                "format", "obj:cup_format");
+                "format", "obj:cup_format",
+                // RS-01: a division in regional sections and how its champion is decided (engine/season/LeagueSections)
+                "sections", "list:league_section", "sectionOutcome", "obj:section_outcome");
+        spec("league_section", "id", "str!", "name", "str!", "clubs", "refs:club!", "notes", "str");
+        spec("section_outcome", "champion", "enum:section_champion!", "confidence", "enum:data_confidence!",
+                "sources", "strs", "notes", "str");
         // GD-PACK (VAL-03): a cup edition's entry rule; a season's real AGM outcomes (reference only, D17); a sourced
         // move of a man between two squads of one season. Same fields as tools/data/validate.py.
         spec("cup_format", "qualifyingRounds", "int!", "properClubs", "int!", "exempt", "obj:cup_exempt!",
@@ -806,6 +813,10 @@ public class GameData {
         spec("national_selection", "id", "str!", "country", "ref:country!", "from", "date!", "until", "date",
                 "mode", "str!", "person", "str", "clubMustRelease", "bool!", "leagueStops", "bool!",
                 "picksAbroad", "bool!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // H-14a: a World Cup match: a group match names both sides, a knockout one names slots ("1:A" = winner of group A, "W:qf1")
+        spec("tournament_fixture", "id", "str!", "competition", "str!", "stage", "str!", "group", "str", "date", "date!",
+                "home", "ref:country", "away", "ref:country", "homeSlot", "str", "awaySlot", "str", "venue", "str!",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("national_side", "id", "str!", "country", "ref:country!", "tier", "int!", "strength", "num!",
                 "colours", "strs", "homeGrounds", "strs", "standingSquad", "strs",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -835,6 +846,10 @@ public class GameData {
         // ECO-07 (D73, ECONOMY_1965 §4.3): a country's price level on a day, in that day's money (PriceIndex)
         spec("price_index", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
                 "index", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // GP-01a (FUT-05 Q-4): a market's asking-price model from a day (AskingPrice); placeholder numbers (D30)
+        spec("transfer_fee_model", "id", "str!", "country", "ref:country!", "from", "date!", "basePounds", "num!",
+                "ratingPower", "num!", "levelScale", "nums!", "noLeagueScale", "num!", "yearLeftShare", "num!",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // TRF-16: a dated real move an AI buyer makes in Historical (HistoricalAnchors); ids are data ids, not refs: the
         // men and clubs may live in a pack or staging only, and an anchor whose man or club is absent is skipped
         spec("transfer_anchor", "id", "str!", "date", "date!", "dateCertainty", "str", "person", "str!", "from", "str!",
@@ -929,6 +944,7 @@ public class GameData {
         PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
         PACK_FILES.put("transfers/anchors.json", new String[] { "transfer_anchor", null });
         PACK_FILES.put("transfers/markets.json", new String[] { "transfer_market", null });
+        PACK_FILES.put("transfers/fee_models.json", new String[] { "transfer_fee_model", null });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("health/tuning.json", new String[] { "vice_tuning", null });
@@ -937,6 +953,7 @@ public class GameData {
         PACK_FILES.put("career/language_use.json", new String[] { "language_use", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
+        PACK_FILES.put("club/board_traits.json", new String[] { "stature_tuning", null });
         PACK_FILES.put("detail/presets.json", new String[] { "detail_preset", null });
         PACK_FILES.put("cups/charity_cups.json", new String[] { "charity_cup", null });
         PACK_FILES.put("cups/charity_tuning.json", new String[] { "charity_tuning", null });
@@ -947,6 +964,7 @@ public class GameData {
         PACK_FILES.put("internationals/competitions.json", new String[] { "international_competition", null });
         PACK_FILES.put("internationals/selection.json", new String[] { "national_selection", null });
         PACK_FILES.put("internationals/sides.json", new String[] { "national_side", null });
+        PACK_FILES.put("internationals/world_cup_1966.json", new String[] { "tournament_fixture", null });
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
         PACK_FILES.put("places.json", new String[] { "place", PLACE });
@@ -1022,6 +1040,10 @@ public class GameData {
     private final List<String> streetLampWhere = new ArrayList<>();
     private com.rndmodgames.futtoboru.match.ecs.view.StreetLamps streetLamps =
             com.rndmodgames.futtoboru.match.ecs.view.StreetLamps.GAS_ONLY;
+    /** CAL-DATA: era/scoring.json of every pack in load order (null: none loaded, the shipped core file holds). */
+    private final List<String> scoringFiles = new ArrayList<>();
+    private final List<String> scoringWhere = new ArrayList<>();
+    private com.rndmodgames.futtoboru.engine.simulation.EraScoring.Table scoring;
     /** E-05: era/exhibitions.json of every pack in load order, parsed after them. */
     private final List<String> exhibitionFiles = new ArrayList<>();
     private final List<String> exhibitionWhere = new ArrayList<>();
@@ -1435,7 +1457,7 @@ public class GameData {
         JsonValue v = record == null ? null : record.json.get(field);
         for (JsonValue x = v == null || !v.isArray() ? null : v.child; x != null; x = x.next) {
             out.add(new HistoryName(x.getString("name", ""), x.getInt("from", 0), x.getInt("to", 0),
-                    x.getBoolean("period", false), strings(x.get("sources"))));
+                    x.getBoolean("period", false), x.getBoolean("rename", false), strings(x.get("sources"))));
         }
         return out;
     }
@@ -1985,6 +2007,9 @@ public class GameData {
         } else if (f.equals("era/street_lamps.json")) {
             streetLampFiles.add(text);
             streetLampWhere.add(where);
+        } else if (f.equals("era/scoring.json")) {
+            scoringFiles.add(text);
+            scoringWhere.add(where);
         } else if (f.equals("era/occasions.json")) {
             galaFiles.add(text);
             galaWhere.add(where);
@@ -1996,7 +2021,8 @@ public class GameData {
             livingHistoryWhere = where;
         } else {
             report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
-                    + "era/exhibitions.json, era/occasions.json, era/bodies.json, era/livinghistory.json, era/street_lamps.json)");
+                    + "era/exhibitions.json, era/occasions.json, era/bodies.json, era/livinghistory.json, era/street_lamps.json, "
+                    + "era/scoring.json)");
         }
     }
 
@@ -2082,6 +2108,13 @@ public class GameData {
                 report.error(String.join(", ", streetLampWhere), "street lamps: " + e.getMessage());
             }
         }
+        if (!scoringFiles.isEmpty()) {
+            try {
+                scoring = com.rndmodgames.futtoboru.engine.simulation.EraScoring.parse(scoringFiles);
+            } catch (RuntimeException e) {
+                report.error(String.join(", ", scoringWhere), "era scoring: " + e.getMessage());
+            }
+        }
         if (eraBaseline == null) {
             if (!eraEvents.isEmpty()) {
                 report.error(eraEventsWhere.get(0), "era events without an era/baseline.json");
@@ -2150,6 +2183,11 @@ public class GameData {
     }
 
     /** E-02: the atmosphere era gate table; empty (every look off) when the data has none or it failed to load. */
+    /** CAL-DATA: the scoring rows by date and country of the loaded packs (null when none: the shipped file holds). */
+    public com.rndmodgames.futtoboru.engine.simulation.EraScoring.Table scoring() {
+        return scoring;
+    }
+
     /** VIEW-LAMPS-ERA: the street lamps by date of the loaded packs (gas only when none). */
     public com.rndmodgames.futtoboru.match.ecs.view.StreetLamps streetLamps() {
         return streetLamps;

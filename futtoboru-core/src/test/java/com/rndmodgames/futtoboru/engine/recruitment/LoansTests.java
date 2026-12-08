@@ -56,7 +56,7 @@ class LoansTests extends BaseTest {
         com.rndmodgames.futtoboru.data.League fl = new com.rndmodgames.futtoboru.data.League();
         fl.setId(game.getIdAllocator().nextId());
         fl.setName("Football League");
-        fl.setDataId(Leagues.FOOTBALL_LEAGUE);
+        fl.setDataId("football-league");
         fl.setLevel(1);
         fl.setLeagueClubs(new ArrayList<>());
         game.getMainAuthority().getLeagues().add(fl);
@@ -66,7 +66,7 @@ class LoansTests extends BaseTest {
         Competition record = new Competition();
         record.setId(game.getIdAllocator().nextId());
         record.setName("Football League");
-        record.setDataId(Leagues.FOOTBALL_LEAGUE);
+        record.setDataId("football-league");
         game.getAllLeagues().add(record);
         for (Club c : ContractManager.uniqueClubs(game)) {
             fl.getLeagueClubs().add(c);

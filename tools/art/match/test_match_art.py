@@ -100,14 +100,15 @@ def test_every_league_club_has_a_kit_sheet_at_both_scales(index):
 
 
 def test_kit_descriptors_are_valid():
-    clubs = {c["id"] for c in json.loads(CLUBS_JSON.read_text(encoding="utf-8"))}
+    clubs = {c["id"] for f in CLUBS_JSON.parent.parent.glob("*/clubs.json")
+             for c in json.loads(f.read_text(encoding="utf-8"))}
     for season, kits in m.load_kits().items():
         for club, k in kits.items():
             assert club in clubs, club
-            assert k["pattern"] in ("plain", "halves", "quarters", "hoops", "stripes", "sash", "spots"), club
+            assert k["pattern"] in ("plain", "halves", "quarters", "hoops", "stripes", "sash", "spots", "band"), club
             assert k["colours"] and all(len(c) == 7 and c[0] == "#" for c in k["colours"]), club
             assert isinstance(k["uncertain"], bool) and isinstance(k["guessed"], list) and k["notes"], club
-            if k["pattern"] in ("halves", "quarters", "stripes", "sash", "spots"):
+            if k["pattern"] in ("halves", "quarters", "stripes", "sash", "spots", "band"):
                 assert len(k["colours"]) >= 2, club
 
 

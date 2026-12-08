@@ -1,0 +1,331 @@
+package com.rndmodgames.futtoboru.autotest;
+
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.io.IOException;
+import java.lang.reflect.Field;
+import java.lang.reflect.Proxy;
+import java.nio.IntBuffer;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Locale;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Tag;
+import org.junit.jupiter.api.Test;
+
+import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.math.Vector2;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.Group;
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.Label;
+import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
+import com.kotcrab.vis.ui.VisUI;
+import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
+import com.rndmodgames.futtoboru.match.watch.MatchWatchView;
+import com.rndmodgames.futtoboru.ui.UiTheme;
+
+/**
+ * MATCH-UX-0: a capture of the ECS watch screen for the UX audit (docs/design/MATCH_UX.md). A 1965-66 English career
+ * (Liverpool, ECS) is played to 10 August 1965, then watches its next match headless on a no-op GL; at kick-off, mid-first-half, half-time, the first
+ * goal and full time the stage's actor tree (class, name, bounds, visible, text) is written at 960x540 and 1920x1080
+ * to {@code target/match-ux/<moment>_<w>x<h>.txt}. No PNG: there is no offscreen GL in a headless run. Asserts only
+ * that every moment was reached and written; the audit reads the files.
+ */
+@Tag("slow")
+class MatchWatchCaptureTest extends BaseTest {
+
+    private static final int[][] SIZES = { { 960, 540 }, { 1280, 720 }, { 1920, 1080 } };
+    private static final Path OUT = Path.of("target", "match-ux");
+    private static boolean loadedVisUi;
+    private static Career1965 run;
+
+    private static Object dflt(Class<?> type) {
+        if (type == boolean.class) {
+            return false;
+        }
+        if (type == int.class) {
+            return 0;
+        }
+        if (type == float.class) {
+            return 0f;
+        }
+        if (type == long.class) {
+            return 0L;
+        }
+        return null;
+    }
+
+    /** a GL that does nothing but lets shaders compile and frame buffers complete */
+    private static GL20 noOpGl() {
+        return (GL20) Proxy.newProxyInstance(GL20.class.getClassLoader(), new Class<?>[] { GL20.class },
+                (proxy, method, args) -> {
+                    switch (method.getName()) {
+                    case "glCreateShader":
+                    case "glCreateProgram":
+                    case "glGenTexture":
+                    case "glGenBuffer":
+                    case "glGenFramebuffer":
+                    case "glGenRenderbuffer":
+                        return 1;
+                    case "glCheckFramebufferStatus":
+                        return GL20.GL_FRAMEBUFFER_COMPLETE;
+                    case "glGetShaderiv":
+                    case "glGetProgramiv":
+                        int pname = (Integer) args[1];
+                        if (pname == GL20.GL_COMPILE_STATUS || pname == GL20.GL_LINK_STATUS) {
+                            ((IntBuffer) args[2]).put(0, 1);
+                        }
+                        return null;
+                    case "glGetShaderInfoLog":
+                    case "glGetProgramInfoLog":
+                    case "glGetString":
+                        return "";
+                    case "glGetIntegerv":
+                        if (args[1] instanceof IntBuffer) {
+                            ((IntBuffer) args[1]).put(0, 4096);
+                        }
+                        return null;
+                    default:
+                        return dflt(method.getReturnType());
+                    }
+                });
+    }
+
+    @BeforeAll
+    static void career() throws IOException {
+        run = Career1965.start();
+        GL20 gl = noOpGl();
+        Gdx.gl = gl;
+        Gdx.gl20 = gl;
+        if (!VisUI.isLoaded()) {
+            VisUI.load(Gdx.files.internal("skin/tixel.json"));
+            loadedVisUi = true;
+        }
+        if (!UiTheme.isLoaded()) {
+            UiTheme.loadDefault();
+        }
+        Files.createDirectories(OUT);
+    }
+
+    @AfterAll
+    static void finish() {
+        Career1965.finish();
+        if (loadedVisUi) {
+            VisUI.dispose(false);
+        }
+        BaseTest.clearLeftoverGl();
+    }
+
+    @Test
+    void capturesTheWatchScreenAtEachMoment() throws Exception {
+        // the league draws are read and the summer passes the way Continue goes; the first match after it is watched
+        run.playTo(java.time.LocalDate.of(1965, 8, 10));
+        assertTrue(run.problems.isEmpty(), run.problems.toString());
+        // the summer ran on the instant result (fast); the watched match is the ECS engine's, the game's default
+        run.game.getWorld().put(com.rndmodgames.futtoboru.system.newgame.WorldOptions.MATCH_ENGINE,
+                com.rndmodgames.futtoboru.engine.simulation.MatchEngine.ECS);
+        Match first = run.game.getCurrentClub().getScheduledMatches().stream()
+                .filter(m -> m.getMatchDateTime() != null && !Boolean.TRUE.equals(m.getIsPlayed()))
+                .min(Comparator.comparing(Match::getMatchDateTime)).orElseThrow();
+        run.game.setGameDate(first.getMatchDateTime());
+        FuttoboruGameEngine.WatchSession session = run.engine.startWatch();
+        assertNotNull(session, "the first match of 1965-66 can be watched on the ECS engine");
+        MatchWatchView view = new MatchWatchView(run.app, session, () -> {
+        });
+        EcsMatchEngine.Live live = session.watched().live();
+        Stage stage = stageOf(view);
+        List<String> written = new ArrayList<>();
+        String header = first.getMatchDateTime() + " " + session.prepared().homeClub().getName() + " v "
+                + session.prepared().awayClub().getName();
+
+        // the pre-match card, then kick-off
+        frames(view, 3);
+        written.addAll(capture(view, stage, live, "0_prematch", header));
+        view.skipIntro();
+        frames(view, 30);
+        written.addAll(capture(view, stage, live, "1_kickoff", header));
+
+        boolean mid = false;
+        boolean goal = false;
+        boolean half = false;
+        while (!live.finished() && !(mid && goal && half)) {
+            live.tick();
+            int minute = live.events().minuteOf(live.world().tickCount());
+            if (!mid && minute >= 22) {
+                mid = true;
+                frames(view, 10);
+                written.addAll(capture(view, stage, live, "2_mid_first_half", header));
+            }
+            if (!goal && live.events().count(MatchEventType.GOAL) > 0) {
+                goal = true;
+                frames(view, 10);
+                written.addAll(capture(view, stage, live, "4_goal", header));
+            }
+            if (!half && live.events().count(MatchEventType.HALF_TIME) > 0) {
+                half = true;
+                frames(view, 10);
+                written.addAll(capture(view, stage, live, "3a_half_time_scene", header));
+                view.skipHalfTime();
+                frames(view, 5);
+                written.addAll(capture(view, stage, live, "3b_half_time_panel", header));
+                if (view.statsShown()) {
+                    view.toggleStats(); // back to the second half
+                }
+                frames(view, 3);
+            }
+        }
+        view.skip();
+        for (int i = 0; i < 20000 && !live.finished(); i++) {
+            frames(view, 1);
+        }
+        frames(view, 10);
+        written.addAll(capture(view, stage, live, "5a_full_time_scene", header));
+        view.skipOutro();
+        frames(view, 10);
+        written.addAll(capture(view, stage, live, "5b_full_time_panel", header));
+        view.dispose();
+
+        assertTrue(mid && half, "mid-first-half and half-time reached");
+        assertTrue(live.finished(), "full time reached");
+        for (String name : written) {
+            assertTrue(Files.size(OUT.resolve(name)) > 0, name);
+        }
+    }
+
+    private static void frames(MatchWatchView view, int n) {
+        for (int i = 0; i < n; i++) {
+            view.render(1f / 30f);
+        }
+    }
+
+    private static Stage stageOf(MatchWatchView view) throws ReflectiveOperationException {
+        Field f = MatchWatchView.class.getDeclaredField("stage");
+        f.setAccessible(true);
+        return (Stage) f.get(view);
+    }
+
+    private static List<String> capture(MatchWatchView view, Stage stage, EcsMatchEngine.Live live, String moment,
+            String header) throws Exception {
+        List<String> names = new ArrayList<>();
+        for (int[] size : SIZES) {
+            view.resize(size[0], size[1]);
+            view.render(0f);
+            view.render(0f);
+            StringBuilder out = new StringBuilder();
+            out.append("# MATCH-UX-0 capture: ").append(moment).append(" at ").append(size[0]).append('x')
+                    .append(size[1]).append('\n');
+            out.append("# ").append(header).append(", minute ")
+                    .append(live.events().minuteOf(live.world().tickCount())).append(", events ")
+                    .append(live.events().size()).append('\n');
+            out.append("# stage world ").append(fmt(stage.getWidth())).append('x').append(fmt(stage.getHeight()))
+                    .append(", paused/stats/menu/halftime/outro: ").append(view.statsShown()).append('/')
+                    .append(view.pauseMenuShown()).append('/').append(view.halfTimeActive()).append('/')
+                    .append(view.outroActive()).append('\n');
+            out.append("# depth class name [x,y w x h] visible text\n");
+            dump(stage.getRoot(), 0, true, out);
+            assertFits(view, stage, moment + " " + size[0] + "x" + size[1]);
+            String name = moment + "_" + size[0] + "x" + size[1] + ".txt";
+            Files.writeString(OUT.resolve(name), out.toString(), StandardCharsets.UTF_8);
+            names.add(name);
+        }
+        return names;
+    }
+
+    /** MATCH-UX-1: every control of the dock inside the 320 column and the window, the commentary has height, the panel fits */
+    private static void assertFits(MatchWatchView view, Stage stage, String where) throws ReflectiveOperationException {
+        float w = stage.getWidth();
+        float h = stage.getHeight();
+        float colX = w - UiTheme.size("ticker.w");
+        Actor dock = (Actor) field(view, "dock");
+        Actor scroll = (Actor) field(view, "scroll");
+        List<TextButton> buttons = new ArrayList<>();
+        buttons(dock, buttons);
+        assertTrue(!buttons.isEmpty(), where + ": the dock has buttons");
+        for (TextButton b : buttons) {
+            Vector2 lo = b.localToStageCoordinates(new Vector2(0, 0));
+            assertTrue(lo.x >= colX - 0.5f && lo.x + b.getWidth() <= w + 0.5f, where + ": '" + b.getText()
+                    + "' outside the column at " + lo.x + " w " + b.getWidth());
+        }
+        // MATCH-UX-3: the transport bar's buttons are inside the window and below the pitch (the pitch ends above the bar)
+        Actor bar = (Actor) field(view, "transportBar");
+        List<TextButton> barButtons = new ArrayList<>();
+        buttons(bar, barButtons);
+        assertTrue(barButtons.size() >= 6, where + ": the transport bar has its buttons (Skip goes at full time)");
+        float barTop = bar.localToStageCoordinates(new Vector2(0, bar.getHeight())).y;
+        assertTrue(barTop <= UiTheme.size("transport.h") + 0.5f, where + ": the bar is under the pitch, top at " + barTop);
+        for (TextButton b : barButtons) {
+            Vector2 lo = b.localToStageCoordinates(new Vector2(0, 0));
+            assertTrue(lo.x >= -0.5f && lo.x + b.getWidth() <= colX + 0.5f && lo.y >= -0.5f
+                    && lo.y + b.getHeight() <= UiTheme.size("transport.h") + 0.5f, where + ": '" + b.getText()
+                    + "' outside the window or over the pitch: " + lo + " " + b.getWidth() + "x" + b.getHeight());
+        }
+        assertTrue(scroll.getHeight() > 0, where + ": the commentary has height");
+        Actor stats = (Actor) field(view, "statsPanel");
+        if (stats.isVisible()) {
+            Vector2 lo = stats.localToStageCoordinates(new Vector2(0, 0));
+            assertTrue(lo.x >= -0.5f && lo.x + stats.getWidth() <= colX + 0.5f && lo.y >= -0.5f
+                    && lo.y + stats.getHeight() <= h + 0.5f, where + ": the stats panel outside the window over the pitch: " + lo + " " + stats.getWidth() + "x" + stats.getHeight() + " window " + w + "x" + h);
+        }
+    }
+
+    private static Object field(MatchWatchView view, String name) throws ReflectiveOperationException {
+        Field f = MatchWatchView.class.getDeclaredField(name);
+        f.setAccessible(true);
+        return f.get(view);
+    }
+
+    private static void buttons(Actor a, List<TextButton> out) {
+        if (a instanceof TextButton) {
+            if (a.isVisible()) {
+                out.add((TextButton) a);
+            }
+            return;
+        }
+        if (a instanceof Group) {
+            for (Actor c : ((Group) a).getChildren()) {
+                buttons(c, out);
+            }
+        }
+    }
+
+    private static void dump(Actor a, int depth, boolean parentShown, StringBuilder out) {
+        boolean shown = parentShown && a.isVisible();
+        Vector2 low = a.localToStageCoordinates(new Vector2(0, 0));
+        out.append("  ".repeat(depth)).append(a.getClass().getSimpleName().isEmpty() ? a.getClass().getName()
+                : a.getClass().getSimpleName());
+        if (a.getName() != null) {
+            out.append(" '").append(a.getName()).append('\'');
+        }
+        out.append(" [").append(fmt(low.x)).append(',').append(fmt(low.y)).append(' ').append(fmt(a.getWidth()))
+                .append('x').append(fmt(a.getHeight())).append(']');
+        out.append(shown ? " shown" : " hidden");
+        String text = a instanceof Label ? ((Label) a).getText().toString()
+                : a instanceof TextButton ? ((TextButton) a).getText().toString() : null;
+        if (text != null && !text.isEmpty()) {
+            out.append(" \"").append(text.replace("\n", "\\n")).append('"');
+        }
+        out.append('\n');
+        if (a instanceof Group && !(a instanceof TextButton)) {
+            for (Actor c : ((Group) a).getChildren()) {
+                dump(c, depth + 1, shown, out);
+            }
+        }
+    }
+
+    private static String fmt(float v) {
+        return String.format(Locale.ROOT, "%.0f", v);
+    }
+}

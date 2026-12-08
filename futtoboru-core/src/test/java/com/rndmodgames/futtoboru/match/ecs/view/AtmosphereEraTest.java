@@ -31,6 +31,17 @@ class AtmosphereEraTest {
     }
 
     @Test
+    void aCountryWithNoRowsReadsTheDefaultRegion() { // DC-06w (D80)
+        String r = row("a", "band", "1892", "null", "\"england\"", "null", "null");
+        AtmosphereEra t = AtmosphereEra.parse(List.of("{\"defaultRegion\":\"england\",\"rows\":[" + r + "]}"));
+        assertEquals("england", t.region("england"));
+        assertEquals("england", t.region("scotland"));
+        assertEquals("england", t.region(null));
+        assertEquals("scotland", table(r).region("scotland"), "no default: the country itself");
+        assertEquals("england", GameData.loadDefault().atmosphere().region("argentina"), "the shipped table's default");
+    }
+
+    @Test
     void noRowMeansDeny() {
         AtmosphereEra t = table(row("pipe-haze", "pipe-haze", "\"1888-04-01\"", "null", "\"england\"", "null", "null"));
         assertFalse(t.allow("goal-toss-paper", LocalDate.of(1890, 1, 1), "england", NONE).allowed());

@@ -268,7 +268,8 @@ public final class StatPanels {
         List<MatchStats.Row> shown = MatchStats.rows(year);
         boolean any = false;
         for (MatchStats.Row row : rowsOf(p)) {
-            if (!shown.contains(row) || stats.value(row, true) == MatchStats.UNKNOWN) {
+            if (!shown.contains(row) || stats.value(row, true) == MatchStats.UNKNOWN
+                    || stats.value(row, false) == MatchStats.UNKNOWN) {
                 continue;
             }
             any = true;
@@ -290,8 +291,13 @@ public final class StatPanels {
         }
     }
 
+    /** MATCH-UX-9: a stat as the panel prints it; a percentage is clamped to 0-100, never "-1%" */
+    static String valueText(int v, boolean percent) {
+        return percent ? Math.max(0, Math.min(100, v)) + "%" : String.valueOf(v);
+    }
+
     private static VisLabel value(int v, boolean percent, boolean leads) {
-        VisLabel l = new WrapLabel(percent ? v + "%" : String.valueOf(v));
+        VisLabel l = new WrapLabel(valueText(v, percent));
         l.setColor(UiTheme.color(leads ? "ticker.ink" : "ticker.ink.soft"));
         return l;
     }

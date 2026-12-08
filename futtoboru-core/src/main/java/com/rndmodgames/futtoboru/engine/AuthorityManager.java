@@ -249,8 +249,14 @@ public class AuthorityManager {
             for (League league : leagues) {
                 if (league == null || league.isLapsed()) continue; // LG-1892e: a lapsed league plays no more
                 
+                // RS-01: a division in sections waits for its section winners' play-off (scheduled here)
+                if (com.rndmodgames.futtoboru.engine.season.LeagueSections.waitsForPlayOff(currentGame, league,
+                        standingsManager)) {
+                    continue;
+                }
                 // Check if league is complete
-                if (standingsManager.isLeagueComplete(league)) {
+                if (standingsManager.isLeagueComplete(league, currentGame.getGameDate(), // FIX-SECTION-VOTE
+                        com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(currentGame, league))) {
                     // Check if already completed (champions declared)
                     // We need a way to check if this specific season is already awarded
                     // For now, let's check if the champion message was already sent
@@ -327,10 +333,20 @@ public class AuthorityManager {
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Season complete for league: " + league.getName());
         
         List<Club> standings = standingsManager.calculateStandings(league);
+        // RS-01: a division in sections: its final order is each section's table in turn, its champion by its rule
+        List<Club> sectioned = com.rndmodgames.futtoboru.engine.season.LeagueSections.finalOrder(league,
+                currentGame.getGameDate(), standingsManager);
+        Club[] decided = com.rndmodgames.futtoboru.engine.season.LeagueSections.champions(currentGame, league,
+                standingsManager);
+        if (!sectioned.isEmpty()) {
+            standings = sectioned;
+            com.rndmodgames.futtoboru.engine.season.LeagueSections.keepTables(league, currentGame.getGameDate(),
+                    standingsManager);
+        }
         if (standings.isEmpty()) return;
-        
-        Club champion = standings.get(0);
-        Club runnerUp = standings.size() > 1 ? standings.get(1) : null;
+
+        Club champion = decided != null ? decided[0] : standings.get(0);
+        Club runnerUp = decided != null ? decided[1] : standings.size() > 1 ? standings.get(1) : null;
         
         // The season being completed
         com.rndmodgames.futtoboru.data.CompetitionEdition edition = findEditionToComplete(league);
@@ -2651,7 +2667,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     lapseDissolved(league, currentDate);
                     continue;
                 }
-                if (needsNextSeasonGeneration(league, currentDate) && !rollCallWaits(league, currentDate)) {
+                if (needsNextSeasonGeneration(league, currentDate) && !rollCallWaits(league, currentDate)
+                        && !voteWaits(league, currentDate)) { // FIX-SECTION-VOTE
                     generateNextSeason(league, currentDate);
                 }
             }
@@ -2681,7 +2698,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         if (!league.isLapsed() && !reElection.isPending(league) && !movesPending(league) // LG-1892f, FIX-DIV3
                 && !foundingDue(league) // FOUND-DIV3
                 && !dissolvedBy(league, currentDate) // ARG-PLAY-7: checkNewSeasonGeneration lapses it
-                && needsNextSeasonGeneration(league, currentDate) && !rollCallWaits(league, currentDate)) {
+                && needsNextSeasonGeneration(league, currentDate) && !rollCallWaits(league, currentDate)
+                && !voteWaits(league, currentDate)) { // FIX-SECTION-VOTE
             Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Generating next season for " + league.getName() + " after completion");
             generateNextSeason(league, currentDate);
         }
@@ -2767,6 +2785,28 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     private boolean rollCallWaits(League league, LocalDateTime currentDate) {
         return com.rndmodgames.futtoboru.engine.season.LeagueRollCall.waitsForAnotherSeason(currentGame,
                 DatabaseLoader.getInstance(), league, nextSeasonYear(league, currentDate), currentDate);
+    }
+
+    /**
+     * FIX-SECTION-VOTE (D31): placeholder (D30): days before its opening a league's next season is made even while
+     * another league's vote may still take one of its clubs (a club elected away later has its fixtures expunged,
+     * {@link com.rndmodgames.futtoboru.engine.season.Leagues#leave}).
+     */
+    static final int VOTE_WAIT_LIMIT_DAYS = 7;
+
+    /**
+     * FIX-SECTION-VOTE (D31): the league's next season (its fixtures) waits while another league's annual vote may
+     * still elect one of its clubs away; up to {@link #VOTE_WAIT_LIMIT_DAYS} before its opening day.
+     */
+    private boolean voteWaits(League league, LocalDateTime currentDate) {
+        int startYear = nextSeasonYear(league, currentDate);
+        LocalDateTime opening = ownCalendar(league)
+                ? SeasonCalendar.forSeason(startYear, league.getCountryDataId()).leagueOpening().atStartOfDay()
+                : nextSeasonStart(startYear);
+        if (!currentDate.isBefore(opening.minusDays(VOTE_WAIT_LIMIT_DAYS))) {
+            return false;
+        }
+        return reElection.voteMayTakeFrom(league, opening);
     }
 
     private boolean needsNextSeasonGeneration(League league, LocalDateTime currentDate) {

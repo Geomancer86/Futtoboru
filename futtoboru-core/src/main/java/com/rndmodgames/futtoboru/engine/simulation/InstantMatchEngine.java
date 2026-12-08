@@ -330,13 +330,54 @@ public final class InstantMatchEngine implements MatchEngine {
         homeScorers.addAll(second.homeScorers);
         List<Long> awayScorers = new ArrayList<>(first.awayScorers);
         awayScorers.addAll(second.awayScorers);
-        MatchOutcome outcome = new MatchOutcome(first.homeGoals + second.homeGoals, first.awayGoals + second.awayGoals,
-                homeScorers, awayScorers, List.of(), List.of(), null, null, null, null,
+        int homeGoals = first.homeGoals + second.homeGoals;
+        int awayGoals = first.awayGoals + second.awayGoals;
+        // INST-PAR: the same stats line the ECS engine saves (shots, corners, possession, substitutes used), on its own
+        // "stats" fork so no other draw moves
+        String stats = statsLine(homeGoals, awayGoals, home, away, homeAfter, awayAfter, homeSubs, awaySubs,
+                random.fork("stats"));
+        MatchOutcome outcome = new MatchOutcome(homeGoals, awayGoals,
+                homeScorers, awayScorers, List.of(), List.of(), null, null, null, stats,
                 new MatchOutcome.HalfScore(first.homeGoals, first.awayGoals), decisions,
                 homeAfter != fixture.homeInjuries() ? homeAfter : null,
                 awayAfter != fixture.awayInjuries() ? awayAfter : null, null, toss, kicks,
                 subs(homeSubs, awaySubs), refused(homeSettled, awaySettled));
         return new Halves(state, outcome);
+    }
+
+    /** INST-PAR: possession bounds of the instant estimate, percent (placeholder, D30). */
+    static final int POSSESSION_MIN = 30;
+    static final int POSSESSION_MAX = 70;
+    /** INST-PAR: shots besides the goals for a side with half the play (placeholder, D30). */
+    static final int SHOTS_BASE = 8;
+
+    /**
+     * INST-PAR: the instant result's {@code T4:} stats line ({@code MatchStats.summary}): possession from each side's
+     * attack times its form on the day, shots its goals plus more drawn by that share, on target its goals plus some of
+     * the rest, corners by its shots; men hurt and substitutes used as the match records them. Draws only on
+     * {@code stats} (placeholder numbers, D30).
+     */
+    static String statsLine(int homeGoals, int awayGoals, Side home, Side away, List<MatchInjury> homeHurt,
+            List<MatchInjury> awayHurt, List<Substitution> homeSubs, List<Substitution> awaySubs,
+            RandomSource stats) {
+        double h = Math.max(0.01, home.strength.attack() * home.form);
+        double a = Math.max(0.01, away.strength.attack() * away.form);
+        int possession = (int) Math.max(POSSESSION_MIN, Math.min(POSSESSION_MAX, Math.round(100 * h / (h + a))));
+        int[] goals = { homeGoals, awayGoals };
+        int[] shots = new int[2];
+        int[] onTarget = new int[2];
+        int[] corners = new int[2];
+        for (int t = 0; t < 2; t++) {
+            double share = (t == 0 ? possession : 100 - possession) / 100.0;
+            int more = (int) Math.round(SHOTS_BASE * 2 * share);
+            shots[t] = goals[t] + more / 2 + stats.nextInt(more / 2 + 1);
+            onTarget[t] = goals[t] + stats.nextInt((shots[t] - goals[t]) / 2 + 1);
+            corners[t] = stats.nextInt(shots[t] / 2 + 3);
+        }
+        int[] hurt = { homeHurt != null ? homeHurt.size() : 0, awayHurt != null ? awayHurt.size() : 0 };
+        int[] subs = { homeSubs != null ? homeSubs.size() : 0, awaySubs != null ? awaySubs.size() : 0 };
+        return com.rndmodgames.futtoboru.engine.report.MatchStats.summary(goals, shots, onTarget, corners, possession,
+                hurt, subs).encode();
     }
 
     /** FIX-UI65: the men of both sides whose substitute the foreigners-per-sheet limit refused (home first). */

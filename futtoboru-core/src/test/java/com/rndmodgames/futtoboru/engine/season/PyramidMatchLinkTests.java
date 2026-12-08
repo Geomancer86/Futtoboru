@@ -173,7 +173,7 @@ class PyramidMatchLinkTests {
         // an era moved by the schedule asks for a kind outside its dated years: the nearest link of that kind
         assertSame(tm, TestMatches.link(TestMatches.TEST_MATCHES, 1899));
         assertSame(auto, TestMatches.link(TestMatches.AUTO, 1895));
-        assertSame(tm, PyramidSeason.moveLink(Leagues.ENGLAND_FL, 1, 2, 1893, null), "by date alone");
-        assertNull(PyramidSeason.moveLink(Leagues.ENGLAND_FL, 1, 2, 1890, null), "one division: no move link");
+        assertSame(tm, PyramidSeason.moveLink("england-fl", 1, 2, 1893, null), "by date alone");
+        assertNull(PyramidSeason.moveLink("england-fl", 1, 2, 1890, null), "one division: no move link");
     }
 }

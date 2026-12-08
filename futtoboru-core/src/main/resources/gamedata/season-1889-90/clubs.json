@@ -60,7 +60,24 @@
       "https://en.wikipedia.org/wiki/The_Combination",
       "https://rsssf.org/tablese/engmidlandhist.html"
     ],
-    "notes": "Founding 1876 disputed (Jeff Kent: 1879, offshoot of Porthill Victoria). Limekiln Lane, Westport Meadows, Moorland Road (from 1884), later the Athletic Ground, Cobridge. At the Crewe founding meeting of The Combination 1888; Midland League 8th 1890-91, 3rd 1891-92. Football League Second Division founder 1892. R-329: the club page names it Port Vale Football Club today (the 'Burslem' was added in 1884 at the move to Moorland Road; the page does not print the year of the return to Port Vale); founded 1876 (disputed, 1879 per Jeff Kent), re-established 1907 after the 1907 liquidation, back in the Football League 1919; Vale Park (staged `vale-park`) opened 1950 with the Old Recreation Ground, Hanley, used 1913-50. Modern name carried here, no second id."
+    "notes": "Founding 1876 disputed (Jeff Kent: 1879, offshoot of Porthill Victoria). Limekiln Lane, Westport Meadows, Moorland Road (from 1884), later the Athletic Ground, Cobridge. At the Crewe founding meeting of The Combination 1888; Midland League 8th 1890-91, 3rd 1891-92. Football League Second Division founder 1892. R-329: the club page names it Port Vale Football Club today (the 'Burslem' was added in 1884 at the move to Moorland Road; the page does not print the year of the return to Port Vale); founded 1876 (disputed, 1879 per Jeff Kent), re-established 1907 after the 1907 liquidation, back in the Football League 1919; Vale Park (staged `vale-park`) opened 1950 with the Old Recreation Ground, Hanley, used 1913-50. Modern name carried here, no second id.",
+    "nameHistory": [
+      {
+        "name": "Burslem Port Vale",
+        "from": 1884,
+        "to": 1913,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+        ]
+      },
+      {
+        "name": "Port Vale",
+        "from": 1913,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Port_Vale_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "chester",

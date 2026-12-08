@@ -71,6 +71,56 @@
       {"round": "final", "weeks": ["05-11"]}
     ]
   },
+  "stars": [
+    {
+      "club": "internazionale",
+      "from": "1965-66",
+      "confidence": "verified",
+      "sources": ["https://en.wikipedia.org/wiki/1965_European_Cup_final", "https://en.wikipedia.org/wiki/Giuliano_Sarti", "https://en.wikipedia.org/wiki/Tarcisio_Burgnich", "https://en.wikipedia.org/wiki/Giacinto_Facchetti", "https://en.wikipedia.org/wiki/Aristide_Guarneri", "https://en.wikipedia.org/wiki/Armando_Picchi", "https://en.wikipedia.org/wiki/Gianfranco_Bedin", "https://en.wikipedia.org/wiki/Jair_da_Costa", "https://en.wikipedia.org/wiki/Sandro_Mazzola", "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Peir%C3%B3", "https://en.wikipedia.org/wiki/Luis_Su%C3%A1rez_Miramontes", "https://en.wikipedia.org/wiki/Mario_Corso"],
+      "notes": "GP-12 + VERIFY-GP12: the 1965 final XI as printed on the final page (Sarti, Burgnich, Facchetti, Bedin, Guarneri, Picchi, Jair, Mazzola, Peiró, Suárez, Corso) for the foreign entrant of that name; the rest of the squad is generated. Names, birth dates and clubs checked against the en.wikipedia pages of the sources. Mazzola is printed Sandro on the final page and Alessandro on his own page (kept Sandro). Positions are the nearest of the eight game places (final page prints Picchi SW, Bedin DM, Guarneri CB, Mazzola CF, Peiró LW, Suárez CM, Corso CM).",
+      "players": [
+        {"name": "Giuliano", "lastname": "Sarti", "position": "GOALKEEPER", "born": "1933-10-02"},
+        {"name": "Tarcisio", "lastname": "Burgnich", "position": "FULL_BACK", "born": "1939-04-25"},
+        {"name": "Giacinto", "lastname": "Facchetti", "position": "FULL_BACK", "born": "1942-07-18"},
+        {"name": "Aristide", "lastname": "Guarneri", "position": "HALF_BACK", "born": "1938-03-07"},
+        {"name": "Armando", "lastname": "Picchi", "position": "HALF_BACK", "born": "1935-06-20"},
+        {"name": "Gianfranco", "lastname": "Bedin", "position": "HALF_BACK", "born": "1945-07-24"},
+        {"name": "Jair", "lastname": "da Costa", "position": "RIGHT_WING", "born": "1940-07-09"},
+        {"name": "Sandro", "lastname": "Mazzola", "position": "INSIDE_RIGHT", "born": "1942-11-08"},
+        {"name": "Joaquín", "lastname": "Peiró", "position": "CENTRE_FORWARD", "born": "1936-01-29"},
+        {"name": "Luis", "lastname": "Suárez", "position": "INSIDE_LEFT", "born": "1935-05-02"},
+        {"name": "Mario", "lastname": "Corso", "position": "LEFT_WING", "born": "1941-08-25"}
+      ]
+    },
+    {
+      "club": "real-madrid",
+      "from": "1965-66",
+      "confidence": "verified",
+      "sources": ["https://en.wikipedia.org/wiki/Manuel_Sanch%C3%ADs_Mart%C3%ADnez", "https://en.wikipedia.org/wiki/Ignacio_Zoco", "https://en.wikipedia.org/wiki/Amancio_Amaro", "https://en.wikipedia.org/wiki/Ferenc_Pusk%C3%A1s", "https://en.wikipedia.org/wiki/Francisco_Gento"],
+      "notes": "GP-12 + VERIFY-GP12: the stars of the club in 1965-66 that the data names; the rest of the squad is generated. Names, birth dates and Real Madrid years checked on the en.wikipedia pages (full names: Manuel Sanchís Martínez, the father, b. 1938, Real Madrid 1965-71, not the son of 1965; Ignacio Zoco Esparza; Amancio Amaro Varela; Francisco Gento López).",
+      "players": [
+        {"name": "Manuel", "lastname": "Sanchís", "position": "FULL_BACK", "born": "1938-03-26"},
+        {"name": "Ignacio", "lastname": "Zoco", "position": "HALF_BACK", "born": "1939-07-31"},
+        {"name": "Amancio", "lastname": "Amaro", "position": "RIGHT_WING", "born": "1939-10-16"},
+        {"name": "Ferenc", "lastname": "Puskás", "position": "CENTRE_FORWARD", "born": "1927-04-01"},
+        {"name": "Francisco", "lastname": "Gento", "position": "LEFT_WING", "born": "1933-10-21"}
+      ]
+    },
+    {
+      "club": "benfica",
+      "from": "1965-66",
+      "confidence": "unverified",
+      "sources": ["https://en.wikipedia.org/wiki/M%C3%A1rio_Coluna", "https://en.wikipedia.org/wiki/Eus%C3%A9bio", "https://en.wikipedia.org/wiki/Jos%C3%A9_Torres_%28footballer%2C_born_1938%29", "https://en.wikipedia.org/wiki/Ant%C3%B3nio_Sim%C3%B5es"],
+      "notes": "GP-12 + VERIFY-GP12: Coluna (Mário Esteves Coluna), Eusébio (Eusébio da Silva Ferreira), Torres (José Augusto Costa Sénica Torres, born 8 September 1938, corrected from 8 Nov) and Simões (António Simões da Costa) checked on en.wikipedia. José Augusto (born 1937-07-13, right wing) NOT confirmed: en.wikipedia 'José_Augusto_(footballer,_born_1937)' and pt 'José_Augusto_Almeida_Pinto' returned 404, so his date is from memory and the block stays unverified; the rest of the squad is generated.",
+      "players": [
+        {"name": "Mário", "lastname": "Coluna", "position": "HALF_BACK", "born": "1935-08-06"},
+        {"name": "José", "lastname": "Augusto", "position": "RIGHT_WING", "born": "1937-07-13"},
+        {"name": "Eusébio", "lastname": "da Silva Ferreira", "position": "CENTRE_FORWARD", "born": "1942-01-25"},
+        {"name": "José", "lastname": "Torres", "position": "INSIDE_LEFT", "born": "1938-09-08"},
+        {"name": "António", "lastname": "Simões", "position": "LEFT_WING", "born": "1943-12-14"}
+      ]
+    }
+  ],
   "editions": [
     {
       "season": "1955-56",

@@ -49,22 +49,22 @@ class PyramidLevelsTests {
 
     @Test
     void theDataNamesEnglandsDivisionsAndTheirLevels() {
-        assertEquals(Leagues.ENGLAND_FL, Pyramids.ofDivision(Leagues.FOOTBALL_LEAGUE));
-        assertEquals(Leagues.ENGLAND_FL, Pyramids.ofDivision(SecondDivision.DATA_ID));
-        assertEquals(Leagues.ENGLAND_FL, Pyramids.ofDivision("football-league-third-north"));
+        assertEquals("england-fl", Pyramids.ofDivision("football-league"));
+        assertEquals("england-fl", Pyramids.ofDivision("football-league-second"));
+        assertEquals("england-fl", Pyramids.ofDivision("football-league-third-north"));
         assertNull(Pyramids.ofDivision("football-alliance"), "the Alliance is a feeder, not a division");
         assertEquals("scotland-sl", Pyramids.ofDivision("scottish-league"), "C2-17: its own pyramid");
-        assertEquals(List.of(Leagues.FOOTBALL_LEAGUE), Pyramids.tops(Leagues.ENGLAND_FL));
-        assertEquals(Integer.valueOf(2), Leagues.pyramidLevel(SecondDivision.DATA_ID));
+        assertEquals(List.of("football-league"), Pyramids.tops("england-fl"));
+        assertEquals(Integer.valueOf(2), Leagues.pyramidLevel("football-league-second"));
         assertEquals(Integer.valueOf(3), Leagues.pyramidLevel("football-league-third-south"));
-        assertTrue(Pyramids.isFeeder(Leagues.ENGLAND_FL, "football-alliance"));
-        assertFalse(Pyramids.isFeeder(Leagues.ENGLAND_FL, "scottish-league"));
+        assertTrue(Pyramids.isFeeder("england-fl", "football-alliance"));
+        assertFalse(Pyramids.isFeeder("england-fl", "scottish-league"));
     }
 
     @Test
     void levelOfReadsThePyramidThenTheLeaguesOwnLevel() {
-        League fl = league(Leagues.FOOTBALL_LEAGUE, null);
-        League second = league(SecondDivision.DATA_ID, null);
+        League fl = league("football-league", null);
+        League second = league("football-league-second", null);
         League north = league("football-league-third-north", null);
         League alliance = league("football-alliance", 3);
         League scottish = league("scottish-league", 1);
@@ -81,11 +81,11 @@ class PyramidLevelsTests {
     @Test
     void anOldSavesLeagueWithoutIdIsTheTopOfEnglandsPyramid() {
         League first = league(null, null, club("Preston"));
-        assertSame(first, Leagues.topOf(game, Leagues.ENGLAND_FL));
-        assertEquals(Leagues.ENGLAND_FL, Leagues.pyramidOf(game, first));
+        assertSame(first, Leagues.topOf(game, "england-fl"));
+        assertEquals("england-fl", Leagues.pyramidOf(game, first));
         assertEquals(1, Leagues.levelOf(game, first));
         Leagues.fillPyramids(game);
-        assertEquals(Leagues.ENGLAND_FL, first.getPyramidId(), "a loaded save stores it");
+        assertEquals("england-fl", first.getPyramidId(), "a loaded save stores it");
     }
 
     @Test
@@ -94,25 +94,25 @@ class PyramidLevelsTests {
         Club darwen = club("Darwen");
         Club bootle = club("Bootle");
         Club rangers = club("Rangers");
-        league(Leagues.FOOTBALL_LEAGUE, null, preston);
-        league(SecondDivision.DATA_ID, 2, darwen);
+        league("football-league", null, preston);
+        league("football-league-second", 2, darwen);
         league("football-alliance", 3, bootle);
         league("scottish-league", 1, rangers);
 
-        assertTrue(Leagues.inPyramid(game, preston, Leagues.ENGLAND_FL));
-        assertTrue(Leagues.inPyramid(game, darwen, Leagues.ENGLAND_FL));
-        assertFalse(Leagues.inPyramid(game, bootle, Leagues.ENGLAND_FL));
-        assertFalse(Leagues.inPyramid(game, rangers, Leagues.ENGLAND_FL));
-        assertFalse(Leagues.inPyramid(game, club("Leagueless"), Leagues.ENGLAND_FL));
+        assertTrue(Leagues.inPyramid(game, preston, "england-fl"));
+        assertTrue(Leagues.inPyramid(game, darwen, "england-fl"));
+        assertFalse(Leagues.inPyramid(game, bootle, "england-fl"));
+        assertFalse(Leagues.inPyramid(game, rangers, "england-fl"));
+        assertFalse(Leagues.inPyramid(game, club("Leagueless"), "england-fl"));
         assertFalse(Leagues.inPyramid(game, preston, null));
-        assertTrue(Leagues.lists(Leagues.topOf(game, Leagues.ENGLAND_FL), preston));
-        assertFalse(Leagues.lists(Leagues.topOf(game, Leagues.ENGLAND_FL), darwen), "the top level only");
+        assertTrue(Leagues.lists(Leagues.topOf(game, "england-fl"), preston));
+        assertFalse(Leagues.lists(Leagues.topOf(game, "england-fl"), darwen), "the top level only");
     }
 
     @Test
     void mayApplyFromComparesOnePyramidOrAFeederNeverAcrossPyramids() {
-        League fl = league(Leagues.FOOTBALL_LEAGUE, null);
-        League second = league(SecondDivision.DATA_ID, 2);
+        League fl = league("football-league", null);
+        League second = league("football-league-second", 2);
         League third = league("football-league-third", 3);
         League alliance = league("football-alliance", 3);
         League scottish = league("scottish-league", 1);
