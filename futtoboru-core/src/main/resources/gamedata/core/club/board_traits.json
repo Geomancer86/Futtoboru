@@ -526,5 +526,107 @@
 "confidence": "placeholder",
 "sources": [],
 "notes": "GP-09b: placeholder (D30): how often an AI manager of this trait bids, against the base weekly chance (1 = as is)."
+},
+{
+"id": "request-ground-cost-per-place-1888",
+"group": "request",
+"key": "ground-cost-per-place",
+"value": 0.4,
+"from": 1888,
+"to": 1945,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09c: placeholder (D30): pounds per new place."
+},
+{
+"id": "request-ground-cost-per-place-1946",
+"group": "request",
+"key": "ground-cost-per-place",
+"value": 1.5,
+"from": 1946,
+"to": 1964,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09c: placeholder (D30): pounds per new place."
+},
+{
+"id": "request-ground-cost-per-place-1965",
+"group": "request",
+"key": "ground-cost-per-place",
+"value": 6,
+"from": 1965,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09c: placeholder (D30): pounds per new place."
+},
+{
+"id": "request-ground-share-1888",
+"group": "request",
+"key": "ground-share",
+"value": 0.15,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09c: placeholder (D30): share of the capacity an extension adds."
+},
+{
+"id": "request-ground-min-places-1888",
+"group": "request",
+"key": "ground-min-places",
+"value": 500,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09c: placeholder (D30): fewest places an extension adds."
+},
+{
+"id": "request-ground-weeks-1888",
+"group": "request",
+"key": "ground-weeks",
+"value": 12,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09c: placeholder (D30): weeks the works take."
+},
+{
+"id": "request-ground-dip-1888",
+"group": "request",
+"key": "ground-dip",
+"value": 0.05,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09c: placeholder (D30): share of the capacity lost while the works go on."
+},
+{
+"id": "request-ground-ai-games-1888",
+"group": "request",
+"key": "ground-ai-games",
+"value": 5,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09c: placeholder (D30): home games an AI club must fill the ground for before it builds."
+},
+{
+"id": "request-ground-ai-fill-1888",
+"group": "request",
+"key": "ground-ai-fill",
+"value": 0.9,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09c: placeholder (D30): share of the capacity its gates must reach."
+},
+{
+"id": "request-ground-ai-purse-times-1888",
+"group": "request",
+"key": "ground-ai-purse-times",
+"value": 3,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09c: placeholder (D30): times the cost an AI club must hold."
 }
 ]

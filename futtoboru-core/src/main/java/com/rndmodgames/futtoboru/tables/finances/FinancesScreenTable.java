@@ -545,7 +545,8 @@ public class FinancesScreenTable extends VisTable {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
                     if (!ask.isDisabled()) {
-                        com.rndmodgames.futtoboru.engine.finances.TransferBudget.request(currentGame, club, kind, data);
+                        com.rndmodgames.futtoboru.engine.finances.TransferBudget.request(currentGame, club, kind, data,
+                                game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null);
                         updateDynamicComponents();
                     }
                 }

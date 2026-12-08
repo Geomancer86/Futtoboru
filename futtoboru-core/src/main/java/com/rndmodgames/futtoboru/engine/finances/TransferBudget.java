@@ -119,6 +119,12 @@ public final class TransferBudget {
      * @return "yes", "no", or "already" (asked this year, or no chairman)
      */
     public static String request(SaveGame game, Club club, String kind, GameData data) {
+        return request(game, club, kind, data, null);
+    }
+
+    /** as {@link #request(SaveGame, Club, String, GameData)}, with the inbox the ground works' letter goes to */
+    public static String request(SaveGame game, Club club, String kind, GameData data,
+            com.rndmodgames.futtoboru.engine.messages.MessageManager messages) {
         BoardBook b = club != null ? club.getBoard() : null;
         if (b == null || b.getChairmanTrait() == null || game == null || game.getGameDate() == null) {
             return "already";
@@ -146,6 +152,10 @@ public final class TransferBudget {
             BigDecimal base = p.budget().subtract(b.getPurseExtra()).subtract(b.getPurseBack());
             b.setPurseExtra(b.getPurseExtra().add(base.multiply(BigDecimal.valueOf(share))
                     .setScale(0, RoundingMode.HALF_UP)));
+        }
+        if (yes && !money) {
+            com.rndmodgames.futtoboru.engine.grounds.GroundExtension.answerYes(game, club, data,
+                    messages); // GP-09c
         }
         String answer = yes ? "yes" : "no";
         b.setLastRequest(kind + ":" + answer);
