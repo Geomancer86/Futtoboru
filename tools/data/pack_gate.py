@@ -274,8 +274,9 @@ def measure(season: str, staging: Path = STAGING, core_root: Path = CORE_ROOT) -
     events = _rows(staging / "era" / "events.json") + pack_ready.loaded(core_root, "era/events.json")
     rules = [e for e in events if isinstance(e, dict) and e.get("kind") == "rule"
              and lo <= _norm(e.get("effective") or e.get("announced")) <= hi]
-    if rep.get("leagueless"):  # ARG-PLAY-8b: a news-only press note (no effect by design) is not a rule the season must code
-        rules = [e for e in rules if not (e.get("message") or {}).get("newsOnly")]
+    # ARG-PLAY-8b: a news-only press note (no effect by design) is not a rule the season must code; every pack since
+    # DC-04a (the 1891 IFAB penalty-vote letters are news-only rule rows)
+    rules = [e for e in rules if not (e.get("message") or {}).get("newsOnly")]
     coded = sum(1 for e in rules if e.get("effects"))
 
     # D65: what the generator's fill (gen_fill, run by promote_season) adds on top of the sourced values
