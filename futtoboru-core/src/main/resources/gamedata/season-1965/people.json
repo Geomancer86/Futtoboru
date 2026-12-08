@@ -26910,14 +26910,14 @@
     "id": "victor-hugo-bagnulo-1915",
     "firstName": "Víctor Hugo",
     "lastName": "Bagnulo",
-    "born": "1915-07-23",
+    "born": "1915",
     "country": "argentina",
-    "confidence": "unverified",
+    "confidence": "placeholder",
     "sources": [
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central",
       "https://es.wikipedia.org/wiki/Hugo_Bagnulo"
     ],
-    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Hugo_Bagnulo), which lists him as this club's coach in 1965; Víctor Hugo Bagnulo Fernández, born 23 de julio de 1915, Montevideo (the same page's category says 'Nacidos en 1916': kept in notes, the printed date is used). Id year corrected from the placeholder (victor-hugo-bagnulo-1919)."
+    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Hugo_Bagnulo), which lists him as Rosario Central coach in 1965; Víctor Hugo Bagnulo Fernández, Montevideo. Two printed readings of the birth disagree on that one page: text '23 de julio de 1915', category 'Nacidos en 1916'. birth_dates_seen: 1915-07-23, 1916. Neither is set as a date: the year 1915 in the id/born is one of the two readings, kept as a placeholder (D30). Old id victor-hugo-bagnulo-1919 had no basis."
   },
   {
     "id": "nestor-rossi-1925",
