@@ -214,6 +214,9 @@ ERA_COUNTS = {
     "rules.maxSubstitutes": (0, 11), "rules.substitutesNamed": (0, 11), "kit.substituteNumber": (0, 99),
     "league.loansPerSeason": (0, 50), "league.averageSeasons": (0, 10), "league.foreignOnField": (0, 11),
     "league.pointsWin": (1, 5), "league.pointsDraw": (0, 5),
+    # DATA-DARKPARAMS: the darkness stop and the kick-off light
+    "rules.darkMaxVoids": (0, 5), "rules.darkKickOffHour": (10, 20), "rules.kickOffAiMaxBand": (1, 5),
+    "rules.kickOffEarliest": (0, 1439), "rules.kickOffLatest": (0, 1439), "rules.kickOffStepMinutes": (1, 240),
 }
 ERA_MONTH_DAY_RE = re.compile(r"(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])")
 BUNDLES = ("BaseBundle_en_us", "BaseBundle_en_uk", "BaseBundle_sp_sp", "BaseBundle_sp_la")
@@ -4521,6 +4524,23 @@ def era_baseline_problems(params: dict) -> list:
     win, draw = params.get("league.pointsWin"), params.get("league.pointsDraw")
     if is_number(win) and is_number(draw) and draw >= win:
         out.append(f"`league.pointsDraw` {draw} is not less than `league.pointsWin` {win}")
+    # DATA-DARKPARAMS: the light must darken from the start elevation to the full one, the hazard and the cuts are
+    # chances, the cuts rise, and the choices (earliest to latest) hold the usual hour
+    start, full = params.get("rules.darkStartElevation"), params.get("rules.darkFullElevation")
+    if is_number(start) and is_number(full) and not full < start:
+        out.append(f"`rules.darkFullElevation` {full} is not below `rules.darkStartElevation` {start}")
+    hazard = params.get("rules.darkMaxHazard")
+    if is_number(hazard) and not 0 <= hazard <= 1:
+        out.append(f"`rules.darkMaxHazard` {hazard} must be a chance from 0 to 1")
+    cuts = [params.get(f"rules.kickOffCut{i}") for i in range(1, 5)]
+    if all(is_number(c) for c in cuts) and not all(0 <= a < b <= 1 for a, b in zip(cuts, cuts[1:]))             or any(is_number(c) and not 0 <= c <= 1 for c in cuts):
+        out.append(f"`rules.kickOffCut1..4` {cuts} must rise within 0 to 1")
+    early, late = params.get("rules.kickOffEarliest"), params.get("rules.kickOffLatest")
+    hour = params.get("rules.darkKickOffHour")
+    if is_number(early) and is_number(late) and early > late:
+        out.append(f"`rules.kickOffEarliest` {early} is after `rules.kickOffLatest` {late}")
+    if is_number(early) and is_number(late) and is_number(hour) and not early <= hour * 60 <= late:
+        out.append(f"`rules.darkKickOffHour` {hour} is outside the kick-off choices {early} to {late} minutes")
     return out
 
 

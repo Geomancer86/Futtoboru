@@ -214,7 +214,7 @@ In the game's words: a guess 4405 (`placeholder`, no source yet), an estimate 10
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-1991 marked lines in 611 files.
+1984 marked lines in 612 files.
 
 | File | Lines |
 |---|---|
@@ -356,7 +356,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/grounds/GroundPitches.java` | 21, 46, 61, 168 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/grounds/GroundView.java` | 19 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/grounds/GroundWorks.java` | 34, 60, 67, 69, 71, 75, 165, 167, 169, 171, 174, 372 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/grounds/KickOffLight.java` | 24, 29, 34, 36, 40 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/grounds/KickOffLight.java` | 25 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/grounds/LimitedCompanies.java` | 25, 32, 36, 49 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/grounds/Turf.java` | 29 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/inbox/CouncilScorer.java` | 23, 27, 29 |
@@ -473,7 +473,8 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/SecondDivision.java` | 39, 41, 45, 69 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/TestMatches.java` | 46, 53, 71, 676, 732 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ThirdDivision.java` | 30 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/DarkStops.java` | 38, 52, 54, 56, 60 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/DarkParams.java` | 15 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/DarkStops.java` | 38 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/EcsMatchEngineAdapter.java` | 422, 483, 488, 666 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/EraScoring.java` | 30, 38 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/simulation/InstantMatchEngine.java` | 45, 50, 79, 85, 348, 351, 358 |
