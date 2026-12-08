@@ -101,6 +101,7 @@ class England1965StartPackLoadTests {
         assertEquals(5, data.records("squad", "1893").size());
         assertEquals(5, data.records("squad", "1891").size());
         assertTrue(data.records("squad", "1888-89").size() >= 12);
-        assertEquals(82, data.records("squad", "1965").size()); // ARG65-07b: + the two 1966 Primera D affiliates
+        // ARG65-07b: + the two 1966 Primera D affiliates; ER66-06c (1542f834e): + the 12 Nacional interior clubs
+        assertEquals(94, data.records("squad", "1965").size());
     }
 }

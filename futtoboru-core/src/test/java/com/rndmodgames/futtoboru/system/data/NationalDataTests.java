@@ -59,10 +59,11 @@ class NationalDataTests {
         assertEquals(16, n.competition("world-cup-1966").sides());
         assertEquals(4, n.competition("world-cup-1966").groups());
         assertEquals(8, n.competition("european-nations-cup-1968").groups());
-        assertEquals(6, n.sides().size());
+        assertEquals(19, n.sides().size()); // H-14a (bb9040f1f): + the 13 other 1966 World Cup finalists
         assertEquals(1, n.side("england").tier());
         assertEquals(3, n.side("uruguay").tier());
-        assertNull(n.side("brazil"));
+        assertEquals(3, n.side("brazil").tier());
+        assertNull(n.side("netherlands")); // not at the 1966 finals
     }
 
     @Test
