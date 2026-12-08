@@ -730,3 +730,24 @@ def test_fillers_of_a_club_with_a_name_pool_draw_that_countrys_names(tmp_path):
     kirk = bsp._fill({"club": "kirk-fc", "players": []}, "1890", 6, staging, set())["people"]
     plain = bsp._fill({"club": "plain-fc", "players": []}, "1890", 6, staging, set())["people"]
     assert {p["country"] for p in kirk} == {"scotland"} and {p["country"] for p in plain} == {"argentina"}
+
+
+def test_a_rebuild_keeps_hand_added_fields_of_grounds_and_the_season_record(tmp_path):
+    """FIX-BUILD-HANDFIELDS (D31): keys the builder does not produce survive; the builder's values win on overlap."""
+    pack = tmp_path / "season-x"
+    (pack / "seasons" / "x").mkdir(parents=True)
+    (pack / "grounds.json").write_text(json.dumps([{"id": "g1", "name": "Old", "handFlag": 7},
+                                                   {"id": "g2", "name": "Gone", "hand": 1}]), encoding="utf-8")
+    (pack / "seasons" / "x" / "season.json").write_text(json.dumps(
+        {"id": "x", "name": "Old", "companions": ["y"], "rollover": "06-01",
+         "calendar": {"league": {"founding": "04-17", "opens": "08-21"}, "cups": [{"id": "c", "note": "kept"}]}}), encoding="utf-8")
+    (pack / "people.json").write_text("[]", encoding="utf-8")
+    hand = bsp.hand_fields(pack)
+    assert set(hand) == {"grounds.json", "seasons/x/season.json"}, "only the files people edit by hand"
+    grounds = bsp.keep_hand_fields([{"id": "g1", "name": "New"}, {"id": "g3", "name": "Fresh"}], hand["grounds.json"])
+    assert grounds == [{"id": "g1", "name": "New", "handFlag": 7}, {"id": "g3", "name": "Fresh"}]
+    season = bsp.keep_hand_fields({"id": "x", "name": "New", "calendar": {"league": {"opens": "08-28"}, "cups": [{"id": "c"}]}},
+                                  hand["seasons/x/season.json"])
+    assert season["companions"] == ["y"] and season["rollover"] == "06-01"
+    assert season["name"] == "New" and season["calendar"]["league"] == {"founding": "04-17", "opens": "08-28"}
+    assert season["calendar"]["cups"] == [{"id": "c", "note": "kept"}]

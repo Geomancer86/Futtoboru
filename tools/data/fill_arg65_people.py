@@ -93,10 +93,27 @@ def sourced_managers(proposed: Path = PROPOSED, clubs=None) -> dict:
     return out
 
 
+_SECOND_MAN = re.compile(r"((?:[A-ZÁÉÍÓÚÑ][\w.'-]*\s+)+[A-ZÁÉÍÓÚÑ][\w.'-]*)\s*\((\d{4})\s*[-–]\s*(\d{4})\)")
+
+
+def names_second_man(r: dict) -> bool:
+    """A row whose note names another man for a term overlapping its own printed years: one source printing two names
+    for one office is a conflict (decide nothing)."""
+    f, t = _years(r.get("from")), _years(r.get("to"))
+    if not f or not t:
+        return False
+    own = r["name"].strip().lower()
+    for who, a, b in _SECOND_MAN.findall(r.get("note") or ""):
+        if who.strip().lower() != own and int(a) <= t[-1] and int(b) >= f[0]:
+            return True
+    return False
+
+
 def sourced_presidents(proposed: Path = PROPOSED, clubs=None) -> tuple:
     """PR-01a: (club -> the staged `presidente` row whose printed years cover 1965, conflicts: club -> its rows).
     A row covers 1965 only when its printed `from` is <= 1965 AND its printed `to` is >= 1965: a start year with no end
-    year does not cover. Two covering rows naming different men disagree: neither is taken, the club is listed."""
+    year does not cover. Two covering rows naming different men disagree, and so does a row whose note names a second man for an overlapping
+    term: none is taken, the club is listed."""
     found = {}
     for path in sorted(proposed.glob("chairmen_*.json")):
         for r in _read(path)["rows"]:
@@ -109,7 +126,7 @@ def sourced_presidents(proposed: Path = PROPOSED, clubs=None) -> tuple:
             found.setdefault(c, []).append(r)
     out, conflicts = {}, {}
     for c, rows in found.items():
-        if len({r["name"].strip().lower() for r in rows}) > 1:
+        if len({r["name"].strip().lower() for r in rows}) > 1 or any(names_second_man(r) for r in rows):
             conflicts[c] = rows
         else:
             out[c] = rows[0]
@@ -130,6 +147,10 @@ def apply_presidents(staging: Path = STAGING, write: bool = True) -> dict:
     setup = _read(setup_path)
     sourced, conflicts = sourced_presidents(staging / "proposed", {r["club"] for r in setup})
     changed = {}
+    restored = _restore_conflicted(staging, setup, people, taken, conflicts)
+    if restored:
+        people = restored[0]
+        changed.update(restored[1])
     for row in setup:
         r = sourced.get(row["club"])
         if not r or row["presidentSource"].get("kind") == "sourced":
@@ -152,6 +173,36 @@ def apply_presidents(staging: Path = STAGING, write: bool = True) -> dict:
         st.write_people(staging / "people.json", people)
         st.write(setup_path, setup)
     return {"changed": changed, "conflicts": conflicts}
+
+
+def _restore_conflicted(staging: Path, setup: list, people: list, taken: set, conflicts: dict):
+    """A club whose sourced president became a conflict (one source naming two men for the term) goes back to a
+    generated president: a NEW man (never a retired number's name), the sourced man leaves staging people.
+    Returns (people, {club: new id}) or None when nothing changes."""
+    retired = set()
+    reg = fill_squad.CORE.parent / "season-1965" / "ids.json"
+    if reg.exists():
+        retired = set((_read(reg).get("retired") or {}).get("person") or [])
+    pool = names.load("argentina")
+    changed = {}
+    for row in setup:
+        if row["club"] not in conflicts or row["presidentSource"].get("kind") != "sourced":
+            continue
+        rng = random.Random(f"fill_arg65_presidents|{row['club']}|{SEED}|restored")
+        pr = _gen_man(rng, taken | retired, pool, f"Generated president of the comision directiva of {row['club']} {SEASON} "
+                      f"(ARG65-03, D30): not a real man; the one printed president row names a second man for the same "
+                      f"term (PR-01a conflict).", rng.randint(42, 66))
+        taken.add(pr["id"])
+        wpath = staging / "proposed" / "withdrawn.json"  # the pack build retires his number (append-only)
+        wd = _read(wpath) if wpath.exists() else {}
+        wd.setdefault("person", {})[row["president"]] = (f"{row['club']} president row names a second man for the same "
+                                                         f"term (one source, two names): conflict, PR-01a")
+        st.write(wpath, wd)
+        people = [x for x in people if x["id"] != row["president"]] + [pr]
+        row["president"] = pr["id"]
+        row["presidentSource"] = {"kind": "generated", "confidence": "placeholder", "sources": [SOURCE]}
+        changed[row["club"]] = pr["id"]
+    return (people, changed) if changed else None
 
 
 def split_name(printed: str) -> tuple:
@@ -267,7 +318,7 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
     res = build(write=not a.dry_run)
     pres = apply_presidents(write=not a.dry_run)
-    print(f"PR-01a: {len(pres['changed'])} real presidents ({', '.join(pres['changed'])}); conflicts: {sorted(pres['conflicts'])}")
+    print(f"PR-01a: {len(pres['changed'])} presidents changed ({', '.join(pres['changed'])}); conflicts: {sorted(pres['conflicts'])}")
     srcd = sum(1 for r in res.values() if r["managerSource"]["kind"] == "sourced")
     print(f"{len(res)} clubs: {srcd} sourced DTs, {len(res) - srcd} generated; bands "
           + ", ".join(f"{b[0]}={sum(1 for r in res.values() if r['band'] == b[0])}" for b in BANDS))

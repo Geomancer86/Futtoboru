@@ -82,15 +82,13 @@
       ],
       "confidence": "single-source"
     },
-    "president": "alberto-j-armando-1900",
+    "president": "rodolfo-sued-1923",
     "presidentSource": {
-      "kind": "sourced",
-      "from": "1960",
-      "to": "1980",
+      "kind": "generated",
+      "confidence": "placeholder",
       "sources": [
-        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors"
-      ],
-      "confidence": "single-source"
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
     },
     "ground": "boca-juniors-ground",
     "capacity": 61500,

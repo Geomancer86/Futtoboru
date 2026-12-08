@@ -79,13 +79,13 @@ def test_bands_order_money_and_idempotent():
 
 PACK = HERE.parent.parent / "futtoboru-core" / "src" / "main" / "resources" / "gamedata" / "season-1965"
 REAL = {  # PR-01a: club -> the president of the staged RP-17c row whose printed years cover 1965
-    "boca-juniors": "Armando", "club-atletico-independiente": "Sande", "racing-club-avellaneda": "Saccol",
+    "club-atletico-independiente": "Sande", "racing-club-avellaneda": "Saccol",
     "san-lorenzo-de-almagro": "Soriva", "velez-sarsfield": "Amalfitani", "colon-santa-fe": "Giménez"}
 
 
 def test_sourced_presidents_cover_1965_only():
     rows, conflicts = fp.sourced_presidents()
-    assert {c: r["name"].split()[-1] for c, r in rows.items()} == REAL and not conflicts
+    assert {c: r["name"].split()[-1] for c, r in rows.items()} == REAL and set(conflicts) == {"boca-juniors"}  # one man printed, a second named for the same term
     # a start year with no end year does not cover; a 1966-only row is no evidence for 1965
     assert "river-plate-buenos-aires" not in rows
 
@@ -107,10 +107,20 @@ def test_pack_primera_a_presidents_real_or_generated():
             assert not p.get("generated") and p["lastName"] == REAL[c] and "es.wikipedia.org/wiki/Anexo:Presidentes" in p["sources"][0]
         else:
             assert p["generated"] is True
-    assert real == 5
+    assert real == 4  # Colon is outside Primera A
+    assert "alberto-j-armando-1900" in retired and "alberto-j-armando-1900" not in people
     numbers = list(ids["ids"]["person"].values())
     assert len(numbers) == len(set(numbers))
     assert not retired & {r for r in ids["ids"]["person"] if r in {squads[c]["president"] for c in squads}}
     for old in ("teodoro-martinez-1920", "jose-luis-palacios-1902", "jorge-contreras-1921", "gerardo-marino-1914",
                 "hector-hugo-duarte-1919", "pedro-pablo-gimenez-1916"):
         assert old in retired and old in ids["ids"]["person"] and old not in people
+
+
+def test_a_note_naming_a_second_man_for_an_overlapping_term_is_a_conflict():
+    row = {"name": "Alberto J. Armando", "from": "1960", "to": "1980",
+           "note": "Single list. The page also notes Miguel Zappino (1960-1973) beside the entry."}
+    assert fp.names_second_man(row)
+    assert not fp.names_second_man({**row, "note": "Miguel Zappino (1930-1940) was before him."})
+    assert not fp.names_second_man({**row, "note": "Alberto J. Armando (1960-1980) as printed."})
+    assert not fp.names_second_man({**row, "note": "Single es Wikipedia list; years only."})

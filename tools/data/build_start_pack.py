@@ -821,6 +821,34 @@ def rename_in_files(out: Path, files: list, renames: dict) -> None:
                 f.write_text(n, encoding="utf-8", newline="\n")
 
 
+HAND_FIELD_FILES = re.compile(r"^(grounds|clubs|competitions)\.json$|^seasons/[^/]+/season\.json$")
+
+
+def hand_fields(out: Path) -> dict:
+    """FIX-BUILD-HANDFIELDS (D31): rel -> parsed JSON of the pack files the builder writes AND people edit by hand
+    (grounds, clubs, competitions, season records), read before the folder is rebuilt."""
+    if not out.exists():
+        return {}
+    return {rel: data for q in out.rglob("*.json")
+            if HAND_FIELD_FILES.match(rel := q.relative_to(out).as_posix()) and (data := _read(q)) is not None}
+
+
+def keep_hand_fields(new, old):
+    """The built data with the old file's keys the builder does not produce put back: per record id in a list (by
+    position when the records have no id and the list kept its length), per key in an object (nested too), in the old
+    file's key order, new keys after. The builder's values win on overlap."""
+    if isinstance(new, dict) and isinstance(old, dict):
+        merged = {k: keep_hand_fields(new[k], old[k]) if k in new else old[k] for k in old}
+        return {**merged, **{k: v for k, v in new.items() if k not in old}}
+    if isinstance(new, list) and isinstance(old, list):
+        if all(isinstance(r, dict) and r.get("id") for r in new):
+            olds = {r["id"]: r for r in old if isinstance(r, dict) and r.get("id")}
+            return [keep_hand_fields(r, olds[r["id"]]) if r["id"] in olds else r for r in new]
+        if len(new) == len(old):
+            return [keep_hand_fields(n, o) for n, o in zip(new, old)]
+    return new
+
+
 def carried_files(out: Path) -> dict:
     """rel -> bytes: the files the pack's current pack.json lists that this builder does not make."""
     manifest = _read(out / "pack.json") or {}
@@ -861,6 +889,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     prev_free_ids = (_read(out / "seasons" / season / "season.json") or {}).get("freeAgents") or []
     prev_season = _read(out / "seasons" / season / "season.json") if keep_prev else None
     carried = carried_files(out) if out.exists() else {}
+    prev_hand = hand_fields(out)
     prev_alias_doc = (_read(out / "aliases.json") or {}) if out.exists() else {}
     if out.exists():
         shutil.rmtree(out)
@@ -1187,6 +1216,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     files = []
 
     def put(rel, data):
+        if rel in prev_hand:
+            data = keep_hand_fields(data, prev_hand[rel])
         _write(out / rel, data)
         files.append(rel)
 
@@ -1321,7 +1352,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
 def retire_left_fillers(root: Path, pack: str, staging: Path, prev_generated=frozenset()) -> list:
     """REBUILD65 (D31): a generated filler (staged, or one the pack's last build made) the pack numbered that no squad needs any more (research put a real man in
     his place) keeps his number and goes to the pack's `retired` list (ids.json is append-only, never deleted). A
-    sourced record that lost its place is not retired: the build fails and names it."""
+    sourced record that lost its place is not retired: the build fails and names it, unless staging's
+    proposed/withdrawn.json lists him ({"person": {id: reason}}, FIX-BUILD-HANDFIELDS: a sourced row turned conflicting)."""
     s = validate.scan(root)
     reg_path = root / pack / "ids.json"
     reg = _read(reg_path)
@@ -1330,6 +1362,7 @@ def retire_left_fillers(root: Path, pack: str, staging: Path, prev_generated=fro
     retired = validate.retired_entries(s)
     gen = {r["id"].lower() for r in _read(staging / "people.json") or []
            if isinstance(r, dict) and r.get("id") and r.get("generated")} | set(prev_generated)
+    withdrawn = {r.lower() for r in (_read(staging / "proposed" / "withdrawn.json") or {}).get("person") or {}}
     out, sourced = [], []
     for kind, table in (reg.get("ids") or {}).items():
         for rid in table or {}:
@@ -1338,7 +1371,7 @@ def retire_left_fillers(root: Path, pack: str, staging: Path, prev_generated=fro
                 continue
             if validate.resolve(kind, rid, s.aliases, s.ids) is not None:
                 continue
-            (out if kind == "person" and low in gen else sourced).append((kind, rid))
+            (out if kind == "person" and (low in gen or low in withdrawn) else sourced).append((kind, rid))
     if sourced:
         raise SystemExit(f"build failed, nothing changed: {len(sourced)} numbered sourced records left the pack, first: "
                          + ", ".join(f"{k} `{r}`" for k, r in sourced[:MISSING_SHOWN]))

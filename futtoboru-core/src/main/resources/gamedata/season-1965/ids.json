@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 212038,
+  "next": 212039,
   "ids": {
     "continent": {},
     "country": {},
@@ -2033,7 +2033,8 @@
       "italo-pedro-gimenez-1903": 212034,
       "jose-amalfitani-1909": 212035,
       "ricardo-soriva-1922": 212036,
-      "santiago-saccol-1899": 212037
+      "santiago-saccol-1899": 212037,
+      "rodolfo-sued-1923": 212038
     },
     "region": {},
     "season": {
@@ -2094,6 +2095,7 @@
   },
   "retired": {
     "person": [
+      "alberto-j-armando-1900",
       "anibal-ernesto-bravo-1937",
       "anibal-menendez-1938",
       "antonio-rafael-tapia-1945",

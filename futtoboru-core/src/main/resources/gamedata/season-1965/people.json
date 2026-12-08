@@ -110,18 +110,6 @@
     "notes": "Generated filler for club-atletico-acassuso 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
-    "id": "alberto-j-armando-1900",
-    "firstName": "Alberto J.",
-    "lastName": "Armando",
-    "born": "1900",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors"
-    ],
-    "notes": "President of the comision directiva of boca-juniors at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors ('Alberto J. Armando', 1960 to 1980); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1900: placeholder (D30). Source note: Single es Wikipedia list; years only. The page also notes Miguel Zappino (1960-1973) beside the entry."
-  },
-  {
     "id": "alberto-leiva-1943",
     "firstName": "Alberto",
     "lastName": "Leiva",
@@ -20595,6 +20583,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
+  },
+  {
+    "id": "rodolfo-sued-1923",
+    "firstName": "Rodolfo",
+    "lastName": "Sued",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg65.html"
+    ],
+    "notes": "Generated president of the comision directiva of boca-juniors 1965 (ARG65-03, D30): not a real man; the one printed president row names a second man for the same term (PR-01a conflict). Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "rogelio-dominguez-1931",
