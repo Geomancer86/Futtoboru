@@ -64,7 +64,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-L1892 re-pin (was d9079ae8e862fb9e/1397): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
     // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
     // FIX-SCOTCUP-DAY re-pin (was b1d6ea629040697d/1420): moved by FIX-SECTION-VOTE (RS-01 sections, the next season waits for a vote above that may take its clubs, the one Leagues.leave path) and FIX-REG-GAP (no man registered elsewhere this season is signed; famous-friendly guarantee refunds), merged with FIX-L1892 + FIX-SCOTCUP-DAY
-    static final String ENGLAND_TO_FOUNDING = "fac9b9c8a07f7d60/1430";
+    // FIX-SCRATCHPRO re-pin (was fac9b9c8a07f7d60/1430): FIX-SCRATCHPRO (pro League clubs no longer scratch an away cup tie for the fare; they travel on credit) with FIX-SCRATCHPRO-M (GP-05a no longer leaves a club losing in every shape with an empty sheet), measured on develop 3ce6e7ccc merged
+    static final String ENGLAND_TO_FOUNDING = "09b0a4139abd9a40/1436";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -78,7 +79,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-L1892 re-pin (was c475319045276185/320): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
     // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
     // FIX-SCOTCUP-DAY re-pin (was 5a51fef7e34ae051/320): the same cause (see ENGLAND_TO_FOUNDING)
-    static final String ENGLAND_FIXTURES_1890 = "1125a86c76855ac9/320";
+    // FIX-SCRATCHPRO re-pin (was 1125a86c76855ac9/320): the same cause (see ENGLAND_TO_FOUNDING)
+    static final String ENGLAND_FIXTURES_1890 = "716e036e40e6cb53/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -93,7 +95,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-L1892 re-pin (was 420d4ff05859bd1d/2386): moved by tonight's merges (START-LEAGUES/COMPANION/D80); DC-03c founds only the
     // ticked countries' leagues, so this run now ticks Scotland and Ireland (England-only it lost both leagues: 264 fixtures)
     // FIX-SCOTCUP-DAY (reported only; was 46877037d7a199b6/2448): the same cause (see ENGLAND_TO_FOUNDING)
-    static final String ENGLAND_TO_1891 = "f5ddd04812eaefd1/2452";
+    // FIX-SCRATCHPRO re-pin (was f5ddd04812eaefd1/2452): the same cause (see ENGLAND_TO_FOUNDING)
+    static final String ENGLAND_TO_1891 = "4418fcdef0129ece/2448";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
@@ -111,7 +114,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // on the merged tree the Scottish run drew other ties (f9d5abd9fd8a8bb1/39, Cowlairs; that final, fixed for 7 Feb
     // 1891, was put off by a flooded ground, POST-01, to Monday 9 Feb); then FIX-SECTION-VOTE and FIX-REG-GAP moved
     // the whole run (see ENGLAND_TO_FOUNDING): 34 ties, 3 replays, Mossend Swifts win
-    static final String SCOTTISH_CUP_1891 = "955d045a8f8b9bd3/34";
+    // FIX-SCRATCHPRO re-pin (was 955d045a8f8b9bd3/34): the whole run moved before the founding (see
+    // ENGLAND_TO_FOUNDING), so every stream after it draws differently; 36 ties
+    static final String SCOTTISH_CUP_1891 = "5561dfee94012c81/36";
 
     @AfterAll
     static void finish() {
