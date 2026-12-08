@@ -3,7 +3,7 @@
     860000,
     869999
   ],
-  "next": 868904,
+  "next": 868906,
   "ids": {
     "continent": {},
     "country": {},
@@ -8861,7 +8861,9 @@
       "thorolf-beck-u": 868900,
       "wilson-wood-1943": 868901,
       "john-fallon-1940-2": 868902,
-      "willie-oneill-1940-2": 868903
+      "willie-oneill-1940-2": 868903,
+      "graham-muir-1945": 868904,
+      "pat-craig-1945": 868905
     },
     "region": {},
     "season": {
@@ -10519,6 +10521,7 @@
       "oliver-smith-1909",
       "owen-jones-1926",
       "owen-white-1903",
+      "pat-craig-1945",
       "pat-grainger-1938",
       "pat-hawkes-1933",
       "pat-hilley-1935",

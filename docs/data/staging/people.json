@@ -23610,18 +23610,6 @@
     "notes": "R-370: Vitória squad table of the 2026 Esporte Clube Vitória season page; no birth printed on the page and none confirmed against a club statement: 1865 placeholder (Burnley precedent). Country = nationality code printed on the squad page (BRA)."
   },
   {
-    "id": "alex-bryce-1865",
-    "firstName": "Alex",
-    "lastName": "Bryce",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
-    ],
-    "notes": "SQ6566-DATA (RP-H08): 'Alex Bryce' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Alex Bryce}"
-  },
-  {
     "id": "alex-bryce-1944",
     "firstName": "Alex",
     "lastName": "Bryce",
@@ -23633,6 +23621,19 @@
       "https://en.wikipedia.org/wiki/1967_Scottish_League_Cup_final"
     ],
     "notes": "R-183: birth 1944-05-22 from Wikidata Q20676122 (exact English label, footballer, club in his Wikidata club list: Dundee). Named in: press-1967-1028-scottish-league-cup-final-dundee-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "alex-bryce-1944-2",
+    "firstName": "Alex",
+    "lastName": "Bryce",
+    "born": "1944-05-22",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Bryce_(footballer)",
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08): 'Alex Bryce' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Alex Bryce} ENG65D2: upgraded from the line-up record alex-bryce-1865: his own article https://en.wikipedia.org/wiki/Alex_Bryce_(footballer) prints born 1944-05-22 (infobox and lead agree) and he is in the clyde squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Clyde 1964-1966, 58 apps 12 goals (span covers 1965-66; no season breakdown)."
   },
   {
     "id": "alex-buchanan-1865",
@@ -37926,18 +37927,6 @@
     "notes": "R-117: born year unknown (1865 placeholder, Burnley precedent). Motherwell goalkeeper 1931 and 1933 finals. Wikidata has an Allan McClory b. 1899-11-11 (Q4730832, club list Albion Rovers only): not taken, the club does not match."
   },
   {
-    "id": "allan-mcgraw-1865",
-    "firstName": "Allan",
-    "lastName": "McGraw",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
-    ],
-    "notes": "SQ6566-DATA (RP-H08): 'Allan McGraw' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1965-11-20, 1966-03-19. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Allan McGraw}"
-  },
-  {
     "id": "allan-mcgraw-1939",
     "firstName": "Allan",
     "lastName": "McGraw",
@@ -37945,10 +37934,12 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Allan_McGraw",
       "https://www.wikidata.org/wiki/Q4730841",
-      "https://en.wikipedia.org/wiki/1963_Scottish_League_Cup_final"
+      "https://en.wikipedia.org/wiki/1963_Scottish_League_Cup_final",
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "R-178: birth 1939-07-29 from Wikidata Q4730841 (exact English label, footballer, club in his Wikidata club list matching: Greenock Morton). Named in: press-1963-1026-scottish-league-cup-final-rangers-morton. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-178: birth 1939-07-29 from Wikidata Q4730841 (exact English label, footballer, club in his Wikidata club list matching: Greenock Morton). Named in: press-1963-1026-scottish-league-cup-final-rangers-morton. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man allan-mcgraw-1939-2 (placed at greenock-morton in 1965-66): same name, same full birth date 1939-07-29. Birth source: https://en.wikipedia.org/wiki/Allan_McGraw (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08): 'Allan McGraw' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1965-11-20, 1966-03-19. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Allan McGraw} ENG65D2: upgraded from the line-up record allan-mcgraw-1865: his own article https://en.wikipedia.org/wiki/Allan_McGraw prints born 1939-07-29 (infobox and lead agree) and he is in the greenock-morton squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Morton 1961-1966, 136 apps 117 goals (span covers 1965-66 by year range)."
   },
   {
     "id": "allan-mcgregor-1982",
@@ -45620,18 +45611,6 @@
     "notes": "R-596: full name as printed on the fetched page(s) in sources, placing him at crewe-alexandra in 1927-28; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "andrew-bowman-1865",
-    "firstName": "Andrew",
-    "lastName": "Bowman",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
-    ],
-    "notes": "SQ6566-DATA (RP-H08): 'Andrew Bowman' named for hamilton-academical in 1965-66. Evidence: named in the hamilton-academical line-up on londonhearts in: 1965-08-25. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hamilton-academical Andrew Bowman}"
-  },
-  {
     "id": "andrew-boyens-1983",
     "firstName": "Andrew",
     "lastName": "Boyens",
@@ -49888,16 +49867,17 @@
     "notes": "R-192: born 1943 per Wikidata Q4761255 (exact name; club list includes Dundee United, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1974-0504-scottish-cup-final-celtic-dundee-united. Wikidata gives 1 January 1943 (probably year-only precision): year staged only."
   },
   {
-    "id": "andy-roxburgh-1865",
+    "id": "andy-roxburgh-1943",
     "firstName": "Andy",
     "lastName": "Roxburgh",
-    "born": "1865",
+    "born": "1943-08-05",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Roxburgh",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Andy Roxburgh' named for partick-thistle in 1965-66. Evidence: named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 partick-thistle Andy Roxburgh}"
+    "notes": "SQ6566-DATA (RP-H08): 'Andy Roxburgh' named for partick-thistle in 1965-66. Evidence: named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 partick-thistle Andy Roxburgh} ENG65D2: upgraded from the line-up record andy-roxburgh-1865: his own article https://en.wikipedia.org/wiki/Andy_Roxburgh prints born 1943-08-05 (infobox and lead agree) and he is in the partick-thistle squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Partick Thistle 1965-1969, 49 apps 19 goals (text: joined after 1964-65 and stayed to end of 1968-69)."
   },
   {
     "id": "andy-seaton-1977",
@@ -59458,18 +59438,6 @@
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at barrow in 1928-29; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "archie-gemmill-1865",
-    "firstName": "Archie",
-    "lastName": "Gemmill",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
-    ],
-    "notes": "SQ6566-DATA (RP-H08): 'Archie Gemmill' named for st-mirren in 1965-66. Evidence: named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 st-mirren Archie Gemmill}"
-  },
-  {
     "id": "archie-gemmill-1947",
     "firstName": "Archie",
     "lastName": "Gemmill",
@@ -59484,6 +59452,19 @@
       "https://www.londonhearts.com/scotland/games/19711201.html"
     ],
     "notes": "R-192: born 1947-03-24 per Wikidata Q606113 (exact name; club list includes Derby County, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-0203-belgium-v-scotland; press-1971-1013-scotland-v-portugal; press-1971-1201-netherlands-v-scotland; press-1972-0426-scotland-v-peru; press-1972-0520-scotland-v-northern-ireland-1972; press-1972-0524-scotland-v-wales-1972."
+  },
+  {
+    "id": "archie-gemmill-1947-2",
+    "firstName": "Archie",
+    "lastName": "Gemmill",
+    "born": "1947-03-24",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Gemmill",
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08): 'Archie Gemmill' named for st-mirren in 1965-66. Evidence: named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 st-mirren Archie Gemmill} ENG65D2: upgraded from the line-up record archie-gemmill-1865: his own article https://en.wikipedia.org/wiki/Archie_Gemmill prints born 1947-03-24 (infobox and lead agree) and he is in the st-mirren squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table St Mirren 1964-1967, 65 apps 9 goals; text places him at St Mirren in early 1966 (broken ankle)."
   },
   {
     "id": "archie-glen-1929",
@@ -105862,16 +105843,17 @@
     "notes": "Generated filler for middlesbrough 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 47.7 (START65-02)."
   },
   {
-    "id": "bobby-noble-1865",
+    "id": "bobby-noble-1945",
     "firstName": "Bobby",
     "lastName": "Noble",
-    "born": "1865",
+    "born": "1945-12-18",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Noble_(footballer,_born_1945)",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D2: upgraded from the line-up record bobby-noble-1865: his own article https://en.wikipedia.org/wiki/Bobby_Noble_(footballer,_born_1945) prints born 1945-12-18 (infobox and lead agree) and he is in the newton-heath squad table of 1965-66; replaces the placeholder birth. Evidence: listed in the squad statistics table of en Wikipedia \"1965-66 Manchester United F.C. season\" (FB Bobby Noble, total 2 apps 0 goals, read from a summary of the table, not re-read verbatim); own article career row Manchester United 1962-1970, 31 league apps 0 goals, league debut 9 April 1966."
   },
   {
     "id": "bobby-olejnik-1986",
@@ -157527,18 +157509,6 @@
     "notes": "R-88: named in a printed line-up of londonhearts.com match pages (st-mirren; 1911-12); full name as printed (single-letter initials dropped). 1865 placeholder birth."
   },
   {
-    "id": "david-white-1865-2",
-    "firstName": "David",
-    "lastName": "White",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
-    ],
-    "notes": "SQ6566-DATA (RP-H08): 'David [1933] White' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde David [1933] White}"
-  },
-  {
     "id": "david-white-1891",
     "firstName": "David",
     "lastName": "White",
@@ -157550,6 +157520,19 @@
       "https://en.wikipedia.org/wiki/History_of_Liverpool_F.C._(1892%E2%80%931959)"
     ],
     "notes": "Generated filler for liverpool 1916-17 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
+  },
+  {
+    "id": "david-white-1933",
+    "firstName": "David",
+    "lastName": "White",
+    "born": "1933-08-23",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_White_(Scottish_footballer)",
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08): 'David [1933] White' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde David [1933] White} ENG65D2: upgraded from the line-up record david-white-1865-2: his own article https://en.wikipedia.org/wiki/David_White_(Scottish_footballer) prints born 1933-08-23 (infobox and lead agree) and he is in the clyde squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Clyde 1957-1966, 223 apps 42 goals (span covers 1965-66 by year range; no season breakdown)."
   },
   {
     "id": "david-whitton-1865",
@@ -177903,16 +177886,17 @@
     "notes": "R-237: birth 1973-12-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: scored the golden goal of MLS Cup 1996. R-239: 1998 FIFA World Cup squad of United States, shirt 3 (club D.C. United as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-237: birth 1973-12-24 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, the club list holds D.C. United, the club a page places him at); Wikipedia article title assumed from the name. Country = the national team in his club list. MLS 1996-98: scored the golden goal of MLS Cup 1996. R-239: 1998 FIFA World Cup squad of United States, shirt 3 (club D.C. United as printed; birth date as printed on the squads page, read through the fetch tool via the page wikitext or text, summarised by a small model). Country = the national team. R-261: 2006 FIFA World Cup squad of United States (shirt 23, DF; club Real Salt Lake (USA) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page)."
   },
   {
-    "id": "eddie-presland-1865",
+    "id": "eddie-presland-1943",
     "firstName": "Eddie",
     "lastName": "Presland",
-    "born": "1865",
+    "born": "1943-03-27",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Eddie_Presland",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D2: upgraded from the line-up record eddie-presland-1865: his own article https://en.wikipedia.org/wiki/Eddie_Presland prints born 1943-03-27 (infobox and lead agree) and he is in the west-ham-united squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table West Ham United 1960-1967, 6 apps (1) goal (span covers 1965-66; no season-specific stats; debut 27 February 1965); span evidence only, not proven to have played in 1965-66."
   },
   {
     "id": "eddie-richardson-ashington-1865",
@@ -267438,6 +267422,19 @@
     "notes": "R-211: birth 1953-11-16 from Wikidata Q5593087 (exact English label, footballer, a club of the match in his Wikidata club list: Brighton & Hove Albion F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Brighton & Hove Albion 1982-83."
   },
   {
+    "id": "graham-muir-1945",
+    "firstName": "Graham",
+    "lastName": "Muir",
+    "born": "1945-10-09",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
+    ],
+    "notes": "Generated filler for everton 1965-66 (FIX-GABRIEL, tools/data/fill_sq6566_squads.py: refills the slot of a merged twin): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 89.1 (START65-02)."
+  },
+  {
     "id": "graham-neale-1938",
     "firstName": "Graham",
     "lastName": "Neale",
@@ -280295,16 +280292,17 @@
     "notes": "R-542: Wikidata P54 full statement (club list holds grimsby-town) spanning the season; birth from Wikidata. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "harry-glasgow-1865",
+    "id": "harry-glasgow-1939",
     "firstName": "Harry",
     "lastName": "Glasgow",
-    "born": "1865",
+    "born": "1939-06-20",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Glasgow",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Harry Glasgow' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Harry Glasgow}"
+    "notes": "SQ6566-DATA (RP-H08): 'Harry Glasgow' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Harry Glasgow} ENG65D2: upgraded from the line-up record harry-glasgow-1865: his own article https://en.wikipedia.org/wiki/Harry_Glasgow prints born 1939-06-20 (infobox and lead agree) and he is in the clyde squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Clyde 1963-1972, 222 apps 9 goals (span covers 1965-66; no season breakdown)."
   },
   {
     "id": "harry-goodwin-portsmouth-1865",
@@ -353368,18 +353366,6 @@
     "notes": "Generated filler for bradford-park-avenue 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 18.0 (START65-02)."
   },
   {
-    "id": "jim-clunie-1865",
-    "firstName": "Jim",
-    "lastName": "Clunie",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
-    ],
-    "notes": "SQ6566-DATA (RP-H08): 'Jim Clunie' named for st-mirren in 1965-66. Evidence: named in the st-mirren line-up on londonhearts in: 1966-04-30. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 st-mirren Jim Clunie}"
-  },
-  {
     "id": "jim-clunie-1933",
     "firstName": "Jim",
     "lastName": "Clunie",
@@ -353387,10 +353373,12 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Clunie",
       "https://www.wikidata.org/wiki/Q177315",
-      "https://en.wikipedia.org/wiki/1954_Scottish_Cup_final"
+      "https://en.wikipedia.org/wiki/1954_Scottish_Cup_final",
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "R-158: birth 1933-09-04, birthplace Kirkcaldy from Wikidata Q177315 (exact English label, footballer, club in his Wikidata club list or flagged); named in: 1954-0424-scottish-cup-final-celtic-aberdeen."
+    "notes": "R-158: birth 1933-09-04, birthplace Kirkcaldy from Wikidata Q177315 (exact English label, footballer, club in his Wikidata club list or flagged); named in: 1954-0424-scottish-cup-final-celtic-aberdeen. DEDUPE-XSEASON: merged the same man jim-clunie-1933-2 (placed at st-mirren in 1965-66): same name, same full birth date 1933-09-04. Birth source: https://en.wikipedia.org/wiki/Jim_Clunie (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08): 'Jim Clunie' named for st-mirren in 1965-66. Evidence: named in the st-mirren line-up on londonhearts in: 1966-04-30. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 st-mirren Jim Clunie} ENG65D2: upgraded from the line-up record jim-clunie-1865: his own article https://en.wikipedia.org/wiki/Jim_Clunie prints born 1933-09-04 (infobox and lead agree) and he is in the st-mirren squad table of 1965-66; replaces the placeholder birth. Evidence: own article infobox row St Mirren 1965-1966: 14 apps 1 goal (after a Bury spell in 1965)."
   },
   {
     "id": "jim-cormack-1942",
@@ -353806,20 +353794,6 @@
       "https://www.wikidata.org/wiki/Q8995251"
     ],
     "notes": "R-182: birth 1937-11-23, birthplace Clitheroe from Wikidata Q8995251 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
-  },
-  {
-    "id": "jim-gabriel-1865",
-    "firstName": "Jim",
-    "lastName": "Gabriel",
-    "born": "1940-10-10",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.londonhearts.com/scotland/games/19601022.html",
-      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
-      "https://www.wikidata.org/wiki/Q676161"
-    ],
-    "notes": "R-171: birth not staged (placeholder 1865): no Wikidata record found by exact name with a club that fits, so the man is listed as the printed name only (printed club: Everton). Named in: press-1960-1022-wales-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
     "id": "jim-gallagher-durham-city-1865",
@@ -358980,16 +358954,20 @@
     "notes": "R-539: full name as printed on the page for chelsea in 1907-08; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "jimmy-gabriel-1865",
+    "id": "jimmy-gabriel-1940",
     "firstName": "Jimmy",
     "lastName": "Gabriel",
-    "born": "1865",
-    "country": "england",
+    "born": "1940-10-10",
+    "country": "scotland",
     "confidence": "unverified",
     "sources": [
-      "http://www.evertonresults.com/196566summary.htm"
+      "https://en.wikipedia.org/wiki/Jimmy_Gabriel",
+      "http://www.evertonresults.com/196566summary.htm",
+      "https://www.londonhearts.com/scotland/games/19601022.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=237",
+      "https://www.wikidata.org/wiki/Q676161"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default. FIX-GABRIEL: same man as jim-gabriel-1865 (Jim Gabriel (Wikidata Q676161, born 1940-10-10, Dundee; Everton, Southampton, Scotland) and the squad-table Jimmy Gabriel are one man: the Everton wing-half of the 1966 FA Cup final; his own article prints born 1940-10-10 (ENG65D2).) The record jim-gabriel-1865 is merged into this one. ENG65D2: upgraded from the line-up record jimmy-gabriel-1865: his own article https://en.wikipedia.org/wiki/Jimmy_Gabriel prints born 1940-10-10 (infobox and lead agree) and he is in the everton squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Everton 1960-1967 (256 apps, (33) goals; span covers 1965-66; honours list FA Cup \"1965-66\"; article prose gives 304 games/37 goals, table and text disagree); no 1965-66 season figures printed."
   },
   {
     "id": "jimmy-gallacher-1865",
@@ -371010,9 +370988,10 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Gilroy",
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
-    "notes": "SQ6566-DATA (RP-H08): 'Joe Gilroy' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Joe Gilroy}"
+    "notes": "SQ6566-DATA (RP-H08): 'Joe Gilroy' named for clyde in 1965-66. Evidence: named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 clyde Joe Gilroy} ENG65D2: own article https://en.wikipedia.org/wiki/Joe_Gilroy places him in the clyde squad of 1965-66 but prints two birth dates (1940-10-19; 1941-10-19): the birth stays the placeholder (D30); source and position added. Evidence: own article career table Clyde 1964-1967, 106 apps 44 goals (span covers 1965-66)."
   },
   {
     "id": "joe-gomez-1997",
@@ -371199,18 +371178,6 @@
     "notes": "R-571: full name as printed on a fetched page placing him at bradford-city in 1919-20, 1920-21; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "joe-harper-1865",
-    "firstName": "Joe",
-    "lastName": "Harper",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
-    ],
-    "notes": "SQ6566-DATA (RP-H08): 'Joe Harper' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1966-03-19. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Joe Harper}"
-  },
-  {
     "id": "joe-harper-1948",
     "firstName": "Joe",
     "lastName": "Harper",
@@ -371224,6 +371191,19 @@
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
     ],
     "notes": "R-183: birth 1948-01-11 from Wikidata Q2601167 (exact English label, footballer, club in his Wikidata club list: Aberdeen). Named in: press-1970-0411-scottish-cup-final-aberdeen-celtic; press-1967-0613-canada-olympic-team-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "joe-harper-1948-2",
+    "firstName": "Joe",
+    "lastName": "Harper",
+    "born": "1948-01-11",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Harper_(footballer)",
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08): 'Joe Harper' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1966-03-19. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Joe Harper} ENG65D2: upgraded from the line-up record joe-harper-1865: his own article https://en.wikipedia.org/wiki/Joe_Harper_(footballer) prints born 1948-01-11 (infobox and lead agree) and he is in the greenock-morton squad table of 1965-66; replaces the placeholder birth. Evidence: own article season table Morton 1965-66: 12 apps 6 goals (league; division not listed)."
   },
   {
     "id": "joe-harris-1887",
@@ -551252,18 +551232,6 @@
     "notes": "R-167: 1958 World Cup squad (shirt 13, Sweden); birth date as printed on the squads page, caps and club as printed."
   },
   {
-    "id": "preben-arentoft-1865",
-    "firstName": "Preben",
-    "lastName": "Arentoft",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
-    ],
-    "notes": "SQ6566-DATA (RP-H08): 'Preben Arentoft' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1965-11-20. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Preben Arentoft}"
-  },
-  {
     "id": "preben-arentoft-1942",
     "firstName": "Preben",
     "lastName": "Arentoft",
@@ -551274,6 +551242,19 @@
       "https://www.wikidata.org/wiki/Q7239353"
     ],
     "notes": "R-182: birth 1942-11-01, birthplace Copenhagen from Wikidata Q7239353 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
+  },
+  {
+    "id": "preben-arentoft-1942-2",
+    "firstName": "Preben",
+    "lastName": "Arentoft",
+    "born": "1942-11-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preben_Arentoft",
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08): 'Preben Arentoft' named for greenock-morton in 1965-66. Evidence: named in the greenock-morton line-up on londonhearts in: 1965-11-20. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 greenock-morton Preben Arentoft} ENG65D2: upgraded from the line-up record preben-arentoft-1865: his own article https://en.wikipedia.org/wiki/Preben_Arentoft prints born 1942-11-01 (infobox and lead agree) and he is in the greenock-morton squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Greenock Morton 1965-1969, 104 apps (12) goals (span starts 1965; exact joining date not pinned)."
   },
   {
     "id": "preben-elkjaer-1957",
@@ -649338,18 +649319,6 @@
     "notes": "R-65: name as printed on the 1897-98 page for this club; birth not given, placeholder 1865; nationality from the page flag. Merged duplicate thomas-ghee-1865. R-503: printed with his full name in the newcastle-united line-up of the cited Liverpool 1898-99 First Division match page(s) (lfchistory.net, free); no birth year found, 1865 is a placeholder (Burnley precedent). Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "tommy-gibb-1865",
-    "firstName": "Tommy",
-    "lastName": "Gibb",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
-    ],
-    "notes": "SQ6566-DATA (RP-H08): 'Tommy Gibb' named for partick-thistle in 1965-66. Evidence: named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 partick-thistle Tommy Gibb}"
-  },
-  {
     "id": "tommy-gibb-1944",
     "firstName": "Tommy",
     "lastName": "Gibb",
@@ -649360,6 +649329,19 @@
       "https://www.wikidata.org/wiki/Q7819440"
     ],
     "notes": "R-182: birth 1944-12-13, birthplace Bathgate from Wikidata Q7819440 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
+  },
+  {
+    "id": "tommy-gibb-1944-2",
+    "firstName": "Tommy",
+    "lastName": "Gibb",
+    "born": "1944-12-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tommy_Gibb",
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08): 'Tommy Gibb' named for partick-thistle in 1965-66. Evidence: named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 partick-thistle Tommy Gibb} ENG65D2: upgraded from the line-up record tommy-gibb-1865: his own article https://en.wikipedia.org/wiki/Tommy_Gibb prints born 1944-12-13 (infobox and lead agree) and he is in the partick-thistle squad table of 1965-66; replaces the placeholder birth. Evidence: own article career table Partick Thistle 1963-1968, 111 apps 18 goals (span covers 1965-66; no season breakdown)."
   },
   {
     "id": "tommy-gibson-notts-county-1865",
@@ -699579,5 +699561,17 @@
       "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
     "notes": "R-196: 1972 Munich Olympic football squad of Poland (shirt 6, midfielder), club as printed 'Ruch Chorzów'; birth date as printed on the en.wikipedia squads page. Started in the 1972 Olympic gold-medal match, Poland 2-1 Hungary, Munich, 10 September 1972 (line-up from the en.wikipedia tournament page). Country is the team he played for. No Wikidata query: the squads page prints the birth date and club; no birthplace staged. R-195: 1974 FIFA World Cup squad of Poland (shirt 14), club as printed 'Ruch Chorzów'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
+  },
+  {
+    "id": "andrew-bowman-1865",
+    "firstName": "Andrew",
+    "lastName": "Bowman",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08): 'Andrew Bowman' named for hamilton-academical in 1965-66. Evidence: named in the hamilton-academical line-up on londonhearts in: 1965-08-25. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hamilton-academical Andrew Bowman}"
   }
 ]
