@@ -88,8 +88,15 @@ public final class GroundStands {
         public final double length;
         /** Share of the ground's capacity this section holds. */
         public final double share;
+        /** FIX-VIEW-CROWD: how deep the section is against its kind's rows (1 = as drawn; a big ground's terraces go back further). */
+        public final double depth;
 
         Section(int index, Side side, Kind kind, boolean covered, double at, double length, double share) {
+            this(index, side, kind, covered, at, length, share, 1);
+        }
+
+        Section(int index, Side side, Kind kind, boolean covered, double at, double length, double share,
+                double depth) {
             this.index = index;
             this.side = side;
             this.kind = kind;
@@ -97,15 +104,17 @@ public final class GroundStands {
             this.at = at;
             this.length = length;
             this.share = share;
+            this.depth = depth > 0 ? depth : 1;
         }
 
         public boolean open() {
             return Double.isNaN(length);
         }
 
-        /** Most rows of figures. */
+        /** Most rows of figures: the kind's rows times the section's {@link #depth}. */
         public int maxRows() {
-            return MAX_ROWS[kind.ordinal()][side == Side.FAR ? 0 : side == Side.NEAR ? 1 : 2];
+            int rows = MAX_ROWS[kind.ordinal()][side == Side.FAR ? 0 : side == Side.NEAR ? 1 : 2];
+            return depth == 1 ? rows : Math.max(1, (int) Math.round(rows * depth));
         }
 
         /** Start and end along the side (x for touchlines, y for ends), metres, clipped to the side; structures only. */
@@ -234,7 +243,13 @@ public final class GroundStands {
         if (ground == null) {
             ground = homeGround;
         }
-        return forGround(ground);
+        Layout layout = forGround(ground);
+        // FIX-VIEW-CROWD: a big ground with no descriptor gets stands generated to its size, never the small generic field
+        if (layout == null && ground != null && ground.getCapacity() != null
+                && ground.getCapacity() >= GroundBuiltStands.BIG_GROUND) {
+            layout = generatedFor(ground);
+        }
+        return layout;
     }
 
     /**

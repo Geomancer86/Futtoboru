@@ -423,6 +423,18 @@ public class FuttoboruGameEngine {
             return watched;
         }
 
+        /**
+         * FIX-VIEW-CROWD: the crowd the watched match is played before: a match shown again its recorded attendance,
+         * else the gate the result will record (never the tickets sold so far that sit on the match before kick-off).
+         */
+        public int gate() {
+            Integer recorded = prepared.match().getAttendance();
+            if (readOnly && recorded != null && recorded > 0) {
+                return recorded;
+            }
+            return simulator.gate(prepared);
+        }
+
         /** Writes the finished match's outcome on the match, the same step the unwatched result takes. */
         public void apply() {
             if (readOnly) {
