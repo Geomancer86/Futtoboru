@@ -542,7 +542,7 @@ SPECS = {
     "squad": {"club": ("ref:club", True), "ground": ("ref:ground", False), "balance": ("num", False),
               # ARG65-04: the money of `balance`/`wageBill` (default gbp), the director tecnico, the comision president
               "currency": ("ref:currency", False), "manager": ("ref:person", False), "president": ("ref:person", False),
-              "wageBill": ("num", False), "subscriptions": ("num", False), "socios": ("int", False),
+              "wageBill": ("num", False), "subscriptions": ("num", False), "foreignGuarantee": ("num", False), "socios": ("int", False),
               "players": ("refs:person", True), "notes": ("str", False),
               # VAL-03: sourced moves of men between squads of this season (the exception to "one squad per man")
               "moves": ("list:squad_move", False),
@@ -595,7 +595,7 @@ SPECS = {
                 "friendlyAdmissionPence": ("num", True), "friendlyCrowd": ("num", True),
                 "friendlyCrowdMax": ("int", True),
                 "subscriptions": ("num", True), "overheads": ("num", True), "friendlyChance": ("num", True),
-                "friendlyGuarantee": ("num", False), "friendlyGateShare": ("num", False),
+                "friendlyGuarantee": ("num", False), "domesticGuaranteeShare": ("num", False), "friendlyGateShare": ("num", False),
                 "admissionSteps": ("nums", False),
                 "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): registration rules by date, wages, origin backstories and
@@ -3128,7 +3128,7 @@ def check_economies(data: list, where: str, rep: Report):
             v = e.get(f)
             if isinstance(v, (int, float)) and not isinstance(v, bool) and v < 0:
                 rep.error(rw, f"`{f}` {v} is negative")
-        for f in ("friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare"):
+        for f in ("friendlyCrowd", "overheads", "friendlyChance", "friendlyGateShare", "domesticGuaranteeShare"):
             v = e.get(f)
             if isinstance(v, (int, float)) and not isinstance(v, bool) and not 0 <= v <= 1:
                 rep.error(rw, f"`{f}` {v} is outside 0-1")

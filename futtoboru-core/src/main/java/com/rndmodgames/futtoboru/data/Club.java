@@ -127,6 +127,12 @@ public class Club implements Serializable {
     private java.math.BigDecimal subscriptions;
 
     /**
+     * ECO65-PH3: what this club pays a FOREIGN visiting side for a friendly at its ground, in shillings, scaled by its
+     * division (squad {@code foreignGuarantee}); null = the visitors' standing figure ({@code friendlyGuarantee}).
+     */
+    private java.math.BigDecimal foreignGuarantee;
+
+    /**
      * D60 P6: the club's stature, 0-100 points ({@code engine.club.ClubStature}: words and 1-5 stars cut at
      * 20/40/60/80). Moved once a season at the rollover. Null in an older save: derived on load
      * ({@code ClubStature.ensureAll}).
@@ -981,6 +987,14 @@ public class Club implements Serializable {
     /** ECO65-PH2: the club's own members' money, pounds a year, or null for its standing's figure */
     public java.math.BigDecimal getSubscriptions() {
         return subscriptions;
+    }
+
+    public java.math.BigDecimal getForeignGuarantee() {
+        return foreignGuarantee;
+    }
+
+    public void setForeignGuarantee(java.math.BigDecimal foreignGuarantee) {
+        this.foreignGuarantee = foreignGuarantee;
     }
 
     public void setSubscriptions(java.math.BigDecimal subscriptions) {

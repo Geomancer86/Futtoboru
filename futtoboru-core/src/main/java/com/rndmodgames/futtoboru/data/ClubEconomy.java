@@ -29,6 +29,8 @@ public class ClubEconomy {
     private double overheads = 1.0;
     private double friendlyChance;
     private double friendlyGuarantee;
+    /** ECO65-PH3 (placeholder, D30): a domestic visitor's guarantee as a share of what the home club pays a foreign one */
+    private double domesticGuaranteeShare = 0.1;
     private double friendlyGateShare;
     private String confidence;
     private List<String> sources = List.of();
@@ -71,6 +73,7 @@ public class ClubEconomy {
         e.overheads = overheads;
         e.friendlyChance = friendlyChance;
         e.friendlyGuarantee = friendlyGuarantee;
+        e.domesticGuaranteeShare = domesticGuaranteeShare;
         e.friendlyGateShare = friendlyGateShare;
         e.confidence = confidence;
         e.sources = sources;
@@ -241,6 +244,47 @@ public class ClubEconomy {
 
     public void setFriendlyGateShare(double friendlyGateShare) {
         this.friendlyGateShare = friendlyGateShare;
+    }
+
+    public double getDomesticGuaranteeShare() {
+        return domesticGuaranteeShare;
+    }
+
+    public void setDomesticGuaranteeShare(double domesticGuaranteeShare) {
+        this.domesticGuaranteeShare = domesticGuaranteeShare;
+    }
+
+    /** The home nations: a side from one of them is not a foreign visitor (placeholder, D30). */
+    private static final java.util.Set<String> HOME_NATIONS = java.util.Set.of("england", "scotland", "wales",
+            "northern-ireland", "ireland");
+
+    private static boolean foreign(Club home, Club visitor) {
+        String h = home.getCountry() != null ? home.getCountry().getDataId() : null;
+        String v = visitor != null && visitor.getCountry() != null ? visitor.getCountry().getDataId() : null;
+        return h != null && v != null && !h.equals(v) && !(HOME_NATIONS.contains(h) && HOME_NATIONS.contains(v));
+    }
+
+    /**
+     * ECO65-PH3 (D31, the same for AI clubs): the guarantee, in shillings, {@code visitor} takes for a friendly at
+     * {@code home}. A home club with its own figure ({@link Club#getForeignGuarantee()}, scaled by its division) pays
+     * that to a foreign side and {@code domesticGuaranteeShare} of it to a home-nations side; any other pairing keeps
+     * this row's {@code friendlyGuarantee}.
+     */
+    public double guaranteeAt(Club home, Club visitor) {
+        if (home == null || home.getForeignGuarantee() == null) {
+            return friendlyGuarantee;
+        }
+        double foreignShillings = home.getForeignGuarantee().doubleValue();
+        return foreign(home, visitor) ? foreignShillings : foreignShillings * domesticGuaranteeShare;
+    }
+
+    /** {@link #visitorsTake(BigDecimal)} with the guarantee of this pairing ({@link #guaranteeAt}) */
+    public BigDecimal visitorsTake(BigDecimal gate, Club home, Club visitor) {
+        BigDecimal guarantee = BigDecimal.valueOf(guaranteeAt(home, visitor)).divide(BigDecimal.valueOf(20), 2,
+                RoundingMode.HALF_UP);
+        BigDecimal share = (gate != null ? gate : BigDecimal.ZERO).multiply(BigDecimal.valueOf(friendlyGateShare))
+                .setScale(2, RoundingMode.HALF_UP);
+        return guarantee.max(share);
     }
 
     /** G-13: what the visitors take from a gate of {@code gate} pounds: the larger of guarantee and share, in pounds */

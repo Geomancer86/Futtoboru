@@ -1367,6 +1367,9 @@ public class DatabaseLoader {
             if (r.has("friendlyGuarantee")) {
                 e.setFriendlyGuarantee(r.decimal("friendlyGuarantee").doubleValue());
             }
+            if (r.has("domesticGuaranteeShare")) {
+                e.setDomesticGuaranteeShare(r.decimal("domesticGuaranteeShare").doubleValue());
+            }
             if (r.has("friendlyGateShare")) {
                 e.setFriendlyGateShare(r.decimal("friendlyGateShare").doubleValue());
             }
@@ -2114,6 +2117,9 @@ public class DatabaseLoader {
 
             if (sq.has("subscriptions")) { // ECO65-PH2: the club's own members' money (pounds a year)
                 club.setSubscriptions(sq.decimal("subscriptions"));
+            }
+            if (sq.has("foreignGuarantee")) { // ECO65-PH3: what the club pays a foreign visitor (shillings)
+                club.setForeignGuarantee(sq.decimal("foreignGuarantee"));
             }
             // START65-09: the squad's own top post and chairman (people.json), for the start (PackPosts)
             if (sq.ref("manager") != null || sq.ref("president") != null) {

@@ -124,16 +124,19 @@ def build():
         "admissionSteps": "the prices the secretary may move between in the admission motion",
         "subscriptions": "season-ticket and members' money, a line of the ledger",
         "friendlyGuarantee": "guarantee a visiting club asks for a friendly (shown in the offer)",
+        "domesticGuaranteeShare": "share of a foreign visitor's guarantee a home-nations visitor takes (ECO65-PH3)",
         "friendlyGateShare": "split of a friendly's gate", "friendlyCrowd": "crowd as a share of capacity at a friendly",
         "friendlyCrowdMax": "cap on a friendly crowd", "overheads": "ground-and-office overhead factor of the ledger",
         "friendlyChance": "chance a club accepts a friendly offer"}
     tier_of = {"startingBalance": "C", "friendlyChance": "B", "overheads": "B", "friendlyGateShare": "B",
-               "friendlyCrowd": "B", "friendlyCrowdMax": "B"}
+               "friendlyCrowd": "B", "friendlyCrowdMax": "B", "domesticGuaranteeShare": "B"}
     for k in ("leagueAdmissionPence", "admissionSteps", "subscriptions", "friendlyGuarantee", "friendlyAdmissionPence",
               "cupAdmissionPence", "friendlyChance", "friendlyGateShare", "friendlyCrowd", "friendlyCrowdMax",
-              "overheads", "startingBalance"):
+              "overheads", "startingBalance", "domesticGuaranteeShare"):
         if k == "subscriptions" and all(squads[c].get("subscriptions") is not None for c in div1 if c in squads):
             continue  # ECO65-PH2: every Div 1 squad has its own members' money; the per-club row below lists it
+        if k == "friendlyGuarantee" and all(squads[c].get("foreignGuarantee") is not None for c in div1 if c in squads):
+            continue  # ECO65-PH3: every Div 1 squad has its own foreign-visitor guarantee; the per-club row below lists it
         if k not in sourced_fields(eco):
             out.append(row(tier_of.get(k, "A"), "economy", f, k + " (league)", eco[k], notes[k]))
     others = [r for r in load(PACK / "seasons/1965-66/economy.json") if r["standing"] != "league" and unsourced(r)]
@@ -176,6 +179,13 @@ def build():
                        "%d..%d gbp" % (min(subs), max(subs)),
                        "season-ticket and members' money a year, a line of the ledger (estimates between the Everton 1964-65 and Port Vale 1965-66 anchors)",
                        len(subs)))
+    # ECO65-PH3: what a Div 1 club pays a foreign visitor: Exeter City's printed 650 pounds (Division 3) scaled by the division's mean bill
+    fg = [squads[c]["foreignGuarantee"] / 20 for c in div1 if c in squads and squads[c].get("foreignGuarantee") is not None]
+    if fg:
+        out.append(row("A", "economy", "season-1965-66/seasons/1965-66/squads.json", "foreignGuarantee (per club)",
+                       "%d..%d gbp" % (min(fg), max(fg)),
+                       "guarantee a foreign visiting side takes for a friendly (shown in the offer); Exeter City's printed 650 pounds (Division 3, 1965) scaled by division, an estimate for every Div 1 club",
+                       len(fg)))
     gen_posts = sum(1 for c in div1 if c in squads and "generated" in squads[c].get("notes", "").lower() and "post" in squads[c].get("notes", "").lower())
     if gen_posts:
         out.append(row("A", "contracts", "season-1965-66/seasons/1965-66/squads.json", "manager, president (per club)", "%d clubs" % gen_posts,

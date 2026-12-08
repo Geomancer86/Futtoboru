@@ -215,3 +215,20 @@ def test_every_league_row_positive_and_build_is_deterministic():
     for rows in _by_league().values():
         assert all(r["balance"] > 0 and r["wageBill"] > 0 for r in rows)
     assert json.dumps(_live(), sort_keys=True) == json.dumps(_live(), sort_keys=True)
+
+
+# ECO65-PH3 (RP-31e, unverified): Exeter City (Division 3) 'had to guarantee the Czech side' Slovan Bratislava 650 pounds at a
+# floodlit friendly (Grecian Archive, report of 6 Dec 1965). Squad `foreignGuarantee` (shillings): Exeter 13,000 (sourced), a Div 3
+# club the same, other divisions scaled by their mean wage bill over Division 3's (placeholder estimates).
+def test_foreign_guarantee_anchored_on_exeter():
+    by = _by_league()
+    ex = next(r for r in by["England Division 3"] if r["club"] == "exeter-city")
+    assert ex["foreignGuarantee"] == 13000 and ex["foreignGuaranteeSource"]["kind"] == "sourced"
+    assert "650" in ex["foreignGuaranteeSource"]["note"] and "Grecian Archive" in ex["foreignGuaranteeSource"]["sources"][0]
+    mean = {d: sum(r["foreignGuarantee"] for r in by[f"England Division {d}"]) / len(by[f"England Division {d}"]) for d in (1, 2, 3, 4)}
+    assert mean[1] > mean[2] > mean[3] > mean[4] > 0 and mean[3] == 13000
+    for rows in by.values():
+        for r in rows:
+            assert r["foreignGuarantee"] > 0 and r["foreignGuarantee"] % 20 == 0
+            if r["club"] != "exeter-city":
+                assert r["foreignGuaranteeSource"]["confidence"] == "placeholder" and "D30" in r["foreignGuaranteeSource"]["note"]

@@ -457,6 +457,45 @@ SUBS_PRICES = {"leicester-fosse": "season tickets 7 to 10 guineas, terrace 4s, c
                "newton-heath": "season tickets 8.50 / 12.50 pounds, 1965-66 (RP-31c)"}
 
 
+# ECO65-PH3 (RP-31e, all unverified): what a club pays a FOREIGN visiting side for a friendly. Printed once: Exeter City (Division 3)
+# v Slovan Bratislava, a floodlit friendly (Grecian Archive report of 6 Dec 1965; one search snippet showed 1964): "Exeter City
+# had to guarantee the Czech side 650" pounds, attendance 5,000 "disappointing". The anchor is Exeter's, so a Division 3 home
+# club pays 650 pounds (13,000 shillings, the unit of `friendlyGuarantee`); every other division's home clubs scale it by the
+# division's mean wage bill over Division 3's (the model has no gate figure per division). A home-nations visitor takes a share
+# of it: ClubEconomy.domesticGuaranteeShare (economy.json, placeholder: nothing printed). Searched, nothing found for a domestic
+# friendly's guarantee or price (RP-31, RP-31c, RP-31d, RP-31e).
+FOREIGN_GUARANTEE_ANCHOR = ("England Division 3", "exeter-city", 650)
+FOREIGN_GUARANTEE_SOURCE = ("Grecian Archive: Exeter City v Slovan Bratislava floodlit friendly, report of 6 Dec 1965 "
+                            "(RP-31e, unverified; date flagged: one search snippet showed 1964)")
+
+
+def _friendly65(out: list, strength: list) -> None:
+    """ECO65-PH3: write `foreignGuarantee` (shillings) + `foreignGuaranteeSource` on every row, scaled by the division's mean bill."""
+    anchor_lg, anchor_club, pounds = FOREIGN_GUARANTEE_ANCHOR
+    lg_of = {s["club"]: s.get("league") for s in strength}
+    m = {}
+    for r in out:
+        m.setdefault(lg_of.get(r["club"]), []).append(r["wageBill"])
+    mean = {k: sum(v) / len(v) for k, v in m.items()}
+    if anchor_lg not in mean:
+        return
+    for r in out:
+        lg = lg_of.get(r["club"])
+        k = mean[lg] / mean[anchor_lg]
+        shillings = int(round(pounds * 20 * k / 20.0)) * 20  # whole pounds
+        base = {"kind": "estimate", "confidence": "placeholder", "sources": [FOREIGN_GUARANTEE_SOURCE]}
+        if r["club"] == anchor_club:
+            r["foreignGuarantee"] = pounds * 20
+            r["foreignGuaranteeSource"] = {**base, "kind": "sourced", "confidence": "unverified",
+                                           "note": f"Exeter City had to guarantee the Czech side (Slovan Bratislava) {pounds} pounds, "
+                                                   f"floodlit friendly, 6 Dec 1965 report; attendance 5,000 'disappointing'"}
+        else:
+            r["foreignGuarantee"] = shillings
+            r["foreignGuaranteeSource"] = {**base, "note": (
+                f"estimate: a foreign visitor's guarantee, Exeter City's printed {pounds} pounds (Division 3) x {k:.3f}, "
+                f"{lg}'s mean wage bill over {anchor_lg}'s (placeholder, D30)")}
+
+
 def _anchors(prop: Path, name: str) -> list:
     raw = _json(prop / name, {})
     return [a for a in (raw.get("anchors", []) if isinstance(raw, dict) else []) if isinstance(a, dict)]
@@ -665,6 +704,7 @@ def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool
                                      "maxWeeklyPence": wb["maxWeeklyPence"], "bandId": wb["id"],
                                      "confidence": wb.get("confidence", "placeholder")}})
     _members65(out, strength, prop)  # ECO65-PH2
+    _friendly65(out, strength)  # ECO65-PH3
     if write:
         (prop / SETUP65_06).write_text(json.dumps(out, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     return out
