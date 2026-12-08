@@ -2962,7 +2962,8 @@ def check_press_papers(data, where: str, rep: Report):
                 for p in v:
                     if isinstance(p, str) and re.search(r"\{(?![0-3]\})", p):
                         rep.error(f"{w}.{k}", f"`{p}`: only {{0}}..{{3}} may be used")
-    if isinstance(data, list) and data and fallbacks != 1:
+    # DC-03c: England's papers name their country; the default press is the first paper's country (own check below)
+    if isinstance(data, list) and data and fallbacks != 1 and not (isinstance(data[0], dict) and data[0].get("country")):
         rep.error(where, f"exactly one paper must have no `regions` (the fallback), found {fallbacks}")
     for country, n in own.items():
         if n < 1:
