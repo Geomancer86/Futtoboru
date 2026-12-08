@@ -270,6 +270,18 @@ public final class Poaching {
         // TRF-05: a listed man whose appeal was heard goes at the tribunal's fee, no draw
         com.rndmodgames.futtoboru.data.PlayerContract held = own != null && p.getId() != null
                 ? own.getContractForPlayer(p.getId()) : null;
+        // GP-01b: an AI club's offer is read from the man's asking price and meets the same haggle as the player's bid
+        Integer asked = game != null && own != null && (held == null || held.getTribunalFeePence() == null)
+                ? OpenBid.aiFee(game, rival, own, p, day, root) : null;
+        if (asked != null && own != null && game != null) {
+            if (asked < 0) {
+                return -1;
+            }
+            if (TransferMoney.crossed(rival, own) && TransferFees.overCap(rival, own, asked, day)) {
+                return -1;
+            }
+            return TransferFees.affords(rival, weeklyPence, asked) ? asked : -1;
+        }
         int fee = held != null && held.getTribunalFeePence() != null ? held.getTribunalFeePence()
                 : TransferFees.openingFeePence(rival, p.getId(),
                         com.rndmodgames.futtoboru.engine.finances.BookMoney.enginePence(rival, weeklyPence), day, root);
