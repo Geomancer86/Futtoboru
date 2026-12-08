@@ -1,0 +1,13 @@
+[
+  {"id": "friendly-invitation", "letter": "FRIENDLY_INVITATION", "text": "letter_help_friendly_invitation", "confidence": "placeholder", "sources": [], "notes": "G-13: FriendlyArranger lapses an unanswered invitation MIN_NOTICE_DAYS (2) before the match."},
+  {"id": "charity-invitation", "letter": "CHARITY_INVITATION", "text": "letter_help_charity_invitation", "confidence": "placeholder", "sources": [], "notes": "CHARITY-01: CharityCups.draw counts an unanswered invitation as declined, no mood change."},
+  {"id": "trial-match", "letter": "RECRUIT_TRIAL_MATCH_OFFER", "text": "letter_help_trial_match", "confidence": "placeholder", "sources": [], "notes": "TS-02a: TrialMatches.daily declines an offer left unanswered when its day comes."},
+  {"id": "rival-approach", "letter": "RECRUIT_APPROACH", "text": "letter_help_rival_approach", "confidence": "placeholder", "sources": [], "notes": "Poaching.resolve + AiOffers.due: an open bid lapses (the man stays) unless released; a plain approach is decided by the man's own chance."},
+  {"id": "discipline-case", "letter": "DISCIPLINE_CASE", "text": "letter_help_discipline_case", "confidence": "placeholder", "sources": [], "notes": "DIS-03: DisciplineCases.daily answers a lapsed case byRule."},
+  {"id": "drink-rumour", "letter": "DRINK_RUMOUR", "text": "letter_help_drink_rumour", "confidence": "placeholder", "sources": [], "notes": "VH-6a: DrinkRumours.daily answers a lapsed rumour as IGNORE (let it be)."},
+  {"id": "unrest-request", "letter": "UNREST_REQUEST", "text": "letter_help_unrest_request", "confidence": "placeholder", "sources": [], "notes": "MOR-02: UnrestRequests.daily answers a letter past REPLY_DAYS with REFUSE."},
+  {"id": "wage-claim", "letter": "WAGE_RUSH_CLAIM", "text": "letter_help_wage_claim", "confidence": "placeholder", "sources": [], "notes": "TRF-17: WageRush.daily settles an unanswered claim by advise() after REPLY_DAYS."},
+  {"id": "supporters-petition", "letter": "SUPPORTERS_PETITION", "text": "letter_help_supporters_petition", "confidence": "placeholder", "sources": [], "notes": "DEL-01a: SupportersPetitions lapses an unanswered petition (Answer.LAPSED, a mood loss)."},
+  {"id": "chairman-ask", "letter": "CHAIRMAN_ASK", "text": "letter_help_chairman_ask", "confidence": "placeholder", "sources": [], "notes": "GP-09a: BoardAsks.daily answers a lapsed ask LAPSED, scored as a refusal."},
+  {"id": "ground-call", "letter": "GROUND_CALL", "text": "letter_help_ground_call", "confidence": "placeholder", "sources": [], "notes": "WEATHER-01: GroundCalls opens the call with the match set to be played."}
+]

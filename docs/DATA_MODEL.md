@@ -723,6 +723,16 @@ loan repays its per-season sum on each anniversary of `date` until clear. The pl
 Finances ledger shows "Grants and one-off money"; the debts show the loan owed. Engine: `MoneyEvents`, ledger
 `Club.getMoneyEvents()`.
 
+## Letter help (GP-16): `help/letter_help.json`
+A pack file (list it in `pack.json` `files`) of the one-time help line of a letter kind. Spec `letter_help`, no runtime
+number. Each record: `id`, `letter` (the letter's message type, a constant of the main Java, one record per kind),
+`text` (a key in `mods/language/fragments/en_uk/GP-16.properties`: two sentences at most, what the letter is, then
+"If you do nothing: ..." as the game really behaves), `confidence`, `sources`, `notes` (where the default is coded).
+The first time the secretary opens a letter of a kind in a career, the inbox shows the line on that letter ("A word
+from the desk: ..."); the kind is then saved as seen (`SaveGame.seenLetterKinds`, optional, no save version bump) and
+shows no help again. A kind with no record shows none. `validate.py` checks the kind is a known message type, the key
+exists, and the line says "If you do nothing:". Engine: `LetterHelp`.
+
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |
 |---|---|---|---|---|---|
