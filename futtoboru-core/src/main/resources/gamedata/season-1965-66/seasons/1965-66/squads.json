@@ -7830,24 +7830,16 @@
       "bobby-murdoch-1944",
       "ronnie-simpson-1930",
       "ian-young-1943",
-      "don-graham-1946",
-      "frank-brand-1933",
+      "jim-craig-1943-2",
+      "bertie-auld-1938-2",
       "ian-brand-1935",
       "kai-smith-1943",
       "sandy-wilson-1944",
       "johnny-knox-1935",
       "bob-miller-1936"
     ],
-    "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-CELFC815/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1918-19; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 36600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 28200 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-CELFC815/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1918-19; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers. ARG65-04: balance 36600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 28200 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
-      "don-graham-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "frank-brand-1933": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
       "ian-brand-1935": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -7868,6 +7860,14 @@
         "position": "full-back",
         "source": "placeholder"
       },
+      "jim-craig-1943-2": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer"
+      },
+      "bertie-auld-1938-2": {
+        "position": "inside-left",
+        "source": "https://en.wikipedia.org/wiki/Bertie_Auld"
+      },
       "stevie-chalmers-1935": {
         "position": "forward",
         "source": "https://www.statscrew.com/worldfootball/roster/t-CELFC815/y-1965"
@@ -7885,11 +7885,11 @@
         "source": "placeholder"
       },
       "john-cushley-1943": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "charlie-gallagher-1940": {
-        "position": "half-back",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "tommy-gemmell-1943": {
@@ -7897,41 +7897,31 @@
         "source": "placeholder"
       },
       "john-hughes-1943": {
-        "position": "inside-left",
+        "position": "half-back",
         "source": "placeholder"
       },
       "jimmy-johnstone-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "bobby-lennox-1943": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "billy-mcneill-1940": {
+      "bobby-lennox-1943": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "bobby-murdoch-1944": {
+      "billy-mcneill-1940": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "ian-young-1943": {
+      "bobby-murdoch-1944": {
         "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ian-young-1943": {
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
     "ratings": {
-      "don-graham-1946": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "frank-brand-1933": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "ian-brand-1935": {
         "tier": 5,
         "roles": [],
@@ -8002,43 +7992,27 @@
       "chris-shevlane-1942",
       "tommy-traynor-1943",
       "willie-wallace-1940",
-      "eddie-mcgarr-1945",
-      "bobby-bryceland-1933",
-      "tommy-wallace-1941",
-      "bobby-duncan-1943",
-      "tommy-seith-1937",
-      "bob-martin-1935",
+      "roy-barry-1942",
+      "roald-jensen-1943",
+      "alan-gordon-u",
+      "eddie-odonnell-u",
+      "don-kerrigan-1941-2",
+      "frank-sharp-u",
       "drew-mccloy-1940"
     ],
-    "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-HEAMI331/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1918-19; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 35200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 15400 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-HEAMI331/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1918-19; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers. ARG65-04: balance 35200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 15400 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
-      "eddie-mcgarr-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "bobby-bryceland-1933": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "tommy-wallace-1941": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "bobby-duncan-1943": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "tommy-seith-1937": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "bob-martin-1935": {
-        "position": "striker",
-        "source": "placeholder"
-      },
       "drew-mccloy-1940": {
         "position": "full-back",
         "source": "placeholder"
+      },
+      "don-kerrigan-1941-2": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Don_Kerrigan"
+      },
+      "roald-jensen-1943": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Roald_Jensen"
       },
       "jim-cruickshank-1941": {
         "position": "goalkeeper",
@@ -8065,65 +8039,51 @@
         "source": "placeholder"
       },
       "danny-ferguson-1939": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "billy-higgins-1940": {
         "position": "inside-right",
         "source": "placeholder"
       },
+      "billy-higgins-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
       "david-holt-1936": {
-        "position": "inside-left",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "george-miller-1939": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "willie-polland-1934": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "chris-shevlane-1942": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "tommy-traynor-1943": {
+      "willie-polland-1934": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "chris-shevlane-1942": {
         "position": "half-back",
+        "source": "placeholder"
+      },
+      "tommy-traynor-1943": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "roy-barry-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alan-gordon-u": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "eddie-odonnell-u": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "frank-sharp-u": {
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
     "ratings": {
-      "eddie-mcgarr-1945": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-bryceland-1933": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "tommy-wallace-1941": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-duncan-1943": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "tommy-seith-1937": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bob-martin-1935": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "drew-mccloy-1940": {
         "tier": 4,
         "roles": [],
@@ -8472,41 +8432,17 @@
       "pat-stanton-1944",
       "eric-stevenson-1942",
       "willie-wilson-1941",
-      "mick-ring-1939",
-      "davie-cooke-1944",
-      "archie-ford-1942",
-      "jackie-napier-1942",
-      "gerry-ewing-1932",
-      "alex-clunie-1932",
+      "colin-grant-u",
+      "alan-cousin-1938-2",
+      "thomson-allan-1946-2",
+      "david-hogg-u",
+      "colin-stein-1947-2",
+      "jimmy-stevenson-1865",
       "ronnie-coyle-1938",
       "eddie-sneddon-1946"
     ],
-    "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-HIBFC385/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1991-92 (carried back: no earlier ground printed); replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 33100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 14600 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-HIBFC385/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1991-92 (carried back: no earlier ground printed); replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers. ARG65-04: balance 33100 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 14600 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
-      "mick-ring-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "davie-cooke-1944": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "archie-ford-1942": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "jackie-napier-1942": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "gerry-ewing-1932": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "alex-clunie-1932": {
-        "position": "striker",
-        "source": "placeholder"
-      },
       "ronnie-coyle-1938": {
         "position": "full-back",
         "source": "placeholder"
@@ -8514,6 +8450,14 @@
       "eddie-sneddon-1946": {
         "position": "wing-half",
         "source": "placeholder"
+      },
+      "thomson-allan-1946-2": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/Thomson_Allan"
+      },
+      "colin-stein-1947-2": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Colin_Stein"
       },
       "jim-scott-1940": {
         "position": "forward",
@@ -8536,65 +8480,51 @@
         "source": "placeholder"
       },
       "joe-davis-1941": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "neil-martin-1940": {
         "position": "inside-right",
         "source": "placeholder"
       },
+      "neil-martin-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
       "john-mcnamee-1941": {
-        "position": "inside-left",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "jimmy-orourke-1946": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "pat-quinn-1936": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "billy-simpson-1945": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "pat-stanton-1944": {
+      "pat-quinn-1936": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "billy-simpson-1945": {
         "position": "half-back",
+        "source": "placeholder"
+      },
+      "pat-stanton-1944": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "colin-grant-u": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alan-cousin-1938-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "david-hogg-u": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jimmy-stevenson-1865": {
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
     "ratings": {
-      "mick-ring-1939": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "davie-cooke-1944": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "archie-ford-1942": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "jackie-napier-1942": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "gerry-ewing-1932": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "alex-clunie-1932": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "ronnie-coyle-1938": {
         "tier": 4,
         "roles": [],
@@ -19760,44 +19690,40 @@
       "willie-henderson-1944",
       "billy-ritchie-1936",
       "norrie-martin-1939",
-      "bobby-mcfadzean-1935",
-      "willie-boyle-1940",
-      "bobby-darling-1946",
-      "george-mccalliog-1944",
-      "ralph-thomson-1932",
-      "bobby-cooke-1944",
+      "david-provan-1941",
+      "wilson-wood-1943",
+      "thorolf-beck-u",
+      "bobby-watson-1946",
+      "alex-willoughby-1944",
+      "davie-wilson-1937",
       "jimmy-mcbride-1937"
     ],
-    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Rangers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1918-19; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 42400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 26200 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Rangers_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1918-19; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers. ARG65-04: balance 42400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 26200 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
     "ground": "ibrox-park-1899",
     "positions": {
-      "bobby-mcfadzean-1935": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "willie-boyle-1940": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
-      "bobby-darling-1946": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "george-mccalliog-1944": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
-      "ralph-thomson-1932": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "bobby-cooke-1944": {
-        "position": "striker",
-        "source": "placeholder"
-      },
       "jimmy-mcbride-1937": {
         "position": "full-back",
         "source": "placeholder"
+      },
+      "davie-wilson-1937": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "alex-willoughby-1944": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Alex_Willoughby"
+      },
+      "bobby-watson-1946": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Bobby_Watson_(footballer"
+      },
+      "david-provan-1941": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941"
+      },
+      "wilson-wood-1943": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Wilson_Wood_(footballer"
       },
       "jim-forrest-1944": {
         "position": "forward",
@@ -19820,19 +19746,19 @@
         "source": "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._players"
       },
       "eric-caldow-1934": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "willie-mathieson-1943": {
         "position": "right-wing",
         "source": "placeholder"
       },
+      "willie-mathieson-1943": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
       "colin-jackson-1946": {
-        "position": "half-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "willie-johnston-1946": {
-        "position": "inside-right",
+        "position": "half-back",
         "source": "placeholder"
       },
       "kai-johansen-1940": {
@@ -19840,49 +19766,23 @@
         "source": "placeholder"
       },
       "ronnie-mckinnon-1940": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       },
       "john-greig-1942": {
-        "position": "left-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "willie-henderson-1944": {
-        "position": "full-back",
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "thorolf-beck-u": {
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
     "ratings": {
-      "bobby-mcfadzean-1935": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "willie-boyle-1940": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-darling-1946": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "george-mccalliog-1944": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "ralph-thomson-1932": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "bobby-cooke-1944": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "jimmy-mcbride-1937": {
         "tier": 5,
         "roles": [],

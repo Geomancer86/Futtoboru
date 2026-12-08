@@ -1,8 +1,8 @@
-"""SQ6566-DATA (FUT-05 H-07/H-08, G4 "fewer strangers"): the men found by RP-H07, RP-H07b and RP-H08 join their 1965-66 club squads.
+"""SQ6566-DATA (FUT-05 H-07/H-08, G4 "fewer strangers"): the men found by RP-H07, RP-H07b, RP-H08 and RP-H08b join their 1965-66 club squads.
 
     python tools/data/fill_sq6566_squads.py [--dry-run]
 
-Staging only; reads `proposed/squads_1965-66_RP-H07.json`, `_H07b.json` and `_H08.json`. Each man replaces ONE generated filler of
+Staging only; reads `proposed/squads_1965-66_RP-H07.json`, `_H07b.json`, `_H08.json` and `_H08b.json`. Each man replaces ONE generated filler of
 his club in `seasons/1965-66/squads.json` (one of his position band when he has a position and the club has such a filler left;
 else the band with most fillers left; else the first), so every squad stays the size it was (the pack's squadTarget 20). The
 filler leaves staging people and the squad and is listed in `proposed/withdrawn.json` (the pack build retires his number,
@@ -37,12 +37,13 @@ import staging as st  # noqa: E402
 SEASON = "1965-66"
 TAG = "SQ6566-DATA"
 STAGING = fill_squad.STAGING
-FILES = ("squads_1965-66_RP-H07.json", "squads_1965-66_RP-H07b.json", "squads_1965-66_RP-H08.json")
+FILES = ("squads_1965-66_RP-H07.json", "squads_1965-66_RP-H07b.json", "squads_1965-66_RP-H08.json",
+         "squads_1965-66_RP-H08b.json")
 _FULL = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # the game's position slot for the position words the three files print (an unmarked DF/MF/FW only fixes a band)
 _SLOT = {"gk": "goalkeeper", "lh": "half-back", "cf": "centre-forward", "forward": "forward", "goalkeeper": "goalkeeper"}
 _BAND_WORD = {"GK": "GOAL", "DF": "BACK", "MF": "HALF", "LH": "HALF", "RH": "HALF", "FW": "FORWARD", "CF": "FORWARD",
-              "FORWARD": "FORWARD", "GOALKEEPER": "GOAL"}
+              "FORWARD": "FORWARD", "GOALKEEPER": "GOAL", "DEFENDER": "BACK", "STRIKER": "FORWARD", "WINGER": "FORWARD"}
 
 
 def _read(p: Path):
@@ -58,6 +59,10 @@ def slot_band(word) -> tuple:
         slot = _SLOT[t]
     elif "left back" in t or "full back" in t or "right back" in t:
         slot = "full-back"
+    elif "inside left" in t:
+        slot = "inside-left"
+    elif "left wing" in t and "winger" not in t:
+        slot = "left-wing"
     elif "half" in t:
         slot = "half-back"
     elif "winger" in t or "inside forward" in t:
@@ -71,7 +76,7 @@ def slot_band(word) -> tuple:
 
 def proposals(proposed: Path) -> list:
     """Every proposed man as one dict (club, printed, first, last, born, seen, position, sources, person_id, evidence, notes),
-    men with an own-article birth first, then the rest, in file order (H07, H07b, H08)."""
+    men with an own-article birth first, then the rest, in file order (H07, H07b, H08, H08b)."""
     out = []
     for fi, f in enumerate(FILES):
         path = proposed / f
@@ -84,9 +89,10 @@ def proposals(proposed: Path) -> list:
                     first, last = p["first"], p["last"]
                 else:
                     first, last = fa.split_name(re.sub(r"\s*\[[^\]]*\]\s*", " ", p["printed"]).strip())
+                srcs = p.get("sources") or re.findall(r"https?://[^\s)]+", p.get("bornSource") or "")[:1]  # H08b: bornSource prints the URL
                 out.append({"club": c["club"], "printed": p["printed"], "first": first, "last": last, "born": p.get("born"),
                             "seen": p.get("birth_dates_seen") or [], "position": p.get("position"),
-                            "sources": p.get("sources") or [], "person_id": p.get("person_id"), "evidence": p.get("evidence", ""),
+                            "sources": srcs, "person_id": p.get("person_id"), "evidence": p.get("evidence", ""),
                             "note": p.get("note", ""), "batch": doc.get("batch", f), "_order": (fi, ci, pi)})
     out.sort(key=lambda r: (0 if _FULL.match(str(r["born"] or "")) else 1, r["_order"]))
     return out
@@ -230,7 +236,7 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
                     f"{seen_note} {tag}").strip()
             country = (clubs.get(club) or {}).get("country", "england")
             people[pid] = {"id": pid, "firstName": r["first"], "lastName": r["last"], "born": born, "country": country,
-                           "confidence": conf, "sources": list(r["sources"]) or ["docs/data/staging/proposed/" + FILES[2]], "notes": note}
+                           "confidence": conf, "sources": list(r["sources"]) or ["docs/data/staging/proposed/" + FILES[min(r["_order"][0], len(FILES) - 1)]], "notes": note}
             by_tag[tag] = pid
             cs["added"] += 1
             rep["added"].append((club, r["printed"], pid))
@@ -249,7 +255,7 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
     for c, cs in rep["clubs"].items():
         cs["after"] = sourced(rows[c])
         if cs["added"] + cs["linked"] and TAG not in rows[c].get("notes", ""):
-            rows[c]["notes"] = (rows[c].get("notes", "") + f" {TAG}: men found by RP-H07/H07b/H08 replace generated fillers.").strip()
+            rows[c]["notes"] = (rows[c].get("notes", "") + f" {TAG}: men found by RP-H07/H07b/H08/H08b replace generated fillers.").strip()
     if write and (rep["retired"] or rep["linked"]):
         st.write_people(staging / "people.json", list(people.values()))
         st.write(sq_path, squads)

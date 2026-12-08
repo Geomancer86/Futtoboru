@@ -11029,6 +11029,18 @@
     "notes": "R-178: birth 1938-03-07 from Wikidata Q4706422 (exact English label, footballer, club in his Wikidata club list matching: Dundee). Named in: press-1964-0425-scottish-cup-final-rangers-dundee. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
+    "id": "alan-cousin-1938-2",
+    "firstName": "Alan",
+    "lastName": "Cousin",
+    "born": "1938-03-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Cousin"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Alan Cousin' named for hibernian in 1965-66. Evidence: named in the hibernian line-up on londonhearts.com full match pages in: 1966-01-01, 1966-02-21; also a scorer on the Wikipedia 1965-66 Hibernian season page. born 1938-03-07 on his own article (https://en.wikipedia.org/wiki/Alan_Cousin). {SQ6566 hibernian Alan Cousin}"
+  },
+  {
     "id": "alan-cross-1944",
     "firstName": "Alan",
     "lastName": "Cross",
@@ -11400,6 +11412,18 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for york-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 14.8 (START65-02)."
+  },
+  {
+    "id": "alan-gordon-1865",
+    "firstName": "Alan",
+    "lastName": "Gordon",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Alan Gordon' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-08-14, 1965-09-18, 1965-10-09. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 heart-of-midlothian Alan Gordon}"
   },
   {
     "id": "alan-gordon-1944",
@@ -23781,19 +23805,6 @@
     "notes": "R-225: Dundee United's right-back in the 1994 Scottish Cup final (staged R-225 event); the Wikidata query returned no match for the exact name within the window, so no birth: 1865 placeholder (Burnley precedent)."
   },
   {
-    "id": "alex-clunie-1932",
-    "firstName": "Alex",
-    "lastName": "Clunie",
-    "born": "1932-10-15",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
-  },
-  {
     "id": "alex-condie-1865",
     "firstName": "Alex",
     "lastName": "Condie",
@@ -27656,11 +27667,12 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Willoughby",
       "https://www.wikidata.org/wiki/Q4717993",
       "https://en.wikipedia.org/wiki/1963_Scottish_League_Cup_final",
       "https://en.wikipedia.org/wiki/1965_Scottish_League_Cup_final"
     ],
-    "notes": "R-178: birth 1944-09-17 from Wikidata Q4717993 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1963-1026-scottish-league-cup-final-rangers-morton; press-1965-1023-scottish-league-cup-final-celtic-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-178: birth 1944-09-17 from Wikidata Q4717993 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1963-1026-scottish-league-cup-final-rangers-morton; press-1965-1023-scottish-league-cup-final-celtic-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man alex-willoughby-1944-2 (placed at rangers in 1965-66): same name, same full birth date 1944-09-17. Birth source: https://en.wikipedia.org/wiki/Alex_Willoughby (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Alex Willoughby' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28, 1965-11-13, 1966-03-12; Rangers XI of the 1965 League Cup final (Wikipedia); his article season table: 34 apps, 12 goals in 1965-66. born 1944-09-17 on his own article (https://en.wikipedia.org/wiki/Alex_Willoughby). {SQ6566 rangers Alex Willoughby}"
   },
   {
     "id": "alex-wilson-1865",
@@ -59324,19 +59336,6 @@
     "notes": "Defender 4 apps 1891-92. Possibly archibald-ferguson-1863: not established. Ardwick season table (Wikipedia). Nationality guessed from the name where not sourced. Named on the cited squad list; no birth year found, estimated (placeholder 1865)."
   },
   {
-    "id": "archie-ford-1942",
-    "firstName": "Archie",
-    "lastName": "Ford",
-    "born": "1942-11-23",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
-  },
-  {
     "id": "archie-freebairn-1865",
     "firstName": "Archie",
     "lastName": "Freebairn",
@@ -84180,6 +84179,18 @@
     "notes": "R-171: birth 1938-03-23 from Wikidata Q828189 (exact English label, footballer, club in his Wikidata club list: Celtic). Named in: press-1959-0527-netherlands-v-scotland; press-1959-0603-portugal-v-scotland; press-1959-1104-scotland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
+    "id": "bertie-auld-1938-2",
+    "firstName": "Bertie",
+    "lastName": "Auld",
+    "born": "1938-03-23",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bertie_Auld"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Bertie Auld' named for celtic in 1965-66. Evidence: named in the celtic line-up on londonhearts.com full match pages in: 1966-03-05; also in the Celtic XI of the 1966 Scottish Cup final replay (Wikipedia). born 1938-03-23 on his own article (https://en.wikipedia.org/wiki/Bertie_Auld). {SQ6566 celtic Bertie Auld}"
+  },
+  {
     "id": "bertie-black-1934",
     "firstName": "Bertie",
     "lastName": "Black",
@@ -101770,19 +101781,6 @@
     "notes": "Generated filler for wolverhampton-wanderers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 75.0 (START65-02)."
   },
   {
-    "id": "bob-martin-1935",
-    "firstName": "Bob",
-    "lastName": "Martin",
-    "born": "1935-06-16",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
-  },
-  {
     "id": "bob-mason-1865",
     "firstName": "Bob",
     "lastName": "Mason",
@@ -104121,19 +104119,6 @@
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at middlesbrough in 1929-30; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "bobby-bryceland-1933",
-    "firstName": "Bobby",
-    "lastName": "Bryceland",
-    "born": "1933-09-28",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
-  },
-  {
     "id": "bobby-burns-1865",
     "firstName": "Bobby",
     "lastName": "Burns",
@@ -104344,19 +104329,6 @@
     "notes": "R-261: 2006 FIFA World Cup squad of United States (shirt 15, MF; club Reading (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
   },
   {
-    "id": "bobby-cooke-1944",
-    "firstName": "Bobby",
-    "lastName": "Cooke",
-    "born": "1944-05-01",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
-  },
-  {
     "id": "bobby-corbett-1922",
     "firstName": "Bobby",
     "lastName": "Corbett",
@@ -104484,19 +104456,6 @@
     "notes": "Generated filler for bradford-park-avenue 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 18.0 (START65-02)."
   },
   {
-    "id": "bobby-darling-1946",
-    "firstName": "Bobby",
-    "lastName": "Darling",
-    "born": "1946-08-26",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
-  },
-  {
     "id": "bobby-davidson-1913",
     "firstName": "Bobby",
     "lastName": "Davidson",
@@ -104558,19 +104517,6 @@
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
     "notes": "SQ6566-DATA (RP-H08): 'Bobby Duncan' named for stirling-albion-fc in 1965-66. Evidence: named in the stirling-albion-fc line-up on londonhearts in: 1966-04-23. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 stirling-albion-fc Bobby Duncan}"
-  },
-  {
-    "id": "bobby-duncan-1943",
-    "firstName": "Bobby",
-    "lastName": "Duncan",
-    "born": "1943-04-28",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
   },
   {
     "id": "bobby-evans-1913",
@@ -105574,19 +105520,6 @@
       "https://en.wikipedia.org/wiki/1975_Football_League_Cup_final"
     ],
     "notes": "R-198: birth 1955-04-13 from Wikidata Q4935350 (exact English label, footballer, a club of the match in his Wikidata club list: Aston Villa 1974-75). Country is the nation of his club or national side (nationality not read). Seen at: Aston Villa 1974-75."
-  },
-  {
-    "id": "bobby-mcfadzean-1935",
-    "firstName": "Bobby",
-    "lastName": "McFadzean",
-    "born": "1935-09-12",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
   },
   {
     "id": "bobby-mcfarlane-doncaster-rovers-1865",
@@ -106806,10 +106739,12 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Watson_(footballer)",
       "https://www.wikidata.org/wiki/Q4935704",
-      "https://en.wikipedia.org/wiki/1966_Scottish_Cup_final"
+      "https://en.wikipedia.org/wiki/1966_Scottish_Cup_final",
+      "https://en.wikipedia.org/wiki/Bobby_Watson_(footballer"
     ],
-    "notes": "R-178: birth 1946-05-15 from Wikidata Q4935704 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1966-0423-scottish-cup-final-rangers-celtic; press-1966-0427-scottish-cup-final-replay-rangers-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-178: birth 1946-05-15 from Wikidata Q4935704 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1966-0423-scottish-cup-final-rangers-celtic; press-1966-0427-scottish-cup-final-replay-rangers-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man bobby-watson-1946-2 (placed at rangers in 1965-66): same name, same full birth date 1946-05-15. Birth source: https://en.wikipedia.org/wiki/Bobby_Watson_(footballer) (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Bobby Watson' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28, 1965-11-13; Rangers XI of the 1966 Scottish Cup final and replay (Wikipedia). born 1946-05-15 on his own article (https://en.wikipedia.org/wiki/Bobby_Watson_(footballer). {SQ6566 rangers Bobby Watson}"
   },
   {
     "id": "bobby-weale-1903",
@@ -136795,6 +136730,18 @@
     "notes": "R-162: birth 1933-06-10, birthplace England from Wikidata Q5145147 (exact English label, footballer, club in his Wikidata club list)."
   },
   {
+    "id": "colin-grant-1865",
+    "firstName": "Colin",
+    "lastName": "Grant",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Colin Grant' named for hibernian in 1965-66. Evidence: named in the hibernian line-up on londonhearts.com full match pages in: 1966-02-21; also a scorer on the Wikipedia 1965-66 Hibernian season page (match table, 'Grant'). no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hibernian Colin Grant}"
+  },
+  {
     "id": "colin-green-1942",
     "firstName": "Colin",
     "lastName": "Green",
@@ -137453,6 +137400,18 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=290"
     ],
     "notes": "R-183: birth 1947-05-10 from Wikidata Q2481601 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1968-1016-denmark-v-scotland; press-1969-0503-wales-v-scotland; press-1969-0506-scotland-v-northern-ireland; press-1969-0921-republic-of-ireland-v-scotland; press-1970-0418-northern-ireland-v-scotland; press-1970-0422-scotland-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "colin-stein-1947-2",
+    "firstName": "Colin",
+    "lastName": "Stein",
+    "born": "1947-05-10",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colin_Stein"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Colin Stein' named for hibernian in 1965-66. Evidence: scorer (linked) in the match table of the Wikipedia 1965-66 Hibernian season page. born 1947-05-10 on his own article (https://en.wikipedia.org/wiki/Colin_Stein). {SQ6566 hibernian Colin Stein}"
   },
   {
     "id": "colin-storey-1944",
@@ -153558,6 +153517,18 @@
     "notes": "R-211: birth 1960-08-06 from Wikidata Q552132 (exact English label, footballer, a club of the match in his Wikidata club list: Sunderland A.F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Sunderland 1984-85; Liverpool 1983-84."
   },
   {
+    "id": "david-hogg-1865",
+    "firstName": "David",
+    "lastName": "Hogg",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'David Hogg' named for hibernian in 1965-66. Evidence: named in the hibernian line-up on londonhearts.com full match pages in: 1966-01-01 (printed 'David Hogg'); also a scorer ('Hogg') on the Wikipedia 1965-66 Hibernian season page. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hibernian David Hogg}"
+  },
+  {
     "id": "david-holdsworth-1968",
     "firstName": "David",
     "lastName": "Holdsworth",
@@ -155804,6 +155775,7 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941)",
       "https://www.wikidata.org/wiki/Q5238733",
       "https://www.londonhearts.com/scotland/games/19631012.html",
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)",
@@ -155818,9 +155790,10 @@
       "https://en.wikipedia.org/wiki/1965_Scottish_League_Cup_final",
       "https://en.wikipedia.org/wiki/1966_Scottish_League_Cup_final",
       "https://en.wikipedia.org/wiki/1967_European_Cup_Winners%27_Cup_final",
-      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Rangers_F.C._season"
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_Rangers_F.C._season",
+      "https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941"
     ],
-    "notes": "R-178: birth 1941-03-11 from Wikidata Q5238733 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1963-0504-scottish-cup-final-rangers-celtic; press-1963-0515-scottish-cup-final-replay-rangers-celtic; press-1963-1012-northern-ireland-v-scotland; press-1963-1026-scottish-league-cup-final-rangers-morton; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). Merged duplicate dave-provan-1941. R-183: birth 1941-03-11 from Wikidata Q5238733 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1966-1029-scottish-league-cup-final-rangers-celtic; press-1967-0531-cup-winners-cup-final-bayern-munich-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-178: birth 1941-03-11 from Wikidata Q5238733 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1963-0504-scottish-cup-final-rangers-celtic; press-1963-0515-scottish-cup-final-replay-rangers-celtic; press-1963-1012-northern-ireland-v-scotland; press-1963-1026-scottish-league-cup-final-rangers-morton; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). Merged duplicate dave-provan-1941. R-183: birth 1941-03-11 from Wikidata Q5238733 (exact English label, footballer, club in his Wikidata club list: Rangers). Named in: press-1966-1029-scottish-league-cup-final-rangers-celtic; press-1967-0531-cup-winners-cup-final-bayern-munich-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man dave-provan-1941 (placed at rangers in 1965-66): same name (names differ in print: 'Dave' / 'David', same surname), same full birth date 1941-03-11. Birth source: https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941) (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Dave Provan' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28, 1965-11-13, 1966-03-12; Rangers XI of the 1965 League Cup final and the 1966 Scottish Cup final (Wikipedia); therangersarchives.co.uk season summary 1965-66 names Davie Provan (33 league apps). born 1941-03-11 on his own article (https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941). {SQ6566 rangers Dave Provan}"
   },
   {
     "id": "david-pugh-1865",
@@ -158120,19 +158093,6 @@
     "notes": "R-598: birth 1906-01-09 from Wikidata (SPARQL, full p:P54/ps:P54 statement for tottenham-hotspur 1931-1934, exact name + club in his club list). Nationality defaults to England unless a page prints one."
   },
   {
-    "id": "davie-cooke-1944",
-    "firstName": "Davie",
-    "lastName": "Cooke",
-    "born": "1944-01-27",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
-  },
-  {
     "id": "davie-cooper-1956",
     "firstName": "Davie",
     "lastName": "Cooper",
@@ -158610,6 +158570,18 @@
       "https://en.wikipedia.org/wiki/Davie_Whiteford"
     ],
     "notes": "RP-07c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
+  },
+  {
+    "id": "davie-wilson-1937",
+    "firstName": "Davie",
+    "lastName": "Wilson",
+    "born": "1937",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Davie Wilson' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28; Rangers XI of the 1965 League Cup final and the 1966 Scottish Cup final (Wikipedia). his article gives no single birth date (seen: 1937-01-10 (own article Davie_Wilson, infobox/lead/categories; the infobox adds that most sources give 1939, so not used)); year 1937 is a placeholder (D30). {SQ6566 rangers Davie Wilson}"
   },
   {
     "id": "davie-wilson-1939",
@@ -171001,19 +170973,6 @@
     "notes": "R-183: birth 1949-08-09 from Wikidata Q1647087 (exact English label, footballer, club in his Wikidata club list: Manchester United). Named in: press-1969-0921-republic-of-ireland-v-scotland. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
-    "id": "don-graham-1946",
-    "firstName": "Don",
-    "lastName": "Graham",
-    "born": "1946-10-26",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for celtic 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 95.3 (START65-02)."
-  },
-  {
     "id": "don-heath-1944",
     "firstName": "Don",
     "lastName": "Heath",
@@ -171139,6 +171098,18 @@
       "https://en.wikipedia.org/wiki/1962_Scottish_Cup_final"
     ],
     "notes": "R-171: birth 1941-05-07 from Wikidata Q20712037 (exact English label, footballer, club in his Wikidata club list: St Mirren). Named in: press-1962-0421-scottish-cup-final-rangers-st-mirren. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "don-kerrigan-1941-2",
+    "firstName": "Don",
+    "lastName": "Kerrigan",
+    "born": "1941-05-07",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Kerrigan"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Don Kerrigan' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-11-13, 1966-01-01, 1966-01-29, 1966-02-21, 1966-03-05, 1966-03-12. born 1941-05-07 on his own article (https://en.wikipedia.org/wiki/Don_Kerrigan). {SQ6566 heart-of-midlothian Don Kerrigan}"
   },
   {
     "id": "don-lees-1873",
@@ -177546,19 +177517,6 @@
     "notes": "R-178: birth 1940-04-15 from Wikidata Q944634 (exact English label, footballer, club in his Wikidata club list matching: Chelsea). Named in: press-1965-0508-scotland-v-spain; press-1965-1002-northern-ireland-v-scotland; press-1965-1124-scotland-v-wales; press-1966-0618-scotland-v-portugal. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
-    "id": "eddie-mcgarr-1945",
-    "firstName": "Eddie",
-    "lastName": "McGarr",
-    "born": "1945-09-21",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
-  },
-  {
     "id": "eddie-mcgoldrick-1965",
     "firstName": "Eddie",
     "lastName": "McGoldrick",
@@ -177793,6 +177751,18 @@
       "https://en.wikipedia.org/wiki/2019_UEFA_Europa_League_final"
     ],
     "notes": "R-304: birth 1999-05-30 from Wikidata (query.wikidata.org SPARQL, exact English label, footballer, full club statements p:P54/ps:P54, the club list holds a club or national team a page places him at); Wikipedia article title not fetched. Country = the nation of his club (England-only men england). Named in press-2020-0801-fa-cup-final-arsenal-chelsea and 1 other staged line-up(s)."
+  },
+  {
+    "id": "eddie-odonnell-1865",
+    "firstName": "Eddie",
+    "lastName": "O'Donnell",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Eddie O'Donnell' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-11-13. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 heart-of-midlothian Eddie O'Donnell}"
   },
   {
     "id": "eddie-ohara-1935",
@@ -220624,19 +220594,6 @@
     "notes": "R-554: placed at royal-arsenal in 1914-15 by a fetched page (http://footballandthefirstworldwar.org/arsenal-squad-191415/, https://www.bounder.friardale.co.uk/Results/1914.htm). Birth from Wikidata Q2903374: a full p:P54/ps:P54 statement whose club is royal-arsenal with a span covering 1914-15, label equal to the printed name. Nationality unsourced: England used as the staged default. Merged duplicate frank-bradshaw-1865. R-82: name as printed on https://en.wikipedia.org/wiki/List_of_Sheffield_Wednesday_F.C._players (list of players with 100+ appearances; career span 1904-1910 covers 1904-05); birth not given, placeholder 1865; nationality from the list flag, else club country (England). Merged duplicate frank-bradshaw-everton-1865. R-545: printed in the line-up(s) at everton in 1911-12 (https://www.lfchistory.net/games/3904). Birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "frank-brand-1933",
-    "firstName": "Frank",
-    "lastName": "Brand",
-    "born": "1933-01-20",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for celtic 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 95.3 (START65-02)."
-  },
-  {
     "id": "frank-branscombe-1865",
     "firstName": "Frank",
     "lastName": "Branscombe",
@@ -224591,6 +224548,18 @@
       "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup_squads"
     ],
     "notes": "R-120: 1934 World Cup squad of switzerland (club printed 'Servette'); birth from the en.wikipedia squads page."
+  },
+  {
+    "id": "frank-sharp-1865",
+    "firstName": "Frank",
+    "lastName": "Sharp",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Frank Sharp' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-12-25. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 heart-of-midlothian Frank Sharp}"
   },
   {
     "id": "frank-sharp-1899",
@@ -250588,19 +250557,6 @@
     "notes": "R-599: full name and a career span printed on a fetched Wikipedia list covering the season at bury; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-600: full name as printed on the fetched page(s) in sources, placing him at bury in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "george-mccalliog-1944",
-    "firstName": "George",
-    "lastName": "McCalliog",
-    "born": "1944-09-06",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
-  },
-  {
     "id": "george-mccallum-1865",
     "firstName": "George",
     "lastName": "McCallum",
@@ -259267,19 +259223,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for bristol-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 82.8 (START65-02)."
-  },
-  {
-    "id": "gerry-ewing-1932",
-    "firstName": "Gerry",
-    "lastName": "Ewing",
-    "born": "1932-02-14",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
   },
   {
     "id": "gerry-fell-1898",
@@ -328440,19 +328383,6 @@
     "notes": "R-154: birth 1930-04-10, birthplace Dundee from Wikidata Q466728 (exact English label, footballer). Blackpool XI, 1951 FA Cup final."
   },
   {
-    "id": "jackie-napier-1942",
-    "firstName": "Jackie",
-    "lastName": "Napier",
-    "born": "1942-01-05",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
-  },
-  {
     "id": "jackie-neilson-1929",
     "firstName": "Jackie",
     "lastName": "Neilson",
@@ -353483,6 +353413,18 @@
     "notes": "R-178: birth 1943-04-30 from Wikidata Q719897 (exact English label, footballer, club in his Wikidata club list matching: Celtic). Named in: press-1966-0427-scottish-cup-final-replay-rangers-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
+    "id": "jim-craig-1943-2",
+    "firstName": "Jim",
+    "lastName": "Craig",
+    "born": "1943-04-30",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Jim Craig' named for celtic in 1965-66. Evidence: named in the celtic line-up on londonhearts.com full match pages in: 1966-01-29, 1966-03-09; also in the Celtic XI of the 1966 Scottish Cup final replay (Wikipedia 1966_Scottish_Cup_final). born 1943-04-30 on his own article (https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer). {SQ6566 celtic Jim Craig}"
+  },
+  {
     "id": "jim-craigie-1865",
     "firstName": "Jim",
     "lastName": "Craigie",
@@ -364491,6 +364433,18 @@
       "https://en.wikipedia.org/wiki/1898_FA_Cup_final"
     ],
     "notes": "R-50: named in the printed line-up of the London Hearts match page(s) cited (newcastle-united, 1898-99); full name as printed (the site's disambiguation numbers and single-letter initials dropped). No birth source found (1865 placeholder). Kept apart from same-name men staged elsewhere, never merged by name alone: james-stevenson-1865, james-stevenson-1865-2. Country is the club's (not sourced; many of these men were Scots). Merged duplicate jimmy-stevenson-1865-2. R-65: name as printed on the 1898 FA Cup final page line-up; birth not given, placeholder 1865; nationality not given on the page, club country used. Unsure: same name staged at other clubs, not merged (james-stevenson-1865, james-stevenson-1865-2, jimmy-stevenson-1865, james-stevenson-1865-3)."
+  },
+  {
+    "id": "jimmy-stevenson-1865-2",
+    "firstName": "Jimmy",
+    "lastName": "Stevenson",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Jimmy Stevenson' named for hibernian in 1965-66. Evidence: scorer ('Stevenson J. / Jimmy Stevenson', linked) in the match table of the Wikipedia 1965-66 Hibernian season page; his own article not identified (James Stevenson is a disambiguation page), so no birth. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hibernian Jimmy Stevenson}"
   },
   {
     "id": "jimmy-stevenson-south-shields-1865",
@@ -492461,19 +492415,6 @@
     "notes": "R-575: full name as printed on a fetched page placing him at south-shields in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "mick-ring-1939",
-    "firstName": "Mick",
-    "lastName": "Ring",
-    "born": "1939-04-03",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hibernian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 72.7 (START65-02)."
-  },
-  {
     "id": "mick-schmetgens-werder-bremen-1865",
     "firstName": "Mick",
     "lastName": "Schmetgens",
@@ -555674,19 +555615,6 @@
     "notes": "Generated filler for afc-bournemouth 1938-39 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
   },
   {
-    "id": "ralph-thomson-1932",
-    "firstName": "Ralph",
-    "lastName": "Thomson",
-    "born": "1932-03-03",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
-  },
-  {
     "id": "ralph-toward-1865",
     "firstName": "Ralph",
     "lastName": "Toward",
@@ -570714,10 +570642,11 @@
     "country": "norway",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Roald_Jensen",
       "https://www.wikidata.org/wiki/Q2134508",
       "https://en.wikipedia.org/wiki/1968_Scottish_Cup_final"
     ],
-    "notes": "R-183: birth 1943-01-11 from Wikidata Q2134508 (exact English label, footballer, club in his Wikidata club list: Heart of Midlothian). Named in: press-1968-0427-scottish-cup-final-dunfermline-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-183: birth 1943-01-11 from Wikidata Q2134508 (exact English label, footballer, club in his Wikidata club list: Heart of Midlothian). Named in: press-1968-0427-scottish-cup-final-dunfermline-hearts. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man roald-jensen-1943-2 (placed at heart-of-midlothian in 1965-66): same name, same full birth date 1943-01-11. Birth source: https://en.wikipedia.org/wiki/Roald_Jensen (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Roald Jensen' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-08-14, 1965-08-28, 1965-10-09; his article career table lists 1965-66 with 9 apps, 0 goals. born 1943-01-11 on his own article (https://en.wikipedia.org/wiki/Roald_Jensen). {SQ6566 heart-of-midlothian Roald Jensen}"
   },
   {
     "id": "roaldo-viafara-1926",
@@ -589351,10 +589280,11 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Roy_Barry",
       "https://www.wikidata.org/wiki/Q7372550",
       "https://en.wikipedia.org/wiki/1962_Scottish_League_Cup_final"
     ],
-    "notes": "R-178: birth 1942-09-19 from Wikidata Q7372550 (exact English label, footballer, club in his Wikidata club list matching: Heart of Midlothian). Named in: press-1962-1027-scottish-league-cup-final-hearts-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-178: birth 1942-09-19 from Wikidata Q7372550 (exact English label, footballer, club in his Wikidata club list matching: Heart of Midlothian). Named in: press-1962-1027-scottish-league-cup-final-hearts-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man roy-barry-1942-2 (placed at heart-of-midlothian in 1965-66): same name, same full birth date 1942-09-19. Birth source: https://en.wikipedia.org/wiki/Roy_Barry (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Roy Barry' named for heart-of-midlothian in 1965-66. Evidence: named in the hearts line-up on londonhearts.com full match pages in: 1965-08-14, 1965-08-28, 1965-09-18, 1965-10-09, 1966-03-05, 1966-03-09, 1966-03-12. born 1942-09-19 on his own article (https://en.wikipedia.org/wiki/Roy_Barry). {SQ6566 heart-of-midlothian Roy Barry}"
   },
   {
     "id": "roy-bentley-1912",
@@ -637608,6 +637538,18 @@
     "notes": "R-183: birth 1946-10-05 from Wikidata Q2462026 (exact English label, footballer, club in his Wikidata club list: Hibernian). Named in: press-1969-0405-scottish-league-cup-final-hibernian-celtic. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
+    "id": "thomson-allan-1946-2",
+    "firstName": "Thomson",
+    "lastName": "Allan",
+    "born": "1946-10-05",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thomson_Allan"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Thomson Allan' named for hibernian in 1965-66. Evidence: named in the hibernian line-up on londonhearts.com full match pages in: 1966-02-21. born 1946-10-05 on his own article (https://en.wikipedia.org/wiki/Thomson_Allan). {SQ6566 hibernian Thomson Allan}"
+  },
+  {
     "id": "thomson-sweenie-1941",
     "firstName": "Thomson",
     "lastName": "Sweenie",
@@ -637658,6 +637600,18 @@
       "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_squads"
     ],
     "notes": "R-297: 2018 FIFA World Cup squad of Belgium (shirt 16, MF; club Borussia Mönchengladbach (GER) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. R-310: 2022 FIFA World Cup squad of Belgium (shirt 16, MF; club Borussia Dortmund (GER) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (name+birth). Country in this record is as first staged."
+  },
+  {
+    "id": "thorolf-beck-1865",
+    "firstName": "Thorolf",
+    "lastName": "Beck",
+    "born": "1865",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08b.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08b): 'Thorolf Beck' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-14. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 rangers Thorolf Beck}"
   },
   {
     "id": "thorsten-fink-1865",
@@ -652331,19 +652285,6 @@
     "notes": "R-580: full name as printed on a fetched page placing him at stockport-county in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "tommy-seith-1937",
-    "firstName": "Tommy",
-    "lastName": "Seith",
-    "born": "1937-07-23",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
-  },
-  {
     "id": "tommy-setford-royal-arsenal-1865",
     "firstName": "Tommy",
     "lastName": "Setford",
@@ -653004,19 +652945,6 @@
       "https://www.wikidata.org/wiki/Q16073484"
     ],
     "notes": "R-580: full name as printed on a fetched page placing him at sheffield-wednesday in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
-  },
-  {
-    "id": "tommy-wallace-1941",
-    "firstName": "Tommy",
-    "lastName": "Wallace",
-    "born": "1941-11-05",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for heart-of-midlothian 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 73.4 (START65-02)."
   },
   {
     "id": "tommy-walsh-bolton-wanderers-1865",
@@ -687965,19 +687893,6 @@
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at swansea-town in 1928-29; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "willie-boyle-1940",
-    "firstName": "Willie",
-    "lastName": "Boyle",
-    "born": "1940-06-21",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 94.5 (START65-02)."
-  },
-  {
     "id": "willie-brown-chelsea-1865",
     "firstName": "Willie",
     "lastName": "Brown",
@@ -692615,11 +692530,13 @@
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Wilson_Wood_(footballer)",
       "https://www.wikidata.org/wiki/Q8023252",
       "https://en.wikipedia.org/wiki/1964_Scottish_League_Cup_final",
-      "https://en.wikipedia.org/wiki/1965_Scottish_League_Cup_final"
+      "https://en.wikipedia.org/wiki/1965_Scottish_League_Cup_final",
+      "https://en.wikipedia.org/wiki/Wilson_Wood_(footballer"
     ],
-    "notes": "R-178: birth 1943-01-25 from Wikidata Q8023252 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1964-1024-scottish-league-cup-final-rangers-celtic; press-1965-1023-scottish-league-cup-final-celtic-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+    "notes": "R-178: birth 1943-01-25 from Wikidata Q8023252 (exact English label, footballer, club in his Wikidata club list matching: Rangers). Named in: press-1964-1024-scottish-league-cup-final-rangers-celtic; press-1965-1023-scottish-league-cup-final-celtic-rangers. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). DEDUPE65: merged the same man wilson-wood-1943-2 (placed at rangers in 1965-66): same name, same full birth date 1943-01-25. Birth source: https://en.wikipedia.org/wiki/Wilson_Wood_(footballer) (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. SQ6566-DATA (RP-H08b): 'Wilson Wood' named for rangers in 1965-66. Evidence: named in the rangers line-up on londonhearts.com full match pages in: 1965-08-14; Rangers XI of the 1965 League Cup final (Wikipedia). born 1943-01-25 on his own article (https://en.wikipedia.org/wiki/Wilson_Wood_(footballer). {SQ6566 rangers Wilson Wood}"
   },
   {
     "id": "wilson-wright-1890",
