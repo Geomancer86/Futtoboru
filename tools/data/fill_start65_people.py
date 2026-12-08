@@ -92,10 +92,31 @@ def status(row: dict, day: date = OPENING) -> str:
     return "maybe"
 
 
-def pick(rows: list):
-    """(row or None, note or None) for one club's rows: the man in post on the opening day."""
+# H06-DATA: the PM's explicit decisions between two chairman rows that both prove a man in post (no general rule):
+# club id -> the chosen man as printed in his row (`name`) and why. Any other two-row conflict sets NEITHER man.
+DECIDED_CHAIRMEN = {
+    "everton": {"name": "E. Holland Hughes",
+                "reason": "dated contemporary Liverpool Echo report (July 1965) + toffeeweb's chairmen list agree; "
+                          "the 1961-73 span is coarse"},
+}
+
+
+def conflicting(rows: list) -> list:
+    """The rows that each prove a man in post on the opening day: two or more DIFFERENT men are a conflict (two
+    sources printing the same man, Fulham's Trinder, are not)."""
+    yes = [r for r in rows if status(r) == "yes"]
+    return yes if len({printed(r) for r in yes}) > 1 else yes[:1]
+
+
+def pick(rows: list, club: str = None, chairman: bool = False):
+    """(row or None, note or None) for one club's rows: the man in post on the opening day. For a chairman, two rows
+    that both prove it are a conflict: only DECIDED_CHAIRMEN picks one, else None (the generated placeholder stays)."""
     st_ = [(r, status(r)) for r in rows]
     yes = [r for r, s in st_ if s == "yes"]
+    if len(conflicting(rows)) > 1 and chairman:
+        d = DECIDED_CHAIRMEN.get(club)
+        chosen = [r for r in yes if d and printed(r) == d["name"]]
+        return (chosen[0], None) if chosen else (None, None)
     if yes:
         return yes[-1], None
     maybe = [r for r, s in st_ if s == "maybe"]
@@ -140,6 +161,10 @@ def clubs_of(season_doc: dict) -> list:
 
 def split_name(printed: str) -> tuple:
     parts = printed.split()
+    if len(parts) > 2 and parts[0] in ("Mr", "Mr."):  # H06-DATA: "Mr G. Taylor" is G. Taylor
+        parts = parts[1:]
+    if len(parts) > 2 and parts[-1].lower() in ("jnr", "jnr.", "jr", "jr.", "snr", "snr."):  # "Albert Alexander jnr": the surname keeps it
+        return " ".join(parts[:-2]), " ".join(parts[-2:])
     return " ".join(parts[:-1]), parts[-1]
 
 
@@ -207,7 +232,7 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
         entry = {"club": club, "country": country}
         for post, rows, ages in (("manager", mgr_rows.get(club, []), (36, 56)), ("chairman", chair_rows.get(club, []), (46, 70))):
             rng = random.Random(f"fill_start65_people|{club}|{post}|{SEASON}|{SEED}")
-            row, note = pick(rows) if rows else (None, None)
+            row, note = pick(rows, club, post == "chairman") if rows else (None, None)
             title = "Manager" if post == "manager" else "Chairman"
             if row:
                 first, last = split_name(printed(row))
@@ -218,13 +243,21 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                        "confidence": row.get("confidence", "single-source")}
                 if note:
                     src["ambiguity"] = note
+                if post == "chairman" and club in DECIDED_CHAIRMEN and len(conflicting(rows)) > 1:
+                    src["decided"] = DECIDED_CHAIRMEN[club]["reason"]
+                    src["conflictRows"] = [{"name": printed(r), "from": r.get("from"), "to": r.get("to"), "sources": list(r["source"])}
+                                           for r in conflicting(rows) if printed(r) != printed(row)]
+                if row.get("caveat"):  # H06-DATA: the researcher's or PM's caveat on the row (unverified, a conflict, ...)
+                    src["caveat"] = row["caveat"]
+                if not row.get("from") and not row.get("to"):  # H06-DATA: tied to the season by the club's own article
+                    src["termNote"] = "term not printed; named in the 1965-66 season article"
                 if rid:
                     pid = rid
                 else:
                     born = YEAR - rng.randint(*ages)
                     p = _person(taken, first, last, born, country,
                                 f"{title} of {club} at the 1965-66 start as printed by {row['source'][0]} ('{printed(row)}', "
-                                f"{row.get('from')} to {row.get('to')}); new person by name as printed, never matched to an existing "
+                                f"{(row.get('from') or '') + ' to ' + (row.get('to') or '') if (row.get('from') or row.get('to')) else 'term not printed'}); new person by name as printed, never matched to an existing "
                                 f"man on name + year ({TAG}). Birth year estimated {born}: placeholder (D30).", list(row["source"]), False)
                     people.append(p)
                     pid = p["id"]
@@ -242,6 +275,25 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                 people.append(p)
                 pid = p["id"]
                 src = {"kind": "generated", "confidence": "placeholder", "sources": [SOURCE]}
+                # H06-DATA: a sourced chairman who took over AFTER the start (Derby: Longson, 3 Dec 1965) is a person of the
+                # pack for the club's staff anchor (staff/anchors.json); he is nobody's chairman at the start
+                later = sorted((r for r in rows if status(r) == "no" and (parse_range(r.get("from")) or (date.min,))[0] > OPENING),
+                               key=lambda r: parse_range(r["from"])[0])
+                if post == "chairman" and later:
+                    r2 = later[0]
+                    f2, l2 = split_name(printed(r2))
+                    rid2 = r2.get("person") if r2.get("person") in {e["id"] for e in existing} else reusable(f2, l2, r2.get("birthDate"), existing)
+                    if not rid2:
+                        born2 = YEAR - random.Random(f"fill_start65_people|{club}|later|{SEASON}|{SEED}").randint(*ages)
+                        people.append(_person(taken, f2, l2, born2, country,
+                                              f"Chairman of {club} from {r2.get('from')} as printed by {r2['source'][0]} ('{printed(r2)}'); "
+                                              f"a new person by name as printed, never matched on name + year; not the chairman at the 1965-66 "
+                                              f"start (the club's staff anchor puts him in on that day). Birth year estimated {born2}: "
+                                              f"placeholder (D30) ({TAG}).", list(r2["source"]), False))
+                    src["laterChairman"] = {"from": r2.get("from"), "name": printed(r2), "sources": list(r2["source"])}
+                if post == "chairman" and len(conflicting(rows)) > 1:  # both rows recorded, neither man set
+                    src["conflict"] = [{"name": printed(r), "from": r.get("from"), "to": r.get("to"), "sources": list(r["source"])}
+                                       for r in conflicting(rows)]
                 if secretary:
                     entry["managerPost"] = "secretary"
             entry[post] = pid
@@ -263,6 +315,10 @@ def main(argv=None) -> int:
     sm = sum(1 for r in res.values() if r["managerSource"]["kind"] == "sourced")
     sc = sum(1 for r in res.values() if r["chairmanSource"]["kind"] == "sourced")
     print(f"{len(res)} clubs: managers {sm} sourced, {len(res) - sm} generated; chairmen {sc} sourced, {len(res) - sc} generated")
+    for club, r in res.items():
+        c = r["chairmanSource"].get("conflict")
+        if c:
+            print(f"CONFLICT (chairman left unset, placeholder stays): {club}: " + " | ".join(f"{x['name']} {x['from']}-{x['to']}" for x in c))
     return 0
 
 

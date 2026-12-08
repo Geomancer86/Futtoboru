@@ -91,3 +91,10 @@ def test_argentina_staff_anchors_fire():
     bad, n = staff_failures("season-1965", ["1965"])
     assert n > 0
     assert not bad, "\n".join(bad)
+
+
+def test_england_scotland_staff_anchors_fire():
+    """H06-DATA: Derby's Longson anchor (3 Dec 1965) must find the generated chairman it replaces in the squad row."""
+    bad, n = staff_failures("season-1965-66", ["1965-66"])
+    assert n > 0
+    assert not bad, "\n".join(bad)
