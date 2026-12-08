@@ -368,8 +368,14 @@ public class HomeScreenTable extends VisTable {
                 line(card, format("dashboard_table_more", slice.totalClubs()), "text.muted");
             }
         }
-        // the expand control: the full league table on the Competitions screen
-        link(card, "dashboard_view_table", GameScreenId.COMPETITIONS);
+        // the expand control: the table of the league the widget shows (FIX-HOME-TABLE), not the list of divisions
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.League own = HomeDashboard.ownLeague(save, save.getCurrentClub());
+        if (own == null) {
+            link(card, "dashboard_view_table", GameScreenId.COMPETITIONS);
+        } else {
+            link(card, "dashboard_view_table", () -> openLeagueTable(menuManager, own));
+        }
         return card;
     }
 
@@ -489,15 +495,26 @@ public class HomeScreenTable extends VisTable {
         card.row();
     }
 
+    /** FIX-HOME-TABLE: "Full Table" opens this league's own detail screen (Back returns to Home). */
+    static void openLeagueTable(MainMenuManager menu, com.rndmodgames.futtoboru.data.League league) {
+        com.rndmodgames.futtoboru.tables.widgets.EntityLink.openLeague(menu, league);
+    }
+
     /** A button to the screen with the details; it opens that menu entry (so its button lights up). */
     private void link(VisTable card, String labelKey, final GameScreenId screen) {
+        link(card, labelKey, () -> {
+            if (menuManager != null) {
+                menuManager.openMenuEntry(screen);
+            }
+        });
+    }
+
+    private void link(VisTable card, String labelKey, final Runnable action) {
         VisTextButton button = new VisTextButton(text(labelKey));
         button.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                if (menuManager != null) {
-                    menuManager.openMenuEntry(screen);
-                }
+                action.run();
             }
         });
         // the button at the bottom left, under a spacer, so the buttons of a row of cards line up
