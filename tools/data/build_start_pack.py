@@ -35,6 +35,7 @@ import fill_squad  # noqa: E402
 import gen_fill  # noqa: E402
 import name_pool  # noqa: E402
 import promote_season  # noqa: E402
+import staging as staging_mod  # noqa: E402
 import validate  # noqa: E402
 
 DEFAULT_STAGING = HERE.parents[1] / "docs" / "data" / "staging"
@@ -595,6 +596,15 @@ def carries_evidence(squads: list) -> bool:
     return False
 
 
+def _follow_merges(d: dict, merged: dict) -> dict:
+    """ENG65D1: an evidence row keyed by a person id that staging's applied dedupe rows renamed or merged (a `-1865` line-up record
+    upgraded to his own-article birth) stands under the surviving id too, so the man keeps his position and rating."""
+    for (pid, club), row in list(d.items()):
+        if pid in merged:
+            d.setdefault((merged[pid], club), row)
+    return d
+
+
 def apply_evidence(squads: list, season: str, staging: Path) -> dict:
     """POS-91: carry the season's proposed evidence into its squads: a position from `proposed/positions_*.json` (the
     first file in name order wins per man, as ratings_from_evidence reads them) whose source is a link replaces a
@@ -614,6 +624,10 @@ def apply_evidence(squads: list, season: str, staging: Path) -> dict:
     rated = {(r["person"], r.get("club")): r for r in rfe._rows(rfe._load(prop / rfe.OUT_NAME, []))
              if isinstance(r, dict) and r.get("season") == season and r.get("R") is not None}
     facts = {(r.get("person"), r.get("club")): r for r in rfe.merged_evidence(prop) if r.get("season") == season}
+    merged = staging_mod.merged_ids(staging)
+    _follow_merges(pos, merged)
+    _follow_merges(rated, merged)
+    _follow_merges(facts, merged)
     n = {"positions": 0, "ratings": 0, "held": 0}
     for sq in squads:
         club = sq.get("club")
@@ -663,9 +677,12 @@ def apply_honours(squads: list, season: str, staging: Path) -> dict:
     rated = {(r["person"], r.get("club")): r for r in rfe._rows(rfe._load(prop / rfe.OUT_NAME, []))
              if isinstance(r, dict) and r.get("season") == season and r.get("R") is not None}
     facts = {(r.get("person"), r.get("club")): r for r in rfe.merged_evidence(prop) if r.get("season") == season}
+    merged = staging_mod.merged_ids(staging)
+    _follow_merges(rated, merged)
+    _follow_merges(facts, merged)
     out = {"wired": 0, "skipped": [], "absent": []}
     for row in rows:
-        pid = row["person"]
+        pid = merged.get(row["person"], row["person"])
         placed = [sq for sq in squads if pid in (sq.get("players") or [])]
         if not placed:
             out["absent"].append(pid)
