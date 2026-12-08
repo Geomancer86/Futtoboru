@@ -159,7 +159,7 @@ class MatchStatsTallyTests {
         t.action(touch(40, 7));
         MatchStats live = MatchStats.fromEvents(new MatchEventLog(30, 45, -1, 0), t);
         String saved = live.encode();
-        assertTrue(saved.startsWith("T3:"), saved);
+        assertTrue(saved.startsWith("T4:"), saved); // INST-PAR: T4 adds the substitutes used
         MatchStats back = MatchStats.decode(saved);
         assertNotNull(back);
         for (Row r : Row.values()) {
@@ -180,7 +180,7 @@ class MatchStatsTallyTests {
         assertEquals(2, old.value(Row.CHARGES, false));
         assertEquals(MatchStats.UNKNOWN, old.value(Row.PASSES, true));
         assertEquals(MatchStats.UNKNOWN, old.value(Row.FAIR_CHARGES, false));
-        assertTrue(old.encode().startsWith("T3:"), "an old form is saved again as T3");
+        assertTrue(old.encode().startsWith("T4:"), "an old form is saved again as T4");
         assertEquals(old.encode(), MatchStats.decode(old.encode()).encode());
 
         assertNull(MatchStats.decode("T2:1,2"));
