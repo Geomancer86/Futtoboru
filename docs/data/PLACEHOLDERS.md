@@ -776,7 +776,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/simulation/Cal65AdvisoryTest.java` | 53, 55 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/simulation/CatenaccioEcsEffectTest.java` | 35 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/simulation/DarkGatesTests.java` | 80, 100, 111, 115 |
-| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/simulation/DarkStopsTests.java` | 215 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/simulation/DarkStopsTests.java` | 232 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/simulation/EcsSpiritsTest.java` | 60 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/simulation/MatchEngineSeasonCalibrationContractTest.java` | 36, 37, 61, 188 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/simulation/PenaltyKicksTests.java` | 80 |
