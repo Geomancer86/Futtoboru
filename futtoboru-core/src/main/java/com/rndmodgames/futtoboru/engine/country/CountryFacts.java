@@ -25,7 +25,7 @@ public final class CountryFacts {
 
     /** one country's facts (null fields: not given) */
     public record Facts(String language, String continent, Set<String> groups, String colonialOf, String association,
-            List<ExchangeControl> controls) {
+            List<ExchangeControl> controls, String namePool) {
     }
 
     /** a dated exchange control on money leaving the country: the wait in days and the permitting body (until inclusive) */
@@ -51,8 +51,14 @@ public final class CountryFacts {
     /** @return the facts of one parsed country record (DatabaseLoader and the classpath read share it) */
     public static Facts of(String language, String continent, List<String> groups, String colonialOf,
             String association, List<ExchangeControl> controls) {
+        return of(language, continent, groups, colonialOf, association, controls, null);
+    }
+
+    /** @return the facts, with the country whose name pool its men draw from ({@code namePool}; null = its own) */
+    public static Facts of(String language, String continent, List<String> groups, String colonialOf,
+            String association, List<ExchangeControl> controls, String namePool) {
         return new Facts(language, continent, groups == null ? Set.of() : Set.copyOf(groups), colonialOf, association,
-                controls == null ? List.of() : List.copyOf(controls));
+                controls == null ? List.of() : List.copyOf(controls), namePool);
     }
 
     /** @return one exchange control row from its fields (dates as ISO strings; until may be null) */
@@ -95,7 +101,8 @@ public final class CountryFacts {
                             x.getString("body")));
                 }
                 out.put(id, of(v.getString("language", null), v.getString("continent", null), groups,
-                        v.getString("colonialOf", null), v.getString("association", null), controls));
+                        v.getString("colonialOf", null), v.getString("association", null), controls,
+                        v.getString("namePool", null)));
             }
         } catch (IOException | RuntimeException e) {
             return out;
@@ -148,6 +155,12 @@ public final class CountryFacts {
             }
         }
         return null;
+    }
+
+    /** @return the country whose name pool men of {@code country} draw from: its {@code namePool}, else itself */
+    public static String namePoolOf(String country) {
+        Facts f = get(country);
+        return f != null && f.namePool() != null ? f.namePool() : country;
     }
 
     /** @return the country whose football association has that id, or null */

@@ -331,7 +331,7 @@ public class GameData {
                 "friendlyReach", "str",
                 // DC-05 (D80): language, groups (home-nations), colonialOf, association (CountryFacts)
                 "language", "str", "groups", "strs", "colonialOf", "ref:country", "association", "str",
-                "exchangeControls", "list:country_exchange_control",
+                "exchangeControls", "list:country_exchange_control", "namePool", "ref:country",
                 // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
                 "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num",
                 // W65-01 (WORLD_1965 5.4): a dated state, its successors, names by date, its AI leagues' calendar

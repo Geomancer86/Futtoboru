@@ -343,6 +343,8 @@ SPECS = {
                 "language": ("str", False), "groups": ("strs", False), "colonialOf": ("ref:country", False),
                 "association": ("str", False),
                 "exchangeControls": ("list:country_exchange_control", False),
+                # the country whose name pool its men draw from (none of its own)
+                "namePool": ("ref:country", False),
                 # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
                 # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
                 "currencySymbol": ("str", False), "currencyCode": ("str", False),

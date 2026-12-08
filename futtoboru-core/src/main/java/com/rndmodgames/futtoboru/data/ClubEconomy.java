@@ -254,14 +254,16 @@ public class ClubEconomy {
         this.domesticGuaranteeShare = domesticGuaranteeShare;
     }
 
-    /** The home nations: a side from one of them is not a foreign visitor (placeholder, D30). */
-    private static final java.util.Set<String> HOME_NATIONS = java.util.Set.of("england", "scotland", "wales",
-            "northern-ireland", "ireland");
+    /**
+     * The home nations: a side from one of them is not a foreign visitor (placeholder, D30). DC-05 (D80): the
+     * countries.json group {@code home-nations}, read through CountryFacts (no list in the code).
+     */
+    private static final String HOME_NATIONS = "home-nations";
 
     private static boolean foreign(Club home, Club visitor) {
         String h = home.getCountry() != null ? home.getCountry().getDataId() : null;
         String v = visitor != null && visitor.getCountry() != null ? visitor.getCountry().getDataId() : null;
-        return h != null && v != null && !h.equals(v) && !(HOME_NATIONS.contains(h) && HOME_NATIONS.contains(v));
+        return h != null && v != null && !h.equals(v) && !com.rndmodgames.futtoboru.engine.country.CountryFacts.bothIn(h, v, HOME_NATIONS);
     }
 
     /**

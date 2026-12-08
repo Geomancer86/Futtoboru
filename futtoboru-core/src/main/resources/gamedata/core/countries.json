@@ -358,6 +358,7 @@
     "id": "republic-of-ireland",
     "name": "Republic of Ireland",
     "continent": "europe",
+    "namePool": "ireland",
     "friendlyReach": "british-isles",
     "from": "1921-05-03",
     "nameHistory": [

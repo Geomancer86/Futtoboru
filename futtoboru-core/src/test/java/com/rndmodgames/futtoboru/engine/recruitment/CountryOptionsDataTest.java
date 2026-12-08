@@ -68,6 +68,8 @@ class CountryOptionsDataTest {
         assertEquals("spanish", CountryFacts.language("argentina"));
         assertEquals("scotland", CountryFacts.countryOfAssociation("sfa"));
         assertEquals("portugal", CountryFacts.colonialOf("angola"));
+        assertEquals("ireland", CandidatePools.nameCountryOf("republic-of-ireland"));
+        assertEquals("italy", CandidatePools.nameCountryOf("italy"));
         assertEquals(14, CrossBorderFees.controlDays(club("england"), LocalDate.of(1979, 10, 23)));
         assertEquals(0, CrossBorderFees.controlDays(club("england"), LocalDate.of(1979, 10, 24)));
         assertNull(CountryFacts.exchangeControl("italy", LocalDate.of(1965, 1, 1)));

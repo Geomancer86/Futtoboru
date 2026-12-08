@@ -665,7 +665,8 @@ public class DatabaseLoader {
             }
             facts.put(r.id(), com.rndmodgames.futtoboru.engine.country.CountryFacts.of(r.str("language", null),
                     r.ref("continent"), r.has("groups") ? r.strs("groups") : null, r.has("colonialOf")
-                            ? r.ref("colonialOf") : null, r.str("association", null), controls));
+                            ? r.ref("colonialOf") : null, r.str("association", null), controls,
+                    r.has("namePool") ? r.ref("namePool") : null));
             if (r.has("friendlyReach")) {
                 reach.put(r.id(), r.str("friendlyReach"));
             }
