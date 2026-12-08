@@ -996,6 +996,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if not (sdir / "season.json").exists():
         raise SystemExit(f"no staged season `{season}`")
     out = root / pack
+    if not follow_on and was_follow_on(out):  # RAT90-DATA guard: a start-mode rebuild would regenerate squads and lose carried records
+        raise SystemExit(f"refusing a start-mode rebuild of `{pack}`: its manifest says it is a follow-on season. "
+                         f"Rebuild it with `--follow-on` (main() passes it by itself), e.g. "
+                         f"`build_start_pack.py --season {season} --pack {pack} --follow-on --evidence`.")
     # PACK-98: a start pack that gains an edition naming a club a later pack holds takes the record over, like a follow-on
     extend_start = not follow_on  # FIX-BUILD-STABLE: a country start pack too (Argentina 1893 takes the 1894 entrant St Andrew's over from season-1891)
     kept_ids = _read(out / "ids.json")
