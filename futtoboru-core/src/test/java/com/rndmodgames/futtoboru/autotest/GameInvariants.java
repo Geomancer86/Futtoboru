@@ -196,6 +196,16 @@ public final class GameInvariants {
         return off;
     }
 
+    private static String hazardsOf(SaveGame game, Club club) {
+        StringBuilder b = new StringBuilder();
+        for (Map.Entry<String, String> e : game.getHazardLog().entrySet()) {
+            if (e.getKey().endsWith(" " + club.getId())) {
+                b.append('[').append(e.getKey()).append(": ").append(e.getValue()).append(']');
+            }
+        }
+        return b.length() == 0 ? "none" : b.toString();
+    }
+
     public static void tables(String where, SaveGame game) {
         if (game.getMainAuthority() == null) {
             return;
@@ -238,7 +248,10 @@ public final class GameInvariants {
                 int off = sanctionedPoints(game, c, edition);
                 int points = nz(c.getPoints());
                 check(points == earned || points >= 0 && points < earned && earned - points <= off, w,
-                        "points do not follow the rules");
+                        "points do not follow the rules (" + points + " pts, the matches earn " + earned + " at "
+                                + rules.getPointsForWin() + "/" + rules.getPointsForDraw() + "/"
+                                + rules.getPointsForLoss() + ", sanctions " + off + ", hazards "
+                                + hazardsOf(game, c) + ")");
                 check(p <= 2 * (n - 1), w, "played " + p + " of " + 2 * (n - 1));
                 int[] r = fromMatches.getOrDefault(c.getId(), new int[5]);
                 String rec = p + "p " + nz(c.getMatchesWon()) + "w " + nz(c.getMatchesDrawn()) + "d "
