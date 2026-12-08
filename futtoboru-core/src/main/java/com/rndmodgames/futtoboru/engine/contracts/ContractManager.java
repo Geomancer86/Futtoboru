@@ -34,6 +34,7 @@ import com.rndmodgames.futtoboru.engine.career.CraftEffects;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
 import com.rndmodgames.futtoboru.engine.regen.Regens;
+import com.rndmodgames.futtoboru.engine.team.ClubShape;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -59,7 +60,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * other club decides through the same advice ({@link AiRetainedList}, RET-02g: its trainer or its committee by the
  * committee's confidence). A man who accepts
  * gets a new one-season engagement; the others become free agents (before 1893-94 a man not re-engaged may join any
- * club). Then every club short of men (fewer than its band's minimum, or no 2-3-5) signs free agents, best first and
+ * club). Then every club short of men (fewer than its band's minimum, or no side of its shape) signs free agents, best first and
  * by the line it lacks, or a local man when the pool has none, so every club can field eleven.</li>
  * </ul>
  * Everything is keyed by season, club and player in the random forks, so the same seed gives the same outcome.
@@ -1156,7 +1157,7 @@ public class ContractManager {
     }
 
     /**
-     * Every club short of men signs them: while it has fewer than its band's minimum or cannot field a 2-3-5, the
+     * Every club short of men signs them: while it has fewer than its band's minimum or cannot field its shape, the
      * best free agent of the line it lacks (any line when it only lacks numbers), else a local man.
      *
      * @return how many men were signed
@@ -1174,8 +1175,8 @@ public class ContractManager {
             ContractBand band = bandOf(club, season);
             int locals = 0;
             ClubJudges judges = ClubJudges.of(g, club, random());
-            for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
-                Position.Line line = shortLine(club.getPlayers());
+            for (int guard = 0; guard < MAX_SIGNINGS && needsMen(g, club, band); guard++) {
+                Position.Line line = shortLine(g, club);
                 Player p = bestFreeAgent(g, line, club, releasedBy, judges, day);
                 if (p != null) {
                     removeSame(g.getFreeAgents(), p);
@@ -1195,7 +1196,7 @@ public class ContractManager {
     /**
      * FOUND-DIV3: a club that joins a league founded during the game without men in the data (a founder of a later
      * pack) signs them by the rule every club short of men follows at the rollover ({@link #fillSquads}): while it
-     * has fewer than its band's minimum or cannot field a 2-3-5, the best free agent of the line it lacks, else a
+     * has fewer than its band's minimum or cannot field its shape, the best free agent of the line it lacks, else a
      * local man, engaged for {@code season}. The player's club alike (it has no men to propose from). Seeded by
      * season, club and man.
      *
@@ -1209,7 +1210,7 @@ public class ContractManager {
     }
 
     /**
-     * FIX-SCOTREG (D31): a club left under eleven registered men, or without a side it can field in a 2-3-5, between
+     * FIX-SCOTREG (D31): a club left under eleven registered men, or without a side it can field in its shape, between
      * rollovers (a man lured away, retired, refused his registration, moved by the record) engages local men at once,
      * up to eleven, by the picks of {@link #fillFoundingClub}: the best free agent of the line it lacks, else a local
      * man answering its notice, on the club's terms (amateurs when its books are bare, FIX-LINDEBT2). The small Scottish
@@ -1223,7 +1224,7 @@ public class ContractManager {
     public static List<Player> keepEleven(SaveGame g, Club club, LocalDate day, RandomSource root) {
         if (g == null || club == null || club.getId() == null || day == null || root == null
                 || club.getPlayers() == null || club.getPlayerContracts() == null
-                || club.getPlayerContracts().isEmpty() || hasEleven(club)) {
+                || club.getPlayerContracts().isEmpty() || hasEleven(g, club)) {
             return List.of();
         }
         com.rndmodgames.futtoboru.data.SigningProposal pending = g.getProposedSignings();
@@ -1239,13 +1240,12 @@ public class ContractManager {
                 MidSeasonRelease.MIN_MEN);
     }
 
-    /** FIX-SCOTREG: eleven registered men or more, and a 2-3-5 the club can field from them */
-    static boolean hasEleven(Club club) {
-        return club.getPlayers().size() >= MidSeasonRelease.MIN_MEN
-                && PositionAssigner.canFieldTwoThreeFive(club.getPlayers());
+    /** FIX-SCOTREG: eleven registered men or more, and its shape the club can field from them (POS-b) */
+    static boolean hasEleven(SaveGame g, Club club) {
+        return club.getPlayers().size() >= MidSeasonRelease.MIN_MEN && ClubShape.canField(g, club);
     }
 
-    /** The men a club signs while it has fewer than {@code minimum} or cannot field a 2-3-5 (free agents, else locals) */
+    /** The men a club signs while it has fewer than {@code minimum} or cannot field its shape (free agents, else locals) */
     private static List<Player> fill(SaveGame g, Club club, int season, LocalDate day, RandomSource root, int minimum) {
         ContractBand band = bandOf(g, club, season);
         LocalDateTime start = foundingStart(club, season, day);
@@ -1256,8 +1256,8 @@ public class ContractManager {
         Regens.Door door = null; // RG-6: made at the first local man (a club of free agents only never looks)
         boolean tookFree = false;
         for (int guard = 0; guard < MAX_SIGNINGS && (club.getPlayers().size() < minimum
-                || !PositionAssigner.canFieldTwoThreeFive(club.getPlayers())); guard++) {
-            Position.Line line = shortLine(club.getPlayers());
+                || !ClubShape.canField(g, club)); guard++) {
+            Position.Line line = shortLine(g, club);
             Player p = bestFreeAgent(g, line, club, none, judges, day);
             if (p != null) {
                 removeSame(g.getFreeAgents(), p);
@@ -1356,8 +1356,8 @@ public class ContractManager {
         int locals = 0;
         ClubJudges judges = ClubJudges.of(g, club, random());
         Regens.Door door = Regens.Door.of(g); // RG-6: the player's club's local men may be regens as the others' (D31)
-        for (int guard = 0; guard < MAX_SIGNINGS && needsMen(club, band); guard++) {
-            Position.Line line = shortLine(club.getPlayers());
+        for (int guard = 0; guard < MAX_SIGNINGS && needsMen(g, club, band); guard++) {
+            Position.Line line = shortLine(g, club);
             Player p = bestFreeAgent(g, line, club, releasedBy, judges, day);
             if (p != null) {
                 removeSame(g.getFreeAgents(), p);
@@ -1535,25 +1535,16 @@ public class ContractManager {
                 com.rndmodgames.localization.GameFormat.integer(bandOf(g, club, season).getMinimumSquad()));
     }
 
-    static boolean needsMen(Club club, ContractBand band) {
-        return club.getPlayers().size() < band.getMinimumSquad() || !PositionAssigner.canFieldTwoThreeFive(club.getPlayers());
+    static boolean needsMen(SaveGame g, Club club, ContractBand band) {
+        return club.getPlayers().size() < band.getMinimumSquad() || !ClubShape.canField(g, club);
     }
 
-    /** The first line of the 2-3-5 the squad cannot fill (goal, backs, halves, forwards), or null */
-    static Position.Line shortLine(List<Player> squad) {
-        int[] need = { 1, 2, 3, 5 };
-        int[] have = new int[Position.Line.values().length];
-        for (Player p : squad) {
-            if (p != null && p.getPosition() != null) {
-                have[p.getPosition().getLine().ordinal()]++;
-            }
-        }
-        for (Position.Line line : Position.Line.values()) {
-            if (have[line.ordinal()] < need[line.ordinal()]) {
-                return line;
-            }
-        }
-        return null;
+    /**
+     * POS-b (D31): the first line of the club's shape (its sheet's, else the era's: {@link ClubShape}) its squad cannot
+     * fill (goal, backs, halves, forwards), or null; a 2-3-5 needs 1 / 2 / 3 / 5, a 4-2-4 1 / 4 / 2 / 4
+     */
+    static Position.Line shortLine(SaveGame g, Club club) {
+        return ClubShape.shortLine(ClubShape.of(g, club), club.getPlayers());
     }
 
     /**
@@ -1728,7 +1719,7 @@ public class ContractManager {
         }
         PlayerProfessionAssigner.assignProfession(p, club, c.getContractType(), rng.fork("profession"));
         if (p.getPosition() == null) {
-            PositionAssigner.fillMissing(club.getPlayers()); // the slot the squad is shortest of
+            PositionAssigner.fillMissing(club.getPlayers(), ClubShape.of(g, club)); // the slot the squad is shortest of
         }
     }
 

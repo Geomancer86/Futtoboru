@@ -701,7 +701,7 @@ public final class Signings {
         PlayerProfessionAssigner.assignProfession(p, club, c.getContractType(),
                 root.fork("recruit:profession:" + club.getId() + ":" + p.getId()));
         if (p.getPosition() == null) {
-            PositionAssigner.fillMissing(club.getPlayers());
+            PositionAssigner.fillMissing(club.getPlayers(), com.rndmodgames.futtoboru.engine.team.ClubShape.of(game, club));
         }
         // ECO-11: the signing-on present is in the club's own money already
         Shortlists.pay(club, Shortlists.pounds(o.getSigningOnPence()), now,

@@ -2029,7 +2029,11 @@ public class DatabaseLoader {
         for (com.rndmodgames.futtoboru.system.data.SquadMove m : data.squadMoves(squadSeason)) {
             moves.computeIfAbsent(m.person(), k -> new ArrayList<>()).add(m);
         }
-        Map<String, Position> positions = data.squadPositions(sq);
+        // POS-b: the arriving men are read against the era's usual shape of the club's country that season
+        com.rndmodgames.futtoboru.data.TeamShape shape = com.rndmodgames.futtoboru.engine.team.ClubShape.eraShape(
+                com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.startYearOf(day.toLocalDate()),
+                countryOfClub(data, clubDataId));
+        Map<String, Position> positions = data.squadPositions(sq, shape);
         java.util.Set<String> unsourcedIds = data.placeholderPositions(sq); // FIX-CB65
         java.util.Set<Player> unsourced = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
         Map<String, GameData.SquadRating> ratings = "off".equals(System.getProperty("futtoboru.ratings"))
@@ -2072,7 +2076,7 @@ public class DatabaseLoader {
                     rating, fameOf.get(personId)); // RG-2
             out.add(player);
         }
-        com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(out);
+        com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(out, shape);
         if (com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(year, countryOfClub(data, clubDataId))) {
             com.rndmodgames.futtoboru.system.generators.PositionAssigner.modernBacks(out, unsourced); // FIX-CB65
         }
@@ -2221,7 +2225,10 @@ public class DatabaseLoader {
             }
 
             // Players (E-01: this season's position and any sourced dribbling come from the squad entry)
-            Map<String, Position> positions = data.squadPositions(sq);
+            // POS-b (D31): a squad is read against the era's usual shape of its country that season (no sheet yet)
+            com.rndmodgames.futtoboru.data.TeamShape shape = com.rndmodgames.futtoboru.engine.team.ClubShape.eraShape(
+                    startYear, clubRecord.ref("country"));
+            Map<String, Position> positions = data.squadPositions(sq, shape);
             java.util.Set<String> unsourcedIds = data.placeholderPositions(sq); // FIX-CB65
             java.util.Set<Player> unsourced = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
             Map<String, Integer> dribbling = data.squadDribbling(sq);
@@ -2306,8 +2313,9 @@ public class DatabaseLoader {
                 club.getPlayers().add(player);
             }
             // E-01b: a squad player without a positions entry (a validator warning) gets the slot the squad is
-            // shortest of, so every squad can field a 2-3-5
-            int filled = com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(club.getPlayers());
+            // shortest of, so every squad can field its shape (POS-b: the era's, a 4-2-4 in 1965)
+            int filled = com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(club.getPlayers(),
+                    shape);
             if (com.rndmodgames.futtoboru.engine.tactics.TacticEra.modernSheet(startYear, clubRecord.ref("country"))) {
                 // FIX-CB65: a back four needs centre-halves; only a placeholder position moves
                 com.rndmodgames.futtoboru.system.generators.PositionAssigner.modernBacks(club.getPlayers(), unsourced);
@@ -2358,7 +2366,7 @@ public class DatabaseLoader {
             }
             if (filled > 0) {
                 Log.warn(Log.DATA_LOADING, "GameData", "season " + season.getDataId() + ": " + filled
-                        + " players of " + club.getDataId() + " have no position in the data; assigned a 2-3-5 slot");
+                        + " players of " + club.getDataId() + " have no position in the data; assigned a " + shape.label() + " slot");
             }
             // FIX-STOKE: reserves on expenses, a League club's wages within what its ground takes (no draw)
             boolean league = leagueClubs.contains(club.getDataId());
