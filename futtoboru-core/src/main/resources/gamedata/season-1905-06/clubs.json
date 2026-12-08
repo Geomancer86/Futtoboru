@@ -218,6 +218,15 @@
         "from": 1898,
         "sources": [
           "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
+        ],
+        "to": 1946
+      },
+      {
+        "name": "Leyton Orient",
+        "from": 1946,
+        "to": 1966,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leyton_Orient_F.C."
         ]
       },
       {

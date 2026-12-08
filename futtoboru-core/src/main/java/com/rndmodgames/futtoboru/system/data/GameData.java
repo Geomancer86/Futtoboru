@@ -535,7 +535,7 @@ public class GameData {
         spec("place_population", "year", "int!", "population", "int!", "confidence", "enum:data_confidence!",
                 "sources", "strs", "notes", "str");
         spec("nickname", "name", "str!", "from", "int", "to", "int", "period", "bool", "sources", "strs!");
-        spec("club_name", "name", "str!", "from", "int!", "to", "int", "sources", "strs!");
+        spec("club_name", "name", "str!", "from", "int!", "to", "int", "rename", "bool", "sources", "strs!");
         spec("history_club", "hook", "str!", "history", "strs!", "seasons", "seasontexts", "sources", "strs!");
         spec("history_person", "bio", "str!", "sources", "strs!");
         spec("ground", "id", "str!", "name", "str!", "opened", "int", "capacity", "int", "value", "num",
@@ -1442,7 +1442,7 @@ public class GameData {
         JsonValue v = record == null ? null : record.json.get(field);
         for (JsonValue x = v == null || !v.isArray() ? null : v.child; x != null; x = x.next) {
             out.add(new HistoryName(x.getString("name", ""), x.getInt("from", 0), x.getInt("to", 0),
-                    x.getBoolean("period", false), strings(x.get("sources"))));
+                    x.getBoolean("period", false), x.getBoolean("rename", false), strings(x.get("sources"))));
         }
         return out;
     }
