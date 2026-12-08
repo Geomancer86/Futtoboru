@@ -1,0 +1,329 @@
+package com.rndmodgames.futtoboru.engine.recruitment;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Locale;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ContractBand;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.recruitment.Approach;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.newgame.LeagueDetail;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * GP-01c (Council FUT-05, producer Q-4: "AI clubs bid for the player's men; 'will not sell' stays a real answer"). On
+ * Mondays, in the existing AI transfer day step ({@link Poaching#daily}), an AI club that needs a man looks over the
+ * other clubs' men, the player's included: a man in a place it has nobody for, or better than any man it has there
+ * (its own judges). Stream {@code recruit:offer:<club>:<day>}; the fee is read from his asking price
+ * ({@link AskingPrice}, {@link OpenBid#aiOpening}).
+ * <p>
+ * For the player's man the bid comes as a dated letter with its why; the secretary accepts ({@link #accept}: the
+ * existing move path, the fee in his club's own money), asks more ({@link #counter}: the AI takes a figure up to his
+ * asking price, else walks, by {@link OpenBid}'s rule that a seller never counters above the ask), or answers "will not
+ * sell" ({@link #willNotSell}: held {@link AskingPrice#HOLD_DAYS} days, no club bids for him meanwhile). Unanswered,
+ * the bid lapses after {@link #LAPSE_DAYS} days; its letter needs a reply only on that day. Between AI clubs the bid
+ * is settled at once by the same haggle ({@link OpenBid#aiFee}, D31). Numbers are placeholders (D30).
+ */
+public final class AiOffers {
+
+    /** an AI club bids for a man with this chance a week (placeholder, D30) */
+    static final double OFFER_A_WEEK = 0.02;
+    /** an unanswered bid lapses after this many days (placeholder) */
+    public static final int LAPSE_DAYS = 10;
+    /** at most this many bids open to the player's club at once (placeholder) */
+    static final int MAX_OPEN_TO_PLAYER = 2;
+
+    static final String KEY = "gp01c_";
+
+    /** why the club wants him */
+    public enum Need {
+        /** it has nobody in his place */
+        GAP,
+        /** he is better than any man it has in his place */
+        BETTER
+    }
+
+    /** a man a club would bid for, and why */
+    record Target(Player man, Club own, Need need, Position place, double ability) {
+    }
+
+    private AiOffers() {
+    }
+
+    // ------------------------------------------------------------------------------------------------ the scan
+
+    /** Mondays: each AI club, by its own draw, may bid for one man it needs. */
+    static void weekly(SaveGame game, LocalDateTime now, RandomSource root) {
+        LocalDate day = now.toLocalDate();
+        for (Club rival : ContractManager.uniqueClubs(game)) {
+            if (rival.getId() == null || Shortlists.isHuman(game, rival) || TransferDeadline.passed(game, rival, day)
+                    || !TransferFees.retainAndTransfer(game, rival, day)) {
+                continue;
+            }
+            RandomSource rng = root.fork("recruit:offer:" + CandidateSources.clubKey(rival) + ":" + day);
+            if (rng.nextDouble() >= OFFER_A_WEEK) {
+                continue;
+            }
+            bid(game, rival, now, rng, root);
+        }
+    }
+
+    /**
+     * {@code rival} bids for one man it needs (no weekly chance): the player's man gets a letter, an AI club's man is
+     * settled at once. {@code rng} picks among its best {@link Poaching#LOOKS_AT} targets.
+     *
+     * @return the approach made (open for the player's man, settled between AI clubs), or null when none
+     */
+    static Approach bid(SaveGame game, Club rival, LocalDateTime now, RandomSource rng, RandomSource root) {
+        LocalDate day = now.toLocalDate();
+        if (rival == null || rival.getId() == null || !TransferFees.retainAndTransfer(game, rival, day)) {
+            return null;
+        }
+        ClubJudges judges = ClubJudges.of(game, rival, root);
+        List<Target> targets = targets(game, rival, judges, day);
+        if (targets.isEmpty()) {
+            return null;
+        }
+        targets.sort(Comparator.comparingDouble((Target t) -> -t.ability()).thenComparing(t -> t.man().getId()));
+        Target t = targets.get(rng.nextInt(Math.min(Poaching.LOOKS_AT, targets.size())));
+        return offer(game, rival, t, now, root);
+    }
+
+    /** the men of other clubs {@code rival} needs and could bid for on the day */
+    static List<Target> targets(SaveGame game, Club rival, ClubJudges judges, LocalDate day) {
+        List<Target> out = new ArrayList<>();
+        Club human = game.getCurrentClub();
+        boolean humanFull = human != null && openTo(game, human) >= MAX_OPEN_TO_PLAYER;
+        for (Club own : ContractManager.uniqueClubs(game)) {
+            if (own.getId() == null || own.getId().equals(rival.getId()) || !LeagueDetail.hasMen(game, own)
+                    || !Poaching.feeAsked(game, rival, own, day)) {
+                continue;
+            }
+            boolean mine = Shortlists.isHuman(game, own);
+            if (mine && humanFull) {
+                continue;
+            }
+            for (Player p : own.getPlayers()) {
+                if (p == null || p.getId() == null || p.getPosition() == null || !Poaching.onMarket(game, own, p)
+                        || !TransferGates.allowed(p, own, rival, day)) {
+                    continue;
+                }
+                // the player's man: only his own "will not sell" stops a bid; an AI club's: its asking price's answer
+                if (mine ? AskingPrice.heldOn(own, p, day)
+                        : !Poaching.canLose(own, p) || !AskingPrice.aiMayBuy(game, rival, own, p, day)) {
+                    continue;
+                }
+                double ability = judges.ability(p);
+                Need need = need(rival, judges, p.getPosition(), ability);
+                if (need != null) {
+                    out.add(new Target(p, own, need, p.getPosition(), ability));
+                }
+            }
+        }
+        return out;
+    }
+
+    /** @return the club's need of a man of {@code ability} in {@code place}, or null when it has better there */
+    static Need need(Club rival, ClubJudges judges, Position place, double ability) {
+        double best = -1;
+        for (Player m : rival.getPlayers()) {
+            if (m != null && m.getPosition() == place) {
+                best = Math.max(best, judges.ability(m));
+            }
+        }
+        if (best < 0) {
+            return Need.GAP;
+        }
+        return ability > best ? Need.BETTER : null;
+    }
+
+    /** the bid on {@code t}: a letter to the player, or settled at once between AI clubs */
+    private static Approach offer(SaveGame game, Club rival, Target t, LocalDateTime now, RandomSource root) {
+        LocalDate day = now.toLocalDate();
+        Player p = t.man();
+        Club own = t.own();
+        AskingPrice.Ask ask = AskingPrice.of(game, own, p, day);
+        PlayerContract c = own.getContractForPlayer(p.getId());
+        if (ask.pence() == null || c == null) {
+            return null;
+        }
+        int wage = ContractBand.shillings(c.getWeeklyWage());
+        int offered = TransferMoney.shillings(own, rival, (int) Math.ceil(Math.max(1, wage) * Poaching.RAISE_MIN));
+        if (!Poaching.canPay(game, rival, offered, day)) {
+            return null;
+        }
+        boolean mine = Shortlists.isHuman(game, own);
+        Integer fee = mine ? Integer.valueOf(OpenBid.aiOpening(ask.pence(), rival, p, day, root))
+                : OpenBid.aiFee(game, rival, own, p, day, root);
+        if (fee == null || fee <= 0 || TransferFees.overCap(rival, own, fee, day)
+                || !TransferFees.affords(rival, offered * 12, fee)) {
+            return null;
+        }
+        String why = why(rival, own, p, t.need(), t.place(), fee, day);
+        if (!mine) {
+            // D31: between AI clubs the haggle already ran (aiFee): the fee is agreed and he moves
+            Approach a = Poaching.make(game, rival, own, p, offered * 12, now, fee);
+            a.setOffer(true);
+            a.setWhy(why);
+            OpenBid.register(game, a, rival, own, p, now);
+            return a;
+        }
+        Approach a = new Approach(rival.getId(), own.getId(), p.getId(), offered * 12, now,
+                day.plusDays(LAPSE_DAYS).atStartOfDay());
+        a.setId(game.getIdAllocator().nextId());
+        a.setFeePence(fee);
+        a.setOffer(true);
+        a.setWhy(why);
+        game.getApproaches().add(a);
+        String name = CandidateSources.name(p.getPerson());
+        Message m = Signings.post(game, own, now, Poaching.MSG_APPROACH,
+                LanguageModLoader.format(KEY + "title", rival.getName(), name),
+                why + "\n\n" + (ask.why() != null ? ask.why() + "\n\n" : "")
+                        + LanguageModLoader.format(KEY + "answer_by", GameFormat.mediumDate(a.getDue().toLocalDate())));
+        a.setLetter(m.getId());
+        return a;
+    }
+
+    /** "Leeds United offer £30,000 for Collins: they have no inside right of their own." */
+    static String why(Club rival, Club own, Player p, Need need, Position place, int fee, LocalDate day) {
+        String where = LanguageModLoader.getValue(place.labelKey(day)).toLowerCase(Locale.ROOT);
+        return LanguageModLoader.format(KEY + "why", rival.getName(), TransferMoney.sellerText(rival, own, fee, day),
+                CandidateSources.name(p.getPerson()),
+                LanguageModLoader.format(KEY + "need_" + need.name().toLowerCase(Locale.ROOT), where));
+    }
+
+    /** @return the bids open to {@code club}'s men */
+    static int openTo(SaveGame game, Club club) {
+        int n = 0;
+        for (Approach a : Poaching.open(game, club)) {
+            if (a.isOffer()) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    // ------------------------------------------------------------------------------------------------ the answers
+
+    /**
+     * The secretary accepts the bid: the registration passes by the existing move path (the fee into the club's
+     * books in its own money), or waits for the council's consent where that is the rule.
+     *
+     * @return the answer in words
+     */
+    public static String accept(SaveGame game, Approach a, LocalDateTime now) {
+        Parties x = parties(game, a);
+        if (x == null) {
+            return LanguageModLoader.getValue("poach_counter_result_gone");
+        }
+        LocalDate day = now.toLocalDate();
+        String gate = TransferGates.refusal(x.man(), x.own(), x.rival(), day);
+        if (gate != null) {
+            a.setStatus(Approach.STAYED);
+            return said(game, x, now, gate);
+        }
+        if (!TransferFees.affords(x.rival(), a.getOfferedPence(), a.getFeePence())) {
+            a.setStatus(Approach.STAYED);
+            return said(game, x, now, LanguageModLoader.format(KEY + "withdrawn", x.rival().getName(), x.name()));
+        }
+        boolean moved = OpenBid.register(game, a, x.rival(), x.own(), x.man(), now);
+        String money = TransferMoney.sellerText(x.rival(), x.own(), a.getFeePence(), day);
+        return said(game, x, now, LanguageModLoader.format(moved ? KEY + "accepted" : KEY + "accepted_council",
+                x.rival().getName(), x.name(), money));
+    }
+
+    /**
+     * The secretary asks {@code feePence} instead. The bidder answers at once: a figure up to his asking price (or
+     * its own bid, if that was more) it pays, within the day's limit and its means, and he goes; more, it walks.
+     *
+     * @return the answer in words
+     */
+    public static String counter(SaveGame game, Approach a, int feePence, LocalDateTime now) {
+        Parties x = parties(game, a);
+        if (x == null) {
+            return LanguageModLoader.getValue("poach_counter_result_gone");
+        }
+        LocalDate day = now.toLocalDate();
+        AskingPrice.Ask ask = AskingPrice.of(game, x.own(), x.man(), day);
+        int most = Math.max(ask.pence() != null ? ask.pence() : 0, a.getFeePence());
+        if (feePence <= most && !TransferFees.overCap(x.rival(), x.own(), feePence, day)
+                && TransferFees.affords(x.rival(), a.getOfferedPence(), feePence)) {
+            a.setFeePence(feePence);
+            a.setAskedFeePence(null);
+            return accept(game, a, now);
+        }
+        a.setStatus(Approach.STAYED);
+        return said(game, x, now, LanguageModLoader.format(KEY + "walked", x.rival().getName(), x.name(),
+                TransferMoney.sellerText(x.rival(), x.own(), feePence, day)));
+    }
+
+    /**
+     * The secretary answers "will not sell": the bid is declined and the answer held on his engagement for
+     * {@link AskingPrice#HOLD_DAYS} days; no club bids for him meanwhile.
+     *
+     * @return the answer in words
+     */
+    public static String willNotSell(SaveGame game, Approach a, LocalDateTime now) {
+        Parties x = parties(game, a);
+        if (x == null) {
+            return LanguageModLoader.getValue("poach_counter_result_gone");
+        }
+        a.setStatus(Approach.STAYED);
+        AskingPrice.refuse(x.own(), x.man(), now);
+        return said(game, x, now, LanguageModLoader.format(KEY + "will_not_sell", x.rival().getName(), x.name(),
+                GameFormat.mediumDate(now.toLocalDate().plusDays(AskingPrice.HOLD_DAYS))));
+    }
+
+    /**
+     * The bid's day comes ({@link Poaching#resolve}): one the secretary let go (the committee on his holiday) is
+     * accepted, any other lapses.
+     */
+    static void due(SaveGame game, Approach a, LocalDateTime now) {
+        if (a.isReleased()) {
+            accept(game, a, now);
+            return;
+        }
+        Parties x = parties(game, a);
+        a.setStatus(Approach.STAYED);
+        if (x != null) {
+            said(game, x, now, LanguageModLoader.format(KEY + "lapsed", x.rival().getName(), x.name()));
+        }
+    }
+
+    private record Parties(Club rival, Club own, Player man, String name) {
+    }
+
+    private static Parties parties(SaveGame game, Approach a) {
+        if (game == null || a == null || !a.isOffer() || !a.isOpen() || a.getFeePence() == null) {
+            return null;
+        }
+        Club own = game.getClubById(a.getOwnClub());
+        Club rival = game.getClubById(a.getClub());
+        Player p = own != null ? Registrations.findMan(game, a.getPlayer()) : null;
+        if (rival == null || p == null || !own.getPlayers().contains(p) || own.getContractForPlayer(p.getId()) == null) {
+            a.setStatus(Approach.STAYED);
+            return null;
+        }
+        return new Parties(rival, own, p, CandidateSources.name(p.getPerson()));
+    }
+
+    /** the answer as a letter to the player's club (the record), and back in words */
+    private static String said(SaveGame game, Parties x, LocalDateTime now, String line) {
+        if (Shortlists.isHuman(game, x.own())) {
+            Signings.post(game, x.own(), now, Poaching.MSG_OUTCOME,
+                    LanguageModLoader.format(KEY + "outcome_title", x.name(), x.rival().getName()), line);
+        }
+        return line;
+    }
+}

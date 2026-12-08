@@ -90,6 +90,7 @@ public final class Poaching {
                 approach(game, now, root);
             }
             approachesBetweenClubs(game, now, root);
+            AiOffers.weekly(game, now, root); // GP-01c: open-market bids, the player's men included
         }
         prune(game, day);
     }
@@ -605,6 +606,10 @@ public final class Poaching {
         LocalDate today = now.toLocalDate();
         for (Approach a : new ArrayList<>(game.getApproaches())) {
             if (!a.isOpen() || a.getDue() == null || a.getDue().toLocalDate().isAfter(today)) {
+                continue;
+            }
+            if (a.isOffer()) {
+                AiOffers.due(game, a, now); // GP-01c: a bid the secretary let go is accepted, else it lapses
                 continue;
             }
             Club own = game.getClubById(a.getOwnClub());

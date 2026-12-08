@@ -120,13 +120,22 @@ public final class OpenBid {
         if (ask.pence() == null) {
             return null;
         }
-        RandomSource rng = root.fork("recruit:fee:" + CandidateSources.clubKey(rival) + ":" + p.getId() + ":" + day);
-        double share = AI_OPEN_FROM + (1 - AI_OPEN_FROM) * rng.nextDouble();
-        int offer = (int) Math.max(1, Math.round(ask.pence() * share / PENCE_A_POUND)) * PENCE_A_POUND;
-        offer = TransferFees.clamp(offer, day);
+        int offer = aiOpening(ask.pence(), rival, p, day, root);
         int[] counter = new int[1];
         Outcome o = haggle(ask.pence(), offer, mood(own, ask.pence(), day), counter);
         return o == Outcome.ACCEPTED ? offer : o == Outcome.COUNTER ? TransferFees.clamp(counter[0], day) : -1;
+    }
+
+    /**
+     * GP-01c: an AI club's opening figure for a man asked at {@code askPence}: {@link #AI_OPEN_FROM} to the whole of
+     * it, whole pounds, within the day's limit; stream {@code recruit:fee:<club>:<man>:<day>} (the one {@link #aiFee}
+     * draws).
+     */
+    static int aiOpening(int askPence, Club rival, Player p, LocalDate day, RandomSource root) {
+        RandomSource rng = root.fork("recruit:fee:" + CandidateSources.clubKey(rival) + ":" + p.getId() + ":" + day);
+        double share = AI_OPEN_FROM + (1 - AI_OPEN_FROM) * rng.nextDouble();
+        int offer = (int) Math.max(1, Math.round(askPence * share / PENCE_A_POUND)) * PENCE_A_POUND;
+        return TransferFees.clamp(offer, day);
     }
 
     // ------------------------------------------------------------------------------------------------ the bid
@@ -205,11 +214,22 @@ public final class OpenBid {
     }
 
     /** the fee is agreed: the registration is made and the man moves by the existing transfer path (consent: council) */
-    private static void complete(SaveGame game, Club buyer, Club seller, Player p, int weeklyOfferedPence, int fee,
+    static void complete(SaveGame game, Club buyer, Club seller, Player p, int weeklyOfferedPence, int fee,
             LocalDateTime now) {
-        LocalDate today = now.toLocalDate();
         Approach a = Poaching.make(game, buyer, seller, p, weeklyOfferedPence, now, fee);
+        register(game, a, buyer, seller, p, now);
+    }
+
+    /**
+     * GP-01c: an agreed approach {@code a} (wage and fee on it) is closed as gone and the registration made: he moves
+     * at once, or when the FA Council consents where its consent is the rule.
+     *
+     * @return true when he moved at once, false when he waits for the council
+     */
+    static boolean register(SaveGame game, Approach a, Club buyer, Club seller, Player p, LocalDateTime now) {
+        LocalDate today = now.toLocalDate();
         a.setStatus(Approach.LEFT);
+        a.setReleased(true);
         int season = CandidatePools.poolSeason(game, today);
         boolean consent = Registrations.rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, today, true) != null;
         Registration r = new Registration(p.getId(), buyer.getId(), season, now);
@@ -219,12 +239,13 @@ public final class OpenBid {
             r.setConsent(true);
             r.setApproval(today.plusDays(Registrations.COUNCIL_DAYS).atStartOfDay());
             game.getRegistrations().add(r);
-        } else {
-            r.setApproval(now);
-            r.setStatus(Registration.APPROVED);
-            game.getRegistrations().add(r);
-            Poaching.move(game, seller, buyer, p, r, now);
+            return false;
         }
+        r.setApproval(now);
+        r.setStatus(Registration.APPROVED);
+        game.getRegistrations().add(r);
+        Poaching.move(game, seller, buyer, p, r, now);
+        return true;
     }
 
     /** @return {@code pence} stepped by {@code percent} of {@code ask}, whole pounds, at least a pound */

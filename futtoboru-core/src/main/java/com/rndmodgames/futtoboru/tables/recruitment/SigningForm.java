@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.data.recruitment.Registration;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.AiOffers;
 import com.rndmodgames.futtoboru.engine.recruitment.Poaching;
 import com.rndmodgames.futtoboru.engine.recruitment.Registrations;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
@@ -48,6 +49,8 @@ public final class SigningForm {
     public static final String SIGNING_ON_CAP = "signing-on-cap";
     /** TRF-09: the line under a fee from a club of another money: the original fee and the day's rate */
     public static final String FEE_ORIGINAL = "fee-original";
+    /** GP-01c: the name of an AI club's bid's why line */
+    public static final String OFFER_WHY = "offer-why";
 
     /** BUG-05: the last answer to each counter-offer (shown on the row; not saved) */
     private static final java.util.Map<Long, String> ANSWERS = new java.util.HashMap<>();
@@ -313,6 +316,13 @@ public final class SigningForm {
         Club seller = save != null ? save.getClubById(a.getOwnClub()) : null;
         LocalDate day = today.toLocalDate();
         java.util.function.IntFunction<String> fee = pence -> TransferMoney.sellerText(buyer, seller, pence, day);
+        if (a.isOffer() && a.getWhy() != null) {
+            // GP-01c: an AI club's bid says why it wants him
+            VisLabel why = new WrapLabel(a.getWhy());
+            why.setName(OFFER_WHY);
+            why.setWrap(true);
+            t.add(why).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+        }
         VisLabel offer = new WrapLabel(LanguageModLoader.format("fee_line", fee.apply(a.getFeePence())));
         offer.setName("fee-line");
         offer.setWrap(true);
@@ -360,6 +370,22 @@ public final class SigningForm {
         int base = a.getAskedFeePence() != null ? a.getAskedFeePence() : a.getFeePence();
         int ask = com.rndmodgames.futtoboru.engine.recruitment.TransferFees.askStep(base);
         VisTable buttons = new VisTable(true);
+        if (a.isOffer()) {
+            // GP-01c: accept moves him now, ask more is answered at once, "will not sell" holds
+            java.util.function.Consumer<String> say = said -> {
+                ANSWERS.put(a.getId(), said);
+                if (toaster != null) {
+                    toaster.accept(said);
+                }
+            };
+            buttons.add(button(text("fee_accept"), () -> say.accept(AiOffers.accept(save, a, today)), refresh)).left();
+            buttons.add(button(LanguageModLoader.format("fee_ask", fee.apply(ask)),
+                    () -> say.accept(AiOffers.counter(save, a, ask, today)), refresh)).left();
+            buttons.add(button(text("gp01c_will_not_sell_button"),
+                    () -> say.accept(AiOffers.willNotSell(save, a, today)), refresh)).left();
+            t.add(buttons).left().colspan(4).row();
+            return;
+        }
         buttons.add(button(text("fee_accept"), () -> Poaching.letGo(a), refresh)).left();
         buttons.add(button(LanguageModLoader.format("fee_ask", fee.apply(ask)), () -> {
             String result = Poaching.askFee(save, a, ask, day);

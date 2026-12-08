@@ -77,7 +77,9 @@ public final class AskingPrice {
         /** one of its best {@link #KEY_MEN} men */
         KEY_MAN,
         /** signed from another club within {@link #RECENT_DAYS} days */
-        RECENT_SIGNING
+        RECENT_SIGNING,
+        /** GP-01c: the player's own answer to a bid for him (AiOffers) */
+        SECRETARY
     }
 
     /** One dated row of a country's fee model. */
@@ -168,6 +170,29 @@ public final class AskingPrice {
             c.holdNotForSale(now.plusDays(HOLD_DAYS), a.refusal().name());
         }
         return a;
+    }
+
+    /**
+     * GP-01c: the secretary answers a bid for {@code man} "will not sell": held on his engagement for
+     * {@link #HOLD_DAYS} days, so no club bids for him meanwhile ({@link #of} reads it back as held).
+     *
+     * @return true when held (false when he has no engagement with the club)
+     */
+    public static boolean refuse(Club seller, Player man, LocalDateTime now) {
+        PlayerContract c = seller != null && man != null && man.getId() != null && now != null
+                ? seller.getContractForPlayer(man.getId()) : null;
+        if (c == null) {
+            return false;
+        }
+        c.holdNotForSale(now.plusDays(HOLD_DAYS), Refusal.SECRETARY.name());
+        return true;
+    }
+
+    /** GP-01c: true while a "will not sell" is held on {@code man} at {@code seller} */
+    public static boolean heldOn(Club seller, Player man, LocalDate day) {
+        PlayerContract c = seller != null && man != null && man.getId() != null
+                ? seller.getContractForPlayer(man.getId()) : null;
+        return held(c, day) != Refusal.NONE;
     }
 
     /**
