@@ -21448,5 +21448,125 @@
     ],
     "applied": true,
     "notes": "ENG65D2: same man; the line-up record's placeholder birth is replaced by 1940-10-10 from his own article, the id takes the year."
+  },
+  {
+    "keep": "julio-etchevest-1939",
+    "drop": "julio-etchevest-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/julio-alfredo-etchevest/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1939-07-13 per his own article."
+  },
+  {
+    "keep": "sergio-de-gioia-1937",
+    "drop": "sergio-de-gioia-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/sergio-de-gioia/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1937-12-23 per his own article."
+  },
+  {
+    "keep": "hector-beron-1932",
+    "drop": "hector-beron-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/hector-cochero-beron-jugador-ferro/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1932-06-19 per his own article."
+  },
+  {
+    "keep": "alberto-mogaburu-1933",
+    "drop": "alberto-mogaburu-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/alberto-pedro-mogaburu/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1933-10-29 per his own article."
+  },
+  {
+    "keep": "jose-leonardi-1939",
+    "drop": "jose-leonardi-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/jose-bernabe-leonardi/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1939-06-11 per his own article."
+  },
+  {
+    "keep": "roque-marapodi-1929",
+    "drop": "roque-marapodi-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/roque-saverio-marapodi/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1929-06-18 per his own article."
+  },
+  {
+    "keep": "hector-luppo-1944",
+    "drop": "hector-luppo-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/hector-luis-luppo/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1944-04-01 per his own article."
+  },
+  {
+    "keep": "carlos-m-rodriguez-1944",
+    "drop": "carlos-m-rodriguez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/carlos-manuel-rodriguez/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1944-01-31 per his own article."
+  },
+  {
+    "keep": "juan-pastorini-1941",
+    "drop": "juan-pastorini-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/juan-andres-pastorini/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1941-08-20 per his own article."
+  },
+  {
+    "keep": "angel-marcos-1943",
+    "drop": "angel-marcos-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/angel-alberto-marcos/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1943-04-07 per his own article."
+  },
+  {
+    "keep": "ruben-fernandez-1940",
+    "drop": "ruben-fernandez-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/ruben-emilio-fernandez/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1940-07-21 per his own article."
+  },
+  {
+    "keep": "eduardo-collado-1942",
+    "drop": "eduardo-collado-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/eduardo-collado-2/"
+    ],
+    "applied": true,
+    "notes": "BIRTH65-ID: same man; the id carried a wrong year, born 1942-07-31 per his own article."
   }
 ]

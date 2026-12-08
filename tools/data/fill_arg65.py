@@ -79,6 +79,7 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
     lasts = {n for d in pool["decades"] for n in d["lastNames"]}
     people = _read(staging / "people.json")
     taken = {p["id"] for p in people}
+    people_by = {p["id"]: p for p in people}
     core_people = fill_squad.CORE / "people.json"
     if core_people.exists():
         taken |= {p["id"] for p in _read(core_people)}
@@ -89,6 +90,17 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
     # sourced man's names) is dropped, so his slot is redrawn below from the current pool; everyone else stays untouched
     off = {p["id"] for p in people if gen_fill.is_generated(p) and p.get("country") == COUNTRY and "ARG65-02" in p.get("notes", "")
            and not (p.get("firstName") in firsts and p.get("lastName") in lasts)}
+    for r in squads:  # FIX-GEN-ALIAS: a filler who shares a name with an earlier man of his squad is dropped (the second man), redrawn below
+        seen = []
+        for m in r["players"]:
+            rec = people_by.get(m)
+            if rec is None or m in off:
+                continue
+            nm = (rec["firstName"], rec["lastName"])
+            if gen_fill.is_generated(rec) and "ARG65-02" in rec.get("notes", "") and any(names.same_name(nm, h) for h in seen):
+                off.add(m)
+            else:
+                seen.append(nm)
     if off:
         people[:] = [p for p in people if p["id"] not in off]
         for r in squads:
@@ -128,7 +140,8 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
         for _ in range(need):
             while True:
                 age = rng.randint(gen_fill.MIN_AGE, gen_fill.MAX_AGE)
-                first, last = names.draw(pool, year - age, rng)
+                held = [(people_by[m]["firstName"], people_by[m]["lastName"]) for m in row["players"] if m in people_by]
+                first, last = names.draw_clear(pool, year - age, rng, held, f"{club}|{SEASON}|{seed}")  # FIX-GEN-ALIAS
                 pid = f"{slug(first)}-{slug(last)}-{year - age}"
                 if pid not in taken:
                     break
@@ -140,6 +153,7 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
                             f"strength percentile {p * 100:.1f} (START65-02)."}
             rec["born"] = gen_fill.birth_for(rec, SEASON) or rec["born"]
             people.append(rec)
+            people_by[pid] = rec
             row["players"].append(pid)
             slot = fill_squad.shortest_slot(count)
             count[slot] += 1

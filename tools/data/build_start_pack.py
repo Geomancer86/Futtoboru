@@ -34,6 +34,7 @@ import fa_qualifying  # noqa: E402
 import fill_squad  # noqa: E402
 import gen_fill  # noqa: E402
 import name_pool  # noqa: E402
+name_pool_mod = name_pool  # reuse_generated has a parameter of the same name as the module
 import promote_season  # noqa: E402
 import staging as staging_mod  # noqa: E402
 import validate  # noqa: E402
@@ -225,15 +226,18 @@ def in_pool(person: dict, pool_of=None) -> bool:
 
 
 def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_people: dict, prev_generated: set,
-                    here: set, staged_ids: set, pool_of=None, name_pool: str | None = None) -> dict:
+                    here: set, staged_ids: set, pool_of=None, name_pool: str | None = None, held=()) -> dict:
     """FIX-BUILD-CHURN: up to `need` men the pack's last build generated for `club` (generated, in its squad, in squad
     order, not named by this staging squad or staged people), with their position and rating, to keep instead of a new
     draw. A man whose slot is gone is simply not returned (retire_left_fillers retires him), nor is one whose first or
     last name the current pool no longer holds (FIX-REUSE-POOL: his slot is redrawn, he is retired). ARG-PLAY-8b: a
-    club with a staged `namePool` keeps only men of that pool's country (a pool changed by design redraws)."""
+    club with a staged `namePool` keeps only men of that pool's country (a pool changed by design redraws). FIX-GEN-ALIAS: a man
+    whose name clashes with one of `held` ([(first, last)] of the squad's other men) or with a man kept before him is not
+    kept: he is the second man of a namesake pair, his slot is redrawn clear of the squad and he is retired."""
     old = next((r for r in prev_squads if r.get("club") == club), None) or {}
     now = {p.lower() for p in sq.get("players") or []}
     out = {"people": [], "players": [], "positions": {}, "ratings": {}}
+    held = list(held)
     for pid in old.get("players") or []:
         low = pid.lower()
         if len(out["people"]) >= need:
@@ -242,6 +246,10 @@ def reuse_generated(club: str, need: int, sq: dict, prev_squads: list, prev_peop
             continue
         if not in_pool(prev_people[low], pool_of) or (name_pool and prev_people[low].get("country") != name_pool):
             continue
+        nm = (prev_people[low].get("firstName", ""), prev_people[low].get("lastName", ""))
+        if any(name_pool_mod.same_name(nm, h) for h in held):
+            continue
+        held.append(nm)
         out["people"].append(prev_people[low])
         out["players"].append(pid)
         for k in ("positions", "ratings"):
@@ -268,11 +276,36 @@ def held_to_keep(held: dict, ids_doc, elsewhere: dict) -> list:
             if rid in (numbered.get(kind) or {}) and rid not in (elsewhere.get(kind) or set())]
 
 
+def rename_log_aliases(renames_dir: Path, pack: str) -> dict:
+    """FIX-GEN-ALIAS: {old id: new id} of one pack from the rename logs (docs/data/renames/*.tsv: pack, old id, new id), read
+    in file-name order (a later file wins). An INPUT of the pack's aliases.json, like staging's dedupe.json: the builder never
+    reads the pack's old aliases.json."""
+    out = {}
+    for f in sorted(renames_dir.glob("*.tsv")) if renames_dir.is_dir() else []:
+        for line in f.read_text(encoding="utf-8").splitlines()[1:]:
+            cols = line.split("\t")
+            if len(cols) >= 3 and cols[0] == pack and cols[1] and cols[2] and cols[1] != cols[2]:
+                out[cols[1]] = cols[2]
+    return out
+
+
+def collapse_chains(aliases: dict, loaded: set) -> dict:
+    """Each alias points at the end of its chain (a -> b -> c gives a -> c); one whose end is not a loaded id is dropped."""
+    out = {}
+    for old, t in aliases.items():
+        seen = 0
+        while t in aliases and t not in loaded and seen < 16:
+            t, seen = aliases[t], seen + 1
+        if t in loaded and t != old and old not in loaded:
+            out[old] = t
+    return out
+
+
 def dedupe_aliases(staging: Path, ids_doc, loaded: set, prev_aliases: dict) -> dict:
     """FIX-OLDPACKS (D31): {old id: kept id} for each man the pack numbered that staging's dedupe.json later merged into
     another id (chains followed) now loaded in some pack: the old id becomes an alias (DATA_MODEL "Renaming": it keeps
     its number), so the rebuild neither refuses him as a sourced man who left nor ships two records of one man
-    (1889-90: arthur-worrall-1865-2 -> arthur-worrall-1869, R-726/PM scan dedupes). The pack's own earlier aliases stay."""
+    (1889-90: arthur-worrall-1865-2 -> arthur-worrall-1869, R-726/PM scan dedupes). `prev_aliases` are the rename log's rows (FIX-GEN-ALIAS: never the pack's old aliases.json)."""
     out = dict(prev_aliases or {})
     numbered = (((ids_doc or {}).get("ids") or {}).get("person") or {}) if isinstance(ids_doc, dict) else {}
     pairs = {}
@@ -1070,7 +1103,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
                                   if isinstance(r, dict) and r.get("id")})
     carried = carried_files(out) if out.exists() else {}
     prev_hand = hand_fields(out)
-    prev_alias_doc = (_read(out / "aliases.json") or {}) if out.exists() else {}
+    logged = rename_log_aliases(staging.parent / "renames", pack)  # FIX-GEN-ALIAS: the rename logs, an input; never the old aliases.json
     if out.exists():
         shutil.rmtree(out)
     core = root / "core"
@@ -1313,6 +1346,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     low = thinnest(squads, start, opening_day(season_rec, start))
     squad_floor = gen_fill.squad_target(old_manifest) if "squadTarget" in old_manifest else XI
     generated = []
+    names_of = {r["id"]: (r.get("firstName", ""), r.get("lastName", ""))  # FIX-GEN-ALIAS: the names a filler must stay clear of
+                for r in (_read(staging / "people.json") or []) + added["person"] if isinstance(r, dict) and r.get("id")}
     staged_ids = {r.get("id", "").lower() for r in _read(staging / "people.json") or [] if isinstance(r, dict)}
     for sq in squads:
         for f in STRIP:
@@ -1337,6 +1372,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         # FIX-BUILD-CHURN (D31): the men this builder generated for the club last build keep their slot (same ids, so the
         # name pools can be rebuilt without retiring and redrawing them); only slots beyond them are drawn
         kept = reuse_generated(club, need, sq, prev_squads, prev_people, prev_generated, here, staged_ids,
+                                held=[names_of[p] for p in row["players"] if p in names_of],
                                 name_pool=(_read(staging / "clubs.json") and next((c.get("namePool") for c in _read(staging / "clubs.json") if c.get("id") == club), None)))
         if kept["people"]:
             taken |= {r["id"] for r in kept["people"]}
@@ -1349,7 +1385,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             need -= len(kept["players"])
         if need <= 0:
             continue
-        batch = _fill(row, season, len(row["players"]) + need, staging, taken)
+        batch = _fill(row, season, len(row["players"]) + need, staging, taken,
+                      held_names=[names_of[p] for p in row["players"] if p in names_of] +
+                                 [(r["firstName"], r["lastName"]) for r in kept["people"]])
         for person in batch["people"]:
             taken.add(person["id"])
             person["notes"] = (f"Generated man for {club} {season} (START-89, D65: a start-season squad of at "
@@ -1466,7 +1504,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             merge_capacity_history(g, staged_grounds.get(g["id"]), prev_grounds.get(g["id"]))
         put("grounds.json", sorted(added["ground"], key=lambda r: r["id"]))
     people = sorted(added["person"], key=lambda r: r["id"]) + generated
-    renames = placeholder_people(people, season, prev_alias_doc.get("person") or {},
+    renames = placeholder_people(people, season, logged,
                                  {r.get("id") for q in root.iterdir() if q.is_dir() and q.name != pack
                                   for r in _read(q / "people.json") or [] if isinstance(r, dict)} | {r["id"] for r in people})
     if people:
@@ -1531,12 +1569,15 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         if q.is_dir() and q.name != pack:
             loaded |= {r.get("id") for r in _read(q / "people.json") or [] if isinstance(r, dict)}
             other_aliased |= set(((_read(q / "aliases.json") or {}).get("person") or {}))
-    merged = {o: n for o, n in dedupe_aliases(staging, kept_ids, loaded, prev_alias_doc.get("person")).items() if o not in other_aliased}
-    if renames or merged or any(prev_alias_doc.get(k) for k in validate.KINDS):
-        aliases = {k: dict(prev_alias_doc.get(k) or {}) for k in validate.KINDS}
-        aliases["person"].update(merged)
-        aliases["person"].update(renames)
-        aliases["person"] = dict(sorted(aliases["person"].items()))
+    # FIX-GEN-ALIAS: aliases.json comes from INPUTS only: staging's dedupe rows, the rename logs (docs/data/renames/*.tsv) and
+    # this build's placeholder renames; an entry of the pack's old aliases.json that no input holds is gone on a rebuild
+    merged = {o: n for o, n in dedupe_aliases(staging, kept_ids, loaded, logged).items() if o not in other_aliased}
+    person_aliases = dict(merged)
+    person_aliases.update(renames)
+    person_aliases = collapse_chains(person_aliases, loaded)
+    if person_aliases:
+        aliases = {k: {} for k in validate.KINDS}
+        aliases["person"] = dict(sorted(person_aliases.items()))
         put("aliases.json", aliases)
     for rel, data in sorted(carried.items()):  # FOLD65: hand-added pack files survive the rebuild
         if rel not in files:
@@ -1739,7 +1780,7 @@ _EXTRA_CLUBS = []  # FA-QUAL65: the generated club records of the build in hand 
 fill_squad.name_pool = _name_pool
 
 
-def _fill(sq: dict, season: str, to: int, staging: Path, taken: set) -> dict:
+def _fill(sq: dict, season: str, to: int, staging: Path, taken: set, held_names=()) -> dict:
     """fill_squad.fill on this squad row (a temp staging view holding only it), ids clear of every pack's people."""
     import tempfile
     with tempfile.TemporaryDirectory() as tmp:
@@ -1747,7 +1788,7 @@ def _fill(sq: dict, season: str, to: int, staging: Path, taken: set) -> dict:
         _write(t / "seasons" / season / "squads.json", [sq])
         _write(t / "clubs.json", (_read(staging / "clubs.json") or []) + list(_EXTRA_CLUBS))  # FA-QUAL65: + generated
         _write(t / "people.json", [{"id": i} for i in sorted(taken)])
-        return fill_squad.fill(sq["club"], season, to, FILL_SEED, staging=t)
+        return fill_squad.fill(sq["club"], season, to, FILL_SEED, staging=t, held_names=held_names)
 
 
 def _inherit(core: Path, season: str, name: str) -> list:

@@ -331,7 +331,8 @@ def _refill_one(staging: Path, people: dict, row: dict, club: str, taken: set, c
     lasts = {fa._plain((people.get(m) or {}).get("lastName", "")) for m in row["players"]}
     while True:
         age = rng.randint(gen_fill.MIN_AGE - 2, 33)
-        first, last = names.draw(pool, f65.YEAR - age, rng)
+        held = [(people[m]["firstName"], people[m]["lastName"]) for m in row["players"] if m in people]
+        first, last = names.draw_clear(pool, f65.YEAR - age, rng, held, f"{club}|{SEASON}|twins")  # FIX-GEN-ALIAS
         pid = f"{f65.slug(first)}-{f65.slug(last)}-{f65.YEAR - age}"
         if pid not in taken and fa._plain(last) not in lasts:
             break

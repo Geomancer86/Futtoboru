@@ -8,6 +8,8 @@ sourced man's, compared ignoring case) is re-drawn. A country without a pool use
 from __future__ import annotations
 
 import json
+import random
+import sys
 from functools import lru_cache
 from pathlib import Path
 
@@ -76,3 +78,28 @@ def flat_lists(country: str, year: int, names: Path = NAMES) -> tuple[list, list
     firsts = [n for n, w in d["firstNames"].items() for _ in range(w)]
     lasts = [n for n, w in d["lastNames"].items() for _ in range(w)]
     return firsts, lasts
+
+
+# --- FIX-GEN-ALIAS: a filler never takes a name the club's squad already holds -----------------------------------
+def same_name(a: tuple, b: tuple) -> bool:
+    """The squad-namesake guard's rule (test_squad_namesakes.same_first): one surname and first names that are one name or a
+    nickname pair (Jim/Jimmy, Mick/Mike)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import test_squad_namesakes as guard
+    return guard._plain(a[1]) == guard._plain(b[1]) and guard.same_first(a[0], b[0])
+
+
+def draw_clear(pool: dict, birth_year: int, rng, held, key: str) -> tuple[str, str]:
+    """draw(), then, only when the name clashes with a man in `held` ([(first, last)] of the squad so far), a re-draw by
+    this rule: a side generator seeded by (key, the clashing name, birth year) draws until clear. The caller's own `rng` is
+    consumed exactly as without the check, so every other man of the club keeps his draw (and his id). Deterministic."""
+    first, last = draw(pool, birth_year, rng)
+    held = list(held)
+    if not any(same_name((first, last), h) for h in held):
+        return first, last
+    side = random.Random(f"fill_redraw|{key}|{first}|{last}|{birth_year}")
+    for _ in range(10000):
+        f2, l2 = draw(pool, birth_year, side)
+        if not any(same_name((f2, l2), h) for h in held):
+            return f2, l2
+    raise SystemExit(f"no name clear of the squad for {key}")

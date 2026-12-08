@@ -7,8 +7,8 @@ YYYY-MM-DD birth on a record that is neither `generated` nor `placeholder`), or 
 Gabriel: merge into one record (dedupe row + alias, number kept), refill the freed slot with a generated filler of the
 club's band (fill_sq6566_squads.TWINS), never silenced here.
 
-Two GENERATED fillers drawn the same name by the name pool (different invented men with different birth years: 24 pairs in
-START-89 / ARG65-02 fillers) are not one man: `generated_namesakes` lists them for the report, the guard does not fail on them.
+Two GENERATED fillers with one name also fail (FIX-GEN-ALIAS): the generators draw clear of their squad (name_pool.draw_clear),
+there is no allowlist for generated men. Redraw the second man (fill_arg65 / a pack rebuild), never allowlist him.
 
     python tools/data/test_squad_namesakes.py     # lists every flagged pair per pack
 """
@@ -136,6 +136,15 @@ def _allow() -> list:
     return list(d.get("pairs", [])) + list(d.get("pending", []))
 
 
+def test_no_generated_namesakes_in_a_squad():
+    """FIX-GEN-ALIAS: no allowlist applies to two generated men."""
+    bad = {}
+    for pack in PACKS:
+        people, squads = load_pack(pack)
+        bad[pack] = flagged(people, squads, [], True)
+    assert not any(bad.values()), "two generated fillers with one name (redraw the second): " + json.dumps(bad)
+
+
 def test_allowlist_pairs_carry_sources():
     for x in _allow():
         assert len(x["ids"]) == 2 and x["sources"] and x["why"], x
@@ -154,6 +163,21 @@ def test_same_first_covers_the_nickname_pairs():
     assert same_first("Jim", "Jimmy") and same_first("Bill", "Willie") and same_first("Pepe", "José") and same_first("Pancho", "Francisco")
     assert same_first("Alec", "Alexander") and same_first("Mick", "Michael") and same_first("Ian", "Iain")
     assert not same_first("Jim", "John") and not same_first("Pedro", "Pablo")
+
+
+def test_draw_clear_never_returns_a_held_name():
+    import random
+    sys.path.insert(0, str(HERE))
+    import name_pool
+    pool = name_pool.load("england")
+    for seed in range(40):
+        rng = random.Random(seed)
+        first, last = name_pool.draw(pool, 1942, random.Random(seed))
+        held = [(first, last)]
+        got = name_pool.draw_clear(pool, 1942, rng, held, "t")
+        assert not name_pool.same_name(got, held[0])
+        again = name_pool.draw_clear(pool, 1942, random.Random(seed), held, "t")
+        assert got == again  # deterministic
 
 
 def test_flagged_rules():

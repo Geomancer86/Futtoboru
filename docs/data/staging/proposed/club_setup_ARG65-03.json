@@ -12,13 +12,15 @@
         "https://www.rsssf.org/tablesa/arg65.html"
       ]
     },
-    "president": "anibal-garcia-1919",
+    "president": "juan-bautista-molinari-1901",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1962",
+      "to": "1966",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://en.wikipedia.org/wiki/Argentinos_Juniors"
+      ],
+      "confidence": "single-source"
     },
     "ground": "argentinos-juniors-ground",
     "capacity": 31500,
@@ -48,13 +50,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "fermin-ayala-1922",
+    "president": "juan-carlos-fontela-1900",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1963",
+      "to": "1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield"
+      ],
+      "confidence": "single-source"
     },
     "ground": "banfield-athletic-club-ground",
     "capacity": 53000,
@@ -125,13 +129,15 @@
       ],
       "confidence": "probable"
     },
-    "president": "bartolome-pellegrini-1900",
+    "president": "pedro-m-belloni-1917",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965",
+      "to": "1966",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://en.wikipedia.org/wiki/Chacarita_Juniors"
+      ],
+      "confidence": "single-source"
     },
     "ground": "chacarita-juniors-ground",
     "capacity": 28000,
@@ -161,13 +167,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "raul-alberto-costa-1901",
+    "president": "leon-kolbowski-1900",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1959",
+      "to": "1968",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Club_Atlético_Atlanta"
+      ],
+      "confidence": "single-source"
     },
     "ground": "club-atletico-atlanta-ground",
     "capacity": 32000,
@@ -197,13 +205,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "atilio-barrionuevo-1912",
+    "president": "carmelo-jose-marotta-1914",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1967",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://primeradivision.com.ar/club-atletico-huracan/"
+      ],
+      "confidence": "single-source"
     },
     "ground": "club-atletico-huracan-ground",
     "capacity": 52000,
@@ -271,13 +281,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "rodolfo-schmidt-1906",
+    "president": "antonio-rotili-1920",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1967",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Club_Atlético_Lanús"
+      ],
+      "confidence": "single-source"
     },
     "ground": "club-atletico-lanus-ground",
     "capacity": 29500,
@@ -345,13 +357,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "aldo-palumbo-1921",
+    "president": "santiago-leyden-1920",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1964",
+      "to": "1993",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://en.wikipedia.org/wiki/Ferro_Carril_Oeste"
+      ],
+      "confidence": "single-source"
     },
     "ground": "ferro-carril-oeste-ground",
     "capacity": 57000,
@@ -456,13 +470,15 @@
       ],
       "confidence": "single-source"
     },
-    "president": "juan-carlos-montenegro-1918",
+    "president": "luis-julio-brennan-1909",
     "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1960",
+      "to": "1967",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://es.wikipedia.org/wiki/Club_Atlético_Platense"
+      ],
+      "confidence": "single-source"
     },
     "ground": "platense-ground",
     "capacity": 49000,
