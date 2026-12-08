@@ -1,0 +1,91 @@
+{
+ "id": "1900",
+ "name": "Testland 1900",
+ "description": "DC-01 fictional season: a career may start here.",
+ "start": "1900-01-01T04:00:00",
+ "sources": [
+  "fictional: DC-01 test data"
+ ],
+ "countries": [
+  "testland"
+ ],
+ "editions": [
+  {
+   "id": "testland-league-1900",
+   "competition": "testland-league",
+   "name": "1900 Testland League",
+   "participants": [
+    "testland-ashby",
+    "testland-barlow",
+    "testland-crook",
+    "testland-dixon"
+   ],
+   "sources": [
+    "fictional: DC-01 test data"
+   ],
+   "notes": "fictional"
+  },
+  {
+   "id": "testland-league-two-1900",
+   "competition": "testland-league-two",
+   "name": "1900 Testland League Two",
+   "participants": [
+    "testland-eccles",
+    "testland-fenton",
+    "testland-gill",
+    "testland-hulme"
+   ],
+   "sources": [
+    "fictional: DC-01 test data"
+   ],
+   "notes": "fictional"
+  },
+  {
+   "id": "testland-cup-1900",
+   "competition": "testland-cup",
+   "name": "1900 Testland Cup",
+   "participants": [
+    "testland-ashby",
+    "testland-barlow",
+    "testland-crook",
+    "testland-dixon",
+    "testland-eccles",
+    "testland-fenton",
+    "testland-gill",
+    "testland-hulme"
+   ],
+   "sources": [
+    "fictional: DC-01 test data"
+   ],
+   "notes": "fictional"
+  }
+ ],
+ "countryCalendars": [
+  {
+   "country": "testland",
+   "inverted": true,
+   "rollover": "01-01",
+   "league": {
+    "opens": {
+     "onOrAfter": "03-01",
+     "weekday": "saturday",
+     "confidence": "placeholder",
+     "source": "fictional: DC-01 test data",
+     "notes": "fictional"
+    },
+    "closes": {
+     "onOrBefore": "06-30",
+     "weekday": "saturday",
+     "confidence": "placeholder",
+     "source": "fictional: DC-01 test data",
+     "notes": "fictional"
+    },
+    "sources": [
+     "fictional: DC-01 test data"
+    ],
+    "notes": "fictional"
+   },
+   "notes": "calendar-year season"
+  }
+ ]
+}

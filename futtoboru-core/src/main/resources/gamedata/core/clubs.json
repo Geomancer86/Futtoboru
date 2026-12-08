@@ -646,6 +646,31 @@
     ],
     "sources": [
       "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+    ],
+    "nameHistory": [
+      {
+        "name": "Small Heath",
+        "from": 1888,
+        "to": 1905,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+        ]
+      },
+      {
+        "name": "Birmingham",
+        "from": 1905,
+        "to": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+        ]
+      },
+      {
+        "name": "Birmingham City",
+        "from": 1945,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+        ]
+      }
     ]
   },
   {

@@ -122,8 +122,8 @@ public final class Inflation {
         if (OFF.equals(m) || toSeason == fromSeason) {
             return 1.0;
         }
-        double a = t.level(PriceIndex.UK, seasonDay(fromSeason), DEFAULT_CURRENCY);
-        double b = t.level(PriceIndex.UK, seasonDay(toSeason), DEFAULT_CURRENCY);
+        double a = t.level(PriceIndex.reference(), seasonDay(fromSeason), DEFAULT_CURRENCY);
+        double b = t.level(PriceIndex.reference(), seasonDay(toSeason), DEFAULT_CURRENCY);
         if (!(a > 0) || !(b > 0)) {
             return 1.0;
         }
@@ -156,10 +156,10 @@ public final class Inflation {
     /** The country whose price series counts a money: the UK for pounds, else the first series kept in it. */
     static String countryOf(PriceIndex.Table t, String currency) {
         if (DEFAULT_CURRENCY.equals(currency)) {
-            return PriceIndex.UK;
+            return PriceIndex.reference();
         }
         String country = t.countryKeeping(currency);
-        return country != null ? country : PriceIndex.UK;
+        return country != null ? country : PriceIndex.reference();
     }
 
     private static LocalDate seasonDay(int season) {

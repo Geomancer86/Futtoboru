@@ -172,8 +172,8 @@ public final class RecruitmentData {
 
     /**
      * ECO-11: the wage band of a standing on that day in {@code countryId}: that country's own bands (in its money)
-     * when it has one covering the day, else the bands of no country (England's, in pounds); that standing first, else
-     * {@code any}; or null.
+     * when it has one covering the day, else the default country's (DC-03b: the one the data flags, England's in the
+     * shipped data; its bands carry their country like any other's); that standing first, else {@code any}; or null.
      */
     public WageRecord band(String standing, LocalDate day, String countryId) {
         if (countryId != null) {
@@ -182,7 +182,7 @@ public final class RecruitmentData {
                 return own;
             }
         }
-        return band(standing, day, null, false);
+        return band(standing, day, com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault(), true);
     }
 
     /** ECO-11: the country's own wage cap on that day (a {@code cap} record), or null */
@@ -198,10 +198,10 @@ public final class RecruitmentData {
         return null;
     }
 
-    private WageRecord band(String standing, LocalDate day, String countryId, boolean own) {
+    private WageRecord band(String standing, LocalDate day, String countryId, boolean unused) {
         WageRecord any = null;
         for (WageRecord w : wages) {
-            if (w.isBand() && !w.isCap() && java.util.Objects.equals(w.getCountryId(), own ? countryId : null)
+            if (w.isBand() && !w.isCap() && java.util.Objects.equals(w.getCountryId(), countryId)
                     && w.covers(day)) {
                 if (w.getStanding().equals(standing)) {
                     return w;

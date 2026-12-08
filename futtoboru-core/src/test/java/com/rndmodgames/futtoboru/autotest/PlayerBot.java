@@ -215,7 +215,12 @@ public final class PlayerBot {
     /** LD-14: as {@link #newGame(long, Strategy)}, starting in the season of that data id ("1893-94") */
     public static PlayerBot newGame(long seed, Strategy strategy, String seasonDataId) {
         Futtoboru app = new Futtoboru(seed);
-        app.prepareNewGame();
+        if ("1888-89".equals(seasonDataId)) {
+            app.prepareNewGame();
+        } else {
+            // the database is built for one start season (pack.json startSeasons), as New Game's season step does
+            app.prepareNewGame(null, seasonDataId);
+        }
 
         Season season = DatabaseLoader.getInstance().getSeasonByDataId(seasonDataId);
         if (season == null) {
