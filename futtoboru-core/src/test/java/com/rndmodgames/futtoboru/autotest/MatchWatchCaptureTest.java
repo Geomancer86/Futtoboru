@@ -22,6 +22,7 @@ import org.junit.jupiter.api.Test;
 
 import com.badlogic.gdx.Gdx;
 import com.badlogic.gdx.graphics.GL20;
+import com.badlogic.gdx.math.Rectangle;
 import com.badlogic.gdx.math.Vector2;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Group;
@@ -158,6 +159,7 @@ class MatchWatchCaptureTest extends BaseTest {
         view.skipIntro();
         frames(view, 30);
         written.addAll(capture(view, stage, live, "1_kickoff", header));
+        assertReplayIncident(view, live);
         // MATCH-UX-7: a long headline (the real goal comes with the half-time panel up, which hides it) at every size
         Object head = field(view, "headline");
         java.lang.reflect.Method show = head.getClass().getDeclaredMethod("show", String.class, double.class);
@@ -338,6 +340,7 @@ class MatchWatchCaptureTest extends BaseTest {
             out.append("# depth class name [x,y w x h] visible text\n");
             dump(stage.getRoot(), 0, true, out);
             assertFits(view, stage, moment + " " + size[0] + "x" + size[1]);
+            assertStageSound(view, stage, moment + " " + size[0] + "x" + size[1]);
             String name = moment + "_" + size[0] + "x" + size[1] + ".txt";
             Files.writeString(OUT.resolve(name), out.toString(), StandardCharsets.UTF_8);
             names.add(name);
@@ -409,6 +412,124 @@ class MatchWatchCaptureTest extends BaseTest {
             Vector2 lo = stats.localToStageCoordinates(new Vector2(0, 0));
             assertTrue(lo.x >= -0.5f && lo.x + stats.getWidth() <= colX + 0.5f && lo.y >= -0.5f
                     && lo.y + stats.getHeight() <= h + 0.5f, where + ": the stats panel outside the window over the pitch: " + lo + " " + stats.getWidth() + "x" + stats.getHeight() + " window " + w + "x" + h);
+        }
+    }
+
+    /** MATCH-UX-12: an incident tick still in the ring replays (a goal row's click is this call); a tick long gone does not */
+    private static void assertReplayIncident(MatchWatchView view, EcsMatchEngine.Live live)
+            throws ReflectiveOperationException {
+        frames(view, 1500); // 50 s of play: the ring (the last 20 s) no longer reaches back to the first tick
+        assertTrue(!view.replayIncident(-1), "a negative tick starts nothing");
+        if (view.replaying()) {
+            view.toggleReplay();
+        }
+        // the test steps the engine itself, so the viewer's ring may start after the goal: then a tick inside the ring stands in
+        com.rndmodgames.futtoboru.match.ecs.view.ReplayBuffer ring = ((com.rndmodgames.futtoboru.match.ecs.view.MatchViewer) field(
+                view, "viewer")).recorder();
+        assertTrue(ring.size() >= 2, "the ring holds frames");
+        long inRing = ring.tickAt(ring.size() / 2);
+        assertTrue(view.replayIncident(inRing), "an incident tick in the ring replays (ring " + ring.size() + " frames, from "
+                + ring.tickAt(0) + ", replaying " + view.replaying() + ", skipping " + view.skipping() + ")");
+        assertTrue(view.replaying(), "the replay runs");
+        view.toggleReplay();
+        assertTrue(!view.replaying(), "the replay ends");
+        assertTrue(ring.tickAt(0) > 1, "the ring has moved on, from " + ring.tickAt(0));
+        assertTrue(!view.replayIncident(ring.tickAt(0) - 1), "an expired tick (gone from the ring, never kept) starts nothing");
+        frames(view, 3);
+    }
+
+    /** the top-level panels of the screen that may never overlap one another */
+    private static final String[] PANELS = { "scoreboard", "strip", "headlineLabel", "transportBar", "dock" };
+    /** modal overlays: they may lie over the panels, but never outside the window */
+    private static final String[] MODALS = { "statsPanel", "pauseMenu", "ordersPop", "keysOverlay", "sheetsOverlay" };
+
+    /**
+     * MATCH-UX-12: one generic guard at every captured moment and size. Every visible button and label with a size lies
+     * inside the window; the dock's widgets inside the dock; no two top-level panels overlap (a modal overlay may lie
+     * over them). Widgets inside a scroll pane are clipped by it and are not tested one by one; the pane itself is.
+     */
+    private static void assertStageSound(MatchWatchView view, Stage stage, String where) throws ReflectiveOperationException {
+        List<String> bad = new ArrayList<>();
+        float w = stage.getWidth();
+        float h = stage.getHeight();
+        List<Actor> all = new ArrayList<>();
+        controls(stage.getRoot(), true, all);
+        for (Actor a : all) {
+            Rectangle r = bounds(a);
+            if (r.x < -0.5f || r.y < -0.5f || r.x + r.width > w + 0.5f || r.y + r.height > h + 0.5f) {
+                bad.add(where + ": " + describe(a) + " outside the window " + r + " window " + w + "x" + h);
+            }
+        }
+        Actor dock = (Actor) field(view, "dock");
+        if (shownChain(dock)) {
+            Rectangle d = bounds(dock);
+            List<Actor> kids = new ArrayList<>();
+            controls(dock, true, kids);
+            for (Actor a : kids) {
+                Rectangle r = bounds(a);
+                if (r.x < d.x - 0.5f || r.y < d.y - 0.5f || r.x + r.width > d.x + d.width + 0.5f
+                        || r.y + r.height > d.y + d.height + 0.5f) {
+                    bad.add(where + ": " + describe(a) + " outside the dock " + r + " dock " + d);
+                }
+            }
+        }
+        List<String> shown = new ArrayList<>();
+        List<Rectangle> rects = new ArrayList<>();
+        for (String name : PANELS) {
+            Actor a = (Actor) field(view, name);
+            if (a != null && a.getStage() != null && shownChain(a) && a.getWidth() > 0 && a.getHeight() > 0) {
+                shown.add(name);
+                rects.add(bounds(a));
+            }
+        }
+        for (int i = 0; i < rects.size(); i++) {
+            for (int j = i + 1; j < rects.size(); j++) {
+                Rectangle a = rects.get(i);
+                Rectangle b = rects.get(j);
+                float ox = Math.min(a.x + a.width, b.x + b.width) - Math.max(a.x, b.x);
+                float oy = Math.min(a.y + a.height, b.y + b.height) - Math.max(a.y, b.y);
+                if (ox > 1f && oy > 1f) {
+                    bad.add(where + ": panels " + shown.get(i) + " " + a + " and " + shown.get(j) + " " + b + " overlap");
+                }
+            }
+        }
+        assertTrue(bad.isEmpty(), String.join("\n", bad));
+    }
+
+    private static Rectangle bounds(Actor a) {
+        Vector2 lo = a.localToStageCoordinates(new Vector2(0, 0));
+        return new Rectangle(lo.x, lo.y, a.getWidth(), a.getHeight());
+    }
+
+    private static boolean shownChain(Actor a) {
+        for (Actor x = a; x != null; x = x.getParent()) {
+            if (!x.isVisible()) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    private static String describe(Actor a) {
+        String text = a instanceof Label ? ((Label) a).getText().toString()
+                : a instanceof TextButton ? ((TextButton) a).getText().toString() : "";
+        return a.getClass().getSimpleName() + " '" + a.getName() + "' \"" + text + "\"";
+    }
+
+    /** visible buttons, labels and scroll panes with a size; not looking inside buttons or scroll panes */
+    private static void controls(Actor a, boolean parentShown, List<Actor> out) {
+        boolean shown = parentShown && a.isVisible();
+        if (!shown) {
+            return;
+        }
+        boolean pane = a instanceof com.badlogic.gdx.scenes.scene2d.ui.ScrollPane;
+        if ((a instanceof Label || a instanceof TextButton || pane) && a.getWidth() > 0 && a.getHeight() > 0) {
+            out.add(a);
+        }
+        if (a instanceof Group && !(a instanceof TextButton) && !pane) {
+            for (Actor c : ((Group) a).getChildren()) {
+                controls(c, shown, out);
+            }
         }
     }
 
