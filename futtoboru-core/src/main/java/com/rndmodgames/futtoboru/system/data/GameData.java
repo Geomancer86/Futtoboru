@@ -822,6 +822,7 @@ public class GameData {
                 "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "exitAllowed", "enum:exit_allowed",
                 "exitAge", "int", "outsideFifa", "bool", "foreignOnField", "int", "professionalLevels", "int",
                 "defectorBarMonths", "int", // TRF-15
+                "default", "bool", // DC-03b: the one default market (a country without a row reads it)
                 "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person

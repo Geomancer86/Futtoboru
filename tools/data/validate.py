@@ -771,6 +771,8 @@ SPECS = {
                         # TRF-10: may a man of this body sign abroad (AGE with exitAge); a body outside FIFA
                         "exitAllowed": ("enum:exit_allowed", False), "exitAge": ("int", False),
                         "outsideFifa": ("bool", False),
+                        # DC-03b: the one default market, read by a country without a row of its own
+                        "default": ("bool", False),
                         # TRF-12: the most foreign players a club may field in one team sheet (absent = no limit)
                         "foreignOnField": ("int", False),
                         # TRF-13: how deep professionalism reaches while two bodies run the game (absent = 0, all)
@@ -2695,8 +2697,9 @@ def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
         deadline = r.get("deadline")
         if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
             rep.error(f"{w}.deadline", "must be MM-DD")
-    if data and "england" not in countries:
-        rep.error(where, "`england` (the default market) has no row")
+    defaults = [r for r, _w in recs(data, where) if r.get("default")]
+    if data and len(defaults) != 1:  # DC-03b: the default market is data, not a country name in the code
+        rep.error(where, f"exactly one row must carry `default: true` (the default market), found {len(defaults)}")
 
 
 def check_currency_rules(rec: dict, spec_name: str, where: str, rep: Report):
