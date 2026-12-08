@@ -73,14 +73,36 @@ class ViewerShotRegressionTest {
         // VIEW-65: the same pitch in 1955 and 1965 (white ball, numbers, V-necks, concrete and cantilever stands)
         SCENES.put("era-1955-dusk", new double[] { Surface.WET.ordinal(), 0.20 });
         SCENES.put("era-1965-noon", new double[] { Surface.DRY.ordinal(), 0.0 });
+        // VIEW-SHOTS-ERA: scenes that carry a real AtmosphereContext, so the era-gated effects are in a screenshot
+        SCENES.put("era-1889-dec-dusk", new double[] { Surface.WET.ordinal(), 0.20 });
+        SCENES.put("era-1895-gala", new double[] { Surface.DRY.ordinal(), 0.0 });
+        SCENES.put("era-1965-noon-ctx", new double[] { Surface.DRY.ordinal(), 0.0 });
     }
+    /** VIEW-SHOTS-ERA: the England context of each scene that has one (the era table is the shipped core one). */
+    static final Map<String, AtmosphereContext> CONTEXTS = new LinkedHashMap<>();
+    static {
+        // 1890-12-20 (a Saturday), 15:00 kick-off: past the 1889 darkness law, the light goes during the match
+        CONTEXTS.put("era-1889-dec-dusk", AtmosphereContext.plain(java.time.LocalDate.of(1890, 12, 20),
+                java.time.LocalTime.of(15, 0), "england", "league"));
+        // 1895-12-14 (a Saturday): a gala friendly with the lamp plan of an exhibition night (fireworks follow goals)
+        CONTEXTS.put("era-1895-gala", new AtmosphereContext(java.time.LocalDate.of(1895, 12, 14),
+                java.time.LocalTime.of(15, 0), "england", java.util.Set.of("friendly", "gala", "exhibition"), "deepdale",
+                new com.rndmodgames.futtoboru.data.ExhibitionPlan("wells-light", 14, 800), "gala", "band-and-display"));
+        CONTEXTS.put("era-1965-noon-ctx", AtmosphereContext.plain(java.time.LocalDate.of(1965, 4, 10),
+                java.time.LocalTime.of(12, 0), "england", "league"));
+    }
+    /** VIEW-SHOTS-ERA: scenes drawn at a ground with its own stands (the ground id of the descriptor). */
+    static final Map<String, String> GROUNDS = Map.of("era-1965-noon-ctx", "deepdale", "era-1895-gala", "deepdale");
     /** VIEW-65: scenes with a dated look; the others keep the 1888 one. */
     static final Map<String, EraLook> LOOKS = Map.of("era-1955-dusk",
             EraLook.at(java.time.LocalDate.of(1955, 12, 3), true, true), "era-1965-noon",
+            EraLook.at(java.time.LocalDate.of(1965, 4, 10), true, true), "era-1965-noon-ctx",
             EraLook.at(java.time.LocalDate.of(1965, 4, 10), true, true));
     /** E-21i: scenes with a kick-off get the daylight grade; the others have no date and full light. */
     static final Map<String, LocalDateTime> KICK_OFFS = Map.of("december-dusk", LocalDateTime.of(1888, 12, 22, 16, 0),
-            "era-1955-dusk", LocalDateTime.of(1955, 12, 3, 15, 0));
+            "era-1955-dusk", LocalDateTime.of(1955, 12, 3, 15, 0), "era-1889-dec-dusk",
+            LocalDateTime.of(1890, 12, 20, 15, 0), "era-1895-gala", LocalDateTime.of(1895, 12, 14, 15, 0),
+            "era-1965-noon-ctx", LocalDateTime.of(1965, 4, 10, 12, 0));
 
     @Test
     void scenesAreDeterministicAndMatchTheBaseline() throws IOException {
@@ -160,7 +182,7 @@ class ViewerShotRegressionTest {
                     for (Map.Entry<String, double[]> e : SCENES.entrySet()) {
                         File f = new File(out, run + "/" + e.getKey() + ".png");
                         f.getParentFile().mkdirs();
-                        render(Surface.values()[(int) e.getValue()[0]], e.getValue()[1], KICK_OFFS.get(e.getKey()), LOOKS.getOrDefault(e.getKey(), EraLook.VICTORIAN), f);
+                        render(e.getKey(), Surface.values()[(int) e.getValue()[0]], e.getValue()[1], KICK_OFFS.get(e.getKey()), LOOKS.getOrDefault(e.getKey(), EraLook.VICTORIAN), f);
                     }
                 }
             } catch (Throwable t) {
@@ -170,7 +192,7 @@ class ViewerShotRegressionTest {
             }
         }
 
-        private void render(Surface surface, double wetness, LocalDateTime kickOff, EraLook look, File file) {
+        private void render(String scene, Surface surface, double wetness, LocalDateTime kickOff, EraLook look, File file) {
             long seed = 1888L;
             PitchGeometry pitch = new PitchGeometry(PitchParams.defaults1888());
             MatchWorld world = new MatchWorld(new PhysicsParams(), new UniformPitch(surface, wetness),
@@ -193,10 +215,18 @@ class ViewerShotRegressionTest {
             frame.setCrowdSize(4000);
             frame.setEraLook(look);
             frame.setDaylight(kickOff, Double.NaN, Double.NaN);
+            String ground = GROUNDS.get(scene);
+            if (ground != null) {
+                frame.setStands(GroundStands.shared().layout(ground));
+            }
             SpriteBatch batch = new SpriteBatch(4000);
             frame.setBatch(batch);
             MatchViewer viewer = new MatchViewer(world, frame, new ViewerClock(world.tickSeconds(), 16, 60, 1.0, () -> 0L),
                     new StandInPlayers(world, pitch.halfLength(), pitch.halfWidth()));
+            AtmosphereContext ctx = CONTEXTS.get(scene);
+            if (ctx != null) {
+                viewer.setAtmosphere(ctx, com.rndmodgames.futtoboru.system.data.GameData.loadDefault().atmosphere());
+            }
             viewer.view().viewCamera().setMagnification(2);
             viewer.view().viewCamera().resize(W, H);
             FrameBuffer fbo = new FrameBuffer(Pixmap.Format.RGBA8888, W, H, false);

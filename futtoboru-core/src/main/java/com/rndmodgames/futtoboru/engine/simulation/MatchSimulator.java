@@ -556,6 +556,34 @@ public class MatchSimulator {
         return out;
     }
 
+
+    private static Stadium groundOf(Match match, Club homeClub, boolean neutral) {
+        Stadium ground = neutral ? DatabaseLoader.getInstance().getGroundByDataId(match.getVenue()) : null;
+        if (ground == null || ground.getCapacity() == null) {
+            ground = homeClub.getStadium();
+        }
+        return ground;
+    }
+
+    /** The gate of a match: 60-90% of the capacity by the day's {@code draw} (0-1), times the crowd factors. */
+    public static int gateFor(int capacity, double draw, double leagueFactor, double groundFactor) {
+        return (int) (capacity * (0.6 + draw * 0.3) * leagueFactor * groundFactor);
+    }
+
+    /**
+     * MATCH-UX-9: the gate the pre-match card shows before the match is played: the same model as the result with the
+     * middle draw (75%); 0 when the ground has no capacity.
+     */
+    public static int expectedGate(SaveGame currentGame, Match match, Club homeClub) {
+        Stadium ground = groundOf(match, homeClub, NeutralVenues.isNeutral(match));
+        if (ground == null || ground.getCapacity() == null) {
+            return 0;
+        }
+        return gateFor(ground.getCapacity(), 0.5,
+                com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match),
+                com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match));
+    }
+
     /** Step 3 (single thread, in the day's order): writes the outcome and the gate on the match. */
     public void apply(Prepared p, MatchOutcome outcome) {
         Match match = p.match;
@@ -652,17 +680,12 @@ public class MatchSimulator {
         match.setSeed(root.fork("match:" + matchKey).getSeed());
 
         // Calculate attendance (simple: based on the capacity of the ground played at, P2-14: a neutral venue)
-        Stadium ground = neutral ? DatabaseLoader.getInstance().getGroundByDataId(match.getVenue()) : null;
-        if (ground == null || ground.getCapacity() == null) {
-            ground = homeClub.getStadium();
-        }
+        Stadium ground = groundOf(match, homeClub, neutral);
         if (ground != null && ground.getCapacity() != null) {
             // 60-90% attendance for v1.0
-            int capacity = ground.getCapacity();
-            int attendance = (int)(capacity * (0.6 + gate.nextDouble() * 0.3)
-                    * com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match) // ALL-01e
-                    * com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match)); // WEATHER-01
-            match.setAttendance(attendance);
+            match.setAttendance(gateFor(ground.getCapacity(), gate.nextDouble(),
+                    com.rndmodgames.futtoboru.engine.finances.LeagueGate.crowdFactor(currentGame, match), // ALL-01e
+                    com.rndmodgames.futtoboru.engine.temporal.GroundCalls.crowdFactor(match))); // WEATHER-01
         } else {
             // Default attendance if no stadium data
             match.setAttendance(1000 + gate.nextInt(4000)); // 1000-5000

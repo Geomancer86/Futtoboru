@@ -35,6 +35,14 @@ public class ClubEconomy {
     private String confidence;
     private List<String> sources = List.of();
     private double[] admissionSteps = { 2, 3, 4, 6 };
+    /**
+     * CAL-GATE65b (placeholder, D30): the League crowd curve on a club's own members' money: a club with {@code m}
+     * pounds a year draws {@code leagueCrowdScale * m ^ leagueCrowdPull} at a League match, times its division's
+     * {@code leagueCrowdLevels} factor (level 1 first; 1 past the list). 0 = no curve: the ground's share stands.
+     */
+    private double leagueCrowdScale;
+    private double leagueCrowdPull;
+    private double[] leagueCrowdLevels = {};
 
     /**
      * The built-in economy of a game without game data (unit tests that build their own clubs): the figures the game
@@ -78,6 +86,9 @@ public class ClubEconomy {
         e.confidence = confidence;
         e.sources = sources;
         e.admissionSteps = admissionSteps.clone();
+        e.leagueCrowdScale = leagueCrowdScale;
+        e.leagueCrowdPull = leagueCrowdPull;
+        e.leagueCrowdLevels = leagueCrowdLevels.clone();
         return e;
     }
 
@@ -120,6 +131,24 @@ public class ClubEconomy {
             java.util.Arrays.sort(sorted);
             this.admissionSteps = sorted;
         }
+    }
+
+    /**
+     * CAL-GATE65b: the crowd a League match of a club with {@code members} pounds a year of members' money draws in a
+     * division of {@code level} (1 = top); 0 when this row has no crowd curve or the club no members' money.
+     */
+    public double leagueCrowd(BigDecimal members, int level) {
+        if (leagueCrowdScale <= 0 || members == null || members.signum() <= 0) {
+            return 0;
+        }
+        double factor = level >= 1 && level <= leagueCrowdLevels.length ? leagueCrowdLevels[level - 1] : 1.0;
+        return leagueCrowdScale * Math.pow(members.doubleValue(), leagueCrowdPull) * factor;
+    }
+
+    public void setLeagueCrowd(double scale, double pull, double[] levels) {
+        this.leagueCrowdScale = scale;
+        this.leagueCrowdPull = pull;
+        this.leagueCrowdLevels = levels != null ? levels.clone() : new double[0];
     }
 
     /** The data price for {@code matchType}, in pence */

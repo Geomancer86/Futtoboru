@@ -546,7 +546,7 @@ public final class TrialMatches {
 
     /** @return true when the season's trial match draws a gate (from {@link #GATE_FLAG}) */
     public static boolean hasGate(int season) {
-        return com.rndmodgames.futtoboru.engine.era.EraRules.on(java.time.LocalDate.of(season, 1, 1), null, GATE_FLAG);
+        return com.rndmodgames.futtoboru.engine.era.EraRules.on(java.time.LocalDate.ofYearDay(season, 1), null, GATE_FLAG);
     }
 
     /**

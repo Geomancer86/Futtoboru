@@ -211,7 +211,14 @@ public final class WeeklyPaper {
     private static boolean due(SaveGame game, LocalDate monday) {
         return game != null && monday != null && monday.getDayOfWeek() == DayOfWeek.MONDAY
                 && game.getCurrentClub() != null
-                && (!ContractCalendar.isCloseSeason(monday) || trialPlayedIn(game, monday.minusDays(7), monday));
+                && (!ContractCalendar.isCloseSeason(monday) || trialPlayedIn(game, monday.minusDays(7), monday)
+                        || worldCupRound(game, monday.minusDays(7), monday));
+    }
+
+    /** H-14a: true when a round of the 1966 World Cup ended in [from, monday): the summer paper prints it. */
+    private static boolean worldCupRound(SaveGame game, LocalDate from, LocalDate monday) {
+        return com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.roundEndedIn(
+                game.getSeed() == null ? 0L : game.getSeed(), from, monday);
     }
 
     /** TS-02b: true when a trial match was played in [from, monday): the August paper then prints its lines. */
@@ -284,11 +291,15 @@ public final class WeeklyPaper {
         LocalDate from = monday.minusDays(7);
         List<String> trial = trialLines(from);
         if (ContractCalendar.isCloseSeason(monday)) { // TS-02b: the August trials are the whole of a summer number
-            if (trial.isEmpty()) {
+            boolean cup = worldCupRound(game, from, monday);
+            if (trial.isEmpty() && !cup) {
                 return null;
             }
             StringBuilder summer = new StringBuilder();
-            trialSection(summer, trial);
+            if (!trial.isEmpty()) {
+                trialSection(summer, trial);
+            }
+            worldCup(summer, from);
             return issue(summer.toString());
         }
         List<League> leagues = leaguesOf(own);
@@ -328,8 +339,10 @@ public final class WeeklyPaper {
         gates(out, week);
         committee(out, own);
         elsewhere(out, own, week, facts, from);
+        transfers(out, from);
         authority(out, from);
         abroad(out, from);
+        worldCup(out, from);
         return issue(out.toString());
     }
 
@@ -989,6 +1002,66 @@ public final class WeeklyPaper {
         }
     }
 
+    /** GAPS-1: the most moves between two other clubs the paper prints in a week (placeholder, D30) */
+    public static final int TRANSFER_LINES = 3;
+
+    /**
+     * GAPS-1: the week's moves between two AI clubs (a historical anchor, an open bid, an AI offer: each is a
+     * registration with its old club), the biggest {@link #TRANSFER_LINES} by fee, then lowest man id, one section.
+     * The fee is told in the seller's money; a move with no fee names none. The player's own moves are in letters.
+     */
+    static List<String> transferLines(SaveGame game, LocalDate monday, Function<String, String> text) {
+        return new WeeklyPaper(game, monday, text, Press.FALLBACK, Press.none()).transferLines(monday.minusDays(7));
+    }
+
+    private List<String> transferLines(LocalDate from) {
+        record Move(Registration r, int fee) {
+        }
+        List<Move> picked = new ArrayList<>();
+        for (Registration r : game.getRegistrations()) {
+            if (r == null || r.getFromClub() == null || r.getClub() == null || r.getPlayer() == null
+                    || !Registration.APPROVED.equals(r.getStatus()) || !inWeek(r.getApproval(), from)
+                    || isOwn(r.getClub()) || isOwn(r.getFromClub()) || game.getClubById(r.getClub()) == null
+                    || game.getClubById(r.getFromClub()) == null || playerName(r.getPlayer()) == null) {
+                continue;
+            }
+            int fee = 0;
+            for (com.rndmodgames.futtoboru.data.recruitment.Approach a : game.getApproaches()) {
+                if (a != null && a.getFeePence() != null && r.getPlayer().equals(a.getPlayer())
+                        && r.getClub().equals(a.getClub()) && r.getFromClub().equals(a.getOwnClub())) {
+                    fee = Math.max(fee, a.getFeePence());
+                }
+            }
+            picked.add(new Move(r, fee));
+        }
+        picked.sort(Comparator.comparingInt((Move m) -> -m.fee()).thenComparing(m -> m.r().getPlayer()));
+        List<String> out = new ArrayList<>();
+        for (int i = 0; i < picked.size() && i < TRANSFER_LINES; i++) {
+            Move m = picked.get(i);
+            Club to = game.getClubById(m.r().getClub());
+            Club sold = game.getClubById(m.r().getFromClub());
+            String who = playerName(m.r().getPlayer());
+            out.add(m.fee() > 0
+                    ? t("gaps1_paper_transfer_fee", who, sold.getName(), to.getName(),
+                            com.rndmodgames.futtoboru.engine.recruitment.TransferMoney.sellerText(to, sold, m.fee(),
+                                    m.r().getApproval().toLocalDate()))
+                    : t("gaps1_paper_transfer", who, sold.getName(), to.getName()));
+        }
+        return out;
+    }
+
+    private void transfers(StringBuilder out, LocalDate from) {
+        List<String> lines = transferLines(from);
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "gaps1_paper_transfers");
+        for (String line : lines) {
+            out.append(line).append('\n');
+        }
+    }
+
     /**
      * SCOT-PRO2: one line per Scot settled in the week (his answer came on the approach's due day): gone south to an
      * English AI club, or kept by his Scottish AI club's counter-offer; earliest first, then lowest id, at most
@@ -1499,6 +1572,26 @@ public final class WeeklyPaper {
         }
         out.append('\n');
         section(out, "paper_abroad");
+        for (String line : lines) {
+            out.append(line).append('\n');
+        }
+    }
+
+    /** H-14a: the 1966 World Cup's round news (group tables, quarter-finals, semi-finals, the final). */
+    private void worldCup(StringBuilder out, LocalDate from) {
+        com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.Result cup =
+                com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.of(game.getSeed() == null ? 0L : game.getSeed());
+        List<String> lines = com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.weekLines(cup, from, monday,
+                id -> {
+                    com.rndmodgames.futtoboru.data.Country c = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance()
+                            .getCountryByDataId(id);
+                    return c != null && c.getCommonName() != null ? c.getCommonName() : id;
+                }, text);
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_wc");
         for (String line : lines) {
             out.append(line).append('\n');
         }

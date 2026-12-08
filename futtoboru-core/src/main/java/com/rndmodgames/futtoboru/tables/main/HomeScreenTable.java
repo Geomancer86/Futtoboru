@@ -84,6 +84,11 @@ public class HomeScreenTable extends VisTable {
             // QOL2-U7: three columns and two rows under the desk card, so every widget shows above the fold at 1280x720
             cards.add(businessCard(dashboard)).colspan(3); // QOL-01: the first card, across the columns
             cards.row();
+            VisTable week = managerWeekCard(dashboard); // GP-06: the manager rung only; 1888 keeps its layout
+            if (week != null) {
+                cards.add(week).colspan(3);
+                cards.row();
+            }
             cards.add(fixtureCard(dashboard));
             cards.add(leagueCard(dashboard));
             cards.add(lastResultCard(dashboard));
@@ -154,6 +159,23 @@ public class HomeScreenTable extends VisTable {
         card.add(rows).growX().left();
         card.row();
         return card;
+    }
+
+    /** GP-06: "This week" for a club on the manager's rung (by the rung, no era literal, D80); null on any other */
+    private VisTable managerWeekCard(HomeDashboard dashboard) {
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save.getCurrentClub();
+        if (club == null || dashboard.getDate() == null || !com.rndmodgames.futtoboru.engine.club.ClubRoles
+                .isManager(com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(save, club))) {
+            return null;
+        }
+        HomeDashboard.Fixture next = dashboard.getNextFixture();
+        return new ManagerWeekCard(ManagerWeek.of(save, club, dashboard.getDate().toLocalDate(),
+                next != null ? next.opponent() : null, next != null ? next.daysUntil() : 0), screen -> {
+                    if (menuManager != null) {
+                        menuManager.openMenuEntry(screen);
+                    }
+                });
     }
 
     private static String openLabel(DeskData.Line line) {

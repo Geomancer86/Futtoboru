@@ -73,6 +73,8 @@ public class CompetitionsScreenTable extends VisTable {
     public static final String FOREIGN_ROW_PREFIX = "competitions-foreign-";
 
     /** the names of the filter's buttons and of the country headings, for the headless tests */
+    /** H-14c: the name of the World Cup link, for the headless tests */
+    public static final String WORLD_CUP_LINK = "competitions-world-cup";
     public static final String FILTER_ALL = "competitions-filter-all";
     public static final String FILTER_PREFIX = "competitions-filter-";
     public static final String GROUP_PREFIX = "competitions-group-";
@@ -236,6 +238,29 @@ public class CompetitionsScreenTable extends VisTable {
             addRows(cupTable, shownCups, grouping);
         }
 
+        // GP-12: Europe history, the club's European record and the past finals (once a final is in the past)
+        VisTable europe = europeCard();
+        if (europe != null) {
+            this.add(europe).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        }
+
+        // H-14c: the World Cup, when the tournament is in the game's data
+        com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.Result cup =
+            com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.of(currentGame.getSeed() == null ? 0L : currentGame.getSeed());
+        if (com.rndmodgames.futtoboru.engine.internationals.WorldCupView.offered(cup,
+                currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate())) {
+            this.add(CompetitionUi.heading(LanguageModLoader.getValue("wc_competitions_heading"))).growX()
+                .pad(UiTheme.space("md"), pad, UiTheme.space("xs"), pad).row();
+            com.kotcrab.vis.ui.widget.LinkLabel wc = new com.kotcrab.vis.ui.widget.LinkLabel(LanguageModLoader.getValue("wc_title"));
+            wc.setName(WORLD_CUP_LINK);
+            wc.setListener(url -> {
+                if (menuManager != null) {
+                    menuManager.setActiveMainScreen(GameScreenId.WORLD_CUP);
+                }
+            });
+            this.add(wc).padLeft(pad).left().row();
+        }
+
         // RES-03b: the reserve competitions of the season (second elevens and local sides)
         VisTable reserves = ReserveTableCard.section(currentGame,
             currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null);
@@ -279,6 +304,18 @@ public class CompetitionsScreenTable extends VisTable {
             out.put(league, country);
         }
         return out;
+    }
+
+    /** GP-12: the Europe history card, or null when there is no data or no final before the game's day */
+    private VisTable europeCard() {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        if (db == null || db.getGameData() == null || currentGame.getGameDate() == null) {
+            return null;
+        }
+        List<com.rndmodgames.futtoboru.engine.cup.EuropeHistory.Row> rows =
+            com.rndmodgames.futtoboru.engine.cup.EuropeHistory.rows(db.getGameData().continental(),
+                currentGame.getGameDate().toLocalDate());
+        return EuropeHistoryCard.build(currentGame.getCurrentClub(), rows);
     }
 
     private VisTable foreignCard(String league) {

@@ -167,12 +167,40 @@ public final class ContinentalCompetitions {
     public record NameBlock(String from, int fromStart, String name, String organiser, String confidence) {
     }
 
-    public static final ContinentalCompetitions EMPTY = new ContinentalCompetitions(Map.of());
+    public static final ContinentalCompetitions EMPTY = new ContinentalCompetitions(Map.of(), Map.of());
 
     private final Map<String, Competition> byId;
+    private final Map<String, List<Star>> starsByClub;
 
-    private ContinentalCompetitions(Map<String, Competition> byId) {
+    private ContinentalCompetitions(Map<String, Competition> byId, Map<String, List<Star>> starsByClub) {
         this.byId = byId;
+        this.starsByClub = starsByClub;
+    }
+
+    /**
+     * GP-12: a named man of a foreign entrant's squad (a sourced star), from {@code stars[]} of a continental file.
+     * {@code position} is the {@code Position} constant's name; {@code from} the first edition (season key) the man is
+     * with the club; {@code confidence} how sure the record is (the rest of a squad is generated).
+     */
+    public record Star(String club, String from, String name, String lastname, String position, LocalDate born,
+            String confidence) {
+    }
+
+    /** GP-12: the club's named stars from edition {@code key} on (empty: none sourced, the squad is all generated). */
+    public List<Star> stars(String club, String key) {
+        List<Star> out = new ArrayList<>();
+        int start = key == null ? Integer.MAX_VALUE : ContinentalSeasonKeys.startYear(key);
+        for (Star s : starsByClub.getOrDefault(club, List.of())) {
+            if (ContinentalSeasonKeys.startYear(s.from()) <= start) {
+                out.add(s);
+            }
+        }
+        return out;
+    }
+
+    /** GP-12: the club ids that have named stars. */
+    public java.util.Set<String> starClubs() {
+        return starsByClub.keySet();
     }
 
     /** Every competition, in load order (a replaced one keeps its first place). */
@@ -203,11 +231,28 @@ public final class ContinentalCompetitions {
     /** Parses the continental files in load order; throws on a malformed file (GameData reports it). */
     public static ContinentalCompetitions parse(List<String> files) {
         Map<String, Competition> out = new LinkedHashMap<>();
+        Map<String, List<Star>> stars = new LinkedHashMap<>();
         for (String text : files) {
-            Competition c = competition(new JsonReader().parse(text));
+            JsonValue root = new JsonReader().parse(text);
+            Competition c = competition(root);
             out.put(c.id(), c);
+            readStars(root.get("stars"), stars);
         }
-        return new ContinentalCompetitions(Collections.unmodifiableMap(out));
+        return new ContinentalCompetitions(Collections.unmodifiableMap(out), Collections.unmodifiableMap(stars));
+    }
+
+    /** GP-12: {@code stars[]}: {@code {club, from, confidence, players: [{name, lastname, position, born}]}}. */
+    private static void readStars(JsonValue list, Map<String, List<Star>> into) {
+        for (JsonValue b = list == null ? null : list.child; b != null; b = b.next) {
+            String club = b.getString("club");
+            String from = b.getString("from");
+            JsonValue players = b.get("players");
+            for (JsonValue p = players == null ? null : players.child; p != null; p = p.next) {
+                into.computeIfAbsent(club, k -> new ArrayList<>()).add(new Star(club, from, p.getString("name"),
+                        p.getString("lastname"), p.getString("position"), LocalDate.parse(p.getString("born")),
+                        b.getString("confidence", null)));
+            }
+        }
     }
 
     private static Competition competition(JsonValue v) {

@@ -56,6 +56,7 @@ public class Message implements Serializable {
     private String handledVerdict;   // DEL-01d: how his answer turned out (DelegateTrust outcome code), null until judged
     private Boolean handledByPolicy; // CAREER-04a: answered under a standing desk policy (not handed over by hand), null otherwise
     private String craftNote;        // CAREER-04a: what the secretary learned of it: null not yet, "done", or "await:<practice>"
+    private Boolean isPushing;  // GP-10: the week's digest carries the trainer's pushing-for-a-place lines
     private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
 
     public Long getId() {
@@ -329,6 +330,15 @@ public class Message implements Serializable {
     /** DELEG-01: true when a delegate (not the player) answered this letter. */
     public boolean wasDelegated() {
         return handledByPersonId != null || handledByRole != null;
+    }
+
+    /** GP-10: the trainer's "pushing for a place" lines are in this digest (null: not yet) */
+    public Boolean getIsPushing() {
+        return isPushing;
+    }
+
+    public void setIsPushing(Boolean isPushing) {
+        this.isPushing = isPushing;
     }
 
     public Long getFoldedInto() {

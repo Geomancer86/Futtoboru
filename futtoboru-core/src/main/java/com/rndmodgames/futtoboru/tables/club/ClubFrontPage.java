@@ -102,6 +102,17 @@ public final class ClubFrontPage {
                 ground += " (" + GroundRating.capacityText(club.getStadium(), save.getCurrentClub()) + ")";
             }
             line(info, "club_stadium", ground);
+            if (com.rndmodgames.futtoboru.ui.RecordMarks.capacityEstimated(game.getSession().database().getGameData(),
+                    club.getStadium(), com.rndmodgames.futtoboru.ui.RecordMarks.enabled())) { // QM-01
+                info.add(com.rndmodgames.futtoboru.ui.RecordMarks.estimated()).left().colspan(2).row();
+            }
+        }
+        // QM-01: how many of the club's men have a record of their own
+        String menLine = com.rndmodgames.futtoboru.ui.RecordMarks.menLine(com.rndmodgames.futtoboru.ui.RecordMarks.men(
+                game.getSession().database().getGameData(), club.getPlayers()),
+                com.rndmodgames.futtoboru.ui.RecordMarks.enabled());
+        if (menLine != null) {
+            info.add(com.rndmodgames.futtoboru.ui.RecordMarks.menLabel(menLine)).left().colspan(2).row();
         }
         info.add(new WrapLabel(LanguageModLoader.getValue("club_front_kit"))).left();
         LocalDate today = save.getGameDate() == null ? null : save.getGameDate().toLocalDate();

@@ -44,9 +44,12 @@ public final class AtmosphereEmitters {
     private final ViewFrame view;
     private final long[][] last = new long[3][MAX_SOURCES];
     private long pushed;
+    private final DarknessCue darkCue;
 
     public AtmosphereEmitters(ViewFrame view) {
         this.view = view;
+        this.darkCue = new DarknessCue(view);
+        view.setDarknessCue(darkCue);
         for (long[] l : last) {
             Arrays.fill(l, Long.MIN_VALUE);
         }
@@ -86,8 +89,10 @@ public final class AtmosphereEmitters {
                     fill * share(view, EMBERS), 0.0, 0, now);
         }
         if (allowed(view, FLARES) && darkness() >= FLARE_MIN_DARK) {
-            beat(2, SALT_FLARE, VfxCatalog.Event.FLARE, sources(q, "flares"), FLARE_PERIOD_MIN, FLARE_PERIOD_MAX,
-                    fill * FLARE_CHANCE, 0.0, 0, now);
+            // VIEW-DARKCUE: the last light brings more matches (more sources, a higher chance)
+            double boost = darkCue.flareBoost();
+            beat(2, SALT_FLARE, VfxCatalog.Event.FLARE, sources(q, "flares", boost), FLARE_PERIOD_MIN,
+                    FLARE_PERIOD_MAX, Math.min(1.0, fill * FLARE_CHANCE * boost), 0.0, 0, now);
         }
     }
 
@@ -102,7 +107,16 @@ public final class AtmosphereEmitters {
     }
 
     private static int sources(GraphicsQuality q, String knob) {
-        return Math.max(0, Math.min(MAX_SOURCES, (int) q.knob(MODULE, knob)));
+        return sources(q, knob, 1.0);
+    }
+
+    private static int sources(GraphicsQuality q, String knob, double boost) {
+        return Math.max(0, Math.min(MAX_SOURCES, (int) Math.round(q.knob(MODULE, knob) * boost)));
+    }
+
+    /** VIEW-DARKCUE: the "light is going" cue of this view (the referee's glance, the caption, the thicker flares). */
+    public DarknessCue darknessCue() {
+        return darkCue;
     }
 
     private void beat(int kind, long salt, VfxCatalog.Event event, int n, double pMin, double pMax, double chance,
