@@ -905,3 +905,25 @@ def test_a_rebuild_keeps_the_held_placeholder_ground_capacity():
     assert bsp.placeholder_capacity({"capacity": 10000}, "1890-91", False) == 10000
     assert bsp.placeholder_capacity(None, "1890-91", False) == bsp.OTHER_CAPACITY
     assert bsp.placeholder_capacity({}, "1890-91", True) == bsp.LEAGUE_CAPACITY
+
+
+def test_a_follow_on_needs_the_clubs_of_its_carried_editions(tmp_path):
+    """FIX-FALKIRK (D31): season-1891-92 --follow-on failed (62 validate errors, unknown club `falkirk`): the needs of a
+    follow-on rebuild came from the staged season.json, which lacks the hand-carried Scottish Cup, so Falkirk (held by
+    the pack, a Scottish Cup club with no squad row) was needed by nothing and left the pack. The needs now come from the
+    season as the pack ships it: carried editions in, editions the pack does not ship out."""
+    sdir = tmp_path / "staged"
+    sdir.mkdir()
+    (sdir / "season.json").write_text(json.dumps({"editions": [
+        {"id": "fl-1891-92", "competition": "fl", "participants": ["a"]},
+        {"id": "mx-1891-92", "competition": "mx", "participants": ["mex"]}]}), encoding="utf-8")
+    (sdir / "history.json").write_text(json.dumps([{"clubs": ["h"]}]), encoding="utf-8")
+    rec = {"countries": ["england", "scotland"],
+           "editions": [{"id": "fl-1891-92", "competition": "fl", "participants": ["a"]}]}
+    prev = {"editions": [{"id": "scottish-cup-1891-92", "competition": "scottish-cup", "participants": ["a", "falkirk"]}]}
+    assert bsp.carry_unowned(rec, prev) == {"scottish-cup-1891-92"}
+    need = bsp.follow_on_needs([{"club": "b", "players": ["p-1870"]}], rec, sdir)
+    assert need["club"] == {"a", "b", "falkirk", "h"}, "carried edition clubs are needed; the staged-only `mex` is not"
+    assert need["competition"] == {"fl", "scottish-cup"} and need["person"] == {"p-1870"}
+    held = json.loads((validate.DEFAULT_ROOT / "season-1891-92" / "clubs.json").read_text(encoding="utf-8"))
+    assert "falkirk" in {c["id"] for c in held}, "the shipped 1891-92 pack holds Falkirk (its Scottish Cup names it)"

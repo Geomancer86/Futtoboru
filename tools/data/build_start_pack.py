@@ -831,6 +831,19 @@ def placeholder_capacity(held: dict | None, season: str, league_ground: bool, gr
     return LEAGUE_CAPACITY if league_ground else OTHER_CAPACITY
 
 
+def follow_on_needs(squads: list, season_rec: dict, sdir: Path) -> dict:
+    """PACK-90: the needs of a follow-on pack's kept squad rows, its season and the staged history. FIX-FALKIRK (D31):
+    the season as the pack ships it (`season_rec`), not the staged file: a carried edition (SCO-CUP2's hand-added
+    Scottish Cup in 1891-92) names clubs the pack holds (Falkirk, moved in from season-1905-06). Read from staging they
+    were needed by nothing, so the rebuild dropped the record and 62 references in other packs broke."""
+    with __import__("tempfile").TemporaryDirectory() as tmp:
+        _write(Path(tmp) / "squads.json", squads)
+        _write(Path(tmp) / "season.json", season_rec)
+        if (sdir / "history.json").exists():
+            shutil.copy(sdir / "history.json", Path(tmp) / "history.json")
+        return promote_season._needs(Path(tmp))
+
+
 def keep_held_countries(rec: dict, held, comps: dict, clubs: dict | None = None) -> set:
     """FIX-OLDPACKS (D31): a default rebuild (no --country) keeps the countries the pack's season held; a country staging
     added later (R-834's Mexico league in 1903-04..1919-20) enters only by an explicit --country, never silently. Drops
@@ -1146,12 +1159,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         dropped = sorted(set(dropped) - {sq["club"] for sq in squads})
         if dropped:
             print(f"note: squads left in staging (no loaded club, no edition): {', '.join(dropped)}")
-        with __import__("tempfile").TemporaryDirectory() as tmp:  # the needs of the kept rows only
-            _write(Path(tmp) / "squads.json", squads)
-            for name in ("season.json", "history.json"):
-                if (sdir / name).exists():
-                    shutil.copy(sdir / name, Path(tmp) / name)
-            need = promote_season._needs(Path(tmp))
+        need = follow_on_needs(squads, season_rec, sdir)
     need["person"] = {keep.get(r, r) for r in need["person"]}
     for row in setup.values():  # ARG65-04: the director tecnico and the comision president are people of the pack
         need["person"].update(row[k] for k in ("manager", "president", "chairman") if row.get(k))
