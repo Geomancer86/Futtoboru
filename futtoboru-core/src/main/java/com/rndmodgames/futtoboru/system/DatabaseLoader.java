@@ -2839,7 +2839,7 @@ public class DatabaseLoader {
     /** POL-29: clubs with no squad in a season are left out of its edition: one summary line (log file), never stderr */
     private static void logLeftOut(DataRecord edition, String season, List<String> leftOut) {
         if (!leftOut.isEmpty()) {
-            Log.warn(Log.DATA_LOADING, "GameData", edition.where() + ": " + leftOut.size() + " clubs have no squad in season "
+            Log.error(Log.DATA_LOADING, "GameData", edition.where() + ": " + leftOut.size() + " clubs have no squad in season "
                     + season + ", left out: " + leftOut);
         }
     }
