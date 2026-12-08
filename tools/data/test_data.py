@@ -1184,6 +1184,17 @@ def test_atmosphere_unknown_field_and_bad_rarity_are_errors(pack):
     assert "unknown field `colour`" in out and "plenty" in out
 
 
+def test_atmosphere_papelitos_row_is_argentine_and_a_placeholder(pack):
+    """VIEW-PAPELITOS: goal-toss-paper has one active row, Argentina only, and says it is a placeholder (D30)."""
+    import json
+    rows = json.loads((pack / "core" / "era" / "atmosphere.json").read_text(encoding="utf-8"))["rows"]
+    paper = [r for r in rows if r["effect"] == "goal-toss-paper" and r["status"] == "active"]
+    assert len(paper) == 1
+    assert paper[0]["region"] == ["argentina"]
+    assert paper[0]["confidence"] == "placeholder"
+    assert not errors(pack)
+
+
 def test_atmosphere_unlisted_file_is_an_error(pack):
     edit(pack / "core" / "pack.json", lambda d: d["files"].remove("era/atmosphere.json"))
     assert "not listed in `files`" in errors(pack)

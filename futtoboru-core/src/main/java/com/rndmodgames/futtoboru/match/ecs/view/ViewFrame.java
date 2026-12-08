@@ -78,6 +78,7 @@ public final class ViewFrame implements FrameContext {
     private final double[] tossEra = { 1, 0, 0 };
     private AtmosphereContext atmosphere;
     private AtmosphereEra atmosphereEra = AtmosphereEra.EMPTY;
+    private String groundCountry;
     private EraLook eraLook = EraLook.VICTORIAN;
     /** FUT-03 D-15: goal nets fitted (from the era table), drawn behind the frames. */
     private boolean nets;
@@ -468,6 +469,19 @@ public final class ViewFrame implements FrameContext {
 
     public AtmosphereEra atmosphereEra() {
         return atmosphereEra;
+    }
+
+    /**
+     * VIEW-PAPELITOS: the home ground's country id ("argentina"), or null when unknown (the context's region then
+     * stands). The watch screen still feeds "england" as the context region for the older looks, so a look that needs
+     * the real country asks here.
+     */
+    public String groundCountry() {
+        return groundCountry;
+    }
+
+    public void setGroundCountry(String country) {
+        this.groundCountry = country;
     }
 
     public void setAtmosphere(AtmosphereContext atmosphere, AtmosphereEra era) {

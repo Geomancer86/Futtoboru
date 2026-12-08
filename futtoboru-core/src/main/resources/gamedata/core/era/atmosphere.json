@@ -696,6 +696,22 @@
       "confidence": "placeholder",
       "sources": [],
       "note": "hurdles and lane pegs by the track edge on an athletic sports or cycling meeting gala. Placeholder (D30)"
+    },
+    {
+      "id": "goal-toss-paper",
+      "effect": "goal-toss-paper",
+      "from": "1950",
+      "to": null,
+      "region": [
+        "argentina"
+      ],
+      "event": null,
+      "share": null,
+      "rarity": "common",
+      "status": "active",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "papelitos: torn paper thrown from the home end at a home goal, settles on the track and pitch edge. Year is a placeholder (D30), research pending (the tradition is well attested by the 1978 World Cup)"
     }
   ]
 }
