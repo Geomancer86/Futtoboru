@@ -16,6 +16,8 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.UiTooltips;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -38,6 +40,7 @@ public final class OfficialsCard {
         MatchOfficials.Crew crew = MatchOfficials.of(save, match);
         Club mine = save.getCurrentClub();
         Map<String, Integer> seen = MatchOfficials.exposure(save, mine);
+        Map<String, Integer> season = MatchOfficials.exposureInSeasonOf(save, mine, match);
         VisTable card = new VisTable();
         card.setName(NAME);
         card.setBackground(CompetitionUi.card());
@@ -47,9 +50,9 @@ public final class OfficialsCard {
         card.add(heading).colspan(2).left().row();
         Club home = save.getClubById(match.getHomeClubId());
         Club away = save.getClubById(match.getAwayClubId());
-        addRow(card, LanguageModLoader.getValue("official_referee"), crew.referee(), mine, seen);
-        addRow(card, umpireLabel(home, crew.linesmen()), crew.homeUmpire(), mine, seen);
-        addRow(card, umpireLabel(away, crew.linesmen()), crew.awayUmpire(), mine, seen);
+        addRow(card, LanguageModLoader.getValue("official_referee"), crew.referee(), mine, seen, season);
+        addRow(card, umpireLabel(home, crew.linesmen()), crew.homeUmpire(), mine, seen, season);
+        addRow(card, umpireLabel(away, crew.linesmen()), crew.awayUmpire(), mine, seen, season);
         return card;
     }
 
@@ -66,12 +69,35 @@ public final class OfficialsCard {
 
     /** a label and an official's entry on one row of {@code table} */
     public static void addRow(VisTable table, String label, Official o, Club observer, Map<String, Integer> seen) {
+        addRow(table, label, o, observer, seen, null);
+    }
+
+    /**
+     * POL-25: as above; an official has no page of his own, so his name carries a small card on hover
+     * ({@link #cardText}): name, home town, the matches he has taken of ours this season ({@code season}, may be null).
+     */
+    public static void addRow(VisTable table, String label, Official o, Club observer, Map<String, Integer> seen,
+            Map<String, Integer> season) {
         // UX-SWEEP: the label wraps in its column, so "Preston North End's umpire" is never cut short
         VisLabel l = CompetitionUi.dim(label);
         l.setWrap(true);
         l.setAlignment(com.badlogic.gdx.utils.Align.topLeft);
         table.add(l).left().top().width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
-        table.add(entry(o, MatchOfficials.eyeView(o, observer, seen))).left().padTop(UiTheme.space("xxs")).row();
+        table.add(entry(o, MatchOfficials.eyeView(o, observer, seen),
+                season != null ? season.getOrDefault(o.id(), 0) : 0)).left().padTop(UiTheme.space("xxs")).row();
+    }
+
+    /** POL-25: name of an official's name label (it carries the hover card) */
+    public static final String NAME_LABEL = "official-name";
+
+    /** POL-25: "Mr J. Hartley, of Bolton. He has taken 3 of your matches this season." (an umpire has no town) */
+    public static String cardText(Official o, int matchesThisSeason) {
+        String who = OfficialsText.name(o, LanguageModLoader::getValue);
+        String taken = LanguageModLoader.format(matchesThisSeason == 0 ? "official_card_taken_none"
+                : matchesThisSeason == 1 ? "official_card_taken_one" : "official_card_taken",
+                GameFormat.integer(matchesThisSeason));
+        return o.town() != null ? LanguageModLoader.format("official_card_town", who, o.town(), taken)
+                : LanguageModLoader.format("official_card_notown", who, taken);
     }
 
     /**
@@ -80,8 +106,16 @@ public final class OfficialsCard {
      * (the result's facts beside the ground's picture: one line was ~490 px in a ~380 px column).
      */
     public static VisTable entry(Official o, Perception.Range eye) {
+        return entry(o, eye, 0);
+    }
+
+    /** as {@link #entry(Official, Perception.Range)}, with the hover card telling {@code matchesThisSeason} */
+    public static VisTable entry(Official o, Perception.Range eye, int matchesThisSeason) {
         VisTable who = new VisTable();
-        who.add(new WrapLabel(OfficialsText.name(o, LanguageModLoader::getValue))).left();
+        VisLabel nameLabel = new WrapLabel(OfficialsText.name(o, LanguageModLoader::getValue));
+        nameLabel.setName(NAME_LABEL);
+        UiTooltips.tipText(nameLabel, cardText(o, matchesThisSeason));
+        who.add(nameLabel).left();
         if (o.fromClub()) {
             who.add(CompetitionUi.dim(LanguageModLoader.getValue("official_umpire_own"))).left()
                     .padLeft(UiTheme.space("xs"));
