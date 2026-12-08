@@ -2494,16 +2494,17 @@
     "generated": true
   },
   {
-    "id": "aristobulo-deambrossi-1911",
+    "id": "aristobulo-deambrossi-1917",
     "firstName": "Aristóbulo",
     "lastName": "Deambrossi",
-    "born": "1911",
+    "born": "1917-06-19",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors",
+      "https://es.wikipedia.org/wiki/Arist%C3%B3bulo_Deambrossi"
     ],
-    "notes": "Director tecnico of boca-juniors in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors ('Aristóbulo Deambrossi', 31 de julio de 1963 to 5 de abril de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1911: placeholder (D30)."
+    "notes": "Director tecnico of boca-juniors in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors ('Aristóbulo Deambrossi', 31 de julio de 1963 to 5 de abril de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Arist%C3%B3bulo_Deambrossi), which lists him as this club's coach in 1965; Aristóbulo Luis Deambrossi, born 19 de junio de 1917, Belén de Escobar (Buenos Aires). Id year corrected from the placeholder (aristobulo-deambrossi-1911)."
   },
   {
     "id": "armando-arias-1939",
@@ -12015,16 +12016,17 @@
     "generated": true
   },
   {
-    "id": "jose-damico-1911",
+    "id": "jose-damico-1914",
     "firstName": "José",
     "lastName": "D'Amico",
-    "born": "1911",
+    "born": "1914-03-11",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central",
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_D'Amico"
     ],
-    "notes": "Director tecnico of rosario-central in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José D'Amico', 26/04/1964 to 20/06/1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1911: placeholder (D30)."
+    "notes": "Director tecnico of rosario-central in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José D'Amico', 26/04/1964 to 20/06/1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Jos%C3%A9_D'Amico), which lists him as this club's coach in 1965; José D'Amico, born 11 March 1914, Buenos Aires. Id year corrected from the placeholder (jose-damico-1911)."
   },
   {
     "id": "jose-diano-1918",
@@ -18134,7 +18136,7 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste"
     ],
-    "notes": "Director tecnico of ferro-carril-oeste in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste ('Pedro Dellacha', 1965 to 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1924: placeholder (D30)."
+    "notes": "Director tecnico of ferro-carril-oeste in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste ('Pedro Dellacha', 1965 to 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1924: placeholder (D30). VERIFY-STAFF65: not confirmed: the es.wikipedia club page's coaches list was not reachable in the fetched text; birth stays the placeholder."
   },
   {
     "id": "pedro-ferrer-1942",
@@ -26902,30 +26904,33 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
     ],
-    "notes": "Director tecnico of rosario-central from 26/09/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José María Casullo', 26/09/1965 to 19/12/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1911: placeholder (D30)."
+    "notes": "Director tecnico of rosario-central from 26/09/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José María Casullo', 26/09/1965 to 19/12/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1911: placeholder (D30). VERIFY-STAFF65: identity checked on https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Casullo (born Rosario; coached Rosario Central again in 1965), but the page prints no birth date (infobox 'siglo XX'): birth year stays the placeholder."
   },
   {
-    "id": "nestor-rossi-1916",
-    "firstName": "Néstor",
-    "lastName": "Rossi",
-    "born": "1916",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
-    ],
-    "notes": "Director tecnico of boca-juniors from 18 de abril de 1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors ('Néstor Rossi', 18 de abril de 1965 to 2 de octubre de 1966); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1916: placeholder (D30)."
-  },
-  {
-    "id": "victor-hugo-bagnulo-1919",
+    "id": "victor-hugo-bagnulo-1915",
     "firstName": "Víctor Hugo",
     "lastName": "Bagnulo",
-    "born": "1919",
+    "born": "1915-07-23",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central",
+      "https://es.wikipedia.org/wiki/Hugo_Bagnulo"
     ],
-    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1919: placeholder (D30)."
+    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Hugo_Bagnulo), which lists him as this club's coach in 1965; Víctor Hugo Bagnulo Fernández, born 23 de julio de 1915, Montevideo (the same page's category says 'Nacidos en 1916': kept in notes, the printed date is used). Id year corrected from the placeholder (victor-hugo-bagnulo-1919)."
+  },
+  {
+    "id": "nestor-rossi-1925",
+    "firstName": "Néstor",
+    "lastName": "Rossi",
+    "born": "1925-05-10",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1947_South_American_Championship_squads",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atl%C3%A9tico_Boca_Juniors",
+      "https://es.wikipedia.org/wiki/N%C3%A9stor_Ra%C3%BAl_Rossi"
+    ],
+    "notes": "R-138: 1947 South American Championship squad of argentina (club printed 'River Plate'). Birth as printed on the squads page (en.wikipedia). VERIFY-STAFF65: also the Boca Juniors director tecnico 18 de abril de 1965 to 2 de octubre de 1966 (Anexo link 'Néstor_Raúl_Rossi' = es article 'Néstor Raúl Rossi', born Buenos Aires, 10 de mayo de 1925: same full date as the River Plate squad page). Old placeholder ids nestor-rossi-1911 and nestor-rossi-1916 alias here."
   }
 ]
