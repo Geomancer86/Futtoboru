@@ -628,6 +628,8 @@ SPECS = {
                 "subscriptions": ("num", True), "overheads": ("num", True), "friendlyChance": ("num", True),
                 "friendlyGuarantee": ("num", False), "domesticGuaranteeShare": ("num", False), "friendlyGateShare": ("num", False),
                 "admissionSteps": ("nums", False),
+                # CAL-GATE65b: the League crowd curve on a club's own members' money (LeagueGate.membersShare)
+                "leagueCrowdScale": ("num", False), "leagueCrowdPull": ("num", False), "leagueCrowdLevels": ("nums", False),
                 "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): registration rules by date, wages, origin backstories and
     # clubs. Money in pence (240 to the pound).
@@ -3241,7 +3243,7 @@ def check_economies(data: list, where: str, rep: Report):
         rw = f"{where}[{i}]"
         seen[e.get("standing")] += 1
         for f in ("startingBalance", "leagueAdmissionPence", "cupAdmissionPence", "friendlyAdmissionPence",
-                  "subscriptions", "friendlyCrowdMax", "friendlyGuarantee"):
+                  "subscriptions", "friendlyCrowdMax", "friendlyGuarantee", "leagueCrowdScale", "leagueCrowdPull"):
             v = e.get(f)
             if isinstance(v, (int, float)) and not isinstance(v, bool) and v < 0:
                 rep.error(rw, f"`{f}` {v} is negative")

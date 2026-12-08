@@ -649,6 +649,7 @@ public class GameData {
                 "cupAdmissionPence", "num!", "friendlyAdmissionPence", "num!", "friendlyCrowd", "num!",
                 "friendlyCrowdMax", "int!", "subscriptions", "num!", "overheads", "num!", "friendlyChance", "num!",
                 "friendlyGuarantee", "num", "domesticGuaranteeShare", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
+                "leagueCrowdScale", "num", "leagueCrowdPull", "num", "leagueCrowdLevels", "nums",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
                 "startSeasons", "strs", "hiddenStart", "bool", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
@@ -3048,7 +3049,8 @@ public class GameData {
     /** G-12a: money and admission are not negative; the crowd, overheads and friendly chance are shares 0-1. */
     private void checkEconomy(JsonValue b, String where) {
         for (String f : new String[] { "startingBalance", "leagueAdmissionPence", "cupAdmissionPence",
-                "friendlyAdmissionPence", "subscriptions", "friendlyCrowdMax", "friendlyGuarantee" }) {
+                "friendlyAdmissionPence", "subscriptions", "friendlyCrowdMax", "friendlyGuarantee", "leagueCrowdScale",
+                "leagueCrowdPull" }) {
             JsonValue v = b.get(f);
             if (v != null && v.isNumber() && v.asDouble() < 0) {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is negative");

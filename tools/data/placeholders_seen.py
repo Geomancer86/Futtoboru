@@ -127,12 +127,17 @@ def build():
         "domesticGuaranteeShare": "share of a foreign visitor's guarantee a home-nations visitor takes (ECO65-PH3)",
         "friendlyGateShare": "split of a friendly's gate", "friendlyCrowd": "crowd as a share of capacity at a friendly",
         "friendlyCrowdMax": "cap on a friendly crowd", "overheads": "ground-and-office overhead factor of the ledger",
-        "friendlyChance": "chance a club accepts a friendly offer"}
+        "friendlyChance": "chance a club accepts a friendly offer",
+        "leagueCrowdScale": "League crowd curve on members' money: scale (CAL-GATE65b)",
+        "leagueCrowdPull": "League crowd curve: power on members' money (CAL-GATE65b)",
+        "leagueCrowdLevels": "League crowd curve: factor by division level (CAL-GATE65b)"}
     tier_of = {"startingBalance": "C", "friendlyChance": "B", "overheads": "B", "friendlyGateShare": "B",
-               "friendlyCrowd": "B", "friendlyCrowdMax": "B", "domesticGuaranteeShare": "B"}
+               "friendlyCrowd": "B", "friendlyCrowdMax": "B", "domesticGuaranteeShare": "B",
+               "leagueCrowdScale": "B", "leagueCrowdPull": "B", "leagueCrowdLevels": "B"}
     for k in ("leagueAdmissionPence", "admissionSteps", "subscriptions", "friendlyGuarantee", "friendlyAdmissionPence",
               "cupAdmissionPence", "friendlyChance", "friendlyGateShare", "friendlyCrowd", "friendlyCrowdMax",
-              "overheads", "startingBalance", "domesticGuaranteeShare"):
+              "overheads", "startingBalance", "domesticGuaranteeShare", "leagueCrowdScale", "leagueCrowdPull",
+              "leagueCrowdLevels"):
         if k == "subscriptions" and all(squads[c].get("subscriptions") is not None for c in div1 if c in squads):
             continue  # ECO65-PH2: every Div 1 squad has its own members' money; the per-club row below lists it
         if k == "friendlyGuarantee" and all(squads[c].get("foreignGuarantee") is not None for c in div1 if c in squads):
