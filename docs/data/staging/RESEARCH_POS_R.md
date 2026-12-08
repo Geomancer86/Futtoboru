@@ -13,3 +13,8 @@ Web yield was thin: Wikipedia pages and a Wilson Channel 4 piece; WebSearch-summ
 - **modern-italy 1960-07-01 (libero)**: supported at decade level only (Herrera's Inter from 1960, Rocco's Milan from 1961, "1960s"). Keep 1960-07-01, confidence low-medium; not sourced to a day.
 - **modern-argentina 1959-01-01**: no sourced support beyond the 1958 national side; keep as placeholder.
 - **modern default 1965-07-01**: England 1966 (template "soon" after) and Celtic 1966-67 are within about a year; nothing contradicts it, nothing confirms a day. Keep placeholder.
+
+## Fold (POS-R, 2026-12-08)
+- `incoming/POS-R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/positions_era_POS-R.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
