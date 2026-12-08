@@ -1,6 +1,7 @@
 [
   {
     "id": "northern-saturday-sports",
+    "country": "england",
     "name": "The Northern Saturday Sports",
     "tagline": "Football of the Tyne, the Tees and the Dales",
     "regions": [
@@ -38,6 +39,7 @@
   },
   {
     "id": "red-rose-football-final",
+    "country": "england",
     "name": "The Red Rose Football Final",
     "tagline": "Saturday's results from the Mersey to the Pennines",
     "regions": [
@@ -75,6 +77,7 @@
   },
   {
     "id": "midland-saturday-football-mail",
+    "country": "england",
     "name": "The Midland Saturday Football Mail",
     "tagline": "The game in the Black Country and the Trent valley",
     "regions": [
@@ -112,6 +115,7 @@
   },
   {
     "id": "metropolitan-saturday-final",
+    "country": "england",
     "name": "The Metropolitan Saturday Final",
     "tagline": "London, the Home Counties and East Anglia",
     "regions": [
@@ -150,6 +154,7 @@
   },
   {
     "id": "western-football-herald",
+    "country": "england",
     "name": "The Western Football Herald",
     "tagline": "From the Severn to the Welsh valleys and the sea",
     "regions": [
@@ -188,6 +193,7 @@
   },
   {
     "id": "scottish-saturday-sports-post",
+    "country": "england",
     "name": "The Scottish Saturday Sports Post",
     "tagline": "Football from the Clyde to the Moray Firth",
     "regions": [
@@ -226,6 +232,7 @@
   },
   {
     "id": "ulster-football-sun",
+    "country": "england",
     "name": "The Ulster Football Sun",
     "tagline": "The Irish League and the Belfast grounds",
     "regions": [

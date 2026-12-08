@@ -331,9 +331,11 @@ public class GameData {
                 "friendlyReach", "str",
                 // DC-05 (D80): language, groups (home-nations), colonialOf, association (CountryFacts)
                 "language", "str", "groups", "strs", "colonialOf", "ref:country", "association", "str",
-                "exchangeControls", "list:country_exchange_control", "namePool", "ref:country",
+                "exchangeControls", "list:country_exchange_control",
                 // DC-05b (D80): the country whose professional clubs poach its men (the Scotch professors)
                 "poachedBy", "ref:country",
+                // ENG65-POOLS (D80): a country with no name pool of its own whose men take another's (CandidatePools)
+                "namesFrom", "ref:country",
                 // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
                 "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num",
                 // W65-01 (WORLD_1965 5.4): a dated state, its successors, names by date, its AI leagues' calendar
@@ -425,9 +427,10 @@ public class GameData {
         // C2-01 (D73, COMPETITIONS_V2 §2): same specs as tools/data/validate.py; rules in CompetitionsV2Checks
         spec("pyramid", "id", "str!", "name", "str", "body", "str!", "country", "ref:country!",
                 "levels", "list:pyramid_level!", "links", "list:pyramid_link", "feeders", "strs",
+                // ER66-06c (D80): its automatic up/down links move clubs by the final table even with a down link
+                // (no votes; PyramidRollCall), e.g. Argentina's Primera from 1967
+                "movesByTable", "bool",
                 "lapses", "list:division_lapse", "sources", "strs!",
-                // DC-05b: the game moves its auto relegation links itself, no votes (PyramidRollCall)
-                "autoExchanges", "bool",
                 "confidence", "enum:data_confidence!", "notes", "str");
         spec("pyramid_level", "from", "seasonkey!", "until", "seasonkey", "level", "int!",
                 "divisions", "refs:competition!", "formedBy", "obj:division_formation", "notes", "str");
@@ -835,6 +838,7 @@ public class GameData {
                 "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "exitAllowed", "enum:exit_allowed",
                 "exitAge", "int", "outsideFifa", "bool", "foreignOnField", "int", "professionalLevels", "int",
                 "defectorBarMonths", "int", // TRF-15
+                "default", "bool", // DC-03b: the one default market (a country without a row reads it)
                 "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
         // DATA-INST: a club_link names exactly one of institution | person

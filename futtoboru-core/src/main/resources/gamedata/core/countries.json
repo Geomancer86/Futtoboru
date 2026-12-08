@@ -358,8 +358,8 @@
     "id": "republic-of-ireland",
     "name": "Republic of Ireland",
     "continent": "europe",
-    "namePool": "ireland",
     "friendlyReach": "british-isles",
+    "namesFrom": "ireland",
     "from": "1921-05-03",
     "nameHistory": [
       {
@@ -409,7 +409,7 @@
       "https://en.wikipedia.org/wiki/Republic_of_Ireland_Act_1948",
       "https://en.wikipedia.org/wiki/Football_Association_of_Ireland"
     ],
-    "notes": "W65-02 (D73 Q3): the FAI side and the League of Ireland (both 1921); partition took effect 3 May 1921; Free State 6 Dec 1922; constitution 29 Dec 1937; Republic of Ireland Act in force 18 Apr 1949"
+    "notes": "W65-02 (D73 Q3): the FAI side and the League of Ireland (both 1921); partition took effect 3 May 1921; Free State 6 Dec 1922; constitution 29 Dec 1937; Republic of Ireland Act in force 18 Apr 1949. placeholder (D30): RoI counted with the british-isles friendly reach; split if sources show League of Ireland visits priced as foreign"
   },
   {
     "id": "republic-of-the-congo",

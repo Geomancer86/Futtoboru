@@ -60,8 +60,13 @@ public final class AdmissionTables {
     public record Split(BigDecimal levy, BigDecimal visitors, BigDecimal kept) {
     }
 
-    /** A club of a country without its own table that keeps its books in pounds reads this one (Welsh FL clubs). */
-    static final String POUND_FALLBACK = "england";
+    /**
+     * A club of a country without its own table that keeps its books in pounds reads the default country's (Welsh FL
+     * clubs): the country of the default transfer market, the one the data flags (DC-03b).
+     */
+    static String poundFallback() {
+        return com.rndmodgames.futtoboru.engine.recruitment.TransferMarkets.defaultCountry();
+    }
 
     private static GameData cachedFor;
     private static Map<String, List<Price>> prices = Map.of();
@@ -171,14 +176,15 @@ public final class AdmissionTables {
         return v.setScale(2, RoundingMode.HALF_UP);
     }
 
-    /** @return the table country of {@code club}: its own when it has one, else England's for a pound club, or null */
+    /** @return the table country of {@code club}: its own when it has one, else the default country's for a pound club, or null */
     static String tableCountry(Club club, List<String> withTable) {
         String own = club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
         if (own != null && withTable.contains(own)) {
             return own;
         }
-        return Amount.GBP.equals(BookMoney.ledgerMoney(club)) && withTable.contains(POUND_FALLBACK) ? POUND_FALLBACK
-                : null;
+        String fallback = poundFallback();
+        return Amount.GBP.equals(BookMoney.ledgerMoney(club)) && fallback != null && withTable.contains(fallback)
+                ? fallback : null;
     }
 
     /**

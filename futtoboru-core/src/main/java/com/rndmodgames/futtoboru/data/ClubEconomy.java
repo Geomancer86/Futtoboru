@@ -255,15 +255,14 @@ public class ClubEconomy {
     }
 
     /**
-     * The home nations: a side from one of them is not a foreign visitor (placeholder, D30). DC-05 (D80): the
-     * countries.json group {@code home-nations}, read through CountryFacts (no list in the code).
+     * A side from a country of the home club's own {@code friendlyReach} group (countries.json: "british-isles" for the
+     * home nations) is not a foreign visitor (D80: the group is data; placeholder, D30).
      */
-    private static final String HOME_NATIONS = "home-nations";
-
     private static boolean foreign(Club home, Club visitor) {
         String h = home.getCountry() != null ? home.getCountry().getDataId() : null;
         String v = visitor != null && visitor.getCountry() != null ? visitor.getCountry().getDataId() : null;
-        return h != null && v != null && !h.equals(v) && !com.rndmodgames.futtoboru.engine.country.CountryFacts.bothIn(h, v, HOME_NATIONS);
+        return h != null && v != null
+                && !com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.countriesWithinReach(h, v);
     }
 
     /**

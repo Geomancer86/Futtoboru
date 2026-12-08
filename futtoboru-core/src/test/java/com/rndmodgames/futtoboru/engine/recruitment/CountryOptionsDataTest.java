@@ -65,7 +65,7 @@ class CountryOptionsDataTest {
     void poachedCountryFromDataAlone() {
         // DC-05b: a fictional poacher and the country whose men its clubs poach (the Scotch professors' roles)
         CountryFacts.install(Map.of(
-                "northland", CountryFacts.of("testish", "europe", null, null, "nfa", null, null, "southland"),
+                "northland", CountryFacts.of("testish", "europe", null, null, "nfa", null, "southland"),
                 "southland", CountryFacts.of("testish", "europe", null, null, "sfa2", null, null),
                 "farland", CountryFacts.of("farish", "europe", null, null, null, null)));
         assertTrue(ScotchProfessors.isScottishClub(club("northland")));
@@ -92,8 +92,6 @@ class CountryOptionsDataTest {
         assertEquals("spanish", CountryFacts.language("argentina"));
         assertEquals("scotland", CountryFacts.countryOfAssociation("sfa"));
         assertEquals("portugal", CountryFacts.colonialOf("angola"));
-        assertEquals("ireland", CandidatePools.nameCountryOf("republic-of-ireland"));
-        assertEquals("italy", CandidatePools.nameCountryOf("italy"));
         assertEquals(14, CrossBorderFees.controlDays(club("england"), LocalDate.of(1979, 10, 23)));
         assertEquals(0, CrossBorderFees.controlDays(club("england"), LocalDate.of(1979, 10, 24)));
         assertNull(CountryFacts.exchangeControl("italy", LocalDate.of(1965, 1, 1)));

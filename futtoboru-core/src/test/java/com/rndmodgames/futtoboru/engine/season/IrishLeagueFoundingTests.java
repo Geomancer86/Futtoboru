@@ -48,6 +48,7 @@ class IrishLeagueFoundingTests extends BaseTest {
     private static PlayerBot newGame() {
         PlayerBot.Strategy s = new PlayerBot.Strategy();
         s.clubDataId = "nottingham-forest";
+        s.alsoCountries = List.of("scotland", "ireland");
         return PlayerBot.newGame(1888L, s);
     }
 

@@ -29,7 +29,7 @@ public final class CountryContext {
      * The country an object with no country meant before DC-02 (England, the first and long the only playable
      * country). Read by the save migration and by {@link #of(League)} for a league that names none at all.
      */
-    public static final String LEGACY_COUNTRY = Leagues.DEFAULT_CALENDAR_COUNTRY;
+    public static final String LEGACY_COUNTRY = "england";
 
     private CountryContext() {
     }
@@ -129,6 +129,25 @@ public final class CountryContext {
         }
         String calendar = ContractCalendar.country();
         return calendar != null ? calendar : LEGACY_COUNTRY;
+    }
+
+    /**
+     * DC-03b (D80): the default country (data id) of the money, contract and name rules: the one the data flags with
+     * {@code default: true} in {@code transfers/markets.json} (England's in the shipped data). What a country with no
+     * rows of its own reads, never a name in the code.
+     */
+    public static String economyDefault() {
+        return com.rndmodgames.futtoboru.engine.recruitment.TransferMarkets.defaultCountry();
+    }
+
+    /**
+     * ENG65-POOLS (D80): the country whose name pool men of {@code dataId} draw from: the country's {@code namesFrom}
+     * in the data (the Republic of Ireland's men: Ireland's pool), else itself.
+     */
+    public static String namesFrom(String dataId) {
+        DataRecord r = record(GameData.COUNTRY, dataId);
+        String other = r != null ? r.ref("namesFrom") : null;
+        return other != null ? other : dataId;
     }
 
     /** @return the loaded {@link Country} of a data id, or null (no database, unknown id) */

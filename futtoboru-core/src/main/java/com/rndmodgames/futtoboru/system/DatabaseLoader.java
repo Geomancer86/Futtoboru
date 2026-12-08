@@ -653,20 +653,7 @@ public class DatabaseLoader {
     private void loadCountries(GameData data) {
         Set<String> southern = new HashSet<>(); // ARG-PLAY-2b: the climate's hemisphere
         java.util.Map<String, String> reach = new java.util.HashMap<>(); // FIX-ARG-MATCHDAY: friendly partners
-        // DC-05 (D80): language, groups, colonial body and association of each country (CountryFacts)
-        java.util.Map<String, com.rndmodgames.futtoboru.engine.country.CountryFacts.Facts> facts = new java.util.HashMap<>();
         for (DataRecord r : data.all(GameData.COUNTRY)) {
-            java.util.List<com.rndmodgames.futtoboru.engine.country.CountryFacts.ExchangeControl> controls =
-                    new ArrayList<>();
-            com.badlogic.gdx.utils.JsonValue ecs = r.raw("exchangeControls");
-            for (com.badlogic.gdx.utils.JsonValue ec = ecs != null ? ecs.child : null; ec != null; ec = ec.next) {
-                controls.add(com.rndmodgames.futtoboru.engine.country.CountryFacts.control(ec.getString("from"),
-                        ec.getString("until", null), ec.getInt("days"), ec.getString("body")));
-            }
-            facts.put(r.id(), com.rndmodgames.futtoboru.engine.country.CountryFacts.of(r.str("language", null),
-                    r.ref("continent"), r.has("groups") ? r.strs("groups") : null, r.has("colonialOf")
-                            ? r.ref("colonialOf") : null, r.str("association", null), controls,
-                    r.has("namePool") ? r.ref("namePool") : null, r.has("poachedBy") ? r.ref("poachedBy") : null));
             if (r.has("friendlyReach")) {
                 reach.put(r.id(), r.str("friendlyReach"));
             }
@@ -698,7 +685,6 @@ public class DatabaseLoader {
         com.rndmodgames.futtoboru.system.data.StatesByDate.linkPredecessors(countries); // W65-15: a club's state by date
         com.rndmodgames.futtoboru.engine.temporal.Climate.install(southern);
         com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.install(reach);
-        com.rndmodgames.futtoboru.engine.country.CountryFacts.install(facts);
         Log.info(Log.DATA_LOADING, "FINISHED LOADING " + countries.size() + " COUNTRIES");
         LoadProgress.note(countries.size() + " COUNTRIES");
     }
@@ -2219,11 +2205,9 @@ public class DatabaseLoader {
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
             // the club's money (economy, starting balance) stays that of its standing, whatever band its wages read
             String economyStanding = band.getStanding();
-            // WAGE-NOCAP-SCO: a club of a Scottish league starts on the Scottish band (same as ContractManager.bandOf);
-            // DC-05 (D80): any country whose band rows the season's contracts.json carries, none named in the code
-            if (leagueClubs.contains(club.getDataId()) && club.getCountry() != null
-                    && com.rndmodgames.futtoboru.data.ContractBand.carries(getContractBands(startYear),
-                            club.getCountry().getDataId())) {
+            // WAGE-NOCAP-SCO: a League club starts on its country's own band when the data gives one (a Scottish
+            // League club: the Scottish band; same as ContractManager.bandOf), else the common band (D80: data only)
+            if (leagueClubs.contains(club.getDataId()) && club.getCountry() != null) {
                 band = com.rndmodgames.futtoboru.data.ContractBand.forStanding(getContractBands(startYear),
                         club.getDataId(), band.getStanding(), club.getCountry().getDataId());
             }

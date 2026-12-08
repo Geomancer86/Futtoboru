@@ -39,13 +39,13 @@ class ArgentinePyramidTests {
     }
 
     @Test
-    void autoExchangesComeFromThePyramidData() {
+    void movesByTableComesFromThePyramidData() {
         // DC-05b: the game moves the AFA's relegation links itself because its record says so, no list in the code
-        assertTrue(afa.autoExchanges());
+        assertTrue(afa.movesByTable());
         GameData data = GameData.loadDefault();
         for (Pyramids.Pyramid p : Pyramids.read(data.all(GameData.PYRAMID)).values()) {
             if (!p.id().equals("argentina-afa")) {
-                assertTrue(!p.autoExchanges(), p.id());
+                assertTrue(!p.movesByTable(), p.id());
             }
         }
     }

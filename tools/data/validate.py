@@ -343,10 +343,9 @@ SPECS = {
                 "language": ("str", False), "groups": ("strs", False), "colonialOf": ("ref:country", False),
                 "association": ("str", False),
                 "exchangeControls": ("list:country_exchange_control", False),
-                # the country whose name pool its men draw from (none of its own)
-                "namePool": ("ref:country", False),
                 # DC-05b: the country whose professional clubs poach its men (Scotland: England, the Scotch professors)
                 "poachedBy": ("ref:country", False),
+                "namesFrom": ("ref:country", False),  # ENG65-POOLS (D80): whose name pool its men take
                 # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
                 # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
                 "currencySymbol": ("str", False), "currencyCode": ("str", False),
@@ -784,6 +783,8 @@ SPECS = {
                         # TRF-10: may a man of this body sign abroad (AGE with exitAge); a body outside FIFA
                         "exitAllowed": ("enum:exit_allowed", False), "exitAge": ("int", False),
                         "outsideFifa": ("bool", False),
+                        # DC-03b: the one default market, read by a country without a row of its own
+                        "default": ("bool", False),
                         # TRF-12: the most foreign players a club may field in one team sheet (absent = no limit)
                         "foreignOnField": ("int", False),
                         # TRF-13: how deep professionalism reaches while two bodies run the game (absent = 0, all)
@@ -969,8 +970,7 @@ SPECS.update({
     "pyramid": {"id": ("str", True), "name": ("str", False), "body": ("str", True), "country": ("ref:country", True),
                 "levels": ("list:pyramid_level", True), "links": ("list:pyramid_link", False),
                 "feeders": ("strs", False), "lapses": ("list:division_lapse", False),
-                # DC-05b: the game moves this pyramid's automatic up/down links itself, no votes (PyramidRollCall)
-                "autoExchanges": ("bool", False),
+                "movesByTable": ("bool", False),  # ER66-06c (D80): auto links move clubs by the table, no votes
                 "sources": ("strs", True), "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
     "pyramid_level": {**_DATED, "level": ("int", True), "divisions": ("refs:competition", True),
                       "formedBy": ("obj:division_formation", False), "notes": ("str", False)},
@@ -2712,8 +2712,9 @@ def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
         deadline = r.get("deadline")
         if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
             rep.error(f"{w}.deadline", "must be MM-DD")
-    if data and "england" not in countries:
-        rep.error(where, "`england` (the default market) has no row")
+    defaults = [r for r, _w in recs(data, where) if r.get("default")]
+    if data and len(defaults) != 1:  # DC-03b: the default market is data, not a country name in the code
+        rep.error(where, f"exactly one row must carry `default: true` (the default market), found {len(defaults)}")
 
 
 def check_currency_rules(rec: dict, spec_name: str, where: str, rep: Report):
@@ -2983,10 +2984,13 @@ def check_press_papers(data, where: str, rep: Report):
                 for p in v:
                     if isinstance(p, str) and re.search(r"\{(?![0-3]\})", p):
                         rep.error(f"{w}.{k}", f"`{p}`: only {{0}}..{{3}} may be used")
-    if isinstance(data, list) and data and fallbacks != 1 and not where.startswith("season-"):  # a season pack adds regional papers to the core fallback (ENG65-AGENTS)
+    # DC-03c: England's papers name their country; the default press is the first paper's country (own check below);
+    # a season pack adds regional papers to the core fallback (ENG65-AGENTS)
+    pack_extra = where.startswith("season-")  # its papers join a press whose own paper the core gives
+    if isinstance(data, list) and data and fallbacks != 1 and not pack_extra             and not (isinstance(data[0], dict) and data[0].get("country")):
         rep.error(where, f"exactly one paper must have no `regions` (the fallback), found {fallbacks}")
     for country, n in own.items():
-        if n < 1:
+        if n < 1 and not pack_extra:
             rep.error(where, f"the press of `{country}` needs a paper with no `regions` (its own paper)")
 
 

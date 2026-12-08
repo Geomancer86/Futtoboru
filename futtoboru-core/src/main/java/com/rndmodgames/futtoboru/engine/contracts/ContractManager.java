@@ -19,6 +19,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ContractType;
 import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
@@ -1582,7 +1583,7 @@ public class ContractManager {
         RandomSource rng = root.fork("contracts:local:" + season + ":" + club.getId() + ":" + n);
         Country country = club.getCountry();
         if (country == null) {
-            country = DatabaseLoader.getInstance().getCountryByDataId("england");
+            country = DatabaseLoader.getInstance().getCountryByDataId(CountryContext.economyDefault());
         }
         Regens.Pick regen = door == null || country == null ? null
                 : door.roll(country.getDataId(), null, need == null ? null : pos -> Regens.onLine(pos, need), season,
@@ -1822,11 +1823,10 @@ public class ContractManager {
     }
 
     /**
-     * WAGE-NOCAP-SCO: the country of the club's league (the Scottish League and its Second Division read the bands
-     * that carry "scotland" in contracts.json: Chester Report 1968 para 185, no maximum wage ever), else null. DC-05
-     * (D80): any country's league reads its own band rows when the data gives them, none named in the code; a country
-     * with no rows reads the bands every club reads. A club outside every league keeps the band of its standing. AI
-     * clubs alike (D31).
+     * WAGE-NOCAP-SCO: the country of the club's league (a Scottish League club: "scotland", Chester Report 1968 para
+     * 185, no maximum wage ever), else null. {@link ContractBand#forStanding(List, String, String, String)} reads a
+     * band carrying that country only when the season's data gives one (D80: which countries have their own bands is
+     * data), else the common band. A club outside every league keeps the band of its standing. AI clubs alike (D31).
      */
     static String bandCountry(SaveGame g, Club club) {
         com.rndmodgames.futtoboru.data.League l = com.rndmodgames.futtoboru.engine.season.Leagues.of(g, club);

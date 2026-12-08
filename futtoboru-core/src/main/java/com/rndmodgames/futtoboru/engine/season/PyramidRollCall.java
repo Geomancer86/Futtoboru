@@ -30,11 +30,20 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * Every level's final table of the season that ended goes through {@link PyramidRollover}; the leagues of the game
  * then take their new members as each rolls over (the result does not depend on the order of the levels). A pyramid
  * with an exchange link (England, Scotland) is never governed here: it keeps its votes (Argentina's are, from 1967:
- * {@code autoExchanges} in pyramids.json, DC-05b). The player's club moves as the AI's do (ER66-06c, D31). Membership only: the fixtures are generated from it as always (D17, real 1966 results are never read).
+ * {@link #exchangesHere}). The player's club moves as the AI's do (ER66-06c, D31). Membership only: the fixtures are generated from it as always (D17, real 1966 results are never read).
  */
 public final class PyramidRollCall {
 
     private PyramidRollCall() {
+    }
+
+    /**
+     * ER66-06c: a pyramid whose relegation links are moved here too (no votes: Argentina's Primera sends its bottom
+     * clubs down from 1967, the printed counts, 1969 one down and nobody up); D80: the pyramid's data says so
+     * ({@code movesByTable}).
+     */
+    static boolean exchangesHere(String pyramidId) {
+        return Pyramids.movesByTable(pyramidId);
     }
 
     /** @return the pyramid's links that move clubs in the season starting in {@code year}; null when it is not governed here */
@@ -48,7 +57,7 @@ public final class PyramidRollCall {
                     || (l.up("auto") == null && l.down("auto") == null)) {
                 continue;
             }
-            if (l.down("auto") != null && !Pyramids.autoExchanges(pyramidId)) {
+            if (l.down("auto") != null && !exchangesHere(pyramidId)) {
                 return null; // an exchange: the game's own votes
             }
             out.add(l);
