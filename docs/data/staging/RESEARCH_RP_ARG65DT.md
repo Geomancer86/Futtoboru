@@ -17,3 +17,8 @@ Pack managers (staff/anchors.json incoming/outgoing, 23 men). Searched this pass
 
 ## Dead (not retried)
 es Anexo Entrenadores Huracán (404); en/es De la Mata variants (404); wikiwand De la Mata (403); elgrafico.com.ar Independiente article (403).
+
+## Fold (RP-ARG65DT, 2026-12-08)
+- `incoming/RP-ARG65DT/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/identities_1965_RP-ARG65DT.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

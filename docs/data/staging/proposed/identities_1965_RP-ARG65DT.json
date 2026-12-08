@@ -11,12 +11,15 @@
       "club": "rosario-central",
       "article_url": "https://es.wikipedia.org/wiki/Hugo_Bagnulo",
       "full_name": "Víctor Hugo Bagnulo Fernández",
-      "birth_date": "1915-07-23",
+      "birth_date": null,
       "birthplace": "Montevideo, Uruguay",
       "position": "manager",
       "club_span_quoted": "coaching table: Rosario Central (Argentina) 1965",
-      "birth_dates_seen": ["1915-07-23 (article text)", "1916 (category tag Nacidos en 1916, year only)"],
-      "note": "text prints 23 July 1915; only the category tag says 1916 (year only, no full date); pack anchor already ties him to Rosario Central from 1965-06-27"
+      "birth_dates_seen": [
+        "1915-07-23 (article text)",
+        "1916 (category tag Nacidos en 1916, year only)"
+      ],
+      "note": "text prints 23 July 1915; only the category tag says 1916 (year only, no full date); pack anchor already ties him to Rosario Central from 1965-06-27; PM (fold): text 1915 vs category 1916 disagree -> set neither (same rule as the earlier Bagnulo text-vs-category conflict)"
     }
   ]
 }
