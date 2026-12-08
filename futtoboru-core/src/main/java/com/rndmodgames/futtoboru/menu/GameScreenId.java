@@ -74,7 +74,10 @@ public enum GameScreenId {
     LAWS(50003),
 
     // POL-10: the club's staff posts, who holds them, what they do (a menu entry for a manager)
-    STAFF(50004);
+    STAFF(50004),
+
+    // H-14c: the World Cup of a 1965-66 career (from the Competitions list; no menu entry)
+    WORLD_CUP(50005);
 
     private final int id;
 

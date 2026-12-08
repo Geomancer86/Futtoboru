@@ -347,6 +347,25 @@ public class Player implements Serializable {
         this.callUpActive = active ? Boolean.TRUE : null;
     }
 
+    /** H-14b: the country whose World Cup squad he is called into (null: not called); optional in saves. */
+    private String worldCupSide;
+    /** H-14b: true when he is one of his side's eleven who play the tournament; optional in saves. */
+    private Boolean worldCupPlayed;
+
+    public String getWorldCupSide() {
+        return worldCupSide;
+    }
+
+    public boolean isWorldCupPlayed() {
+        return Boolean.TRUE.equals(worldCupPlayed);
+    }
+
+    /** Calls him into {@code side}'s squad ({@code played}: a starter); null side clears it. */
+    public void setWorldCup(String side, boolean played) {
+        this.worldCupSide = side;
+        this.worldCupPlayed = side != null && played ? Boolean.TRUE : null;
+    }
+
     /** MOR-04: when the secretary last had a word with him (one a week); null when never. Optional in saves. */
     private java.time.LocalDateTime lastWordOn;
 
