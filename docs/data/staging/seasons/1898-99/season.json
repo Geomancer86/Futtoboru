@@ -127,6 +127,53 @@
         "notes": "Qualifying rounds: preliminary round Sat 1898-09-24 and five qualifying rounds (1 Oct, 15 Oct, 29 Oct, 19 Nov and a fifth the page dates 'Saturday 10 December 1899', a typo for 1898). Proper rounds: R1 proper Sat 1899-01-28, R2 02-11, R3 02-25, SF 03-18, F 04-15."
       },
       "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. The real entry is reference (D17)."
+    },
+    {
+      "id": "southern-league-1898-99",
+      "competition": "southern-league",
+      "name": "1898-99 Southern League Division One",
+      "participants": [
+        "southampton",
+        "bristol-city",
+        "millwall-athletic",
+        "chatham-town",
+        "reading",
+        "new-brompton",
+        "tottenham-hotspur",
+        "bedminster",
+        "swindon-town",
+        "brighton-united",
+        "gravesend-united",
+        "sheppey-united",
+        "royal-artillery-portsmouth"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+      ],
+      "notes": "Division One members from the printed 1898-99 table (staged era event press-1899-southern-league-tables-1898-99, 13 clubs; Warmley resigned after 17 matches, record expunged, not listed as a member). RES-PACK-A: AI-run, the player never sits in it; opening/closing days not printed on the pages read (Southern League calendar left to the pack default)."
+    },
+    {
+      "id": "southern-league-second-1898-99",
+      "competition": "southern-league-second",
+      "name": "1898-99 Southern League Division Two",
+      "participants": [
+        "west-ham-united",
+        "wolverton-lnwr",
+        "watford",
+        "brentford",
+        "wycombe-wanderers",
+        "southall",
+        "chesham-town",
+        "st-albans",
+        "shepherds-bush",
+        "fulham",
+        "uxbridge",
+        "maidenhead"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+      ],
+      "notes": "Division Two London section (12 clubs) from the printed 1898-99 table; Thames Ironworks (staged as west-ham-united) won it and beat the South-West section winners Cowes in a play-off. The six-club South-West section (Cowes, Ryde, Freemantle, Sandown Bay, Eastleigh Athletic, Andover) is not modelled: one Division Two edition per season. RES-PACK-A: AI-run, the player never sits in it; opening/closing days not printed on the pages read (Southern League calendar left to the pack default)."
     }
   ],
   "calendar": {

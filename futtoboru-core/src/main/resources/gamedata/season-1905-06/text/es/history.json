@@ -88,18 +88,6 @@
         "https://en.wikipedia.org/wiki/1905%E2%80%9306_Southern_Football_League"
       ]
     },
-    "fulham": {
-      "hook": "Un equipo parroquial de la escuela dominical de West Kensington que ganó dos veces la Southern League y entró en la Football League en 1907.",
-      "history": [
-        "El Fulham nació en septiembre de 1879 como St Andrew's Church Sunday School FC, un equipo de la iglesia de West Kensington formado sobre todo por aficionados al críquet; fue Fulham St Andrews y, desde diciembre de 1888, Fulham. Pasó por muchos campos (el Mud Pond, Lillie Road, Ranelagh House, Barn Elms, Parsons Green, Putney) hasta que en 1896 empezó a jugar en Craven Cottage, junto al Támesis.",
-        "Se hizo profesional el 12 de diciembre de 1898, entró ese año en la Segunda División de la Southern League y subió en 1902-03. Campeón de la Southern League en 1905-06 y 1906-07, fue elegido para la Segunda División de la Football League en 1907 y acabó cuarto en su primera temporada. En la FA Cup de 1908 ganó 8-3 en Luton y perdió 6-0 con el Newcastle United en las semifinales, la mayor derrota en una semifinal."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/Fulham_F.C.",
-        "https://en.wikipedia.org/wiki/Craven_Cottage",
-        "https://en.wikipedia.org/wiki/1906%E2%80%9307_Southern_Football_League"
-      ]
-    },
     "kidderminster-harriers": {
       "hook": "Hombres del atletismo y el rugby convertidos en futbolistas, liquidados con deudas tras un 13-0 en la repetición de la copa.",
       "history": [
@@ -193,19 +181,6 @@
         "https://en.wikipedia.org/wiki/1902%E2%80%9303_German_football_championship",
         "https://en.wikipedia.org/wiki/1905%E2%80%9306_German_football_championship",
         "https://en.wikipedia.org/wiki/1912%E2%80%9313_German_football_championship"
-      ]
-    },
-    "west-ham-united": {
-      "hook": "El equipo de la fundición Thames Ironworks, que en 1900 se convirtió en West Ham United.",
-      "history": [
-        "El Thames Ironworks F.C. se fundó en 1895 como equipo de la Thames Ironworks and Shipbuilding Company, impulsado por el dueño Arnold Hills y el capataz Dave Taylor. Ganó la London League en 1897 y jugó en el Memorial Grounds, que pagó Hills y se inauguró el 22 de junio de 1897.",
-        "En 1898 se hizo profesional y entró en la División Dos de la Southern League; ganó la sección de Londres en 1898-99 y ascendió. Un 5-1 al Fulham en el partido de permanencia lo salvó en 1900.",
-        "En junio de 1900, tras disputas por la gestión y el dinero, el club se disolvió y se refundó como West Ham United el 5 de julio de 1900 con Syd King. Acabó sexto en la Southern League en 1900-01."
-      ],
-      "sources": [
-        "https://en.wikipedia.org/wiki/West_Ham_United_F.C.",
-        "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground",
-        "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
       ]
     }
   }
