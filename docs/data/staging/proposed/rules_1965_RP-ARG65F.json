@@ -4,7 +4,11 @@
   "rows": [
     {
       "event": "relegation suspended, Primera Division (promedios system nominally in force)",
-      "seasons": ["1964", "1965", "1966"],
+      "seasons": [
+        "1964",
+        "1965",
+        "1966"
+      ],
       "quote": "No hubo descensos a la Primera B (1964: 'dado que se suspendieron'); 1965: suspended 'por tercer año consecutivo' even though the averages system was in force; 1966: averages 'nuevamente suspendido', relegation table 'No hubo'",
       "sources": [
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1964_(Argentina)",
@@ -15,7 +19,11 @@
     },
     {
       "event": "Primera size and promotions",
-      "seasons": ["1964", "1965", "1966"],
+      "seasons": [
+        "1964",
+        "1965",
+        "1966"
+      ],
       "quote": "1964: 16 teams, Ferro Carril Oeste (1st of Primera B) promoted and Newell's Old Boys by AFA decision; 1965: Lanus (1st) and Platense (2nd) promoted from B; 1966: 'Con los descensos anulados y el ascenso de Colón y Quilmes' the field grew to 20 (38 matchdays, two rounds)",
       "sources": [
         "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1964_(Argentina)",
@@ -26,9 +34,13 @@
     },
     {
       "event": "minimum salaries for first- and second-division players recognised (union FAA)",
-      "seasons": ["1948"],
+      "seasons": [
+        "1948"
+      ],
       "quote": "obtuvo el reconocimiento de salarios mínimos para los jugadores de primera y segunda división",
-      "sources": ["https://es.wikipedia.org/wiki/Futbolistas_Argentinos_Agremiados"],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Futbolistas_Argentinos_Agremiados"
+      ],
       "confidence": "unverified: dated 1948 by the page after a long strike; no amount printed; whether still in force in 1965 is NOT stated"
     }
   ]

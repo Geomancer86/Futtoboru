@@ -21,3 +21,9 @@ Searched: one web search ("sueldo"/"prima" 1960s), plus the es wiki pages above:
 
 ## (4) Admission prices
 Searched: one web search ("entrada general", "platea" 1965): only modern ticket pages; none fetched for 1964-66. No value.
+
+## Fold (RP-ARG65F, 2026-12-08)
+- `incoming/RP-ARG65F/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/economy_1965_RP-ARG65F.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/rules_1965_RP-ARG65F.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
