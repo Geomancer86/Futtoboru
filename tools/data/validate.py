@@ -144,7 +144,7 @@ READ_WRITE_LEVELS = 4         # readWriteIfSigns: signs his name / reads slowly 
 
 # H-06 era events (docs/design/ERA_EVENTS_PROPOSAL.md, D30): gamedata/<pack>/era/{baseline,events}.json
 ERA_KINDS = {"rule", "equipment", "ball", "authority"}
-ERA_AUTHORITIES = {"ifab", "fa", "football-league", "press"}
+ERA_AUTHORITIES = {"ifab", "fa", "football-league", "press", "unknown"}  # DC-AUTH-UNKNOWN: unresearched owner
 ERA_ACTIVATIONS = {"Q", "V", "T", "E", "S"}  # W-02, WORLD_SETTINGS section 2
 ERA_PRESSURES = {"injuries", "scoring", "crowd-safety", "solvency", "wages", "league-size", "discipline",
                  "officiating-disputes", "time-wasting", "fixture-congestion", "competitiveness"}
@@ -3350,7 +3350,7 @@ def check_bodies(data, where: str, rep: Report):
         # GBH-02: a body with no `meets` has no yearly meeting (it sits nowhere yet)
         if "meets" in b and not ok:
             rep.error(f"{w}.meets", "expected a month-day MM-DD")
-        if "meets" not in b and bid in ERA_AUTHORITIES:
+        if "meets" not in b and bid in ERA_AUTHORITIES and bid != "unknown":
             rep.error(f"{w}.meets", f"`{bid}` owns V events and needs a meeting day MM-DD")
         try:
             date.fromisoformat(str(b.get("from")))
