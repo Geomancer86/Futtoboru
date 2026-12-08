@@ -25,7 +25,7 @@ public final class CountryFacts {
 
     /** one country's facts (null fields: not given) */
     public record Facts(String language, String continent, Set<String> groups, String colonialOf, String association,
-            List<ExchangeControl> controls, String poachedBy) {
+            List<ExchangeControl> controls, String poachedBy, LocalDate poachPointerFrom) {
     }
 
     /** a dated exchange control on money leaving the country: the wait in days and the permitting body (until inclusive) */
@@ -60,8 +60,17 @@ public final class CountryFacts {
      */
     public static Facts of(String language, String continent, List<String> groups, String colonialOf,
             String association, List<ExchangeControl> controls, String poachedBy) {
+        return of(language, continent, groups, colonialOf, association, controls, poachedBy, null);
+    }
+
+    /**
+     * DC-06r: @return the facts, with the day from which the poaching country's clubs are pointed at this country's
+     *         men ({@code poachPointerFrom}: the Scots from the 1890-91 preseason; null = never)
+     */
+    public static Facts of(String language, String continent, List<String> groups, String colonialOf,
+            String association, List<ExchangeControl> controls, String poachedBy, LocalDate poachPointerFrom) {
         return new Facts(language, continent, groups == null ? Set.of() : Set.copyOf(groups), colonialOf, association,
-                controls == null ? List.of() : List.copyOf(controls), poachedBy);
+                controls == null ? List.of() : List.copyOf(controls), poachedBy, poachPointerFrom);
     }
 
     /** @return one exchange control row from its fields (dates as ISO strings; until may be null) */
@@ -105,7 +114,7 @@ public final class CountryFacts {
                 }
                 out.put(id, of(v.getString("language", null), v.getString("continent", null), groups,
                         v.getString("colonialOf", null), v.getString("association", null), controls,
-                        v.getString("poachedBy", null)));
+                        v.getString("poachedBy", null), date(v.getString("poachPointerFrom", null))));
             }
         } catch (IOException | RuntimeException e) {
             return out;
@@ -167,6 +176,19 @@ public final class CountryFacts {
     public static String poachedBy(String country) {
         Facts f = get(country);
         return f != null ? f.poachedBy() : null;
+    }
+
+    /**
+     * DC-06r: @return the day from which {@code country}'s poachers are pointed at its men ({@code poachPointerFrom}),
+     *         or null (never)
+     */
+    public static LocalDate poachPointerFrom(String country) {
+        Facts f = get(country);
+        return f != null ? f.poachPointerFrom() : null;
+    }
+
+    private static LocalDate date(String iso) {
+        return iso == null ? null : LocalDate.parse(iso);
     }
 
     /** DC-05b: @return true for a country whose men another country's professional clubs poach (Scotland) */

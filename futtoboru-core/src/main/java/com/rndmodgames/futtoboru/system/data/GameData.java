@@ -334,6 +334,8 @@ public class GameData {
                 "exchangeControls", "list:country_exchange_control",
                 // DC-05b (D80): the country whose professional clubs poach its men (the Scotch professors)
                 "poachedBy", "ref:country",
+                // DC-06r: the day the poachers' clubs are pointed at its men (ScotchProfessors' letter)
+                "poachPointerFrom", "date",
                 // ENG65-POOLS (D80): a country with no name pool of its own whose men take another's (CandidatePools)
                 "namesFrom", "ref:country",
                 // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
@@ -811,6 +813,10 @@ public class GameData {
         spec("league_distribution", "id", "str!", "body", "str!", "kind", "str!", "season", "int!", "total", "num!",
                 "members", "int", "competitions", "strs!", "confidence", "enum:data_confidence!", "sources", "strs!",
                 "notes", "str");
+        // DC-06r (D80): a member-club country row (MemberClubs): from this day its clubs count socios
+        spec("member_club", "id", "str!", "country", "ref:country!", "from", "date!", "baseSocios", "int!",
+                "duesPence", "int!", "duesTop", "int", "confidence", "enum:data_confidence!", "sources", "strs!",
+                "notes", "str");
         // ECO-12 (D73, ECONOMY_1965): a country's dated admission (AdmissionTables); `monthly` steps toward the next
         spec("admission_price", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
                 "price", "num!", "monthly", "bool", "confidence", "enum:data_confidence!", "sources", "strs!", "notes",
@@ -914,6 +920,7 @@ public class GameData {
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
         PACK_FILES.put("finances/league_distributions.json", new String[] { "league_distribution", null });
+        PACK_FILES.put("finances/member_clubs.json", new String[] { "member_club", null });
         PACK_FILES.put("finances/admission.json", new String[] { "admission_price", null });
         PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
         PACK_FILES.put("transfers/anchors.json", new String[] { "transfer_anchor", null });

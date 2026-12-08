@@ -257,7 +257,9 @@ public final class StaffRoles {
         Country country = club.getCountry();
         if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
                 || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
-            country = DatabaseLoader.getInstance().getCountryByDataId("england");
+            // DC-06r (D80): a country with too few names of its own takes the data's default country's
+            country = DatabaseLoader.getInstance().getCountryByDataId(
+                    com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault());
         }
         Person person = new Person();
         String[] name = NameGenerator.generateName(country, rng);

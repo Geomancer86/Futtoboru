@@ -44,8 +44,15 @@ public final class ScotchProfessors {
     public static final String MSG_NOTICE = "SCOTPRO_NOTICE";
     /** SCOT-PRO2: the one-time letter that points an English club at the Scots (opens Candidates on Scotland) */
     public static final String MSG_POINTER = "SCOTPRO_POINTER";
-    /** SCOT-PRO2: the pointer letter comes on the first day of the season of the ban from this day (1890-91 preseason) */
-    static final LocalDate POINTER_FROM = LocalDate.of(1890, 8, 1);
+    /**
+     * SCOT-PRO2: the pointer letter comes from the poached country's {@code poachPointerFrom} day (countries.json,
+     * DC-06r: Scotland's 1890-91 preseason), or never when the data gives none.
+     */
+    static LocalDate pointerFrom(Club club) {
+        String own = club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
+        String source = com.rndmodgames.futtoboru.engine.country.CountryFacts.poachSourceOf(own);
+        return source == null ? null : com.rndmodgames.futtoboru.engine.country.CountryFacts.poachPointerFrom(source);
+    }
 
     // results of approach()
     public static final String SENT = "sent";
@@ -399,7 +406,8 @@ public final class ScotchProfessors {
         LocalDate day = now.toLocalDate();
         Club club = game.getCurrentClub();
         String region = scottishRegion();
-        if (day.isBefore(POINTER_FROM) || !openTo(club, day) || region == null) {
+        LocalDate from = pointerFrom(club);
+        if (from == null || day.isBefore(from) || !openTo(club, day) || region == null) {
             return null;
         }
         game.setScotchPointerSent(true);

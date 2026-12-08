@@ -77,16 +77,29 @@ public final class LeagueDistributions {
     private LeagueDistributions() {
     }
 
-    /** The shipped records (the same as the data file), for a game data without the file. */
+    static final String RESOURCE = "gamedata/core/finances/league_distributions.json";
+
+    /**
+     * The shipped records (the core data file read from the classpath), for a game data without the file. DC-06r
+     * (D80): no body or competition is named in the code.
+     */
     public static List<Distribution> defaults() {
-        List<String> fl = List.of("football-league", "football-league-second", "football-league-third",
-                "football-league-fourth");
         List<Distribution> s = new ArrayList<>();
-        s.add(new Distribution("league-dist-fl-pools-1959", "football-league", POOLS, 1959, new BigDecimal("245000"),
-                92, fl));
-        s.add(new Distribution("league-dist-sl-pools-1959", "scottish-league", POOLS, 1959, new BigDecimal("50000"),
-                37, List.of("scottish-league", "scottish-league-second")));
-        s.add(new Distribution("league-dist-fl-tv-1964", "football-league", TV, 1964, new BigDecimal("5000"), 92, fl));
+        try (java.io.InputStream in = LeagueDistributions.class.getClassLoader().getResourceAsStream(RESOURCE)) {
+            if (in == null) {
+                return s;
+            }
+            com.badlogic.gdx.utils.JsonValue root = new com.badlogic.gdx.utils.JsonReader()
+                    .parse(new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8));
+            for (com.badlogic.gdx.utils.JsonValue v = root.child; v != null; v = v.next) {
+                com.badlogic.gdx.utils.JsonValue comps = v.get("competitions");
+                s.add(new Distribution(v.getString("id", null), v.getString("body"), v.getString("kind"),
+                        v.getInt("season"), new BigDecimal(v.get("total").asString()), v.getInt("members", 0),
+                        comps != null ? List.of(comps.asStringArray()) : List.of()));
+            }
+        } catch (java.io.IOException e) {
+            return s;
+        }
         return s;
     }
 

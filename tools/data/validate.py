@@ -345,6 +345,8 @@ SPECS = {
                 "exchangeControls": ("list:country_exchange_control", False),
                 # DC-05b: the country whose professional clubs poach its men (Scotland: England, the Scotch professors)
                 "poachedBy": ("ref:country", False),
+                # DC-06r: the day the poachers' clubs are first pointed at its men (SCOT-PRO2 letter)
+                "poachPointerFrom": ("date", False),
                 "namesFrom": ("ref:country", False),  # ENG65-POOLS (D80): whose name pool its men take
                 # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
                 # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
@@ -756,6 +758,10 @@ SPECS = {
                             "season": ("int", True), "total": ("num", True), "members": ("int", False),
                             "competitions": ("strs", True), "confidence": ("enum:data_confidence", True),
                             "sources": ("strs", True), "notes": ("str", False)},
+    # DC-06r (D80): a member-club country row (MemberClubs): from this day its clubs count socios
+    "member_club": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
+                    "baseSocios": ("int", True), "duesPence": ("int", True), "duesTop": ("int", False),
+                    "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # ECO-12 (D73, ECONOMY_1965): a country's admission from a day in that day's money; `monthly` steps each month
     # toward the country's next record (AdmissionTables)
     "admission_price": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
@@ -1226,6 +1232,7 @@ PACK_FILES = {
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
     "finances/league_distributions.json": ("league_distribution", None),
+    "finances/member_clubs.json": ("member_club", None),
     "finances/admission.json": ("admission_price", None),
     "finances/gate_shares.json": ("gate_share", None),
     "transfers/markets.json": ("transfer_market", None),

@@ -1324,6 +1324,7 @@
     "continent": "europe",
     "association": "sfa",
     "poachedBy": "england",
+    "poachPointerFrom": "1890-08-01",
     "groups": [
       "home-nations"
     ],
