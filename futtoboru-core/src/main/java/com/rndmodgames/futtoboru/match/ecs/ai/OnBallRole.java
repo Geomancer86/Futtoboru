@@ -685,6 +685,9 @@ final class OnBallRole {
             double stickJ = sticky(brain, stick, ActionIntent.PASS, j);
             double u = p.wPass * t.uPass * style * progress * open * lane * len * tech
                     * (believedOnside ? 1 : p.offsidePassFactor);
+            // ENG-SIGHT-b: a long ball to a mate he sees dimly (far in fog, in an unlit patch) is trusted less;
+            // the pass along the ground is not (a short ball is the safe one when he cannot see far)
+            double clarity = pc.clarity(mx, my);
             // TAC-03: the passing game's pass weight, and the cross-field switch ("switch the play")
             double mSwitch = switchGain != 0 && by * my < 0 && Math.abs(my - by) > hw ? 1 + switchGain : 1;
             if (tactic) {
@@ -703,7 +706,7 @@ final class OnBallRole {
             consider(u + wGround + stickJ + pb, ActionIntent.PASS, j, gmx, gmy, 0, gPower);
             if (dp > 15) {
                 double ul = p.wLoft * tc.instruction.loftGain() * t.uLoft * style * progress * open * tech * (dp <= 40 ? 1 : 40 / dp)
-                        * (believedOnside ? 1 : p.offsidePassFactor) + (dp > 30 ? simple : 0);
+                        * (believedOnside ? 1 : p.offsidePassFactor) * clarity + (dp > 30 ? simple * clarity : 0);
                 if (tactic) {
                     ul *= mLoft * mSwitch; // TAC-03: pass height, the long game, the switch
                 }
@@ -720,7 +723,7 @@ final class OnBallRole {
                     double ut = p.wThrough * t.uPass * style * AiGeometry.clamp(0.5 + gainT / 30, 0.1, 1.5)
                             * AiGeometry.clamp01(r.nearestGathered(lx, ly) / 8)
                             * laneT * tech
-                            * (dl <= shortM ? 1 : shortM / dl);
+                            * (dl <= shortM ? 1 : shortM / dl) * pc.clarity(lx, ly); // ENG-SIGHT-b
                     if (tactic) {
                         ut *= mPass;
                     }

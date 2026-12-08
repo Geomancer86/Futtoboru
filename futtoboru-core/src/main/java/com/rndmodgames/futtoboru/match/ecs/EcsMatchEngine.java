@@ -44,7 +44,7 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
 public final class EcsMatchEngine {
 
     /** Saved with every match (§5.3); bump when a change alters any simulated bit. */
-    public static final String ENGINE_VERSION = "ecs-0.56"; // ENG-FOGSTOP: the referee may stop a match when the fog comes down and he cannot see both goals (a seeded thickening of the day's fog in the fog months, FogStops; the ECS match plays to that minute as for darkness, the earlier of the two stops wins, one voids budget); ecs-0.55 ENG-DARKSTOP: from the IFAB law of 1889 the referee may stop a match running into the dark (a seeded chance rising with the gloom, DarkStops; the ECS match plays to that minute as for a lamp failure); ecs-0.52 TAC65-06: catenaccio in ECS (the libero sweeps behind the line, stoppers mark the strikers man for man, brains.json markingSweeper), an in-match order from its era gate; ecs-0.51 TAC65-05: ECS anchors for 4-2-4, 4-3-3 and 4-4-2 (a spot per phase from each slot's duty, overlapping full backs, brains.json markingModern; the 1888-1957 shapes play bit for bit as before); ecs-0.50 CAL-25: a side three or more down loses heart (noise, wins by 5+ about 11 %), the keeper holds his ground at a penalty kick and dives late, a penalty struck truer (conversion about 70 %), 1891 referee discretion 0.11 -> 0.105; ecs-0.49 FIX-CAL91: 1891 referee discretion share 0.15 -> 0.11 (1891-92 back in its bands); ecs-0.48 RULE-EFF2: added time (1898) and the advantage (1903) from the era day; ecs-0.47 RULE-EFF1: 1889-93 laws (referee without appeal 1889/1891, kicker's second touch and dangerous play 1892, penalty for pushing 1893); ecs-0.46 ERA-25: 1903-25 laws from the era day (restarts, ten yards, offside line of the day), third back, W-M, free-kick specialist; ecs-0.45 ERA-94: Pack A laws (1895 referee full control, penalty area and nets from the era day); ecs-0.43 TAC-CAL: tuning after TAC-11 identities (dry roll drag, dribble space, away noise); ecs-0.42 TAC-08: familiarity and cohesion (pass noise, confusion spells, duties, offside line); ecs-0.41 PITCH-01b: each ground's size, slope and season wear
+    public static final String ENGINE_VERSION = "ecs-0.58"; // ecs-0.58 ENG-FOGSTOP: the referee may stop a match when the fog comes down and he cannot see both goals (a seeded thickening of the day's fog in the fog months, FogStops; the ECS match plays to that minute as for darkness, the earlier of the two stops wins, one voids budget); ecs-0.57 ENG-SIGHT-c: the sides adapt to fog, unlit patches and deep dusk (shorter passing and a lower ball, the back line a little deeper, the keeper nearer his line, the wingers infield; the shift grows with the murk and a long-ball side's long game, an order or a place note for the long ball holds part of it back; SightAdaptation through TacticKnobs, AiParams sight*; dusk from the darkness stop's gloom, read only by the adaptation; the report's why line); (ecs-0.56 never used: claimed by ENG-FOGSTOP, which shipped as 0.58); ecs-0.55 ENG-DARKSTOP: from the IFAB law of 1889 the referee may stop a match running into the dark (a seeded chance rising with the gloom, DarkStops; the ECS match plays to that minute as for a lamp failure); ecs-0.54 ENG-SPIRITS: MOR-03 spirits scale each man's ratings (Spirits.manFactor via the adapter's dayFactor; 1 at level, so no golden moves); ecs-0.53 ENG-SIGHT-b: sight on (fog and unlit patches make far and dark men harder to read: noisier beliefs, long balls into the murk riskier; a long ball weighs the clarity of its target; Sight weight 1, fog loss 1.0 by the square of distance over visibility, dark loss 0.4, floor 0.3; lamp sightReach so a lit night is ~90 % lit); ecs-0.52 TAC65-06: catenaccio in ECS (the libero sweeps behind the line, stoppers mark the strikers man for man, brains.json markingSweeper), an in-match order from its era gate; ecs-0.51 TAC65-05: ECS anchors for 4-2-4, 4-3-3 and 4-4-2 (a spot per phase from each slot's duty, overlapping full backs, brains.json markingModern; the 1888-1957 shapes play bit for bit as before); ecs-0.50 CAL-25: a side three or more down loses heart (noise, wins by 5+ about 11 %), the keeper holds his ground at a penalty kick and dives late, a penalty struck truer (conversion about 70 %), 1891 referee discretion 0.11 -> 0.105; ecs-0.49 FIX-CAL91: 1891 referee discretion share 0.15 -> 0.11 (1891-92 back in its bands); ecs-0.48 RULE-EFF2: added time (1898) and the advantage (1903) from the era day; ecs-0.47 RULE-EFF1: 1889-93 laws (referee without appeal 1889/1891, kicker's second touch and dangerous play 1892, penalty for pushing 1893); ecs-0.46 ERA-25: 1903-25 laws from the era day (restarts, ten yards, offside line of the day), third back, W-M, free-kick specialist; ecs-0.45 ERA-94: Pack A laws (1895 referee full control, penalty area and nets from the era day); ecs-0.43 TAC-CAL: tuning after TAC-11 identities (dry roll drag, dribble space, away noise); ecs-0.42 TAC-08: familiarity and cohesion (pass noise, confusion spells, duties, offside line); ecs-0.41 PITCH-01b: each ground's size, slope and season wear
 
     private final PhysicsParams params;
     private final PitchParams pitchParams;
@@ -835,7 +835,10 @@ public final class EcsMatchEngine {
                     s.world().stateHash(), halfTimeMass == 0 ? s.ball().massKg : halfTimeMass, s.ball().massKg, play.homeGoals, play.awayGoals, actions,
                     play.offsidesGiven, play.foulsGiven, goals, s.events().log(),
                     // MD-02h: from the stored log alone, so a match nobody watched has the same stats as a watched one
-                    com.rndmodgames.futtoboru.engine.report.MatchStats.fromEvents(s.events().log(), null).encode());
+                    com.rndmodgames.futtoboru.engine.report.MatchStats.fromEvents(s.events().log(), null).encode(),
+                    // ENG-SIGHT-c: how far each side adapted to the murk, for the report's why line
+                    com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.encode(tacticsOf(Team.HOME),
+                            tacticsOf(Team.AWAY)));
         }
     }
 
@@ -885,7 +888,7 @@ public final class EcsMatchEngine {
                     .setSlope(input.slopeGrade());
             world.engine().getSystem(ActionSystem.class).setSlope(input.slopeGrade());
         }
-        // ENG-SIGHT-a: the day's fog and unlit patches reach perception (zero effect until ENG-SIGHT-b; no draw)
+        // ENG-SIGHT-a/b: the day's fog and unlit patches reach perception (noisier beliefs; no draw)
         com.rndmodgames.futtoboru.match.ecs.ai.PerceptionSystem perceive = world.engine()
                 .getSystem(com.rndmodgames.futtoboru.match.ecs.ai.PerceptionSystem.class);
         if (perceive != null) {
@@ -905,8 +908,15 @@ public final class EcsMatchEngine {
         PlayStateComponent play = PlayStateComponent.attach(ballEntity, ends, kickingOff, input.halfMinutes(),
                 params.tickHz);
         AiSetup.install(world, side(input.home()), side(input.away()), ends);
+        // ENG-SIGHT-c: in fog, unlit patches and dusk both sides adapt their game (none on a clear day; no draw)
+        com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation adapt =
+                com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.applies(input.sight())
+                        ? new com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation(input.sight(), params.ai,
+                                pitch.halfLength(), pitch.halfWidth())
+                        : null;
         for (Entity e : world.engine().getEntitiesFor(Families.all(TeamTacticsComponent.class))) { // TAC-05
             TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
+            tc.setSight(adapt);
             CaptainBook book = (tc.team == Team.HOME ? input.home() : input.away()).book();
             for (int slot = CaptainBook.CHASING; slot < CaptainBook.SLOTS; slot++) {
                 CaptainBook.Plan plan = book.plan(slot);

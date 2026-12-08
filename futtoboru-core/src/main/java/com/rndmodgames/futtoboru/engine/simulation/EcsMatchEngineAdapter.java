@@ -276,7 +276,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 EngineSnapshot.encode(home.attendance, home.sheet, home.style, away.sheet, away.style, bare), r.stats(),
                 null,
                 null, homeHurt, awayHurt, profile.encode(), toss, penalties(home, away, r),
-                substitutions(fixture, r.events())); // ER66-09b: the changes on the record, as the instant result's
+                substitutions(fixture, r.events())) // ER66-09b: the changes on the record, as the instant result's
+                .withSight(r.sight()); // ENG-SIGHT-c: how far each side adapted to the murk
     }
 
     /**
@@ -905,10 +906,14 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return knock == 1.0 ? out : out.withKnock(Math.max(0.01, knock));
     }
 
-    /** ENG-SIDE: the factor on his ratings on {@code day} (fatigue and rust x drink and illness); 1 when settled. */
+    /**
+     * ENG-SIDE: the factor on his ratings on {@code day} (fatigue and rust x drink and illness x, ENG-SPIRITS, his
+     * spirits, MOR-03's {@code Spirits.manFactor}); 1 when settled.
+     */
     static double dayFactor(Player p, java.time.LocalDate day) {
         return com.rndmodgames.futtoboru.engine.training.Fatigue.manFactor(p, day)
-                * com.rndmodgames.futtoboru.engine.vices.VicesForm.manFactor(p, day);
+                * com.rndmodgames.futtoboru.engine.vices.VicesForm.manFactor(p, day)
+                * com.rndmodgames.futtoboru.engine.morale.Spirits.manFactor(p);
     }
 
     /** ENG-SIDE: every rating x {@code factor} (clamped to 3..23); age, condition and pads kept. */

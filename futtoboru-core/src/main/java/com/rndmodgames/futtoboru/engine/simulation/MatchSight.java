@@ -1,12 +1,16 @@
 package com.rndmodgames.futtoboru.engine.simulation;
 
+import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
+import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ExhibitionPlan;
 import com.rndmodgames.futtoboru.match.ecs.Sight;
 import com.rndmodgames.futtoboru.match.ecs.pitch.Rect;
 import com.rndmodgames.futtoboru.match.ecs.view.ExhibitionLamps;
+import com.rndmodgames.futtoboru.match.ecs.view.LightGrade;
 import com.rndmodgames.futtoboru.match.ecs.view.ViewWeather;
 
 /**
@@ -25,9 +29,69 @@ public final class MatchSight {
     private MatchSight() {
     }
 
-    /** The sight of {@code fixture} on a pitch of {@code lengthM} by {@code widthM}. */
+    /**
+     * The sight of {@code fixture} on a pitch of {@code lengthM} by {@code widthM}. ENG-SIGHT-c: with the gloom of
+     * dusk when the match runs into it ({@link #dusk}).
+     */
     public static Sight of(MatchFixture fixture, double lengthM, double widthM) {
-        return of(fixture.weather(), fixture.exhibition(), lengthM, widthM);
+        Sight s = of(fixture.weather(), fixture.exhibition(), lengthM, widthM);
+        double[] dusk = fixture.exhibition() != null ? null : dusk(fixture);
+        if (dusk == null) {
+            return s;
+        }
+        return s.withDusk(dusk[0], dusk[1]);
+    }
+
+    /** ENG-SIGHT-c: minutes sampled past the gloom's start to read how fast it deepens. */
+    static final int DUSK_SAMPLE_MINUTES = 30;
+
+    /**
+     * ENG-SIGHT-c: the gloom of dusk over the fixture, {@code [from, full]} in match minutes (the darkness stop's own
+     * light: {@link DarkStops#gloom} of the sun's elevation at the ground, {@link DarkParams} of the home club's
+     * country), or null when the match ends in the light, kicks off in the dark (an evening under lamps or lights),
+     * is played under the home club's floodlights, or the ground's latitude is unknown. Pure: no draw.
+     */
+    static double[] dusk(MatchFixture fixture) {
+        Club home = fixture.home();
+        if (home == null || fixture.kickOff() == null) {
+            return null;
+        }
+        LocalDate day = fixture.kickOff().toLocalDate();
+        if (!fixture.neutral() && com.rndmodgames.futtoboru.engine.grounds.Floodlights.lit(home)
+                && com.rndmodgames.futtoboru.engine.grounds.Floodlights.allowed(home, day)) {
+            return null; // the lights go on
+        }
+        double[] place = DarkStops.place(home, EcsMatchEngineAdapter.groundOf(fixture));
+        if (place == null) {
+            return null;
+        }
+        DarkParams p = DarkParams.at(home, day);
+        LocalDateTime start = DarkStops.startOf(fixture.kickOff(), 0, p);
+        if (gloomAt(start, 0, place, p) > 0) {
+            return null; // kicked off in the dark: not dusk falling on a match
+        }
+        int from = -1;
+        for (int m = 1; m <= DarkStops.LAST_MINUTE; m++) {
+            if (gloomAt(start, m, place, p) > 0) {
+                from = m;
+                break;
+            }
+        }
+        if (from < 0) {
+            return null; // over before the light goes
+        }
+        double g0 = gloomAt(start, from, place, p);
+        double g1 = gloomAt(start, from + DUSK_SAMPLE_MINUTES, place, p);
+        double perMinute = (g1 - g0) / DUSK_SAMPLE_MINUTES;
+        if (!(perMinute > 0)) {
+            return new double[] { from, from + DUSK_SAMPLE_MINUTES };
+        }
+        double begin = Math.max(0, from - g0 / perMinute);
+        return new double[] { begin, Math.max(begin + 1, begin + 1 / perMinute) };
+    }
+
+    private static double gloomAt(LocalDateTime start, int minute, double[] place, DarkParams p) {
+        return DarkStops.gloom(LightGrade.elevationAt(start, minute * 60.0, place[0], place[1]), p);
     }
 
     /** The sight of a day with this weather and lamp plan (null: not an exhibition) on a pitch of this size. */
@@ -48,8 +112,9 @@ public final class MatchSight {
 
     /**
      * The unlit patches of an exhibition night: the grid cells whose centre no burning lamp reaches (its
-     * {@link ExhibitionLamps.Spec#reach}), from kick-off with every lamp lit, and from a PARTIAL failure's minute for
-     * the cells only its dark lamps lit. Cells next to each other along a row are merged into one rectangle. A FLICKER
+     * {@link ExhibitionLamps.Spec#sightReach}, ENG-SIGHT-b), from kick-off with every lamp lit, and from a PARTIAL
+     * failure's minute for the cells only its dark lamps lit. Cells next to each other along a row are merged into one
+     * rectangle. A FLICKER
      * changes nothing (the lamps steady); a TOTAL ends the match ({@code abandonAtMinute}).
      */
     static List<Sight.DarkZone> darkZones(ExhibitionPlan plan, double halfLength, double halfWidth) {
@@ -69,7 +134,7 @@ public final class MatchSight {
         int rows = Math.max(1, (int) Math.ceil(2 * halfWidth / CELL_M));
         double cw = 2 * halfLength / cols;
         double rh = 2 * halfWidth / rows;
-        double reach = lamps.spec().reach();
+        double reach = lamps.spec().sightReach(); // ENG-SIGHT-b: not the drawn pool (reach)
         for (int r = 0; r < rows; r++) {
             double y0 = -halfWidth + r * rh;
             int runFrom = -1;

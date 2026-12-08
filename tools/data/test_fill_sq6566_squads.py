@@ -84,3 +84,19 @@ def test_h08b_shape_bornsource_url_and_position_words(tmp_path):
     assert fs.slot_band("defender") == (None, "BACK")
     assert people["ian-nobirth-1865"]["sources"] == ["docs/data/staging/proposed/" + fs.FILES[3]]
     assert fs.apply(st)["retired"] == {}
+
+
+def test_cel65_skip_hold_parenthesis_url_and_hyphen_full_back(tmp_path):
+    """CEL65: a man marked `skip` is held with the reason and not added; a URL ending in ')' stays whole; 'full-back' is a slot."""
+    st = _mini(tmp_path, [])
+    _w(st / "proposed" / fs.FILES[4], {"batch": "RP-CEL65", "clubs": [{"club": "club-x", "players": [
+        {"printed": "Wee Back", "id": "wee-back-club-x-u", "club": "club-x", "evidence": "era only", "born": "1940-12-30",
+         "bornSource": "https://en.wikipedia.org/wiki/Wee_Back_(footballer) (infobox)", "position": "full-back"},
+        {"printed": "Gone Away", "id": "gone-away-club-x-u", "club": "club-x", "evidence": "era only", "born": "1940-03-08",
+         "bornSource": "https://en.wikipedia.org/wiki/Gone_Away", "position": "inside left", "skip": "no destination printed"}]}]})
+    rep = fs.apply(st)
+    assert [a[1] for a in rep["added"]] == ["Wee Back"]
+    assert ("club-x", "Gone Away", "no destination printed") in rep["held"]
+    people = {p["id"]: p for p in json.loads((st / "people.json").read_text(encoding="utf-8"))}
+    assert people["wee-back-1940"]["sources"] == ["https://en.wikipedia.org/wiki/Wee_Back_(footballer)"]
+    assert fs.slot_band("full-back") == ("full-back", "BACK")

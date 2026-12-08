@@ -42,6 +42,10 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  * umpires' call that led to a goal), {@code men_lost:N}, {@code chances:<mine>:<theirs>}, {@code possession:<pct>},
  * {@code weather:<Surface ordinal>}, after the wordless marker {@code played}; the pre-match causes follow, shown under
  * "On paper". An instant match keeps its pre-match line alone.
+ * <p>
+ * ENG-SIGHT-c: {@code sight:<f|d|g>} (or {@code sight:<f|d|g>:held}) when a side adapted its game to fog, unlit
+ * patches or dusk by at least {@link #SIGHT_MIN_PERMILLE} ({@link Match#getSightShift}): "in the fog they kept the ball
+ * on the ground", or, when "long kicks to the forwards" held it back, "in the fog they kept kicking long, as ordered".
  */
 public final class MatchWhy {
 
@@ -73,11 +77,17 @@ public final class MatchWhy {
     public static final String CHANCES = "chances";
     public static final String POSSESSION = "possession";
     public static final String WEATHER = "weather";
+    /** ENG-SIGHT-c: the side adapted its game to what it could not see. */
+    public static final String SIGHT = "sight";
+    /** ENG-SIGHT-c: the {@code sight:} code's mark of an order that held the shift back. */
+    static final String HELD = "held";
+    /** ENG-SIGHT-c: the least shift, in thousandths, that makes a side's adaptation a cause (D30: placeholder). */
+    public static final int SIGHT_MIN_PERMILLE = 250;
     /** The first code of an ECS match's list (no words): its other causes are told "on paper". */
     public static final String PLAYED = "played";
     /** The kinds read from the played match; every other code is "on paper". */
     public static final Set<String> PLAYED_KINDS = Set.of(PLAYED, GOALS, DECISION, MEN_LOST, CHANCES, POSSESSION,
-            WEATHER);
+            WEATHER, SIGHT);
     /** An own goal in a {@code goals:} code. */
     static final String OWN_GOAL = "og";
     /** A {@code decision:} the referee gave (else the umpires). */
@@ -258,6 +268,10 @@ public final class MatchWhy {
         if (!scorers.isEmpty()) {
             out.add(GOALS + ":" + String.join(",", scorers));
         }
+        String sight = sight(match.getSightShift(), home);
+        if (sight != null) {
+            out.add(sight); // ENG-SIGHT-c: how the side played what it could not see, next after its goals
+        }
         if (decision != null) {
             out.add(decision);
         }
@@ -289,6 +303,19 @@ public final class MatchWhy {
             out.add(WEATHER + ":" + surface);
         }
         return out.size() > MAX_PLAYED ? new ArrayList<>(out.subList(0, MAX_PLAYED)) : out;
+    }
+
+    /**
+     * ENG-SIGHT-c: the {@code sight:} code of one side from the match's stored adaptation, or null when it adapted by
+     * less than {@link #SIGHT_MIN_PERMILLE} (or not at all).
+     */
+    static String sight(String shift, boolean home) {
+        com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.Shift s =
+                com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.decode(shift, home);
+        if (s == null || s.permille() < SIGHT_MIN_PERMILLE) {
+            return null;
+        }
+        return SIGHT + ":" + s.cause().code + (s.held() ? ":" + HELD : "");
     }
 
     /**
@@ -476,6 +503,18 @@ public final class MatchWhy {
                 case FROZEN -> LanguageModLoader.getValue("match_why_weather_frozen");
                 default -> null;
             };
+        case SIGHT:
+            com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.Cause cause = arg == null || arg.isEmpty() ? null
+                    : com.rndmodgames.futtoboru.match.ecs.ai.SightAdaptation.Cause.of(arg.charAt(0));
+            if (cause == null) {
+                return null;
+            }
+            boolean held = parts.length > 2 && HELD.equals(parts[2]);
+            return LanguageModLoader.getValue(switch (cause) {
+                case FOG -> held ? "match_why_sight_fog_held" : "match_why_sight_fog";
+                case DARK -> held ? "match_why_sight_dark_held" : "match_why_sight_dark";
+                case DUSK -> held ? "match_why_sight_dusk_held" : "match_why_sight_dusk";
+            });
         default:
             return null;
         }

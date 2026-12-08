@@ -20118,16 +20118,6 @@
     "notes": "PM scan: same last name and same full birth date 1940-11-11 (placeholder id with a club suffix whose birth was set later)."
   },
   {
-    "keep": "ruben-marino-navarro-1933",
-    "drop": "ruben-navarro-club-atletico-independiente-1865",
-    "confidence": "certain",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965_Intercontinental_Cup",
-      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Navarro_(Argentine_footballer)"
-    ],
-    "notes": "PM scan: same last name and same full birth date 1933-03-30 (placeholder id with a club suffix whose birth was set later)."
-  },
-  {
     "keep": "jim-herriot-1939",
     "drop": "jim-herriot-small-heath-1865",
     "confidence": "certain",
@@ -20186,16 +20176,6 @@
       "https://en.wikipedia.org/wiki/1963_Copa_Libertadores"
     ],
     "notes": "PM scan: same name stem and same full birth date 1944-08-28 (placeholder id whose birth was corrected later)."
-  },
-  {
-    "keep": "ruben-alfredo-magdalena-1942",
-    "drop": "ruben-magdalena-1865",
-    "confidence": "certain",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores"
-    ],
-    "notes": "PM scan: same last name and same full birth date 1942-03-30 (placeholder id with a club suffix whose birth was set later)."
   },
   {
     "keep": "luis-artime-1938",
@@ -20547,5 +20527,263 @@
     ],
     "applied": true,
     "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "victor-hugo-bagnulo-u",
+    "drop": "victor-hugo-bagnulo-1915",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Hugo_Bagnulo"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (rename_u)."
+  },
+  {
+    "keep": "jose-maria-casullo-u",
+    "drop": "jose-maria-casullo-1911",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (rename_u)."
+  },
+  {
+    "keep": "alejandro-galan-1912",
+    "drop": "alejandro-galan-u",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jim_Lopes"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "roberto-resquin-1929",
+    "drop": "roberto-resquin-u",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Roberto_Resqu%C3%ADn"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "bertie-auld-1938",
+    "drop": "bertie-auld-1938-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bertie_Auld",
+      "https://www.wikidata.org/wiki/Q828189"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1938-03-23); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Bertie_Auld, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "jim-craig-1943",
+    "drop": "jim-craig-1943-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer)",
+      "https://www.wikidata.org/wiki/Q719897"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1943-04-30); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "john-fallon-1940",
+    "drop": "john-fallon-1940-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Fallon_(footballer)",
+      "https://www.wikidata.org/wiki/Q332384"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1940-08-16); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/John_Fallon_(footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "willie-oneill-1940",
+    "drop": "willie-oneill-1940-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940)",
+      "https://www.wikidata.org/wiki/Q2165405"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (celtic) in a season within 10 years of 1965-66 and at no other club in an overlapping season (same name, same full birth date 1940-12-30); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "agustin-cejas-1945",
+    "drop": "agustin-mario-cejas-1945",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas",
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Cejas"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (racing-club-avellaneda) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1945-03-22); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "alfio-basile-1943",
+    "drop": "alfio-ruben-basile-1943",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Alfio_Basile",
+      "https://en.wikipedia.org/wiki/Alfio_Basile"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (racing-club-avellaneda) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1943-11-01); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Alfio_Basile, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "dante-mircoli-1947",
+    "drop": "dante-mircoli-1947-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Dante_Mircoli",
+      "https://en.wikipedia.org/wiki/Dante_Mircoli"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (club-atletico-independiente) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1947-03-12); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Dante_Mircoli, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "eduardo-flores-1944",
+    "drop": "eduardo-raul-flores-1944",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eduardo_Flores",
+      "https://en.wikipedia.org/wiki/Eduardo_Flores"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (estudiantes-la-plata) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1944-04-23); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Eduardo_Flores, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "ernesto-grillo-1929",
+    "drop": "ernesto-grillo-1929-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Ernesto_Grillo",
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (boca-juniors) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1929-10-01); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Ernesto_Grillo, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "jose-maria-silvero-1931",
+    "drop": "jose-maria-silvero-1931-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Silvero",
+      "https://historiadeboca.com.ar/jugadores/jose-maria-silvero/322/1966/1966/9.html"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (boca-juniors) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1931-09-21); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Silvero, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "juan-carlos-cardenas-1945",
+    "drop": "juan-carlos-cardenas-1945-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas",
+      "https://en.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (racing-club-avellaneda) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1945-07-25); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "marcos-conigliaro-1942",
+    "drop": "marcos-norberto-conigliaro-1942",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Marcos_Conigliaro",
+      "https://en.wikipedia.org/wiki/Marcos_Conigliaro"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (estudiantes-la-plata) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1942-12-09); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Marcos_Conigliaro, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "nestor-errea-1939",
+    "drop": "nestor-martin-errea-1939",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/N%C3%A9stor_Errea",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (boca-juniors) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1939-04-27); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/N%C3%A9stor_Errea, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "norberto-claudio-bautista-1940",
+    "drop": "norberto-claudio-bautista-1940-2",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (rosario-central) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1940-12-30); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "oscar-pianetti-1942",
+    "drop": "oscar-antonio-pianetti-1942",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Oscar_Pianetti",
+      "https://historiadeboca.com.ar/jugadores/oscar-antonio-pianetti/341/1966/1966/9.html"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (boca-juniors) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1942-10-01); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Oscar_Pianetti, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "ruben-bedogni-1944",
+    "drop": "ruben-delfor-bedogni-1944",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rub%C3%A9n_Bedogni",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (estudiantes-la-plata) in a season within 10 years of 1965 and at no other club in an overlapping season (variant name, same full birth date 1944-12-30); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Rub%C3%A9n_Bedogni, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "ruben-alfredo-magdalena-1942",
+    "drop": "ruben-magdalena-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena",
+      "https://historiadeboca.com.ar/jugadores/ruben-alfredo-magdalena/334/1966/1966/9.html"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (boca-juniors) in a season within 10 years of 1965 and at no other club in an overlapping season (same name, same full birth date 1942-03-30); the link rests on the squad man's own sourced birth, https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "ruben-marino-navarro-1933",
+    "drop": "ruben-navarro-club-atletico-independiente-1865",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rub%C3%A9n_Navarro_(Argentine_footballer)",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads"
+    ],
+    "notes": "DEDUPE-XSEASON rule 2: same man, and the older record stands at the same club (club-atletico-independiente) in a season within 10 years of 1965-66 and at no other club in an overlapping season (variant name, same full birth date 1933-03-30); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Rub%C3%A9n_Navarro_(Argentine_footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "antonio-mario-imbelloni-1924",
+    "drop": "antonio-mario-imbelloni-u",
+    "confidence": "certain",
+    "sources": [
+      "https://laferropedia.com/persona/antonio-mario-imbelloni-di-leo/"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "geronimo-diaz-1905",
+    "drop": "geronimo-diaz-u",
+    "confidence": "certain",
+    "sources": [
+      "https://cunadeases.com/2021/10/13/geronimo-diaz-el-oso/"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
   }
 ]

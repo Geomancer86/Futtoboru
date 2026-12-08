@@ -90,18 +90,58 @@ class MatchSightTest {
         plan.setFailure(ExhibitionPlan.Failure.PARTIAL, 40, 0b11); // the first two lamps go out at minute 40
         Sight sight = MatchSight.of(CLEAR, plan, 100, 64);
         assertTrue(sight.darkZones().stream().anyMatch(z -> z.fromMinute() == 40));
-        // lamp 0 stands at the west end of the south touchline
-        assertFalse(sight.dark(-49, -31, 39));
-        assertTrue(sight.dark(-49, -31, 40));
+        // lamps 0 and 1 stand at the west ends of the touchlines; mid-pitch at that end was theirs alone
+        assertFalse(sight.dark(-46, -4, 39));
+        assertTrue(sight.dark(-46, -4, 40));
+        assertFalse(sight.dark(-49, -31, 40), "the next lamp along still reaches the corner (ENG-SIGHT-b sight reach)");
         // a FLICKER changes nothing
         ExhibitionPlan flicker = wells();
         flicker.setFailure(ExhibitionPlan.Failure.FLICKER, 40, 0);
         assertEquals(MatchSight.of(CLEAR, wells(), 100, 64), MatchSight.of(CLEAR, flicker, 100, 64));
     }
 
+    /** ENG-SIGHT-b: a well-lit night is mostly lit (the drawn 11 m pool left four fifths of the ground dark). */
+    @Test
+    void aWellLitNightIsMostlyLit() {
+        Sight sight = MatchSight.of(CLEAR, new ExhibitionPlan("wells-light", 14, 800), 100, 64);
+        int dark = 0;
+        int cells = 0;
+        for (double x = -49; x <= 49; x += 2) {
+            for (double y = -31; y <= 31; y += 2) {
+                cells++;
+                dark += sight.dark(x, y, 0) ? 1 : 0;
+            }
+        }
+        double share = dark / (double) cells;
+        assertTrue(share > 0 && share < 0.2, "fourteen Wells lights leave a few dark patches: " + share);
+        assertFalse(sight.dark(-49, -31, 0), "a corner under the end lamp");
+        assertFalse(sight.dark(0, -20, 0), "the ground in front of a touchline lamp");
+    }
+
     @Test
     void fogAndLampsTogether() {
         Sight s = input(fixture(NIGHT, FOGGY, wells())).sight();
         assertTrue(s.foggy() && !s.darkZones().isEmpty());
+    }
+
+    /**
+     * ENG-SIGHT-c: a late kick-off in midwinter runs into the gloom (the darkness stop's own light); the sides read it
+     * from its minute (perception does not: dusk alone leaves sight clear). An autumn afternoon ends in the light, and a
+     * match kicked off in the dark is an evening under lamps, not dusk.
+     */
+    @Test
+    void aLateMidwinterKickOffRunsIntoDusk() {
+        Sight dusk = input(fixture(LocalDateTime.of(1888, 12, 22, 15, 30), CLEAR, null)).sight();
+        assertTrue(dusk.dusky(), dusk.toString());
+        assertTrue(dusk.clear(), "dusk is not read by perception");
+        assertTrue(dusk.duskFromMinute() > 20 && dusk.duskFromMinute() < 90, dusk.toString());
+        assertTrue(dusk.duskFullMinute() > dusk.duskFromMinute(), dusk.toString());
+        assertEquals(0, dusk.gloom(dusk.duskFromMinute()));
+        assertTrue(dusk.gloom(90) > 0, dusk.toString());
+        assertFalse(input(fixture(SAT, CLEAR, null)).sight().dusky(), "a November 3 o'clock match ends in the light");
+        assertFalse(input(fixture(LocalDateTime.of(1888, 9, 8, 15, 30), CLEAR, null)).sight().dusky());
+        assertFalse(input(fixture(LocalDateTime.of(1888, 12, 22, 19, 30), CLEAR, null)).sight().dusky(),
+                "kicked off in the dark");
+        assertFalse(input(fixture(NIGHT, CLEAR, wells())).sight().dusky(), "an exhibition night has its lamps");
     }
 }

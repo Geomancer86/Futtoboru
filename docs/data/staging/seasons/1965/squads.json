@@ -19,7 +19,7 @@
       "mario-rodriguez-1937",
       "osvaldo-ruben-toriani-1937",
       "felix-arambulo-1942-2",
-      "dante-mircoli-1947-2",
+      "dante-mircoli-1947",
       "tomas-rolan-barrios-1936",
       "ricardo-elbio-pavoni-cuneo-1943"
     ],
@@ -32,10 +32,6 @@
       "osvaldo-ruben-toriani-1937": {
         "position": "goalkeeper",
         "source": "https://es.wikipedia.org/wiki/Osvaldo_Toriani"
-      },
-      "dante-mircoli-1947-2": {
-        "position": "half-back",
-        "source": "https://es.wikipedia.org/wiki/Dante_Mircoli"
       },
       "felix-arambulo-1942-2": {
         "position": "forward",
@@ -96,6 +92,10 @@
       "raul-decaria-1939": {
         "position": "half-back",
         "source": "https://es.wikipedia.org/wiki/Ra%C3%BAl_Decaria"
+      },
+      "dante-mircoli-1947": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Dante_Mircoli"
       }
     },
     "ratings": {},
@@ -543,32 +543,24 @@
       "alberto-gonzalez-1941",
       "federico-jorge-sacchi-1936",
       "cesar-luis-menotti-1938",
-      "nestor-martin-errea-1939",
-      "jose-maria-silvero-1931-2",
+      "nestor-errea-1939",
+      "jose-maria-silvero-1931",
       "jorge-manuel-davino-1945",
-      "oscar-antonio-pianetti-1942",
+      "oscar-pianetti-1942",
       "angel-clemente-rojas-1944-2",
-      "ernesto-grillo-1929-2",
+      "ernesto-grillo-1929",
       "oreste-osmar-corbatta-1936",
       "julio-alas-1943",
       "norberto-menendez-1936-2",
       "alcides-vicente-silveira-montero-1938",
       "alfredo-rios-1940",
-      "ruben-magdalena-1865"
+      "ruben-alfredo-magdalena-1942"
     ],
     "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5).",
     "positions": {
       "alfredo-rios-1940": {
         "position": "left-wing",
         "source": "placeholder"
-      },
-      "jose-maria-silvero-1931-2": {
-        "position": "full-back",
-        "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Silvero"
-      },
-      "oscar-antonio-pianetti-1942": {
-        "position": "right-wing",
-        "source": "https://es.wikipedia.org/wiki/Oscar_Pianetti"
       },
       "angel-clemente-rojas-1944-2": {
         "position": "forward",
@@ -590,21 +582,9 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Norberto_Men%C3%A9ndez"
       },
-      "ernesto-grillo-1929-2": {
-        "position": "half-back",
-        "source": "https://es.wikipedia.org/wiki/Ernesto_Grillo"
-      },
       "alcides-vicente-silveira-montero-1938": {
         "position": "half-back",
         "source": "https://es.wikipedia.org/wiki/Alcides_Silveira"
-      },
-      "nestor-martin-errea-1939": {
-        "position": "goalkeeper",
-        "source": "https://es.wikipedia.org/wiki/N%C3%A9stor_Errea"
-      },
-      "ruben-magdalena-1865": {
-        "position": "centre-half",
-        "source": "https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena"
       },
       "silvio-marzolini-1940": {
         "position": "full-back",
@@ -633,6 +613,26 @@
       "federico-jorge-sacchi-1936": {
         "position": "centre-half",
         "source": "https://es.wikipedia.org/wiki/Federico_Sacchi"
+      },
+      "ernesto-grillo-1929": {
+        "position": "half-back",
+        "source": "https://es.wikipedia.org/wiki/Ernesto_Grillo"
+      },
+      "jose-maria-silvero-1931": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Silvero"
+      },
+      "nestor-errea-1939": {
+        "position": "goalkeeper",
+        "source": "https://es.wikipedia.org/wiki/N%C3%A9stor_Errea"
+      },
+      "oscar-pianetti-1942": {
+        "position": "right-wing",
+        "source": "https://es.wikipedia.org/wiki/Oscar_Pianetti"
+      },
+      "ruben-alfredo-magdalena-1942": {
+        "position": "centre-half",
+        "source": "https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena"
       }
     },
     "ratings": {
@@ -1361,12 +1361,12 @@
       "alberto-jose-poletti-1946",
       "oscar-miguel-malbernat-candela-1944",
       "carlos-salvador-bilardo-digiano-1938",
-      "marcos-norberto-conigliaro-1942",
+      "marcos-conigliaro-1942",
       "juan-ramon-veron-1944-2",
       "carlos-pachame-1944-2",
-      "eduardo-raul-flores-1944",
+      "eduardo-flores-1944",
       "raul-horacio-madero-1939",
-      "ruben-delfor-bedogni-1944",
+      "ruben-bedogni-1944",
       "horacio-luis-crespo-1937",
       "valentin-cattaneo-1944",
       "jose-longo-1941",
@@ -1421,10 +1421,6 @@
         "position": "half-back",
         "source": "https://es.wikipedia.org/wiki/Carlos_Bilardo"
       },
-      "marcos-norberto-conigliaro-1942": {
-        "position": "centre-forward",
-        "source": "https://es.wikipedia.org/wiki/Marcos_Conigliaro"
-      },
       "oscar-miguel-malbernat-candela-1944": {
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Oscar_Malbernat"
@@ -1453,11 +1449,15 @@
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_L%C3%B3pez_(futbolista)"
       },
-      "eduardo-raul-flores-1944": {
+      "eduardo-flores-1944": {
         "position": "left-wing",
         "source": "https://es.wikipedia.org/wiki/Eduardo_Flores"
       },
-      "ruben-delfor-bedogni-1944": {
+      "marcos-conigliaro-1942": {
+        "position": "centre-forward",
+        "source": "https://es.wikipedia.org/wiki/Marcos_Conigliaro"
+      },
+      "ruben-bedogni-1944": {
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/Rub%C3%A9n_Bedogni"
       }
@@ -2262,10 +2262,10 @@
       "jose-pastoriza-1942",
       "ruben-sosa-1936",
       "oscar-raimundo-martin-1934",
-      "agustin-mario-cejas-1945",
-      "alfio-ruben-basile-1943",
+      "agustin-cejas-1945",
+      "alfio-basile-1943",
       "juan-carlos-rulli-1937",
-      "juan-carlos-cardenas-1945-2",
+      "juan-carlos-cardenas-1945",
       "jaime-donald-martinoli-1940",
       "luis-pentrelli-1932-2",
       "norberto-anido-1933-2",
@@ -2304,18 +2304,6 @@
       "jose-ibanez-1939": {
         "position": "inside-right",
         "source": "placeholder"
-      },
-      "alfio-ruben-basile-1943": {
-        "position": "centre-half",
-        "source": "https://es.wikipedia.org/wiki/Alfio_Basile"
-      },
-      "juan-carlos-cardenas-1945-2": {
-        "position": "forward",
-        "source": "https://es.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas"
-      },
-      "agustin-mario-cejas-1945": {
-        "position": "goalkeeper",
-        "source": "https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas"
       },
       "angel-hugo-bargas-1946": {
         "position": "full-back",
@@ -2356,6 +2344,18 @@
       "oscar-raimundo-martin-1934": {
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Oscar_Mart%C3%ADn"
+      },
+      "agustin-cejas-1945": {
+        "position": "goalkeeper",
+        "source": "https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas"
+      },
+      "alfio-basile-1943": {
+        "position": "centre-half",
+        "source": "https://es.wikipedia.org/wiki/Alfio_Basile"
+      },
+      "juan-carlos-cardenas-1945": {
+        "position": "forward",
+        "source": "https://es.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas"
       }
     },
     "ratings": {
@@ -2538,7 +2538,7 @@
     "players": [
       "edgardo-norberto-andrada-1939",
       "roque-antonio-gomez-1940",
-      "norberto-claudio-bautista-1940-2",
+      "norberto-claudio-bautista-1940",
       "otto-norberto-sesana-1943",
       "aldo-pedro-poy-1945",
       "carlos-alberto-bulla-1943",
@@ -2587,10 +2587,6 @@
         "position": "forward",
         "source": "https://es.wikipedia.org/wiki/N%C3%A9stor_Manfredi"
       },
-      "norberto-claudio-bautista-1940-2": {
-        "position": "full-back",
-        "source": "https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista"
-      },
       "domingo-pausides-aranda-1937": {
         "position": "full-back",
         "source": "https://es.wikipedia.org/wiki/Domingo_Pausides_Aranda"
@@ -2638,6 +2634,10 @@
       "edgardo-norberto-andrada-1939": {
         "position": "goalkeeper",
         "source": "https://es.wikipedia.org/wiki/Edgardo_Andrada"
+      },
+      "norberto-claudio-bautista-1940": {
+        "position": "full-back",
+        "source": "https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista"
       }
     },
     "ratings": {

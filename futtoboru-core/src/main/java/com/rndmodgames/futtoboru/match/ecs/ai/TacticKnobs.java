@@ -47,7 +47,12 @@ public final class TacticKnobs {
         // he plays in the back line and takes the centre forward, the full backs go out to the wingers; OffBallRole,
         // UnitDefence), and the free-kick specialist (0.5 or more: the side's best free kicker takes every free kick
         // and shoots from further; SetPieceRole)
-        THIRD_BACK("thirdBack"), FREE_KICK_SPECIALIST("freeKickSpecialist");
+        THIRD_BACK("thirdBack"), FREE_KICK_SPECIALIST("freeKickSpecialist"),
+        // ENG-SIGHT-c (appended likewise): the back line's place along the pitch, metres toward the goal attacked
+        // (OffBallRole); the share (0..1) of his ground the keeper gives up, staying nearer his line (KeeperRole); the
+        // wingers' width when attacking, a factor 1 + v (OffBallRole). Set by the sides' sight adaptation in fog and
+        // dusk ({@link SightAdaptation}); no catalogue step uses them yet
+        BACK_LINE_M("backLineM"), KEEPER_HOME("keeperHome"), WINGER_WIDTH("wingerWidth");
 
         public final String id;
 
@@ -160,6 +165,43 @@ public final class TacticKnobs {
         }
         TacticKnobs t = new TacticKnobs(team, byPos, passing, plans);
         return t.neutral ? NEUTRAL : t;
+    }
+
+    /**
+     * ENG-SIGHT-c: this tactic with deltas added: {@code side[k]} to the side's value of knob k (by ordinal), and
+     * {@code byPosition[p][k]} to position p's (null: each position takes the side's delta). This tactic itself when
+     * every delta is 0, so a side that does not adapt plays and hashes as before.
+     */
+    public TacticKnobs plus(double[] side, double[][] byPosition) {
+        boolean zero = true;
+        for (int k = 0; k < KNOBS; k++) {
+            zero &= side[k] == 0;
+        }
+        if (byPosition != null) {
+            for (int p = 0; p < POSITIONS; p++) {
+                for (int k = 0; k < KNOBS; k++) {
+                    zero &= byPosition[p][k] == 0;
+                }
+            }
+        }
+        if (zero) {
+            return this;
+        }
+        double[] t = team.clone();
+        for (int k = 0; k < KNOBS; k++) {
+            t[k] += side[k];
+        }
+        double[][] byPos = null;
+        if (this.byPosition != null || byPosition != null) {
+            byPos = new double[POSITIONS][];
+            for (int p = 0; p < POSITIONS; p++) {
+                byPos[p] = this.byPosition != null ? this.byPosition[p].clone() : team.clone();
+                for (int k = 0; k < KNOBS; k++) {
+                    byPos[p][k] += byPosition != null ? byPosition[p][k] : side[k];
+                }
+            }
+        }
+        return new TacticKnobs(t, byPos, passing, plans);
     }
 
     /** True when nothing differs from the default tactic (every delta 0, no note, no style, no plan list). */

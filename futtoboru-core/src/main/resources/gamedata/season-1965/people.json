@@ -27,6 +27,21 @@
     "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Copa Libertadores 1972 final, second leg; Copa Libertadores 1973 final, first leg; Copa Libertadores 1973 final, second leg; Copa Libertadores 1974 final, first leg; Copa Libertadores 1974 final, second leg; Copa Libertadores 1974 final, play-off; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg; Intercontinental Cup 1973; Intercontinental Cup 1974, first leg; Intercontinental Cup 1974, second leg. R-195: 1974 FIFA World Cup squad of Argentina (shirt 4), club as printed 'Independiente'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
   },
   {
+    "id": "agustin-cejas-1945",
+    "firstName": "Agustín",
+    "lastName": "Cejas",
+    "born": "1945-03-22",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas",
+      "https://en.wikipedia.org/wiki/Agust%C3%ADn_Cejas",
+      "https://query.wikidata.org/sparql",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Racing Club). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1967, first leg. DEDUPE-XSEASON: merged the same man agustin-mario-cejas-1945 (placed at racing-club-avellaneda in 1965): same name (names differ in print: 'Agustín Mario' / 'Agustín', same surname), same full birth date 1945-03-22. Birth source: https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Agustín Mario Cejas' in the AFA 1965 first-division line-ups of racing-club-avellaneda (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas: full name as on the article 'Agustín Mario Cejas', born 1945-03-22 at Buenos Aires, position as printed 'guardameta', club span quoted 'Racing Club (1962 - 1970)'. Research note: Agustín_Cejas is a disambiguation page"
+  },
+  {
     "id": "agustin-enrique-irusta-1942",
     "firstName": "Agustín Enrique",
     "lastName": "Irusta",
@@ -38,19 +53,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "Printed 'Agustín Irusta' in the AFA 1965 first-division line-ups of san-lorenzo-de-almagro (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Agust%C3%ADn_Irusta_(futbolista): full name as on the article 'Agustín Enrique Irusta', born 1942-07-19 at Noetinger, Córdoba, position as printed 'arquero', club span quoted 'San Lorenzo de Almagro | 1963-1976'. Research note: first URL Agustín_Irusta is a disambiguation page"
-  },
-  {
-    "id": "agustin-mario-cejas-1945",
-    "firstName": "Agustín Mario",
-    "lastName": "Cejas",
-    "born": "1945-03-22",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas",
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "Printed 'Agustín Mario Cejas' in the AFA 1965 first-division line-ups of racing-club-avellaneda (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Agust%C3%ADn_Mario_Cejas: full name as on the article 'Agustín Mario Cejas', born 1945-03-22 at Buenos Aires, position as printed 'guardameta', club span quoted 'Racing Club (1962 - 1970)'. Research note: Agustín_Cejas is a disambiguation page"
   },
   {
     "id": "agustin-zubiria-1942",
@@ -681,16 +683,17 @@
     "notes": "Generated filler for club-atletico-san-telmo 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
   },
   {
-    "id": "alejandro-galan-u",
+    "id": "alejandro-galan-1912",
     "firstName": "Alejandro",
     "lastName": "Galán",
-    "born": "1907",
+    "born": "1912-07-06",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://es.wikipedia.org/wiki/Jim_Lopes"
     ],
-    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Alejandro \"Jim López\" Galán', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1907: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Gimnasia (La Plata)'s 1965 coach); the birth year 1907 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (alejandro-galan-1907 -> -u)."
+    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Alejandro \"Jim López\" Galán', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1907: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Gimnasia (La Plata)'s 1965 coach); the birth year 1907 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (alejandro-galan-1907 -> -u). VERIFY-STAFF65b: identity checked on his own es.wikipedia article https://es.wikipedia.org/wiki/Jim_Lopes reached by a link; Alejandro Galán 'Jim Lopes/López' (the AFA prints the nickname), b. 1912-07-06 Buenos Aires; the es article, reached from the es category of Gimnasia y Esgrima La Plata coaches, lists Gimnasia y Esgrima La Plata 1964-1965 (the AFA prints him rounds 1-9, to 25 May). Birth 1912-07-06 replaces the seeded placeholder; id year corrected from alejandro-galan-u."
   },
   {
     "id": "alejo-medina-1941",
@@ -705,17 +708,19 @@
     "notes": "RP-13b: birth date as printed on his es.wikipedia article; nationality printed Argentine; clubs table lists Colon 1965 (also in the Primera B 1965 scorer table, 21 goals, and the Colon champion squad table)."
   },
   {
-    "id": "alfio-ruben-basile-1943",
-    "firstName": "Alfio Rubén",
+    "id": "alfio-basile-1943",
+    "firstName": "Alfio",
     "lastName": "Basile",
     "born": "1943-11-01",
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Alfio_Basile",
+      "https://en.wikipedia.org/wiki/Alfio_Basile",
+      "https://query.wikidata.org/sparql",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Printed 'Alfio Basile' in the AFA 1965 first-division line-ups of racing-club-avellaneda (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Alfio_Basile: full name as on the article 'Alfio Rubén Basile', born 1943-11-01 at Bahía Blanca, Buenos Aires, position as printed 'defensa central', club span quoted 'Racing Club | Argentina | 1964-1970'."
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Racing Club). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1967, first leg. DEDUPE-XSEASON: merged the same man alfio-ruben-basile-1943 (placed at racing-club-avellaneda in 1965): same name (names differ in print: 'Alfio Rubén' / 'Alfio', same surname), same full birth date 1943-11-01. Birth source: https://es.wikipedia.org/wiki/Alfio_Basile (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Alfio Basile' in the AFA 1965 first-division line-ups of racing-club-avellaneda (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Alfio_Basile: full name as on the article 'Alfio Rubén Basile', born 1943-11-01 at Bahía Blanca, Buenos Aires, position as printed 'defensa central', club span quoted 'Racing Club | Argentina | 1964-1970'."
   },
   {
     "id": "alfredo-anton-1923",
@@ -2114,7 +2119,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of platense in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Antonio Faldutti', 18 de abril de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1926: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (the es Independiente Anexo prints a Faldutti for 1966-67 as a red link: no article); the birth year 1926 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (antonio-faldutti-1926 -> -u)."
+    "notes": "Director tecnico of platense in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Antonio Faldutti', 18 de abril de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1926: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (the es Independiente Anexo prints a Faldutti for 1966-67 as a red link: no article); the birth year 1926 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (antonio-faldutti-1926 -> -u). ARG-DEDUPE65 note: club-page evidence (cap.org.ar / El Gráfico 1965): at Platense from 22 Aug 1964, aged 36 in 1965; the birth year is NOT computed from that, the placeholder birth stays and the id stays -u."
   },
   {
     "id": "antonio-fontana-1939",
@@ -2195,16 +2200,17 @@
     "notes": "Generated filler for newells-old-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 86.1 (START65-02)."
   },
   {
-    "id": "antonio-mario-imbelloni-u",
+    "id": "antonio-mario-imbelloni-1924",
     "firstName": "Antonio Mario",
     "lastName": "Imbelloni",
-    "born": "1908",
+    "born": "1924-08-25",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
+      "https://laferropedia.com/persona/antonio-mario-imbelloni-di-leo/",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of club-atletico-independiente from 25 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 25 de mayo de 1965 to 29 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1908: placeholder (D30). [RP-ARG65M2 Antonio Mario Imbelloni] VERIFY-STAFF65b: identity NOT confirmed (not on the es Independiente Anexo, no article reached); the birth year 1908 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (antonio-mario-imbelloni-1908 -> -u)."
+    "notes": "Director tecnico of club-atletico-independiente from 25 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 25 de mayo de 1965 to 29 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1908: placeholder (D30). [RP-ARG65M2 Antonio Mario Imbelloni] VERIFY-STAFF65b: identity NOT confirmed (not on the es Independiente Anexo, no article reached); the birth year 1908 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (antonio-mario-imbelloni-1908 -> -u). VERIFY-STAFF65b: identity checked on his own laferropedia.com profile https://laferropedia.com/persona/antonio-mario-imbelloni-di-leo/ reached by a link; Antonio Mario Imbelloni Di Leo, b. 25 August 1924 Gerli; the profile states 'en 1965, a Independiente' and its full name is the AFA print; the date is the one his en.wikipedia article also gives; note: the en article omits Independiente; confidence unverified. Birth 1924-08-25 replaces the seeded placeholder; id year corrected from antonio-mario-imbelloni-u."
   },
   {
     "id": "antonio-martinez-1937",
@@ -4711,7 +4717,7 @@
     "notes": "Generated filler for villa-dalmine 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 50.6 (START65-02)."
   },
   {
-    "id": "dante-mircoli-1947-2",
+    "id": "dante-mircoli-1947",
     "firstName": "Dante",
     "lastName": "Mircoli",
     "born": "1947-03-12",
@@ -4719,9 +4725,11 @@
     "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Dante_Mircoli",
+      "https://en.wikipedia.org/wiki/Dante_Mircoli",
+      "https://query.wikidata.org/sparql",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Printed 'Dante Mírcoli' in the AFA 1965 first-division line-ups of club-atletico-independiente (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Dante_Mircoli: full name as on the article 'Dante Mircoli', born 1947-03-12 at Roma, Italia, position as printed 'centrocampista', club span quoted 'Independiente \"1965-1970\"'. Research note: printed Mírcoli, article Mircoli (article also spells Mírcoli); URL from es Platense category"
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Independiente). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1972 final, first leg; Intercontinental Cup 1972, first leg; Intercontinental Cup 1972, second leg. DEDUPE-XSEASON: merged the same man dante-mircoli-1947-2 (placed at club-atletico-independiente in 1965): same name, same full birth date 1947-03-12. Birth source: https://es.wikipedia.org/wiki/Dante_Mircoli (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Dante Mírcoli' in the AFA 1965 first-division line-ups of club-atletico-independiente (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Dante_Mircoli: full name as on the article 'Dante Mircoli', born 1947-03-12 at Roma, Italia, position as printed 'centrocampista', club span quoted 'Independiente \"1965-1970\"'. Research note: printed Mírcoli, article Mircoli (article also spells Mírcoli); URL from es Platense category"
   },
   {
     "id": "dante-moretti-1941",
@@ -5829,6 +5837,21 @@
     "notes": "Generated filler for ituzaingo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "eduardo-flores-1944",
+    "firstName": "Eduardo",
+    "lastName": "Flores",
+    "born": "1944-04-23",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Eduardo_Flores",
+      "https://en.wikipedia.org/wiki/Eduardo_Flores",
+      "https://query.wikidata.org/sparql",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1969, first leg. DEDUPE-XSEASON: merged the same man eduardo-raul-flores-1944 (placed at estudiantes-la-plata in 1965): same name (names differ in print: 'Eduardo Raúl' / 'Eduardo', same surname), same full birth date 1944-04-23. Birth source: https://es.wikipedia.org/wiki/Eduardo_Flores (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Eduardo Flores' in the AFA 1965 first-division line-ups of estudiantes-la-plata (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Eduardo_Flores: full name as on the article 'Eduardo Raúl Flores', born 1944-04-23 at La Plata, Argentina, position as printed 'extremo izquierdo (lead: delantero)', club span quoted 'infobox Estudiantes de La Plata (1962-1972); career section \"1962-1971 Estudiantes de La Plata\"'. Research note: found by reading es category Futbolistas del Estudiantes de La Plata en los años 1960 (47 pages); infobox and career section disagree on the end year, both cover 1965"
+  },
+  {
     "id": "eduardo-garcia-1944",
     "firstName": "Eduardo",
     "lastName": "García",
@@ -6061,19 +6084,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for general-mitre-sarandi-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 78.5 (START65-02)."
-  },
-  {
-    "id": "eduardo-raul-flores-1944",
-    "firstName": "Eduardo Raúl",
-    "lastName": "Flores",
-    "born": "1944-04-23",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Eduardo_Flores",
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "Printed 'Eduardo Flores' in the AFA 1965 first-division line-ups of estudiantes-la-plata (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Eduardo_Flores: full name as on the article 'Eduardo Raúl Flores', born 1944-04-23 at La Plata, Argentina, position as printed 'extremo izquierdo (lead: delantero)', club span quoted 'infobox Estudiantes de La Plata (1962-1972); career section \"1962-1971 Estudiantes de La Plata\"'. Research note: found by reading es category Futbolistas del Estudiantes de La Plata en los años 1960 (47 pages); infobox and career section disagree on the end year, both cover 1965"
   },
   {
     "id": "eduardo-restivo-1936",
@@ -7025,7 +7035,7 @@
     "notes": "Generated filler for platense 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 94.9 (START65-02)."
   },
   {
-    "id": "ernesto-grillo-1929-2",
+    "id": "ernesto-grillo-1929",
     "firstName": "Ernesto",
     "lastName": "Grillo",
     "born": "1929-10-01",
@@ -7033,9 +7043,13 @@
     "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Ernesto_Grillo",
+      "https://en.wikipedia.org/wiki/1955_South_American_Championship_squads",
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://www.wikidata.org/wiki/Q971913",
+      "https://en.wikipedia.org/wiki/1958_European_Cup_final",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Printed 'Ernesto Grillo' in the AFA 1965 first-division line-ups of boca-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Ernesto_Grillo: full name as on the article 'Ernesto Grillo', born 1929-10-01 at Buenos Aires, Argentina, position as printed 'mediocampista', club span quoted 'stats table: Boca Juniors rows 1960 to 1965 (two rows labelled 1965); text \"hasta 1966\"'. Research note: surfaced in es category Futbolistas del Club Atlético Independiente (Independiente 1949-1957); article gives no fuller name"
+    "notes": "R-164: 1955, 1956 South American Championship squad of argentina (club printed 'Independiente'). Birth as printed on the squads page (en.wikipedia). R-165: Milan forward Ernesto Grillo in the 1958 European Cup final; scored in the 77th minute. Birth from Wikidata (SPARQL, exact en label, club list checked through the fetch tool). DEDUPE-XSEASON: merged the same man ernesto-grillo-1929-2 (placed at boca-juniors in 1965): same name, same full birth date 1929-10-01. Birth source: https://es.wikipedia.org/wiki/Ernesto_Grillo (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Ernesto Grillo' in the AFA 1965 first-division line-ups of boca-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Ernesto_Grillo: full name as on the article 'Ernesto Grillo', born 1929-10-01 at Buenos Aires, Argentina, position as printed 'mediocampista', club span quoted 'stats table: Boca Juniors rows 1960 to 1965 (two rows labelled 1965); text \"hasta 1966\"'. Research note: surfaced in es category Futbolistas del Club Atlético Independiente (Independiente 1949-1957); article gives no fuller name"
   },
   {
     "id": "ernesto-humberto-juarez-1934",
@@ -8571,16 +8585,17 @@
     "notes": "Generated filler for quilmes-cricket-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 91.1 (START65-02)."
   },
   {
-    "id": "geronimo-diaz-u",
+    "id": "geronimo-diaz-1905",
     "firstName": "Gerónimo",
     "lastName": "Díaz",
-    "born": "1924",
+    "born": "1905-10-13",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://cunadeases.com/2021/10/13/geronimo-diaz-el-oso/"
     ],
-    "notes": "Director tecnico of newells-old-boys in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Gerónimo Díaz', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1924: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (red link on the es Newell's Anexo: no article); the birth year 1924 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (geronimo-diaz-1924 -> -u)."
+    "notes": "Director tecnico of newells-old-boys in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Gerónimo Díaz', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1924: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (red link on the es Newell's Anexo: no article); the birth year 1924 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (geronimo-diaz-1924 -> -u). VERIFY-STAFF65b: identity checked on his own cunadeases.com (Newell's history) profile https://cunadeases.com/2021/10/13/geronimo-diaz-el-oso/ reached by a link; Gerónimo Díaz 'el Oso', b. 13 October 1905 Barrancas as printed; the page names Newell's in 1965 ('En 1965 regresa al Club la Bruja Raúl Belén, y el Oso Díaz comienza a mermar su participación', replaced by Celli) after his return for the 1964 tournament. Birth 1905-10-13 replaces the seeded placeholder; id year corrected from geronimo-diaz-u."
   },
   {
     "id": "gregorio-bianchi-1942",
@@ -12230,7 +12245,7 @@
     "notes": "Printed 'José Malleo' in the AFA 1965 first-division line-ups of argentinos-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Jos%C3%A9_Malleo: full name as on the article 'José Malleo', born 1944-01-29 at Rosario, Argentina, position as printed 'delantero', club span quoted 'Argentinos Juniors infobox 1965-1968, clubs table 1965-1969; text \"en cuatro temporadas (1965-1968)\"'. Research note: URL from es Argentinos Juniors category"
   },
   {
-    "id": "jose-maria-casullo-1911",
+    "id": "jose-maria-casullo-u",
     "firstName": "José María",
     "lastName": "Casullo",
     "born": "1911",
@@ -12239,10 +12254,10 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
     ],
-    "notes": "Director tecnico of rosario-central from 26/09/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José María Casullo', 26/09/1965 to 19/12/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1911: placeholder (D30). VERIFY-STAFF65: identity checked on https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Casullo (born Rosario; coached Rosario Central again in 1965), but the page prints no birth date (infobox 'siglo XX'): birth year stays the placeholder."
+    "notes": "Director tecnico of rosario-central from 26/09/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José María Casullo', 26/09/1965 to 19/12/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). Birth year estimated 1911: placeholder (D30). VERIFY-STAFF65: identity checked on https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Casullo (born Rosario; coached Rosario Central again in 1965), but the page prints no birth date (infobox 'siglo XX'): birth year stays the placeholder. ARG-IDS65: identity stays as checked, but the birth year 1911 in the id is a PLACEHOLDER, not a source (his own es article lists Rosario Central again in 1965 but prints no birth date (infobox 'siglo XX'): 1911 was an estimate): the id drops the year (jose-maria-casullo-1911 -> -u)."
   },
   {
-    "id": "jose-maria-silvero-1931-2",
+    "id": "jose-maria-silvero-1931",
     "firstName": "José María",
     "lastName": "Silvero",
     "born": "1931-09-21",
@@ -12250,9 +12265,10 @@
     "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Silvero",
+      "https://historiadeboca.com.ar/jugadores/jose-maria-silvero/322/1966/1966/9.html",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Printed 'José Silvero' in the AFA 1965 first-division line-ups of boca-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Silvero: full name as on the article 'José María Silvero', born 1931-09-21 at Provincia de Corrientes, Argentina, position as printed 'defensor', club span quoted 'Boca Juniors | Argentina | 1962-1966'. Research note: printed José, article José María; first guessed URL José_Silvero was 404"
+    "notes": "RP-09: birth date as printed on his Historia de Boca player page (born Mercedes (Corrientes)); nationality not printed, country is that of his club. DEDUPE-XSEASON: merged the same man jose-maria-silvero-1931-2 (placed at boca-juniors in 1965): same name, same full birth date 1931-09-21. Birth source: https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Silvero (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'José Silvero' in the AFA 1965 first-division line-ups of boca-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Jos%C3%A9_Mar%C3%ADa_Silvero: full name as on the article 'José María Silvero', born 1931-09-21 at Provincia de Corrientes, Argentina, position as printed 'defensor', club span quoted 'Boca Juniors | Argentina | 1962-1966'. Research note: printed José, article José María; first guessed URL José_Silvero was 404"
   },
   {
     "id": "jose-paflik-u",
@@ -12424,7 +12440,7 @@
     "notes": "Generated filler for racing-club-avellaneda 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 96.2 (START65-02)."
   },
   {
-    "id": "juan-carlos-cardenas-1945-2",
+    "id": "juan-carlos-cardenas-1945",
     "firstName": "Juan Carlos",
     "lastName": "Cárdenas",
     "born": "1945-07-25",
@@ -12432,9 +12448,11 @@
     "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas",
+      "https://en.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas",
+      "https://query.wikidata.org/sparql",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Printed 'Juan Cárdenas' in the AFA 1965 first-division line-ups of racing-club-avellaneda (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas: full name as on the article 'Juan Carlos Cárdenas', born 1945-07-25 at Santiago del Estero, Argentina, position as printed 'delantero', club span quoted 'infobox Racing Club 1962-1972; Clubes section Racing Club 1964-1972'. Research note: printed Juan Cárdenas; article Juan Carlos Cárdenas (Chango)"
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Racing Club). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1967, first leg. DEDUPE-XSEASON: merged the same man juan-carlos-cardenas-1945-2 (placed at racing-club-avellaneda in 1965): same name, same full birth date 1945-07-25. Birth source: https://es.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Juan Cárdenas' in the AFA 1965 first-division line-ups of racing-club-avellaneda (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Juan_Carlos_C%C3%A1rdenas: full name as on the article 'Juan Carlos Cárdenas', born 1945-07-25 at Santiago del Estero, Argentina, position as printed 'delantero', club span quoted 'infobox Racing Club 1962-1972; Clubes section Racing Club 1964-1972'. Research note: printed Juan Cárdenas; article Juan Carlos Cárdenas (Chango)"
   },
   {
     "id": "juan-carlos-carone-1942",
@@ -14490,17 +14508,19 @@
     "notes": "Generated filler for club-atletico-los-andes 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 84.8 (START65-02)."
   },
   {
-    "id": "marcos-norberto-conigliaro-1942",
-    "firstName": "Marcos Norberto",
+    "id": "marcos-conigliaro-1942",
+    "firstName": "Marcos",
     "lastName": "Conigliaro",
     "born": "1942-12-09",
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Marcos_Conigliaro",
+      "https://en.wikipedia.org/wiki/Marcos_Conigliaro",
+      "https://query.wikidata.org/sparql",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Printed 'Marcos Conigliaro' in the AFA 1965 first-division line-ups of estudiantes-la-plata (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Marcos_Conigliaro: full name as on the article 'Marcos Norberto Conigliaro', born 1942-12-09 at Quilmes, Buenos Aires, position as printed 'delantero centro', club span quoted 'Estudiantes de La Plata | 1965-1970'."
+    "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Estudiantes de La Plata). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1968, first leg. DEDUPE-XSEASON: merged the same man marcos-norberto-conigliaro-1942 (placed at estudiantes-la-plata in 1965): same name (names differ in print: 'Marcos Norberto' / 'Marcos', same surname), same full birth date 1942-12-09. Birth source: https://es.wikipedia.org/wiki/Marcos_Conigliaro (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Marcos Conigliaro' in the AFA 1965 first-division line-ups of estudiantes-la-plata (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Marcos_Conigliaro: full name as on the article 'Marcos Norberto Conigliaro', born 1942-12-09 at Quilmes, Buenos Aires, position as printed 'delantero centro', club span quoted 'Estudiantes de La Plata | 1965-1970'."
   },
   {
     "id": "mario-alfredo-aguirre-1900",
@@ -15758,6 +15778,20 @@
     "notes": "Generated filler for nueva-chicago 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 68.4 (START65-02)."
   },
   {
+    "id": "nestor-errea-1939",
+    "firstName": "Néstor",
+    "lastName": "Errea",
+    "born": "1939-04-27",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/N%C3%A9stor_Errea",
+      "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Ecuador)_squads",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "R-170: 1959 South American Championship (Ecuador, extra edition) squad of argentina (club printed 'Atlanta'). Birth as printed on the squads page (en.wikipedia). DEDUPE-XSEASON: merged the same man nestor-martin-errea-1939 (placed at boca-juniors in 1965): same name (names differ in print: 'Néstor Martín' / 'Néstor', same surname), same full birth date 1939-04-27. Birth source: https://es.wikipedia.org/wiki/N%C3%A9stor_Errea (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Néstor Martín Errea' in the AFA 1965 first-division line-ups of boca-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/N%C3%A9stor_Errea: full name as on the article 'Néstor Martín Errea', born 1939-04-27 at Buenos Aires, Argentina, position as printed 'portero', club span quoted 'club table: Boca Juniors \"1962 - 1965\" and \"1968\"; honours Primera 1965'. Research note: found via es category Futbolistas del Estudiantes de La Plata en los años 1960 (Estudiantes 1969-1970), also listed in the Boca 1960s category; article title Néstor Errea"
+  },
+  {
     "id": "nestor-fabian-arce-1945",
     "firstName": "Néstor Fabián",
     "lastName": "Arce",
@@ -15964,19 +15998,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "Printed 'Néstor Manfredi' in the AFA 1965 first-division line-ups of rosario-central (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/N%C3%A9stor_Manfredi: full name as on the article 'Néstor Manfredi', born 1942-08-22 at Rosario, Santa Fe, position as printed 'delantero', club span quoted 'Rosario Central (1961-1965)'. Research note: span ends 1965; URL from es Anexo list"
-  },
-  {
-    "id": "nestor-martin-errea-1939",
-    "firstName": "Néstor Martín",
-    "lastName": "Errea",
-    "born": "1939-04-27",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://es.wikipedia.org/wiki/N%C3%A9stor_Errea",
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "Printed 'Néstor Martín Errea' in the AFA 1965 first-division line-ups of boca-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/N%C3%A9stor_Errea: full name as on the article 'Néstor Martín Errea', born 1939-04-27 at Buenos Aires, Argentina, position as printed 'portero', club span quoted 'club table: Boca Juniors \"1962 - 1965\" and \"1968\"; honours Primera 1965'. Research note: found via es category Futbolistas del Estudiantes de La Plata en los años 1960 (Estudiantes 1969-1970), also listed in the Boca 1960s category; article title Néstor Errea"
   },
   {
     "id": "nestor-martinez-1941",
@@ -16330,7 +16351,7 @@
     "notes": "Generated filler for racing-club-avellaneda 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 96.2 (START65-02)."
   },
   {
-    "id": "norberto-claudio-bautista-1940-2",
+    "id": "norberto-claudio-bautista-1940",
     "firstName": "Norberto Claudio",
     "lastName": "Bautista",
     "born": "1940-12-30",
@@ -16338,9 +16359,10 @@
     "confidence": "unverified",
     "sources": [
       "https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista",
+      "https://en.wikipedia.org/wiki/1963_South_American_Championship_squads",
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Printed 'Norberto Bautista' in the AFA 1965 first-division line-ups of rosario-central (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista: full name as on the article 'Norberto Claudio Bautista', born 1940-12-30 at Rosario, Santa Fe, position as printed 'defensor (marcador de punta izquierda)', club span quoted 'Rosario Central 1959-1967 (119 apps)'. Research note: article title Norberto Claudio Bautista; URL from es Anexo list of Rosario Central players"
+    "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Rosario Central'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. DEDUPE-XSEASON: merged the same man norberto-claudio-bautista-1940-2 (placed at rosario-central in 1965): same name, same full birth date 1940-12-30. Birth source: https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Norberto Bautista' in the AFA 1965 first-division line-ups of rosario-central (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista: full name as on the article 'Norberto Claudio Bautista', born 1940-12-30 at Rosario, Santa Fe, position as printed 'defensor (marcador de punta izquierda)', club span quoted 'Rosario Central 1959-1967 (119 apps)'. Research note: article title Norberto Claudio Bautista; URL from es Anexo list of Rosario Central players"
   },
   {
     "id": "norberto-conde-1931",
@@ -17278,19 +17300,6 @@
     "notes": "Printed 'Oscar Ramos' in the AFA 1965 first-division line-ups of argentinos-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Oscar_Anselmo_Ramos: full name as on the article 'Oscar Anselmo Ramos', born 1938-03-21 at Argentina, position as printed 'defensor', club span quoted 'Argentinos Juniors \"1965\"'. Research note: single-year span; printed Oscar Ramos, article Oscar Anselmo Ramos (short form); URL from es Argentinos Juniors category"
   },
   {
-    "id": "oscar-antonio-pianetti-1942",
-    "firstName": "Oscar Antonio",
-    "lastName": "Pianetti",
-    "born": "1942-10-01",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Oscar_Pianetti",
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "Printed 'Oscar Pianetti' in the AFA 1965 first-division line-ups of boca-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Oscar_Pianetti: full name as on the article 'Oscar Antonio Pianetti', born 1942-10-01 at General Racedo, Entre Ríos, position as printed 'delantero por la derecha', club span quoted 'Boca Juniors | Argentina | 1964-1971'."
-  },
-  {
     "id": "oscar-calics-1939",
     "firstName": "Oscar",
     "lastName": "Calics",
@@ -17474,6 +17483,20 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for club-almirante-brown 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 67.1 (START65-02)."
+  },
+  {
+    "id": "oscar-pianetti-1942",
+    "firstName": "Oscar",
+    "lastName": "Pianetti",
+    "born": "1942-10-01",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Oscar_Pianetti",
+      "https://historiadeboca.com.ar/jugadores/oscar-antonio-pianetti/341/1966/1966/9.html",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "RP-09: birth date as printed on his Historia de Boca player page (born Gobernador Racedo (Entre Ríos)); nationality not printed, country is that of his club. DEDUPE-XSEASON: merged the same man oscar-antonio-pianetti-1942 (placed at boca-juniors in 1965): same name (names differ in print: 'Oscar Antonio' / 'Oscar', same surname), same full birth date 1942-10-01. Birth source: https://es.wikipedia.org/wiki/Oscar_Pianetti (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Oscar Pianetti' in the AFA 1965 first-division line-ups of boca-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Oscar_Pianetti: full name as on the article 'Oscar Antonio Pianetti', born 1942-10-01 at General Racedo, Entre Ríos, position as printed 'delantero por la derecha', club span quoted 'Boca Juniors | Argentina | 1964-1971'."
   },
   {
     "id": "oscar-raimundo-martin-1934",
@@ -20709,16 +20732,17 @@
     "notes": "R-179: 1966 World Cup squad of Argentina (shirt 4), club as printed 'Racing Club'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
-    "id": "roberto-resquin-u",
+    "id": "roberto-resquin-1929",
     "firstName": "Roberto",
     "lastName": "Resquín",
-    "born": "1919",
+    "born": "1929-01-01",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://es.wikipedia.org/wiki/Roberto_Resqu%C3%ADn"
     ],
-    "notes": "Director tecnico of san-lorenzo-de-almagro from 9 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 9 de mayo de 1965 to 27 de junio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 Roberto Resquín] VERIFY-STAFF65b: identity NOT confirmed (red link ('Roberto Resquin') on the es San Lorenzo Anexo: no article); the birth year 1919 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (roberto-resquin-1919 -> -u)."
+    "notes": "Director tecnico of san-lorenzo-de-almagro from 9 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 9 de mayo de 1965 to 27 de junio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 Roberto Resquín] VERIFY-STAFF65b: identity NOT confirmed (red link ('Roberto Resquin') on the es San Lorenzo Anexo: no article); the birth year 1919 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (roberto-resquin-1919 -> -u). VERIFY-STAFF65b: identity checked on his own es.wikipedia article https://es.wikipedia.org/wiki/Roberto_Resqu%C3%ADn reached by a link; Roberto Resquín, b. 1 January 1929 Caballito; the es article, reached from the es category of San Lorenzo coaches, lists San Lorenzo '(65, 77 y 78)' (the AFA prints him rounds 5-14, 9 May - 27 Jun). Birth 1929-01-01 replaces the seeded placeholder; id year corrected from roberto-resquin-u."
   },
   {
     "id": "roberto-reynoso-1938",
@@ -21496,6 +21520,24 @@
     "notes": "Generated filler for fenix-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 54.4 (START65-02)."
   },
   {
+    "id": "ruben-alfredo-magdalena-1942",
+    "firstName": "Rubén",
+    "lastName": "Magdalena",
+    "born": "1942-03-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena",
+      "https://historiadeboca.com.ar/jugadores/ruben-alfredo-magdalena/334/1966/1966/9.html",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963",
+      "https://www.wikidata.org/wiki/Q21208682",
+      "https://query.wikidata.org/sparql"
+    ],
+    "notes": "RP-09: birth date as printed on his Historia de Boca player page (born Llavallol (Buenos Aires)); nationality not printed, country is that of his club. DEDUPE-XSEASON: merged the same man ruben-magdalena-1865 (placed at boca-juniors in 1965): same name, same full birth date 1942-03-30. Birth source: https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
+  },
+  {
     "id": "ruben-avila-1941",
     "firstName": "Rubén",
     "lastName": "Ávila",
@@ -21507,6 +21549,20 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for defensores-de-corrientes-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "ruben-bedogni-1944",
+    "firstName": "Rubén",
+    "lastName": "Bedogni",
+    "born": "1944-12-30",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Rub%C3%A9n_Bedogni",
+      "https://query.wikidata.org/sparql",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "R-193: birth from Wikidata (exact label, footballer, club list checked: it holds the club the match page places him at, Estudiantes (LP)). Country = argentina (the club's country, or the nationality the page prints). Printed in Copa Libertadores 1971 final, first leg; Copa Libertadores 1971 final, second leg; Copa Libertadores 1971 final, play-off. No English Wikipedia article was returned for the label, so the SPARQL endpoint is the only source for the birth. DEDUPE-XSEASON: merged the same man ruben-delfor-bedogni-1944 (placed at estudiantes-la-plata in 1965): same name (names differ in print: 'Rubén Délfor' / 'Rubén', same surname), same full birth date 1944-12-30. Birth source: https://es.wikipedia.org/wiki/Rub%C3%A9n_Bedogni (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Rubén Bedogni' in the AFA 1965 first-division line-ups of estudiantes-la-plata (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Rub%C3%A9n_Bedogni: full name as on the article 'Rubén Délfor Bedogni', born 1944-12-30 at La Plata, Argentina, position as printed 'delantero', club span quoted 'infobox and Clubes table: Estudiantes de La Plata \"1964-1967\" and \"1971-1974\"'. Research note: found by reading es category Futbolistas del Estudiantes de La Plata en los años 1960 (47 pages)"
   },
   {
     "id": "ruben-bianchi-1944",
@@ -21665,19 +21721,6 @@
     "notes": "Generated filler for deportivo-espanol-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 55.7 (START65-02)."
   },
   {
-    "id": "ruben-delfor-bedogni-1944",
-    "firstName": "Rubén Délfor",
-    "lastName": "Bedogni",
-    "born": "1944-12-30",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Rub%C3%A9n_Bedogni",
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "Printed 'Rubén Bedogni' in the AFA 1965 first-division line-ups of estudiantes-la-plata (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Rub%C3%A9n_Bedogni: full name as on the article 'Rubén Délfor Bedogni', born 1944-12-30 at La Plata, Argentina, position as printed 'delantero', club span quoted 'infobox and Clubes table: Estudiantes de La Plata \"1964-1967\" and \"1971-1974\"'. Research note: found by reading es category Futbolistas del Estudiantes de La Plata en los años 1960 (47 pages)"
-  },
-  {
     "id": "ruben-fontana-1922",
     "firstName": "Rubén",
     "lastName": "Fontana",
@@ -21728,23 +21771,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for defensores-de-corrientes-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "ruben-magdalena-1942",
-    "firstName": "Rubén",
-    "lastName": "Magdalena",
-    "born": "1942-03-30",
-    "country": "argentina",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1963_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1963",
-      "https://es.wikipedia.org/wiki/Rub%C3%A9n_Magdalena",
-      "https://www.wikidata.org/wiki/Q21208682",
-      "https://query.wikidata.org/sparql"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1963 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
     "id": "ruben-moreno-1941",
@@ -23332,7 +23358,7 @@
     "notes": "Generated filler for estudiantes-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 77.2 (START65-02)."
   },
   {
-    "id": "victor-hugo-bagnulo-1915",
+    "id": "victor-hugo-bagnulo-u",
     "firstName": "Víctor Hugo",
     "lastName": "Bagnulo",
     "born": "1915",
@@ -23342,7 +23368,7 @@
       "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central",
       "https://es.wikipedia.org/wiki/Hugo_Bagnulo"
     ],
-    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Hugo_Bagnulo), which lists him as Rosario Central coach in 1965; Víctor Hugo Bagnulo Fernández, Montevideo. Two printed readings of the birth disagree on that one page: text '23 de julio de 1915', category 'Nacidos en 1916'. birth_dates_seen: 1915-07-23, 1916. Neither is set as a date: the year 1915 in the id/born is one of the two readings, kept as a placeholder (D30). Old id victor-hugo-bagnulo-1919 had no basis."
+    "notes": "Director tecnico of rosario-central from 27/06/1965 as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('Víctor Hugo Bagnulo', 27/06/1965 to 27/06/1965); new person by name as printed, never matched to an existing man on name + year (STAFF-ANCHOR, RP-ARG65M). Not at the 1965 start: takes the post on his date (staff_anchor). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Hugo_Bagnulo), which lists him as Rosario Central coach in 1965; Víctor Hugo Bagnulo Fernández, Montevideo. Two printed readings of the birth disagree on that one page: text '23 de julio de 1915', category 'Nacidos en 1916'. birth_dates_seen: 1915-07-23, 1916. Neither is set as a date: the year 1915 in the id/born is one of the two readings, kept as a placeholder (D30). Old id victor-hugo-bagnulo-1919 had no basis. ARG-IDS65: identity stays as checked, but the birth year 1915 in the id is a PLACEHOLDER, not a source (his own es article (Hugo Bagnulo) lists Rosario Central in 1965, but prints 23 July 1915 in the text and category 1916: no date is set, 1915 was one placeholder reading): the id drops the year (victor-hugo-bagnulo-1915 -> -u)."
   },
   {
     "id": "victor-hugo-bruno-1944",

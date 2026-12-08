@@ -484,6 +484,9 @@ final class OffBallRole {
             } else if (line == Position.Line.HALF && attacking) {
                 x += tk.of(TacticKnobs.Knob.PUSH_ATTACK_M, sl.position()); // wing halves "push up"
             }
+            if (line == Position.Line.BACK) {
+                x += tk.of(TacticKnobs.Knob.BACK_LINE_M, sl.position()); // ENG-SIGHT-c: the backs hold deeper in fog
+            }
         }
         if (line == Position.Line.BACK && !attacking) {
             double noise = tk.neutral() ? 0 : tk.value(TacticKnobs.Knob.OFFSIDE_LINE_NOISE);
@@ -535,6 +538,10 @@ final class OffBallRole {
                 : k[BrainProfiles.K_SPREAD_DRIBBLING]) + tc.instruction.spreadBias() : k[BrainProfiles.K_SPREAD_DEFEND];
         if (!tk.neutral() && line == Position.Line.HALF && !centreHalf) {
             spread *= 1 + tk.of(TacticKnobs.Knob.WING_HALF_WIDTH, sl.position()); // TAC-03 wing halves' width
+        }
+        if (!tk.neutral() && attacking
+                && (sl.position() == Position.RIGHT_WING || sl.position() == Position.LEFT_WING)) {
+            spread *= 1 + tk.of(TacticKnobs.Knob.WINGER_WIDTH, sl.position()); // ENG-SIGHT-c: infield, to be seen
         }
         if (thirdBack && line == Position.Line.BACK && !stopper) {
             spread *= 1 + THIRD_BACK_WIDEN; // ERA-25: with a third back the full backs go out to the wingers

@@ -280,6 +280,9 @@ def dedupe_aliases(staging: Path, ids_doc, loaded: set, prev_aliases: dict) -> d
             continue
         if d.get("keep") and d.get("drop") and d["keep"] != d["drop"]:
             pairs[d["drop"]] = d["keep"]
+    for a_old, a_new in list((prev_aliases or {}).items()):  # ARG-DEDUPE65: a merge row names the id as staged (-1865); the pack numbered its alias target
+        if a_old in pairs and a_new not in pairs and a_new not in loaded:
+            pairs[a_new] = pairs[a_old]
     for old in numbered:
         if old in loaded or old in out or old not in pairs:
             continue
@@ -288,6 +291,12 @@ def dedupe_aliases(staging: Path, ids_doc, loaded: set, prev_aliases: dict) -> d
             k, seen = pairs[k], seen + 1
         if k in loaded and k != old:
             out[old] = k
+    for old, t in list(out.items()):  # ARG-IDS65: an earlier alias whose target was itself renamed/merged since: follow the chain
+        seen = 0
+        while t not in loaded and t in pairs and seen < 16:
+            t, seen = pairs[t], seen + 1
+        if t in loaded and t != old:
+            out[old] = t
     return out
 
 
@@ -996,6 +1005,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     if not (sdir / "season.json").exists():
         raise SystemExit(f"no staged season `{season}`")
     out = root / pack
+    if not follow_on and was_follow_on(out):  # RAT90-DATA guard: a start-mode rebuild would regenerate squads and lose carried records
+        raise SystemExit(f"refusing a start-mode rebuild of `{pack}`: its manifest says it is a follow-on season. "
+                         f"Rebuild it with `--follow-on` (main() passes it by itself), e.g. "
+                         f"`build_start_pack.py --season {season} --pack {pack} --follow-on --evidence`.")
     # PACK-98: a start pack that gains an edition naming a club a later pack holds takes the record over, like a follow-on
     extend_start = not follow_on  # FIX-BUILD-STABLE: a country start pack too (Argentina 1893 takes the 1894 entrant St Andrew's over from season-1891)
     kept_ids = _read(out / "ids.json")
@@ -1501,7 +1514,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         if q.is_dir() and q.name != pack:
             loaded |= {r.get("id") for r in _read(q / "people.json") or [] if isinstance(r, dict)}
             other_aliased |= set(((_read(q / "aliases.json") or {}).get("person") or {}))
-    merged = {o: n for o, n in dedupe_aliases(staging, kept_ids, loaded, {}).items() if o not in other_aliased}
+    merged = {o: n for o, n in dedupe_aliases(staging, kept_ids, loaded, prev_alias_doc.get("person")).items() if o not in other_aliased}
     if renames or merged or any(prev_alias_doc.get(k) for k in validate.KINDS):
         aliases = {k: dict(prev_alias_doc.get(k) or {}) for k in validate.KINDS}
         aliases["person"].update(merged)

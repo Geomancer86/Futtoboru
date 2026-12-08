@@ -969,10 +969,10 @@ AFA_EXTRA = [
     {"club": "rosario-central", "nameAsPrinted": "José D'Amico", "person": "jose-damico-1914", "start": True,
      "from": "26 de abril de 1964", "to": "20 de junio de 1965", "source": [ANX + "Rosario_Central"],
      "note": "es Anexo (his cycle ends 20/06/1965); the AFA prints Bagnulo from round 14 (27 Jun)."},
-    {"club": "rosario-central", "nameAsPrinted": "Víctor Hugo Bagnulo", "person": "victor-hugo-bagnulo-1915",
+    {"club": "rosario-central", "nameAsPrinted": "Víctor Hugo Bagnulo", "person": "victor-hugo-bagnulo-u",
      "from": "27 de junio de 1965", "to": "19 de septiembre de 1965", "source": [AFA_PDF, ANX + "Rosario_Central"],
      "note": "AFA chronicle prints Bagnulo in rounds 14-19 (27 Jun - 19 Sep), PRIMARY; the es Anexo prints him for one match (27 Jun, debut v Atlanta, lost 1-2)."},
-    {"club": "rosario-central", "nameAsPrinted": "José María Casullo", "person": "jose-maria-casullo-1911",
+    {"club": "rosario-central", "nameAsPrinted": "José María Casullo", "person": "jose-maria-casullo-u",
      "from": "26 de septiembre de 1965", "to": "19 de diciembre de 1965", "source": [AFA_PDF, ANX + "Rosario_Central"],
      "note": "AFA chronicle prints Casullo from round 20 (26 Sep) to the end (19 Dec); the es Anexo prints the same cycle."},
     {"club": "club-atletico-independiente", "nameAsPrinted": "Manuel Giudice", "person": "manuel-giudice-1917", "start": True,
@@ -1138,7 +1138,12 @@ MANAGER_IDENTITIES = [
     {"old": "jose-manuel-garcia-perez-1909", "do": "link", "keep": "jose-garcia-perez-1921", "printed": "José Manuel García Pérez",
      "article": ES + "Jos%C3%A9_Garc%C3%ADa_P%C3%A9rez_(futbolista)",
      "why": "es 'José García Pérez (futbolista)' (linked from the Racing Anexo for 1965; Racing player 1938-58, b. 1921-12-03) is the staged Racing man of the 1956 squad, same full date"},
-    {"old": "alejandro-galan-1907", "do": "unconfirmed", "why": "no linked article reached for Gimnasia (La Plata)'s 1965 coach"},
+    {"old": "victor-hugo-bagnulo-1915", "do": "rename_u",
+     "why": "his own es article (Hugo Bagnulo) lists Rosario Central in 1965, but prints 23 July 1915 in the text and category 1916: no date is set, 1915 was one placeholder reading"},
+    {"old": "jose-maria-casullo-1911", "do": "rename_u",
+     "why": "his own es article lists Rosario Central again in 1965 but prints no birth date (infobox 'siglo XX'): 1911 was an estimate"},
+    {"old": "alejandro-galan-u", "do": "confirm", "born": "1912-07-06", "article": ES + "Jim_Lopes",
+     "why": "Alejandro Galán 'Jim Lopes/López' (the AFA prints the nickname), b. 1912-07-06 Buenos Aires; the es article, reached from the es category of Gimnasia y Esgrima La Plata coaches, lists Gimnasia y Esgrima La Plata 1964-1965 (the AFA prints him rounds 1-9, to 25 May)"},
     {"old": "antonio-faldutti-1926", "do": "unconfirmed", "why": "the es Independiente Anexo prints a Faldutti for 1966-67 as a red link: no article"},
     {"old": "antonio-mario-imbelloni-1908", "do": "unconfirmed", "why": "not on the es Independiente Anexo, no article reached"},
     {"old": "benicio-jose-acosta-1914", "do": "unconfirmed",
@@ -1148,16 +1153,29 @@ MANAGER_IDENTITIES = [
     {"old": "ernesto-bernardo-cucchiaroni-1915", "do": "unconfirmed",
      "why": "es 'Ernesto Cucchiaroni' (b. 1927-11-16) lists no coaching spell or year: not tied (the staged footballer ernesto-cucchiaroni-1927 stays apart)"},
     {"old": "geronimo-diaz-1924", "do": "unconfirmed", "why": "red link on the es Newell's Anexo: no article"},
-    {"old": "horacio-amable-torres-1917", "do": "unconfirmed", "why": "no linked article reached for Gimnasia (La Plata)'s 1965 coach"},
+    {"old": "horacio-amable-torres-1917", "do": "unconfirmed", "why": "his es article (Anexo and category link) gives no year for Gimnasia and no full birth date (c. 1927): not tied"},
     {"old": "jose-antonio-morales-1927", "do": "unconfirmed", "why": "no linked article reached for Argentinos Juniors' 1965 coach"},
     {"old": "jose-damico-1919", "do": "unconfirmed",
      "why": "es 'José D'Amico' (b. 1914-03-11) lists Rosario Central 1964 (to mid-1965) and Banfield in 1966, not Banfield in 1965: not tied to jose-damico-1914"},
     {"old": "juan-carlos-gimenez-1912", "do": "unconfirmed", "why": "red link on the es Racing Anexo: no article"},
     {"old": "luis-raul-cardoso-1919", "do": "unconfirmed", "why": "no linked article reached for Atlanta's 1965 coach"},
     {"old": "nicolas-palma-1912", "do": "unconfirmed", "why": "the es Anexo link 'Nicolás Palma' is another (Chilean) man, per RESEARCH_RP_ARG65M2"},
-    {"old": "roberto-resquin-1919", "do": "unconfirmed", "why": "red link ('Roberto Resquin') on the es San Lorenzo Anexo: no article"},
+    {"old": "roberto-resquin-u", "do": "confirm", "born": "1929-01-01", "article": ES + "Roberto_Resqu%C3%ADn",
+     "why": "Roberto Resquín, b. 1 January 1929 Caballito; the es article, reached from the es category of San Lorenzo coaches, lists San Lorenzo '(65, 77 y 78)' (the AFA prints him rounds 5-14, 9 May - 27 Jun)"},
     {"old": "vicente-de-la-mata-1914", "do": "unconfirmed",
      "why": "es 'Vicente de la Mata' (b. 1918-01-15, staged as vicente-de-la-mata-1918) lists Independiente staff roles without years and no 1965 coaching: not tied"},
+    # ARG-DEDUPE65 (WS PM): two -u men settled on a club-history page that itself names the club in 1965; `first`: the page leads the sources
+    {"old": "antonio-mario-imbelloni-u", "do": "confirm", "born": "1924-08-25", "first": True,
+     "article": "https://laferropedia.com/persona/antonio-mario-imbelloni-di-leo/", "site": "laferropedia.com profile",
+     "why": "Antonio Mario Imbelloni Di Leo, b. 25 August 1924 Gerli; the profile states 'en 1965, a Independiente' and its full name is the AFA print; "
+            "the date is the one his en.wikipedia article also gives; note: the en article omits Independiente; confidence unverified"},
+    {"old": "geronimo-diaz-u", "do": "confirm", "born": "1905-10-13", "article": "https://cunadeases.com/2021/10/13/geronimo-diaz-el-oso/",
+     "site": "cunadeases.com (Newell's history) profile",
+     "why": "Gerónimo Díaz 'el Oso', b. 13 October 1905 Barrancas as printed; the page names Newell's in 1965 ('En 1965 regresa al Club la Bruja Raúl Belén, "
+            "y el Oso Díaz comienza a mermar su participación', replaced by Celli) after his return for the 1964 tournament"},
+    {"old": "antonio-faldutti-u", "do": "note",
+     "why": "club-page evidence (cap.org.ar / El Gráfico 1965): at Platense from 22 Aug 1964, aged 36 in 1965; the birth year is NOT computed from that, "
+            "the placeholder birth stays and the id stays -u"},
 ]
 
 
@@ -1180,7 +1198,14 @@ def apply_manager_identities(staging: Path = STAGING, write: bool = True, anchor
         if old not in by_id:
             continue
         p = by_id[old]
-        stem = re.sub(r"-\d{4}$", "", old)
+        stem = re.sub(r"-(\d{4}|u)$", "", old)
+        if s["do"] == "note":
+            tag = f" ARG-DEDUPE65 note: {s['why']}."
+            if tag not in p.get("notes", ""):
+                p["notes"] = (p.get("notes", "") + tag).strip()
+                if write:
+                    st.write_people(staging / "people.json", people)
+            continue
         if s["do"] == "link":
             k = by_id[s["keep"]]
             for u in (s["article"], AFA_PDF):
@@ -1198,9 +1223,13 @@ def apply_manager_identities(staging: Path = STAGING, write: bool = True, anchor
         if s["do"] == "confirm":
             base = f"{stem}-{s['born'][:4]}"
             p["born"], p["confidence"] = s["born"], "unverified"
-            p["sources"] = list(p["sources"]) + [s["article"]]
-            p["notes"] = (p.get("notes", "") + f" VERIFY-STAFF65b: identity checked on his own es.wikipedia article {s['article']} "
+            p["sources"] = ([s["article"]] + list(p["sources"])) if s.get("first") else list(p["sources"]) + [s["article"]]
+            p["notes"] = (p.get("notes", "") + f" VERIFY-STAFF65b: identity checked on his own {s.get('site', 'es.wikipedia article')} {s['article']} "
                           f"reached by a link; {s['why']}. Birth {s['born']} replaces the seeded placeholder; id year corrected from {old}.").strip()
+        elif s["do"] == "rename_u":
+            base = f"{stem}-u"
+            p["notes"] = (p.get("notes", "") + f" ARG-IDS65: identity stays as checked, but the birth year {p['born']} in the id is a "
+                          f"PLACEHOLDER, not a source ({s['why']}): the id drops the year ({old} -> -u).").strip()
         else:
             base = f"{stem}-u"
             p["notes"] = (p.get("notes", "") + f" VERIFY-STAFF65b: identity NOT confirmed ({s['why']}); the birth year {p['born']} is "
@@ -1208,11 +1237,11 @@ def apply_manager_identities(staging: Path = STAGING, write: bool = True, anchor
         new, n = base, 1
         while new in taken:
             n += 1
-            new = f"{base}{n}" if s["do"] == "unconfirmed" else f"{base}-{n}"
+            new = f"{base}{n}" if s["do"] in ("unconfirmed", "rename_u") else f"{base}-{n}"
         taken.add(new)
         p["id"] = new
         mapping[old] = new
-        rows.append({"keep": new, "drop": old, "confidence": "certain", "sources": list(p["sources"][-1:]), "applied": True,
+        rows.append({"keep": new, "drop": old, "confidence": "certain", "sources": [s["article"]] if s.get("article") else list(p["sources"][-1:]), "applied": True,
                      "notes": f"VERIFY-STAFF65b: same man; the seeded birth year in the id was no source ({s['do']})."})
     if write and mapping:
         st.write_people(staging / "people.json", [p for p in people if p["id"] not in gone])
@@ -1241,6 +1270,9 @@ def main(argv=None) -> int:
     sm = apply_squad_men(write=not a.dry_run)
     print(f"ARG65-SQ-LINK dupes merged: {apply_dupe_links(write=not a.dry_run)}")
     print(f"ground names (RP-ARG65G): {apply_ground_names(write=not a.dry_run)}")
+    import dedupe_same_man  # noqa: E402  ARG-DEDUPE65: the same-man rules run after every fill, so a re-fill keeps the links
+    dd = dedupe_same_man.apply(STAGING, write=not a.dry_run)
+    print(f"ARG-DEDUPE65: {len(dd['linked'])} same-man links, {len(dd['near'])} near-misses")
     print(f"{SQ_TAG}: {len(sm['added'])} new men, {len(sm['linked'])} linked, {len(sm['retired'])} fillers retired, {len(sm['held'])} held")
     for c, p, tw, srcs in sm.get("relinked", []):
         print(f"  linked {c}: {p} -> {tw} (+ {' + '.join(srcs)})")

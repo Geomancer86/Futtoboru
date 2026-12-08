@@ -1,5 +1,6 @@
 """ARG65-03: every 1965 Argentine club has a DT, a president, a ground with capacity and m$n money; sourced DTs kept."""
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -429,15 +430,24 @@ def test_verify_staff65b_manager_identities():
     _c, setup, people, _g = _state()
     pack = {p["id"]: p for p in _read(PACK / "people.json")}
     aliases = _read(PACK / "aliases.json")["person"]
+    applied = {d["drop"]: d["keep"] for d in _read(fp.STAGING / "proposed" / "dedupe.json") if d.get("applied") and d.get("drop") and d.get("keep")}
+    settled = {x["old"] for x in fp.MANAGER_IDENTITIES if x["do"] == "confirm"}
     for s in fp.MANAGER_IDENTITIES:
+        if s["do"] == "note":  # ARG-DEDUPE65: the id stays, a note is added
+            assert "ARG-DEDUPE65 note" in people[s["old"]]["notes"] and people[s["old"]]["confidence"] == "placeholder"
+            continue
+        if s["do"] in ("unconfirmed", "rename_u") and re.sub(r"-(\d{4}|u)$", "", s["old"]) + "-u" in settled:
+            continue  # a later row confirmed the man on a club-history page: his id moved on
         assert s["old"] not in people and s["old"] not in pack  # renamed or merged away
-        new = aliases[s["old"]]
+        new = aliases.get(s["old"]) or applied[s["old"]]  # an id never numbered has no alias: its applied dedupe row names the new id
         assert new in people and new in pack
         p = pack[new]
         if s["do"] == "confirm":
             assert p["born"] == s["born"] and p["confidence"] == "unverified" and new.endswith(s["born"][:4])
         elif s["do"] == "link":
             assert s["article"] in p["sources"] and "[RP-ARG65M2 " in p["notes"]
+        elif s["do"] == "rename_u":
+            assert new.endswith("-u") and p["confidence"] == "placeholder" and "ARG-IDS65" in p["notes"]
         else:
             assert new.endswith("-u") and p["confidence"] == "placeholder" and "NOT confirmed" in p["notes"]
     anchors = _read(fp.ANCHORS_65)

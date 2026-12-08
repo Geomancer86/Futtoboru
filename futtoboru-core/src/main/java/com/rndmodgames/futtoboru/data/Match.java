@@ -92,6 +92,11 @@ public class Match implements Serializable {
      * substitute already gone on for a hurt man, or refused), both sides. Optional; null = none, as every old save.
      */
     private java.util.List<Substitution> subOrdersDropped;
+    /**
+     * ENG-SIGHT-c: how far each side adapted its game to fog, unlit patches and dusk ({@code SightAdaptation.encode},
+     * the ECS engine's). Optional; null = neither did (every instant result, every old save).
+     */
+    private String sightShift;
 
     /** MD-01d: the word each secretary said to his men before kick-off ({@code DressingRoomWord}); null: none. */
     private String homeWord;
@@ -693,6 +698,16 @@ public class Match implements Serializable {
     /** FIX-UI65: records the refused men (null or empty stores nothing, so a match with none saves nothing new). */
     public void setSubsRefused(java.util.List<Long> refused) {
         this.subsRefused = refused == null || refused.isEmpty() ? null : new java.util.ArrayList<>(refused);
+    }
+
+    /** ENG-SIGHT-c: how far each side adapted its game to the murk, or null when neither did. */
+    public String getSightShift() {
+        return sightShift;
+    }
+
+    /** ENG-SIGHT-c: records how far each side adapted to the murk (null: neither did, nothing new saved). */
+    public void setSightShift(String shift) {
+        this.sightShift = shift;
     }
 
     /** FIX-SUBORDER: the tactical orders given at the interval and not carried out, a read-only view; never null. */
