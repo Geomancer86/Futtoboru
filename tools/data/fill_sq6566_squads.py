@@ -266,7 +266,10 @@ def main(argv=None) -> int:
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     rep = apply(write=not a.dry_run)
+    import dedupe_same_man  # noqa: E402  DEDUPE65: the same-man rule runs after every fill, so a re-fill keeps the links
+    dd = dedupe_same_man.apply(STAGING, write=not a.dry_run)
     print(f"{TAG}: {len(rep['added'])} new men, {len(rep['linked'])} linked, {len(rep['retired'])} fillers retired, {len(rep['held'])} held")
+    print(f"DEDUPE65: {len(dd['linked'])} same-man links, {len(dd['near'])} near-misses (python tools/data/dedupe_same_man.py lists them)")
     for c, p, w in rep["held"]:
         print(f"  held {c}: {p}: {w}")
     for c, cs in sorted(rep["clubs"].items()):

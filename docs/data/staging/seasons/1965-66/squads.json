@@ -301,7 +301,7 @@
       "winston-foster-1865",
       "terry-hennessey-small-heath-1865",
       "stan-lynn-small-heath-1865",
-      "malcolm-page-small-heath-1865",
+      "malcolm-page-1947",
       "brian-sharples-1865",
       "ron-wylie-1865",
       "eric-barber-1865",
@@ -953,7 +953,7 @@
       "john-sillett-1936",
       "ronnie-rees-1944",
       "ernie-machin-1944",
-      "dave-clements-1945",
+      "david-clements-1945",
       "bill-glazier-1943",
       "bobby-gould-1946",
       "ray-hartle-1937",
@@ -3296,14 +3296,14 @@
       "doug-houston-1943",
       "steve-murray-1944",
       "alex-stuart-1940",
-      "bobby-cox-1934-2",
+      "bobby-cox-1934",
       "carl-bertelsen-1937",
       "ally-donaldson-1943",
       "jim-easton-1940",
-      "alex-hamilton-1936-2",
-      "george-ryden-1940-2",
+      "alex-hamilton-1936",
+      "george-ryden-1940",
       "eddie-hynd-1943",
-      "jocky-scott-1948-2",
+      "jocky-scott-1948",
       "kenny-cameron-1943-2",
       "jim-mclean-1937-2",
       "sammy-wilson-1936",
@@ -3337,14 +3337,6 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "george-ryden-1940-2": {
-        "position": "forward",
-        "source": "placeholder"
-      },
-      "jocky-scott-1948-2": {
-        "position": "forward",
-        "source": "placeholder"
-      },
       "kenny-cameron-1943-2": {
         "position": "forward",
         "source": "placeholder"
@@ -3354,6 +3346,14 @@
         "source": "placeholder"
       },
       "sammy-wilson-1936": {
+        "position": "forward",
+        "source": "placeholder"
+      },
+      "george-ryden-1940": {
+        "position": "forward",
+        "source": "placeholder"
+      },
+      "jocky-scott-1948": {
         "position": "forward",
         "source": "placeholder"
       }
