@@ -1,10 +1,10 @@
 {
     "schemaVersion": 1,
-    "note": "FUT-03 C-05 (view only): how the lamps of an exhibition night stand on the pitch, keyed by the kind id of era/exhibitions.json. Every number is placeholder (D30). layout: corners = a tower at each pitch corner, touchlines = lamps spread along both touchlines (count from the plan). height = lamp height in m (the shadow caster), reach = pool of the light map in m, shadowReach = how far its shadows run in m, inset = distance behind the line in m, intensity 0..1, flicker 0..1, rgb hex. 'default' serves a night whose kind is not listed (eight gas lamps).",
+    "note": "FUT-03 C-05 (view only): how the lamps of an exhibition night stand on the pitch, keyed by the kind id of era/exhibitions.json. Every number is placeholder (D30). layout: corners = a tower at each pitch corner, touchlines = lamps spread along both touchlines (count from the plan). height = lamp height in m (the shadow caster), reach = pool of the light map in m (what the viewer draws), sightReach = ENG-SIGHT-b: how far from the lamp a man can still make out another, in m (the engine's unlit patches are the ground no lamp's sightReach covers; set so a well-lit night on a 100 x 64 m pitch is about 90 % lit, the patches furthest from every lamp dark: mid-pitch between touchline lamps, the centre under corner towers; a larger ground is darker; the 11 m pool left four fifths of the ground dark), shadowReach = how far its shadows run in m, inset = distance behind the line in m, intensity 0..1, flicker 0..1, rgb hex. 'default' serves a night whose kind is not listed (eight gas lamps).",
     "kinds": {
-        "arc-light":      { "layout": "corners",    "height": 16, "reach": 30, "shadowReach": 75, "inset": 5, "intensity": 1.0, "flicker": 0.08, "rgb": "DCE8FF" },
-        "wells-light":    { "layout": "touchlines", "height": 6,  "reach": 11, "shadowReach": 26, "inset": 4, "intensity": 0.8, "flicker": 0.35, "rgb": "FFD9A0" },
-        "bulbs-on-poles": { "layout": "touchlines", "height": 8,  "reach": 14, "shadowReach": 32, "inset": 4, "intensity": 0.9, "flicker": 0.12, "rgb": "FFF2B8" }
+        "arc-light":      { "layout": "corners",    "height": 16, "reach": 30, "sightReach": 45, "shadowReach": 75, "inset": 5, "intensity": 1.0, "flicker": 0.08, "rgb": "DCE8FF" },
+        "wells-light":    { "layout": "touchlines", "height": 6,  "reach": 11, "sightReach": 32.5, "shadowReach": 26, "inset": 4, "intensity": 0.8, "flicker": 0.35, "rgb": "FFD9A0" },
+        "bulbs-on-poles": { "layout": "touchlines", "height": 8,  "reach": 14, "sightReach": 34, "shadowReach": 32, "inset": 4, "intensity": 0.9, "flicker": 0.12, "rgb": "FFF2B8" }
     },
-    "default":          { "layout": "touchlines", "height": 6,  "reach": 11, "shadowReach": 26, "inset": 6, "intensity": 0.9, "flicker": 0.12, "rgb": "FFC46A" }
+    "default":          { "layout": "touchlines", "height": 6,  "reach": 11, "sightReach": 35.5, "shadowReach": 26, "inset": 6, "intensity": 0.9, "flicker": 0.12, "rgb": "FFC46A" }
 }
