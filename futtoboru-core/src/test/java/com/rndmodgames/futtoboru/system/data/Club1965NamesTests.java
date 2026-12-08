@@ -73,8 +73,8 @@ class Club1965NamesTests {
 
     private static final String[] PACKS = { "core", "season-1889-90", "season-1890-91", "season-1891-92",
             "season-1892-93", "season-1893", "season-1893-94", "season-1894-95", "season-1895-96", "season-1896-97",
-            "season-1897-98", "season-1898-99", "season-1905-06", "season-1919-20", "season-1925-26",
-            "season-1965-66" };
+            "season-1897-98", "season-1898-99", "season-1899-1900", "season-1905-06", "season-1919-20",
+            "season-1925-26", "season-1965-66" }; // PACK-99 (64a43cc73): Portsmouth and QPR live in season-1899-1900
 
     private static JsonValue read(String path) throws Exception {
         try (InputStream in = Club1965NamesTests.class.getResourceAsStream("/gamedata/" + path)) {

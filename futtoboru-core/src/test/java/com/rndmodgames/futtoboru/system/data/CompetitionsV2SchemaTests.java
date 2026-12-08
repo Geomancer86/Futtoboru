@@ -104,8 +104,9 @@ class CompetitionsV2SchemaTests {
         DataRecord fl = shipped.get(GameData.PYRAMID, "england-fl");
         assertEquals(6, fl.raw("levels").size); // C2-18a: the national Third and the Fourth from 1958-59
         // C2-13: FA Cup 1888-1926 and from 1927-28; C2-18a: League Cup and Charity Shield from 1965-66;
-        // C2-18b: the Scottish League Cup from 1965-66; CONT-05: European Cup and CWC 1965-66; CONT-06: Fairs, Mitropa
-        assertEquals(9, shipped.records("qualification", null).size());
+        // C2-18b: the Scottish League Cup from 1965-66; CONT-05: European Cup and CWC 1965-66; CONT-06: Fairs, Mitropa;
+        // ER66-03/ER66-04: Fairs Cup 1967-68 and UEFA Cup 1971-72 rows; CONT-16a: Libertadores 1966 (season-1965 pack)
+        assertEquals(12, shipped.records("qualification", null).size());
         assertEquals(2, shipped.get(GameData.PYRAMID, "scotland-sl").raw("levels").size); // C2-18b: Second Division
         assertEquals("SF-F", shipped.get(GameData.COMPETITION, "fa-cup").raw("stages").child.next.getString("rounds"));
         DataRecord second = shipped.get(GameData.COMPETITION, "football-league-second");
@@ -123,7 +124,8 @@ class CompetitionsV2SchemaTests {
         assertEquals("england", fl.ref("country"));
         assertTrue(fl.runtimeId() > 0);
         assertEquals(2, fl.raw("levels").size);
-        List<DataRecord> q = data.records("qualification", null);
+        // the example replaces core's file only; a season pack's own records (CONT-16a, season-1965) stay
+        List<DataRecord> q = data.records("qualification", null).stream().filter(r -> "core".equals(r.pack)).toList();
         assertEquals(1, q.size());
         assertEquals("fa-cup", q.get(0).ref("to"));
         JsonValue stages = data.get(GameData.COMPETITION, "fa-cup").raw("stages");
