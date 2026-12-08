@@ -9,6 +9,11 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| POL-18 (desk preset named by the club's rung, Manager's desk in 1965; minor letters to the right post; LOOP-65's 95-letter week-5 spike folded) (WS lane) | WORKSTATION | `ws/POL-18` | 2026-12-08 |
+| FIX-ERA-FLOODLIT / GP-05a / LOOP-65 (EraGameDataTests: fa-1955-floodlit-cup-ties changes nothing; record per shape and book + since-you-changed W-D-L on the tactics sheet; 1965 loop-probe line: decisions/replies/read-only letters per League week, England Div 1 + Boca) (WS lanes) | WORKSTATION | `ws/FIX-ERA-FLOODLIT`, `ws/GP-05a`, `ws/LOOP-65` | 2026-12-08 |
+| DC-06w2 / CAL-DATA / GP-09a (D80 sweep rest: Leagues FL ids, ReElection fa-cup, CalendarRules defaults, MatchStats dribbling era, CommitteeSelection, AuthorityOverview, Second/ThirdDivision; EraScoring constants to dated per-country rows bit-for-bit; chairman + AI-manager traits as data with 1965 asks + transfer budget line) (WS lanes) | WORKSTATION | `ws/DC-06w2`, `ws/CAL-DATA`, `ws/GP-09a` | 2026-12-08 |
+| SND-OFF / FIX-SUBFEE-MN / FIX-KIT65 (playtest 8 Dec, D31: sound off by default + saved prefs migrated; 1965 Argentine sub fees double-indexed to m$n; 1965 kits sheet + Argentine club colours) (WS lanes) | WORKSTATION | `ws/SND-OFF`, `ws/FIX-SUBFEE-MN`, `ws/FIX-KIT65` | 2026-12-08 |
+| DC-06w / POL-29 / H-04 (D80 literal sweep: season, cup, temporal, match, tables, screens, club, committee; clean stderr on a healthy start; 1965 club display names = printed 1965-66 tables) (WS lanes) | WORKSTATION | `ws/DC-06w`, `ws/POL-29`, `ws/H-04` | 2026-12-08 |
 | RUL-01 / GP-03a / POL-14 (D82 Council FUT-05: substitute scope for League Cup + Scottish Div Two/League Cup; chief scout orders + opponent report; 1965 opening-Saturday start default) (WS lanes) | WORKSTATION | `ws/RUL-01`, `ws/GP-03a`, `ws/POL-14` | 2026-12-08 |
 | DC-03a2 (D80: England explicit calendar, per-season founding day, cup calendars as data, ScriptsManager/ExhibitionArranger/Climate) (WS lane) | WORKSTATION | `ws/DC-03a2` | 2026-12-08 |
 | DC-04a / DC-04b (D80: era constants -> dated per-country rows via EraRules.on(date, country): laws/tables/money/contracts; recruitment/grounds/training/tactics/scoring) (WS lanes) | WORKSTATION | `ws/DC-04a`, `ws/DC-04b` | 2026-12-07 |
