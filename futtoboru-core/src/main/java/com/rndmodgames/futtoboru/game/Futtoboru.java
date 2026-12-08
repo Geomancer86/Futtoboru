@@ -723,6 +723,9 @@ public class Futtoboru extends Game {
         // D60 P6: an older save's clubs get the stature their standing signals give today (null in the save)
         com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(loaded,
                 DatabaseLoader.getInstance().getGameData());
+        // GP-09a: an older save's clubs get a chairman and an AI manager trait
+        com.rndmodgames.futtoboru.engine.club.BoardTraits.ensureAll(loaded,
+                DatabaseLoader.getInstance().getGameData(), randomOf(this));
         this.jobManager = null;
         this.clubStaffManager = null;
         initializeJobSystem();

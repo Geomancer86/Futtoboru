@@ -1299,6 +1299,7 @@ PACK_FILES = {
     "career/backgrounds.json": ("career_background", None),
     "career/language_use.json": ("language_use", None),
     "club/stature.json": ("stature_tuning", None),
+    "club/board_traits.json": ("stature_tuning", None),
     "detail/presets.json": ("detail_preset", None),
     "cups/charity_cups.json": ("charity_cup", None),
     "cups/charity_tuning.json": ("charity_tuning", None),
@@ -2377,6 +2378,15 @@ def check_stature_tuning(data, where: str, rep: Report):
     check_vice_tuning(data, where, rep, STATURE_TUNING_GROUPS)
 
 
+BOARD_TRAIT_GROUPS = ("chairman-weight", "manager-weight", "transfer-share", "ask", "ask-confidence-yes",
+                      "ask-confidence-plead", "ask-confidence-no")
+
+
+def check_board_traits(data, where: str, rep: Report):
+    """GP-09a: as check_vice_tuning, for the chairman / AI-manager trait groups."""
+    check_vice_tuning(data, where, rep, BOARD_TRAIT_GROUPS)
+
+
 CHARITY_TUNING_GROUPS = ("dates", "entry", "effects", "tickets")
 
 
@@ -3155,6 +3165,7 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "health/influenza.json": check_influenza, "health/tuning.json": check_vice_tuning, "health/treatments.json": check_treatment_options,
                "training/tuning.json": check_training_tuning,
                "club/stature.json": check_stature_tuning,
+               "club/board_traits.json": check_board_traits,
                "detail/presets.json": check_detail_presets,
                "cups/charity_cups.json": check_charity_cups, "cups/charity_tuning.json": check_charity_tuning,
                "travel/tuning.json": check_travel_tuning,
