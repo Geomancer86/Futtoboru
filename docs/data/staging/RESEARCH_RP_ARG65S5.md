@@ -56,3 +56,8 @@ Link-following from es.wikipedia category pages, one request at a time in the in
 ## Searched, not finished (not "not found")
 - Not read: the es categories of Rosario Central (remaining Sasía, Cortés, Borgogno, Palacios, Hipólito), Boca beyond the 1960s decade, River, Gimnasia/Atlanta/Banfield/Platense decade categories, the inferiores and Guardametas subcategories of Huracán, Lanús, Vélez, San Lorenzo, Independiente, and the Racing/Estudiantes categories of other decades.
 - Printed men still without a confirmed article after the categories read: every printed name not listed above (see squads_1965_RP-ARG65S.json minus S2-S5 rows). Their absence from a category is not proof of no article.
+
+## Fold (RP-ARG65S5, 2026-12-08)
+- `incoming/RP-ARG65S5/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/identities_1965_RP-ARG65S5.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
