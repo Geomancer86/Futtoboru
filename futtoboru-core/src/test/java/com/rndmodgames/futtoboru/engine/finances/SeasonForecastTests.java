@@ -62,4 +62,26 @@ class SeasonForecastTests {
                 BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, 0, BigDecimal.ZERO, 0, 0, null);
         assertTrue(SeasonForecast.compute(none, Money::formatSd).lines().isEmpty());
     }
+
+    /** MON-65a: a 1965 club's closing balance, each line's basis mark, transfers so far shown but not added */
+    @Test
+    void a1965ClubMarksEachRateAndShowsTransfersSoFarOutsideTheTotal() {
+        SeasonForecast.Inputs in = new SeasonForecast.Inputs(new BigDecimal("10000"), 20, 11, new BigDecimal("18400"),
+                new BigDecimal("0.30"), null, new BigDecimal("4000"), BigDecimal.ZERO, BigDecimal.ZERO,
+                BigDecimal.ZERO, 0, BigDecimal.ZERO, 0, 1, new BigDecimal("7000"), SeasonForecast.BASIS_SOURCED,
+                new BigDecimal("-12000"), 2);
+        SeasonForecast.Forecast f = SeasonForecast.compute(in, Money::formatDecimal);
+        assertEquals(SeasonForecast.BASIS_SOURCED, line(f, "gate").basis());
+        assertEquals(SeasonForecast.BASIS_SOURCED, line(f, "cup").basis());
+        assertEquals(SeasonForecast.BASIS_BOOKS, line(f, "wages").basis());
+        assertFalse(line(f, "paid").included());
+        assertEquals(0, new BigDecimal("-12000").compareTo(line(f, "paid").amount()));
+        // 60720 - 80000 = -19280; the paid line and the cup are not in it
+        assertEquals(0, new BigDecimal("-19280.00").compareTo(f.total()));
+        assertEquals(0, new BigDecimal("-9280.00").compareTo(f.endBalance()));
+        SeasonForecast.Inputs guess = new SeasonForecast.Inputs(BigDecimal.ZERO, 4, 3, null, null,
+                new BigDecimal("100"), BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, BigDecimal.ZERO, 0,
+                BigDecimal.ZERO, 0, 0, null);
+        assertEquals(SeasonForecast.BASIS_PLACEHOLDER, line(SeasonForecast.compute(guess, Money::formatSd), "gate_guess").basis());
+    }
 }
