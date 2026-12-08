@@ -138,6 +138,48 @@ public final class PositionAssigner {
         return right ? Position.INSIDE_RIGHT : Position.INSIDE_LEFT;
     }
 
+    /**
+     * FIX-CB65: {@link #forGenerated(Player)} for a modern sheet (the era's gates offer a back four, see
+     * {@code TacticEra.modernSheet}): a back whose heading, strength and marking beat his tackling, speed and
+     * endurance is a centre-half, the others stay full backs. Before that the old places only.
+     */
+    public static Position forGenerated(Player p, boolean modernSheet) {
+        Position base = forGenerated(p);
+        return modernSheet && base == Position.FULL_BACK ? modernBack(p) : base;
+    }
+
+    /** FIX-CB65: a full back's modern place: centre-half when his central skills lead, else full-back. */
+    public static Position modernBack(Player p) {
+        int central = w(p.getHeading()) + w(p.getStrength()) + w(p.getMarking());
+        int wide = w(p.getTackling()) + w(p.getSpeed()) + w(p.getEndurance());
+        return central >= wide ? Position.CENTRE_HALF : Position.FULL_BACK;
+    }
+
+    /**
+     * FIX-CB65 (placeholder, D30): on a modern sheet, a back whose position the data only fills in (source
+     * {@code placeholder}, see {@code GameData.placeholderPositions}) is a centre-half when his own attributes say so
+     * ({@link #modernBack}). A sourced position is never touched. At least two full backs stay in the squad; the men
+     * are taken in squad order.
+     *
+     * @param squad    the club's men, attributes generated, positions set
+     * @param unsourced the men whose position is a placeholder (by identity)
+     */
+    public static void modernBacks(List<Player> squad, java.util.Set<Player> unsourced) {
+        int fullBacks = 0;
+        for (Player p : squad) {
+            fullBacks += p.getPosition() == Position.FULL_BACK ? 1 : 0;
+        }
+        for (Player p : squad) {
+            if (fullBacks <= 2) {
+                return;
+            }
+            if (p.getPosition() == Position.FULL_BACK && unsourced.contains(p) && modernBack(p) == Position.CENTRE_HALF) {
+                p.setPosition(Position.CENTRE_HALF);
+                fullBacks--;
+            }
+        }
+    }
+
     private static Map<Position, Integer> counts(List<Player> squad) {
         Map<Position, Integer> count = new EnumMap<>(Position.class);
         for (Position p : Position.values()) {

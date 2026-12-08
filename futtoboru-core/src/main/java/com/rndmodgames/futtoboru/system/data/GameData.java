@@ -1292,6 +1292,18 @@ public class GameData {
         return out;
     }
 
+    /** FIX-CB65: the men (canonical person ids) whose squad position is a {@code placeholder}, not a sourced word */
+    public java.util.Set<String> placeholderPositions(DataRecord squad) {
+        java.util.Set<String> out = new java.util.HashSet<>();
+        for (Map.Entry<String, JsonValue> e : squadTable(squad, "positions").entrySet()) {
+            String person = resolve(PERSON, e.getKey());
+            if (person != null && "placeholder".equals(e.getValue().getString("source", null))) {
+                out.add(person);
+            }
+        }
+        return out;
+    }
+
     /** POS-91: the data value of a position that names the forward line only (no slot) */
     public static final String LINE_FORWARD = "forward";
 
