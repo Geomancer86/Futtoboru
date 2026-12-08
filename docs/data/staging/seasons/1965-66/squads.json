@@ -9,7 +9,6 @@
       "brian-labone-1940",
       "brian-harris-1935",
       "alex-scott-1936",
-      "mike-trebilcock-1944",
       "alex-young-1937",
       "colin-harvey-1944",
       "derek-temple-1938",
@@ -31,7 +30,7 @@
       "george-heslop-1865"
     ],
     "ground": "goodison-park",
-    "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm"
+    "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm GOLDEN65-FIX-ENG: mike-trebilcock-1944 moved to plymouth-argyle for the opening day (his transfer anchor dates the move: 31 Dec 1965 to Everton)."
   },
   {
     "club": "sheffield-wednesday",
@@ -270,7 +269,6 @@
       "george-heslop-1940",
       "glyn-pardoe-1946",
       "cliff-sear-1865",
-      "colin-bell-1946",
       "roy-cheetham-1865",
       "stan-horne-1865",
       "bobby-kennedy-ardwick-1865",
@@ -284,7 +282,7 @@
       "neil-young-1944",
       "vic-gomersall-1865"
     ],
-    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (Manchester City 1965-66); Champions of the Second Division (promoted). Not a full senior squad guarantee: men with no table row are absent. Ground maine-road: staged ardwick 1955-56 and 1968-69 entries (Maine Road, Manchester City ground 1923-2003).",
+    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (Manchester City 1965-66); Champions of the Second Division (promoted). Not a full senior squad guarantee: men with no table row are absent. Ground maine-road: staged ardwick 1955-56 and 1968-69 entries (Maine Road, Manchester City ground 1923-2003). GOLDEN65-FIX-ENG: colin-bell-1946 moved to bury for the opening day (his transfer anchor dates the move: Mar 1966 to Manchester City).",
     "ground": "maine-road"
   },
   {
@@ -424,7 +422,6 @@
       "don-martin-1865",
       "graham-moore-1865",
       "bobby-brown-northampton-town-1865",
-      "george-hudson-1865",
       "bobby-hunt-1865",
       "derek-leck-1865",
       "brian-etheridge-1865",
@@ -855,7 +852,6 @@
       "stan-brown-1941",
       "pat-oconnell-1937",
       "john-dempsey-1946",
-      "allan-clarke-1946",
       "robert-drake-1943",
       "john-ryan-1947",
       "terry-parmenter-1947",
@@ -867,7 +863,7 @@
       "brian-nichols-1945",
       "george-cohen-1939"
     ],
-    "notes": "RP-02: the 23 men of the StatsCrew 1965-66 Fulham stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-FULFC923/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-02: the 23 men of the StatsCrew 1965-66 Fulham stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-FULFC923/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) GOLDEN65-FIX-ENG: allan-clarke-1946 moved to walsall for the opening day (his transfer anchor dates the move: Mar 1966 to Fulham).",
     "ground": "craven-cottage"
   },
   {
@@ -2499,9 +2495,10 @@
       "derek-webb-1946",
       "billy-harland-1940",
       "mick-downsborough-1943",
-      "ray-thompson-1940"
+      "ray-thompson-1940",
+      "mike-trebilcock-1944"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Plymouth_Argyle_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Plymouth_Argyle_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) GOLDEN65-FIX-ENG: mike-trebilcock-1944 added from everton (at plymouth-argyle until the move: 31 Dec 1965 to Everton; see transfers/anchors.json).",
     "positions": {
       "peter-hitchens-1933": {
         "position": "full-back",
@@ -2611,9 +2608,10 @@
       "jimmy-newton-1941",
       "jeff-munks-1942",
       "bob-cherry-1940",
-      "norman-gibson-1934"
+      "norman-gibson-1934",
+      "colin-bell-1946"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Bury_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Bury_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) GOLDEN65-FIX-ENG: colin-bell-1946 added from ardwick (at bury until the move: Mar 1966 to Manchester City; see transfers/anchors.json).",
     "positions": {
       "alun-lampard-1945": {
         "position": "full-back",
@@ -5513,9 +5511,10 @@
       "don-springett-1936",
       "ian-kinsella-1941",
       "dick-hindley-1940",
-      "kevin-ashurst-1938"
+      "kevin-ashurst-1938",
+      "allan-clarke-1946"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) GOLDEN65-FIX-ENG: allan-clarke-1946 added from fulham (at walsall until the move: Mar 1966 to Fulham; see transfers/anchors.json).",
     "positions": {
       "bobby-barnwell-1936": {
         "position": "full-back",

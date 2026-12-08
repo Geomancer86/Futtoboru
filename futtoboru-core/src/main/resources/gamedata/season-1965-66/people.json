@@ -14889,18 +14889,6 @@
     "notes": "R-182: birth 1940-07-01, birthplace Dudley from Wikidata Q5540568 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
   },
   {
-    "id": "george-hudson-u",
-    "firstName": "George",
-    "lastName": "Hudson",
-    "born": "1938-02-13",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder george-hudson-1865."
-  },
-  {
     "id": "george-hudson-1937",
     "firstName": "George",
     "lastName": "Hudson",

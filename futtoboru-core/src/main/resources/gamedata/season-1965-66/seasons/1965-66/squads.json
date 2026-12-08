@@ -9,7 +9,6 @@
       "brian-labone-1940",
       "brian-harris-1935",
       "alex-scott-1936",
-      "mike-trebilcock-1944",
       "alex-young-1937",
       "colin-harvey-1944",
       "derek-temple-1938",
@@ -31,7 +30,7 @@
       "george-heslop-u"
     ],
     "ground": "goodison-park",
-    "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm ECO65-ANCHOR: balance 71600 gbp is a placeholder (D30): estimate: 0.25 of the year's income, everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets); the accounts print no cash balance (placeholder, D30); wage bill 76687 gbp is sourced (the printed players' wages line: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)); members money 78572 gbp is sourced (Everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): season ticket sales 78,572 pounds); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm GOLDEN65-FIX-ENG: mike-trebilcock-1944 moved to plymouth-argyle for the opening day (his transfer anchor dates the move: 31 Dec 1965 to Everton). ECO65-ANCHOR: balance 71600 gbp is a placeholder (D30): estimate: 0.25 of the year's income, everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets); the accounts print no cash balance (placeholder, D30); wage bill 76687 gbp is sourced (the printed players' wages line: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)); members money 78572 gbp is sourced (Everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): season ticket sales 78,572 pounds); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "balance": 71600,
     "wageBill": 76687,
     "subscriptions": 78572,
@@ -39,15 +38,15 @@
     "manager": "harry-catterick-1917",
     "president": "george-forster-1909",
     "positions": {
+      "ray-wilson-1934": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Ray_Wilson_(English_footballer)"
+      },
       "gordon-west-1943": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
       "tommy-wright-1944": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "ray-wilson-1934": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -67,84 +66,80 @@
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "mike-trebilcock-1944": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "alex-young-1937": {
-        "position": "inside-left",
+        "position": "full-back",
         "source": "placeholder"
       },
       "colin-harvey-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "derek-temple-1938": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "fred-pickering-u": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "jimmy-gabriel-u": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "john-hurst-1947": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "sandy-brown-everton-u": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "johnny-morrissey-1940": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "andy-rankin-u": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "geoff-barnett-u": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "dennis-stevens-u": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jimmy-husband-1947": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "gerry-humphreys-u": {
+      "derek-temple-1938": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "joe-royle-1949": {
+      "fred-pickering-u": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "stuart-shaw-u": {
+      "jimmy-gabriel-u": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "derek-smith-u": {
+      "john-hurst-1947": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "gerry-glover-u": {
+      "sandy-brown-everton-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "frank-darcy-u": {
+      "johnny-morrissey-1940": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "george-heslop-u": {
+      "andy-rankin-u": {
         "position": "inside-right",
+        "source": "placeholder"
+      },
+      "geoff-barnett-u": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dennis-stevens-u": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "jimmy-husband-1947": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "gerry-humphreys-u": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "joe-royle-1949": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "stuart-shaw-u": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "derek-smith-u": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "gerry-glover-u": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "frank-darcy-u": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "george-heslop-u": {
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
@@ -217,17 +212,6 @@
           "honours": [
             "champion"
           ]
-        }
-      },
-      "mike-trebilcock-1944": {
-        "R": 0.4729,
-        "confidence": 0.72,
-        "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:mike-trebilcock-1944:1965-66, http://www.evertonresults.com/196566summary.htm (season summary table)",
-        "evidence": {
-          "leagueApps": 7,
-          "leagueGoals": 2,
-          "cupApps": 2
         }
       },
       "alex-young-1937": {
@@ -627,6 +611,10 @@
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season"
       },
+      "ron-yeats-1937": {
+        "position": "centre-half",
+        "source": "https://en.wikipedia.org/wiki/Ron_Yeats"
+      },
       "roger-hunt-1938": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season"
@@ -655,32 +643,28 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "ron-yeats-1937": {
+      "gerry-byrne-1938": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "gerry-byrne-1938": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "tommy-smith-1945": {
-        "position": "inside-right",
+        "position": "half-back",
         "source": "placeholder"
       },
       "ian-callaghan-1942": {
-        "position": "full-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "gordon-milne-1937": {
-        "position": "inside-left",
+        "position": "full-back",
         "source": "placeholder"
       },
       "willie-stevenson-1939": {
-        "position": "half-back",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "peter-thompson-1942": {
-        "position": "left-wing",
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -922,7 +906,6 @@
       "george-heslop-1940",
       "glyn-pardoe-1946",
       "cliff-sear-1936",
-      "colin-bell-1946",
       "roy-cheetham-1939",
       "stan-horne-1944",
       "bobby-kennedy-ardwick-1937",
@@ -936,7 +919,7 @@
       "neil-young-1944",
       "vic-gomersall-1942"
     ],
-    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (Manchester City 1965-66); Champions of the Second Division (promoted). Not a full senior squad guarantee: men with no table row are absent. Ground maine-road: staged ardwick 1955-56 and 1968-69 entries (Maine Road, Manchester City ground 1923-2003). ECO65-ANCHOR: balance 25000 gbp is a placeholder (D30): generated; wage bill 92600 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30); members money 65200 gbp is a placeholder (D30): estimate: wage bill x 0.704, the England Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 809 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.244, England Division 2's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "R-810: the men printed in the squad statistics table of https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (Manchester City 1965-66); Champions of the Second Division (promoted). Not a full senior squad guarantee: men with no table row are absent. Ground maine-road: staged ardwick 1955-56 and 1968-69 entries (Maine Road, Manchester City ground 1923-2003). GOLDEN65-FIX-ENG: colin-bell-1946 moved to bury for the opening day (his transfer anchor dates the move: Mar 1966 to Manchester City). ECO65-ANCHOR: balance 25000 gbp is a placeholder (D30): generated; wage bill 92600 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30); members money 65200 gbp is a placeholder (D30): estimate: wage bill x 0.704, the England Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 809 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.244, England Division 2's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "maine-road",
     "balance": 25000,
     "wageBill": 92600,
@@ -1005,28 +988,24 @@
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "colin-bell-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "roy-cheetham-1939": {
-        "position": "inside-left",
+        "position": "full-back",
         "source": "placeholder"
       },
       "stan-horne-1944": {
-        "position": "half-back",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "bobby-kennedy-ardwick-1937": {
-        "position": "left-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "alan-oakes-1942": {
-        "position": "full-back",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "vic-gomersall-1942": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -1117,17 +1096,6 @@
           "leagueApps": 19,
           "leagueGoals": 1,
           "cupApps": 5
-        }
-      },
-      "colin-bell-1946": {
-        "R": 0.5212,
-        "confidence": 0.8,
-        "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:colin-bell-1946:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)",
-        "evidence": {
-          "leagueApps": 11,
-          "leagueGoals": 4,
-          "cupApps": 0
         }
       },
       "roy-cheetham-1939": {
@@ -2762,7 +2730,6 @@
       "don-martin-u",
       "graham-moore-u",
       "bobby-brown-northampton-town-u",
-      "george-hudson-u",
       "bobby-hunt-u",
       "derek-leck-u",
       "brian-etheridge-u",
@@ -2861,10 +2828,6 @@
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
       },
       "bobby-brown-northampton-town-u": {
-        "position": "centre-forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "george-hudson-u": {
         "position": "centre-forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
       },
@@ -3098,17 +3061,6 @@
           "leagueApps": 21,
           "leagueGoals": 9,
           "cupApps": 1
-        }
-      },
-      "george-hudson-u": {
-        "R": 0.663,
-        "confidence": 0.8,
-        "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-hudson-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season (squad statistics table)",
-        "evidence": {
-          "leagueApps": 11,
-          "leagueGoals": 6,
-          "cupApps": 0
         }
       },
       "bobby-hunt-u": {
@@ -3618,6 +3570,10 @@
         "position": "forward",
         "source": "https://www.statscrew.com/worldfootball/stats/t-LEEUN127/y-1965"
       },
+      "billy-bremner-1942": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Billy_Bremner"
+      },
       "albert-johanneson-1940": {
         "position": "forward",
         "source": "https://www.statscrew.com/worldfootball/stats/t-LEEUN127/y-1965"
@@ -3635,10 +3591,6 @@
         "source": "placeholder"
       },
       "alan-peacock-1937": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "billy-bremner-1942": {
         "position": "right-wing",
         "source": "placeholder"
       },
@@ -4259,6 +4211,10 @@
     "manager": "bill-nicholson-1909",
     "president": "billy-crisp-1895",
     "positions": {
+      "jimmy-greaves-1940": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Greaves"
+      },
       "cliff-jones-1935": {
         "position": "forward",
         "source": "https://www.statscrew.com/worldfootball/stats/t-TOTHO276/y-1965"
@@ -4275,84 +4231,80 @@
         "position": "goalkeeper",
         "source": "https://www.statscrew.com/worldfootball/stats/t-TOTHO276/y-1965"
       },
-      "jimmy-greaves-1940": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "alan-gilzean-1938": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       },
       "eddie-clayton-1937": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "frank-saul-1943": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "jimmy-robertson-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "dave-mackay-1934": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "derek-possee-1946": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "cyril-knowles-1944": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "keith-weller-1946": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "neil-johnson-1946": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "maurice-norman-1934": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "laurie-brown-1937": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alan-mullery-1941": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "roy-low-1944": {
+      "jimmy-robertson-1944": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "stephen-pitt-1948": {
+      "dave-mackay-1934": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "ron-henry-1934": {
+      "derek-possee-1946": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "john-collins-1949": {
+      "cyril-knowles-1944": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "roger-hoy-1946": {
+      "keith-weller-1946": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "joe-kinnear-1946": {
+      "neil-johnson-1946": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "phil-beal-1945": {
+      "maurice-norman-1934": {
         "position": "left-wing",
+        "source": "placeholder"
+      },
+      "laurie-brown-1937": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alan-mullery-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roy-low-1944": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "stephen-pitt-1948": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ron-henry-1934": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-collins-1949": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "roger-hoy-1946": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joe-kinnear-1946": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "phil-beal-1945": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -5035,7 +4987,6 @@
       "stan-brown-1941",
       "pat-oconnell-1937",
       "john-dempsey-1946",
-      "allan-clarke-1946",
       "robert-drake-1943",
       "john-ryan-1947",
       "terry-parmenter-1947",
@@ -5047,7 +4998,7 @@
       "brian-nichols-1945",
       "george-cohen-1939"
     ],
-    "notes": "RP-02: the 23 men of the StatsCrew 1965-66 Fulham stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-FULFC923/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 67700 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 68300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 70000 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-02: the 23 men of the StatsCrew 1965-66 Fulham stats page (League apps and goals, all with at least one League appearance). Source: https://www.statscrew.com/worldfootball/stats/t-FULFC923/y-1965 generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) GOLDEN65-FIX-ENG: allan-clarke-1946 moved to walsall for the opening day (his transfer anchor dates the move: Mar 1966 to Fulham). ECO65-ANCHOR: balance 67700 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 68300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 70000 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "craven-cottage",
     "balance": 67700,
     "wageBill": 68300,
@@ -5065,10 +5016,6 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-FULFC923/y-1965"
       },
       "johnny-haynes-1934": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-FULFC923/y-1965"
-      },
-      "allan-clarke-1946": {
         "position": "forward",
         "source": "https://www.statscrew.com/worldfootball/stats/t-FULFC923/y-1965"
       },
@@ -7596,9 +7543,10 @@
       "derek-webb-1946",
       "billy-harland-1940",
       "mick-downsborough-1943",
-      "ray-thompson-1940"
+      "ray-thompson-1940",
+      "mike-trebilcock-1944"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Plymouth_Argyle_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 21200 gbp is a placeholder (D30): generated; wage bill 52900 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30); members money 37200 gbp is a placeholder (D30): estimate: wage bill x 0.704, the England Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 809 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.244, England Division 2's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Plymouth_Argyle_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) GOLDEN65-FIX-ENG: mike-trebilcock-1944 added from everton (at plymouth-argyle until the move: 31 Dec 1965 to Everton; see transfers/anchors.json). ECO65-ANCHOR: balance 21200 gbp is a placeholder (D30): generated; wage bill 52900 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30); members money 37200 gbp is a placeholder (D30): estimate: wage bill x 0.704, the England Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 809 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.244, England Division 2's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "peter-hitchens-1933": {
         "position": "full-back",
@@ -7679,6 +7627,10 @@
       "richie-reynolds-1948": {
         "position": "inside-right",
         "source": "placeholder"
+      },
+      "mike-trebilcock-1944": {
+        "position": "half-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -7758,9 +7710,10 @@
       "jimmy-newton-1941",
       "jeff-munks-1942",
       "bob-cherry-1940",
-      "norman-gibson-1934"
+      "norman-gibson-1934",
+      "colin-bell-1946"
     ],
-    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Bury_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 13600 gbp is a placeholder (D30): generated; wage bill 48900 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30); members money 34400 gbp is a placeholder (D30): estimate: wage bill x 0.704, the England Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 809 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.244, England Division 2's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RP-04c: membership from https://en.wikipedia.org/wiki/List_of_Bury_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) GOLDEN65-FIX-ENG: colin-bell-1946 added from ardwick (at bury until the move: Mar 1966 to Manchester City; see transfers/anchors.json). ECO65-ANCHOR: balance 13600 gbp is a placeholder (D30): generated; wage bill 48900 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30); members money 34400 gbp is a placeholder (D30): estimate: wage bill x 0.704, the England Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 809 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.244, England Division 2's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "alun-lampard-1945": {
         "position": "full-back",
@@ -7839,6 +7792,10 @@
         "source": "placeholder"
       },
       "jimmy-kerr-1949": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "colin-bell-1946": {
         "position": "half-back",
         "source": "placeholder"
       }
@@ -11286,9 +11243,10 @@
       "don-springett-1936",
       "ian-kinsella-1941",
       "dick-hindley-1940",
-      "kevin-ashurst-1938"
+      "kevin-ashurst-1938",
+      "allan-clarke-1946"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 18000 gbp is a placeholder (D30): generated; wage bill 44900 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30); members money 23700 gbp is a placeholder (D30): estimate: wage bill x 0.528, the England Division 3 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 650 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.000, England Division 3's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) GOLDEN65-FIX-ENG: allan-clarke-1946 added from fulham (at walsall until the move: Mar 1966 to Fulham; see transfers/anchors.json). ECO65-ANCHOR: balance 18000 gbp is a placeholder (D30): generated; wage bill 44900 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.519 (placeholder estimate, D30); members money 23700 gbp is a placeholder (D30): estimate: wage bill x 0.528, the England Division 3 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 650 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.000, England Division 3's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "bobby-barnwell-1936": {
         "position": "full-back",
@@ -11368,6 +11326,10 @@
       },
       "kevin-ashurst-1938": {
         "position": "wing-half",
+        "source": "placeholder"
+      },
+      "allan-clarke-1946": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
