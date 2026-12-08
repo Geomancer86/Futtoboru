@@ -135,14 +135,114 @@ public final class NationalCups {
         return calendar(cup, startYear).label();
     }
 
-    /** True when the club may enter the cup: a cup on its own calendar takes its own country's clubs only */
+    /** True when the club may enter the cup, in the game being played ({@link #member(SaveGame, Competition, Club)}) */
     public static boolean member(Competition cup, Club club) {
-        if (!ownCalendar(cup)) {
-            return true;
+        return member(com.rndmodgames.futtoboru.engine.era.EraRules.currentGame(), cup, club);
+    }
+
+    /**
+     * True when the club may enter the cup. A cup on its own calendar (the Scottish Cup) takes its own country's clubs
+     * only. FIX-CUP-MEMBER (D31): any other national cup (the FA Cup) takes its association's clubs: the club's country
+     * is the cup's, or the club plays in a league of the cup's country (the Welsh clubs of the Football League in
+     * 1965), or the cup's sourced data editions of the season and the five before it list clubs of the club's country
+     * (the Irish and Welsh entrants of 1888-90): never another association's clubs (an Argentine club, a Scot whose
+     * own cup is in the game). A cup or club of unknown country (tests, legacy saves) is open, as before.
+     */
+    public static boolean member(SaveGame game, Competition cup, Club club) {
+        if (club == null) {
+            return false;
         }
         String country = countryOf(cup);
-        return club != null && club.getCountry() != null && country != null
-                && country.equals(club.getCountry().getDataId());
+        if (ownCalendar(cup)) {
+            return club.getCountry() != null && country != null && country.equals(club.getCountry().getDataId());
+        }
+        String clubCountry = club.getCountry() != null ? club.getCountry().getDataId() : null;
+        if (country == null || clubCountry == null || country.equals(clubCountry)) {
+            return true;
+        }
+        if (game != null) {
+            League league = Leagues.of(game, club);
+            if (league != null && country.equals(league.getCountryDataId())) {
+                return true;
+            }
+            if (club.getCountry().getId() != null && countriesWithOwnCup(game).contains(club.getCountry().getId())) {
+                return false; // SCO-CUP: a club whose country plays its own cup enters that one
+            }
+        }
+        int startYear = game != null && game.getGameDate() != null ? seasonOf(cup, game.getGameDate().toLocalDate())
+                : Integer.MAX_VALUE;
+        return admittedCountries(cup, startYear).contains(clubCountry);
+    }
+
+    /** Years before the season whose sourced cup entrants still admit their countries (D30: placeholder) */
+    public static final int ADMIT_YEARS = 5;
+
+    private static final java.util.Map<String, java.util.Set<String>> ADMITTED = new java.util.concurrent.ConcurrentHashMap<>();
+
+    /**
+     * FIX-CUP-MEMBER: the countries (data ids) of the clubs the cup's sourced data editions list in the season starting
+     * in {@code startYear} and the {@link #ADMIT_YEARS} before it; with none in that window, the latest edition before
+     * it. The data is the dated admit list; a save's own editions never are (a wrong entry would carry on).
+     */
+    public static java.util.Set<String> admittedCountries(Competition cup, int startYear) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        if (db == null || cup == null || cup.getDataId() == null || db.getCompetitions() == null) {
+            return java.util.Set.of();
+        }
+        String key = System.identityHashCode(db) + ":" + cup.getDataId() + ":" + startYear;
+        return ADMITTED.computeIfAbsent(key, k -> {
+            Competition data = null;
+            for (Competition c : db.getCompetitions()) {
+                if (c != null && cup.getDataId().equals(c.getDataId())) {
+                    data = c;
+                    break;
+                }
+            }
+            java.util.Set<String> out = new java.util.HashSet<>();
+            if (data == null || data.getEditions() == null) {
+                return out;
+            }
+            int latest = Integer.MIN_VALUE;
+            for (com.rndmodgames.futtoboru.data.CompetitionEdition e : data.getEditions()) {
+                int y = startYearOf(e);
+                if (y != Integer.MIN_VALUE && y <= startYear && y > latest) {
+                    latest = y;
+                }
+            }
+            int from = Math.min(latest, startYear - ADMIT_YEARS);
+            for (com.rndmodgames.futtoboru.data.CompetitionEdition e : data.getEditions()) {
+                int y = startYearOf(e);
+                if (y == Integer.MIN_VALUE || y > startYear || y < from || e.getParticipantClubsIds() == null) {
+                    continue;
+                }
+                for (Long id : e.getParticipantClubsIds()) {
+                    Club c = db.getClubById(id);
+                    if (c != null && c.getCountry() != null && c.getCountry().getDataId() != null) {
+                        out.add(c.getCountry().getDataId());
+                    }
+                }
+            }
+            return java.util.Collections.unmodifiableSet(out);
+        });
+    }
+
+    private static final java.util.regex.Pattern SEASON_LABEL = java.util.regex.Pattern.compile("(\\d{4})-\\d{2,4}");
+
+    /** The start year of a data edition: its start date, else the "1888-89" of its name, else MIN_VALUE */
+    private static int startYearOf(com.rndmodgames.futtoboru.data.CompetitionEdition e) {
+        if (e == null) {
+            return Integer.MIN_VALUE;
+        }
+        if (e.getName() != null) {
+            java.util.regex.Matcher m = SEASON_LABEL.matcher(e.getName());
+            if (m.find()) {
+                return Integer.parseInt(m.group(1));
+            }
+        }
+        if (e.getStartDate() != null) {
+            return SeasonCalendar.defaultStartYearOf(e.getStartDate().toLocalDate());
+        }
+        return Integer.MIN_VALUE;
     }
 
     /** The top league of the cup's country in the game (its last table tops up the exempt clubs), or null */
