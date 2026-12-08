@@ -104,7 +104,10 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-LINDEBT3 re-pin (was 78c6af985972d1aa/31): the whole run moved before the founding (cup scratches, see
     // ENGLAND_TO_FOUNDING), so every stream after it draws differently; 34 ties
     // FIX-L1892 re-pin (was 85f8c86b0672ec21/34): the run moved before the founding (see ENGLAND_TO_FOUNDING): 36 ties
-    static final String SCOTTISH_CUP_1891 = "e227761ed2c9bf33/36";
+    // FIX-SCOTCUP-DAY re-pin (was e227761ed2c9bf33/36, measured on the tree before develop 71689fd20 was merged in):
+    // on the merged tree (England digests unchanged) the Scottish run draws other ties: 39 ties, 8 replays, Cowlairs win;
+    // the final, fixed for 7 Feb 1891, was put off by a flooded ground (POST-01) to Monday 9 Feb
+    static final String SCOTTISH_CUP_1891 = "f9d5abd9fd8a8bb1/39";
 
     @AfterAll
     static void finish() {
@@ -240,13 +243,21 @@ class ScottishSeasonBotTest extends BaseTest {
                 assertTrue(replayed, "a drawn tie is replayed: " + m.getBracketPath());
             }
         }
+        // FIX-SCOTCUP-DAY: the calendar names the day the final is fixed for; the weather may still put it off (POST-01,
+        // every match alike: in this run Cowlairs' ground flooded on 7 Feb 1891 and the final was played on Monday
+        // 9 Feb), so the check reads the day it was fixed for and allows only a frost or flood call-off after it
         LocalDate finalDay = null;
         for (Match m : ties.values()) {
             if (m.getRound() == finalRound && !(m.getBracketPath() != null && m.getBracketPath().endsWith("R"))) {
-                finalDay = m.getMatchDateTime().toLocalDate();
+                java.time.LocalDateTime fixed = m.getPostponedFrom() != null ? m.getPostponedFrom() : m.getMatchDateTime();
+                finalDay = fixed.toLocalDate();
+                if (m.getPostponedFrom() != null) {
+                    assertTrue("frost".equals(m.getPostponedWhy()) || "flood".equals(m.getPostponedWhy()),
+                            "the final was put off only by the weather: " + m.getPostponedWhy());
+                }
             }
         }
-        assertEquals(LocalDate.of(1891, 2, 7), finalDay, "the final on Scotland's calendar day");
+        assertEquals(LocalDate.of(1891, 2, 7), finalDay, "the final fixed for Scotland's calendar day");
         String scottishCup = EnglandDigest.sha(scottishCupLines(g, ties.values()));
         Log.info(Log.ENGINE_GAME, "SCO-CUP 1890-91: " + ties.size() + " ties, " + replays + " replays, won by "
                 + g.getClubById(sc90.getChampionsId()).getName() + "; digest " + scottishCup);
