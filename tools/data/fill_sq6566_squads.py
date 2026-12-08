@@ -32,6 +32,7 @@ sys.path.insert(0, str(HERE))
 import fill_arg65  # noqa: E402
 import fill_arg65_people as fa  # noqa: E402
 import fill_squad  # noqa: E402
+import gen_fill  # noqa: E402
 import promote_season  # noqa: E402
 import staging as st  # noqa: E402
 
@@ -204,6 +205,20 @@ MOVERS = (
 )
 
 
+def _reband_filler(staging: Path, people: dict, row: dict, pid: str) -> None:
+    """A generated filler that changes club is re-banded with the generator's rule for his NEW club (gen_fill.rating_for on
+    that club's strength percentile, as fill_start65_squads does), so a re-fill needs no hand edit. Call after the swap moved
+    his rating onto `row`."""
+    sp = staging / "proposed" / "club_strength_1965-66.json"
+    pct = gen_fill.load_strength(sp).get(row["club"]) if sp.exists() else None
+    if pct is None or pid not in (row.get("ratings") or {}):
+        return
+    row["ratings"][pid] = gen_fill.rating_for(pid, SEASON, pct)
+    rec = people.get(pid)
+    if rec is not None:
+        rec["notes"] = re.sub(r"strength percentile \d+(?:\.\d+)?", f"strength percentile {pct * 100:.1f}", rec.get("notes", ""))
+
+
 def apply_movers(staging: Path, people: dict, rows: dict, in_squads: dict, wd: dict, drows: list, rep: dict, taken: set) -> None:
     for m in MOVERS:
         man, start, dest = m["man"], rows.get(m["start"]), rows.get(m["dest"])
@@ -230,6 +245,7 @@ def apply_movers(staging: Path, people: dict, rows: dict, in_squads: dict, wd: d
                     dest[key] = a
                 if b:
                     start[key] = b
+            _reband_filler(staging, people, dest, fl)  # the filler now plays for the destination club: that club's band
         else:
             old = m["lineup"]
             if old not in people:

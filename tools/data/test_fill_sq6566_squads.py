@@ -168,3 +168,25 @@ def test_eng65d1_mover_starts_at_the_selling_club_and_x(tmp_path, monkeypatch):
     assert rep["movers"] == [("bob-bell-1946", "club-y", "club-x")]
     assert rows["club-y"]["players"] == ["bob-bell-1946"] and "sell-fill-1940" in rows["club-x"]["players"] and len(rows["club-x"]["players"]) == 5
     assert fs.apply(st)["movers"] == []
+
+
+def test_swapped_filler_gets_the_new_clubs_band(tmp_path, monkeypatch):
+    """FIX-SWAP-BAND: a filler swapped into a club is re-banded by that club's strength, not his old club's."""
+    import gen_fill
+    st = _mini(tmp_path, [])
+    people = json.loads((st / "people.json").read_text(encoding="utf-8")) + [_person("sell-fill-1940", "Sell", "Fill", "1940-01-01", True)]
+    _w(st / "people.json", people)
+    sqp = st / "seasons" / "1965-66" / "squads.json"
+    sq = json.loads(sqp.read_text(encoding="utf-8"))
+    sq.append({"club": "club-y", "players": ["sell-fill-1940"], "positions": {},
+               "ratings": {"sell-fill-1940": gen_fill.rating_for("sell-fill-1940", "1965-66", 0.95)}})
+    _w(sqp, sq)
+    _w(st / "proposed" / "club_strength_1965-66.json", {"clubs": [{"club": "club-x", "percentile_world": 3.0},
+                                                                  {"club": "club-y", "percentile_world": 95.0}]})
+    low, high = gen_fill.rating_for("sell-fill-1940", "1965-66", 0.03), gen_fill.rating_for("sell-fill-1940", "1965-66", 0.95)
+    assert low["tier"] != high["tier"]
+    monkeypatch.setattr(fs, "MOVERS", ({"man": "bob-bell-1946", "swap": True, "start": "club-y", "dest": "club-x",
+                                        "article": "https://en.wikipedia.org/wiki/Bob_Bell", "note": "joined club-x in 1966."},))
+    fs.apply(st)
+    rows = {r["club"]: r for r in json.loads(sqp.read_text(encoding="utf-8"))}
+    assert rows["club-x"]["ratings"]["sell-fill-1940"] == low
