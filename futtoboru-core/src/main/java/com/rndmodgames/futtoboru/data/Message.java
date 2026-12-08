@@ -57,6 +57,7 @@ public class Message implements Serializable {
     private Boolean handledByPolicy; // CAREER-04a: answered under a standing desk policy (not handed over by hand), null otherwise
     private String craftNote;        // CAREER-04a: what the secretary learned of it: null not yet, "done", or "await:<practice>"
     private Boolean isPushing;  // GP-10: the week's digest carries the trainer's pushing-for-a-place lines
+    private String answeredChoice;  // POL-26: the reply button the secretary pressed (its words), null when none recorded
     private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
 
     public Long getId() {
@@ -368,5 +369,14 @@ public class Message implements Serializable {
 
     public void setCraftNote(String craftNote) {
         this.craftNote = craftNote;
+    }
+
+    /** POL-26: the words of the reply button the secretary pressed, shown in place of the buttons; null when none. */
+    public String getAnsweredChoice() {
+        return answeredChoice;
+    }
+
+    public void setAnsweredChoice(String answeredChoice) {
+        this.answeredChoice = answeredChoice;
     }
 }
