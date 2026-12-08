@@ -802,8 +802,8 @@ public class GameData {
                 "notes", "str");
         // ECO-12 (D73, ECONOMY_1965): a country's dated admission (AdmissionTables); `monthly` steps toward the next
         spec("admission_price", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
-                "price", "num!", "monthly", "bool", "confidence", "enum:data_confidence!", "sources", "strs!", "notes",
-                "str");
+                "price", "num!", "monthly", "bool", "region", "str", "clubs", "refs?:club", "until", "date", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ECO-12: a country's League gate rule from a day: the visitors' share and the league's levy (AdmissionTables)
         spec("gate_share", "id", "str!", "country", "ref:country!", "date", "date!", "visitorsShare", "num!", "levy",
                 "num!", "cupVisitorsShare", "num", "cupLevy", "num", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -3177,6 +3177,12 @@ public class GameData {
             return;
         case "admission_price":
             checkSourced(v, where);
+            if (v.has("clubs") && v.get("clubs").size == 0) {
+                report.error(where, "`clubs` is not empty when given");
+            }
+            if (v.has("until") && v.has("date") && v.getString("until").compareTo(v.getString("date")) < 0) {
+                report.error(where, "`until` is before `date`");
+            }
             if (v.has("price") && v.getDouble("price", 0) <= 0) {
                 report.error(where, "`price` must be above 0");
             }

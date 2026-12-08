@@ -749,6 +749,7 @@ SPECS = {
     # toward the country's next record (AdmissionTables)
     "admission_price": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
                         "date": ("date", True), "price": ("num", True), "monthly": ("bool", False),
+                        "region": ("str", False), "clubs": ("refs?:club", False), "until": ("date", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # ECO-12: a country's League gate rule from a day: the visitors' share (after the levy) and the league's levy
@@ -2608,7 +2609,16 @@ def check_admission(data, where: str, rep: Report):
         if r.get("id") in seen:
             rep.error(w, f"admission `{r.get('id')}` is listed twice")
         seen.add(r.get("id"))
-        _dated_by_country(r, w, rep, last, "admission")
+        # ADM-REGION: a scoped row (region and/or club list) is its own series: days in order within one scope
+        scoped = dict(r)
+        scope = (r.get("region"), tuple(r.get("clubs") or ()))
+        if scope != (None, ()):
+            scoped["country"] = f"{r.get('country')}|{scope}"
+        _dated_by_country(scoped, w, rep, last, "admission")
+        if isinstance(r.get("clubs"), list) and not r["clubs"]:
+            rep.error(f"{w}.clubs", "is empty: leave it out for a region or country row")
+        if isinstance(r.get("until"), str) and isinstance(r.get("date"), str) and r["until"] < r["date"]:
+            rep.error(f"{w}.until", f"{r['until']} is before the row's date {r['date']}")
         if is_num(r.get("price")) and r["price"] <= 0:
             rep.error(f"{w}.price", "must be above 0")
 
