@@ -783,6 +783,64 @@ public class ReElectionManager {
         return e != null && e.getReElection().getMeeting() != null ? e.getReElection().getMeeting() : null;
     }
 
+    /**
+     * FIX-SECTION-VOTE (D31): true while another league's annual vote may still elect one of {@code league}'s clubs
+     * away before the season opening on {@code nextStart}: that league's vote is pending with one of them standing (or
+     * free to stand), or its season before that day is still being played and its membership is the game's own vote
+     * (not a season pack's roll call). The league's next season (and its fixtures) waits for that vote, as the
+     * period's elections came in May and June and the fixtures after (Wycombe Wanderers, elected to the League after
+     * the Southern League had drawn its 1898-99 fixtures, left orphan fixtures and a short section behind).
+     */
+    public boolean voteMayTakeFrom(League league, LocalDateTime nextStart) {
+        SaveGame save = save();
+        if (save == null || league == null || nextStart == null || league.getLeagueClubs() == null
+                || league.getLeagueClubs().isEmpty()) {
+            return false;
+        }
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        for (League other : Leagues.all(save)) {
+            if (other == null || other == league || other.isLapsed()) {
+                continue;
+            }
+            CompetitionEdition pending = pendingSeason(other);
+            boolean open = pending != null;
+            if (!open) {
+                open = playingBefore(other, nextStart, db)
+                        && LeagueRollCall.members(db, other, nextStart.getYear()).isEmpty();
+            }
+            if (!open) {
+                continue;
+            }
+            Set<Long> standing = new LinkedHashSet<>();
+            if (pending != null) {
+                standing.addAll(pending.getReElection().candidates());
+            }
+            for (Club c : eligibleApplicants(other)) {
+                standing.add(c.getId());
+            }
+            for (Club c : league.getLeagueClubs()) {
+                if (c != null && standing.contains(c.getId())) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    /** a season of the league (a season of play, not a reference edition) has no final table and opened before the day */
+    private static boolean playingBefore(League league, LocalDateTime day, DatabaseLoader db) {
+        if (league.getEditions() == null) {
+            return false;
+        }
+        for (CompetitionEdition e : league.getEditions()) {
+            if (e != null && e.getFinalStandings().isEmpty() && e.getStartDate() != null
+                    && e.getStartDate().isBefore(day) && (db == null || db.isPlayEdition(e))) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     private static CompetitionEdition pendingSeason(League league) {
         if (league == null || league.getEditions() == null) {
             return null;

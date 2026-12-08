@@ -183,19 +183,68 @@ public class LeagueStandingsManager {
      * edition) being complete when every section has played its own round robin.
      */
     public boolean isLeagueComplete(League league, java.time.LocalDateTime now) {
+        return isLeagueComplete(league, now, null);
+    }
+
+    /**
+     * FIX-SECTION-VOTE (D31): as {@link #isLeagueComplete(League, java.time.LocalDateTime)}, the league's own fixtures
+     * known by {@code competitionId} (the id its league matches carry; null: by the table's counts only, as before):
+     * not complete while one of them is left to play this season, complete once all are played even when the count
+     * is short, so a season never hangs on an orphan fixture or a club that joined after the fixtures were made.
+     */
+    public boolean isLeagueComplete(League league, java.time.LocalDateTime now, Long competitionId) {
         if (league == null || league.getLeagueClubs() == null) {
             return false;
         }
+        Window window = competitionId != null ? Window.of(league, now, competitionId) : null;
         List<League> parts = com.rndmodgames.futtoboru.engine.season.LeagueSections.parts(league, now);
         if (!parts.isEmpty()) {
             for (League part : parts) {
-                if (!isLeagueComplete(part, now)) {
+                if (!isComplete(part, window)) {
                     return false;
                 }
             }
             return true;
         }
+        return isComplete(league, window);
+    }
 
+    /**
+     * FIX-SECTION-VOTE (D31): the season being played, from its opening to the next season's (fixtures already drawn
+     * for the next season are not this one's), and today: an unplayed fixture dated before today is never played.
+     */
+    record Window(java.time.LocalDateTime from, java.time.LocalDateTime to, java.time.LocalDateTime now,
+            Long competitionId) {
+
+        static Window of(League league, java.time.LocalDateTime now, Long competitionId) {
+            com.rndmodgames.futtoboru.data.CompetitionEdition e =
+                    com.rndmodgames.futtoboru.engine.season.LeagueSections.playing(league, now);
+            if (e == null) {
+                return null;
+            }
+            java.time.LocalDateTime from = e.getStartDate();
+            java.time.LocalDateTime to = null;
+            for (com.rndmodgames.futtoboru.data.CompetitionEdition other : league.getEditions()) {
+                if (other != null && other != e && other.getStartDate() != null && from != null
+                        && other.getStartDate().isAfter(from) && (to == null || other.getStartDate().isBefore(to))) {
+                    to = other.getStartDate();
+                }
+            }
+            return new Window(from, to, now, competitionId);
+        }
+
+        boolean holds(java.time.LocalDateTime day) {
+            return day == null || ((from == null || !day.isBefore(from)) && (to == null || day.isBefore(to)));
+        }
+    }
+
+    /**
+     * One table's completion: every club has played its round robin (by the clubs listed now) and, when the season
+     * is known ({@code window}), no fixture between two of its clubs is left to play; or, the clubs' own fixtures
+     * being all played, the season is over even when the count is short (a club that joined after the fixtures were
+     * made, or a fixture expunged): a season never hangs on an orphan fixture (FIX-SECTION-VOTE, D31).
+     */
+    private boolean isComplete(League league, Window window) {
         CompetitionRules rules = league.getRulesOrDefault();
         int numberOfClubs = league.getLeagueClubs().size();
         
@@ -214,16 +263,65 @@ public class LeagueStandingsManager {
         }
         
         // Check if all clubs have played expected number of matches
+        boolean counted = true;
         for (Club club : league.getLeagueClubs()) {
             if (club == null) continue;
             
             int matchesPlayed = club.getMatchesPlayed() != null ? club.getMatchesPlayed() : 0;
             if (matchesPlayed < expectedMatchesPerClub) {
-                return false;
+                counted = false;
+                break;
             }
         }
-        
-        return true;
+        if (window == null) {
+            return counted;
+        }
+        java.util.Set<Long> members = new java.util.HashSet<>();
+        for (Club c : league.getLeagueClubs()) {
+            if (c != null && c.getId() != null) {
+                members.add(c.getId());
+            }
+        }
+        boolean played = false;
+        for (Club club : league.getLeagueClubs()) {
+            if (club == null) {
+                continue;
+            }
+            for (com.rndmodgames.futtoboru.data.Match m : nn(club.getScheduledMatches())) {
+                if (between(m, club, members, window) && !Boolean.TRUE.equals(m.getIsPlayed()) && window.holds(m.getMatchDateTime())
+                        && (window.now() == null || m.getMatchDateTime() == null
+                                || !m.getMatchDateTime().toLocalDate().isBefore(window.now().toLocalDate()))) {
+                    return false; // still to be played this season
+                }
+            }
+            if (!played) {
+                for (com.rndmodgames.futtoboru.data.Match m : nn(club.getPlayedMatches())) {
+                    if (between(m, club, members, window) && Boolean.TRUE.equals(m.getIsPlayed())
+                            && m.getMatchDateTime() != null && window.holds(m.getMatchDateTime())) {
+                        played = true;
+                        break;
+                    }
+                }
+            }
+        }
+        return counted || played;
+    }
+
+    /** a league match of the window's competition between {@code club} and another of {@code members} */
+    private static boolean between(com.rndmodgames.futtoboru.data.Match m, Club club, java.util.Set<Long> members,
+            Window window) {
+        if (m == null || m.getMatchType() == null || m.getMatchType() != com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH
+                || !window.competitionId().equals(m.getCompetitionId())) {
+            return false;
+        }
+        Long id = club.getId();
+        Long other = id != null && id.equals(m.getHomeClubId()) ? m.getAwayClubId()
+                : id != null && id.equals(m.getAwayClubId()) ? m.getHomeClubId() : null;
+        return other != null && members.contains(other);
+    }
+
+    private static List<com.rndmodgames.futtoboru.data.Match> nn(List<com.rndmodgames.futtoboru.data.Match> l) {
+        return l == null ? List.of() : l;
     }
     
     /**

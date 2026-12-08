@@ -290,10 +290,8 @@ public final class LeagueSections {
         if (e == null || e.getSections().size() < 2 || !PLAY_OFF.equals(e.getSectionChampionRule())) {
             return false;
         }
-        for (League p : parts(league, now)) {
-            if (!manager.isLeagueComplete(p)) {
-                return false; // the sections are still playing: the ordinary check says not complete
-            }
+        if (!manager.isLeagueComplete(league, now, Leagues.competitionIdOf(game, league))) {
+            return false; // the sections are still playing: the ordinary check says not complete
         }
         List<Club> winners = winners(league, now, manager);
         if (winners.size() < 2 || winners.get(0) == null || winners.get(1) == null) {

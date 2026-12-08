@@ -102,12 +102,32 @@ class Pack98FollowOnTests extends BaseTest {
         assertNotNull(one, "the Southern League exists");
         assertNotNull(two, "Division Two exists");
         assertEquals(13, one.getLeagueClubs().size(), "Division One: the 1898-99 edition (FIX-SOUTHERN-ROLL)");
-        // RS-01: London 12 + South-West 6; the running career's AGM vote may elect a London club to the Football League
-        // (seed 1888: Wycombe Wanderers), as it may change the Second Division below
-        int twos = two.getLeagueClubs().size();
-        assertTrue(twos >= 17 && twos <= 18, "Division Two after the 1898 AGM: " + twos);
+        // RS-01: London 12 + South-West 6. FIX-SECTION-VOTE (D31): the division is drawn after the League's AGM
+        // (the period's order: elections in May and June, fixtures later); a club of the edition that the running
+        // career's vote elected to the League (seed 1888: Wycombe Wanderers) stays there and the edition is drawn
+        // without it, no club invented in its place: exactly 18 less the clubs elected away
+        GameData data = DatabaseLoader.getInstance().getGameData();
+        List<String> edition = data.get(GameData.EDITION, "southern-league-second-1898-99").refs("participants");
+        long electedAway = g.getAllClubs().stream().filter(c -> edition.contains(c.getDataId()))
+                .filter(c -> Leagues.of(g, c) != null && Leagues.of(g, c) != two).count();
+        assertEquals(18 - electedAway, two.getLeagueClubs().size(), "Division Two after the 1898 AGM");
         for (String sw : List.of("cowes", "ryde", "freemantle", "sandown-bay", "eastleigh-athletic", "andover")) {
             assertTrue(two.getLeagueClubs().stream().anyMatch(c -> sw.equals(c.getDataId())), sw + " in Division Two");
+        }
+        // the sections hold exactly the division's clubs, and no fixture is against a club outside its section
+        List<List<Club>> groups = LeagueSections.groups(two, g.getGameDate());
+        assertEquals(2, groups.size(), "London and South-West");
+        assertEquals(two.getLeagueClubs().size(), groups.get(0).size() + groups.get(1).size());
+        for (List<Club> section : groups) {
+            for (Club c : section) {
+                for (com.rndmodgames.futtoboru.data.Match m : c.getScheduledMatches()) {
+                    if (m.getMatchType() != null && m.getMatchType() == com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH) {
+                        Long other = c.getId().equals(m.getHomeClubId()) ? m.getAwayClubId() : m.getHomeClubId();
+                        assertTrue(section.stream().anyMatch(s -> s.getId().equals(other)),
+                                c.getName() + ": a fixture against a club outside its section");
+                    }
+                }
+            }
         }
         assertTrue(one.getLeagueClubs().stream().mapToInt(Club::getMatchesPlayed).sum() > 0, "its opening day was played");
         assertEquals(18, Leagues.byDataId(g, "football-league").getLeagueClubs().size());
