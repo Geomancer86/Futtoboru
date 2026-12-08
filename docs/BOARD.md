@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| RUL-02 (FUT-05): England goal difference from 1976-77 as a sourced dated era row (goal average before); Scotland's switch date/id checked against a source (WS lane) | WORKSTATION | `ws/RUL-02` | 2026-12-08 |
 | LAWS-65 (FUT-05 PR-12 + GP-13, taken from B3 by WS: B3 next was empty): laws page "New this season" block + League Cup first-round week with source; tactics hint on a law-change day; AI adapts with a paper line (WS lane) | WORKSTATION | `ws/LAWS-65` | 2026-12-08 |
 | GP-15 (FUT-05): Argentine wording pass on the wave cards (pase, socios, comisión asks), English text; language choice on first launch waits for Spanish (D82) (WS lane) | WORKSTATION | `ws/GP-15` | 2026-12-08 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |

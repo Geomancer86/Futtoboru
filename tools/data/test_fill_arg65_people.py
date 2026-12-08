@@ -266,7 +266,7 @@ def test_real_staging_squads_stay_20_and_hold_the_confirmed_men():
     rows = fp.sourced_squad_men()
     assert len(rows) == 169
     rep = fp.apply_squad_men(write=False)
-    assert rep["retired"] == {} and len(rep["held"]) == 2  # a second run changes nothing
+    assert rep["retired"] == {} and len(rep["held"]) == 1 and rep.get("upgraded") is None  # a second run changes nothing (Decaria upgraded: BIRTH65-ID)
     held = {(c, p) for c, p, _w in rep["held"]}
     for r in rows:
         if (r["club"], r["printed"]) not in held:
@@ -294,10 +294,64 @@ def test_link_conflict_conditions():
 
 def test_squad_link_results():
     rep = fp.apply_squad_men(write=False)
-    assert {p for _c, p, _w in rep["held"]} == {"César Menotti", "Raúl Decaría"}
+    assert {p for _c, p, _w in rep["held"]} == {"César Menotti"}  # Decaria: BIRTH65-ID upgrade
     linked = {t for _c, _p, t in rep["linked"]}
     assert {"oscar-mas-1946", "juan-carlos-sarnari-1942", "vicente-de-la-mata-1944"} <= linked
     people = {p["id"]: p for p in _read(STG / "people.json")}
     assert fp.AFA_PDF in people["oscar-mas-1946"]["sources"]
     assert "https://es.wikipedia.org/wiki/Oscar_Mas" in people["oscar-mas-1946"]["sources"]
+    assert people["raul-decaria-1939"]["born"] == "1939-05-22" and people["luis-suarez-1938-2"]["born"] == "1938-07-15"
     assert "luis-artime-1938-2" not in people and fp.apply_dupe_links(write=False) == []
+
+
+# ---- BIRTH65-ID: a placeholder birth of an established man is upgraded from his identity row ------------------------------
+def _placeholder_man(pid="pepe-gomez-1865", born="1865-01-01"):
+    return {"id": pid, "firstName": "Pepe", "lastName": "Gomez", "born": born, "country": "argentina", "confidence": "placeholder",
+            "sources": ["https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals"], "notes": "R-177: printed in the XI."}
+
+
+def _upgrade_staging(tmp_path, row_kw=None, man=None, **kw):
+    row = _id("Pepe Gomez", "Pepe Gomez", born="1939-05-22", **(row_kw or {}))
+    st = _mini(tmp_path, ["pepe-gomez-1865"], [("aa-aa-1", "goalkeeper")], [row], **kw)
+    people = [p for p in _read(st / "people.json") if p["id"] != "pepe-gomez-1865"] + [man or _placeholder_man()]
+    (st / "people.json").write_text(json.dumps(people), encoding="utf-8")
+    (st / "proposed" / "dedupe.json").write_text("[]", encoding="utf-8")
+    return st
+
+
+def test_birth_upgrade_from_a_sourced_identity_and_one_full_date(tmp_path):
+    st = _upgrade_staging(tmp_path)
+    rep = fp.apply_squad_men(st)
+    assert [(u[2], u[3], u[4]) for u in rep["upgraded"]] == [("pepe-gomez-1939", "1865-01-01", "1939-05-22")] and rep["held"] == []
+    p = {p["id"]: p for p in _read(st / "people.json")}
+    assert "pepe-gomez-1865" not in p and p["pepe-gomez-1939"]["born"] == "1939-05-22"
+    assert p["pepe-gomez-1939"]["confidence"] == "unverified"
+    assert "https://es.wikipedia.org/wiki/Pepe_Gomez" in p["pepe-gomez-1939"]["sources"]
+    sq = _read(st / "seasons" / "1965" / "squads.json")[0]
+    assert sq["players"] == ["pepe-gomez-1939", "aa-aa-1"] and len(sq["players"]) == 2
+    assert {"keep": "pepe-gomez-1939", "drop": "pepe-gomez-1865"}.items() <= _read(st / "proposed" / "dedupe.json")[0].items()
+    assert fp.apply_squad_men(st).get("upgraded") is None  # a second run changes nothing
+
+
+def test_birth_upgrade_leaves_conflicts_and_mismatches(tmp_path):
+    seen = {"birth_date": None, "birth_dates_seen": ["1939-05-22", "1940-05-22"]}
+    cases = [dict(row_kw=seen),  # two dates on the page: no single full date
+             dict(row_kw={"club_span_quoted": "Club X 1955-1958"}),  # the span ends before 1965
+             dict(man={**_placeholder_man(born="1941-02-02"), "confidence": "unverified"}),  # a sourced birth: conflict
+             dict(man={**_placeholder_man(), "generated": True})]  # a generated filler: no identity
+    for i, kw in enumerate(cases):
+        st = _upgrade_staging(tmp_path / str(i), **kw)
+        rep = fp.apply_squad_men(st)
+        assert rep.get("upgraded") is None
+        if "generated" not in kw.get("man", {}):  # a generated filler is replaced by the new man instead, never upgraded
+            assert "pepe-gomez-1865" in {p["id"] for p in _read(st / "people.json")}
+
+
+def test_birth_upgrade_overlap_linked_man_and_taken_id(tmp_path):
+    ov = [{"printed": "Pepe Gomez", "club": "club-x", "existing_id": "pepe-gomez-1865"}]
+    st = _upgrade_staging(tmp_path, overlaps=ov)
+    other = {"id": "pepe-gomez-1939", "firstName": "Pepe", "lastName": "Gomez", "born": "1939-01-01", "country": "argentina",
+             "confidence": "placeholder", "generated": True, "sources": ["x"]}
+    (st / "people.json").write_text(json.dumps(_read(st / "people.json") + [other]), encoding="utf-8")
+    rep = fp.apply_squad_men(st)  # tied by an exact overlap id, not by the name; the year-id is taken: -2
+    assert [u[2] for u in rep["upgraded"]] == ["pepe-gomez-1939-2"]

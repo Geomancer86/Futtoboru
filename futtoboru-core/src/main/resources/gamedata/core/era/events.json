@@ -1068,7 +1068,7 @@
   },
   {
     "id": "press-1900-combination-play",
-    "kind": "rule",
+    "kind": "authority",
     "authority": "press",
     "announced": "1900-01-01",
     "effective": "1900-01-01",

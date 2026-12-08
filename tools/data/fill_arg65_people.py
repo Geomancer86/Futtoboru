@@ -602,6 +602,74 @@ def link_conflict(row: dict, existing: dict):
     return None
 
 
+def _span_covers_1965(text) -> bool:
+    """The article's quoted club span reaches 1965: first year <= 1965 and (last year >= 1965, or an open end)."""
+    ys = _years(text)
+    if not ys or ys[0] > YEAR:
+        return False
+    return ys[-1] >= YEAR or bool(re.search(r"(?:[-–]\s*[\"”')]*\s*$|actualidad|presente|present)", str(text or ""), re.I))
+
+
+def _same_printed_name(row: dict, p: dict) -> bool:
+    """The record's whole name (accents folded) is the identity row's printed name or its article full name: never a looser match."""
+    mine = _plain(f"{p.get('firstName', '')} {p.get('lastName', '')}")
+    return bool(mine) and mine in {_plain(row.get("printed")), _plain(row.get("full_name"))}
+
+
+def birth_upgrade(row: dict, existing: dict):
+    """BIRTH65-ID: (True, '') when the identity row upgrades the placeholder birth of `existing`, the sourced man of the SAME
+    club's 1965 squad (the caller found him there): the identity is established (his record is sourced, not a generated
+    filler; the row is his printed name at this club, article span covering 1965) and the row has ONE full date.
+    Else (False, why): a near-miss, the record is left. A sourced birth that differs is a conflict, never overwritten."""
+    if existing.get("generated") is True or not existing.get("sources"):
+        return False, "the record is a generated filler, no sourced identity"
+    if row.get("birth_dates_seen") or not _FULL_DATE.match(str(row.get("birth_date") or "")):
+        seen = f" (seen: {'; '.join(map(str, row['birth_dates_seen']))})" if row.get("birth_dates_seen") else ""
+        return False, "the article gives no single full birth date" + seen
+    if not _same_printed_name(row, existing):
+        return False, "the record's name is not the printed name"
+    if not _span_covers_1965(row.get("club_span_quoted")):
+        return False, f"the article's club span '{row.get('club_span_quoted')}' does not cover 1965"
+    if existing.get("confidence") != "placeholder":
+        return False, f"existing birth {existing.get('born')} is sourced ({existing.get('confidence')}): conflict, kept"
+    return True, ""
+
+
+def _upgrade_birth(r: dict, ex: dict, row: dict, squads: list, rep: dict, taken: set) -> None:
+    """Apply `birth_upgrade`: the article's date, confidence `unverified`, the article + AFA PDF in his sources, a note, his
+    position from the article. An id embedding a wrong year (a staging `-1865`, or a year other than the article's) becomes
+    `first-last-<article year>` in staging people and squads, recorded as an applied dedupe row (the pack build aliases the old
+    id, keeping its number); a year-free id stays."""
+    old, born, was = ex["id"], r["birth_date"], ex.get("born")
+    ex["born"], ex["confidence"] = born, "unverified"
+    ex["sources"] = list(ex["sources"]) + [u for u in (r["article_url"], AFA_PDF) if u not in ex["sources"]]
+    ex["notes"] = (ex.get("notes", "") + f" BIRTH65-ID: birth {born} from his own article {r['article_url']} (same printed name at the same "
+                   f"1965 club, club span quoted '{r.get('club_span_quoted')}', one full date); replaces the placeholder '{was}'.").strip()
+    new = old
+    m = re.search(r"-(\d{4})(-\d+)?$", old)
+    if m and m.group(1) != born[:4]:
+        base = f"{old[:m.start()]}-{born[:4]}"
+        new, n = base, 2
+        while new in taken:  # another man already holds that id (a different man of the same name and year)
+            new, n = f"{base}-{n}", n + 1
+        taken.add(new)
+        ex["id"] = new
+        rep.setdefault("renames", []).append((old, new))
+        rep.setdefault("_dedupe_rows", []).append({
+            "keep": new, "drop": old, "confidence": "certain", "sources": [r["article_url"]], "applied": True,
+            "notes": f"BIRTH65-ID: same man; the id carried a wrong year, born {born} per his own article."})
+        for sq in squads:
+            sq["players"] = [new if x == old else x for x in sq["players"]]
+            for key in ("positions", "ratings"):
+                if old in (sq.get(key) or {}):
+                    sq[key] = {(new if k == old else k): v for k, v in sq[key].items()}
+    slot = map_position(r["position"])
+    if slot:
+        row.setdefault("positions", {})[new] = {"position": slot, "source": r["article_url"]}
+    rep["linked"].append((r["club"], r["printed"], new))
+    rep.setdefault("upgraded", []).append((r["club"], r["printed"], new, was, born, [r["article_url"], AFA_PDF]))
+
+
 def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
     """ARG65-SQ-DATA: each man of `sourced_squad_men` joins the staged 1965 squad of his club, replacing ONE generated
     filler of that club (one in his position band when the club has one; else the band with most fillers left; the first
@@ -631,6 +699,21 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
     def sourced(row):
         return sum(1 for m in row["players"] if m in people and people[m].get("generated") is not True)
 
+    def upgrade(r, pid, row):
+        """BIRTH65-ID on staging person `pid`; re-keys people, the squad index and the url map when his id changes."""
+        _upgrade_birth(r, people[pid], row, squads, rep, taken)
+        nid = people[pid]["id"]
+        if nid != pid:
+            items = [(nid if k == pid else k, v) for k, v in people.items()]
+            people.clear()
+            people.update(items)
+            in_squads[nid] = in_squads.pop(pid)
+            for u, v in by_url.items():
+                if v == pid:
+                    by_url[u] = nid
+        by_url[_url_key(r["article_url"])] = nid
+        return nid
+
     for r in sourced_squad_men(proposed, set(rows)):
         club, row = r["club"], rows[r["club"]]
         cs = rep["clubs"].setdefault(club, {"added": 0, "linked_in_squad": 0, "linked_added": 0, "retired": 0, "held": 0,
@@ -650,6 +733,9 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
                 link = ex
         if link is not None and in_squads.get(link) == club:
             cs["linked_in_squad"] += 1
+            if people[link].get("confidence") == "placeholder" and birth_upgrade(r, people[link])[0]:
+                link = upgrade(r, link, row)  # BIRTH65-ID: tied to the article by a shared source or an overlap id
+                continue
             rep["linked"].append((club, r["printed"], link))
             slot = map_position(r["position"])
             if slot and link not in row.setdefault("positions", {}):  # his article's position, not a drawn placeholder
@@ -663,7 +749,14 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
             twin = _same_man_in_squad(r, row["players"], people)
             if twin:
                 bad = link_conflict(r, people[twin])
+                up = birth_upgrade(r, people[twin]) if bad else (False, "")
+                if up[0]:
+                    upgrade(r, twin, row)
+                    cs["linked_in_squad"] += 1
+                    continue
                 if bad:
+                    if people[twin].get("confidence") == "placeholder" or not _FULL_DATE.match(str(people[twin].get("born"))):
+                        rep.setdefault("near_miss", []).append((club, r["printed"], twin, up[1] or bad))
                     hold(f"same-named man {twin} already in the squad, no shared source ({bad})")
                     continue
                 ex = people[twin]
@@ -742,10 +835,13 @@ def apply_squad_men(staging: Path = STAGING, write: bool = True) -> dict:
         if cs["added"] + cs["linked_added"] and SQ_TAG not in rows[c].get("notes", ""):
             rows[c]["notes"] = (rows[c].get("notes", "") + f" {SQ_TAG}: men of the AFA 1965 line-ups confirmed on their own "
                                 f"article replace generated fillers (RP-ARG65S2-S5).").strip()
-    if write and (rep["retired"] or rep.get("positioned") or rep.get("relinked")):
+    if write and (rep["retired"] or rep.get("positioned") or rep.get("relinked") or rep.get("upgraded")):
         st.write_people(staging / "people.json", list(people.values()))
         st.write(sq_path, squads)
         st.write(wpath, wd)
+        if rep.get("_dedupe_rows"):
+            dpath = proposed / "dedupe.json"
+            st.write(dpath, _read(dpath) + rep["_dedupe_rows"])
     return rep
 
 
@@ -837,6 +933,10 @@ def main(argv=None) -> int:
     print(f"{SQ_TAG}: {len(sm['added'])} new men, {len(sm['linked'])} linked, {len(sm['retired'])} fillers retired, {len(sm['held'])} held")
     for c, p, tw, srcs in sm.get("relinked", []):
         print(f"  linked {c}: {p} -> {tw} (+ {' + '.join(srcs)})")
+    for c, p, who, was, born, srcs in sm.get("upgraded", []):
+        print(f"  BIRTH65-ID {c}: {p} -> {who}: {was} -> {born} (+ {' + '.join(srcs)})")
+    for c, p, who, why in sm.get("near_miss", []):
+        print(f"  near-miss {c}: {p} ({who}): {why}")
     for c, why in ((c, f"{p}: {w}") for c, p, w in sm["held"]):
         print(f"  held {c}: {why}")
     for c, cs in sorted(sm["clubs"].items()):

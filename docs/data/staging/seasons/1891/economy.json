@@ -23,7 +23,7 @@
       "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/",
       "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx"
     ],
-    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds."
+    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds. FX-ARG (D82): these are the plain inherited English values again (H-13b's x scale is gone); the market rate now comes from the dated exchange rows of core/exchange_rates.json (fx-ars-mn-1891-01-01 = 5.04 gold pesos a pound x Williams' printed gold premium), which BookMoney reads from the table's first row."
   },
   {
     "standing": "other",
@@ -49,7 +49,7 @@
       "docs/data/history/GROUNDS_1888-89.md: 2d-4d admission at the smaller grounds found (2d once fenced; Burnley 4d)",
       "docs/data/history/clubs/south-shore.md: South Shore paid players half-a-crown a match"
     ],
-    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds."
+    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds. FX-ARG (D82): these are the plain inherited English values again (H-13b's x scale is gone); the market rate now comes from the dated exchange rows of core/exchange_rates.json (fx-ars-mn-1891-01-01 = 5.04 gold pesos a pound x Williams' printed gold premium), which BookMoney reads from the table's first row."
   },
   {
     "standing": "amateur",
@@ -75,6 +75,6 @@
       "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
       "https://en.wikipedia.org/wiki/Old_Westminsters_F.C."
     ],
-    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds."
+    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds. FX-ARG (D82): these are the plain inherited English values again (H-13b's x scale is gone); the market rate now comes from the dated exchange rows of core/exchange_rates.json (fx-ars-mn-1891-01-01 = 5.04 gold pesos a pound x Williams' printed gold premium), which BookMoney reads from the table's first row."
   }
 ]
