@@ -244,7 +244,9 @@ public final class MatchWatchView {
     /** MD-02b: cycles the name labels (key L) */
     private final VisTextButton labelsButton = new VisTextButton("");
     /** MD-02c: the feed level buttons key / extended / full, in MatchEventLevel order */
-    private final java.util.List<VisTextButton> feedButtons = new java.util.ArrayList<>();
+    /** MATCH-UX-3: the bar under the pitch */
+    private TransportBar transportBar;
+    private final VisTextButton highlightsButton = new VisTextButton("", UiTheme.style("button.toggle"));
     /** MD-02a: the scoreboard strip over the pitch */
     private final Scoreboard scoreboard;
     /** FUT-03 D-13: the match timeline under the scoreboard */
@@ -857,7 +859,11 @@ public final class MatchWatchView {
     private Actor buildLayout() {
         Table root = new Table();
         root.setFillParent(true);
-        root.add().grow(); // the viewer shows through here
+        // MATCH-UX-3: the viewer shows through the top of the left cell, the transport bar sits under the pitch
+        Table left = new Table();
+        left.add().grow().row();
+        left.add(transportBar()).growX().height(TransportBar.height());
+        root.add(left).grow();
         root.add(buildColumn()).width(UiTheme.size("ticker.w")).growY();
         return root;
     }
@@ -894,7 +900,6 @@ public final class MatchWatchView {
         column.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
         // U-20 lane C: the orders and the controls sit in a dock; on a front-end theme it takes the theme's panel and
         // the theme's buttons and fonts (dressed every frame in render), the newsprint ticker above stays as it is
-        fit(dock.add(feed())).growX().padBottom(UiTheme.space("xs")).row();
         ordersTable = orders();
         ordersCell = fit(dock.add((Actor) ordersTable)).growX();
         ordersCell.row();
@@ -971,31 +976,64 @@ public final class MatchWatchView {
         }
     }
 
-    /** MD-02c: the feed level switch, key / extended / full; the choice is remembered in the game options. */
-    private VisTable feed() {
-        VisTable t = new VisTable(true);
-        VisLabel title = new WrapLabel(LanguageModLoader.getValue("watch_feed"));
-        title.setColor(UiTheme.color(themedDock() ? "text.secondary" : "ticker.ink"));
-        fit(t.add(title)).left();
-        ButtonGroup<VisTextButton> group = new ButtonGroup<>();
-        for (MatchEventLevel level : MatchEventLevel.values()) {
-            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(feedKey(level)), UiTheme.style("button.toggle"));
+    /** MATCH-UX-3: the transport bar: pause, speeds, highlights/full, next incident, skip (moved out of the dock) */
+    private TransportBar transportBar() {
+        pauseButton.setProgrammaticChangeEvents(false);
+        pauseButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                setPaused(pauseButton.isChecked());
+            }
+        });
+        tip(pauseButton, "watch_tip_pause");
+        ButtonGroup<VisTextButton> speeds = new ButtonGroup<>();
+        for (final double s : SPEEDS) {
+            final VisTextButton b = new VisTextButton((int) s + "x", UiTheme.style("button.toggle"));
+            tip(b, speedTipKey(s));
             b.setProgrammaticChangeEvents(false);
             b.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    if (b.isChecked()) {
-                        setFeedLevel(level);
-                    }
+                    setSpeed(s);
                 }
             });
-            com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, feedTipKey(level)); // WATCH-QOL: why this level
-            group.add(b);
-            feedButtons.add(b);
-            fit(t.add(b)).growX().uniformX();
+            speeds.add(b);
         }
-        feedButtons.get(text.level().ordinal()).setChecked(true);
-        return t;
+        speedButtons = speeds;
+        speeds.getButtons().get(speedIndex(speed)).setChecked(true);
+        highlightsButton.setProgrammaticChangeEvents(false);
+        highlightsButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                setFeedLevel(TransportBar.toggled(text.level()));
+            }
+        });
+        tip(highlightsButton, "watch_tip_transport_feed");
+        refreshHighlights();
+        skipButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                skip();
+            }
+        });
+        nextButton.setText(LanguageModLoader.getValue("watch_next"));
+        nextButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                nextIncident();
+            }
+        });
+        tip(nextButton, "watch_tip_next");
+        tip(skipButton, "watch_tip_skip");
+        transportBar = new TransportBar(pauseButton, speeds.getButtons(), highlightsButton, nextButton, skipButton);
+        return transportBar;
+    }
+
+    /** MATCH-UX-3: the toggle shows "Highlights" while only key moments print, "Full" for any other level */
+    private void refreshHighlights() {
+        boolean keyOnly = text.level() == MatchEventLevel.KEY;
+        highlightsButton.setText(LanguageModLoader.getValue(TransportBar.highlightsKey(keyOnly)));
+        highlightsButton.setChecked(keyOnly);
     }
 
     /** "watch_feed_key", "watch_feed_extended", "watch_feed_full" */
@@ -1009,10 +1047,7 @@ public final class MatchWatchView {
         if (!skipping) { // MD-02d: the pitch follows from the next event
             playback.setLevel(text.level());
         }
-        VisTextButton b = feedButtons.get(text.level().ordinal());
-        if (!b.isChecked()) {
-            b.setChecked(true);
-        }
+        refreshHighlights();
         if (preferences != null) {
             preferences.updateFeedLevel(text.level());
         } else {
@@ -1280,53 +1315,13 @@ public final class MatchWatchView {
 
     private VisTable controls() {
         VisTable controls = new VisTable(true);
-        pauseButton.setProgrammaticChangeEvents(false);
-        pauseButton.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                setPaused(pauseButton.isChecked());
-            }
-        });
-        fit(controls.add(tip(pauseButton, "watch_tip_pause"))).growX().uniformX();
-        ButtonGroup<VisTextButton> speeds = new ButtonGroup<>();
-        for (final double s : SPEEDS) {
-            final VisTextButton b = new VisTextButton((int) s + "x", UiTheme.style("button.toggle"));
-            tip(b, speedTipKey(s));
-            b.setProgrammaticChangeEvents(false);
-            b.addListener(new ChangeListener() {
-                @Override
-                public void changed(ChangeEvent event, Actor actor) {
-                    setSpeed(s);
-                }
-            });
-            speeds.add(b);
-            fit(controls.add(b)).growX().uniformX();
-        }
-        speedButtons = speeds;
-        speeds.getButtons().get(speedIndex(speed)).setChecked(true);
-        controls.row();
-        skipButton.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                skip();
-            }
-        });
         replayButton.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 toggleReplay();
             }
         });
-        // WATCH-QOL: the replay and the jump to the next incident share a row
-        fit(controls.add(tip(replayButton, "watch_tip_replay"))).colspan(2).growX();
-        nextButton.setText(LanguageModLoader.getValue("watch_next"));
-        nextButton.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                nextIncident();
-            }
-        });
-        fit(controls.add(tip(nextButton, "watch_tip_next"))).colspan(2).growX().row();
+        fit(controls.add(tip(replayButton, "watch_tip_replay"))).colspan(4).growX().row();
         statsButton.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -1350,7 +1345,6 @@ public final class MatchWatchView {
             }
         });
         fit(controls.add(tip(panelsButton, "watch_tip_panels"))).colspan(4).growX().row();
-        fit(controls.add(tip(skipButton, "watch_tip_skip"))).colspan(4).growX().row();
         resultButton.setVisible(false);
         resultButton.addListener(new ChangeListener() {
             @Override
@@ -1828,6 +1822,9 @@ public final class MatchWatchView {
                 case Input.Keys.N: // WATCH-QOL
                     nextIncident();
                     return true;
+                case Input.Keys.H: // MATCH-UX-3: highlights or the full feed
+                    setFeedLevel(TransportBar.toggled(text.level()));
+                    return true;
                 case Input.Keys.L:
                     cycleLabels();
                     return true;
@@ -1958,13 +1955,15 @@ public final class MatchWatchView {
         int bh = Gdx.graphics.getBackBufferHeight();
         float worldW = stage.getViewport().getWorldWidth();
         int vw = Math.max(1, Math.round(bw * Math.max(0f, worldW - UiTheme.size("ticker.w")) / worldW));
-        if (vw != viewWidth || bh != viewHeight) {
+        // MATCH-UX-3: the pitch sits above the transport bar
+        int barPx = Math.min(bh - 1, Math.round(bh * TransportBar.height() / stage.getViewport().getWorldHeight()));
+        if (vw != viewWidth || bh - barPx != viewHeight) {
             viewWidth = vw;
-            viewHeight = bh;
-            viewer.view().viewCamera().resize(vw, bh);
+            viewHeight = bh - barPx;
+            viewer.view().viewCamera().resize(vw, bh - barPx);
         }
-        Gdx.gl.glViewport(0, 0, vw, bh);
-        updatePointer(vw, bh);
+        Gdx.gl.glViewport(0, barPx, vw, Math.max(1, bh - barPx));
+        updatePointer(vw, bh, barPx);
         mood += ((recentGoal() ? 0.9 : 0.0) - mood) * Math.min(1, dt * 1.5);
         frame.setCrowdMood(mood);
         feedMatchState();
@@ -2039,11 +2038,11 @@ public final class MatchWatchView {
     }
 
     /** The mouse over the viewer, in art pixels (the hover label); cleared over the ticker column. */
-    private void updatePointer(int vw, int bh) {
+    private void updatePointer(int vw, int bh, int barPx) {
         int mag = frame.viewCamera().magnification();
         double px = Gdx.input.getX() * (double) Gdx.graphics.getBackBufferWidth() / Math.max(1, Gdx.graphics.getWidth());
-        double py = bh - Gdx.input.getY() * (double) bh / Math.max(1, Gdx.graphics.getHeight());
-        if (px < 0 || px >= vw || py < 0 || py >= bh) {
+        double py = bh - Gdx.input.getY() * (double) bh / Math.max(1, Gdx.graphics.getHeight()) - barPx;
+        if (px < 0 || px >= vw || py < 0 || py >= bh - barPx) {
             frame.clearPointer();
         } else {
             frame.setPointer(px / mag, py / mag);
@@ -2780,6 +2779,9 @@ public final class MatchWatchView {
         }
         if (shellSkin != null) {
             shellSkin.dressGame(dock);
+            if (transportBar != null) {
+                shellSkin.dressGame(transportBar);
+            }
         }
     }
 }

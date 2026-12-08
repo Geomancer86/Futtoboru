@@ -259,6 +259,19 @@ class MatchWatchCaptureTest extends BaseTest {
             assertTrue(lo.x >= colX - 0.5f && lo.x + b.getWidth() <= w + 0.5f, where + ": '" + b.getText()
                     + "' outside the column at " + lo.x + " w " + b.getWidth());
         }
+        // MATCH-UX-3: the transport bar's buttons are inside the window and below the pitch (the pitch ends above the bar)
+        Actor bar = (Actor) field(view, "transportBar");
+        List<TextButton> barButtons = new ArrayList<>();
+        buttons(bar, barButtons);
+        assertTrue(barButtons.size() >= 6, where + ": the transport bar has its buttons (Skip goes at full time)");
+        float barTop = bar.localToStageCoordinates(new Vector2(0, bar.getHeight())).y;
+        assertTrue(barTop <= UiTheme.size("transport.h") + 0.5f, where + ": the bar is under the pitch, top at " + barTop);
+        for (TextButton b : barButtons) {
+            Vector2 lo = b.localToStageCoordinates(new Vector2(0, 0));
+            assertTrue(lo.x >= -0.5f && lo.x + b.getWidth() <= colX + 0.5f && lo.y >= -0.5f
+                    && lo.y + b.getHeight() <= UiTheme.size("transport.h") + 0.5f, where + ": '" + b.getText()
+                    + "' outside the window or over the pitch: " + lo + " " + b.getWidth() + "x" + b.getHeight());
+        }
         assertTrue(scroll.getHeight() > 0, where + ": the commentary has height");
         Actor stats = (Actor) field(view, "statsPanel");
         if (stats.isVisible()) {
