@@ -272,6 +272,18 @@ public class Match implements Serializable {
     /** E-05 (S10): the minute the referee abandoned the match (a total lamp failure); null: played out. */
     private Integer abandonedAtMinute;
 
+    /** ENG-DARKSTOP: why the referee stopped it ("darkness": the light failed); null: played out or a lamp failure. */
+    private String abandonedWhy;
+
+    /** ENG-DARKSTOP: how many earlier meetings of this fixture were stopped for bad light and did not count; null: none. */
+    private Integer darkVoids;
+
+    /** ENG-DARKSTOP: the minute the last void meeting was stopped for bad light; null: none. */
+    private Integer darkVoidMinute;
+
+    /** ENG-DARKSTOP: the score ("2-1", home first) when the last void meeting was stopped; null: none. */
+    private String darkVoidScore;
+
     /**
      * POST-01: the day the fixture was first fixed for, when a frozen or flooded ground postponed it (the match date
      * is then the rearranged day); null: never postponed, an older save.
@@ -1052,6 +1064,38 @@ public class Match implements Serializable {
 
     public void setAbandonedAtMinute(Integer abandonedAtMinute) {
         this.abandonedAtMinute = abandonedAtMinute;
+    }
+
+    public String getAbandonedWhy() {
+        return abandonedWhy;
+    }
+
+    public void setAbandonedWhy(String abandonedWhy) {
+        this.abandonedWhy = abandonedWhy;
+    }
+
+    public Integer getDarkVoids() {
+        return darkVoids;
+    }
+
+    public void setDarkVoids(Integer darkVoids) {
+        this.darkVoids = darkVoids;
+    }
+
+    public Integer getDarkVoidMinute() {
+        return darkVoidMinute;
+    }
+
+    public void setDarkVoidMinute(Integer darkVoidMinute) {
+        this.darkVoidMinute = darkVoidMinute;
+    }
+
+    public String getDarkVoidScore() {
+        return darkVoidScore;
+    }
+
+    public void setDarkVoidScore(String darkVoidScore) {
+        this.darkVoidScore = darkVoidScore;
     }
 
     public LocalDateTime getPostponedFrom() {
