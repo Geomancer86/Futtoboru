@@ -24,7 +24,7 @@ import com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable;
  */
 class RecordMarksLayoutTest extends ScreenHarness {
 
-    private static final float[][] PAGE_SIZES = { { 960, 540, 1 }, { 1280, 720, 1 } };
+    private static final float[][] PAGE_SIZES = { { 960, 540, 1 }, { 1280, 720, 1 }, { 2560, 1440, 1 } };
 
     private static Actor named(Actor root, String name) {
         for (Actor a : collect(root, Actor.class)) {

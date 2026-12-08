@@ -145,6 +145,7 @@ public final class RecordMarks {
         VisLabel l = new WrapLabel(line);
         l.setName(MEN_NAME);
         l.setColor(UiTheme.color("text.muted"));
+        UiTooltips.tip(l, "record_men_tip"); // HON-b: from the record versus made up for the game
         return l;
     }
 
