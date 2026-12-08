@@ -11084,16 +11084,17 @@
     "notes": "R-211: birth 1961-12-05 from Wikidata Q528966 (exact English label, footballer, a club of the match in his Wikidata club list: Manchester United F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Manchester United 1982-83."
   },
   {
-    "id": "alan-deakin-1865",
+    "id": "alan-deakin-1941",
     "firstName": "Alan",
     "lastName": "Deakin",
-    "born": "1865",
+    "born": "1941-11-27",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Alan_Deakin",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record alan-deakin-1865: his own article https://en.wikipedia.org/wiki/Alan_Deakin prints born 1941-11-27 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "alan-dear-1946",
@@ -30789,16 +30790,17 @@
     "notes": "R-601: full name as printed on a fetched page placing him at bolton-wanderers in 1936-37; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "alf-arrowsmith-1865",
+    "id": "alf-arrowsmith-1942",
     "firstName": "Alf",
     "lastName": "Arrowsmith",
-    "born": "1865",
+    "born": "1942-12-11",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Alf_Arrowsmith",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for liverpool, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for liverpool, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record alf-arrowsmith-1865: his own article https://en.wikipedia.org/wiki/Alf_Arrowsmith prints born 1942-12-11 (infobox and lead agree) and he is in the liverpool squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "alf-baker-1898",
@@ -49783,16 +49785,17 @@
     "notes": "Generated filler for east-fife 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 21.9 (START65-02)."
   },
   {
-    "id": "andy-rankin-1865",
+    "id": "andy-rankin-1944",
     "firstName": "Andy",
     "lastName": "Rankin",
-    "born": "1865",
+    "born": "1944-05-11",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Andy_Rankin",
       "http://www.evertonresults.com/196566summary.htm"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default. ENG65D1: upgraded from the line-up record andy-rankin-1865: his own article https://en.wikipedia.org/wiki/Andy_Rankin prints born 1944-05-11 (infobox and lead agree) and he is in the everton squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "andy-reid-bradford-park-avenue-1865",
@@ -74379,16 +74382,17 @@
     "notes": "Generated filler for mansfield-town 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 24.2 (START65-02)."
   },
   {
-    "id": "barry-lines-1865",
+    "id": "barry-lines-1942",
     "firstName": "Barry",
     "lastName": "Lines",
-    "born": "1865",
+    "born": "1942-05-16",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Lines",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record barry-lines-1865: his own article https://en.wikipedia.org/wiki/Barry_Lines prints born 1942-05-16 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "barry-lloyd-1949",
@@ -74559,18 +74563,6 @@
     "notes": "R-259: named in a staged R-259 line-up (Dundee). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1974-02-19, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
   },
   {
-    "id": "barry-stobart-1865",
-    "firstName": "Barry",
-    "lastName": "Stobart",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
-  },
-  {
     "id": "barry-stobart-1938",
     "firstName": "Barry",
     "lastName": "Stobart",
@@ -74581,6 +74573,19 @@
       "https://www.wikidata.org/wiki/Q4864789"
     ],
     "notes": "R-169: birth 1938-06-06, birthplace Doncaster from Wikidata Q4864789 (exact English label unless noted, footballer, club in his Wikidata club list)."
+  },
+  {
+    "id": "barry-stobart-1938-2",
+    "firstName": "Barry",
+    "lastName": "Stobart",
+    "born": "1938-06-06",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barry_Stobart",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record barry-stobart-1865: his own article https://en.wikipedia.org/wiki/Barry_Stobart prints born 1938-06-06 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "barry-sydenham-1937",
@@ -90801,16 +90806,17 @@
     "notes": "R-580: full name as printed on a fetched page placing him at rochdale in 1925-26; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "billy-best-1865",
+    "id": "billy-best-1942",
     "firstName": "Billy",
     "lastName": "Best",
-    "born": "1865",
+    "born": "1942-09-07",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Best",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland). ENG65D1: upgraded from the line-up record billy-best-1865: his own article https://en.wikipedia.org/wiki/Billy_Best prints born 1942-09-07 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "billy-bevis-1918",
@@ -104111,16 +104117,17 @@
     "notes": "R-139: birth 1923-03-19 from Wikidata Q888471 (exact English label, footballer, plausible club in his club list); named in: Scotland 1946-11-27; Scotland 1948-11-17; cup final 1946-47 rangers; cup final 1947-48 rangers; cup final 1948-49 rangers; cup final 1949-50 rangers."
   },
   {
-    "id": "bobby-brown-northampton-town-1865",
+    "id": "bobby-brown-northampton-town-1940",
     "firstName": "Bobby",
     "lastName": "Brown",
-    "born": "1865",
+    "born": "1940-05-02",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1940)",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record bobby-brown-northampton-town-1865: his own article https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1940) prints born 1940-05-02 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "bobby-browne-leeds-united-1865",
@@ -104630,7 +104637,7 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season",
       "https://en.wikipedia.org/wiki/Bobby_Ferguson_(footballer_born_1938)"
     ],
-    "notes": "SQ6566-DATA (RP-H07): 'Bobby Ferguson' named for cardiff-city in 1965-66. Evidence: named in the 1965-66 squad table; article: joined Cardiff 31 Dec 1965, Cardiff 1965-1969. born 1938-01-08 on his own article (https://en.wikipedia.org/wiki/Bobby_Ferguson_(footballer_born_1938)). Overlap, NOT linked: pack has bobby-ferguson-1945 (1945-03-01), a different man: NOT linked {SQ6566 cardiff-city Bobby Ferguson}"
+    "notes": "SQ6566-DATA (RP-H07): 'Bobby Ferguson' named for cardiff-city in 1965-66. Evidence: named in the 1965-66 squad table; article: joined Cardiff 31 Dec 1965, Cardiff 1965-1969. born 1938-01-08 on his own article (https://en.wikipedia.org/wiki/Bobby_Ferguson_(footballer_born_1938)). Overlap, NOT linked: pack has bobby-ferguson-1945 (1945-03-01), a different man: NOT linked {SQ6566 cardiff-city Bobby Ferguson} ENG65D1 mover: his own article prints 'joined Cardiff City from Derby County on 31 December 1965' (anchor-1965-12-ferguson-derby-cardiff); he starts the season at Derby County."
   },
   {
     "id": "bobby-ferguson-1945",
@@ -112380,16 +112387,17 @@
     "notes": "R-192: born 1946-12-31 per Wikidata Q4980139 (exact name; club list includes Ipswich Town, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1971-linfield-irish-league-champions-1970-71; press-1971-0518-scotland-v-northern-ireland; press-1973-0516-scotland-v-northern-ireland-1973; press-1974-0511-scotland-v-northern-ireland-1974."
   },
   {
-    "id": "bryan-harvey-1865",
+    "id": "bryan-harvey-1938",
     "firstName": "Bryan",
     "lastName": "Harvey",
-    "born": "1865",
+    "born": "1938-08-26",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Bryan_Harvey_(footballer)",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record bryan-harvey-1865: his own article https://en.wikipedia.org/wiki/Bryan_Harvey_(footballer) prints born 1938-08-26 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "bryan-heynen-1997",
@@ -114294,16 +114302,17 @@
     "notes": "R-249: 2002 FIFA World Cup squad of South Africa (shirt 20, GK; club Ajax Cape Town (RSA) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team."
   },
   {
-    "id": "calvin-palmer-1865",
+    "id": "calvin-palmer-1940",
     "firstName": "Calvin",
     "lastName": "Palmer",
-    "born": "1865",
+    "born": "1940-10-21",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Calvin_Palmer",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record calvin-palmer-1865: his own article https://en.wikipedia.org/wiki/Calvin_Palmer prints born 1940-10-21 (infobox and lead agree) and he is in the stoke squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "calvin-ramsay-1865",
@@ -137681,16 +137690,17 @@
     "notes": "Generated filler for wrexham 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's wales pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 1.6 (START65-02)."
   },
   {
-    "id": "colin-withers-1865",
+    "id": "colin-withers-1940",
     "firstName": "Colin",
     "lastName": "Withers",
-    "born": "1865",
+    "born": "1940-03-21",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Colin_Withers",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record colin-withers-1865: his own article https://en.wikipedia.org/wiki/Colin_Withers prints born 1940-03-21 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "colin-wright-1940",
@@ -150194,16 +150204,17 @@
     "notes": "R-769: name as printed in the line-up on the source page (playing for rotherham-town, 1895-96). No birth printed: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "dave-pountney-1865",
+    "id": "dave-pountney-1939",
     "firstName": "Dave",
     "lastName": "Pountney",
-    "born": "1865",
+    "born": "1939-10-12",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Dave_Pountney",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record dave-pountney-1865: his own article https://en.wikipedia.org/wiki/Dave_Pountney prints born 1939-10-12 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "dave-powell-1865",
@@ -151865,7 +151876,7 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cardiff_City_F.C._season",
       "https://en.wikipedia.org/wiki/David_Carver_(footballer)"
     ],
-    "notes": "SQ6566-DATA (RP-H07): 'David Carver' named for cardiff-city in 1965-66. Evidence: named in the 1965-66 squad table; article: signed Jan 1966, Cardiff 1966-1973. born 1944-04-16 on his own article (https://en.wikipedia.org/wiki/David_Carver_(footballer)). {SQ6566 cardiff-city David Carver}"
+    "notes": "SQ6566-DATA (RP-H07): 'David Carver' named for cardiff-city in 1965-66. Evidence: named in the 1965-66 squad table; article: signed Jan 1966, Cardiff 1966-1973. born 1944-04-16 on his own article (https://en.wikipedia.org/wiki/David_Carver_(footballer)). {SQ6566 cardiff-city David Carver} ENG65D1 mover: his own article prints 'joined Cardiff City from Rotherham United in January 1966' (anchor-1966-01-carver-rotherham-cardiff); he starts the season at Rotherham United."
   },
   {
     "id": "david-casamitjana-1865",
@@ -160918,16 +160929,17 @@
     "notes": "RP-05: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country is the nation of his club (nationality not read)."
   },
   {
-    "id": "dennis-burnett-1865",
+    "id": "dennis-burnett-1944",
     "firstName": "Dennis",
     "lastName": "Burnett",
-    "born": "1865",
+    "born": "1944-09-27",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Burnett",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record dennis-burnett-1865: his own article https://en.wikipedia.org/wiki/Dennis_Burnett prints born 1944-09-27 (infobox and lead agree) and he is in the west-ham-united squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "dennis-butler-1943",
@@ -161713,18 +161725,6 @@
     "notes": "R-211: birth 1962-12-16 from Wikidata Q357901 (exact English label, footballer, a club of the match in his Wikidata club list: Norwich City F.C.). Country is the nation of his club or national side (nationality not read). Seen at: Norwich City 1984-85."
   },
   {
-    "id": "dennis-viollet-1865",
-    "firstName": "Dennis",
-    "lastName": "Viollet",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
-  },
-  {
     "id": "dennis-viollet-1933",
     "firstName": "Dennis",
     "lastName": "Viollet",
@@ -161735,6 +161735,19 @@
       "https://www.wikidata.org/wiki/Q462141"
     ],
     "notes": "R-162: birth 1933-09-20, birthplace Manchester from Wikidata Q462141 (exact English label, footballer, club in his Wikidata club list). Survived the Munich air disaster."
+  },
+  {
+    "id": "dennis-viollet-1933-2",
+    "firstName": "Dennis",
+    "lastName": "Viollet",
+    "born": "1933-09-20",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dennis_Viollet",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record dennis-viollet-1865: his own article https://en.wikipedia.org/wiki/Dennis_Viollet prints born 1933-09-20 (infobox and lead agree) and he is in the stoke squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "dennis-walker-1895",
@@ -171017,18 +171030,6 @@
     "notes": "Generated filler for east-stirlingshire 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 1.6 (START65-02)."
   },
   {
-    "id": "don-howe-1865",
-    "firstName": "Don",
-    "lastName": "Howe",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
-  },
-  {
     "id": "don-howe-1935",
     "firstName": "Don",
     "lastName": "Howe",
@@ -171039,6 +171040,19 @@
       "https://www.wikidata.org/wiki/Q726250"
     ],
     "notes": "R-162: birth 1935-10-12, birthplace Wolverhampton from Wikidata Q726250 (exact English label, footballer, club in his Wikidata club list). Not the Bolton Don Howe (Q5292802, b. 1917)."
+  },
+  {
+    "id": "don-howe-1935-2",
+    "firstName": "Don",
+    "lastName": "Howe",
+    "born": "1935-10-12",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Don_Howe",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record don-howe-1865: his own article https://en.wikipedia.org/wiki/Don_Howe prints born 1935-10-12 (infobox and lead agree) and he is in the royal-arsenal squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "don-howe-bolton-wanderers-1865",
@@ -171168,16 +171182,17 @@
     "notes": "Generated filler for chesterfield-fc 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 19.5 (START65-02)."
   },
   {
-    "id": "don-martin-1865",
+    "id": "don-martin-1944",
     "firstName": "Don",
     "lastName": "Martin",
-    "born": "1865",
+    "born": "1944-02-15",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Don_Martin_(footballer)",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record don-martin-1865: his own article https://en.wikipedia.org/wiki/Don_Martin_(footballer) prints born 1944-02-15 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "don-masson-1946",
@@ -196413,16 +196428,17 @@
     "notes": "R-205: born 1954-01-13 per Wikidata Q5387517 (exact name; club list includes Dundee, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1980-1206-scottish-league-cup-final-dundee-united-dundee."
   },
   {
-    "id": "eric-skeels-1865",
+    "id": "eric-skeels-1939",
     "firstName": "Eric",
     "lastName": "Skeels",
-    "born": "1865",
+    "born": "1939-10-27",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Eric_Skeels",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record eric-skeels-1865: his own article https://en.wikipedia.org/wiki/Eric_Skeels prints born 1939-10-27 (infobox and lead agree) and he is in the stoke squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "eric-smith-1934",
@@ -231069,18 +231085,6 @@
     "notes": "R-520: full name as printed in the opposition XI on the lfchistory.net Liverpool game page for blackburn-rovers in 1903-04; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "fred-pickering-1865",
-    "firstName": "Fred",
-    "lastName": "Pickering",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "http://www.evertonresults.com/196566summary.htm"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default."
-  },
-  {
     "id": "fred-pickering-1941",
     "firstName": "Fred",
     "lastName": "Pickering",
@@ -231088,9 +231092,11 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
-      "https://www.wikidata.org/wiki/Q3086937"
+      "https://en.wikipedia.org/wiki/Fred_Pickering",
+      "https://www.wikidata.org/wiki/Q3086937",
+      "http://www.evertonresults.com/196566summary.htm"
     ],
-    "notes": "R-175: birth 1941-01-19, birthplace Blackburn from Wikidata Q3086937 (exact English label unless noted, footballer, club in his Wikidata club list)."
+    "notes": "R-175: birth 1941-01-19, birthplace Blackburn from Wikidata Q3086937 (exact English label unless noted, footballer, club in his Wikidata club list). DEDUPE65: merged the same man fred-pickering-1941-2 (placed at everton in 1965-66): same name, same full birth date 1941-01-19. Birth source: https://en.wikipedia.org/wiki/Fred_Pickering (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. R-809: name as printed in the squad list of the source page (playing for everton, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality unsourced: England used as the staged default. ENG65D1: upgraded from the line-up record fred-pickering-1865: his own article https://en.wikipedia.org/wiki/Fred_Pickering prints born 1941-01-19 (infobox and lead agree) and he is in the everton squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "fred-pincott-afc-bournemouth-1865",
@@ -249489,16 +249495,17 @@
     "notes": "Birth date and club years from Wikidata Q5541342 (infobox years of his Wikipedia article); country is not stated by the source and is set from the club (England/Scotland by club): check."
   },
   {
-    "id": "george-kinnell-1865",
+    "id": "george-kinnell-1937",
     "firstName": "George",
     "lastName": "Kinnell",
-    "born": "1865",
+    "born": "1937-12-22",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/George_Kinnell",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland). ENG65D1: upgraded from the line-up record george-kinnell-1865: his own article https://en.wikipedia.org/wiki/George_Kinnell prints born 1937-12-22 (infobox and lead agree) and he is in the stoke squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "george-kinsey-1866",
@@ -259183,16 +259190,17 @@
     "notes": "R-139: birth 1919-06-08 from Wikidata Q5552656 (exact English label, footballer, plausible club in his club list); named in: Northern Ireland 1949-10-01."
   },
   {
-    "id": "gerry-bridgwood-1865",
+    "id": "gerry-bridgwood-1944",
     "firstName": "Gerry",
     "lastName": "Bridgwood",
-    "born": "1865",
+    "born": "1944-10-17",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Gerry_Bridgwood",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record gerry-bridgwood-1865: his own article https://en.wikipedia.org/wiki/Gerry_Bridgwood prints born 1944-10-17 (infobox and lead agree) and he is in the stoke squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "gerry-byrne-1938",
@@ -267072,16 +267080,17 @@
     "notes": "R-264: named in a staged R-264 line-up (St Mirren). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1989-05-20, and the man's club list holds a club the page places him at. Name printed without diacritics in the staging row (as typed from the page read). Country: the club or national side the pages place him at."
   },
   {
-    "id": "graham-carr-1865",
+    "id": "graham-carr-1944",
     "firstName": "Graham",
     "lastName": "Carr",
-    "born": "1865",
+    "born": "1944-10-25",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Graham_Carr",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record graham-carr-1865: his own article https://en.wikipedia.org/wiki/Graham_Carr prints born 1944-10-25 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "graham-charles-1937",
@@ -267384,18 +267393,6 @@
     "notes": "R-225: birth 1962-11-02 from Wikidata Q5593076 (exact English label, association football player, query result for the name within the 1955-1976 birth window; his Wikidata club list holds Hibernian, the club(s) a staged R-225 event places him at). Country = the nation of his club (nationality not read). Named in a staged R-225 line-up or final."
   },
   {
-    "id": "graham-moore-1865",
-    "firstName": "Graham",
-    "lastName": "Moore",
-    "born": "1865",
-    "country": "wales",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales)."
-  },
-  {
     "id": "graham-moore-1941",
     "firstName": "Graham",
     "lastName": "Moore",
@@ -267413,6 +267410,19 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=247"
     ],
     "notes": "R-171: birth 1941-03-07 from Wikidata Q5593084 (exact English label, footballer, club in his Wikidata club list: Cardiff City). Named in: press-1959-1104-scotland-v-wales; press-1960-0406-wales-v-northern-ireland; press-1960-0928-republic-of-ireland-v-wales; press-1962-0516-brazil-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "graham-moore-1941-2",
+    "firstName": "Graham",
+    "lastName": "Moore",
+    "born": "1941-03-07",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Graham_Moore_(footballer)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales). ENG65D1: upgraded from the line-up record graham-moore-1865: his own article https://en.wikipedia.org/wiki/Graham_Moore_(footballer) prints born 1941-03-07 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "graham-moseley-1953",
@@ -278876,16 +278886,17 @@
     "notes": "R-596: full name as printed on the fetched page(s) in sources, placing him at stockport-county in 1926-27; birth not given, placeholder 1865; nationality unsourced: England used as the staged default. R-597: full name as printed on the fetched page(s) in sources, placing him at stockport-county in 1928-29; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "harry-burrows-1865",
+    "id": "harry-burrows-1941",
     "firstName": "Harry",
     "lastName": "Burrows",
-    "born": "1865",
+    "born": "1941-03-17",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Burrows",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record harry-burrows-1865: his own article https://en.wikipedia.org/wiki/Harry_Burrows prints born 1941-03-17 (infobox and lead agree) and he is in the stoke squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "harry-burton-1865",
@@ -285480,16 +285491,17 @@
     "notes": "R-106: birth 1901-01-21 from Wikidata (https://www.wikidata.org/wiki/Q10429587, exact name + club in his club list); named on https://en.wikipedia.org/wiki/1923%E2%80%9324_Cardiff_City_F.C._season, https://en.wikipedia.org/wiki/1925_FA_Cup_final. Nationality defaults to England unless a page prints one."
   },
   {
-    "id": "harry-walden-1865",
+    "id": "harry-walden-1940",
     "firstName": "Harry",
     "lastName": "Walden",
-    "born": "1865",
+    "born": "1940-12-22",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Walden",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record harry-walden-1865: his own article https://en.wikipedia.org/wiki/Harry_Walden prints born 1940-12-22 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "harry-walker-1865",
@@ -353952,18 +353964,6 @@
     "notes": "RP-05c: birth date as printed on his own Wikipedia article; club years on the list page and the article cover 1965-66. Country as printed on his article."
   },
   {
-    "id": "jim-hall-1865",
-    "firstName": "Jim",
-    "lastName": "Hall",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
-  },
-  {
     "id": "jim-hall-1914",
     "firstName": "Jim",
     "lastName": "Hall",
@@ -353974,6 +353974,19 @@
       "https://query.wikidata.org/sparql"
     ],
     "notes": "R-601: birth 1914-01-01 from Wikidata (SPARQL, full p:P54/ps:P54 statement for blackpool with start and end years covering 1936-37, exact name + club label, one birth value). Nationality defaults to England unless a page prints one."
+  },
+  {
+    "id": "jim-hall-1945",
+    "firstName": "Jim",
+    "lastName": "Hall",
+    "born": "1945-03-21",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Hall_(footballer,_born_1945)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record jim-hall-1865: his own article https://en.wikipedia.org/wiki/Jim_Hall_(footballer,_born_1945) prints born 1945-03-21 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "jim-hamilton-1976",
@@ -361145,16 +361158,17 @@
     "notes": "R-582: full name as printed on the fetched page(s) in sources, placing him at wrexham in 1925-26; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "jimmy-macewan-1865",
+    "id": "jimmy-macewan-1929",
     "firstName": "Jimmy",
     "lastName": "MacEwan",
-    "born": "1865",
+    "born": "1929-03-22",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_MacEwan",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland). ENG65D1: upgraded from the line-up record jimmy-macewan-1865: his own article https://en.wikipedia.org/wiki/Jimmy_MacEwan prints born 1929-03-22 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "jimmy-mackay-1943",
@@ -369219,25 +369233,14 @@
     "id": "joe-baker-1940",
     "firstName": "Joe",
     "lastName": "Baker",
-    "born": "1940-07-17",
+    "born": "1940-08-17",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Baker",
       "https://www.wikidata.org/wiki/Q1276141"
     ],
-    "notes": "R-169: birth 1940-07-17, birthplace Woolton from Wikidata Q1276141 (exact English label unless noted, footballer, club in his Wikidata club list). Hibernian (printed Joseph Baker, Hibernians-SCO); not the staged 1865 men."
-  },
-  {
-    "id": "joe-baker-royal-arsenal-1865",
-    "firstName": "Joe",
-    "lastName": "Baker",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-169: birth 1940-07-17, birthplace Woolton from Wikidata Q1276141 (exact English label unless noted, footballer, club in his Wikidata club list). Hibernian (printed Joseph Baker, Hibernians-SCO); not the staged 1865 men. ENG65D1 mover: his own article prints born 17 August 1940; the Wikidata date 1940-07-17 of this record conflicts and loses. He moved to Nottingham Forest 'midway through the 1965-66 season' (no month printed), so no anchor: he stays at Arsenal all season (gap)."
   },
   {
     "id": "joe-bambrick-chelsea-1865",
@@ -369559,16 +369562,17 @@
     "notes": "R-599: full name as printed on a fetched page placing him at barrow in 1932-33; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "joe-broadfoot-1865",
+    "id": "joe-broadfoot-1940",
     "firstName": "Joe",
     "lastName": "Broadfoot",
-    "born": "1865",
+    "born": "1940-03-04",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Broadfoot",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record joe-broadfoot-1865: his own article https://en.wikipedia.org/wiki/Joe_Broadfoot prints born 1940-03-04 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "joe-brooks-1865",
@@ -372071,16 +372075,17 @@
     "notes": "No birth year found, 1865 is a placeholder (Burnley precedent); nationality unsourced, Scotland used as the Scottish League default. Name as printed on https://en.wikipedia.org/wiki/1902–03_Dundee_F.C._season. Seen in: dundee 1902-03."
   },
   {
-    "id": "joe-kiernan-1865",
+    "id": "joe-kiernan-1942",
     "firstName": "Joe",
     "lastName": "Kiernan",
-    "born": "1865",
+    "born": "1942-10-22",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Joe_Kiernan",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland). ENG65D1: upgraded from the line-up record joe-kiernan-1865: his own article https://en.wikipedia.org/wiki/Joe_Kiernan prints born 1942-10-22 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "joe-kinnear-1946",
@@ -382678,16 +382683,17 @@
     "notes": "R-598: full name as printed on a fetched page placing him at rotherham-united in 1931-32; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "john-farmer-1865",
+    "id": "john-farmer-1947",
     "firstName": "John",
     "lastName": "Farmer",
-    "born": "1865",
+    "born": "1947-08-31",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/John_Farmer_(footballer)",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record john-farmer-1865: his own article https://en.wikipedia.org/wiki/John_Farmer_(footballer) prints born 1947-08-31 (infobox and lead agree) and he is in the stoke squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "john-farrell-1947",
@@ -386757,16 +386763,17 @@
     "notes": "Generated filler for east-stirlingshire 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 1.6 (START65-02)."
   },
   {
-    "id": "john-kurila-1865",
+    "id": "john-kurila-1941",
     "firstName": "John",
     "lastName": "Kurila",
-    "born": "1865",
+    "born": "1941-04-10",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/John_Kurila",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland). ENG65D1: upgraded from the line-up record john-kurila-1865: his own article https://en.wikipedia.org/wiki/John_Kurila prints born 1941-04-10 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "john-l-ritchie-1865",
@@ -393218,16 +393225,17 @@
     "notes": "R-539: full name as printed on the page for bolton-wanderers in 1907-08; birth not given, placeholder 1865; nationality unsourced, England used as the staged default. Kept apart from namesakes at other clubs."
   },
   {
-    "id": "john-sleeuwenhoek-1865",
+    "id": "john-sleeuwenhoek-1944",
     "firstName": "John",
     "lastName": "Sleeuwenhoek",
-    "born": "1865",
+    "born": "1944-02-26",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/John_Sleeuwenhoek",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record john-sleeuwenhoek-1865: his own article https://en.wikipedia.org/wiki/John_Sleeuwenhoek prints born 1944-02-26 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "john-smith-1865-2",
@@ -397584,16 +397592,17 @@
     "notes": "Generated filler for bradford-city 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 3.9 (START65-02)."
   },
   {
-    "id": "johnny-macleod-1865",
+    "id": "johnny-macleod-1938",
     "firstName": "Johnny",
     "lastName": "MacLeod",
-    "born": "1865",
+    "born": "1938-11-23",
     "country": "scotland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_MacLeod",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland). ENG65D1: upgraded from the line-up record johnny-macleod-1865: his own article https://en.wikipedia.org/wiki/Johnny_MacLeod prints born 1938-11-23 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "johnny-madden-tottenham-hotspur-1865",
@@ -429301,16 +429310,17 @@
     "notes": "R-301: named in a staged R-301 line-up. Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1980-09-13, and the man's club list holds Ipswich Town F.C., a club a page places him at (or the national side the line-up places him at; the national side entry also appears in the list). Several same-name footballers were returned for some names; the row with this national side or club was chosen. Country: the national side the pages place him at (Northern Ireland and the Republic of Ireland are both 'ireland' in staging)."
   },
   {
-    "id": "keith-bebbington-1865",
+    "id": "keith-bebbington-1943",
     "firstName": "Keith",
     "lastName": "Bebbington",
-    "born": "1865",
+    "born": "1943-08-04",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Keith_Bebbington",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record keith-bebbington-1865: his own article https://en.wikipedia.org/wiki/Keith_Bebbington prints born 1943-08-04 (infobox and lead agree) and he is in the stoke squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "keith-bellamy-1944",
@@ -441212,18 +441222,6 @@
     "notes": "Generated filler for arbroath 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 10.2 (START65-02)."
   },
   {
-    "id": "lawrie-leslie-1865",
-    "firstName": "Lawrie",
-    "lastName": "Leslie",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
-  },
-  {
     "id": "lawrie-leslie-1935",
     "firstName": "Lawrie",
     "lastName": "Leslie",
@@ -441235,6 +441233,19 @@
       "https://en.wikipedia.org/wiki/1958_Scottish_Cup_final"
     ],
     "notes": "R-163: birth 1935-03-17 from Wikidata Q6504848 (exact English label, footballer, club in his Wikidata club list); named in: press-1958-0426-scottish-cup-final-clyde-hibernian. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "lawrie-leslie-1935-2",
+    "firstName": "Lawrie",
+    "lastName": "Leslie",
+    "born": "1935-03-17",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lawrie_Leslie",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland). ENG65D1: upgraded from the line-up record lawrie-leslie-1865: his own article https://en.wikipedia.org/wiki/Lawrie_Leslie prints born 1935-03-17 (infobox and lead agree) and he is in the stoke squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "lawrie-madden-1955",
@@ -449883,16 +449894,17 @@
     "notes": "R-600: full name as printed on the fetched page(s) in sources, placing him at preston-north-end in 1934-35; birth 1916-11-24 from Wikidata P54/P569 (full statement); nationality unsourced: England used as the staged default."
   },
   {
-    "id": "lew-chatterley-1865",
+    "id": "lew-chatterley-1945",
     "firstName": "Lew",
     "lastName": "Chatterley",
-    "born": "1865",
+    "born": "1945-02-15",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Lew_Chatterley",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record lew-chatterley-1865: his own article https://en.wikipedia.org/wiki/Lew_Chatterley prints born 1945-02-15 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "lew-morgan-1911",
@@ -477403,18 +477415,6 @@
     "notes": "R-297: 2018 FIFA World Cup squad of Denmark (shirt 11, FW; club Bordeaux (FRA) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. R-310: 2022 FIFA World Cup squad of Denmark (shirt 9, FW; club Espanyol (ESP) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Reused staged id (name+birth). Country in this record is as first staged."
   },
   {
-    "id": "martin-britt-1865",
-    "firstName": "Martin",
-    "lastName": "Britt",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for west-ham-united, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
-  },
-  {
     "id": "martin-britt-1946",
     "firstName": "Martin",
     "lastName": "Britt",
@@ -477422,9 +477422,10 @@
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Martin_Britt",
       "https://www.statscrew.com/worldfootball/roster/t-BLARO297/y-1965"
     ],
-    "notes": "RP-02: birth 1946-01-17 as printed by the StatsCrew 1965-66 Blackburn Rovers roster page (birthplace Leigh, England); name as printed there. Country is the birthplace country (nationality not read)."
+    "notes": "RP-02: birth 1946-01-17 as printed by the StatsCrew 1965-66 Blackburn Rovers roster page (birthplace Leigh, England); name as printed there. Country is the birthplace country (nationality not read). ENG65D1 mover: his own article prints born 17 January 1946 (as this record); West Ham United 1961-1966 and Blackburn Rovers 1966-1969 in the table, 'in 1967' in the text, no month: no anchor, he stays at West Ham all season (gap)."
   },
   {
     "id": "martin-brunner-1963",
@@ -485030,18 +485031,6 @@
     "notes": "R-248: birth 1981-02-03 from Wikidata Q1911438 (SPARQL, exact English label, footballer, Rangers in his Wikidata club list, a club a staged R-248 line-up places him at). Country = the nation of the staged club or side (nationality not read). Seen at: Rangers 2001-02."
   },
   {
-    "id": "maurice-setters-1865",
-    "firstName": "Maurice",
-    "lastName": "Setters",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
-  },
-  {
     "id": "maurice-setters-1936",
     "firstName": "Maurice",
     "lastName": "Setters",
@@ -485052,6 +485041,19 @@
       "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_squads"
     ],
     "notes": "R-167: 1958 World Cup squad (shirt 22, England); birth date as printed on the squads page, caps and club as printed."
+  },
+  {
+    "id": "maurice-setters-1936-2",
+    "firstName": "Maurice",
+    "lastName": "Setters",
+    "born": "1936-12-16",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maurice_Setters",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for stoke, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record maurice-setters-1865: his own article https://en.wikipedia.org/wiki/Maurice_Setters prints born 1936-12-16 (infobox and lead agree) and he is in the stoke squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "maurice-slavin-1865",
@@ -492434,16 +492436,17 @@
     "notes": "Generated filler for tranmere-rovers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 33.2 (START65-02)."
   },
   {
-    "id": "mick-wright-1865",
+    "id": "mick-wright-1946",
     "firstName": "Mick",
     "lastName": "Wright",
-    "born": "1865",
+    "born": "1946-09-25",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Mick_Wright_(footballer,_born_1946)",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record mick-wright-1865: his own article https://en.wikipedia.org/wiki/Mick_Wright_(footballer,_born_1946) prints born 1946-09-25 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "mick-young-1946",
@@ -495306,16 +495309,17 @@
     "notes": "R-171: birth 1941-12-02 from Wikidata Q3857385 (exact English label, footballer, club in his Wikidata club list: Blackburn Rovers). Named in: press-1962-0411-wales-v-northern-ireland; press-1962-0516-brazil-v-wales; press-1962-0522-mexico-v-wales. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
-    "id": "mike-everitt-1865",
+    "id": "mike-everitt-1941",
     "firstName": "Mike",
     "lastName": "Everitt",
-    "born": "1865",
+    "born": "1941-01-16",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Mike_Everitt_(footballer)",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record mike-everitt-1865: his own article https://en.wikipedia.org/wiki/Mike_Everitt_(footballer) prints born 1941-01-16 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "mike-farrimond-1947",
@@ -496097,16 +496101,17 @@
     "notes": "R-215: 1986 FIFA World Cup squad of Canada (shirt 11, club Cleveland Force, United States; birth date as printed on the squads page). Country = the national team."
   },
   {
-    "id": "mike-tindall-1865",
+    "id": "mike-tindall-1941",
     "firstName": "Mike",
     "lastName": "Tindall",
-    "born": "1865",
+    "born": "1941-04-05",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Mike_Tindall_(footballer)",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record mike-tindall-1865: his own article https://en.wikipedia.org/wiki/Mike_Tindall_(footballer) prints born 1941-04-05 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "mike-trebilcock-1944",
@@ -530490,16 +530495,17 @@
     "notes": "R-560: named in a printed page at this club (full name as printed; single-letter initials dropped); no birth year found, 1865 is a placeholder (Burnley precedent). Club dundee."
   },
   {
-    "id": "pat-dunne-1865",
+    "id": "pat-dunne-1943",
     "firstName": "Pat",
     "lastName": "Dunne",
-    "born": "1865",
+    "born": "1943-02-09",
     "country": "ireland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Pat_Dunne",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (ireland)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for newton-heath, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (ireland). ENG65D1: upgraded from the line-up record pat-dunne-1865: his own article https://en.wikipedia.org/wiki/Pat_Dunne prints born 1943-02-09 (infobox and lead agree) and he is in the newton-heath squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "pat-farrell-1872",
@@ -547113,18 +547119,6 @@
     "notes": "R-114: named in the XI on https://en.wikipedia.org/wiki/1927_Scottish_Cup_final; name as printed (first name may be a short form). No Wikidata match in his club list, so the 1865 placeholder birth (core's Burnley precedent). Scotland by his club, not printed."
   },
   {
-    "id": "phil-woosnam-1865",
-    "firstName": "Phil",
-    "lastName": "Woosnam",
-    "born": "1865",
-    "country": "wales",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales)."
-  },
-  {
     "id": "phil-woosnam-1932",
     "firstName": "Phil",
     "lastName": "Woosnam",
@@ -547151,6 +547145,19 @@
       "https://www.welshsoccerarchive.co.uk/international_details.php?id=247"
     ],
     "notes": "R-171: birth 1932-12-22 from Wikidata Q646614 (exact English label, footballer, club in his Wikidata club list: Leyton Orient). Named in: press-1958-1018-wales-v-scotland; press-1959-1104-scotland-v-wales; press-1960-1022-wales-v-scotland; press-1961-1108-scotland-v-wales; press-1960-0406-wales-v-northern-ireland; press-1960-0928-republic-of-ireland-v-wales; .... Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "phil-woosnam-1932-2",
+    "firstName": "Phil",
+    "lastName": "Woosnam",
+    "born": "1932-12-22",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Phil_Woosnam",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (wales). ENG65D1: upgraded from the line-up record phil-woosnam-1865: his own article https://en.wikipedia.org/wiki/Phil_Woosnam prints born 1932-12-22 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "philani-zulu-kaizer-chiefs-1865",
@@ -559473,16 +559480,17 @@
     "notes": "R-575: full name as printed on a fetched page placing him at newton-heath in 1924-25; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default."
   },
   {
-    "id": "ray-bloomfield-1865",
+    "id": "ray-bloomfield-1944",
     "firstName": "Ray",
     "lastName": "Bloomfield",
-    "born": "1865",
+    "born": "1944-10-15",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Ray_Bloomfield",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record ray-bloomfield-1865: his own article https://en.wikipedia.org/wiki/Ray_Bloomfield prints born 1944-10-15 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "ray-bowden-1909",
@@ -629220,16 +629228,17 @@
     "notes": "R-205: born 1958-10-29 per Wikidata Q7704135 (exact name; club list includes Crystal Palace, a club a page places him at). Country is the nation of his club or national side in the matches printed (nationality not read). Named in: press-1981-0224-republic-of-ireland-v-wales-1981; press-1981-0516-wales-v-scotland-home-championship-1981."
   },
   {
-    "id": "terry-branston-1865",
+    "id": "terry-branston-1938",
     "firstName": "Terry",
     "lastName": "Branston",
-    "born": "1865",
+    "born": "1938-07-25",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Terry_Branston",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record terry-branston-1865: his own article https://en.wikipedia.org/wiki/Terry_Branston prints born 1938-07-25 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "terry-bush-1943",
@@ -630403,16 +630412,17 @@
     "notes": "R-347: named in the 2025-26 squad table of aj-auxerre (https://fr.wikipedia.org/wiki/Saison_2025-2026_de_l'AJ_Auxerre). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read)."
   },
   {
-    "id": "theo-foley-1865",
+    "id": "theo-foley-1937",
     "firstName": "Theo",
     "lastName": "Foley",
-    "born": "1865",
+    "born": "1937-04-02",
     "country": "ireland",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Theo_Foley",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (ireland)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (ireland). ENG65D1: upgraded from the line-up record theo-foley-1865: his own article https://en.wikipedia.org/wiki/Theo_Foley prints born 1937-04-02 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "theo-hernandez-1865",
@@ -653858,16 +653868,17 @@
     "notes": "R-259: named in a staged R-259 line-up (Dundee United). Wikidata (query.wikidata.org SPARQL, exact English label, footballer, birth P569, full club statements p:P54/ps:P54): born 1972-02-18, and the man's club list holds a club the page places him at. Country: Wikidata gives nationality 'United Kingdom' (or not queried); the country field follows the club or national side the pages place him at."
   },
   {
-    "id": "tony-burns-1865",
+    "id": "tony-burns-1944",
     "firstName": "Tony",
     "lastName": "Burns",
-    "born": "1865",
+    "born": "1944-03-27",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Tony_Burns",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for royal-arsenal, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record tony-burns-1865: his own article https://en.wikipedia.org/wiki/Tony_Burns prints born 1944-03-27 (infobox and lead agree) and he is in the royal-arsenal squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "tony-butler-1941",
@@ -654348,18 +654359,6 @@
     "notes": "R-139: birth 1923-01-01 from Wikidata Q7822535 (exact English label, footballer, plausible club in his club list); named in: cup final 1946-47 aberdeen."
   },
   {
-    "id": "tony-hateley-1865",
-    "firstName": "Tony",
-    "lastName": "Hateley",
-    "born": "1865",
-    "country": "england",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
-  },
-  {
     "id": "tony-hateley-1941",
     "firstName": "Tony",
     "lastName": "Hateley",
@@ -654370,6 +654369,19 @@
       "https://www.wikidata.org/wiki/Q722157"
     ],
     "notes": "R-182: birth 1941-06-13, birthplace Derby from Wikidata Q722157 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
+  },
+  {
+    "id": "tony-hateley-1941-2",
+    "firstName": "Tony",
+    "lastName": "Hateley",
+    "born": "1941-06-13",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tony_Hateley",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record tony-hateley-1865: his own article https://en.wikipedia.org/wiki/Tony_Hateley prints born 1941-06-13 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "tony-hazell-1947",
@@ -660702,16 +660714,17 @@
     "notes": "R-377: in the first-team squad table of the 2025-26 season page of union-saint-gilloise (https://en.wikipedia.org/wiki/2025%E2%80%9326_Royale_Union_Saint-Gilloise_season). Birth 2003-01-10 from Wikidata (SPARQL on query.wikidata.org, the English Wikipedia article title as sitelink or the exact English label, day precision, full club statements p:P54/ps:P54 holding the club); country from his single sport-citizenship (P1532)."
   },
   {
-    "id": "vic-cockcroft-1865",
+    "id": "vic-cockcroft-1941",
     "firstName": "Vic",
     "lastName": "Cockcroft",
-    "born": "1865",
+    "born": "1941-02-25",
     "country": "england",
     "confidence": "unverified",
     "sources": [
+      "https://en.wikipedia.org/wiki/Vic_Cockcroft",
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
     ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england)."
+    "notes": "R-809: name as printed in the squad list of the source page (playing for northampton-town, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (england). ENG65D1: upgraded from the line-up record vic-cockcroft-1865: his own article https://en.wikipedia.org/wiki/Vic_Cockcroft prints born 1941-02-25 (infobox and lead agree) and he is in the northampton-town squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "vic-crowe-1932",
@@ -688809,18 +688822,6 @@
     "notes": "R-599: full name as printed on a fetched page placing him at tottenham-hotspur in 1933-34; birth not given, placeholder 1865. Nationality unsourced: England used as the staged default. R-600: full name as printed on the fetched page(s) in sources, placing him at tottenham-hotspur in 1934-35; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "willie-hamilton-1865",
-    "firstName": "Willie",
-    "lastName": "Hamilton",
-    "born": "1865",
-    "country": "scotland",
-    "confidence": "unverified",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
-    ],
-    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland)."
-  },
-  {
     "id": "willie-hamilton-1938",
     "firstName": "Willie",
     "lastName": "Hamilton",
@@ -688832,6 +688833,19 @@
       "https://en.wikipedia.org/wiki/1962_Scottish_League_Cup_final"
     ],
     "notes": "R-178: birth 1938-02-16 from Wikidata Q8021546 (exact English label, footballer, club in his Wikidata club list matching: Heart of Midlothian). Named in: press-1962-1027-scottish-league-cup-final-hearts-kilmarnock. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
+  },
+  {
+    "id": "willie-hamilton-1938-2",
+    "firstName": "Willie",
+    "lastName": "Hamilton",
+    "born": "1938-02-16",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Willie_Hamilton_(footballer,_born_1938)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "R-809: name as printed in the squad list of the source page (playing for aston-villa, 1965-66). No birth printed on that page: year 1865 is a placeholder (counts under the pack_ready rule). Nationality as the page's flag/label (scotland). ENG65D1: upgraded from the line-up record willie-hamilton-1865: his own article https://en.wikipedia.org/wiki/Willie_Hamilton_(footballer,_born_1938) prints born 1938-02-16 (infobox and lead agree) and he is in the aston-villa squad table of 1965-66; replaces the placeholder birth."
   },
   {
     "id": "willie-harker-accrington-stanley-1865",

@@ -32,18 +32,26 @@ sys.path.insert(0, str(HERE))
 import fill_arg65  # noqa: E402
 import fill_arg65_people as fa  # noqa: E402
 import fill_squad  # noqa: E402
+import promote_season  # noqa: E402
 import staging as st  # noqa: E402
 
 SEASON = "1965-66"
 TAG = "SQ6566-DATA"
 STAGING = fill_squad.STAGING
 FILES = ("squads_1965-66_RP-H07.json", "squads_1965-66_RP-H07b.json", "squads_1965-66_RP-H08.json",
-         "squads_1965-66_RP-H08b.json", "squads_1965-66_RP-CEL65.json")
+         "squads_1965-66_RP-H08b.json", "squads_1965-66_RP-CEL65.json", "squads_1965-66_RP-ENG65D1.json")
+# PM rulings that keep a file's man out (the research files stay as fetched): (club, printed) -> reason
+SKIP_MEN = {("everton", "Mike Trebilcock"): "ENG65D1: not added to Everton, he arrives there by his dated anchor "
+                                           "(anchor-1965-12-trebilcock-plymouth-everton) from Plymouth Argyle"}
 _FULL = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # the game's position slot for the position words the three files print (an unmarked DF/MF/FW only fixes a band)
-_SLOT = {"gk": "goalkeeper", "lh": "half-back", "cf": "centre-forward", "forward": "forward", "goalkeeper": "goalkeeper"}
+_SLOT = {"gk": "goalkeeper", "lh": "half-back", "cf": "centre-forward", "forward": "forward", "goalkeeper": "goalkeeper",
+         # ENG65D1: the squad-table words of the 1965-66 season pages
+         "lb": "full-back", "rb": "full-back", "wh": "half-back", "hb": "half-back", "ch": "centre-half", "centre-back": "centre-half",
+         "of": "forward", "if": "forward", "centre-forward": "centre-forward"}
 _BAND_WORD = {"GK": "GOAL", "DF": "BACK", "MF": "HALF", "LH": "HALF", "RH": "HALF", "FW": "FORWARD", "CF": "FORWARD",
-              "FORWARD": "FORWARD", "GOALKEEPER": "GOAL", "DEFENDER": "BACK", "STRIKER": "FORWARD", "WINGER": "FORWARD"}
+              "FORWARD": "FORWARD", "GOALKEEPER": "GOAL", "DEFENDER": "BACK", "STRIKER": "FORWARD", "WINGER": "FORWARD",
+              "MIDFIELDER": "HALF", "LB": "BACK", "RB": "BACK", "WH": "HALF", "HB": "HALF", "CH": "BACK", "OF": "FORWARD", "IF": "FORWARD"}
 
 
 def _read(p: Path):
@@ -57,7 +65,7 @@ def slot_band(word) -> tuple:
         return None, None
     if t in _SLOT:
         slot = _SLOT[t]
-    elif "left back" in t or "full back" in t or "full-back" in t or "right back" in t:
+    elif "left back" in t or "full back" in t or "full-back" in t or "right back" in t or "right-back" in t or "left-back" in t:
         slot = "full-back"
     elif "inside left" in t:
         slot = "inside-left"
@@ -71,6 +79,10 @@ def slot_band(word) -> tuple:
         slot = None
     head = re.split(r"[ /(]", t.upper())[0]
     band = fa._BAND.get(slot or "") or _BAND_WORD.get(head)
+    if band is None and "midfield" in t:
+        band = "HALF"
+    if band is None and ("striker" in t or "forward" in t):
+        band = "FORWARD"
     return slot, band
 
 
@@ -92,17 +104,151 @@ def proposals(proposed: Path) -> list:
                 if "first" in p:
                     first, last = p["first"], p["last"]
                 else:
-                    first, last = fa.split_name(re.sub(r"\s*\[[^\]]*\]\s*", " ", p["printed"]).strip())
+                    first, last = fa.split_name(re.sub(r"\s*\[[^\]]*\]\s*", " ", p["printed"]).replace(", Jr", " Jr").strip())
+                    if last.rstrip(".").lower() in ("jr", "sr") and " " in first:  # John Aston, Jr.: the suffix stays with the surname
+                        first, _, pre = first.rpartition(" ")
+                        last = f"{pre} {last}"
                 srcs = p.get("sources") or re.findall(r"https?://\S+?\)?(?=\s|$|;)", p.get("bornSource") or "")[:1]  # H08b: bornSource prints the URL
+                if (c["club"], p["printed"]) in SKIP_MEN:
+                    skipped.append((c["club"], p["printed"], SKIP_MEN[(c["club"], p["printed"])]))
+                    continue
                 if p.get("skip"):  # CEL65: a man the file lists but the PM rules out (reason printed)
                     skipped.append((c["club"], p["printed"], p["skip"]))
                     continue
                 out.append({"club": c["club"], "printed": p["printed"], "first": first, "last": last, "born": p.get("born"),
                             "seen": p.get("birth_dates_seen") or [], "position": p.get("position"),
+                            "pos_src": _url((re.findall(r"https?://\S+", p.get("positionSource") or "") or [None])[0]),
                             "sources": srcs, "person_id": p.get("person_id"), "evidence": p.get("evidence", ""),
                             "note": p.get("note", ""), "batch": doc.get("batch", f), "_order": (fi, ci, pi)})
     out.sort(key=lambda r: (0 if _FULL.match(str(r["born"] or "")) else 1, r["_order"]))
     return out
+
+
+def _url(u):
+    """The squad-table link with its dash percent-encoded, as every other source link of the pack."""
+    return u.replace("–", "%E2%80%93") if u else u
+
+
+def _name_hit(printed: str, p: dict) -> bool:
+    """The same first word and surname word (accents folded), as `fill_arg65_people._same_man_in_squad` reads a name."""
+    toks = [fa._plain(t) for t in fa._tokens(printed)]
+    if len(toks) < 2:
+        return False
+    first, last = [fa._plain(t) for t in p.get("firstName", "").split()], [fa._plain(t) for t in p.get("lastName", "").split()]
+    return bool(first) and first[0] == toks[0] and toks[-1] in last + first
+
+
+def _is_lineup(p: dict) -> bool:
+    """A staged line-up record: the `-1865` placeholder id and the bare placeholder year as birth (R-809), not a generated filler."""
+    return p.get("generated") is not True and bool(promote_season.PLACEHOLDER_ID.match(p["id"])) and str(p.get("born")) == "1865"
+
+
+def _rekey(rows: dict, old: str, new: str) -> None:
+    for sq in rows.values():
+        sq["players"] = list(dict.fromkeys(new if m == old else m for m in sq["players"]))
+        for key in ("positions", "ratings"):
+            if old in (sq.get(key) or {}):
+                sq[key] = {(new if k == old else k): v for k, v in sq[key].items()}
+
+
+def _upgrade(r: dict, old: str, people: dict, rows: dict, taken: set, rep: dict, drows: list, key) -> str:
+    """ENG65D1 rule A: the line-up record `old` becomes the man of his own article: birth, sources, position; the id takes the
+    birth year (`-2` where another man holds it; the same-man rules may then fold it into an older record). The old id is an applied
+    dedupe row, so the pack build aliases it (number kept) and the rename log names it."""
+    ex = people.pop(old)
+    stem = promote_season.PLACEHOLDER_ID.match(old).group("stem")
+    base = f"{stem}-{r['born'][:4]}"
+    new, n = base, 2
+    while new in taken:
+        new, n = f"{base}-{n}", n + 1
+    taken.add(new)
+    art = r["sources"][-1] if r["sources"] else None
+    rec = dict(ex)
+    rec.update(id=new, born=r["born"], confidence="unverified")
+    rec["sources"] = ([art] if art else []) + [u for u in ex["sources"] if u != art]
+    rec["notes"] = (ex.get("notes", "") + f" ENG65D1: upgraded from the line-up record {old}: his own article {art} prints born {r['born']} "
+                    f"(infobox and lead agree) and he is in the {r['club']} squad table of 1965-66; replaces the placeholder birth.").strip()
+    people[new] = rec
+    _rekey(rows, old, new)
+    slot, _band = slot_band(r["position"])
+    if slot:
+        rows[r["club"]].setdefault("positions", {})[new] = {"position": slot, "source": r.get("pos_src") or art or "placeholder"}
+    drows.append({"keep": new, "drop": old, "confidence": "certain", "sources": [art] if art else [], "applied": True,
+                  "notes": f"ENG65D1: same man; the line-up record's placeholder birth is replaced by {r['born']} from his own article, the id takes the year."})
+    rep["upgraded"].append((r["club"], r["printed"], old, new))
+    return new
+
+
+# ENG65D1 rule B: men who start 1965-66 at the club they LEFT. Each row: the kept record, the club he starts at, the club he joined
+# in the season; `lineup` = the line-up record at the starting club that is the same man (merged into the kept record), `swap` =
+# he stands in the destination squad and a generated filler of the starting club changes places with him.
+MOVERS = (
+    {"man": "joe-baker-1940", "lineup": "joe-baker-royal-arsenal-1865", "start": "royal-arsenal", "dest": "nottingham-forest",
+     "born": "1940-08-17", "slot": "forward", "article": "https://en.wikipedia.org/wiki/Joe_Baker",
+     "pos_src": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season",
+     "note": "his own article prints born 17 August 1940; the Wikidata date 1940-07-17 of this record conflicts and loses. He moved to "
+             "Nottingham Forest 'midway through the 1965-66 season' (no month printed), so no anchor: he stays at Arsenal all season (gap)."},
+    {"man": "martin-britt-1946", "lineup": "martin-britt-1865", "start": "west-ham-united", "dest": "blackburn-rovers",
+     "born": "1946-01-17", "slot": "centre-forward", "article": "https://en.wikipedia.org/wiki/Martin_Britt",
+     "pos_src": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season",
+     "note": "his own article prints born 17 January 1946 (as this record); West Ham United 1961-1966 and Blackburn Rovers 1966-1969 in the "
+             "table, 'in 1967' in the text, no month: no anchor, he stays at West Ham all season (gap)."},
+    {"man": "bobby-ferguson-1938", "swap": True, "start": "derby-county", "dest": "cardiff-city",
+     "article": "https://en.wikipedia.org/wiki/Bobby_Ferguson_(footballer_born_1938)",
+     "note": "his own article prints 'joined Cardiff City from Derby County on 31 December 1965' (anchor-1965-12-ferguson-derby-cardiff); "
+             "he starts the season at Derby County."},
+    {"man": "david-carver-1944", "swap": True, "start": "rotherham-united", "dest": "cardiff-city",
+     "article": "https://en.wikipedia.org/wiki/David_Carver_(footballer)",
+     "note": "his own article prints 'joined Cardiff City from Rotherham United in January 1966' (anchor-1966-01-carver-rotherham-cardiff); "
+             "he starts the season at Rotherham United."},
+)
+
+
+def apply_movers(staging: Path, people: dict, rows: dict, in_squads: dict, wd: dict, drows: list, rep: dict, taken: set) -> None:
+    for m in MOVERS:
+        man, start, dest = m["man"], rows.get(m["start"]), rows.get(m["dest"])
+        if man not in people or start is None or dest is None or man not in dest["players"]:
+            continue  # absent, or already moved by an earlier run
+        ex = people[man]
+        if m.get("swap"):
+            fillers = [x for x in start["players"] if people.get(x, {}).get("generated") is True]
+            if not fillers:
+                rep["held"].append((m["start"], man, "mover: no generated filler at the starting club to swap"))
+                continue
+            band = fa._BAND.get((dest.get("positions", {}).get(man) or {}).get("position", ""))
+            fl = next((x for x in fillers if band and fa._BAND.get((start.get("positions", {}).get(x) or {}).get("position", "")) == band), fillers[0])
+            i, j = dest["players"].index(man), start["players"].index(fl)
+            dest["players"][i], start["players"][j] = fl, man
+            for key in ("positions", "ratings"):
+                a, b = (dest.get(key) or {}), (start.get(key) or {})
+                va, vb = a.pop(man, None), b.pop(fl, None)
+                if va is not None:
+                    b[man] = va
+                if vb is not None:
+                    a[fl] = vb
+                if a:
+                    dest[key] = a
+                if b:
+                    start[key] = b
+        else:
+            old = m["lineup"]
+            if old not in people:
+                continue
+            ex["born"], ex["confidence"] = m["born"], "unverified"
+            ex["sources"] = [m["article"]] + [u for u in ex["sources"] if u != m["article"]]
+            _rekey({"x": start}, old, man)
+            people.pop(old)
+            dest["players"] = [x for x in dest["players"] if x != man]
+            for key in ("positions", "ratings"):
+                (dest.get(key) or {}).pop(man, None)
+            start.setdefault("positions", {})[man] = {"position": m["slot"], "source": m["pos_src"]}
+            drows.append({"keep": man, "drop": old, "confidence": "certain", "sources": [m["article"]], "applied": True,
+                          "notes": f"ENG65D1 mover: same man; he starts 1965-66 at {m['start']}, not at {m['dest']}, where the older record stood."})
+        ex["notes"] = (ex.get("notes", "") + f" ENG65D1 mover: {m['note']}").strip()
+        if m["article"] not in ex["sources"]:
+            ex["sources"] = list(ex["sources"]) + [m["article"]]
+        in_squads[man] = m["start"]
+        rep["movers"].append((m["man"], m["start"], m["dest"]))
 
 
 def _tag(club: str, printed: str) -> str:
@@ -138,6 +284,15 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
     def sourced(row):
         return sum(1 for m in row["players"] if m in people and people[m].get("generated") is not True)
 
+    def real(row):  # a man with a sourced full birth date (a line-up record, born 1865, is not one)
+        return sum(1 for m in row["players"] if m in people and people[m].get("generated") is not True
+                   and _FULL.match(str(people[m].get("born"))) and people[m].get("confidence") not in ("placeholder", "generated"))
+
+    dpath = proposed / "dedupe.json"
+    wd_rows = st_read(dpath) if dpath.exists() else []  # applied merge rows the upgrades and the movers add (the pack build writes the aliases)
+    rep["near"], rep["upgraded"], rep["movers"] = [], [], []
+    real0 = {c: real(rw) for c, rw in rows.items()}
+    apply_movers(staging, people, rows, in_squads, wd, wd_rows, rep, taken)
     plist = proposals(proposed)
     rep["held"].extend(skipped)
     for r in plist:
@@ -146,14 +301,15 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
         if row is None:
             rep["held"].append((club, r["printed"], "club has no 1965-66 squad"))
             continue
-        cs = rep["clubs"].setdefault(club, {"added": 0, "linked": 0, "retired": 0, "held": 0, "before": sourced(row), "after": None})
+        cs = rep["clubs"].setdefault(club, {"added": 0, "linked": 0, "retired": 0, "held": 0, "upgraded": 0, "before": sourced(row),
+                                            "after": None, "real_before": real0[club], "real_after": None})
 
         def hold(why):
             cs["held"] += 1
             rep["held"].append((club, r["printed"], why))
 
         tag = _tag(club, r["printed"])
-        if tag in by_tag and by_tag[tag] in row["players"]:
+        if tag in by_tag and (by_tag[tag] in row["players"] or by_tag[tag] in in_squads):  # a mover stands at his selling club now
             continue  # applied by an earlier run
         key = (fa._plain(r["printed"].split()[0]), fa._plain(r["printed"].split()[-1]))
         if key in placed and placed[key] != club:
@@ -162,6 +318,25 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
         slot, band = slot_band(r["position"])
         link, why_link = None, None
         arow = {"printed": r["printed"], "birth_date": r["born"], "birth_dates_seen": r["seen"]}
+        if r["batch"] == "RP-ENG65D1" and _FULL.match(str(r["born"] or "")):
+            # ENG65D1 rule A: a line-up record of the club's squad names the same man: UPGRADE it, never add a second record
+            same = [m for m in row["players"] if people.get(m) and people[m].get("generated") is not True and _name_hit(r["printed"], people[m])]
+            lineups = [m for m in same if _is_lineup(people[m])]
+            if len(lineups) > 1:
+                hold(f"near-miss: {len(lineups)} same-name line-up records at the club ({', '.join(lineups)}), not upgraded")
+                rep["near"].append((club, r["printed"], lineups))
+                continue
+            if lineups and len(same) > 1:
+                hold(f"near-miss: a line-up record ({lineups[0]}) and another same-name man at the club ({', '.join(m for m in same if m != lineups[0])}), not upgraded")
+                rep["near"].append((club, r["printed"], same))
+                continue
+            if lineups:
+                new = _upgrade(r, lineups[0], people, rows, taken, rep, wd_rows, key)
+                in_squads.pop(lineups[0], None)
+                in_squads[new] = club
+                placed[key] = club
+                cs["upgraded"] += 1
+                continue
         twin = fa._same_man_in_squad(arow, row["players"], people)
         if twin:
             bad = fa.link_conflict(arow, people[twin])
@@ -267,12 +442,16 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
         rep["retired"][gone] = pid
     for c, cs in rep["clubs"].items():
         cs["after"] = sourced(rows[c])
+        cs["real_after"] = real(rows[c])
         if cs["added"] + cs["linked"] and TAG not in rows[c].get("notes", ""):
             rows[c]["notes"] = (rows[c].get("notes", "") + f" {TAG}: men found by RP-H07/H07b/H08/H08b replace generated fillers.").strip()
-    if write and (rep["retired"] or rep["linked"]):
+    if write and (rep["retired"] or rep["linked"] or rep["upgraded"] or rep["movers"]):
         st.write_people(staging / "people.json", list(people.values()))
         st.write(sq_path, squads)
         st.write(wpath, wd)
+        if rep["upgraded"] or rep["movers"]:
+            st.write(dpath, wd_rows)
+            st.repoint_merged(staging)  # the replaced line-up ids in every other staged file too
     return rep
 
 
@@ -288,11 +467,20 @@ def main(argv=None) -> int:
     import dedupe_same_man  # noqa: E402  DEDUPE65: the same-man rule runs after every fill, so a re-fill keeps the links
     dd = dedupe_same_man.apply(STAGING, write=not a.dry_run)
     print(f"{TAG}: {len(rep['added'])} new men, {len(rep['linked'])} linked, {len(rep['retired'])} fillers retired, {len(rep['held'])} held")
+    print(f"ENG65D1: {len(rep['upgraded'])} line-up records upgraded, {len(rep['movers'])} movers placed at their selling club, "
+          f"{len(rep['near'])} near-misses")
+    for c, p, o, n in rep["upgraded"]:
+        print(f"  upgraded {c}: {p}: {o} -> {n}")
+    for man, a, b in rep["movers"]:
+        print(f"  mover {man}: starts at {a}, joins {b}")
+    for c, p, ids in rep["near"]:
+        print(f"  near-miss {c}: {p}: {', '.join(ids)}")
     print(f"DEDUPE65: {len(dd['linked'])} same-man links, {len(dd['near'])} near-misses (python tools/data/dedupe_same_man.py lists them)")
     for c, p, w in rep["held"]:
         print(f"  held {c}: {p}: {w}")
     for c, cs in sorted(rep["clubs"].items()):
-        print(f"  {c}: +{cs['added']} new, {cs['linked']} linked, -{cs['retired']} fillers, held {cs['held']}, real {cs['before']} -> {cs['after']} of 20")
+        print(f"  {c}: +{cs['added']} new, {cs['linked']} linked, -{cs['retired']} fillers, held {cs['held']}, real {cs['before']} -> {cs['after']} of 20, "
+              f"upgraded {cs['upgraded']}, real-dated {cs['real_before']} -> {cs['real_after']}")
     return 0
 
 

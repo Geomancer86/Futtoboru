@@ -12,12 +12,12 @@
       "alex-young-1937",
       "colin-harvey-1944",
       "derek-temple-1938",
-      "fred-pickering-u",
+      "fred-pickering-1941",
       "jimmy-gabriel-u",
       "john-hurst-1947",
       "sandy-brown-everton-u",
       "johnny-morrissey-1940",
-      "andy-rankin-u",
+      "andy-rankin-1944",
       "geoff-barnett-u",
       "dennis-stevens-u",
       "jimmy-husband-1947",
@@ -31,54 +31,52 @@
     ],
     "ground": "goodison-park",
     "notes": "R-175: the XI of the 1966 FA Cup final only (Harry Catterick; Brian Labone captain). Winners 3-2 v Sheffield Wednesday. The page prints this XI under the heading Sheffield Wednesday; assigned by scorers and managers; event fa-1966-cup-final-everton-sheffield-wednesday. R-809: the 26 men of the source page's squad list/table for 1965-66 (all competitions). Source: http://www.evertonresults.com/196566summary.htm GOLDEN65-FIX-ENG: mike-trebilcock-1944 moved to plymouth-argyle for the opening day (his transfer anchor dates the move: 31 Dec 1965 to Everton). ECO65-ANCHOR: balance 71600 gbp is a placeholder (D30): estimate: 0.25 of the year's income, everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets); the accounts print no cash balance (placeholder, D30); wage bill 76687 gbp is sourced (the printed players' wages line: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)); members money 78572 gbp is sourced (Everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): season ticket sales 78,572 pounds); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
-    "balance": 71600,
-    "wageBill": 76687,
-    "subscriptions": 78572,
-    "foreignGuarantee": 21520,
-    "manager": "harry-catterick-1917",
-    "president": "george-forster-1909",
     "positions": {
+      "andy-rankin-1944": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/Andy_Rankin"
+      },
+      "fred-pickering-1941": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Fred_Pickering"
+      },
       "ray-wilson-1934": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Ray_Wilson_(English_footballer)"
       },
       "gordon-west-1943": {
-        "position": "goalkeeper",
+        "position": "half-back",
         "source": "placeholder"
       },
       "tommy-wright-1944": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "jim-gabriel-1940": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "brian-labone-1940": {
+      "jim-gabriel-1940": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "brian-harris-1935": {
+      "brian-labone-1940": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "alex-scott-1936": {
+      "brian-harris-1935": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "alex-young-1937": {
+      "alex-scott-1936": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "colin-harvey-1944": {
+      "alex-young-1937": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "derek-temple-1938": {
+      "colin-harvey-1944": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "fred-pickering-u": {
+      "derek-temple-1938": {
         "position": "left-wing",
         "source": "placeholder"
       },
@@ -98,51 +96,53 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "andy-rankin-u": {
+      "geoff-barnett-u": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "geoff-barnett-u": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "dennis-stevens-u": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       },
       "jimmy-husband-1947": {
-        "position": "full-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "gerry-humphreys-u": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "joe-royle-1949": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "stuart-shaw-u": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "derek-smith-u": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "gerry-glover-u": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "frank-darcy-u": {
+      "joe-royle-1949": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "stuart-shaw-u": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "derek-smith-u": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "gerry-glover-u": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "frank-darcy-u": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
       "george-heslop-u": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       }
     },
+    "balance": 71600,
+    "wageBill": 76687,
+    "subscriptions": 78572,
+    "foreignGuarantee": 21520,
+    "manager": "harry-catterick-1917",
+    "president": "george-forster-1909",
     "ratings": {
       "gordon-west-1943": {
         "R": 0.3998,
@@ -254,7 +254,7 @@
           "cupApps": 8
         }
       },
-      "fred-pickering-u": {
+      "fred-pickering-1941": {
         "R": 0.8887,
         "confidence": 0.8,
         "roles": [
@@ -311,7 +311,7 @@
           "cupApps": 1
         }
       },
-      "andy-rankin-u": {
+      "andy-rankin-1944": {
         "R": 0.3347,
         "confidence": 0.72,
         "roles": [],
@@ -574,7 +574,7 @@
       "peter-thompson-1942",
       "roger-hunt-1938",
       "ian-st-john-1938",
-      "alf-arrowsmith-u",
+      "alf-arrowsmith-1942",
       "phil-chisnall-u",
       "bobby-graham-u",
       "geoff-strong-1937",
@@ -615,7 +615,7 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season"
       },
-      "alf-arrowsmith-u": {
+      "alf-arrowsmith-1942": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season"
       },
@@ -828,7 +828,7 @@
           ]
         }
       },
-      "alf-arrowsmith-u": {
+      "alf-arrowsmith-1942": {
         "R": 0.4223,
         "confidence": 0.4,
         "roles": [],
@@ -1630,6 +1630,10 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season"
       },
+      "malcolm-page-1947": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season"
+      },
       "brian-sharples-1944": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season"
@@ -1673,10 +1677,6 @@
       "geoff-vowden-1941": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season"
-      },
-      "malcolm-page-1947": {
-        "position": "right-wing",
-        "source": "placeholder"
       }
     },
     "ratings": {
@@ -1779,6 +1779,17 @@
           "leagueApps": 5,
           "leagueGoals": 1,
           "cupApps": 1
+        }
+      },
+      "malcolm-page-1947": {
+        "R": 0.4607,
+        "confidence": 0.64,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:malcolm-page-small-heath-1865:1965-66, https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)",
+        "evidence": {
+          "leagueApps": 8,
+          "leagueGoals": 1,
+          "cupApps": 0
         }
       },
       "brian-sharples-1944": {
@@ -1914,7 +1925,7 @@
   {
     "club": "newton-heath",
     "players": [
-      "pat-dunne-u",
+      "pat-dunne-1943",
       "david-gaskell-1940",
       "harry-gregg-1932",
       "shay-brennan-1937",
@@ -1937,14 +1948,8 @@
     ],
     "notes": "R-809: the 20 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1962-63; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 67300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 92500 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 94800 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); prices printed: season tickets 8.50 / 12.50 pounds, 1965-66 (RP-31c), no holders' count; foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "old-trafford",
-    "balance": 67300,
-    "wageBill": 92500,
-    "subscriptions": 94800,
-    "foreignGuarantee": 21520,
-    "manager": "matt-busby-1911",
-    "president": "louis-edwards-1914",
     "positions": {
-      "pat-dunne-u": {
+      "pat-dunne-1943": {
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
       },
@@ -2025,8 +2030,14 @@
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_United_F.C._season"
       }
     },
+    "balance": 67300,
+    "wageBill": 92500,
+    "subscriptions": 94800,
+    "foreignGuarantee": 21520,
+    "manager": "matt-busby-1911",
+    "president": "louis-edwards-1914",
     "ratings": {
-      "pat-dunne-u": {
+      "pat-dunne-1943": {
         "R": 0.1983,
         "confidence": 0.64,
         "roles": [],
@@ -2280,41 +2291,39 @@
   {
     "club": "stoke",
     "players": [
-      "john-farmer-u",
+      "john-farmer-1947",
       "bobby-irvine-u",
-      "lawrie-leslie-u",
+      "lawrie-leslie-1935-2",
       "tony-allen-1939",
       "bill-asprey-u",
       "bill-bentley-u",
       "mike-bernard-1948",
       "alan-bloor-1943",
-      "george-kinnell-u",
-      "eric-skeels-u",
-      "gerry-bridgwood-u",
+      "george-kinnell-1937",
+      "eric-skeels-1939",
+      "gerry-bridgwood-1944",
       "john-flowers-u",
-      "calvin-palmer-u",
+      "calvin-palmer-1940",
       "alan-philpott-u",
-      "maurice-setters-u",
+      "maurice-setters-1936-2",
       "john-woodward-u",
-      "keith-bebbington-u",
-      "harry-burrows-u",
+      "keith-bebbington-1943",
+      "harry-burrows-1941",
       "peter-dobing-1938",
       "gerry-jones-u",
       "jimmy-mcilroy-u",
       "john-ritchie-1941",
       "roy-vernon-1937",
-      "dennis-viollet-u"
+      "dennis-viollet-1933-2"
     ],
     "notes": "R-809: the 24 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 59000 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 84900 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 87000 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "victoria-ground-stoke",
-    "balance": 59000,
-    "wageBill": 84900,
-    "subscriptions": 87000,
-    "foreignGuarantee": 21520,
-    "manager": "tony-waddington-1923",
-    "president": "cliff-hurst-1916",
     "positions": {
-      "john-farmer-u": {
+      "lawrie-leslie-1935-2": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
+      },
+      "john-farmer-1947": {
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
       },
@@ -2322,15 +2331,11 @@
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
       },
-      "lawrie-leslie-u": {
-        "position": "goalkeeper",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
-      },
-      "keith-bebbington-u": {
+      "keith-bebbington-1943": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
       },
-      "harry-burrows-u": {
+      "harry-burrows-1941": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
       },
@@ -2354,7 +2359,7 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
       },
-      "dennis-viollet-u": {
+      "dennis-viollet-1933-2": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Stoke_City_F.C._season"
       },
@@ -2378,15 +2383,15 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "george-kinnell-u": {
+      "george-kinnell-1937": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "eric-skeels-u": {
+      "eric-skeels-1939": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "gerry-bridgwood-u": {
+      "gerry-bridgwood-1944": {
         "position": "inside-left",
         "source": "placeholder"
       },
@@ -2394,7 +2399,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "calvin-palmer-u": {
+      "calvin-palmer-1940": {
         "position": "left-wing",
         "source": "placeholder"
       },
@@ -2402,7 +2407,7 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "maurice-setters-u": {
+      "maurice-setters-1936-2": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -2411,8 +2416,14 @@
         "source": "placeholder"
       }
     },
+    "balance": 59000,
+    "wageBill": 84900,
+    "subscriptions": 87000,
+    "foreignGuarantee": 21520,
+    "manager": "tony-waddington-1923",
+    "president": "cliff-hurst-1916",
     "ratings": {
-      "john-farmer-u": {
+      "john-farmer-1947": {
         "R": 0.4828,
         "confidence": 0.8,
         "roles": [],
@@ -2434,7 +2445,7 @@
           "cupApps": 1
         }
       },
-      "lawrie-leslie-u": {
+      "lawrie-leslie-1935-2": {
         "R": 0.2982,
         "confidence": 0.8,
         "roles": [],
@@ -2500,7 +2511,7 @@
           "cupApps": 1
         }
       },
-      "george-kinnell-u": {
+      "george-kinnell-1937": {
         "R": 0.526,
         "confidence": 0.8,
         "roles": [],
@@ -2511,7 +2522,7 @@
           "cupApps": 0
         }
       },
-      "eric-skeels-u": {
+      "eric-skeels-1939": {
         "R": 0.5704,
         "confidence": 0.8,
         "roles": [],
@@ -2522,7 +2533,7 @@
           "cupApps": 1
         }
       },
-      "gerry-bridgwood-u": {
+      "gerry-bridgwood-1944": {
         "R": 0.4704,
         "confidence": 0.8,
         "roles": [],
@@ -2544,7 +2555,7 @@
           "cupApps": 0
         }
       },
-      "calvin-palmer-u": {
+      "calvin-palmer-1940": {
         "R": 0.5815,
         "confidence": 0.8,
         "roles": [],
@@ -2566,7 +2577,7 @@
           "cupApps": 0
         }
       },
-      "maurice-setters-u": {
+      "maurice-setters-1936-2": {
         "R": 0.6482,
         "confidence": 0.8,
         "roles": [],
@@ -2588,7 +2599,7 @@
           "cupApps": 0
         }
       },
-      "keith-bebbington-u": {
+      "keith-bebbington-1943": {
         "R": 0.2918,
         "confidence": 0.8,
         "roles": [],
@@ -2599,7 +2610,7 @@
           "cupApps": 0
         }
       },
-      "harry-burrows-u": {
+      "harry-burrows-1941": {
         "R": 0.5725,
         "confidence": 0.8,
         "roles": [],
@@ -2667,7 +2678,7 @@
           "cupApps": 1
         }
       },
-      "dennis-viollet-u": {
+      "dennis-viollet-1933-2": {
         "R": 0.4462,
         "confidence": 0.8,
         "roles": [],
@@ -2685,25 +2696,25 @@
     "players": [
       "roger-barron-u",
       "norman-coe-u",
-      "bryan-harvey-u",
-      "vic-cockcroft-u",
-      "mike-everitt-u",
-      "theo-foley-u",
+      "bryan-harvey-1938",
+      "vic-cockcroft-1941",
+      "mike-everitt-1941",
+      "theo-foley-1937",
       "john-mackin-u",
-      "terry-branston-u",
-      "graham-carr-u",
+      "terry-branston-1938",
+      "graham-carr-1944",
       "john-clarke-northampton-town-u",
-      "joe-kiernan-u",
-      "john-kurila-u",
+      "joe-kiernan-1942",
+      "john-kurila-1941",
       "john-linnell-u",
-      "billy-best-u",
-      "joe-broadfoot-u",
-      "barry-lines-u",
-      "harry-walden-u",
-      "jim-hall-u",
-      "don-martin-u",
-      "graham-moore-u",
-      "bobby-brown-northampton-town-u",
+      "billy-best-1942",
+      "joe-broadfoot-1940",
+      "barry-lines-1942",
+      "harry-walden-1940",
+      "jim-hall-1945",
+      "don-martin-1944",
+      "graham-moore-1941-2",
+      "bobby-brown-northampton-town-1940",
       "bobby-hunt-u",
       "derek-leck-u",
       "brian-etheridge-u",
@@ -2714,13 +2725,71 @@
     ],
     "notes": "R-809: the 29 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 67400 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 58300 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 59700 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "county-ground-northampton",
-    "balance": 67400,
-    "wageBill": 58300,
-    "subscriptions": 59700,
-    "foreignGuarantee": 21520,
-    "manager": "dave-bowen-1924",
-    "president": "clem-pape-1899",
     "positions": {
+      "bryan-harvey-1938": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "vic-cockcroft-1941": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "mike-everitt-1941": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "theo-foley-1937": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "terry-branston-1938": {
+        "position": "centre-half",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "graham-carr-1944": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "joe-kiernan-1942": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "john-kurila-1941": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "billy-best-1942": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "joe-broadfoot-1940": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "barry-lines-1942": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "harry-walden-1940": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "jim-hall-1945": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "don-martin-1944": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "graham-moore-1941-2": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
+      "bobby-brown-northampton-town-1940": {
+        "position": "centre-forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
+      },
       "roger-barron-u": {
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
@@ -2729,80 +2798,16 @@
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
       },
-      "bryan-harvey-u": {
-        "position": "goalkeeper",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "vic-cockcroft-u": {
-        "position": "full-back",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "mike-everitt-u": {
-        "position": "full-back",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "theo-foley-u": {
-        "position": "full-back",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
       "john-mackin-u": {
         "position": "full-back",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "terry-branston-u": {
-        "position": "half-back",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "graham-carr-u": {
-        "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
       },
       "john-clarke-northampton-town-u": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
       },
-      "joe-kiernan-u": {
-        "position": "half-back",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "john-kurila-u": {
-        "position": "half-back",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
       "john-linnell-u": {
         "position": "half-back",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "billy-best-u": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "joe-broadfoot-u": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "barry-lines-u": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "harry-walden-u": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "jim-hall-u": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "don-martin-u": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "graham-moore-u": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
-      },
-      "bobby-brown-northampton-town-u": {
-        "position": "centre-forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
       },
       "bobby-hunt-u": {
@@ -2834,6 +2839,12 @@
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Northampton_Town_F.C._season"
       }
     },
+    "balance": 67400,
+    "wageBill": 58300,
+    "subscriptions": 59700,
+    "foreignGuarantee": 21520,
+    "manager": "dave-bowen-1924",
+    "president": "clem-pape-1899",
     "ratings": {
       "norman-coe-u": {
         "R": 0.4392,
@@ -2846,7 +2857,7 @@
           "cupApps": 1
         }
       },
-      "bryan-harvey-u": {
+      "bryan-harvey-1938": {
         "R": 0.5623,
         "confidence": 0.8,
         "roles": [],
@@ -2857,7 +2868,7 @@
           "cupApps": 0
         }
       },
-      "vic-cockcroft-u": {
+      "vic-cockcroft-1941": {
         "R": 0.2655,
         "confidence": 0.8,
         "roles": [],
@@ -2868,7 +2879,7 @@
           "cupApps": 0
         }
       },
-      "mike-everitt-u": {
+      "mike-everitt-1941": {
         "R": 0.5564,
         "confidence": 0.8,
         "roles": [],
@@ -2879,7 +2890,7 @@
           "cupApps": 1
         }
       },
-      "theo-foley-u": {
+      "theo-foley-1937": {
         "R": 0.4836,
         "confidence": 0.8,
         "roles": [],
@@ -2901,7 +2912,7 @@
           "cupApps": 0
         }
       },
-      "terry-branston-u": {
+      "terry-branston-1938": {
         "R": 0.3807,
         "confidence": 0.8,
         "roles": [],
@@ -2912,7 +2923,7 @@
           "cupApps": 1
         }
       },
-      "graham-carr-u": {
+      "graham-carr-1944": {
         "R": 0.274,
         "confidence": 0.8,
         "roles": [],
@@ -2923,7 +2934,7 @@
           "cupApps": 1
         }
       },
-      "joe-kiernan-u": {
+      "joe-kiernan-1942": {
         "R": 0.754,
         "confidence": 0.8,
         "roles": [
@@ -2936,7 +2947,7 @@
           "cupApps": 1
         }
       },
-      "john-kurila-u": {
+      "john-kurila-1941": {
         "R": 0.5407,
         "confidence": 0.8,
         "roles": [],
@@ -2947,7 +2958,7 @@
           "cupApps": 0
         }
       },
-      "billy-best-u": {
+      "billy-best-1942": {
         "R": 0.3061,
         "confidence": 0.32,
         "roles": [],
@@ -2958,7 +2969,7 @@
           "cupApps": 0
         }
       },
-      "joe-broadfoot-u": {
+      "joe-broadfoot-1940": {
         "R": 0.1858,
         "confidence": 0.8,
         "roles": [],
@@ -2969,7 +2980,7 @@
           "cupApps": 1
         }
       },
-      "barry-lines-u": {
+      "barry-lines-1942": {
         "R": 0.3963,
         "confidence": 0.8,
         "roles": [
@@ -2982,7 +2993,7 @@
           "cupApps": 1
         }
       },
-      "harry-walden-u": {
+      "harry-walden-1940": {
         "R": 0.1577,
         "confidence": 0.8,
         "roles": [],
@@ -2993,7 +3004,7 @@
           "cupApps": 0
         }
       },
-      "jim-hall-u": {
+      "jim-hall-1945": {
         "R": 0.2981,
         "confidence": 0.8,
         "roles": [],
@@ -3004,7 +3015,7 @@
           "cupApps": 1
         }
       },
-      "don-martin-u": {
+      "don-martin-1944": {
         "R": 0.5226,
         "confidence": 0.8,
         "roles": [],
@@ -3015,7 +3026,7 @@
           "cupApps": 0
         }
       },
-      "graham-moore-u": {
+      "graham-moore-1941-2": {
         "R": 0.5928,
         "confidence": 0.8,
         "roles": [],
@@ -3026,7 +3037,7 @@
           "cupApps": 1
         }
       },
-      "bobby-brown-northampton-town-u": {
+      "bobby-brown-northampton-town-1940": {
         "R": 0.7051,
         "confidence": 0.8,
         "roles": [],
@@ -3098,7 +3109,7 @@
     "club": "west-ham-united",
     "players": [
       "jim-standen-1935",
-      "dennis-burnett-u",
+      "dennis-burnett-1944",
       "john-charles-west-ham-united-u",
       "eddie-bovington-1941",
       "ken-brown-1934",
@@ -3111,7 +3122,7 @@
       "jack-burkett-1942",
       "joe-kirkup-1939",
       "ronnie-boyce-1943",
-      "martin-britt-u",
+      "martin-britt-1946",
       "dave-bickles-u",
       "brian-dear-1943",
       "jimmy-bloomfield-u",
@@ -3124,19 +3135,17 @@
     ],
     "notes": "R-809: the 24 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season ECO65-ANCHOR: balance 71000 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 80900 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 82900 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "boleyn-ground-upton-park",
-    "balance": 71000,
-    "wageBill": 80900,
-    "subscriptions": 82900,
-    "foreignGuarantee": 21520,
-    "manager": "ron-greenwood-1922",
-    "president": "reg-pratt-1905",
     "positions": {
-      "jim-standen-1935": {
-        "position": "goalkeeper",
+      "martin-britt-1946": {
+        "position": "centre-forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
       },
-      "dennis-burnett-u": {
+      "dennis-burnett-1944": {
         "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
+      },
+      "jim-standen-1935": {
+        "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
       },
       "john-charles-west-ham-united-u": {
@@ -3169,10 +3178,6 @@
       },
       "ronnie-boyce-1943": {
         "position": "inside-right",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
-      },
-      "martin-britt-u": {
-        "position": "centre-forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_West_Ham_United_F.C._season"
       },
       "brian-dear-1943": {
@@ -3228,6 +3233,12 @@
         "source": "placeholder"
       }
     },
+    "balance": 71000,
+    "wageBill": 80900,
+    "subscriptions": 82900,
+    "foreignGuarantee": 21520,
+    "manager": "ron-greenwood-1922",
+    "president": "reg-pratt-1905",
     "fame": {
       "bobby-moore-1941": {
         "caps": 26,
@@ -3258,14 +3269,14 @@
     "club": "royal-arsenal",
     "players": [
       "bob-wilson-1941",
-      "tony-burns-u",
+      "tony-burns-1944",
       "jim-furnell-1937",
       "david-court-1944",
       "ian-ure-1939",
       "roy-pack-u",
       "peter-simpson-1945",
       "terry-neill-1942",
-      "don-howe-u",
+      "don-howe-1935-2",
       "billy-mccullough-1935",
       "peter-storey-1945",
       "frank-mclintock-1939",
@@ -3278,22 +3289,20 @@
       "george-eastham-1936",
       "gordon-neilson-u",
       "tommy-baldwin-u",
-      "joe-baker-royal-arsenal-u"
+      "joe-baker-1940"
     ],
     "notes": "R-809: the 22 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1951-52; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 54500 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 59900 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 61400 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "highbury",
-    "balance": 54500,
-    "wageBill": 59900,
-    "subscriptions": 61400,
-    "foreignGuarantee": 21520,
-    "manager": "billy-wright-1925",
-    "president": "denis-hill-wood-1906",
     "positions": {
-      "bob-wilson-1941": {
+      "joe-baker-1940": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
+      },
+      "tony-burns-1944": {
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
       },
-      "tony-burns-u": {
+      "bob-wilson-1941": {
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
       },
@@ -3317,10 +3326,6 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
       },
-      "joe-baker-royal-arsenal-u": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Arsenal_F.C._season"
-      },
       "david-court-1944": {
         "position": "full-back",
         "source": "placeholder"
@@ -3341,7 +3346,7 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "don-howe-u": {
+      "don-howe-1935-2": {
         "position": "centre-forward",
         "source": "placeholder"
       },
@@ -3378,6 +3383,12 @@
         "source": "placeholder"
       }
     },
+    "balance": 54500,
+    "wageBill": 59900,
+    "subscriptions": 61400,
+    "foreignGuarantee": 21520,
+    "manager": "billy-wright-1925",
+    "president": "denis-hill-wood-1906",
     "fame": {
       "george-eastham-1936": {
         "caps": 12,
@@ -3388,39 +3399,57 @@
   {
     "club": "aston-villa",
     "players": [
-      "colin-withers-u",
+      "colin-withers-1940",
       "john-gavan-u",
-      "john-sleeuwenhoek-u",
+      "john-sleeuwenhoek-1944",
       "charlie-aitken-1942",
-      "mick-wright-u",
+      "mick-wright-1946",
       "keith-bradley-1946",
       "graham-parker-u",
-      "alan-deakin-u",
-      "ray-bloomfield-u",
-      "mike-tindall-u",
+      "alan-deakin-1941",
+      "ray-bloomfield-1944",
+      "mike-tindall-1941",
       "bobby-park-u",
-      "lew-chatterley-u",
-      "johnny-macleod-u",
-      "dave-pountney-u",
+      "lew-chatterley-1945",
+      "johnny-macleod-1938",
+      "dave-pountney-1939",
       "tony-scott-aston-villa-u",
-      "willie-hamilton-u",
-      "jimmy-macewan-u",
+      "willie-hamilton-1938-2",
+      "jimmy-macewan-1929",
       "alan-baker-u",
-      "barry-stobart-u",
-      "phil-woosnam-u",
-      "tony-hateley-u"
+      "barry-stobart-1938-2",
+      "phil-woosnam-1932-2",
+      "tony-hateley-1941-2"
     ],
     "notes": "R-809: the 21 men of the source page's squad list/table for 1965-66 (all competitions). Source: https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1956-57; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 60100 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); wage bill 60500 gbp is a placeholder (D30): generated, scaled to the England Division 1 anchor: everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets) (placeholder estimate, D30); members money 62000 gbp is a placeholder (D30): estimate: wage bill x 1.025, the England Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 1076 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.656, England Division 1's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "ground": "villa-park",
-    "balance": 60100,
-    "wageBill": 60500,
-    "subscriptions": 62000,
-    "foreignGuarantee": 21520,
-    "manager": "dick-taylor-1919",
-    "president": "charlie-broadhouse-1899",
     "positions": {
-      "colin-withers-u": {
+      "colin-withers-1940": {
         "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "john-sleeuwenhoek-1944": {
+        "position": "centre-half",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "mick-wright-1946": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "willie-hamilton-1938-2": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "jimmy-macewan-1929": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "phil-woosnam-1932-2": {
+        "position": "centre-forward",
+        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      },
+      "tony-hateley-1941-2": {
+        "position": "centre-forward",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
       },
       "john-gavan-u": {
@@ -3431,79 +3460,61 @@
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
       },
-      "mick-wright-u": {
-        "position": "full-back",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
-      },
       "keith-bradley-1946": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
-      },
-      "willie-hamilton-u": {
-        "position": "forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
-      },
-      "jimmy-macewan-u": {
-        "position": "right-wing",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
-      },
-      "phil-woosnam-u": {
-        "position": "centre-forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
-      },
-      "tony-hateley-u": {
-        "position": "centre-forward",
-        "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
-      },
-      "john-sleeuwenhoek-u": {
-        "position": "half-back",
-        "source": "placeholder"
       },
       "graham-parker-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "alan-deakin-u": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "ray-bloomfield-u": {
+      "alan-deakin-1941": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "mike-tindall-u": {
-        "position": "inside-left",
+      "ray-bloomfield-1944": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "mike-tindall-1941": {
+        "position": "inside-right",
         "source": "placeholder"
       },
       "bobby-park-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "lew-chatterley-u": {
-        "position": "left-wing",
+      "lew-chatterley-1945": {
+        "position": "inside-left",
         "source": "placeholder"
       },
-      "johnny-macleod-u": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "dave-pountney-u": {
+      "johnny-macleod-1938": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "dave-pountney-1939": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
       "tony-scott-aston-villa-u": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "alan-baker-u": {
-        "position": "full-back",
+        "position": "half-back",
         "source": "placeholder"
       },
-      "barry-stobart-u": {
-        "position": "inside-left",
+      "barry-stobart-1938-2": {
+        "position": "inside-right",
         "source": "placeholder"
       }
-    }
+    },
+    "balance": 60100,
+    "wageBill": 60500,
+    "subscriptions": 62000,
+    "foreignGuarantee": 21520,
+    "manager": "dick-taylor-1919",
+    "president": "charlie-broadhouse-1899"
   },
   {
     "club": "leeds-united",
@@ -4684,7 +4695,6 @@
       "colin-addison-1940",
       "frank-wignall-1939",
       "alan-hinton-1942",
-      "joe-baker-1940",
       "ian-storey-moore-1945",
       "barry-mcarthur-1947",
       "chris-crowe-1939",
@@ -4720,10 +4730,6 @@
         "source": "https://www.statscrew.com/worldfootball/stats/t-NOTFO877/y-1965"
       },
       "frank-wignall-1939": {
-        "position": "forward",
-        "source": "https://www.statscrew.com/worldfootball/stats/t-NOTFO877/y-1965"
-      },
-      "joe-baker-1940": {
         "position": "forward",
         "source": "https://www.statscrew.com/worldfootball/stats/t-NOTFO877/y-1965"
       },
@@ -5096,7 +5102,6 @@
       "john-roberts-1944",
       "david-holt-1945",
       "reginald-blore-1942",
-      "martin-britt-1946",
       "walter-joyce-1937",
       "dick-mulvaney-1942",
       "billy-wilson-1946",
@@ -5184,24 +5189,20 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "martin-britt-1946": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "walter-joyce-1937": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "dick-mulvaney-1942": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "billy-wilson-1946": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "ronnie-clayton-1934": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -5840,7 +5841,7 @@
       "barry-lyons-1945",
       "john-galley-1944",
       "les-chappell-1947",
-      "roy-hughes-1936",
+      "david-carver-1944",
       "johnny-charlton-1935",
       "john-piper-1941",
       "denis-dwight-1937",
@@ -5856,10 +5857,6 @@
     ],
     "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Rotherham_United_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1938-39; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 17800 gbp is a placeholder (D30): generated; wage bill 57300 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30); members money 40300 gbp is a placeholder (D30): estimate: wage bill x 0.704, the England Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 809 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.244, England Division 2's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
-      "roy-hughes-1936": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "johnny-charlton-1935": {
         "position": "wing-half",
         "source": "placeholder"
@@ -5933,16 +5930,15 @@
         "source": "placeholder"
       },
       "barry-lyons-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "david-carver-1944": {
         "position": "half-back",
         "source": "placeholder"
       }
     },
     "ratings": {
-      "roy-hughes-1936": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "johnny-charlton-1935": {
         "tier": 4,
         "roles": [],
@@ -6031,17 +6027,13 @@
       "frank-upton-1934",
       "geoff-barrowcliffe-1931",
       "jack-parry-1931",
-      "george-hennin-1939",
+      "bobby-ferguson-1938",
       "jim-dwight-1938",
       "peter-pointer-1933",
       "john-sims-1938"
     ],
     "notes": "RP-04b: membership from https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1945-46; replace when research finds the ground for this season. (START65-05 ground) ECO65-ANCHOR: balance 13500 gbp is a placeholder (D30): generated; wage bill 54900 gbp is a placeholder (D30): generated between two anchors: the England Division 1 anchor (everton accounts 1964-65 (Liverpool Echo 6 Jul 1965): players' wages 76,687 pounds, income 286,338 pounds (League gates, cup/other, season tickets)) and the Chester Report's England Division 4 wage bill 1963-66 (para 164: 2,400,000 / 3 seasons / 24 clubs = 33,333 a club-year, its mean); Divisions 2-3 keep their log position between them from the per-squad fit (Chester 1.28 Div 1 : Div 2 is a check, not a target); share x1.565 (placeholder estimate, D30); members money 38600 gbp is a placeholder (D30): estimate: wage bill x 0.704, the England Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 809 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 1.244, England Division 2's mean wage bill over England Division 3's (placeholder, D30)). The two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
-      "george-hennin-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "jim-dwight-1938": {
         "position": "wing-half",
         "source": "placeholder"
@@ -6053,6 +6045,10 @@
       "john-sims-1938": {
         "position": "centre-half",
         "source": "placeholder"
+      },
+      "bobby-ferguson-1938": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Bobby_Ferguson_(footballer_born_1938)"
       },
       "reg-matthews-1933": {
         "position": "goalkeeper",
@@ -6120,11 +6116,6 @@
       }
     },
     "ratings": {
-      "george-hennin-1939": {
-        "tier": 4,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "jim-dwight-1938": {
         "tier": 4,
         "roles": [],
@@ -7310,10 +7301,10 @@
       "bernie-lewis-1945",
       "don-murray-1946",
       "john-toshack-1949",
-      "bobby-ferguson-1938",
+      "george-hennin-1939",
       "barrie-hole-1942",
       "lyn-davies-1947",
-      "david-carver-1944",
+      "roy-hughes-1936",
       "pat-murphy-1947",
       "peter-jarvis-1941",
       "malcolm-durban-1945",
@@ -7352,13 +7343,17 @@
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/Lyn_Davies"
       },
-      "bobby-ferguson-1938": {
-        "position": "full-back",
-        "source": "https://en.wikipedia.org/wiki/Bobby_Ferguson_(footballer_born_1938)"
-      },
       "pat-murphy-1947": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Pat_Murphy_(Welsh_footballer)"
+      },
+      "george-hennin-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roy-hughes-1936": {
+        "position": "full-back",
+        "source": "placeholder"
       },
       "greg-farrell-1944": {
         "position": "forward",
@@ -7397,10 +7392,6 @@
         "source": "placeholder"
       },
       "barrie-hole-1942": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "david-carver-1944": {
         "position": "half-back",
         "source": "placeholder"
       }
@@ -7433,6 +7424,16 @@
       },
       "trevor-jones-1939": {
         "tier": 3,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "george-hennin-1939": {
+        "tier": 4,
+        "roles": [],
+        "source": "generated START65-02: banded by club strength percentile (RP-14)"
+      },
+      "roy-hughes-1936": {
+        "tier": 4,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
