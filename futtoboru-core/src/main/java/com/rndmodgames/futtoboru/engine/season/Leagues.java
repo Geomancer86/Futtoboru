@@ -27,8 +27,13 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  */
 public final class Leagues {
 
-    /** The data id of the Football League's competition record (a data id only: era scope, lookups by id). */
-    public static final String FOOTBALL_LEAGUE = "football-league";
+    /**
+     * DC-06w2 (D80): the legacy pyramid's first top division (the Football League's competition data id; a data id
+     * only: era scope, lookups by id), read from the data ({@link #legacyPyramid}).
+     */
+    public static String legacyTop() {
+        return Pyramids.topOfCountryWithoutLoading(CountryContext.LEGACY_COUNTRY);
+    }
 
     private Leagues() {
     }
@@ -152,14 +157,14 @@ public final class Leagues {
 
     // ------------------------------------------------------------------------------------------ pyramids (C2-05a)
 
-    /** C2-05a (D73): the data id of England's Football League pyramid ({@code pyramids.json}). */
-    public static final String ENGLAND_FL = "england-fl";
-
     /**
-     * C2-05a: the pyramid a league with no data id belongs to (a save made before ALL-01a, a test world held one
-     * league: England's).
+     * C2-05a (D73), DC-06w2 (D80): the one resolver of the legacy pyramid, the pyramid ({@code pyramids.json}) of
+     * {@link CountryContext#LEGACY_COUNTRY} (England's Football League): the pyramid a league with no data id belongs
+     * to (a save made before ALL-01a, a test world held one league: England's). Never builds the database.
      */
-    static final String LEGACY_PYRAMID = ENGLAND_FL;
+    public static String legacyPyramid() {
+        return Pyramids.ofCountryWithoutLoading(CountryContext.LEGACY_COUNTRY);
+    }
 
     /**
      * C2-05a: the top division of a pyramid in the game: the league that declares one of its level-1 divisions, else
@@ -173,7 +178,7 @@ public final class Leagues {
                 return l;
             }
         }
-        if (!LEGACY_PYRAMID.equals(pyramidId)) {
+        if (pyramidId == null || !pyramidId.equals(legacyPyramid())) {
             return null;
         }
         List<League> leagues = all(game);
@@ -207,7 +212,7 @@ public final class Leagues {
         if (id != null) {
             return Pyramids.ofDivision(id);
         }
-        return league == topOf(game, LEGACY_PYRAMID) ? LEGACY_PYRAMID : null;
+        return league == topOf(game, legacyPyramid()) ? legacyPyramid() : null;
     }
 
     /** C2-05a: the pyramid's id for a league created with this data id (stored as {@link League#getPyramidId}) */
@@ -445,11 +450,11 @@ public final class Leagues {
 
     /**
      * @return the league whose matches carry this competition id; null for none. A league match saved before
-     *         ALL-01a has no competition id: it is the Football League's ({@link #topOf} of {@link #ENGLAND_FL}).
+     *         ALL-01a has no competition id: it is the Football League's ({@link #topOf} of {@link #legacyPyramid}).
      */
     public static League ofMatchCompetition(SaveGame game, Long competitionId) {
         if (competitionId == null) {
-            return topOf(game, LEGACY_PYRAMID);
+            return topOf(game, legacyPyramid());
         }
         for (League l : all(game)) {
             if (competitionId.equals(competitionIdOf(game, l)) || competitionId.equals(l.getId())) {
@@ -469,7 +474,7 @@ public final class Leagues {
         }
         Club own = game != null ? game.getCurrentClub() : null;
         League ownLeague = of(game, own);
-        return ownLeague != null ? ownLeague == league : isTopOf(game, league, ENGLAND_FL);
+        return ownLeague != null ? ownLeague == league : isTopOf(game, league, legacyPyramid());
     }
 
     // ------------------------------------------------------------------------------------------ prizes

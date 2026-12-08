@@ -48,7 +48,7 @@ class TransferDeadlineCalendarTest extends BaseTest {
         League fl = new League();
         fl.setId(save.getIdAllocator().nextId());
         fl.setName("Football League");
-        fl.setDataId(Leagues.FOOTBALL_LEAGUE);
+        fl.setDataId("football-league");
         fl.setLevel(1);
         fl.setLeagueClubs(new java.util.ArrayList<>());
         save.getMainAuthority().getLeagues().add(fl);
@@ -58,7 +58,7 @@ class TransferDeadlineCalendarTest extends BaseTest {
         Competition record = new Competition();
         record.setId(save.getIdAllocator().nextId());
         record.setName("Football League");
-        record.setDataId(Leagues.FOOTBALL_LEAGUE);
+        record.setDataId("football-league");
         save.getAllLeagues().add(record);
         for (Club c : ContractManager.uniqueClubs(save)) {
             fl.getLeagueClubs().add(c);

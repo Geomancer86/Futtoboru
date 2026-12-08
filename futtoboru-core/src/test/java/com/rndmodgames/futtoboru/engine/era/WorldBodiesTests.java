@@ -103,7 +103,7 @@ class WorldBodiesTests {
     void authorityScreenUnchanged() {
         assertEquals(List.of("aafl"), AuthorityOverview.bodiesFor(data, "argentina"));
         assertEquals(List.of("sfa", "scottish-league"), AuthorityOverview.bodiesFor(data, "scotland"));
-        assertEquals(AuthorityOverview.BODIES, AuthorityOverview.bodiesFor(data, "england"));
+        assertEquals(AuthorityOverview.bodies(), AuthorityOverview.bodiesFor(data, "england"));
         assertNull(AuthorityOverview.countryOf(data, body("fifa")));
     }
 }

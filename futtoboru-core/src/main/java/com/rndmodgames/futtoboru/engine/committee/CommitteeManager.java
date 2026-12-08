@@ -500,7 +500,7 @@ public final class CommitteeManager {
 
     /** ALL-01e: true for a league below the Football League (the Alliance) */
     static boolean isAllianceLeague(SaveGame game, League league) {
-        return league != null && !com.rndmodgames.futtoboru.engine.season.Leagues.isTopOf(game, league, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
+        return league != null && !com.rndmodgames.futtoboru.engine.season.Leagues.isTopOf(game, league, com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid());
     }
 
     /** @return 1 for the biggest club of {@code members} by {@link #size}, and so on */

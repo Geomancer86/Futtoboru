@@ -54,12 +54,12 @@ class SecondDivisionTests extends BaseTest {
         int n = MEMBERS + allianceClubs + outsiders;
         world = new EngineTestWorld(new Futtoboru(seed), n);
         world.league.setName("Football League");
-        world.league.setDataId(Leagues.FOOTBALL_LEAGUE);
+        world.league.setDataId("football-league");
         world.league.getLeagueClubs().removeAll(world.clubs.subList(MEMBERS, n));
         for (Club c : world.clubs) {
             c.setCommittee(AnnualMeetingTests.committee(60, 4));
         }
-        rm().setRules(l -> FoundingRule.ALLIANCE.equals(l.getDataId()) || SecondDivision.DATA_ID.equals(l.getDataId())
+        rm().setRules(l -> FoundingRule.ALLIANCE.equals(l.getDataId()) || "football-league-second".equals(l.getDataId())
                 ? ReElectionRule.of(null, l.getDataId()) : new ReElectionRule(4, 1888, 1900, 7));
         rm().setSizes((l, d) -> split != null ? 16 : null);
         rm().setDivisions((l, d) -> split != null ? split : Divisions.NONE);
@@ -282,7 +282,7 @@ class SecondDivisionTests extends BaseTest {
         assertFalse(alliance.isLapsed());
         assertEquals(14, world.league.getLeagueClubs().size());
         assertTrue(letters(SecondDivision.MSG_FORMED).isEmpty());
-        assertNull(world.game.getAllLeagues().stream().filter(c -> SecondDivision.DATA_ID.equals(c.getDataId()))
+        assertNull(world.game.getAllLeagues().stream().filter(c -> "football-league-second".equals(c.getDataId()))
                 .findFirst().orElse(null));
     }
 
@@ -351,18 +351,18 @@ class SecondDivisionTests extends BaseTest {
                 letter.getPlainTextMessage());
         long own92 = own.getScheduledMatches().stream().filter(m -> m.getMatchType() == Match.LEAGUE_MATCH).count();
         assertEquals(22, own92, "22 Second Division fixtures");
-        assertEquals(league, Leagues.otherLeagueOf(world.game, own, Leagues.ENGLAND_FL),
+        assertEquals(league, Leagues.otherLeagueOf(world.game, own, "england-fl"),
                 "below the League: the Alliance's wage band and gate factor (placeholder)");
     }
 
     @Test
     void theSecondDivisionsRuleReadsItsFileAndTheEra() {
-        ReElectionRule rule = ReElectionRule.of(null, SecondDivision.DATA_ID);
+        ReElectionRule rule = ReElectionRule.of(null, "football-league-second");
         assertNotNull(rule);
         assertEquals(4, rule.getPlaces(), "the bottom four (placeholder)");
         assertTrue(rule.appliesTo(1892));
         assertFalse(rule.appliesTo(1891));
-        assertEquals(Leagues.FOOTBALL_LEAGUE, rule.getAfterCompetition());
+        assertEquals("football-league", rule.getAfterCompetition());
         assertEquals(2, rule.withPlaces(2).getPlaces());
         assertEquals(8, SecondDivision.minimumClubs());
         assertEquals(6, SecondDivision.allianceMinimumClubs());
@@ -376,7 +376,7 @@ class SecondDivisionTests extends BaseTest {
     void levelsDecideWhoMayApply() {
         build(1, 6, false, 0, null);
         League second = new League();
-        second.setDataId(SecondDivision.DATA_ID);
+        second.setDataId("football-league-second");
         second.setLevel(2);
         assertTrue(Leagues.mayApplyFrom(world.game, null, world.league));
         assertTrue(Leagues.mayApplyFrom(world.game, alliance, world.league), "an Alliance club to the League");

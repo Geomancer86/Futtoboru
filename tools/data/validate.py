@@ -956,6 +956,8 @@ SPECS.update({
     "pyramid": {"id": ("str", True), "name": ("str", False), "body": ("str", True), "country": ("ref:country", True),
                 "levels": ("list:pyramid_level", True), "links": ("list:pyramid_link", False),
                 "feeders": ("strs", False), "lapses": ("list:division_lapse", False),
+                # DC-06w2 (D80): the national cup its clubs play (the FA Cup for England's): the cup holder of a re-election
+                "nationalCup": ("ref:competition", False),
                 "sources": ("strs", True), "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
     "pyramid_level": {**_DATED, "level": ("int", True), "divisions": ("refs:competition", True),
                       "formedBy": ("obj:division_formation", False), "notes": ("str", False)},

@@ -224,7 +224,7 @@ public class ReElectionManager {
         if (split == null) {
             split = Divisions.NONE;
         }
-        if (split.secondDivisionClubs() > 0 && Leagues.byDataId(save(), SecondDivision.DATA_ID) != null) {
+        if (split.secondDivisionClubs() > 0 && Leagues.byDataId(save(), SecondDivision.dataId()) != null) {
             split = new Divisions(0, split.cupHolderExempt()); // LG-1892d: formed once; later it fills its own chairs
         }
         Long excused = split.cupHolderExempt() && retiring > 0 ? excusedCupHolder(standings, retiring, startYear) : null;
@@ -324,10 +324,10 @@ public class ReElectionManager {
     /** ER66-07: true when the era word {@code league.reelection} is NONE for this English League division. */
     private boolean eraHasNoVote(League league, LocalDate day) {
         String id = dataIdOf(league);
-        if (id == null || !Leagues.ENGLAND_FL.equals(Pyramids.ofDivision(id))) {
+        if (id == null || !Leagues.legacyPyramid().equals(Pyramids.ofDivision(id))) {
             return false;
         }
-        return com.rndmodgames.futtoboru.engine.era.PostwarRules.reelection(EraRules.at(day, Leagues.FOOTBALL_LEAGUE))
+        return com.rndmodgames.futtoboru.engine.era.PostwarRules.reelection(EraRules.at(day, Leagues.legacyTop()))
                 == com.rndmodgames.futtoboru.engine.era.PostwarRules.Reelection.NONE;
     }
 
@@ -491,11 +491,20 @@ public class ReElectionManager {
 
     /** LG-1892b: the champions of the FA Cup edition of the season starting in {@code year} (final in spring), or null. */
     public static Long cupHolderOf(SaveGame save, int year) {
-        if (save == null || save.getAllCups() == null) {
+        return cupHolderOf(save, null, year);
+    }
+
+    /**
+     * DC-06w2 (D80): the champions of the league's national cup ({@link #nationalCupOf}) edition of the season starting
+     * in {@code year}, or null.
+     */
+    public static Long cupHolderOf(SaveGame save, League league, int year) {
+        String cupId = nationalCupOf(save, league);
+        if (save == null || save.getAllCups() == null || cupId == null) {
             return null;
         }
         for (com.rndmodgames.futtoboru.data.Competition cup : save.getAllCups()) {
-            if (cup == null || !"fa-cup".equals(cup.getDataId()) || cup.getEditions() == null) {
+            if (cup == null || !cupId.equals(cup.getDataId()) || cup.getEditions() == null) {
                 continue;
             }
             for (CompetitionEdition e : cup.getEditions()) {
@@ -549,8 +558,8 @@ public class ReElectionManager {
             }
             ReElectionRule r = rules.apply(l);
             if (r != null && r.getAfterCompetition() != null
-                    && (r.getAfterCompetition().equals(id) || (id == null && Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL)
-                            && Pyramids.tops(Leagues.ENGLAND_FL).contains(r.getAfterCompetition())))) {
+                    && (r.getAfterCompetition().equals(id) || (id == null && Leagues.isTopOf(save(), league, Leagues.legacyPyramid())
+                            && Pyramids.tops(Leagues.legacyPyramid()).contains(r.getAfterCompetition())))) {
                 return l;
             }
         }
@@ -607,8 +616,9 @@ public class ReElectionManager {
             return false;
         }
         int year = season.getStartDate().getYear();
+        String cupId = nationalCupOf(save, league);
         for (com.rndmodgames.futtoboru.data.Competition cup : save.getAllCups()) {
-            if (cup == null || !"fa-cup".equals(cup.getDataId()) || cup.getEditions() == null) {
+            if (cup == null || cupId == null || !cupId.equals(cup.getDataId()) || cup.getEditions() == null) {
                 continue;
             }
             for (CompetitionEdition e : cup.getEditions()) {
@@ -618,6 +628,15 @@ public class ReElectionManager {
             }
         }
         return false;
+    }
+
+    /**
+     * DC-06w2 (D80): the national cup (competition data id) of the league's pyramid ({@code pyramids.json}
+     * {@code nationalCup}), else the legacy pyramid's (a league outside every pyramid, or none given: the FA Cup).
+     */
+    static String nationalCupOf(SaveGame save, League league) {
+        String own = league != null ? Pyramids.nationalCupOf(Leagues.pyramidOf(save, league)) : null;
+        return own != null ? own : Pyramids.nationalCupOf(Leagues.legacyPyramid());
     }
 
     private static CompetitionEdition editionStarting(League league, int year) {
@@ -658,7 +677,7 @@ public class ReElectionManager {
             Club c = save().getClubById(id);
             return c != null && !Leagues.lists(league, c);
         });
-        boolean lower = !Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL);
+        boolean lower = !Leagues.isTopOf(save(), league, Leagues.legacyPyramid());
         if (lower) {
             vote.getApplicantIds().removeIf(id -> {
                 Club c = save().getClubById(id);
@@ -739,7 +758,7 @@ public class ReElectionManager {
         if (save() == null || save().getAllClubs() == null) {
             return new ArrayList<>();
         }
-        boolean lower = !Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL);
+        boolean lower = !Leagues.isTopOf(save(), league, Leagues.legacyPyramid());
         int year = bandYear();
         for (Club c : save().getAllClubs()) {
             if (c == null || c.getId() == null || members.contains(c.getId()) || out.containsKey(c.getId())) {
@@ -966,8 +985,8 @@ public class ReElectionManager {
      */
     public ExpansionCampaign.Field campaignField(LocalDate today) {
         SaveGame s = save();
-        League league = s != null ? Leagues.topOf(s, Leagues.ENGLAND_FL) : null;
-        if (league == null || today == null || league.isLapsed() || Leagues.byDataId(s, SecondDivision.DATA_ID) != null) {
+        League league = s != null ? Leagues.topOf(s, Leagues.legacyPyramid()) : null;
+        if (league == null || today == null || league.isLapsed() || Leagues.byDataId(s, SecondDivision.dataId()) != null) {
             return null;
         }
         LocalDate opening = AuthorityManager.nextSeasonStart(today.getYear()).toLocalDate();
@@ -1179,7 +1198,7 @@ public class ReElectionManager {
     /** ALL-01d: the other league an applicant to the Football League plays in (the Alliance), or null. */
     private League otherLeague(Club club, League league) {
         SaveGame save = save();
-        if (save == null || league == null || !Leagues.isTopOf(save, league, Leagues.ENGLAND_FL)) {
+        if (save == null || league == null || !Leagues.isTopOf(save, league, Leagues.legacyPyramid())) {
             return null;
         }
         League other = Leagues.of(save, club);
@@ -1306,7 +1325,7 @@ public class ReElectionManager {
         String dataId = dataIdOf(league);
         ReElectionRule rule = ReElectionRule.of(DatabaseLoader.getInstance().getGameData(), dataId);
         LocalDate day = save() != null && save().getGameDate() != null ? save().getGameDate().toLocalDate() : null;
-        return withEraPlaces(rule, dataId, day == null ? null : EraRules.at(day, Leagues.FOOTBALL_LEAGUE));
+        return withEraPlaces(rule, dataId, day == null ? null : EraRules.at(day, Leagues.legacyTop()));
     }
 
     /**
@@ -1319,8 +1338,8 @@ public class ReElectionManager {
         if (rule == null || era == null) {
             return rule;
         }
-        boolean second = SecondDivision.DATA_ID.equals(dataId);
-        if (!second && !Pyramids.tops(Leagues.ENGLAND_FL).contains(dataId)) { // C2-05a: the pyramid's top
+        boolean second = SecondDivision.dataId().equals(dataId);
+        if (!second && !Pyramids.tops(Leagues.legacyPyramid()).contains(dataId)) { // C2-05a: the pyramid's top
             return rule;
         }
         Integer places = second && era.has(SecondDivision.REELECTION)
@@ -1334,10 +1353,10 @@ public class ReElectionManager {
         if (dataId == null || day == null) {
             return null;
         }
-        if (SecondDivision.DATA_ID.equals(dataId)) {
-            return secondDivisionSize(EraRules.at(day, Leagues.FOOTBALL_LEAGUE));
+        if (SecondDivision.dataId().equals(dataId)) {
+            return secondDivisionSize(EraRules.at(day, Leagues.legacyTop()));
         }
-        if (!Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL)) {
+        if (!Leagues.isTopOf(save(), league, Leagues.legacyPyramid())) {
             return expandFromPyramid(dataId, day.getYear());
         }
         EraProfile.Resolved era = EraRules.at(day, dataId);
@@ -1376,7 +1395,7 @@ public class ReElectionManager {
     /** LG-1892b: the Football League's Second Division and Cup-holder rule on a day; none when the era says nothing. */
     private Divisions divisionsFromEra(League league, LocalDate day) {
         String dataId = dataIdOf(league);
-        if (dataId == null || day == null || !Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL)) {
+        if (dataId == null || day == null || !Leagues.isTopOf(save(), league, Leagues.legacyPyramid())) {
             return Divisions.NONE;
         }
         return divisionsOf(EraRules.at(day, dataId));
@@ -1444,7 +1463,7 @@ public class ReElectionManager {
 
     private Message callMessage(League league, CompetitionEdition season, ReElection vote) {
         // ALL-01c: another league's call names its own meeting, and the chairs it has empty
-        boolean fl = Leagues.isTopOf(save(), league, Leagues.ENGLAND_FL);
+        boolean fl = Leagues.isTopOf(save(), league, Leagues.legacyPyramid());
         int vacant = vote.getPlaces() - vote.getRetiringIds().size() - vote.getExtraPlaces();
         String text = (vote.getRetiringIds().isEmpty() ? ""
                 : LanguageModLoader.format(fl ? "msg_reelection_call_text" : "msg_reelection_call_text_own",

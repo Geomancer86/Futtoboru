@@ -240,7 +240,7 @@ class ScottishSeasonBotTest extends BaseTest {
         String scottishCup = EnglandDigest.sha(scottishCupLines(g, ties.values()));
         Log.info(Log.ENGINE_GAME, "SCO-CUP 1890-91: " + ties.size() + " ties, " + replays + " replays, won by "
                 + g.getClubById(sc90.getChampionsId()).getName() + "; digest " + scottishCup);
-        CompetitionEdition fl90 = edition(Leagues.topOf(g, Leagues.ENGLAND_FL), "1890-91");
+        CompetitionEdition fl90 = edition(Leagues.topOf(g, "england-fl"), "1890-91");
         assertNotNull(fl90);
         assertFalse(fl90.getFinalStandings().isEmpty(), "England's 1890-91 completed too");
 

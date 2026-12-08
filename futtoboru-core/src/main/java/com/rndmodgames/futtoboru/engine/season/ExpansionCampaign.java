@@ -637,7 +637,7 @@ public final class ExpansionCampaign {
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(type);
-        m.setSender(Pyramids.bodyOf(Pyramids.ofDivision(SecondDivision.DATA_ID))); // DC-06w: the pyramid's body
+        m.setSender(Pyramids.bodyOf(Pyramids.ofDivision(SecondDivision.dataId()))); // DC-06w: the pyramid's body
         m.setPriority(MessagePriority.URGENT);
         m.setTitle(title);
         m.setPlainTextMessage(text);

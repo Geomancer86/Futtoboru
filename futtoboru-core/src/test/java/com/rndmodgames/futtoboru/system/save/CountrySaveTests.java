@@ -124,14 +124,14 @@ class CountrySaveTests {
     void aNewGamesLeagueCountriesRoundTrip() {
         SaveGame game = NewGameFixture.newGame(application);
         // leagues formed by hand (the new game starts before the founding days): England's and Scotland's
-        League fl = league(game, Leagues.FOOTBALL_LEAGUE, "england");
+        League fl = league(game, "football-league", "england");
         league(game, "scottish-league", "scotland").setCountryDataId("scotland");
 
         String once = SaveCodec.encode(game, "DC-02 new", AT);
         LoadResult loaded = SaveCodec.decode(once);
         assertTrue(loaded.isLoaded(), loaded.toString());
         SaveGame back = loaded.getGame();
-        League backFl = Leagues.byDataId(back, Leagues.FOOTBALL_LEAGUE);
+        League backFl = Leagues.byDataId(back, "football-league");
         assertEquals("england", backFl.getCountry().getDataId(), "the league's country is saved");
         assertNull(backFl.getCountryDataId(), "England's calendar country stays unset");
         assertEquals("scotland", Leagues.byDataId(back, "scottish-league").getCountry().getDataId());

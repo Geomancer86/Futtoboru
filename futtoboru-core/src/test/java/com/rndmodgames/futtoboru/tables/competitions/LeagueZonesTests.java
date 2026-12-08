@@ -70,7 +70,7 @@ class LeagueZonesTests {
         Map<Integer, Kind> out = new LinkedHashMap<>();
         int year = LeagueZones.startYear(game, league);
         LocalDate opening = AuthorityManager.nextSeasonStart(year + 1).toLocalDate();
-        boolean first = Leagues.isTopOf(game, league, Leagues.ENGLAND_FL);
+        boolean first = Leagues.isTopOf(game, league, "england-fl");
         boolean second = league == SecondDivision.of(game);
         int pairsNow = first || second ? Math.max(0, Math.min(TestMatches.pairsFromEra(league, opening), clubs / 2)) : 0;
         int reElect = Math.max(0, Math.min(reElection(league, opening), clubs - 1));
@@ -92,7 +92,7 @@ class LeagueZonesTests {
         if (rule == null) {
             return 0;
         }
-        rule = ReElectionManager.withEraPlaces(rule, dataId, EraRules.at(day, Leagues.FOOTBALL_LEAGUE));
+        rule = ReElectionManager.withEraPlaces(rule, dataId, EraRules.at(day, "football-league"));
         return rule.appliesTo(LeagueZones.startYear(game, league)) ? rule.getPlaces() : 0;
     }
 
@@ -128,14 +128,14 @@ class LeagueZonesTests {
 
     @Test
     void theFootballLeague188889KeepsItsBottomFourForReElection() {
-        League fl = league(Leagues.FOOTBALL_LEAGUE, 1888, 12);
+        League fl = league("football-league", 1888, 12);
         assertEquals(places(Kind.RE_ELECTION, 9, 10, 11, 12), sameAsBefore(fl, 12));
     }
 
     @Test
     void the189394TestMatchesMarkBothDivisions() {
-        League fl = league(Leagues.FOOTBALL_LEAGUE, 1893, 16);
-        League second = league(SecondDivision.DATA_ID, 1893, 15);
+        League fl = league("football-league", 1893, 16);
+        League second = league("football-league-second", 1893, 15);
         assertEquals(places(Kind.TEST_MATCH, 14, 15, 16), sameAsBefore(fl, 16));
         Map<Integer, Kind> two = sameAsBefore(second, 15);
         assertEquals(plus(places(Kind.TEST_MATCH, 1, 2, 3), places(Kind.RE_ELECTION, 12, 13, 14, 15)), two);
@@ -143,8 +143,8 @@ class LeagueZonesTests {
 
     @Test
     void the189899AutomaticMovesAddPromotionAndRelegation() {
-        League fl = league(Leagues.FOOTBALL_LEAGUE, 1898, 18);
-        League second = league(SecondDivision.DATA_ID, 1898, 18);
+        League fl = league("football-league", 1898, 18);
+        League second = league("football-league-second", 1898, 18);
         assertEquals(places(Kind.RELEGATION, 17, 18), sameAsBefore(fl, 18));
         assertEquals(plus(places(Kind.PROMOTION, 1, 2), places(Kind.RE_ELECTION, 15, 16, 17, 18)),
                 sameAsBefore(second, 18));
@@ -152,8 +152,8 @@ class LeagueZonesTests {
 
     @Test
     void the192021ThirdDivisionSendsItsChampionUp() {
-        League fl = league(Leagues.FOOTBALL_LEAGUE, 1920, 22);
-        League second = league(SecondDivision.DATA_ID, 1920, 22);
+        League fl = league("football-league", 1920, 22);
+        League second = league("football-league-second", 1920, 22);
         League third = league("football-league-third", 1920, 22);
         assertEquals(places(Kind.RELEGATION, 21, 22), sameAsBefore(fl, 22));
         assertEquals(plus(places(Kind.PROMOTION, 1, 2), places(Kind.RELEGATION, 22)), sameAsBefore(second, 22),
@@ -184,7 +184,7 @@ class LeagueZonesTests {
 
     @Test
     void stubbedEraWordsStillDecideEnglandsZones() {
-        League fl = league(Leagues.FOOTBALL_LEAGUE, 1892, 16);
+        League fl = league("football-league", 1892, 16);
         BiFunction<League, LocalDate, Integer> none = (l, d) -> 0;
         assertEquals(places(Kind.TEST_MATCH, 14, 15, 16),
                 new TreeMap<>(LeagueZones.marks(game, fl, 16, (l, d) -> 3, (l, d) -> 4, none)));

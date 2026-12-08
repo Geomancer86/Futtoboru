@@ -27,8 +27,15 @@ import com.rndmodgames.futtoboru.system.data.RecruitmentData;
  */
 public final class AuthorityOverview {
 
-    /** The bodies of the era events, in the order the screen lists them. */
-    public static final List<String> BODIES = List.of("football-league", "fa", "ifab");
+    /**
+     * The bodies of the era events, in the order the screen lists them: the legacy pyramid's body (DC-06w2, D80: its
+     * {@code pyramids.json} {@code body}, the Football League), then the FA and the IFAB.
+     */
+    public static List<String> bodies() {
+        String league = com.rndmodgames.futtoboru.engine.season.Pyramids.bodyOfWithoutLoading(
+                com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid());
+        return league != null ? List.of(league, "fa", "ifab") : List.of("fa", "ifab");
+    }
 
     /** How many circulars the screen lists. */
     public static final int MAX_CIRCULARS = 8;
@@ -41,7 +48,7 @@ public final class AuthorityOverview {
 
     /**
      * FIX-ARG-WORLD: the bodies the screen lists for a club of {@code country}: the bodies of that country in the
-     * file ({@code era/bodies.json}, the AAFL for Argentina), or {@link #BODIES} when the country is one of theirs,
+     * file ({@code era/bodies.json}, the AAFL for Argentina), or {@link #bodies} when the country is one of theirs,
      * has no body of its own, or is unknown (England's careers unchanged).
      */
     public static List<String> bodiesFor(LivingHistoryData data, String country) {
@@ -56,18 +63,18 @@ public final class AuthorityOverview {
     public static List<String> bodiesFor(LivingHistoryData data, String country, java.time.LocalDate day,
             java.util.function.Function<String, com.rndmodgames.futtoboru.data.Country> lookup) {
         if (data == null || country == null) {
-            return BODIES;
+            return bodies();
         }
         List<String> own = new ArrayList<>();
         for (LivingHistoryData.Body b : data.bodies()) {
             if (country.equals(countryOf(data, b, day, lookup))) {
-                if (BODIES.contains(b.id())) {
-                    return BODIES;
+                if (bodies().contains(b.id())) {
+                    return bodies();
                 }
                 own.add(b.id());
             }
         }
-        return own.isEmpty() ? BODIES : own;
+        return own.isEmpty() ? bodies() : own;
     }
 
     /**
@@ -133,7 +140,7 @@ public final class AuthorityOverview {
         List<EraProfile.Event> events = new ArrayList<>(era.events());
         events.sort(Comparator.comparing(EraProfile.Event::announced).reversed());
         for (EraProfile.Event e : events) {
-            if (!BODIES.contains(e.authority()) || e.announced().isAfter(today)
+            if (!bodies().contains(e.authority()) || e.announced().isAfter(today)
                     || (start != null && e.announced().isBefore(start))) {
                 continue;
             }

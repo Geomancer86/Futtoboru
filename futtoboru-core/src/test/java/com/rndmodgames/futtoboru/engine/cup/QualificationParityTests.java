@@ -233,7 +233,7 @@ class QualificationParityTests {
             int exemptCount = format != null ? Math.max(0, format.exemptCount()) : CupEntry.EXEMPT_COUNT;
             int maxQualifying = format != null ? Math.max(0, format.qualifyingRounds()) : CupEntry.MAX_QUALIFYING_ROUNDS;
             League league = com.rndmodgames.futtoboru.engine.season.Leagues.topOf(game,
-                    com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
+                    "england-fl");
             Set<Long> eligibleIds = new LinkedHashSet<>();
             for (Club c : CupEntry.eligibleClubs(game, null, last)) {
                 eligibleIds.add(c.getId());

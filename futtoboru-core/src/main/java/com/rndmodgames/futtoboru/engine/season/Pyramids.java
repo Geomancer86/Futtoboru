@@ -23,7 +23,7 @@ public final class Pyramids {
     /** One pyramid's divisions by level, and its feeders. */
     record Pyramid(String id, Map<String, Integer> levels, List<String> tops, List<String> feeders,
             List<PyramidSeason.Link> links, Map<String, PyramidSeason.Formation> formations,
-            List<PyramidSeason.Lapse> lapses, String country, String body) {
+            List<PyramidSeason.Lapse> lapses, String country, String body, String nationalCup) {
     }
 
     private static GameData cachedFor;
@@ -57,7 +57,7 @@ public final class Pyramids {
             if (r == null || r.id() == null) {
                 continue;
             }
-            Map<String, Integer> levels = new HashMap<>();
+            Map<String, Integer> levels = new java.util.LinkedHashMap<>(); // DC-06w2: data order (firstAt)
             Map<String, PyramidSeason.Formation> formations = new HashMap<>();
             List<String> tops = new ArrayList<>();
             JsonValue list = r.raw("levels");
@@ -90,7 +90,8 @@ public final class Pyramids {
                 links.add(PyramidSeason.Link.parse(ln)); // C2-07
             }
             out.put(r.id(), new Pyramid(r.id(), levels, tops, feeders != null ? feeders : List.of(),
-                    List.copyOf(links), formations, List.copyOf(lapses), r.str("country", null), r.str("body", null)));
+                    List.copyOf(links), formations, List.copyOf(lapses), r.str("country", null), r.str("body", null),
+                    r.str("nationalCup", null)));
         }
         return out;
     }
@@ -183,6 +184,65 @@ public final class Pyramids {
         return tops.isEmpty() ? null : tops.get(0);
     }
 
+    /**
+     * DC-06w2 (D80): the national cup the pyramid's clubs play (its record's {@code nationalCup}, a competition data
+     * id: the FA Cup for England's), or null
+     */
+    public static String nationalCupOf(String pyramidId) {
+        Pyramid p = pyramidId != null ? known().get(pyramidId) : null;
+        return p != null ? p.nationalCup() : null;
+    }
+
+    /**
+     * DC-06w2 (D80): the first division (data order) the pyramid lists at this level (England's level 2: the Second
+     * Division), or null
+     */
+    public static String firstAt(String pyramidId, int level) {
+        Pyramid p = pyramidId != null ? known().get(pyramidId) : null;
+        if (p == null) {
+            return null;
+        }
+        for (Map.Entry<String, Integer> e : p.levels().entrySet()) {
+            if (e.getValue() == level) {
+                return e.getKey();
+            }
+        }
+        return null;
+    }
+
+    /**
+     * DC-06w2 (D80): {@link #ofCountry(String)} that never builds the database: the loaded data's pyramids when it is
+     * built, else the shipped data's (read once). The legacy pyramid's one resolver ({@code Leagues.legacyPyramid}).
+     */
+    public static String ofCountryWithoutLoading(String country) {
+        return ofCountry(known(), country);
+    }
+
+    /** DC-06w2: {@link #bodyOf} that never builds the database (the loaded data's, else the shipped data's) */
+    public static String bodyOfWithoutLoading(String pyramidId) {
+        Pyramid p = pyramidId != null ? known().get(pyramidId) : null;
+        return p != null ? p.body() : null;
+    }
+
+    /** DC-06w2: the first top division of {@link #ofCountryWithoutLoading}'s pyramid, or null */
+    public static String topOfCountryWithoutLoading(String country) {
+        Pyramid p = known().get(ofCountryWithoutLoading(country));
+        return p == null || p.tops().isEmpty() ? null : p.tops().get(0);
+    }
+
+    /** The loaded database's pyramids when it is built, else the shipped data's (read once); never builds it. */
+    private static synchronized Map<String, Pyramid> known() {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        GameData data = db != null ? db.getGameData() : null;
+        if (data != null) {
+            return of(data);
+        }
+        if (defaultPyramids == null) {
+            defaultPyramids = read(GameData.loadDefault().all(GameData.PYRAMID));
+        }
+        return defaultPyramids;
+    }
+
     /** @return true when the pyramid names this league (a competition data id) among its feeders */
     public static boolean isFeeder(String pyramidId, String leagueId) {
         Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
@@ -215,17 +275,8 @@ public final class Pyramids {
      * C2-18d: the pyramid's links for a pure question (the digest of a background league): the loaded database's when it
      * is built, else the shipped data's, read once; never builds the database. Empty for an unknown pyramid.
      */
-    public static synchronized List<PyramidSeason.Link> linksWithoutLoading(String pyramidId) {
-        DatabaseLoader db = DatabaseLoader.loadedOrNull();
-        GameData data = db != null ? db.getGameData() : null;
-        if (data != null) {
-            Pyramid p = of(data).get(pyramidId);
-            return p != null ? p.links() : List.of();
-        }
-        if (defaultPyramids == null) {
-            defaultPyramids = read(GameData.loadDefault().all(GameData.PYRAMID));
-        }
-        Pyramid p = defaultPyramids.get(pyramidId);
+    public static List<PyramidSeason.Link> linksWithoutLoading(String pyramidId) {
+        Pyramid p = known().get(pyramidId);
         return p != null ? p.links() : List.of();
     }
 }
