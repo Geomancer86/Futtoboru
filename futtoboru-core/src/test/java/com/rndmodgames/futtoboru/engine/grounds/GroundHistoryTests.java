@@ -159,6 +159,16 @@ class GroundHistoryTests extends BaseTest {
         assertEquals("kennington-oval", h.closure().successor());
         assertFalse(h.closedBy(1919));
         assertTrue(h.closedBy(1920));
+
+        // H03-DATA: a record gate is no fact before its day (shared records: a 1952 crowd in an 1893 career)
+        assertNull(h.recordGateBy(java.time.LocalDate.of(1888, 10, 5)));
+        assertEquals(14000, h.recordGateBy(java.time.LocalDate.of(1888, 10, 6)).attendance());
+        assertNotNull(h.recordGateBy(null));
+        GroundHistory yearOnly = GroundHistory.of(shippedWithGrounds(t -> t.replace(DEEPDALE, DEEPDALE
+                + " \"recordGate\": {\"date\": \"1930\", \"attendance\": 68386, \"confidence\": \"placeholder\"},"))
+                .get(GameData.GROUND, "deepdale"));
+        assertNull(yearOnly.recordGateBy(java.time.LocalDate.of(1929, 12, 31)));
+        assertNotNull(yearOnly.recordGateBy(java.time.LocalDate.of(1930, 1, 1)));
     }
 
     @Test
@@ -182,11 +192,11 @@ class GroundHistoryTests extends BaseTest {
         assertTrue(dates.contains("is before the works or record gate"), dates);
 
         String missing = errors(shippedWithGrounds(t -> t.replace(DEEPDALE, DEEPDALE
-                + " \"closed\": {\"date\": \"1920\", \"successor\": \"wembley\", \"confidence\": \"placeholder\"},")));
+                + " \"closed\": {\"date\": \"1940\", \"successor\": \"wembley\", \"confidence\": \"placeholder\"},")));
         assertTrue(missing.contains("unknown ground `wembley`"), missing);
 
         String self = errors(shippedWithGrounds(t -> t.replace(DEEPDALE, DEEPDALE
-                + " \"closed\": {\"date\": \"1920\", \"successor\": \"deepdale\", \"confidence\": \"placeholder\"},")));
+                + " \"closed\": {\"date\": \"1940\", \"successor\": \"deepdale\", \"confidence\": \"placeholder\"},")));
         assertTrue(self.contains("can't succeed itself"), self);
 
         String typo = errors(shippedWithGrounds(t -> t.replace(DEEPDALE, DEEPDALE

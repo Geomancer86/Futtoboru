@@ -44,6 +44,15 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1946-03-02",
+      "attendance": 76588,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Villa_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Aston Villa v Derby County, FA Cup 6th round. Quote: \"76,588 (Aston Villa vs Derby County, 2 March 1946)\"."
+    }
   }
 ]

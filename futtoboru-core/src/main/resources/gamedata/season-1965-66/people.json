@@ -3883,19 +3883,6 @@
     "generated": true
   },
   {
-    "id": "bill-andrews-1905",
-    "firstName": "Bill",
-    "lastName": "Andrews",
-    "born": "1905",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of small-heath 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "bill-asprey-u",
     "firstName": "Bill",
     "lastName": "Asprey",
@@ -7564,19 +7551,6 @@
     "notes": "R-191: birth 1942-05-01 from Wikidata Q1066808 (exact English label, footballer, a club of the match in his Wikidata club list: Aston Villa). Country is the nation of his club or national side (nationality not read). Seen at: Aston Villa 1970-71."
   },
   {
-    "id": "charlie-broadhouse-1899",
-    "firstName": "Charlie",
-    "lastName": "Broadhouse",
-    "born": "1899",
-    "country": "england",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated chairman of aston-villa 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the england pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "charlie-cooke-1942",
     "firstName": "Charlie",
     "lastName": "Cooke",
@@ -8036,6 +8010,18 @@
       "https://en.wikipedia.org/wiki/Cliff_Sear"
     ],
     "notes": "R-810: full name as printed in the squad statistics table of the 1965-66 Manchester City season page, placing him at ardwick in 1965-66; birth not given, placeholder 1865. Nationality wales as printed in the squad table."
+  },
+  {
+    "id": "clifford-coombs-1905",
+    "firstName": "Clifford",
+    "lastName": "Coombs",
+    "born": "1905",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season"
+    ],
+    "notes": "Chairman of small-heath at the 1965-66 start as printed by https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season ('Clifford Coombs', term not printed); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1905: placeholder (D30)."
   },
   {
     "id": "clifford-portwood-1937",
@@ -27674,6 +27660,18 @@
       "https://en.wikipedia.org/wiki/Norman_Piper"
     ],
     "notes": "RP-04c: name, birth date as printed on his own Wikipedia article; placed at plymouth-argyle in 1965-66 by the club years printed on List_of_Plymouth_Argyle_F.C._players (1965-1970). Country is the nation of his club (nationality not read)."
+  },
+  {
+    "id": "norman-smith-1899",
+    "firstName": "Norman",
+    "lastName": "Smith",
+    "born": "1899",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+    ],
+    "notes": "Chairman of aston-villa at the 1965-66 start as printed by https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season ('Norman Smith', term not printed); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1899: placeholder (D30)."
   },
   {
     "id": "norman-wilkinson-1931",

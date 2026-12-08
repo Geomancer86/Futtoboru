@@ -482,13 +482,16 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "charlie-broadhouse-1899",
+    "chairman": "norman-smith-1899",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "",
+      "to": "",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      ],
+      "confidence": "single-source",
+      "termNote": "term not printed; named in the 1965-66 season article"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -969,13 +972,16 @@
       ],
       "confidence": "single-source"
     },
-    "chairman": "bill-andrews-1905",
+    "chairman": "clifford-coombs-1905",
     "chairmanSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "",
+      "to": "",
       "sources": [
-        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season"
+      ],
+      "confidence": "single-source",
+      "termNote": "term not printed; named in the 1965-66 season article"
     },
     "managerPost": "manager",
     "confidence": "placeholder",

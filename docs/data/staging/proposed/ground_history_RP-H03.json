@@ -1,0 +1,1033 @@
+{
+  "_comment": "H03-DATA: RP-H03 + RP-H03B record attendances as ground-history rows. Verified rows dated <=1966 are also on the ground record (recordGate); conflict rows (two printed figures) are flagged `conflict` and gen_fill ignores them; notes-only rows carry no recordGate.",
+  "rows": [
+    {
+      "ground": "anfield",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 61905,
+          "date": "1952-02-02",
+          "match": "Liverpool v Wolverhampton Wanderers",
+          "quote": "61,905 (Liverpool v Wolverhampton Wanderers, 2 February 1952)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anfield"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "elland-road",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Elland_Road"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, dated after 1966 (not on the ground record): record 57892 on 1967-03-15 (Leeds United v Sunderland, FA Cup 5th-round replay); quote '57,892 (Leeds United vs Sunderland, 15 March 1967)'. Former name Old Peacock Ground (no date printed; page does not date the change to Elland Road)."
+    },
+    {
+      "ground": "turf-moor",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 54775,
+          "date": "1924-02-23",
+          "match": "Burnley v Huddersfield Town, FA Cup 3rd round",
+          "quote": "54,775 (Burnley vs Huddersfield Town, 23 February 1924)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Turf_Moor"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "old-trafford",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 76962,
+          "date": "1939-03-25",
+          "match": "Wolverhampton Wanderers v Grimsby Town, FA Cup semi-final",
+          "quote": "on 25 March 1939, 76,962 people watched an FA Cup semi-final between Wolverhampton Wanderers and Grimsby Town."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Old_Trafford"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "stamford-bridge",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 82905,
+          "date": "1935-10-12",
+          "match": "Chelsea v Arsenal, First Division",
+          "quote": "The stadium's highest official attendance is 82,905, for a league match between Chelsea and Arsenal on 12 October 1935."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stamford_Bridge_(stadium)"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "the-hawthorns",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 64815,
+          "date": "1937-03-06",
+          "match": "West Bromwich Albion v Arsenal, FA Cup",
+          "quote": "All-time Record Attendance: 64,815 v Arsenal, 6 March 1937."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Hawthorns"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "filbert-street",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 47298,
+          "date": "1928-02-18",
+          "match": "Leicester City v Tottenham Hotspur, FA Cup 5th round",
+          "quote": "record attendance of 47,298 for the Fifth Round FA Cup tie"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Filbert_Street"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "white-hart-lane",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 75038,
+          "date": "1938-03-05",
+          "match": "Tottenham Hotspur v Sunderland, FA Cup 6th round",
+          "quote": "The record attendance at the ground was 75,038"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/White_Hart_Lane"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "bramall-lane",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 68287,
+          "date": "1936-02-15",
+          "match": "Sheffield United v Leeds United, FA Cup 5th round",
+          "quote": "The record attendance at the ground is 68,287, set during an FA Cup fifth round tie between Sheffield United and Leeds United on 15 February 1936."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bramall_Lane"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "victoria-ground-stoke",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 51380,
+          "date": "1937-03-29",
+          "match": "Stoke City v Arsenal, First Division",
+          "quote": "A record crowd of 51,380 packed into the Victoria Ground on 29 March 1937 to watch a First Division match against Arsenal."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Victoria_Ground"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "goodison-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 78299,
+          "date": "1948-09-18",
+          "match": "Everton v Liverpool",
+          "quote": "78,299 (Everton vs Liverpool, 18 September 1948)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goodison_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "boleyn-ground-upton-park",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boleyn_Ground"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, dated after 1966 (not on the ground record): record 42322 on 1970-10-17 (West Ham United v Tottenham Hotspur, Division One); quote 'The record attendance at the ground was 42,322, against Tottenham in an old Division One match on 17 October 1970'. \"more often referred to as Upton Park\"; no date for the name."
+    },
+    {
+      "ground": "bloomfield-road",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 38098,
+          "date": "1955-09-17",
+          "match": "Blackpool v Wolverhampton Wanderers",
+          "quote": "The record attendance at Bloomfield Road is 38,098, when Blackpool played Wolverhampton Wanderers on 17 September 1955."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bloomfield_Road"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "highbury",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 73295,
+          "date": "1935-03-09",
+          "match": "Arsenal v Sunderland, First Division",
+          "quote": "its largest attendance was 73,295 on 9 March 1935 when Arsenal played Sunderland in the First Division"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arsenal_Stadium"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "st-james-park-newcastle",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 68386,
+          "date": "1930",
+          "match": "Newcastle United v Chelsea",
+          "quote": "The club record attendance is 68,386 set in 1930 against Chelsea, when standing was allowed on the terraces."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_James%27_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "villa-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 76588,
+          "date": "1946-03-02",
+          "match": "Aston Villa v Derby County, FA Cup 6th round",
+          "quote": "76,588 (Aston Villa vs Derby County, 2 March 1946)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Villa_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "owlerton-hillsborough",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 72841,
+          "date": "1934-02-17",
+          "match": "Sheffield Wednesday v Manchester City, FA Cup 5th round",
+          "quote": "The highest ever attendance was 72,841 on 17 February 1934 for an FA Cup 5th-round game against Manchester City."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "city-ground-nottingham",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/City_Ground"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, dated after 1966 (not on the ground record): record 49946 on 1967-10-28 (Nottingham Forest v Manchester United); quote '49,946 ... Nottingham Forest vs Manchester United, 28 October 1967'. Capacity figures printed: 48,000 (1957), 35,567 (after 1980): none in 1960-70."
+    },
+    {
+      "ground": "roker-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 75118,
+          "date": "1933-03-04",
+          "match": "Sunderland v Derby County, FA Cup",
+          "quote": "the 1932-33 FA Cup match on 4 March 1933 attracting a record crowd of 75,118."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Roker_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "craven-cottage",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 49335,
+          "date": "1938-10-08",
+          "match": "Fulham v Millwall, Division Two",
+          "quote": "On 8 October 1938, 49,335 spectators watched Fulham play Millwall."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Craven_Cottage"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "ewood-park",
+      "season": "1965-66",
+      "capacity": null,
+      "conflict": true,
+      "recordGate": [
+        {
+          "crowd": 61783,
+          "date": "1929-03-02",
+          "match": "Blackburn Rovers v Bolton Wanderers, FA Cup 6th round",
+          "conflict": true
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ewood_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): CONFLICT, not on the ground record: the page prints more than one figure (61,783 (Records section) vs 62,522 (later 20th century section), same page, both reads). Quote: '61,783 v Bolton Wanderers, 2 March 1929'. gen_fill ignores conflict rows."
+    },
+    {
+      "ground": "ewood-park",
+      "season": "1965-66",
+      "capacity": null,
+      "conflict": true,
+      "recordGate": [
+        {
+          "crowd": 62522,
+          "date": "1929-03-02",
+          "match": "Blackburn Rovers v Bolton Wanderers, FA Cup 6th round",
+          "conflict": true
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ewood_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): CONFLICT, not on the ground record: the page prints more than one figure (61,783 (Records section) vs 62,522 (later 20th century section), same page, both reads). Quote: '61,783 v Bolton Wanderers, 2 March 1929'. gen_fill ignores conflict rows."
+    },
+    {
+      "ground": "pittodrie",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 45061,
+          "date": "1954-03-13",
+          "match": "Aberdeen v Heart of Midlothian, Scottish Cup",
+          "quote": "13 March 1954, \"when 45,061 spectators turned up for a Scottish Cup match against Hearts.\""
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "celtic-park-1892",
+      "season": "1965-66",
+      "capacity": null,
+      "conflict": true,
+      "recordGate": [
+        {
+          "crowd": 83500,
+          "date": "1938-01-01",
+          "match": "Celtic v Rangers",
+          "conflict": true
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Celtic_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): CONFLICT, not on the ground record: the page prints more than one figure (some sources give 92,000 (both reads)). Quote: '83,500 ... 1 January 1938'. gen_fill ignores conflict rows."
+    },
+    {
+      "ground": "celtic-park-1892",
+      "season": "1965-66",
+      "capacity": null,
+      "conflict": true,
+      "recordGate": [
+        {
+          "crowd": 92000,
+          "date": "1938-01-01",
+          "match": "Celtic v Rangers",
+          "conflict": true
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Celtic_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): CONFLICT, not on the ground record: the page prints more than one figure (some sources give 92,000 (both reads)). Quote: '83,500 ... 1 January 1938'. gen_fill ignores conflict rows."
+    },
+    {
+      "ground": "dens-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 43024,
+          "date": "1953-02-07",
+          "match": "Dundee v Rangers, Scottish Cup",
+          "quote": "43,024 v Rangers ... 7 February 1953"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dens_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "tannadice-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 28000,
+          "date": "1966-11-16",
+          "match": "Dundee United v FC Barcelona, Inter-Cities Fairs Cup",
+          "quote": "28,000 (16 November 1966, Dundee United v Barcelona)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tannadice_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "east-end-park",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/East_End_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, dated after 1966 (not on the ground record): record 27816 on 1968-04-30 (Dunfermline Athletic v Celtic); quote 'The record attendance for a Dunfermline Athletic home game of 27,816 was against Celtic on 30 April 1968.'. No capacity 1960-70."
+    },
+    {
+      "ground": "brockville-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 23100,
+          "date": "1953-02-21",
+          "match": "Falkirk v Celtic",
+          "quote": "The record attendance at Brockville Park was 23,100 on 21 February 1953 in a match against"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brockville_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "tynecastle-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 53396,
+          "date": "1932",
+          "match": "Heart of Midlothian v Rangers, Scottish Cup",
+          "quote": "Tynecastle's record attendance was achieved in 1932, when 53,396 attended a Scottish Cup tie against Rangers."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tynecastle_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "easter-road",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 65860,
+          "date": "1950-01-02",
+          "match": "Hibernian v Heart of Midlothian",
+          "quote": "A record attendance of 65,860 was set by an Edinburgh derby against Hearts played on 2 January 1950."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Easter_Road"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "rugby-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 35995,
+          "date": "1962-03-10",
+          "match": "Kilmarnock v Rangers",
+          "quote": "35,995 v Rangers ... 10 March 1962"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rugby_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "greenock-morton-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 23500,
+          "date": "1922",
+          "match": "Morton v Celtic",
+          "quote": "The record attendance of 23,500 was for a league-deciding match against Celtic in 1922."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cappielow"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "fir-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 35632,
+          "date": "1952",
+          "match": "Motherwell v Rangers, Scottish Cup replay (1951-52)",
+          "quote": "The record attendance for the stadium is 35,632 against Rangers in a 1951-52 Scottish Cup replay."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fir_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "partick-thistle-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 54728,
+          "date": "1928",
+          "match": "Scotland v Ireland",
+          "quote": "Stadium record 54,728 (Scotland v Ireland 1928)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Firhill_Stadium"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "ibrox-park-1899",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 118567,
+          "date": "1939-01-02",
+          "match": "Rangers v Celtic, league",
+          "quote": "On 2 January 1939, the Old Firm game against Celtic attracted a crowd of 118,567"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "st-johnstone-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 29972,
+          "date": "1951-02-10",
+          "match": "St Johnstone v Dundee, Scottish Cup",
+          "quote": "Highest attendance: 29,972 v. Dundee (10 February 1951)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muirton_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "love-street",
+      "season": "1965-66",
+      "capacity": null,
+      "conflict": true,
+      "recordGate": [
+        {
+          "crowd": 47438,
+          "date": "1949-08-20",
+          "match": "St Mirren v Celtic, League Cup",
+          "conflict": true
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Love_Street_(stadium)"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): CONFLICT, not on the ground record: the page prints more than one figure (47,438 (1949) vs 47,428 (1924 match) inside the page; same page also cites 47,428 for a 1924 Celtic visit (both reads)). Quote: \"The ground's record attendance was 47,438 for a match against Celtic in 1949.\". gen_fill ignores conflict rows."
+    },
+    {
+      "ground": "love-street",
+      "season": "1965-66",
+      "capacity": null,
+      "conflict": true,
+      "recordGate": [
+        {
+          "crowd": 47428,
+          "date": "1949-08-20",
+          "match": "St Mirren v Celtic, League Cup",
+          "conflict": true
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Love_Street_(stadium)"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): CONFLICT, not on the ground record: the page prints more than one figure (47,438 (1949) vs 47,428 (1924 match) inside the page; same page also cites 47,428 for a 1924 Celtic visit (both reads)). Quote: \"The ground's record attendance was 47,438 for a match against Celtic in 1949.\". gen_fill ignores conflict rows."
+    },
+    {
+      "ground": "stirling-albion-fc-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Annfield_Stadium"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, status 'not re-readable': record 26400 on 1959 (Stirling Albion v Celtic, Scottish Cup 1958-59); quote 'The record attendance of 26,400 was set by a 1958-59 Scottish Cup tie against Celtic.'. Pack ground id is generated."
+    },
+    {
+      "ground": "maine-road",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 84569,
+          "date": "1934-03-03",
+          "match": "Manchester City v Stoke City, FA Cup 6th round",
+          "quote": "On 3 March 1934 84,569 watched Manchester City play Stoke City in the sixth round of the FA Cup"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Maine_Road"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "the-dell-southampton",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Dell,_Southampton"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, dated after 1966 (not on the ground record): record 31044 on 1969-10-08 (Southampton v Manchester United (0-3)); quote 'The attendance record was broken on 8 October 1969, when 31,044 watched Southampton lose 3-0'. 2nd read: body text number only (no infobox cell); opened Sept 1898 both. First fetch of The_Dell was a disambiguation page."
+    },
+    {
+      "ground": "highfield-road-coventry",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Highfield_Road"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, dated after 1966 (not on the ground record): record 51455 on 1967 (Coventry City v Wolverhampton Wanderers, Division 2); quote 'record attendance was 51,455 when Coventry City played their West Midlands rivals Wolverhampton Wanderers.'. no exact date printed; no infobox cell, body text both reads"
+    },
+    {
+      "ground": "leeds-road",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 67037,
+          "date": "1932-02-27",
+          "match": "Huddersfield Town v Arsenal, FA Cup 6th round",
+          "quote": "The record attendance was 67,037 in a 1-0 FA Cup 6th Round defeat against Arsenal on 27 February 1932."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leeds_Road"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "ashton-gate",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 43335,
+          "date": "1935-02-16",
+          "match": "Bristol City v Preston North End",
+          "quote": "43,335 (Bristol City F.C. vs Preston North End F.C., 16 February 1935)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "molineux",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 61315,
+          "date": "1939-02-11",
+          "match": "Wolves v Liverpool, First Division",
+          "quote": "the record attendance for a match at the ground is 61,315."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Molineux_Stadium"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "millmoor",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 25170,
+          "date": "1952-12-13",
+          "match": "Rotherham United v Sheffield United",
+          "quote": "25,170 Rotherham United v Sheffield United; 13 December 1952"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Millmoor"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "baseball-ground-derby",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baseball_Ground"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, status 'not re-readable': record 41826 on 1969 (Derby County v Tottenham Hotspur); quote 'The record attendance was 41,826 for a match against Tottenham Hotspur in 1969.'. record: second read infobox has no record cell, number not returned. Capacity 42,000 (1969-1980) read twice."
+    },
+    {
+      "ground": "burnden-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 69912,
+          "date": "1933-02-18",
+          "match": "match not named on page",
+          "quote": "69,912, 18 February 1933"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Burnden_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "st-andrews-birmingham",
+      "season": "1965-66",
+      "capacity": null,
+      "conflict": true,
+      "recordGate": [
+        {
+          "crowd": 66844,
+          "date": "1939-02-11",
+          "match": "Birmingham v Everton, FA Cup 5th round",
+          "conflict": true
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): CONFLICT, not on the ground record: the page prints more than one figure (66,844 vs 67,341 on the same page). Quote: 'variously reported as 66,844 or 67,341'. gen_fill ignores conflict rows."
+    },
+    {
+      "ground": "st-andrews-birmingham",
+      "season": "1965-66",
+      "capacity": null,
+      "conflict": true,
+      "recordGate": [
+        {
+          "crowd": 67341,
+          "date": "1939-02-11",
+          "match": "Birmingham v Everton, FA Cup 5th round",
+          "conflict": true
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): CONFLICT, not on the ground record: the page prints more than one figure (66,844 vs 67,341 on the same page). Quote: 'variously reported as 66,844 or 67,341'. gen_fill ignores conflict rows."
+    },
+    {
+      "ground": "selhurst-park",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Selhurst_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, dated after 1966 (not on the ground record): record 51482 on 1979 (Crystal Palace v Burnley); quote 'The record attendance at Selhurst Park was achieved in 1979, when 51,482 saw Crystal Palace defeat Burnley.'."
+    },
+    {
+      "ground": "fratton-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 51385,
+          "date": "1949-02-26",
+          "match": "Portsmouth v Derby County, FA Cup quarter-final",
+          "quote": "All-time: 51,385 vs. Derby County (26 February 1949)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fratton_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "carrow-road",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 43984,
+          "date": "1963-03-30",
+          "match": "Norwich City v Leicester City, FA Cup 6th round",
+          "quote": "Carrow Road saw a crowd of 43,984 when hosting Leicester City for an FA Cup match in 1963."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carrow_Road"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "brunton-park",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brunton_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, dated after 1966 (not on the ground record): record 27603 on 1970-02-07 (Carlisle United v Middlesbrough, FA Cup 5th round); quote 'Record attendance: 27,603 (Carlisle United-Middlesbrough, 7 February 1970, FA Cup 5th Round)'."
+    },
+    {
+      "ground": "portman-road",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Portman_Road"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, dated after 1966 (not on the ground record): record 38010 on 1975-03-08 (Ipswich Town v Leeds United, FA Cup 6th round); quote '38,010 (Ipswich Town vs Leeds United, 8 March 1975)'. capacity 31,500 by 1963 read twice"
+    },
+    {
+      "ground": "the-valley-charlton",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 75031,
+          "date": "1938-02-12",
+          "match": "Charlton Athletic v Aston Villa, FA Cup 5th round",
+          "quote": "Record attendance: 75,031 vs. Aston Villa, 12 February 1938"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Valley_(London)"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "deepdale",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 42684,
+          "date": "1938-04-23",
+          "match": "Preston North End v Arsenal, First Division",
+          "quote": "The record league attendance for Preston North End at Deepdale is 42,684 v Arsenal in the First Division, 23 April 1938."
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "gigg-lane",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 35000,
+          "date": "1960-01-09",
+          "match": "Bury v Bolton Wanderers, FA Cup 3rd round",
+          "quote": "This raised the capacity to 35,000 and, as expected, the ground was full for the cup tie;"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gigg_Lane"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "ninian-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 62634,
+          "date": "1959-10-17",
+          "match": "Wales v England",
+          "quote": "62,634 (Wales vs England, 17 October 1959)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ninian_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "ayresome-park",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 53802,
+          "date": "1949-12-27",
+          "match": "Middlesbrough v Newcastle United",
+          "quote": "The highest attendance at the ground (53,802) was set on 27 December 1949"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ayresome_Park"
+      ],
+      "confidence": "medium",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): verified; on the ground record."
+    },
+    {
+      "ground": "brisbane-road",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brisbane_Road"
+      ],
+      "confidence": "unverified",
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): notes only, status 'not re-readable': record 34345 on 1964-01-25 (Leyton Orient v West Ham United, FA Cup 4th round); quote 'The highest attendance at the ground was 34,345.'. second read: infobox no attendance field. 1962 Main Stand wing: seating 3,500 (stand, not ground)"
+    }
+  ]
+}

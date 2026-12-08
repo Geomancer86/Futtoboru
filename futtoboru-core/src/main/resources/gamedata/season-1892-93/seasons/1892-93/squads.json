@@ -109,8 +109,8 @@
           "leagueGoals": 0,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
@@ -124,7 +124,7 @@
           "leagueGoals": 0,
           "cupApps": 1,
           "honours": [
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion"
           ]
         }
       },
@@ -139,8 +139,8 @@
           "cupApps": 3,
           "caps": 1,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
@@ -154,8 +154,8 @@
           "leagueGoals": 0,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
@@ -171,8 +171,8 @@
           "leagueGoals": 3,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
@@ -189,8 +189,8 @@
           "leagueGoals": 18,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
@@ -204,7 +204,7 @@
           "leagueGoals": 6,
           "cupApps": 0,
           "honours": [
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion"
           ]
         }
       },
@@ -220,8 +220,8 @@
           "leagueGoals": 8,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
@@ -235,8 +235,8 @@
           "leagueGoals": 14,
           "cupApps": 2,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
@@ -252,8 +252,8 @@
           "leagueGoals": 29,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
@@ -267,8 +267,8 @@
           "leagueGoals": 5,
           "cupApps": 1,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
@@ -282,7 +282,7 @@
           "leagueGoals": 11,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion"
           ]
         }
       },
@@ -296,8 +296,8 @@
           "leagueGoals": 6,
           "cupApps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1892, 'competition': 'Football League', 'club': 'sunderland'}",
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion",
+            "champion"
           ]
         }
       },
@@ -311,7 +311,7 @@
           "leagueGoals": 0,
           "cupApps": 2,
           "honours": [
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League', 'club': 'sunderland'}"
+            "champion"
           ]
         }
       }
@@ -518,6 +518,18 @@
       }
     },
     "ratings": {
+      "richard-williams-1866": {
+        "R": 0.6183,
+        "confidence": 0.7,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:richard-williams-1865:1892-93, https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables: total appearances only, no competition split, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season (squad tables, appearances per player), https://en.wikipedia.org/wiki/Fred_Geary (career statistics table: League 24, FA Cup 3, matching the season page's 24)",
+        "evidence": {
+          "leagueApps": 11,
+          "honours": [
+            "cup-finalist"
+          ]
+        }
+      },
       "bob-howarth-1865": {
         "R": 0.8576,
         "confidence": 0.8,
@@ -527,8 +539,8 @@
           "leagueApps": 26,
           "caps": 4,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'cup-winner', 'year': 1889, 'competition': 'FA Cup (Preston North End)', 'club': 'everton'}"
+            "cup-finalist",
+            "cup-winner"
           ]
         }
       },
@@ -549,7 +561,7 @@
         "evidence": {
           "leagueApps": 25,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}"
+            "cup-finalist"
           ]
         }
       },
@@ -562,8 +574,8 @@
           "leagueApps": 26,
           "caps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
@@ -586,8 +598,8 @@
         "evidence": {
           "leagueApps": 28,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
@@ -599,7 +611,7 @@
         "evidence": {
           "leagueApps": 23,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}"
+            "cup-finalist"
           ]
         }
       },
@@ -614,7 +626,7 @@
           "cupApps": 3,
           "caps": 2,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
@@ -629,8 +641,8 @@
           "leagueApps": 27,
           "caps": 4,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
@@ -645,8 +657,8 @@
           "leagueApps": 27,
           "caps": 2,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
@@ -658,7 +670,7 @@
         "evidence": {
           "leagueApps": 8,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
@@ -743,7 +755,7 @@
           "leagueApps": 10,
           "caps": 3,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
@@ -755,7 +767,7 @@
         "evidence": {
           "leagueApps": 12,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}"
+            "cup-finalist"
           ]
         }
       },
@@ -767,7 +779,7 @@
         "evidence": {
           "leagueApps": 4,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
@@ -788,7 +800,7 @@
         "evidence": {
           "leagueApps": 6,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
@@ -809,8 +821,8 @@
         "evidence": {
           "leagueApps": 10,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
@@ -5278,6 +5290,17 @@
           "cupApps": 1
         }
       },
+      "bob-donaldson-1868": {
+        "R": 0.79,
+        "confidence": 0.8,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-donaldson-1865:1892-93, https://en.wikipedia.org/wiki/Bob_Donaldson (career statistics table)",
+        "evidence": {
+          "leagueApps": 26,
+          "leagueGoals": 16,
+          "cupApps": 1
+        }
+      },
       "john-davies-1865": {
         "R": 0.4673,
         "confidence": 0.64,
@@ -5421,7 +5444,7 @@
           "caps": 1,
           "captain": true,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1892, 'competition': 'FA Cup', 'club': 'aston-villa'}"
+            "cup-finalist"
           ]
         }
       },
@@ -5440,8 +5463,17 @@
           "caps": 5,
           "captain": true,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1892, 'competition': 'FA Cup', 'club': 'aston-villa'}"
+            "cup-finalist"
           ]
+        }
+      },
+      "bob-chatt-1869": {
+        "R": 0.332,
+        "confidence": 0.06,
+        "roles": [],
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-chatt-1865:1892-93, https://en.wikipedia.org/wiki/Bob_Chatt (career statistics table)",
+        "evidence": {
+          "leagueApps": 1
         }
       }
     }

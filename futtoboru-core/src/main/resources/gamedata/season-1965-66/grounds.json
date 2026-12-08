@@ -239,11 +239,20 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "recordGate": {
+      "date": "1963-03-30",
+      "attendance": 43984,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Carrow_Road"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Norwich City v Leicester City, FA Cup 6th round. Quote: \"Carrow Road saw a crowd of 43,984 when hosting Leicester City for an FA Cup match in 1963.\"."
+    }
   },
   {
     "id": "celtic-park-1892",
-    "name": "Celtic Park (new)",
+    "name": "Celtic Park",
     "opened": 1892,
     "capacity": 40000,
     "ownedByClub": false,
@@ -251,7 +260,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Celtic_Park"
     ],
-    "notes": "R-23: capacity 'approximately 40,000' for the initial terracing. 45,107 watched Scotland v England in 1894 (record gate receipts); Britain's first press box was built in 1894; the club bought the site in 1897 (Wikipedia gives the price as 100,000 pounds), so ownedByClub false for 1892-97 (landlord not named). Rent not given.",
+    "notes": "R-23: capacity 'approximately 40,000' for the initial terracing. 45,107 watched Scotland v England in 1894 (record gate receipts); Britain's first press box was built in 1894; the club bought the site in 1897 (Wikipedia gives the price as 100,000 pounds), so ownedByClub false for 1892-97 (landlord not named). Rent not given. | H03-DATA: name 'Celtic Park (new)' -> 'Celtic Park' (the 1965 name, RP-H03/RP-H03B).",
     "capacityHistory": [
       {
         "from": 1965,
@@ -330,7 +339,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
     ],
-    "capacity": 3000
+    "capacity": 3000,
+    "recordGate": {
+      "date": "1953-02-07",
+      "attendance": 43024,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dens_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Dundee v Rangers, Scottish Cup. Quote: \"43,024 v Rangers ... 7 February 1953\"."
+    }
   },
   {
     "id": "east-end-park",
@@ -393,7 +411,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
     ],
-    "capacity": 3000
+    "capacity": 3000,
+    "recordGate": {
+      "date": "1950-01-02",
+      "attendance": 65860,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Easter_Road"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Hibernian v Heart of Midlothian. Quote: \"A record attendance of 65,860 was set by an Edinburgh derby against Hearts played on 2 January 1950.\"."
+    }
   },
   {
     "id": "elgin-city-fc-ground",
@@ -446,7 +473,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
     ],
-    "capacity": 3000
+    "capacity": 3000,
+    "recordGate": {
+      "date": "1952",
+      "attendance": 35632,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fir_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Motherwell v Rangers, Scottish Cup replay (1951-52). Quote: \"The record attendance for the stadium is 35,632 against Rangers in a 1951-52 Scottish Cup replay.\"."
+    }
   },
   {
     "id": "fleetwood-1965-ground",
@@ -531,12 +567,22 @@
   },
   {
     "id": "greenock-morton-ground-1965",
-    "name": "Greenock Morton ground",
+    "name": "Cappielow",
     "capacity": 16500,
     "sources": [
-      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)",
+      "https://en.wikipedia.org/wiki/Cappielow"
     ],
-    "notes": "Generated ground for greenock-morton 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it."
+    "notes": "Generated ground for greenock-morton 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it. | H03-DATA: name 'Greenock Morton ground' -> 'Cappielow' (the 1965 name, RP-H03/RP-H03B).",
+    "recordGate": {
+      "date": "1922",
+      "attendance": 23500,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cappielow"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Morton v Celtic. Quote: \"The record attendance of 23,500 was for a league-deciding match against Celtic in 1922.\"."
+    }
   },
   {
     "id": "guildford-city-1965-ground",
@@ -600,14 +646,14 @@
   },
   {
     "id": "ibrox-park-1899",
-    "name": "Ibrox Park (second)",
+    "name": "Ibrox Park",
     "opened": 1899,
     "capacity": 40000,
     "description": "Rangers' second Ibrox, beside the first, opened 30 December 1899 with a 3-1 win over Hearts; about 40,000 at opening, wooden terracing took it to 75,000 before the stand collapse of 5 April 1902. Leitch's earth-banked rebuild reached 63,000 by 1910.",
     "sources": [
       "https://en.wikipedia.org/wiki/Ibrox_Stadium"
     ],
-    "notes": "R-77: the page names no designer for the 1899 ground; Archibald Leitch is credited with the 1902 terracing and the later rebuild (the page gives no start date for the rebuild). After the 1902 disaster Rangers removed the wooden terraces and capacity fell to 25,000. Successor to ibrox-park-1887, whose last match was 9 December 1899.",
+    "notes": "R-77: the page names no designer for the 1899 ground; Archibald Leitch is credited with the 1902 terracing and the later rebuild (the page gives no start date for the rebuild). After the 1902 disaster Rangers removed the wooden terraces and capacity fell to 25,000. Successor to ibrox-park-1887, whose last match was 9 December 1899. | H03-DATA: name 'Ibrox Park (second)' -> 'Ibrox Park' (the 1965 name, RP-H03/RP-H03B).",
     "capacityHistory": [
       {
         "from": 1965,
@@ -618,7 +664,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1939-01-02",
+      "attendance": 118567,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Rangers v Celtic, league. Quote: \"On 2 January 1939, the Old Firm game against Celtic attracted a crowd of 118,567\"."
+    }
   },
   {
     "id": "inverness-caledonian-ground",
@@ -646,6 +701,29 @@
       "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup"
     ],
     "notes": "START-89: generated ground for leytonstone-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "love-street",
+    "name": "Love Street",
+    "opened": 1894,
+    "ownedByClub": true,
+    "description": "St Mirren's ground in Paisley from 1894, a former brickworks rented first on a ten-year lease, small, poorly drained and without grass. First home match a 3-0 defeat to Celtic on 8 September 1894. The original grandstand seated about 1,000, with a pavilion behind one goal.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Love_Street_(stadium)"
+    ],
+    "notes": "R-23: landowner Mr Fullerton first asked a high price, later 3,900 pounds, and the club bought it (ownedByClub true after the purchase, date not given; the ground was registered as Fullerton Park in its first season). Capacity in the 1890s not given; the page's 'almost 50,000' and record 47,438 are later. Replaced west-march. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 18500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ],
+    "capacity": 3000
   },
   {
     "id": "merthyr-tydfil-1965-ground",
@@ -1831,12 +1909,22 @@
   },
   {
     "id": "partick-thistle-ground-1965",
-    "name": "Partick Thistle ground",
+    "name": "Firhill Stadium",
     "capacity": 30500,
     "sources": [
-      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)",
+      "https://en.wikipedia.org/wiki/Firhill_Stadium"
     ],
-    "notes": "Generated ground for partick-thistle 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it."
+    "notes": "Generated ground for partick-thistle 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 2. Replace when RP-30 finds it. | H03-DATA: name 'Partick Thistle ground' -> 'Firhill Stadium' (the 1965 name, RP-H03/RP-H03B).",
+    "recordGate": {
+      "date": "1928",
+      "attendance": 54728,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Firhill_Stadium"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Scotland v Ireland. Quote: \"Stadium record 54,728 (Scotland v Ireland 1928)\". Club record 49,838 v Rangers 1922 ('club record of 49,838 for a Partick Thistle game against Rangers in 1922')."
+    }
   },
   {
     "id": "peebles-rovers-1965-ground",
@@ -1891,13 +1979,21 @@
     "opened": 1884,
     "capacityHistory": [
       {
-        "from": 1965,
-        "capacity": 25500,
-        "confidence": "placeholder",
+        "from": 1963,
+        "capacity": 31500,
+        "confidence": "medium",
         "sources": [
-          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+          "https://en.wikipedia.org/wiki/Portman_Road"
         ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+        "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): \"an increase in capacity to 31,500 by 1963\""
+      },
+      {
+        "from": 1965,
+        "capacity": 31500,
+        "confidence": "estimate",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Portman_Road"
+        ]
       }
     ],
     "capacity": 10000
@@ -2000,7 +2096,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
     ],
-    "capacity": 3000
+    "capacity": 3000,
+    "recordGate": {
+      "date": "1962-03-10",
+      "attendance": 35995,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rugby_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Kilmarnock v Rangers. Quote: \"35,995 v Rangers ... 10 March 1962\"."
+    }
   },
   {
     "id": "scarborough-1965-ground",
@@ -2051,6 +2156,30 @@
     "notes": "START-89: generated ground for selkirk-1965 1965-66 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "shawfield",
+    "name": "Shawfield Stadium",
+    "opened": 1898,
+    "ownedByClub": false,
+    "description": "Clyde's ground in Rutherglen from 1898 to 1986, across the river from Barrowfield Park; later a greyhound stadium.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shawfield_Stadium",
+      "https://en.wikipedia.org/wiki/Clyde_F.C."
+    ],
+    "notes": "H03-DATA (RP-H03B): 'Originally a football ground, Shawfield was home to Clyde F.C. from 1898 to 1986.' 'In 1898, the club moved across the river to Shawfield Stadium' (Clyde F.C.). No record attendance printed (1937 boxing 40,000 is not a football record). ownedByClub false: the GRA evicted Clyde in 1986 (tenant); capacity generated (D67) for the 1965-66 start. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 28500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ],
+    "capacity": 3000
+  },
+  {
     "id": "south-liverpool-1965-ground",
     "name": "South Liverpool ground",
     "capacity": 3000,
@@ -2092,12 +2221,13 @@
   },
   {
     "id": "st-johnstone-ground-1965",
-    "name": "St Johnstone ground",
+    "name": "Muirton Park",
     "capacity": 18500,
     "sources": [
-      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+      "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)",
+      "https://en.wikipedia.org/wiki/Muirton_Park"
     ],
-    "notes": "Generated ground for st-johnstone 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it.",
+    "notes": "Generated ground for st-johnstone 1965-66 (START65-05, D30): no squad row or source names where the club played; capacity by strength band 3. Replace when RP-30 finds it. | H03-DATA: name 'St Johnstone ground' -> 'Muirton Park' (the 1965 name, RP-H03/RP-H03B).",
     "capacityHistory": [
       {
         "from": 1965,
@@ -2108,7 +2238,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1951-02-10",
+      "attendance": 29972,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Muirton_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): St Johnstone v Dundee, Scottish Cup. Quote: \"Highest attendance: 29,972 v. Dundee (10 February 1951)\"."
+    }
   },
   {
     "id": "stenhousemuir-ground-1965",
@@ -2168,16 +2307,25 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1966-11-16",
+      "attendance": 28000,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tannadice_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Dundee United v FC Barcelona, Inter-Cities Fairs Cup. Quote: \"28,000 (16 November 1966, Dundee United v Barcelona)\"."
+    }
   },
   {
     "id": "victoria-ground-stoke",
-    "name": "Victoria Ground (Stoke)",
+    "name": "Victoria Ground",
     "description": "Ground of stoke in 1965-66. Record attendance: 51380 on 29 March 1937 (v Arsenal) Floodlights: Floodlights installed 1956; official switch-on friendly 10 October 1956.",
     "sources": [
       "https://en.wikipedia.org/wiki/Victoria_Ground"
     ],
-    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s (undated infobox figure only). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "notes": "RP-30: capacity not set; no capacity printed for 1965 (see proposed/grounds_1965_RP-30.json). No capacity printed for the 1960s (undated infobox figure only). | H03-DATA: name 'Victoria Ground (Stoke)' -> 'Victoria Ground' (the 1965 name, RP-H03/RP-H03B). START-89: capacity generated (placeholder, D67); no source gave one.",
     "capacityHistory": [
       {
         "from": 1965,
@@ -2189,7 +2337,16 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
     ],
-    "capacity": 10000
+    "capacity": 10000,
+    "recordGate": {
+      "date": "1937-03-29",
+      "attendance": 51380,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Victoria_Ground"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Stoke City v Arsenal, First Division. Quote: \"A record crowd of 51,380 packed into the Victoria Ground on 29 March 1937 to watch a First Division match against Arsenal.\"."
+    }
   },
   {
     "id": "wealdstone-1965-ground",

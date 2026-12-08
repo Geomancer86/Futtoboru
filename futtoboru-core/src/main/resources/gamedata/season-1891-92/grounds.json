@@ -7,18 +7,7 @@
       "https://en.wikipedia.org/wiki/Clyde_F.C."
     ],
     "notes": "R-23: a private club ground 'on the banks of the Clyde'; Clyde's last match there was a 3-3 friendly v Sunderland on 30 April 1898 before the move to Shawfield. No capacity, landlord or rent given. START-89: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000,
-    "capacityHistory": [
-      {
-        "from": 1965,
-        "capacity": 28500,
-        "confidence": "placeholder",
-        "sources": [
-          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-        ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
-      }
-    ]
+    "capacity": 3000
   },
   {
     "id": "broxburn-shamrock-ground",
@@ -40,15 +29,32 @@
     "capacity": 3000,
     "capacityHistory": [
       {
-        "from": 1965,
-        "capacity": 27000,
-        "confidence": "placeholder",
+        "from": 1960,
+        "capacity": 35000,
+        "confidence": "medium",
         "sources": [
-          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+          "https://en.wikipedia.org/wiki/Gigg_Lane"
         ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+        "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): \"This raised the capacity to 35,000 (January 1960)\""
+      },
+      {
+        "from": 1965,
+        "capacity": 35000,
+        "confidence": "estimate",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gigg_Lane"
+        ]
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1960-01-09",
+      "attendance": 35000,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gigg_Lane"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Bury v Bolton Wanderers, FA Cup 3rd round. Quote: \"This raised the capacity to 35,000 and, as expected, the ground was full for the cup tie;\"."
+    }
   },
   {
     "id": "paradise-ground-middlesbrough",

@@ -1624,7 +1624,7 @@
           "cupApps": 0,
           "caps": 9,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
@@ -2079,7 +2079,7 @@
           "cupApps": 4,
           "caps": 4,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'Welsh Cup', 'club': 'chirk'}"
+            "cup-winner"
           ]
         }
       },
@@ -2325,7 +2325,7 @@
           "cupApps": 2,
           "caps": 0,
           "honours": [
-            "{'kind': 'champion', 'year': 1896, 'competition': 'Football League Second Division', 'club': 'liverpool'}"
+            "champion"
           ]
         }
       },
@@ -3222,7 +3222,7 @@
           "cupApps": 4,
           "caps": 0,
           "honours": [
-            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League Second Division', 'club': 'small-heath'}"
+            "champion"
           ]
         }
       },

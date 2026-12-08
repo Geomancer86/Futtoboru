@@ -1859,9 +1859,9 @@
           "leagueGoals": 10,
           "cupApps": 4,
           "honours": [
-            "{'kind': 'champion', 'year': 1895, 'competition': 'Scottish Football League', 'club': 'heart-of-midlothian'}",
-            "{'kind': 'champion', 'year': 1897, 'competition': 'Scottish Football League', 'club': 'heart-of-midlothian'}",
-            "{'kind': 'cup-winner', 'year': 1896, 'competition': 'Scottish Cup', 'club': 'heart-of-midlothian'}"
+            "champion",
+            "champion",
+            "cup-winner"
           ]
         }
       },
@@ -2510,7 +2510,7 @@
           "leagueGoals": 1,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
@@ -2524,7 +2524,7 @@
           "leagueGoals": 0,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
@@ -2551,7 +2551,7 @@
           "leagueGoals": 12,
           "cupApps": 4,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
@@ -2620,7 +2620,7 @@
           "leagueGoals": 3,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
@@ -2634,7 +2634,7 @@
           "leagueGoals": 1,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
@@ -2648,7 +2648,7 @@
           "leagueGoals": 7,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       },
@@ -2662,7 +2662,7 @@
           "leagueGoals": 8,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1900, 'competition': 'FA Cup', 'club': 'southampton'}"
+            "cup-finalist"
           ]
         }
       }

@@ -267,6 +267,19 @@ def test_generated_capacity_basis_record_then_stands_then_baseline():
     assert gen_fill.capacity_for("g", SEASON, record=rec) == gen_fill.capacity_for("g", SEASON, record=rec)  # deterministic
 
 
+def test_conflict_flagged_record_rows_are_ignored():
+    """H03-DATA: two printed figures for one record (a staged conflict) decide nothing: neither the larger nor the smaller
+    one floors the capacity; an unflagged row and the core record still count."""
+    import gen_fill
+    rows = [{"ground": "g", "conflict": True, "recordGate": [{"crowd": 62522, "date": "1929-03-02"}]},
+            {"ground": "g", "recordGate": [{"crowd": 61783, "date": "1929-03-02", "conflict": True}]}]
+    assert gen_fill.record_attendance(rows, "g", "1965-66") is None
+    rows.append({"ground": "g", "recordGate": [{"crowd": 30000, "date": "1950"}]})
+    assert gen_fill.record_attendance(rows, "g", "1965-66") == 30000
+    core = {"recordGate": {"attendance": 40000, "date": "1960-01-09"}}
+    assert gen_fill.record_attendance(rows, "g", "1965-66", core) == 40000
+
+
 def test_ground_history_record_drives_the_pack_gate_basis(tmp_path):
     staging, core_root = _fixture(tmp_path)
     _no_capacity(staging)

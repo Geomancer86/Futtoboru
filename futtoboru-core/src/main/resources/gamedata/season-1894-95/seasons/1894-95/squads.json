@@ -3085,7 +3085,7 @@
           "leagueGoals": 12,
           "caps": 2,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'Welsh Cup', 'club': 'chirk'}"
+            "cup-winner"
           ]
         }
       },

@@ -2275,7 +2275,7 @@
       {
         "decade": 1890,
         "origin": "packs",
-        "people": 1079,
+        "people": 1080,
         "firstNames": {
           "Billy": 63,
           "Jack": 59,
@@ -2308,10 +2308,10 @@
           "Peter": 10,
           "Bobby": 9,
           "Dick": 9,
+          "Norman": 9,
           "Reg": 9,
           "Andy": 8,
           "Len": 8,
-          "Norman": 8,
           "Sid": 8,
           "Alfred": 7,
           "Ernest": 7,
@@ -2460,7 +2460,7 @@
           "Yaffer": 1
         },
         "lastNames": {
-          "Smith": 12,
+          "Smith": 13,
           "Watson": 11,
           "Thompson": 9,
           "Brown": 6,
@@ -3229,7 +3229,7 @@
       {
         "decade": 1900,
         "origin": "packs",
-        "people": 721,
+        "people": 722,
         "firstNames": {
           "George": 47,
           "Harry": 34,
@@ -3333,6 +3333,7 @@
           "Chris": 1,
           "Christopher": 1,
           "Cliff": 1,
+          "Clifford": 1,
           "Dan": 1,
           "Denis": 1,
           "Elvet": 1,
@@ -3573,6 +3574,7 @@
           "Connelly": 1,
           "Cook": 1,
           "Cookson": 1,
+          "Coombs": 1,
           "Cope": 1,
           "Corkindale": 1,
           "Cornwell": 1,
@@ -9099,6 +9101,7 @@
       "Cliff Parker",
       "Cliff Price",
       "Cliff Walmsley",
+      "Clifford Coombs",
       "Clifford Heap",
       "Clifford Portwood",
       "Clifford Winter",

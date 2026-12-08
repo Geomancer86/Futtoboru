@@ -1287,11 +1287,11 @@
     "club": "clyde",
     "band": 2,
     "percentileWorld": 64.1,
-    "ground": "barrowfield-park",
+    "ground": "shawfield",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1913-14",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 28500,
     "capacitySource": {
@@ -1521,13 +1521,11 @@
       "fromSeason": "1938-39",
       "confidence": "unverified"
     },
-    "capacity": 25500,
+    "capacity": 31500,
     "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Portman_Road"
       ]
     },
     "floodlights": true,
@@ -1730,13 +1728,11 @@
       "fromSeason": "1938-39",
       "confidence": "unverified"
     },
-    "capacity": 27000,
+    "capacity": 35000,
     "capacitySource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "band": 2,
+      "kind": "sourced",
       "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        "https://en.wikipedia.org/wiki/Gigg_Lane"
       ]
     },
     "floodlights": true,
@@ -2049,11 +2045,11 @@
     "club": "st-mirren",
     "band": 3,
     "percentileWorld": 43.8,
-    "ground": "west-march",
+    "ground": "love-street",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1912-13",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 18500,
     "capacitySource": {

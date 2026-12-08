@@ -139,6 +139,20 @@ public final class GroundHistory {
         return recordGate;
     }
 
+    /**
+     * H03-DATA (D31): the record gate as known on {@code day}: null when the record is dated after it (a 1952 crowd
+     * is no fact yet in an 1893 career on the shared ground record); a null day or an undated record reads as is.
+     */
+    public RecordGate recordGateBy(java.time.LocalDate day) {
+        if (recordGate == null || day == null || recordGate.date() == null || recordGate.date().length() < 4
+                || !recordGate.date().substring(0, 4).matches("\\d{4}")) {
+            return recordGate;
+        }
+        String d = recordGate.date();
+        String today = day.toString(); // yyyy-mm-dd: a shorter yyyy or yyyy-mm date compares by its own length
+        return d.compareTo(today.substring(0, Math.min(d.length(), today.length()))) > 0 ? null : recordGate;
+    }
+
     public Closure closure() {
         return closure;
     }

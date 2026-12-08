@@ -115,7 +115,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1938-10-08",
+      "attendance": 49335,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Craven_Cottage"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Fulham v Millwall, Division Two. Quote: \"On 8 October 1938, 49,335 spectators watched Fulham play Millwall.\"."
+    }
   },
   {
     "id": "darlington-ground",
@@ -157,7 +166,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1935-03-09",
+      "attendance": 73295,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arsenal_Stadium"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Arsenal v Sunderland, First Division. Quote: \"its largest attendance was 73,295 on 9 March 1935 when Arsenal played Sunderland in the First Division\"."
+    }
   },
   {
     "id": "highfield-road-coventry",
@@ -231,7 +249,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1932-02-27",
+      "attendance": 67037,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leeds_Road"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Huddersfield Town v Arsenal, FA Cup 6th round. Quote: \"The record attendance was 67,037 in a 1-0 FA Cup 6th Round defeat against Arsenal on 27 February 1932.\"."
+    }
   },
   {
     "id": "meadow-lane-1910",
@@ -277,7 +304,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1952-12-13",
+      "attendance": 25170,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Millmoor"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Rotherham United v Sheffield United. Quote: \"25,170 Rotherham United v Sheffield United; 13 December 1952\"."
+    }
   },
   {
     "id": "mtk-budapest-ground",
@@ -319,7 +355,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1959-10-17",
+      "attendance": 62634,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ninian_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Wales v England. Quote: \"62,634 (Wales vs England, 17 October 1959)\"."
+    }
   },
   {
     "id": "old-recreation-ground-hanley",
@@ -365,7 +410,16 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1939-03-25",
+      "attendance": 76962,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Old_Trafford"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Wolverhampton Wanderers v Grimsby Town, FA Cup semi-final. Quote: \"on 25 March 1939, 76,962 people watched an FA Cup semi-final between Wolverhampton Wanderers and Grimsby Town.\"."
+    }
   },
   {
     "id": "park-avenue-bradford",
@@ -491,6 +545,15 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1938-03-05",
+      "attendance": 75038,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/White_Hart_Lane"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Tottenham Hotspur v Sunderland, FA Cup 6th round. Quote: \"The record attendance at the ground was 75,038\"."
+    }
   }
 ]

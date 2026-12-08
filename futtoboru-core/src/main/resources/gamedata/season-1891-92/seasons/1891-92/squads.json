@@ -99,7 +99,7 @@
         }
       },
       "donald-gow-1868": {
-        "R": 0.3777,
+        "R": 0.39,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:donald-gow-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
@@ -110,7 +110,7 @@
         }
       },
       "tom-porteous-1865": {
-        "R": 0.7163,
+        "R": 0.6129,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-porteous-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
@@ -134,7 +134,7 @@
         }
       },
       "jimmy-hannah-1868": {
-        "R": 0.8274,
+        "R": 0.815,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
@@ -147,7 +147,7 @@
         }
       },
       "will-gibson-1865": {
-        "R": 0.5607,
+        "R": 0.5271,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:will-gibson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
@@ -158,7 +158,7 @@
         }
       },
       "hughie-wilson-1869": {
-        "R": 0.648,
+        "R": 0.639,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hughie-wilson-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
@@ -169,7 +169,7 @@
         }
       },
       "john-campbell-1869": {
-        "R": 0.9092,
+        "R": 0.911,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer",
@@ -183,7 +183,7 @@
         }
       },
       "jimmy-millar-1871": {
-        "R": 0.8602,
+        "R": 0.863,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
@@ -196,7 +196,7 @@
         }
       },
       "john-scott-1865": {
-        "R": 0.8112,
+        "R": 0.799,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
@@ -209,7 +209,7 @@
         }
       },
       "james-logan-1865": {
-        "R": 0.5467,
+        "R": 0.5526,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-logan-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
@@ -220,7 +220,7 @@
         }
       },
       "david-hannah-1867": {
-        "R": 0.5092,
+        "R": 0.503,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-hannah-1867:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
@@ -231,7 +231,7 @@
         }
       },
       "john-oliver-1865": {
-        "R": 0.4553,
+        "R": 0.274,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-oliver-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
@@ -371,7 +371,7 @@
     },
     "ratings": {
       "david-jardine-1867": {
-        "R": 0.26,
+        "R": 0.2743,
         "confidence": 0.6,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
@@ -389,7 +389,7 @@
         }
       },
       "bob-howarth-1865": {
-        "R": 0.16,
+        "R": 0.1457,
         "confidence": 0.6,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
@@ -425,7 +425,7 @@
         }
       },
       "alex-latta-1867": {
-        "R": 0.7203,
+        "R": 0.7447,
         "confidence": 0.6,
         "roles": [
           "tireless-runner"
@@ -454,7 +454,7 @@
         }
       },
       "edgar-chadwick-1869": {
-        "R": 0.7203,
+        "R": 0.7447,
         "confidence": 0.6,
         "roles": [
           "tireless-runner"
@@ -465,7 +465,7 @@
         }
       },
       "alf-milward-1865": {
-        "R": 0.7876,
+        "R": 0.8107,
         "confidence": 0.6,
         "roles": [
           "tireless-runner"
@@ -582,7 +582,7 @@
     },
     "ratings": {
       "jack-hillman-1871": {
-        "R": 0.5589,
+        "R": 0.51,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hillman-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -593,7 +593,7 @@
         }
       },
       "billy-bowes-1865": {
-        "R": 0.5226,
+        "R": 0.5115,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
@@ -606,7 +606,7 @@
         }
       },
       "jock-espie-1868": {
-        "R": 0.3103,
+        "R": 0.3035,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jock-espie-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -617,7 +617,7 @@
         }
       },
       "hugh-galbraith-1866": {
-        "R": 0.3758,
+        "R": 0.3665,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-galbraith-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -628,7 +628,7 @@
         }
       },
       "william-graham-1865": {
-        "R": 0.294,
+        "R": 0.2875,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-graham-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -639,7 +639,7 @@
         }
       },
       "jimmy-hill-1865": {
-        "R": 0.4083,
+        "R": 0.3995,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-hill-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -650,7 +650,7 @@
         }
       },
       "robert-haresnape-1866": {
-        "R": 0.3482,
+        "R": 0.3417,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-haresnape-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -661,7 +661,7 @@
         }
       },
       "william-jeffrey-1865": {
-        "R": 0.2514,
+        "R": 0.2856,
         "confidence": 0.56,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-jeffrey-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -683,7 +683,7 @@
         }
       },
       "sandy-lang-1865": {
-        "R": 0.8136,
+        "R": 0.8256,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:sandy-lang-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -718,7 +718,7 @@
         }
       },
       "alexander-mclardie-1865": {
-        "R": 0.7021,
+        "R": 0.6715,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
@@ -731,10 +731,9 @@
         }
       },
       "tom-nicol-1870": {
-        "R": 0.8328,
+        "R": 0.8315,
         "confidence": 0.8,
         "roles": [
-          "prolific-scorer",
           "tireless-runner"
         ],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-nicol-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -745,7 +744,7 @@
         }
       },
       "walter-place-1865": {
-        "R": 0.2745,
+        "R": 0.2679,
         "confidence": 0.64,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-place-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -767,7 +766,7 @@
         }
       },
       "alec-stewart-1865": {
-        "R": 0.245,
+        "R": 0.2395,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alec-stewart-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -778,7 +777,7 @@
         }
       },
       "john-walker-1865": {
-        "R": 0.4751,
+        "R": 0.4789,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-walker-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
@@ -929,7 +928,7 @@
     },
     "ratings": {
       "ike-brookes-1865": {
-        "R": 0.3118,
+        "R": 0.31,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ike-brookes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -940,7 +939,7 @@
         }
       },
       "bill-rowley-1863": {
-        "R": 0.6922,
+        "R": 0.63,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-rowley-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -951,7 +950,7 @@
         }
       },
       "george-bateman-1865": {
-        "R": 0.2408,
+        "R": 0.2633,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-bateman-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -962,7 +961,7 @@
         }
       },
       "tommy-clare-1865": {
-        "R": 0.6546,
+        "R": 0.6833,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-clare-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -973,7 +972,7 @@
         }
       },
       "jesse-stanley-1865": {
-        "R": 0.266,
+        "R": 0.274,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jesse-stanley-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -984,7 +983,7 @@
         }
       },
       "alf-underwood-1869": {
-        "R": 0.6546,
+        "R": 0.6833,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-underwood-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -1065,7 +1064,7 @@
         }
       },
       "tommy-arthern-1865": {
-        "R": 0.3604,
+        "R": 0.3373,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-arthern-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -1076,7 +1075,7 @@
         }
       },
       "lewis-ballham-1864": {
-        "R": 0.4618,
+        "R": 0.4491,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:lewis-ballham-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -1087,7 +1086,7 @@
         }
       },
       "john-cameron-1865": {
-        "R": 0.5502,
+        "R": 0.52,
         "confidence": 0.72,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-cameron-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -1098,7 +1097,7 @@
         }
       },
       "billy-dunn-1865": {
-        "R": 0.4047,
+        "R": 0.3931,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
@@ -1111,7 +1110,7 @@
         }
       },
       "ted-evans-1865": {
-        "R": 0.4863,
+        "R": 0.4731,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ted-evans-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -1122,7 +1121,7 @@
         }
       },
       "billy-forrester-1865": {
-        "R": 0.3604,
+        "R": 0.3373,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-forrester-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -1133,7 +1132,7 @@
         }
       },
       "billy-fraser-1865": {
-        "R": 0.3387,
+        "R": 0.3187,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-fraser-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -1144,7 +1143,7 @@
         }
       },
       "willie-naughton-1870": {
-        "R": 0.3394,
+        "R": 0.3291,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:willie-naughton-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -1155,7 +1154,7 @@
         }
       },
       "joe-schofield-1865": {
-        "R": 0.7312,
+        "R": 0.6651,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-schofield-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -1166,7 +1165,7 @@
         }
       },
       "john-tunnicliffe-1865": {
-        "R": 0.3387,
+        "R": 0.3187,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-tunnicliffe-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
@@ -1177,7 +1176,7 @@
         }
       },
       "wilmot-turner-1865": {
-        "R": 0.5843,
+        "R": 0.5531,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
@@ -1275,7 +1274,7 @@
     },
     "ratings": {
       "dennis-hodgetts-1863": {
-        "R": 0.7394,
+        "R": 0.726,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
@@ -1288,7 +1287,7 @@
         }
       },
       "billy-dickson-1866": {
-        "R": 0.8256,
+        "R": 0.8129,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
@@ -1301,7 +1300,7 @@
         }
       },
       "jimmy-warner-1865": {
-        "R": 0.3367,
+        "R": 0.31,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Jimmy_Warner",
@@ -1312,7 +1311,7 @@
         }
       },
       "gershom-cox-1863": {
-        "R": 0.5623,
+        "R": 0.55,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Gershom_Cox",
@@ -1435,7 +1434,7 @@
     },
     "ratings": {
       "bob-roberts-1859": {
-        "R": 0.538,
+        "R": 0.494,
         "confidence": 0.72,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)",
@@ -2069,7 +2068,7 @@
     },
     "ratings": {
       "jack-robinson-1870": {
-        "R": 0.5589,
+        "R": 0.71,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1870)",
@@ -2080,7 +2079,7 @@
         }
       },
       "john-goodall-1863": {
-        "R": 0.5717,
+        "R": 0.705,
         "confidence": 0.7,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/John_Goodall",
@@ -2704,7 +2703,7 @@
     },
     "ratings": {
       "chris-charsley-1864": {
-        "R": 0.2478,
+        "R": 0.23,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:chris-charsley-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2715,7 +2714,7 @@
         }
       },
       "george-hollis-1869": {
-        "R": 0.4256,
+        "R": 0.39,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-hollis-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2737,7 +2736,7 @@
         }
       },
       "tom-bayley-1868": {
-        "R": 0.7854,
+        "R": 0.8056,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-bayley-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2748,7 +2747,7 @@
         }
       },
       "fred-speller-1863": {
-        "R": 0.9085,
+        "R": 0.9122,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-speller-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2759,7 +2758,7 @@
         }
       },
       "bill-taylor-1865": {
-        "R": 0.2931,
+        "R": 0.3256,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-taylor-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2820,7 +2819,7 @@
         }
       },
       "fred-allen-1865": {
-        "R": 0.453,
+        "R": 0.4508,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-allen-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2831,7 +2830,7 @@
         }
       },
       "walter-brown-1865": {
-        "R": 0.5706,
+        "R": 0.566,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-brown-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2842,7 +2841,7 @@
         }
       },
       "edward-burton-1865": {
-        "R": 0.4948,
+        "R": 0.4932,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:edward-burton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2853,7 +2852,7 @@
         }
       },
       "len-curryer-1865": {
-        "R": 0.4694,
+        "R": 0.4676,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:len-curryer-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2864,7 +2863,7 @@
         }
       },
       "jack-hallam-1865": {
-        "R": 0.8573,
+        "R": 0.858,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
@@ -2877,7 +2876,7 @@
         }
       },
       "tommy-hands-1870": {
-        "R": 0.5308,
+        "R": 0.538,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
@@ -2890,7 +2889,7 @@
         }
       },
       "wilbert-harrison-1865": {
-        "R": 0.5462,
+        "R": 0.5452,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:wilbert-harrison-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2901,7 +2900,7 @@
         }
       },
       "arthur-millard-1865": {
-        "R": 0.4856,
+        "R": 0.482,
         "confidence": 0.32,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-millard-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2912,7 +2911,7 @@
         }
       },
       "harry-morris-1866": {
-        "R": 0.3186,
+        "R": 0.314,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-morris-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2923,7 +2922,7 @@
         }
       },
       "billy-pratt-1865": {
-        "R": 0.4948,
+        "R": 0.4932,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-pratt-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2934,7 +2933,7 @@
         }
       },
       "george-short-1866": {
-        "R": 0.4948,
+        "R": 0.4932,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-short-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2945,7 +2944,7 @@
         }
       },
       "billy-walton-1865": {
-        "R": 0.6451,
+        "R": 0.634,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-walton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -2956,7 +2955,7 @@
         }
       },
       "fred-wheldon-1869": {
-        "R": 0.9063,
+        "R": 0.906,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer",
@@ -2970,7 +2969,7 @@
         }
       },
       "frederick-wilkes-1865": {
-        "R": 0.4578,
+        "R": 0.454,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frederick-wilkes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
@@ -3066,7 +3065,7 @@
     },
     "ratings": {
       "william-douglas-1865": {
-        "R": 0.7811,
+        "R": 0.79,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-douglas-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
@@ -3077,7 +3076,7 @@
         }
       },
       "john-milne-1865": {
-        "R": 0.5384,
+        "R": 0.509,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-milne-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
@@ -3088,7 +3087,7 @@
         }
       },
       "david-robson-1865": {
-        "R": 0.4256,
+        "R": 0.6033,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-robson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
@@ -3099,7 +3098,7 @@
         }
       },
       "danny-whittle-1865": {
-        "R": 0.3811,
+        "R": 0.4129,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:danny-whittle-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
@@ -3110,7 +3109,7 @@
         }
       },
       "alec-boggie-1865": {
-        "R": 0.6853,
+        "R": 0.653,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alec-boggie-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
@@ -3121,7 +3120,7 @@
         }
       },
       "william-hopkins-1865": {
-        "R": 0.2544,
+        "R": 0.2386,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-hopkins-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
@@ -3143,7 +3142,7 @@
         }
       },
       "hugh-morris-1865": {
-        "R": 0.8159,
+        "R": 0.797,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
@@ -3156,7 +3155,7 @@
         }
       },
       "robert-robinson-1865": {
-        "R": 0.4544,
+        "R": 0.4334,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-robinson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
@@ -3167,7 +3166,7 @@
         }
       },
       "bob-milarvie-1864": {
-        "R": 0.3914,
+        "R": 0.381,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-milarvie-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",

@@ -86,7 +86,8 @@ public class ClubDetailScreenTable extends VisTable {
                     club.getClubBalance().signum() < 0 ? "state.negative" : null);
         }
         VisTable stadiumCard = ClubFacts.stadiumCard(club, currentGame.getCurrentClub(),
-                game.getSession().database() == null ? null : game.getSession().database().getGameData());
+                game.getSession().database() == null ? null : game.getSession().database().getGameData(),
+                currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate());
         VisTable story = ClubFacts.stadiumStory(club);
 
         VisTable details = Cards.card();

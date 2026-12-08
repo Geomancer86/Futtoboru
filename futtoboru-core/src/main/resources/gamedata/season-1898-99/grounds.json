@@ -221,7 +221,7 @@
       "https://en.wikipedia.org/wiki/Sunderland_A.F.C.",
       "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
     ],
-    "notes": "R-80: first event an Olympic Games and band contest 12 August 1898; formally opened 10 September 1898 by the Marquess of Londonderry; first match a friendly v Liverpool (1-0, Jim Leslie scored the first goal). Club-owned (bought; rent was payable only until the house was built, no amount given). Wooden stands built in three months; Clock Stand 32 steps, no seats. Designed for 60,000; the page says capacity had risen to 50,000 by 1913 (the figure staged, as the page's own wording). Roker End concreted 1912. No pre-1914 record given (75,118 in 1933 is later). Coordinates 54.9213, -1.3755. R-179: venue of 4 matches of the 1966 World Cup: Italy 2-0 Chile (13 July, 27,199); Soviet Union 1-0 Italy (16 July, 27,793); Soviet Union 2-1 Chile (20 July, 16,027); Soviet Union 2-1 Hungary (23 July, 26,844). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages.",
+    "notes": "R-80: first event an Olympic Games and band contest 12 August 1898; formally opened 10 September 1898 by the Marquess of Londonderry; first match a friendly v Liverpool (1-0, Jim Leslie scored the first goal). Club-owned (bought; rent was payable only until the house was built, no amount given). Wooden stands built in three months; Clock Stand 32 steps, no seats. Designed for 60,000; the page says capacity had risen to 50,000 by 1913 (the figure staged, as the page's own wording). Roker End concreted 1912. No pre-1914 record given (75,118 in 1933 is later). Coordinates 54.9213, -1.3755. R-179: venue of 4 matches of the 1966 World Cup: Italy 2-0 Chile (13 July, 27,199); Soviet Union 1-0 Italy (16 July, 27,793); Soviet Union 2-1 Chile (20 July, 16,027); Soviet Union 2-1 Hungary (23 July, 26,844). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages. | H03-DATA: 'The capacity of Roker Park during the World Cup was 40,310.' (1966, RP-H03B verified) = the 1965 step already held.",
     "capacityHistory": [
       {
         "from": 1965,
@@ -231,7 +231,16 @@
           "https://en.wikipedia.org/wiki/Roker_Park"
         ]
       }
-    ]
+    ],
+    "recordGate": {
+      "date": "1933-03-04",
+      "attendance": 75118,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Roker_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Sunderland v Derby County, FA Cup. Quote: \"the 1932-33 FA Cup match on 4 March 1933 attracting a record crowd of 75,118.\"."
+    }
   },
   {
     "id": "royal-artillery-portsmouth-ground",
