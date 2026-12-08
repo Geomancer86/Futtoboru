@@ -256,14 +256,21 @@ public final class AiTactics {
         TeamShape bestShape = keepBase ? base.getShape()
                 : com.rndmodgames.futtoboru.engine.tactics.TacticEra.usualShape(season, country);
         double bestOverall = -1;
+        // GP-05a: a shape with a clearly losing record is dropped while another is on offer (placeholder, D30);
+        // FIX-SCOT88 (D31): when every shape of the day is losing (one era shape, a 1889 side that loses) none is
+        // dropped, else no shape was picked and the side took the field with no men
+        List<TeamShape> offered = new ArrayList<>();
+        List<TeamShape> notLosing = new ArrayList<>();
         for (TeamShape shape : TeamShape.values()) {
             if (!(keepBase && shape == base.getShape()) && !reshapeCandidate(shape, season, country)) {
                 continue; // ERA-25 / TAC65-04: not a shape of the day for a committee
             }
-            // GP-05a: a shape with a clearly losing record is dropped while another is on offer (placeholder, D30)
-            if (com.rndmodgames.futtoboru.engine.report.ShapeRecords.losing(game, club, shape)) {
-                continue;
+            offered.add(shape);
+            if (!com.rndmodgames.futtoboru.engine.report.ShapeRecords.losing(game, club, shape)) {
+                notLosing.add(shape);
             }
+        }
+        for (TeamShape shape : notLosing.isEmpty() ? offered : notLosing) {
             TeamSheet sheet = TeamSelector.pick(club.getId(), shape, base.legacyStyle(), fit, form);
             double overall = TeamStrength.of(sheet, squad).overall();
             if (keepBase && shape == base.getShape()) {
