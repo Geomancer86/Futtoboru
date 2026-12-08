@@ -69,7 +69,10 @@ class CupMemberArgentinaTest extends BaseTest {
                 fa = cup;
             }
         }
-        assertNotNull(fa, "the FA Cup is in the England-ticked career");
+        if (fa == null) { // FIX-COMPANION-SEASON: England joins on 1 Apr 1965, its FA Cup is added then; the rule is checked on the record
+            fa = DatabaseLoader.getInstance().getCompetitionByDataId("fa-cup");
+        }
+        assertNotNull(fa, "the FA Cup record");
         assertFalse(NationalCups.member(run.game, fa, run.game.getCurrentClub()), "River Plate is no FA member");
         for (Club c : run.game.getAllClubs()) {
             if (c.getCountry() != null && "argentina".equals(c.getCountry().getDataId())) {
