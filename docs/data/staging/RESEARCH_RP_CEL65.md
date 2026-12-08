@@ -20,3 +20,8 @@ Name-only against staging as above. Pack fillers (Brand, Smith, Wilson, Knox, Mi
 
 ## Searched, nothing new
 Wikipedia 1965-66 ECWC (first-round scorers Lennox, Hughes, Johnstone only); Wikipedia 1965-66 Celtic season (no player names); 11v11 (search only, no Celtic XI); Fallon Celtic Star profile (no 1965-66 matches). Dead (not retried): Wikipedia John_Fallon_(footballer,_born_1940) 404; celticquicknews.co.uk 404; football50.co.uk/?p=1039 (spam page); therangersarchives rangers-v-celtic-2-april-1966 404; thecelticwiki 403 (brief). Search snippets naming Fallon/Divers/Dundee United XI came from unfetched pages: not used as evidence.
+
+## Fold (RP-CEL65, 2026-12-08)
+- `incoming/RP-CEL65/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/squads_1965-66_RP-CEL65.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
