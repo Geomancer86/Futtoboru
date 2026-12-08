@@ -125,14 +125,36 @@ final class MonthView {
         VisTable card = new VisTable();
         card.top().left();
         boolean any = false;
+        // POL-28: where today falls among this month's fixtures (the line between played and unplayed)
+        LocalDate today = save != null && save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
+        List<LocalDate> rowDates = new java.util.ArrayList<>();
+        List<Boolean> rowPlayed = new java.util.ArrayList<>();
+        YearMonth shown = null;
+        for (CalendarData.Cell cell : cells) {
+            if (cell.inMonth()) {
+                shown = YearMonth.from(cell.date());
+                for (CalendarData.Entry entry : cell.entries()) {
+                    if (entry.match() != null) {
+                        rowDates.add(cell.date());
+                        rowPlayed.add(entry.played());
+                    }
+                }
+            }
+        }
+        int todayAt = shown == null ? -1 : todayIndex(rowDates, rowPlayed, today, shown);
+        int rows = 0;
         for (CalendarData.Cell cell : cells) {
             if (!cell.inMonth()) {
                 continue;
             }
             for (CalendarData.Entry entry : cell.entries()) {
                 if (entry.match() != null) {
-                    card.add(fixtureRow(cell.date(), entry, save, onMatch)).growX().padBottom(UiTheme.space("xs"))
-                            .row();
+                    if (rows == todayAt) {
+                        card.add(todayLine(today)).growX().padBottom(UiTheme.space("xs")).row();
+                    }
+                    rows++;
+                    card.add(fixtureRow(cell.date(), entry, save, onMatch)).growX().fillY().padBottom(UiTheme.space("xs"))
+                            .minHeight(UiTheme.size("fixtures.row.min.h")).row();
                     any = true;
                 } else if (entry.kind() == CalendarData.Kind.TRANSFER_DEADLINE) { // POL-05: the deadline and its why
                     VisLabel why = new WrapLabel(longText(entry), UiTheme.style("label.small"));
@@ -144,6 +166,9 @@ final class MonthView {
                     any = true;
                 }
             }
+        }
+        if (rows > 0 && rows == todayAt) {
+            card.add(todayLine(today)).growX().padBottom(UiTheme.space("xs")).row();
         }
         if (!any) {
             VisLabel none = new WrapLabel(text("calendar_upcoming_none"), UiTheme.style("label.small"));
@@ -567,8 +592,8 @@ final class MonthView {
             return card;
         }
         for (CalendarData.Dated dated : next) {
-            card.add(fixtureRow(dated.date(), dated.entry(), save, onMatch)).growX().padBottom(UiTheme.space("xs"))
-                    .row();
+            card.add(fixtureRow(dated.date(), dated.entry(), save, onMatch)).growX().fillY().padBottom(UiTheme.space("xs"))
+                    .minHeight(UiTheme.size("fixtures.row.min.h")).row();
         }
         return card;
     }
@@ -578,6 +603,10 @@ final class MonthView {
         VisTable row = new VisTable();
         row.add(strip(CalendarData.colorToken(entry.kind()))).width(UiTheme.size("calendar.strip.w")).growY()
                 .padRight(UiTheme.space("xs"));
+        boolean plain = plainFixture(entry); // POL-28: the side as its own mark, the opponent after it
+        if (plain) {
+            row.add(sideMark(entry)).width(UiTheme.size("fixtures.mark.w")).top().padRight(UiTheme.space("xs"));
+        }
         VisTable lines = new VisTable();
         lines.defaults().left();
         String day = LanguageModLoader.format("calendar_upcoming_date",
@@ -586,7 +615,7 @@ final class MonthView {
         VisLabel when = new WrapLabel(day + "  " + text(kindKey(entry.kind())), UiTheme.style("label.small"));
         when.setColor(UiTheme.color(CalendarData.colorToken(entry.kind())));
         lines.add(when).left().row();
-        VisLabel who = new WrapLabel(shortText(entry));
+        VisLabel who = new WrapLabel(plain ? opponentText(entry) : shortText(entry));
         who.setEllipsis(true);
         who.setColor(lineColor(entry));
         lines.add(who).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
@@ -605,6 +634,7 @@ final class MonthView {
         state.setEllipsis(true);
         lines.add(state).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none")).row();
         row.add(lines).growX().minWidth(UiTheme.space("none"));
+        row.padTop(UiTheme.space("xxs")).padBottom(UiTheme.space("xxs"));
         UiTooltips.tipText(row, longText(entry));
         if (entry.match() != null && onMatch != null) {
             row.setTouchable(Touchable.enabled);
@@ -616,6 +646,64 @@ final class MonthView {
             });
         }
         return row;
+    }
+
+    /** POL-28: the name of the home / away mark of a fixture row (tests) */
+    static final String SIDE_MARK = "fixtures.side.mark";
+    /** POL-28: the name of the "today" line between the played and the unplayed fixtures (tests) */
+    static final String TODAY_LINE = "fixtures.today.line";
+
+    /** POL-28: a match with a side to name (a league, cup or friendly match; not a trial or a letter) */
+    static boolean plainFixture(CalendarData.Entry entry) {
+        return entry.match() != null && !isLetter(entry) && entry.kind() != CalendarData.Kind.TRIAL_MATCH
+                && entry.kind() != CalendarData.Kind.DRAW;
+    }
+
+    /** POL-28: "Bury", and for a played match "Bury 2-1" (the side is the mark's) */
+    static String opponentText(CalendarData.Entry entry) {
+        String who = opponent(entry);
+        return entry.played() ? FriendlyArranger.fill(text("calendar_result"), who, entry.own(), entry.other()) : who;
+    }
+
+    /** POL-28: "H" (at home) or "A" (away) in its own column, the period word on hover */
+    private static VisLabel sideMark(CalendarData.Entry entry) {
+        VisLabel mark = new WrapLabel(side(entry), UiTheme.style("label.small"));
+        mark.setName(SIDE_MARK);
+        mark.setColor(UiTheme.color(entry.home() ? "text.heading" : "text.secondary"));
+        UiTooltips.tipText(mark, text(entry.home() ? "pol28_at_home" : "pol28_away"));
+        return mark;
+    }
+
+    /**
+     * POL-28: where the "today" line goes among the rows of a month: before the first row not played yet (or dated
+     * today or later), after the last when every row is played; -1 when the month does not hold today.
+     *
+     * @param dates  the rows' days, in order
+     * @param played whether each row is played
+     */
+    static int todayIndex(List<LocalDate> dates, List<Boolean> played, LocalDate today, YearMonth month) {
+        if (today == null || !YearMonth.from(today).equals(month)) {
+            return -1;
+        }
+        for (int i = 0; i < dates.size(); i++) {
+            if (!played.get(i) || dates.get(i).isAfter(today)) {
+                return i;
+            }
+        }
+        return dates.size();
+    }
+
+    /** POL-28: the line between the played and the unplayed fixtures: today's date over a rule */
+    static VisTable todayLine(LocalDate today) {
+        VisTable line = new VisTable();
+        line.setName(TODAY_LINE);
+        VisLabel label = new WrapLabel(FriendlyArranger.fill(text("pol28_today"), GameFormat.mediumDate(today)),
+                UiTheme.style("label.small"));
+        label.setColor(UiTheme.color("accent"));
+        line.add(strip("accent")).height(UiTheme.size("calendar.strip.w")).growX().padRight(UiTheme.space("xs"));
+        line.add(label);
+        line.add(strip("accent")).height(UiTheme.size("calendar.strip.w")).growX().padLeft(UiTheme.space("xs"));
+        return line;
     }
 
     /** POL-KICKOFF-LIGHT: the name of the small "late light" mark on a day or a fixture row */
