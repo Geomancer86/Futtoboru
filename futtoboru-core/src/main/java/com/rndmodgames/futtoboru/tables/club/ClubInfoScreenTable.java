@@ -95,7 +95,8 @@ public class ClubInfoScreenTable extends VisTable {
                 trainer == null ? LanguageModLoader.getValue("club_post_vacant") : fullName(trainer),
                 trainer == null ? "status.vacant" : null);
 
-        VisTable stadiumCard = ClubFacts.stadiumCard(club);
+        VisTable stadiumCard = ClubFacts.stadiumCard(club, club,
+                game.getSession().database() == null ? null : game.getSession().database().getGameData());
         if (stadiumCard != null) {
             this.add(clubCard).top().left().growX().uniformX().fillY().pad(gap);
             this.add(stadiumCard).top().left().growX().uniformX().fillY().pad(gap);

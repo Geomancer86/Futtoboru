@@ -542,6 +542,8 @@ public class GameData {
         spec("ground", "id", "str!", "name", "str!", "opened", "int", "capacity", "int", "value", "num",
                 "description", "str", "landValue", "num", "ownedByClub", "bool", "annualRent", "num",
                 "sources", "strs!", "notes", "str",
+                // HON-a (D82 Q-7): the figures that are game estimates (capacity, value, landValue, annualRent)
+                "estimates", "strs",
                 // GRD-01 (D61 F4): a ground through time (docs/DATA_MODEL.md); all optional
                 "capacityHistory", "list:ground_capacity", "works", "list:ground_work", "recordGate", "obj:ground_record",
                 "closed", "obj:ground_closed", "floodlights", "obj:ground_floodlights");
