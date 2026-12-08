@@ -2,38 +2,36 @@
   {
     "standing": "league",
     "professionalShare": 0.85,
-    "seasonWageMin": 34,
-    "seasonWageMax": 170,
-    "summerWageMin": 17,
-    "summerWageMax": 34,
+    "seasonWageMin": 20,
+    "seasonWageMax": 100,
+    "summerWageMin": 10,
+    "summerWageMax": 20,
     "summerPayShare": 0.5,
-    "amateurExpenses": 3.4,
+    "amateurExpenses": 2,
     "minimumSquad": 16,
     "squadSize": 20,
     "confidence": "placeholder",
     "sources": [
-      "core/exchange_rates.json gold-premium-argentina-1891-01-01 (Williams 1920, p.138)",
       "https://spartacus-educational.com/Fwages.htm"
     ],
-    "notes": "H-13b (D82): Argentina 1891; units are the engine's (pence of an engine pound, shillings a week; BookMoney turns them into m$n at the era rate currencyPerPound 11.45 = 5.04 gold pesos a pound x 2.2727 paper per gold peso, the 1899 parity). NO SOURCED CLUB FIGURE: no Argentine 1891 ticket price, socio dues, gate, rent or wage is staged (searched: proposed/economy_R-ARG-GOLD.json, amateurismo_R-ARG-GOLD.json, RESEARCH_R_ARG_GOLD.md, RESEARCH_RP_31.md, RESEARCH_RP_31B.md, era_money_R-411/413/415/418.json, grounds.json, club histories, and a grep of staging for $/pesos/m$n/cuota/socios/dues/entrada/alquiler with 189x). Every money figure is a PLACEHOLDER (D30): the English 1892-93 record (the pack's old values) x 1.7035 (= 5.04 x 3.87 / 11.45), so the English money reads in m$n at the year's printed market rate of 3.87 paper pesos per gold peso (Williams 1920, annual average gold premium 287 per cent, core/exchange_rates.json gold-premium-argentina-1891-01-01 (Williams 1920, p.138), medium) instead of the engine's 1899 parity; ratios, shares, chances and crowd sizes are unchanged. Reads: amateur expenses 3.4 shillings = about 1.95 m$n a week; season wage band 34-170 shillings = about 19.5-97.3 m$n a week.. Not decided here: the engine's 11.45 and Williams' 3.87 disagree (about 19.5 m$n a pound against 11.45); both are kept."
+    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds. FX-ARG (D82): these are the plain inherited English values again (H-13b's x scale is gone); the market rate now comes from the dated exchange rows of core/exchange_rates.json (fx-ars-mn-1891-01-01 = 5.04 gold pesos a pound x Williams' printed gold premium), which BookMoney reads from the table's first row."
   },
   {
     "standing": "other",
     "professionalShare": 0.5,
-    "seasonWageMin": 9,
-    "seasonWageMax": 43,
-    "summerWageMin": 3,
-    "summerWageMax": 17,
+    "seasonWageMin": 5,
+    "seasonWageMax": 25,
+    "summerWageMin": 2,
+    "summerWageMax": 10,
     "summerPayShare": 0.25,
-    "amateurExpenses": 3.4,
+    "amateurExpenses": 2,
     "minimumSquad": 12,
     "squadSize": 16,
     "confidence": "placeholder",
     "sources": [
-      "core/exchange_rates.json gold-premium-argentina-1891-01-01 (Williams 1920, p.138)",
       "https://bluecorrespondent.co.uk/1888-89/august1888.html"
     ],
-    "notes": "H-13b (D82): Argentina 1891; units are the engine's (pence of an engine pound, shillings a week; BookMoney turns them into m$n at the era rate currencyPerPound 11.45 = 5.04 gold pesos a pound x 2.2727 paper per gold peso, the 1899 parity). NO SOURCED CLUB FIGURE: no Argentine 1891 ticket price, socio dues, gate, rent or wage is staged (searched: proposed/economy_R-ARG-GOLD.json, amateurismo_R-ARG-GOLD.json, RESEARCH_R_ARG_GOLD.md, RESEARCH_RP_31.md, RESEARCH_RP_31B.md, era_money_R-411/413/415/418.json, grounds.json, club histories, and a grep of staging for $/pesos/m$n/cuota/socios/dues/entrada/alquiler with 189x). Every money figure is a PLACEHOLDER (D30): the English 1892-93 record (the pack's old values) x 1.7035 (= 5.04 x 3.87 / 11.45), so the English money reads in m$n at the year's printed market rate of 3.87 paper pesos per gold peso (Williams 1920, annual average gold premium 287 per cent, core/exchange_rates.json gold-premium-argentina-1891-01-01 (Williams 1920, p.138), medium) instead of the engine's 1899 parity; ratios, shares, chances and crowd sizes are unchanged. Reads: amateur expenses 3.4 shillings = about 1.95 m$n a week; season wage band 9-43 shillings = about 5.2-24.6 m$n a week.. Not decided here: the engine's 11.45 and Williams' 3.87 disagree (about 19.5 m$n a pound against 11.45); both are kept."
+    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds. FX-ARG (D82): these are the plain inherited English values again (H-13b's x scale is gone); the market rate now comes from the dated exchange rows of core/exchange_rates.json (fx-ars-mn-1891-01-01 = 5.04 gold pesos a pound x Williams' printed gold premium), which BookMoney reads from the table's first row."
   },
   {
     "standing": "amateur",
@@ -50,15 +48,14 @@
     "summerWageMin": 0,
     "summerWageMax": 0,
     "summerPayShare": 0,
-    "amateurExpenses": 3.4,
+    "amateurExpenses": 2,
     "minimumSquad": 16,
     "squadSize": 20,
     "confidence": "placeholder",
     "sources": [
-      "core/exchange_rates.json gold-premium-argentina-1891-01-01 (Williams 1920, p.138)",
-      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
-      "https://www.rsssf.org/tablesa/arg1891.html"
+      "https://www.rsssf.org/tablesa/arg1891.html",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "notes": "H-13b (D82): Argentina 1891; units are the engine's (pence of an engine pound, shillings a week; BookMoney turns them into m$n at the era rate currencyPerPound 11.45 = 5.04 gold pesos a pound x 2.2727 paper per gold peso, the 1899 parity). NO SOURCED CLUB FIGURE: no Argentine 1891 ticket price, socio dues, gate, rent or wage is staged (searched: proposed/economy_R-ARG-GOLD.json, amateurismo_R-ARG-GOLD.json, RESEARCH_R_ARG_GOLD.md, RESEARCH_RP_31.md, RESEARCH_RP_31B.md, era_money_R-411/413/415/418.json, grounds.json, club histories, and a grep of staging for $/pesos/m$n/cuota/socios/dues/entrada/alquiler with 189x). Every money figure is a PLACEHOLDER (D30): the English 1892-93 record (the pack's old values) x 1.7035 (= 5.04 x 3.87 / 11.45), so the English money reads in m$n at the year's printed market rate of 3.87 paper pesos per gold peso (Williams 1920, annual average gold premium 287 per cent, core/exchange_rates.json gold-premium-argentina-1891-01-01 (Williams 1920, p.138), medium) instead of the engine's 1899 parity; ratios, shares, chances and crowd sizes are unchanged. Reads: amateur expenses 3.4 shillings = about 1.95 m$n a week; season wage band 0-0 shillings = about 0.0-0.0 m$n a week. The league was amateur: its clubs pay no wage (strict amateur, D71: expenses only; the wage fields stay 0). No under-the-table lever is modelled in this pack's contracts.. Not decided here: the engine's 11.45 and Williams' 3.87 disagree (about 19.5 m$n a pound against 11.45); both are kept."
+    "notes": "ARG-PLAY-7: no 1891 Argentine money is staged; the PACK-AR93 placeholders (English 1892-93 values, D30) carried to 1891, in the game's pounds. The 1891 league was amateur (its body, authorities.json argentine-association-football-league-1891): its five clubs pay no wage. Squad sizes are placeholders (D30): sixteen men at least."
   }
 ]

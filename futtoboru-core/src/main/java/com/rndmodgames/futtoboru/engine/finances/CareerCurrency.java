@@ -228,7 +228,7 @@ public final class CareerCurrency {
         if (currency == null || !amount.currency().equals(clubMoney(day))) {
             return null;
         }
-        // FIX-ARG-WAGES: once the money's dated table has started (m$n from 1930) the line is the sum at the day's
+        // FIX-ARG-WAGES: once the money's dated table has started (m$n from 1881, FX-ARG) the line is the sum at the day's
         // exchange rate; before it (1891/1893) the era rate and the gold premium, as ARG-PLAY-4 had it
         BigDecimal dated = BookMoney.tableRate(club(), day);
         if (dated != null) {

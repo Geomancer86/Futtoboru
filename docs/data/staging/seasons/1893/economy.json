@@ -1,83 +1,80 @@
 [
   {
     "standing": "league",
-    "startingBalance": 428,
-    "leagueAdmissionPence": 8.56,
-    "cupAdmissionPence": 5.7,
-    "friendlyAdmissionPence": 4.28,
+    "startingBalance": 300,
+    "leagueAdmissionPence": 6,
+    "cupAdmissionPence": 4,
+    "friendlyAdmissionPence": 3,
     "friendlyCrowd": 0.3,
     "friendlyCrowdMax": 5000,
-    "subscriptions": 57,
+    "subscriptions": 40,
     "overheads": 1.0,
     "friendlyChance": 0.7,
-    "friendlyGuarantee": 86,
+    "friendlyGuarantee": 60,
     "friendlyGateShare": 0.5,
     "admissionSteps": [
-      2.85,
-      4.28,
-      5.7,
-      8.56
+      2,
+      3,
+      4,
+      6
     ],
     "confidence": "placeholder",
     "sources": [
-      "core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138)",
       "https://www.grahamscambler.com/the-social-institution-of-football-2-tv-and-wage-inflation/",
       "https://www.northumbria.ac.uk/-/media/corporate-website/documents/pdfs/departments/humanities/history/history-research/ug-dissertations/oliver-white-the-football-league-and-the-game-it-made.ashx"
     ],
-    "notes": "H-13b (D82): Argentina 1893; units are the engine's (pence of an engine pound, shillings a week; BookMoney turns them into m$n at the era rate currencyPerPound 11.45 = 5.04 gold pesos a pound x 2.2727 paper per gold peso, the 1899 parity). NO SOURCED CLUB FIGURE: no Argentine 1893 ticket price, socio dues, gate, rent or wage is staged (searched: proposed/economy_R-ARG-GOLD.json, amateurismo_R-ARG-GOLD.json, RESEARCH_R_ARG_GOLD.md, RESEARCH_RP_31.md, RESEARCH_RP_31B.md, era_money_R-411/413/415/418.json, grounds.json, club histories, and a grep of staging for $/pesos/m$n/cuota/socios/dues/entrada/alquiler with 189x). Every money figure is a PLACEHOLDER (D30): the English 1892-93 record (the pack's old values) x 1.4262 (= 5.04 x 3.24 / 11.45), so the English money reads in m$n at the year's printed market rate of 3.24 paper pesos per gold peso (Williams 1920, annual average gold premium 224 per cent, core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138), medium) instead of the engine's 1899 parity; ratios, shares, chances and crowd sizes are unchanged. Reads: League admission 8.56 pence = about 0.41 m$n, starting balance 428 pounds = about 4,901 m$n.. Not decided here: the engine's 11.45 and Williams' 3.24 disagree (about 16.3 m$n a pound against 11.45); both are kept."
+    "notes": "PACK-AR93: no 1893 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds. 1892-93: no staged money row; every field inherited (see provenance). FX-ARG (D82): plain inherited English values (H-13b's x scale is gone); the market rate comes from the dated exchange rows of core/exchange_rates.json (fx-ars-mn-1893-01-01 = 5.04 gold pesos a pound x Williams' printed gold premium 3.24)."
   },
   {
     "standing": "other",
-    "startingBalance": 71,
-    "leagueAdmissionPence": 4.28,
-    "cupAdmissionPence": 4.28,
-    "friendlyAdmissionPence": 4.28,
+    "startingBalance": 50,
+    "leagueAdmissionPence": 3,
+    "cupAdmissionPence": 3,
+    "friendlyAdmissionPence": 3,
     "friendlyCrowd": 0.6,
     "friendlyCrowdMax": 1500,
-    "subscriptions": 86,
+    "subscriptions": 60,
     "overheads": 0.25,
     "friendlyChance": 0.85,
-    "friendlyGuarantee": 29,
+    "friendlyGuarantee": 20,
     "friendlyGateShare": 0.5,
     "admissionSteps": [
-      2.85,
-      4.28,
-      5.7,
-      8.56
+      2,
+      3,
+      4,
+      6
     ],
     "confidence": "placeholder",
     "sources": [
-      "core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138)",
       "docs/data/history/GROUNDS_1888-89.md: 2d-4d admission at the smaller grounds found (2d once fenced; Burnley 4d)",
       "docs/data/history/clubs/south-shore.md: South Shore paid players half-a-crown a match"
     ],
-    "notes": "H-13b (D82): Argentina 1893; units are the engine's (pence of an engine pound, shillings a week; BookMoney turns them into m$n at the era rate currencyPerPound 11.45 = 5.04 gold pesos a pound x 2.2727 paper per gold peso, the 1899 parity). NO SOURCED CLUB FIGURE: no Argentine 1893 ticket price, socio dues, gate, rent or wage is staged (searched: proposed/economy_R-ARG-GOLD.json, amateurismo_R-ARG-GOLD.json, RESEARCH_R_ARG_GOLD.md, RESEARCH_RP_31.md, RESEARCH_RP_31B.md, era_money_R-411/413/415/418.json, grounds.json, club histories, and a grep of staging for $/pesos/m$n/cuota/socios/dues/entrada/alquiler with 189x). Every money figure is a PLACEHOLDER (D30): the English 1892-93 record (the pack's old values) x 1.4262 (= 5.04 x 3.24 / 11.45), so the English money reads in m$n at the year's printed market rate of 3.24 paper pesos per gold peso (Williams 1920, annual average gold premium 224 per cent, core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138), medium) instead of the engine's 1899 parity; ratios, shares, chances and crowd sizes are unchanged. Reads: League admission 4.28 pence = about 0.20 m$n, starting balance 71 pounds = about 813 m$n.. Not decided here: the engine's 11.45 and Williams' 3.24 disagree (about 16.3 m$n a pound against 11.45); both are kept."
+    "notes": "PACK-AR93: no 1893 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds. 1892-93: no staged money row; every field inherited (see provenance). FX-ARG (D82): plain inherited English values (H-13b's x scale is gone); the market rate comes from the dated exchange rows of core/exchange_rates.json (fx-ars-mn-1893-01-01 = 5.04 gold pesos a pound x Williams' printed gold premium 3.24)."
   },
   {
     "standing": "amateur",
-    "startingBalance": 43,
-    "leagueAdmissionPence": 2.85,
-    "cupAdmissionPence": 2.85,
-    "friendlyAdmissionPence": 2.85,
+    "startingBalance": 30,
+    "leagueAdmissionPence": 2,
+    "cupAdmissionPence": 2,
+    "friendlyAdmissionPence": 2,
     "friendlyCrowd": 0.2,
     "friendlyCrowdMax": 600,
-    "subscriptions": 107,
+    "subscriptions": 75,
     "overheads": 0.1,
     "friendlyChance": 0.7,
-    "friendlyGuarantee": 14,
+    "friendlyGuarantee": 10,
     "friendlyGateShare": 0.5,
     "admissionSteps": [
-      2.85,
-      4.28,
-      5.7,
-      8.56
+      2,
+      3,
+      4,
+      6
     ],
     "confidence": "placeholder",
     "sources": [
-      "core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138)",
       "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
       "https://en.wikipedia.org/wiki/Old_Westminsters_F.C."
     ],
-    "notes": "H-13b (D82): Argentina 1893; units are the engine's (pence of an engine pound, shillings a week; BookMoney turns them into m$n at the era rate currencyPerPound 11.45 = 5.04 gold pesos a pound x 2.2727 paper per gold peso, the 1899 parity). NO SOURCED CLUB FIGURE: no Argentine 1893 ticket price, socio dues, gate, rent or wage is staged (searched: proposed/economy_R-ARG-GOLD.json, amateurismo_R-ARG-GOLD.json, RESEARCH_R_ARG_GOLD.md, RESEARCH_RP_31.md, RESEARCH_RP_31B.md, era_money_R-411/413/415/418.json, grounds.json, club histories, and a grep of staging for $/pesos/m$n/cuota/socios/dues/entrada/alquiler with 189x). Every money figure is a PLACEHOLDER (D30): the English 1892-93 record (the pack's old values) x 1.4262 (= 5.04 x 3.24 / 11.45), so the English money reads in m$n at the year's printed market rate of 3.24 paper pesos per gold peso (Williams 1920, annual average gold premium 224 per cent, core/exchange_rates.json gold-premium-argentina-1893-01-01 (Williams 1920, p.138), medium) instead of the engine's 1899 parity; ratios, shares, chances and crowd sizes are unchanged. Reads: League admission 2.85 pence = about 0.14 m$n, starting balance 43 pounds = about 492 m$n.. Not decided here: the engine's 11.45 and Williams' 3.24 disagree (about 16.3 m$n a pound against 11.45); both are kept."
+    "notes": "PACK-AR93: no 1893 Argentine money is staged; the English 1892-93 values carried over as a placeholder (D30, D67 inherit-sourced), in the game's pounds. 1892-93: no staged money row; every field inherited (see provenance). FX-ARG (D82): plain inherited English values (H-13b's x scale is gone); the market rate comes from the dated exchange rows of core/exchange_rates.json (fx-ars-mn-1893-01-01 = 5.04 gold pesos a pound x Williams' printed gold premium 3.24)."
   }
 ]

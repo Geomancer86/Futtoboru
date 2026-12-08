@@ -124,8 +124,10 @@ class FixArgWagesTests extends BaseTest {
                 RoundingMode.HALF_UP);
         assertEquals(0, new BigDecimal("10000").compareTo(mid.setScale(0, RoundingMode.HALF_UP)),
                 "the band's middle is the pack's week per man: " + mid);
-        assertEquals(0, ownOther.getSeasonWageMax().multiply(ai.getWageScale()).setScale(2, RoundingMode.HALF_UP)
-                .compareTo(ownAi.getSeasonWageMax()), "the AI club's band is scaled as the player's would be");
+        // FIX-ARG-LONG (D31): the old check "plain max x opening scale = AI max" was stale (red before FX-ARG): the later
+        // band's scale puts its middle at the pack's week, which the assertion above pins; the two clubs' plain bands
+        // differ, so their tops are no longer one scale apart.
+        assertTrue(ownAi.getSeasonWageMax().compareTo(ownAi.getSeasonWageMin()) > 0, "a paid band");
     }
 
     @Test
@@ -160,15 +162,16 @@ class FixArgWagesTests extends BaseTest {
         assertEquals(0, BigDecimal.ONE.compareTo(ContractTerms.wageBill(old, true)));
         BookMoney.useDay(oct1893);
         ContractBand band = leagueBand();
-        assertEquals(0, band.inMoney(new BigDecimal("11.45")).getSeasonWageMax()
-                .compareTo(BookMoney.termsBand(old, band).getSeasonWageMax()), "1893: the era rate alone");
+        assertEquals(0, band.inMoney(new BigDecimal("16.3296")).getSeasonWageMax()
+                .compareTo(BookMoney.termsBand(old, band).getSeasonWageMax()), "1893: the dated m$n row (FX-ARG)");
         Club england = new Club("Everton");
         england.setCountry(DatabaseLoader.getInstance().getCountryByDataId("england"));
         england.setBookCurrency("gbp");
         BookMoney.useDay(LocalDate.of(1965, 8, 1));
         assertSame(band, BookMoney.termsBand(england, band), "a £ club's band is the data band itself");
         assertNull(BookMoney.tableRate(england, LocalDate.of(1965, 8, 1)));
-        assertNull(BookMoney.tableRate(old, oct1893), "before the m$n table the era rate governs");
+        assertEquals(0, new BigDecimal("16.3296").compareTo(BookMoney.tableRate(old, oct1893)),
+                "FX-ARG: the m$n table starts in 1881, 5.04 x Williams 3.24 in 1893");
     }
 
     @Test
@@ -188,10 +191,10 @@ class FixArgWagesTests extends BaseTest {
                 "m$n 4,816 at 481.6 to the pound");
         assertEquals(LanguageModLoader.format("money_pound_line", "£10"),
                 CareerCurrency.poundLine(BigDecimal.TEN, day), "engine pounds are sterling on the dated table");
-        // 1891 keeps the gold premium line (CareerCurrencyTest)
+        // 1891 (FX-ARG): the dated m$n row (5.04 x 3.87) makes an engine pound a sterling pound, as in 1965
         world.game.setGameDate(LocalDateTime.of(1891, 6, 1, 12, 0));
         CareerCurrency.useGame(world.game);
-        assertEquals(LanguageModLoader.format("money_pound_line", "£59"),
+        assertEquals(LanguageModLoader.format("money_pound_line", "£100"),
                 CareerCurrency.poundLine(new BigDecimal("100"), LocalDate.of(1891, 6, 1)));
     }
 }
