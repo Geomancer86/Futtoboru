@@ -1549,6 +1549,15 @@ public class NewCareerScreen implements Screen {
                 : new CarryOverSavePicker(game, on, option.season(), fromYear);
     }
 
+    /** POL-18: the preset the dial shows: the picked one, else the one the start rung will really use */
+    static DeskPreset shownDesk(NewCareerChoices choices, com.rndmodgames.futtoboru.engine.club.StartPost.Card post) {
+        return choices.deskPresetFor(post != null ? post.rung() : null);
+    }
+
+    private DeskPreset shownDesk() {
+        return shownDesk(choices, builder.startPost(choices));
+    }
+
     /** DESK-PRESET: a desk preset picked on the dial (its why line follows) */
     void pickDesk(int index) {
         choices.deskPreset(DeskPreset.values()[index]);
@@ -1792,10 +1801,11 @@ public class NewCareerScreen implements Screen {
         for (int i = 0; i < desks.length; i++) {
             deskLabels[i] = text(desks[i].labelKey());
         }
-        ShellChoice deskChoice = skin.segmented(deskLabels, choices.deskPreset().ordinal(), this::pickDesk);
+        DeskPreset shown = shownDesk();
+        ShellChoice deskChoice = skin.segmented(deskLabels, shown.ordinal(), this::pickDesk);
         deskChoice.setName("desk-dial");
         content.add(deskChoice).left().row();
-        deskWhy = new WrapLabel(text(choices.deskPreset().whyKey()), skin.smallDimStyle);
+        deskWhy = new WrapLabel(text(shown.whyKey()), skin.smallDimStyle);
         deskWhy.setName("desk-why");
         deskWhy.setWrap(true);
         shareWidth(content.add(deskWhy), UiTheme.size("newcareer.content.w")).padTop(UiTheme.space("xs"))

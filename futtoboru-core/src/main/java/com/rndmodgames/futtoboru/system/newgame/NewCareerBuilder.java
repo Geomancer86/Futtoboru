@@ -1147,8 +1147,9 @@ public final class NewCareerBuilder {
 
         // Step 12c (DESK-PRESET, D57 Q-G2): the desk preset's standing policies for the starting club
         Club deskClub = currentGame.getCurrentClub();
-        int handed = choices.deskPreset().apply(currentGame, deskClub, currentGame.getGameStartDate());
-        Log.info(Log.UI_MENU, TAG, "desk preset " + choices.deskPreset().id() + ": " + handed + " desks handed on");
+        com.rndmodgames.futtoboru.engine.inbox.DeskPreset desk = choices.deskPresetFor(startRung);
+        int handed = desk.apply(currentGame, deskClub, currentGame.getGameStartDate());
+        Log.info(Log.UI_MENU, TAG, "desk preset " + desk.id() + ": " + handed + " desks handed on");
 
         // Step 12d (START-AUG): the committee's letter on what it did in the close season and why
         if (closeSeason != null && app.getGameEngine() != null && app.getGameEngine().getMessageManager() != null) {
