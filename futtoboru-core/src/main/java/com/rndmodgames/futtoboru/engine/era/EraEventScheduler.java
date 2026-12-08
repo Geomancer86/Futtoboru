@@ -24,6 +24,9 @@ public final class EraEventScheduler {
 
     public static final String MESSAGE_TYPE = "ERA_EVENT";
 
+    /** The era-event authority of a rule whose owner is not researched yet (data enum value {@code unknown}). */
+    public static final String UNKNOWN_AUTHORITY = "unknown";
+
     private final EraProfile era;
     private final MessageManager messages;
 
@@ -66,7 +69,8 @@ public final class EraEventScheduler {
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(MESSAGE_TYPE);
-        m.setSender(e.authority());
+        // DC-AUTH-UNKNOWN: an event whose owner is unresearched names no body (no "the FA announces"); the secretary relays it
+        m.setSender(UNKNOWN_AUTHORITY.equals(e.authority()) ? null : e.authority());
         m.setActionData(e.id());
         m.setPriority(e.mandatory() ? MessagePriority.URGENT
                 : "LOW".equals(e.priority()) ? MessagePriority.LOW : MessagePriority.NORMAL);
