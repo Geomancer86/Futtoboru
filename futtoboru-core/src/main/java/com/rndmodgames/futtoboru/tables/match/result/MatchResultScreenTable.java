@@ -368,7 +368,7 @@ public class MatchResultScreenTable extends VisTable {
         com.badlogic.gdx.scenes.scene2d.utils.ChangeListener listener =
                 new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                     @Override
-                    public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                         apply.run();
                     }
                 };
@@ -536,7 +536,7 @@ public class MatchResultScreenTable extends VisTable {
             java.util.function.Supplier<com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order> order) {
         return new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
-            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                 chooseStopOrder(order.get());
             }
         };
@@ -630,7 +630,7 @@ public class MatchResultScreenTable extends VisTable {
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, call.tipKey());
             b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
-                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                     chooseHurtCall(call);
                 }
             });
@@ -701,7 +701,7 @@ public class MatchResultScreenTable extends VisTable {
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(b, word.tipKey());
             b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
-                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                     chooseIntervalWord(word);
                 }
             });
@@ -778,7 +778,7 @@ public class MatchResultScreenTable extends VisTable {
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(skip, "tip_ux_ticker_skip");
         skip.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
-            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                 skipTicker();
             }
         });
@@ -818,7 +818,7 @@ public class MatchResultScreenTable extends VisTable {
         b.setProgrammaticChangeEvents(false);
         b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
-            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                 if (b.isChecked()) {
                     onCheck.run();
                 }
@@ -1055,24 +1055,20 @@ public class MatchResultScreenTable extends VisTable {
         boardRow.add(awayCrest).padLeft(UiTheme.space("sm"));
         card.add(boardRow).center().row();
 
-        // Result
-        String result;
-        if (match.getHomeGoals() != null && match.getAwayGoals() != null) {
-            if (match.getHomeGoals() > match.getAwayGoals()) {
-                result = LanguageModLoader.format("match_won", homeClub.getName());
-            } else if (match.getAwayGoals() > match.getHomeGoals()) {
-                result = LanguageModLoader.format("match_won", awayClub.getName());
-            } else {
-                result = LanguageModLoader.getValue("match_draw");
-            }
-        } else {
-            result = LanguageModLoader.getValue("match_no_result");
+        // Result (POL-27: "after extra time" where the score came after it, with the small a.e.t. tag under the board)
+        boolean extraTime = Boolean.TRUE.equals(match.getExtraTime());
+        String result = com.rndmodgames.futtoboru.engine.cup.FullTimeWords.resultLine(homeClub.getName(),
+                awayClub.getName(), match.getHomeGoals(), match.getAwayGoals(), extraTime);
+        if (extraTime) {
+            VisLabel aetTag = CompetitionUi.dim(com.rndmodgames.futtoboru.engine.cup.FullTimeWords.scoreTag(true));
+            aetTag.setName(AET_TAG_NAME);
+            card.add(aetTag).center().padTop(UiTheme.space("xxs")).row();
         }
         VisLabel resultLabel = new WrapLabel(result);
         resultLabel.setColor(UiTheme.color("text.heading"));
         card.add(resultLabel).center().padTop(UiTheme.space("xs")).row();
         // POL-11: the tie's state after this match: the aggregate, and how a level tie was settled
-        String tieLine = com.rndmodgames.futtoboru.engine.cup.TieText.lineOf(game.getSession().getGame(), match, null,
+        String tieLine = com.rndmodgames.futtoboru.engine.cup.FullTimeWords.lineOf(game.getSession().getGame(), match,
                 Futtoboru.randomOf(game));
         if (tieLine != null) {
             VisLabel tieLabel = new WrapLabel(tieLine, Align.center);
@@ -1107,6 +1103,7 @@ public class MatchResultScreenTable extends VisTable {
         card.add(groundLine).width(cardInner()).center().padTop(UiTheme.space("xxs")).row();
         this.row().padTop(UiTheme.space("md"));
         this.add(card).width(column).row();
+        this.add(nextButton()).width(column).padTop(UiTheme.space("sm")).row(); // POL-27: the one primary click
 
         // Details: ground, type, attendance, capacity. P2-14: the ground played at is the match's neutral
         // venue (a cup semi-final or final), else the home club's, shown with its picture
@@ -1238,6 +1235,35 @@ public class MatchResultScreenTable extends VisTable {
         officials.setAlignment(Align.left);
         reportTable.add(officials).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
         this.add(reportTable).width(column).padBottom(UiTheme.space("lg")).row();
+    }
+
+    /** POL-27: the name of the a.e.t. tag under the scoreboard (tests) */
+    static final String AET_TAG_NAME = "result-aet-tag";
+    /** POL-27: the name of the one primary button of the full-time panel (tests) */
+    public static final String NEXT_NAME = "result-next";
+
+    /**
+     * POL-27: the one primary click of the full-time panel: back to the desk, the screen the match was opened from
+     * (Home when there is none). Enter does the same (MainGameScreen); Space stays the bar's Continue.
+     */
+    private VisTable nextButton() {
+        VisTable bar = new VisTable();
+        VisTextButton next = new VisTextButton(LanguageModLoader.getValue("pol27_back_desk"),
+                UiTheme.style("button.primary"));
+        next.setName(NEXT_NAME);
+        next.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(com.badlogic.gdx.scenes.scene2d.utils.ChangeListener.ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                MainMenuManager menu = game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager();
+                if (menu != null) {
+                    menu.leaveMatchResult();
+                }
+            }
+        });
+        bar.add(next).center();
+        bar.row();
+        bar.add(CompetitionUi.dim(LanguageModLoader.getValue("pol27_back_hint"))).center().padTop(UiTheme.space("xxs"));
+        return bar;
     }
 
     /** REF-01: the report's sentence on the officials */

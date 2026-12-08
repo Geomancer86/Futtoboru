@@ -140,6 +140,11 @@ public class ScheduleScreenTable extends VisTable {
         rebuild();
     }
 
+    /** POL-28: the month as a list (true) or as the grid (false); the screen is rebuilt on the next update */
+    void showList(boolean list) {
+        this.listMode = list;
+    }
+
     public Club getCurrentClub() {
         return currentClub;
     }

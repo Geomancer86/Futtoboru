@@ -289,6 +289,8 @@
     "inbox.letter.w": 720,
     "calendar.strip.w": 3,
     "calendar.day.h": 66,
+    "fixtures.row.min.h": 56,
+    "fixtures.mark.w": 22,
     "schedule.form.w": 340,
     "tactics.label.w": 130,
     "tactics.notches.w": 380,

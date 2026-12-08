@@ -1682,6 +1682,19 @@ public class MainMenuManager {
         return false;
     }
 
+    /**
+     * POL-27: the full-time panel's one primary click and Enter: back to the desk, the screen the match was opened from.
+     *
+     * @return true when the result screen was showing and has been left
+     */
+    public boolean leaveMatchResult() {
+        if (navigation.current() != GameScreenId.MATCH_RESULT || matchResultScreenTable.tickerRunning()) {
+            return false;
+        }
+        GameScreenId back = navigation.beforeMatch();
+        setActiveMainScreen(back == GameScreenId.NONE || back == GameScreenId.MATCH_RESULT ? GameScreenId.HOME : back);
+        return true;
+    }
     /** KEYS: Space skips the result's minute ticker; @return true when a ticker was running */
     public boolean skipMatchTicker() {
         if (navigation.current() == GameScreenId.MATCH_RESULT && matchResultScreenTable.tickerRunning()) {

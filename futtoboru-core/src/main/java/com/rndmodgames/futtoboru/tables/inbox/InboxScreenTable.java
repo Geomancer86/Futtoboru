@@ -767,6 +767,68 @@ public class InboxScreenTable extends VisTable {
         }
     }
 
+    /** POL-26: the reply button last pressed in a letter's reply box (its words) and that letter's id */
+    private String pressedChoice;
+    private Long pressedChoiceLetter;
+
+    /**
+     * POL-26: the words of the answer to show in place of the reply buttons, or null while the letter is still to
+     * answer (or was settled some other way: then its own builders say so). The button pressed in the box is kept
+     * on the letter once the letter counts as answered, so it reads the same when opened again and after a save.
+     */
+    String settleAnswer(Message message) {
+        if (message.getAnsweredChoice() != null && !message.getAnsweredChoice().isBlank()) {
+            return message.getAnsweredChoice();
+        }
+        if (pressedChoice == null || pressedChoiceLetter == null || !pressedChoiceLetter.equals(message.getId())
+                || currentGame == null || !Boolean.TRUE.equals(message.getNeedsReply())
+                || !com.rndmodgames.futtoboru.engine.messages.ReplyMarks.answered(currentGame, message)) {
+            return null;
+        }
+        message.setAnsweredChoice(pressedChoice);
+        pressedChoice = null;
+        pressedChoiceLetter = null;
+        return message.getAnsweredChoice();
+    }
+
+    /**
+     * POL-26: watches the reply box's buttons. Before a button's own action runs (capture phase) the button's words are
+     * kept; after it ran (the last listener) a letter that now counts as answered shows "Answered: ..." where the
+     * buttons were, with no redraw of the list and no reopening.
+     */
+    private void watchReplyButtons(VisTable box, com.badlogic.gdx.scenes.scene2d.Group from, Message message) {
+        for (com.badlogic.gdx.scenes.scene2d.Actor child : from.getChildren()) {
+            if (child instanceof com.badlogic.gdx.scenes.scene2d.ui.TextButton button) {
+                button.addCaptureListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                        pressedChoice = button.getText().toString();
+                        pressedChoiceLetter = message.getId();
+                    }
+                });
+                button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                        String answer = settleAnswer(message);
+                        if (answer != null && box.getStage() != null) {
+                            box.clear();
+                            box.add(answeredLine(answer)).left().pad(UiTheme.space("xs"));
+                            box.invalidateHierarchy();
+                        }
+                    }
+                });
+            } else if (child instanceof com.badlogic.gdx.scenes.scene2d.Group group) {
+                watchReplyButtons(box, group, message);
+            }
+        }
+    }
+
+    private VisLabel answeredLine(String answer) {
+        VisLabel line = label(LanguageModLoader.format("inbox_answered", answer), "text.secondary", true);
+        line.setName("answered-line");
+        return line;
+    }
+
     private void displayMessageDetail(Message message) {
         messageDetailTable.clear();
         
@@ -810,12 +872,16 @@ public class InboxScreenTable extends VisTable {
                     .pad(UiTheme.space("xs")).row();
         }
 
+        // POL-26: the reply buttons of the letter sit in one box, so an answered letter can show its answer in their place
+        VisTable replyBox = new VisTable();
+        replyBox.left();
+        replyBox.columnDefaults(0).expandX();
         // R-05: a recruitment letter's men (Add to shortlist / Ignore, an agent's Pay / Ignore)
         if (message.getCategory() == MessageCategory.RECRUITMENT) {
             VisTable actions = com.rndmodgames.futtoboru.tables.recruitment.RecruitmentLetterActions.of(currentGame,
                     message, ((Futtoboru) game).random(), () -> displayMessageDetail(message));
             if (actions != null) {
-                messageDetailTable.add(actions).left().pad(UiTheme.space("xs")).row();
+                replyBox.add(actions).left().pad(UiTheme.space("xs")).row();
             }
         }
 
@@ -823,76 +889,76 @@ public class InboxScreenTable extends VisTable {
         VisTable discipline = com.rndmodgames.futtoboru.tables.discipline.DisciplineLetterActions.of(currentGame,
                 message, ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
         if (discipline != null) {
-            messageDetailTable.add(discipline).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(discipline).left().pad(UiTheme.space("xs")).row();
         }
         // VH-6a: a rumour of a man's drinking (Have a word / Set the trainer to watch him / Let it be)
         VisTable rumour = com.rndmodgames.futtoboru.tables.discipline.DrinkRumourActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
         if (rumour != null) {
-            messageDetailTable.add(rumour).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(rumour).left().pad(UiTheme.space("xs")).row();
         }
         // WEATHER-01: a frozen or waterlogged ground on a home match day (Play / Ask the referee to inspect / Call it off)
         VisTable groundCall = com.rndmodgames.futtoboru.tables.match.GroundCallActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), ((Futtoboru) game).random(),
                 () -> displayMessageDetail(message));
         if (groundCall != null) {
-            messageDetailTable.add(groundCall).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(groundCall).left().pad(UiTheme.space("xs")).row();
         }
         // MED-01: the injury letter's treatments (sponge and rest / bone-setter / play him through it)
         VisTable treatment = com.rndmodgames.futtoboru.tables.injuries.TreatmentLetterActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
         if (treatment != null) {
-            messageDetailTable.add(treatment).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(treatment).left().pad(UiTheme.space("xs")).row();
         }
         // MOR-02: an unhappy man's request (Release him / Better terms / Promise a place / List him / Refuse)
         VisTable unrest = com.rndmodgames.futtoboru.tables.morale.UnrestLetterActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
         if (unrest != null) {
-            messageDetailTable.add(unrest).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(unrest).left().pad(UiTheme.space("xs")).row();
         }
         // TRF-17: a man's claim for new terms after the maximum wage went (Accept / Negotiate / Refuse)
         VisTable wageClaim = com.rndmodgames.futtoboru.tables.contracts.WageClaimLetterActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), ((Futtoboru) game).random(),
                 () -> displayMessageDetail(message));
         if (wageClaim != null) {
-            messageDetailTable.add(wageClaim).left().growX().pad(UiTheme.space("xs")).row();
+            replyBox.add(wageClaim).left().growX().pad(UiTheme.space("xs")).row();
         }
         // DEL-01a: a supporters' petition (Receive their deputation / Promise new men / Stand by the men)
         VisTable petition = PetitionLetterActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
         if (petition != null) {
-            messageDetailTable.add(petition).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(petition).left().pad(UiTheme.space("xs")).row();
         }
         // POL-DARKGATE: a stopped match's gate (Keep it / Hand it back / Pass-out checks for the replay)
         VisTable darkGate = DarkGateLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (darkGate != null) {
-            messageDetailTable.add(darkGate).left().growX().pad(UiTheme.space("xs")).row();
+            replyBox.add(darkGate).left().growX().pad(UiTheme.space("xs")).row();
         }
         // DEPTH-PRESS: the committee's tabled motion (Support / Oppose / Amend) and the reporter's letter
         VisTable tabledPress = TabledPressLetterActions.of(currentGame, message,
                 ((Futtoboru) game).getGameEngine().getMessageManager(), () -> displayMessageDetail(message));
         if (tabledPress != null) {
-            messageDetailTable.add(tabledPress).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(tabledPress).left().pad(UiTheme.space("xs")).row();
         }
         // GP-09a: the chairman's ask (Do it / Plead my case / Refuse)
         VisTable boardAsk = BoardAskActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (boardAsk != null) {
-            messageDetailTable.add(boardAsk).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(boardAsk).left().pad(UiTheme.space("xs")).row();
         }
         // W-13: the club delegate's letter before a League AGM / FA meeting (For / Against / Abstain, table a motion)
         VisTable delegate = DelegateLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (delegate != null) {
-            messageDetailTable.add(delegate).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(delegate).left().pad(UiTheme.space("xs")).row();
         }
         // GB-2: the League management committee: Stand / Decline, and the committee's questions
         VisTable committee = CommitteeLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (committee != null) {
-            messageDetailTable.add(committee).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(committee).left().pad(UiTheme.space("xs")).row();
         }
         // VOTE-91: the spring 1891 penalty-kick letter (For / Against, the why line) and its result
         VisTable penaltyVote = PenaltyVoteActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (penaltyVote != null) {
-            messageDetailTable.add(penaltyVote).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(penaltyVote).left().pad(UiTheme.space("xs")).row();
         }
         // ELECT-92: the 1892 expansion campaign (canvass acts with why lines and likely votes; the League's ballot)
         VisTable expansion = ExpansionCampaignActions.of(currentGame, message,
@@ -900,87 +966,95 @@ public class InboxScreenTable extends VisTable {
                         .campaignField(currentGame.getGameDate().toLocalDate()),
                 () -> displayMessageDetail(message));
         if (expansion != null) {
-            messageDetailTable.add(expansion).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(expansion).left().pad(UiTheme.space("xs")).row();
         }
         // RE-01: the canvass before the re-election vote
         if (com.rndmodgames.futtoboru.engine.season.ReElectionManager.MSG_CANVASS.equals(message.getMessageType())) {
             VisTable canvass = CanvassActions.of(currentGame, () -> displayMessageDetail(message));
             if (canvass != null) {
-                messageDetailTable.add(canvass).left().pad(UiTheme.space("xs")).row();
+                replyBox.add(canvass).left().pad(UiTheme.space("xs")).row();
             }
         }
 
         // ER66-07: a voting member's ballot before the annual meeting (back a club / leave it to the committee)
         VisTable ballot = BallotLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (ballot != null) {
-            messageDetailTable.add(ballot).left().growX().pad(UiTheme.space("xs")).row();
+            replyBox.add(ballot).left().growX().pad(UiTheme.space("xs")).row();
         }
 
         // ALL-01b: the invitation to found the Football Alliance (Join / Decline)
         VisTable alliance = AllianceLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (alliance != null) {
-            messageDetailTable.add(alliance).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(alliance).left().pad(UiTheme.space("xs")).row();
         }
 
         // ALL-01d: "Apply to the League?" (Apply / Not this year), a League loser's "Seek a place" in the Alliance
         VisTable application = ApplicationLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (application != null) {
-            messageDetailTable.add(application).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(application).left().pad(UiTheme.space("xs")).row();
         }
 
         // MGR-07: the committee's handover letter (Accept the post / Decline)
         VisTable handover = HandoverLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (handover != null) {
-            messageDetailTable.add(handover).left().growX().pad(UiTheme.space("xs")).row();
+            replyBox.add(handover).left().growX().pad(UiTheme.space("xs")).row();
         }
 
         // ER66-08: the creditors' letter when the player's club faces the winding-up (Pay the price / Let it go)
         VisTable rescue = ClubRescueActions.of(currentGame, ((Futtoboru) game).getGameEngine().era(), message,
                 ((Futtoboru) game).getClubStaffManager(), () -> displayMessageDetail(message));
         if (rescue != null) {
-            messageDetailTable.add(rescue).left().growX().pad(UiTheme.space("xs")).row();
+            replyBox.add(rescue).left().growX().pad(UiTheme.space("xs")).row();
         }
 
         // MGR-12: a comision directiva's election (the opposition's strength; the margin, confidence, why, paper)
         VisTable election = ComisionElectionCard.of(currentGame, message);
         if (election != null) {
-            messageDetailTable.add(election).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(election).left().pad(UiTheme.space("xs")).row();
         }
 
         // CONT-15: a continental entry letter (competition, why, field) or draw letter (the opponent's card)
         VisTable continental = ContinentalLetterCard.of(currentGame, message);
         if (continental != null) {
-            messageDetailTable.add(continental).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(continental).left().pad(UiTheme.space("xs")).row();
         }
 
         // CHARITY-01: a local charity cup's invitation (Accept / Decline)
         VisTable charity = CharityLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (charity != null) {
-            messageDetailTable.add(charity).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(charity).left().pad(UiTheme.space("xs")).row();
         }
 
         // START65-12: a cup the club may decline (Enter / Decline)
         VisTable optIn = CupOptInLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (optIn != null) {
-            messageDetailTable.add(optIn).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(optIn).left().pad(UiTheme.space("xs")).row();
         }
 
         // TS-02a: the August trial match (Hold / Decline, then the trialists and their sides)
         VisTable trialMatch = TrialMatchLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (trialMatch != null) {
-            messageDetailTable.add(trialMatch).left().growX().pad(UiTheme.space("xs")).row();
+            replyBox.add(trialMatch).left().growX().pad(UiTheme.space("xs")).row();
         }
 
         // CONT-13: the travel choice before a continental away leg (fly the day before / two days before)
         VisTable airTravel = AirTravelLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (airTravel != null) {
-            messageDetailTable.add(airTravel).left().growX().pad(UiTheme.space("xs")).row();
+            replyBox.add(airTravel).left().growX().pad(UiTheme.space("xs")).row();
         }
 
         // G-13: an AI club's invitation to a friendly (Accept / Decline)
         if (FriendlyArranger.MESSAGE_INVITATION.equals(message.getMessageType())
                 && message.getActionData() instanceof Number) {
-            messageDetailTable.add(invitationActions(message)).left().pad(UiTheme.space("xs")).row();
+            replyBox.add(invitationActions(message)).left().pad(UiTheme.space("xs")).row();
+        }
+        // POL-26: answered in place
+        String answer = settleAnswer(message);
+        if (answer != null) {
+            messageDetailTable.add(answeredLine(answer)).left().pad(UiTheme.space("xs")).row();
+        } else if (replyBox.hasChildren()) {
+            watchReplyButtons(replyBox, replyBox, message);
+            messageDetailTable.add(replyBox).left().growX().row();
         }
 
         // DELEG-01: "Hand to…" picker + "handle all from now on", and the answered-thread stamp line

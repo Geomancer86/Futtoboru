@@ -303,6 +303,15 @@ public class MainGameScreen implements Screen {
                     }
                     return menuManager.openMenuEntryAt(keycode - Keys.NUMPAD_0);
 
+                /**
+                 * ENTER - the full-time panel's primary button (POL-27): back to the desk
+                 */
+                case Keys.ENTER:
+                    if (isDialogOpen() || isTyping() || mainGameMenu.isBusy()) {
+                        return false;
+                    }
+                    return menuManager.leaveMatchResult();
+
                 case Keys.ESCAPE:
                     if (isDialogOpen()) {
                         return false;
