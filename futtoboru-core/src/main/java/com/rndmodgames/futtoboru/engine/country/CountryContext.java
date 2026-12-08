@@ -29,7 +29,7 @@ public final class CountryContext {
      * The country an object with no country meant before DC-02 (England, the first and long the only playable
      * country). Read by the save migration and by {@link #of(League)} for a league that names none at all.
      */
-    public static final String LEGACY_COUNTRY = Leagues.DEFAULT_CALENDAR_COUNTRY;
+    public static final String LEGACY_COUNTRY = "england";
 
     private CountryContext() {
     }

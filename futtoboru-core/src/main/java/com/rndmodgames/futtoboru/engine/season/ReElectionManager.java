@@ -603,7 +603,7 @@ public class ReElectionManager {
     /** @return true when the FA Cup edition of the season's start year has started and has no winner yet */
     static boolean cupUndecided(SaveGame save, League league, CompetitionEdition season) {
         if (save == null || save.getAllCups() == null || season == null || season.getStartDate() == null
-                || (league.getCountryDataId() != null && !"england".equals(league.getCountryDataId()))) {
+                || com.rndmodgames.futtoboru.engine.temporal.CalendarRules.hasOwn(league.getCountryDataId())) {
             return false;
         }
         int year = season.getStartDate().getYear();
