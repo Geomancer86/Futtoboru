@@ -459,7 +459,7 @@ def _band65(pct: float) -> int:
 
 def _wage_band65(standing: str, core_root: Path) -> dict:
     rows = _json(core_root / "core" / "recruitment" / "wages.json", [])
-    hit = [r for r in rows if r.get("type") == "band" and r.get("standing") == standing and not r.get("country")
+    hit = [r for r in rows if r.get("type") == "band" and r.get("standing") == standing and r.get("country") in (None, "", "england")
            and r.get("from") == "1961-01-18"]
     if not hit:
         raise SystemExit(f"no ECO-11 1961 wage band for {standing} in core recruitment/wages.json")
