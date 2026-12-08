@@ -84,7 +84,7 @@
           "plusLeague": true,
           "count": 22,
           "confidence": "placeholder",
-          "notes": "generated D65 (R-812): Real entry (Wikipedia, RESULTS_1889-90.md): the 32 clubs of round 1 were 12 League clubs + 10 other exempt clubs + 10 qualifiers, so 22 exempt. Which previous-run round earned the exemption is not sourced: placeholder."
+          "notes": "Real entry (Wikipedia, RESULTS_1889-90.md): the 32 clubs of round 1 were 12 League clubs + 10 other exempt clubs + 10 qualifiers, so 22 exempt. Which previous-run round earned the exemption is not sourced: placeholder."
         },
         "sources": [
           "https://en.wikipedia.org/wiki/1889%E2%80%9390_FA_Cup",
@@ -136,7 +136,7 @@
           "onOrAfter": "01-01",
           "weekday": "monday",
           "confidence": "placeholder",
-          "notes": "generated D65 (R-812): Not found: the date the first round proper was drawn (as in 1888-89). It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
+          "notes": "Not found: the date the first round proper was drawn (as in 1888-89). It follows the last qualifying round and precedes round 1 proper; the first Monday of January is a placeholder."
         },
         "laterDraws": "open-draw",
         "drawDaysAfterRound": 2,
@@ -177,8 +177,8 @@
     "lewis-edwards-1869",
     "louis-robinson-1862",
     "luke-cook-1865",
-    "israel-carter-1868",
-    "horatio-clarke-1862",
-    "philip-davies-1867"
+    "philip-davies-1867",
+    "george-smith-1863",
+    "billy-turner-1867"
   ]
 }

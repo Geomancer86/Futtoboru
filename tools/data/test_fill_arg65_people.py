@@ -41,7 +41,8 @@ def test_placeholder_markers():
     for c in clubs:
         r = setup[c]
         assert r["confidence"] == "placeholder" and r["generated"] is True and r["sources"] and "ARG65-03" in r["notes"]
-        assert people[r["president"]]["generated"] is True and people[r["president"]]["confidence"] == "placeholder"
+        assert people[r["president"]].get("generated", False) is (r["presidentSource"]["kind"] != "sourced")  # PR-01a
+        assert people[r["president"]]["confidence"] == "placeholder"
         assert "ARG65-03" in grounds[r["ground"]]["notes"]
         assert people[r["manager"]]["confidence"] == "placeholder"
 
@@ -74,3 +75,52 @@ def test_bands_order_money_and_idempotent():
     before = _read(STG / "proposed" / fp.SETUP)
     fp.build(write=False)
     assert _read(STG / "proposed" / fp.SETUP) == before
+
+
+PACK = HERE.parent.parent / "futtoboru-core" / "src" / "main" / "resources" / "gamedata" / "season-1965"
+REAL = {  # PR-01a: club -> the president of the staged RP-17c row whose printed years cover 1965
+    "club-atletico-independiente": "Sande", "racing-club-avellaneda": "Saccol",
+    "san-lorenzo-de-almagro": "Soriva", "velez-sarsfield": "Amalfitani", "colon-santa-fe": "Giménez"}
+
+
+def test_sourced_presidents_cover_1965_only():
+    rows, conflicts = fp.sourced_presidents()
+    assert {c: r["name"].split()[-1] for c, r in rows.items()} == REAL and set(conflicts) == {"boca-juniors"}  # one man printed, a second named for the same term
+    # a start year with no end year does not cover; a 1966-only row is no evidence for 1965
+    assert "river-plate-buenos-aires" not in rows
+
+
+def test_pack_primera_a_presidents_real_or_generated():
+    sdoc = _read(STG / "seasons" / "1965" / "season.json")
+    primera = next(e for e in sdoc["editions"] if e["id"] == "argentine-primera-division-1965")["participants"]
+    assert len(primera) == 18
+    people = {p["id"]: p for p in _read(PACK / "people.json")}
+    squads = {s["club"]: s for s in _read(PACK / "seasons" / "1965" / "squads.json")}
+    ids = _read(PACK / "ids.json")
+    retired = set(ids["retired"]["person"])
+    real = 0
+    for c in primera:
+        p = people[squads[c]["president"]]
+        assert p["id"] not in retired
+        if c in REAL:
+            real += 1
+            assert not p.get("generated") and p["lastName"] == REAL[c] and "es.wikipedia.org/wiki/Anexo:Presidentes" in p["sources"][0]
+        else:
+            assert p["generated"] is True
+    assert real == 4  # Colon is outside Primera A
+    assert "alberto-j-armando-1900" in retired and "alberto-j-armando-1900" not in people
+    numbers = list(ids["ids"]["person"].values())
+    assert len(numbers) == len(set(numbers))
+    assert not retired & {r for r in ids["ids"]["person"] if r in {squads[c]["president"] for c in squads}}
+    for old in ("teodoro-martinez-1920", "jose-luis-palacios-1902", "jorge-contreras-1921", "gerardo-marino-1914",
+                "hector-hugo-duarte-1919", "pedro-pablo-gimenez-1916"):
+        assert old in retired and old in ids["ids"]["person"] and old not in people
+
+
+def test_a_note_naming_a_second_man_for_an_overlapping_term_is_a_conflict():
+    row = {"name": "Alberto J. Armando", "from": "1960", "to": "1980",
+           "note": "Single list. The page also notes Miguel Zappino (1960-1973) beside the entry."}
+    assert fp.names_second_man(row)
+    assert not fp.names_second_man({**row, "note": "Miguel Zappino (1930-1940) was before him."})
+    assert not fp.names_second_man({**row, "note": "Alberto J. Armando (1960-1980) as printed."})
+    assert not fp.names_second_man({**row, "note": "Single es Wikipedia list; years only."})
