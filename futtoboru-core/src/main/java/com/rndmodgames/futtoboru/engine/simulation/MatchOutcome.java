@@ -36,12 +36,34 @@ import com.rndmodgames.futtoboru.data.Substitution;
  *
  * SUB-03: the substitutions the instant result made ({@code substitutions}, both sides, minute order), recorded on the
  * match; empty when the era allows none or the bench is empty (ER66-09b: the ECS engine gives its own too).
+ *
+ * ENG-SIGHT-c: the ECS engine says how far each side adapted its game to fog, unlit patches and dusk ({@code sight},
+ * {@code SightAdaptation.encode}), stored on the match for the report's why line; null when neither did (and from the
+ * instant result).
  */
 public record MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
         List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
         String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
         List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile, MatchToss toss,
-        List<PenaltyKicks.Kick> penalties, List<Substitution> substitutions, List<Long> subsRefused) {
+        List<PenaltyKicks.Kick> penalties, List<Substitution> substitutions, List<Long> subsRefused, String sight) {
+
+    /** FIX-UI65: without the sides' adaptation to the murk (ENG-SIGHT-c). */
+    public MatchOutcome(int homeGoals, int awayGoals, List<Long> homeScorerIds, List<Long> awayScorerIds,
+            List<Integer> homeGoalMinutes, List<Integer> awayGoalMinutes, String eventLog, String orders,
+            String engineSnapshot, String stats, HalfScore halfTime, IntervalDecisions interval,
+            List<MatchInjury> homeInjuries, List<MatchInjury> awayInjuries, String tickProfile, MatchToss toss,
+            List<PenaltyKicks.Kick> penalties, List<Substitution> substitutions, List<Long> subsRefused) {
+        this(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes, eventLog, orders,
+                engineSnapshot, stats, halfTime, interval, homeInjuries, awayInjuries, tickProfile, toss, penalties,
+                substitutions, subsRefused, null);
+    }
+
+    /** ENG-SIGHT-c: the same outcome with the sides' adaptation to the murk (null: none). */
+    public MatchOutcome withSight(String s) {
+        return new MatchOutcome(homeGoals, awayGoals, homeScorerIds, awayScorerIds, homeGoalMinutes, awayGoalMinutes,
+                eventLog, orders, engineSnapshot, stats, halfTime, interval, homeInjuries, awayInjuries, tickProfile,
+                toss, penalties, substitutions, subsRefused, s);
+    }
 
     /**
      * SUB-03: with the substitutions, nobody's substitute refused. FIX-UI65: {@code subsRefused} names the men (both

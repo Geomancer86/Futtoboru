@@ -16,8 +16,13 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Rect;
  * @param visibilityM how far a man sees through the fog, metres; {@link Double#POSITIVE_INFINITY} on a clear day
  * @param darkZones   the unlit patches of the ground and the minute each goes dark (0: from kick-off)
  * @param weight      weight of the whole effect, 0..1 ({@link #EFFECT_WEIGHT} in play; 0: sight changes nothing)
+ * @param duskFromMinute ENG-SIGHT-c: the match minute the gloom of dusk begins (the sun past the darkness stop's
+ *                    start elevation); {@link Double#POSITIVE_INFINITY}: the match ends in the light
+ * @param duskFullMinute ENG-SIGHT-c: the minute the gloom is full (it rises evenly between the two); read only by the
+ *                    sides' adaptation ({@code SightAdaptation}), not by perception (its noise is fog and lamps only)
  */
-public record Sight(double visibilityM, List<DarkZone> darkZones, double weight) {
+public record Sight(double visibilityM, List<DarkZone> darkZones, double weight, double duskFromMinute,
+        double duskFullMinute) {
 
     /**
      * Weight of the whole effect in play: 0 = sight changes nothing (ENG-SIGHT-a), 1 = the losses below as they stand.
@@ -69,6 +74,14 @@ public record Sight(double visibilityM, List<DarkZone> darkZones, double weight)
             throw new IllegalArgumentException("sight weight " + weight);
         }
         darkZones = darkZones == null ? List.of() : List.copyOf(darkZones);
+        if (!(duskFromMinute >= 0) || !(duskFullMinute > duskFromMinute || duskFromMinute == Double.POSITIVE_INFINITY)) {
+            throw new IllegalArgumentException("dusk " + duskFromMinute + ".." + duskFullMinute);
+        }
+    }
+
+    /** A day without dusk in play, at effect weight {@code weight}. */
+    public Sight(double visibilityM, List<DarkZone> darkZones, double weight) {
+        this(visibilityM, darkZones, weight, Double.POSITIVE_INFINITY, Double.POSITIVE_INFINITY);
     }
 
     /** The day's sight at the weight in play ({@link #EFFECT_WEIGHT}). */
@@ -78,10 +91,54 @@ public record Sight(double visibilityM, List<DarkZone> darkZones, double weight)
 
     /** Test seam (ENG-SIGHT-a/b): the same day at effect weight {@code w} (0: sight changes nothing). */
     public Sight withWeight(double w) {
-        return new Sight(visibilityM, darkZones, w);
+        return new Sight(visibilityM, darkZones, w, duskFromMinute, duskFullMinute);
     }
 
-    /** True when nothing limits sight (no fog, no unlit patch). */
+    /**
+     * ENG-SIGHT-c: the same day with the gloom of dusk rising from minute {@code from} to full at {@code full}
+     * ({@code from} infinite: no dusk in play).
+     */
+    public Sight withDusk(double from, double full) {
+        return new Sight(visibilityM, darkZones, weight, from, full);
+    }
+
+    /** ENG-SIGHT-c: true when the gloom of dusk falls before the match ends. */
+    public boolean dusky() {
+        return duskFromMinute != Double.POSITIVE_INFINITY;
+    }
+
+    /** ENG-SIGHT-c: the gloom of dusk at {@code minute}, 0 (light enough) .. 1 (full). */
+    public double gloom(double minute) {
+        if (!dusky() || minute <= duskFromMinute) {
+            return 0;
+        }
+        return Math.min(1, (minute - duskFromMinute) / (duskFullMinute - duskFromMinute));
+    }
+
+    /**
+     * ENG-SIGHT-c: the share (0..1) of a pitch of half-length {@code halfLength} and half-width {@code halfWidth}
+     * that lies in an unlit patch at {@code minute} (the patches do not overlap: one grid cell each, run-merged).
+     */
+    public double darkShare(double minute, double halfLength, double halfWidth) {
+        double area = 4 * halfLength * halfWidth;
+        if (darkZones.isEmpty() || !(area > 0)) {
+            return 0;
+        }
+        double dark = 0;
+        for (int k = 0; k < darkZones.size(); k++) {
+            DarkZone z = darkZones.get(k);
+            if (minute >= z.fromMinute()) {
+                Rect r = z.area();
+                dark += (r.maxX() - r.minX()) * (r.maxY() - r.minY());
+            }
+        }
+        return Math.min(1, dark / area);
+    }
+
+    /**
+     * True when nothing limits sight (no fog, no unlit patch). ENG-SIGHT-c: dusk alone does not count (it moves the
+     * sides' choices, not their perception; see {@link #dusky}).
+     */
     public boolean clear() {
         return visibilityM == Double.POSITIVE_INFINITY && darkZones.isEmpty();
     }

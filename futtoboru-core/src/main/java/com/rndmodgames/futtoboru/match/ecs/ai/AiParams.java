@@ -531,6 +531,31 @@ public final class AiParams {
         return m <= 1 || ((tick + i) / every) % m == 0;
     }
 
+    // ---- ENG-SIGHT-c: the sides adapt to fog, unlit patches and dusk (SightAdaptation; placeholder under D30) --------
+    /**
+     * The murk of the day, 0..1: fog counts from {@code sightFogStartM} of visibility (a rainy day's thinner mist
+     * does not) to full at {@code sightFogFullM}; unlit patches by the share of the ground they cover, full at
+     * {@code sightDarkFullShare}; dusk by its gloom (0 until the sun is past the darkness stop's start elevation).
+     */
+    public double sightFogStartM = 160, sightFogFullM = 80, sightDarkFullShare = 0.5;
+    /**
+     * The shift at full murk of a side with no long-ball game: the lofted pass's weight, the ground pass's, metres off
+     * the distance a pass counts as short, metres the back line drops, the share of his ground the keeper gives up,
+     * and the wingers' width (factor 1 + v).
+     */
+    public double sightLoftShift = -0.35, sightPassShift = 0.10, sightShortPassShiftM = -4, sightBackLineShiftM = -3,
+            sightKeeperHomeShift = 0.35, sightWingerWidthShift = -0.2;
+    /**
+     * A long-ball side changes more (its game is the one the murk spoils): the shift is times 1 + gain x its long
+     * game (0..1: the tactic's lofted-pass weight over {@code sightLongLoftRef}, plus {@code sightDribblingLong} for
+     * the dribbling game's long kicks forward).
+     */
+    public double sightLongGain = 0.8, sightLongLoftRef = 0.5, sightDribblingLong = 0.25;
+    /** The share of the shift an order against it holds back (an in-match order, a man's place note). */
+    public double sightOrderHold = 0.6;
+    /** The shift changes in steps of 1 / {@code sightSteps} (a side rethinks its game in steps, not every tick). */
+    public int sightSteps = 20;
+
     /** Throws on values the AI cannot run with. Returns this. */
     public AiParams validate() {
         req(reactionTicks >= 0 && reactionTicks <= 30, "reaction ticks");
@@ -603,6 +628,10 @@ public final class AiParams {
         req(jockeyGoalSideM >= 0 && jockeyHoldS >= 0 && jockeyPounceM >= 0 && commitAt >= 0 && coverSupportM >= 0
                 && coverLaneM >= 0 && dangerM >= 0 && dribblerM >= 0 && coverBehindM >= 0 && dutyRadiusM >= 0 && dutyWeight >= 0
                 && dutyWeight <= 1, "unit defending (B-08)");
+        req(sightFogStartM > sightFogFullM && sightFogFullM > 0 && sightDarkFullShare > 0 && sightLongGain >= 0
+                && sightLongLoftRef > 0 && sightDribblingLong >= 0 && sightOrderHold >= 0 && sightOrderHold <= 1
+                && sightSteps >= 1 && sightKeeperHomeShift >= 0 && sightKeeperHomeShift * (1 + sightLongGain) < 1
+                && sightWingerWidthShift * (1 + sightLongGain) > -1, "sight adaptation (ENG-SIGHT-c)");
         req(separationM >= 0 && separationWeight >= 0 && steerFromBallM >= 0 && avoidLookM >= 0 && avoidClearM >= 0 && avoidWeight >= 0,
                 "steering (B-07)");
         return this;
