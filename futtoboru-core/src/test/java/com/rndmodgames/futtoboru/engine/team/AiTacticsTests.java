@@ -190,6 +190,24 @@ class AiTacticsTests extends BaseTest {
         assertEquals(9, men);
     }
 
+    /** FIX-SCRATCHPRO-M (D31): every shape of the day losing (GP-05a) still gives a full eleven, never an empty sheet */
+    @Test
+    void aClubLosingInEveryShapeStillPicksItsEleven() {
+        SaveGame game = NewGameFixture.newGame(application);
+        Club everton = club(game, "everton");
+        Club stoke = club(game, "stoke");
+        StringBuilder rec = new StringBuilder("SR1;cs=;cb=-;ss=0.0.0.0.0;sb=0.0.0.0.0");
+        for (TeamShape shape : TeamShape.values()) {
+            rec.append(";h:").append(shape.label()).append("=0.0.10.2.60");
+        }
+        game.getShapeRecords().put(String.valueOf(everton.getId()), rec.toString());
+        for (TeamShape shape : TeamShape.values()) {
+            assertTrue(com.rndmodgames.futtoboru.engine.report.ShapeRecords.losing(game, everton, shape), shape.label());
+        }
+        AiTactics.Choice choice = AiTactics.choose(game, everton, stoke, DAY, TeamSheets.available(everton), null, null);
+        assertEquals(TeamShape.SLOTS, choice.sheet().selectedCount(), "a full eleven though every shape loses");
+    }
+
     @Test
     void choicesAreDeterministicInAnyOrder() {
         SaveGame game = NewGameFixture.newGame(application);
