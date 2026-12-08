@@ -26,7 +26,7 @@ when all four hold, else a near-miss that is listed, never linked:
   (3) exactly ONE candidate record, and no second squad man matches that record;
   (4) a candidate that ALSO stands in a squad of a DIFFERENT club in a season overlapping the squad man's season is a near-miss.
 The older record (the candidate) is kept, the squad man's id is aliased (the pack build writes it, the number kept). Rule 2 is APPLIED
-for season-1965-66 only (not at a club of a country season-1965 holds); season-1965 (Argentina) pairs are only LISTED (`listed` in the report, "would link" on the command line).
+for season-1965 (Argentina, ARG-DEDUPE65) and for season-1965-66 (a 1965-66 man at an Argentine club too: ARG-DEDUPE65 rebuilds both packs); other seasons' pairs are only LISTED (`listed` in the report, "would link" on the command line).
 """
 from __future__ import annotations
 
@@ -46,7 +46,7 @@ CORE_CLUBS = HERE.parent.parent / "futtoboru-core" / "src" / "main" / "resources
 SEASONS = ("1965-66", "1965")
 TAG = "DEDUPE65"
 TAG2 = "DEDUPE-XSEASON"
-RULE2_APPLY = ("1965-66",)  # season-1965 (Argentina) pairs are listed only
+RULE2_APPLY = ("1965-66", "1965")  # ARG-DEDUPE65: season-1965 (Argentina) pairs are applied too
 MAX_YEARS = 10
 _FULL = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 _STAFF_FILES = ("officials", "staff", "chairmen", "manager")
@@ -279,12 +279,9 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
     pairs2 = {(k, d) for k, d, _n in links2}
     near = [n for n in near if (n[1], n[0]) not in pairs2]
     near += near2
-    cl = _clubs(staging)
-    # list-only: season-1965 men, and any man at a club of a country that season-1965 (Argentina) holds (their pack is rebuilt by its own lane)
-    held = {cl.get(r["club"], {}).get("country") for r in squads.get("1965", [])} - {None}
 
     def apply_rule2(d: str) -> bool:
-        return squadmen[d][0] in RULE2_APPLY and cl.get(squadmen[d][1], {}).get("country") not in held
+        return squadmen[d][0] in RULE2_APPLY
     listed = [(k, d, nm) for k, d, nm in links2 if not apply_rule2(d)]
     links += [(k, d, nm, 2) for k, d, nm in links2 if apply_rule2(d)]
     dpath = staging / "proposed" / "dedupe.json"

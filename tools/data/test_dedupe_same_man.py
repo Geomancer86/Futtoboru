@@ -224,11 +224,10 @@ def test_rule2_a_wikidata_only_birth_of_the_squad_man_is_not_linked(tmp_path):
     assert rep["linked"] == [] and any("(2)" in n[2] and "article" in n[2] for n in rep["near"])
 
 
-def test_rule2_season_1965_pairs_are_listed_not_applied(tmp_path):
+def test_rule2_season_1965_pairs_are_applied(tmp_path):
     st = _x(tmp_path)
     _w(st / "seasons" / "1965" / "squads.json", [{"club": "dundee", "players": ["bob-cox-1934-2"]}])
     _w(st / "seasons" / "1965-66" / "squads.json", [{"club": "dundee", "players": ["filler-1940"]}])
-    before = (st / "people.json").read_text(encoding="utf-8")
-    rep = dm.apply(st)
-    assert rep["linked"] == [] and rep["listed"] == [("bob-cox-1934", "bob-cox-1934-2", "same")]
-    assert (st / "people.json").read_text(encoding="utf-8") == before
+    rep = dm.apply(st)  # ARG-DEDUPE65: season 1965 (Argentina) pairs are applied like 1965-66
+    assert rep["linked"] == [("bob-cox-1934", "bob-cox-1934-2")] and rep["listed"] == []
+    assert "bob-cox-1934-2" not in {x["id"] for x in json.loads((st / "people.json").read_text(encoding="utf-8"))}
