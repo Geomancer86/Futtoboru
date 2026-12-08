@@ -115,7 +115,7 @@ class StaffOverviewTests extends BaseTest {
         assertNull(r.holder());
         assertFalse(r.stars().seen());
         assertEquals(GameScreenId.TRAINING, r.hireScreen(), "the hiring flow is the Training page's");
-        assertTrue(r.vacancy().contains("Advertise"), r.vacancy());
+        assertTrue(r.vacancy().contains("advertise"), r.vacancy());
         assertTrue(TrainerHiring.advertise(game, mine, Profession.CHIEF_SCOUT, day));
         Row waiting = row(StaffOverview.rows(game, mine), Profession.CHIEF_SCOUT);
         assertTrue(waiting.vacancy().contains("replies are due"), waiting.vacancy());
