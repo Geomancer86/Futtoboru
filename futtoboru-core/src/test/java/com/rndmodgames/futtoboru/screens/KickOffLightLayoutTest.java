@@ -46,7 +46,7 @@ class KickOffLightLayoutTest extends SaveScreenHarness {
         VisSelectBox<?> box = stage().getRoot().findActor("friendly-kickoff");
         assertNotNull(box, "the kick-off picker");
         assertFalse(box.isDisabled(), "an afternoon kick-off is the secretary's to set");
-        box.setSelectedIndex(KickOffLight.CHOICES.indexOf(time));
+        box.setSelectedIndex(com.rndmodgames.futtoboru.engine.simulation.DarkParams.on(null, null).choices().indexOf(time));
         frame();
     }
 
