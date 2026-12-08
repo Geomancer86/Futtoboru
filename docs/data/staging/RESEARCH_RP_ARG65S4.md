@@ -57,3 +57,8 @@ One request at a time. Link-following instead of guessing: the es.wikipedia cate
 - Banfield, Argentinos, Atlanta, Platense, Gimnasia: the whole category read; printed names found in it were fetched (confirmed or held out above); the others have no category entry.
 - Other clubs (Huracan, Lanus, San Lorenzo, Boca, Velez, Estudiantes, River, Independiente, Racing): only men that appeared in the categories above were fetched; their own category lists were not read.
 - Dead URLs (never retried): es Categoria Futbolistas_del_Club_Atletico_Chacarita_Juniors_en_los_anos_1960, ...Newell's_Old_Boys_en_los_anos_1960, Categoria Futbolistas_del_Club_Atletico_Argentinos_Juniors, Club_Atletico_Argentinos_Juniors, Jorge_Miranda_(futbolista), Nestor_Subiat.
+
+## Fold (RP-ARG65S4, 2026-12-08)
+- `incoming/RP-ARG65S4/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/identities_1965_RP-ARG65S4.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
