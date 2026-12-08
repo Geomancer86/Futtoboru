@@ -88,6 +88,7 @@ public final class ViewFrame implements FrameContext {
     private final SetPieceRunUp runUp = new SetPieceRunUp();
     private final BallAids ballAids = new BallAids();
     private final TrainerLife trainers = new TrainerLife();
+    private final SubstitutionLife subs = new SubstitutionLife();
     private final CameraShake shake = new CameraShake(DEFAULT_COSMETIC_SEED);
     private final ViewJuice juice = new ViewJuice();
     private final VfxEvents vfx = new VfxEvents();
@@ -552,6 +553,11 @@ public final class ViewFrame implements FrameContext {
 
     public void setVfxSeed(long seed) {
         this.vfxSeed = seed;
+    }
+
+    /** VIEW-SUBS: the benches, the walks on and off at a substitution and their caption (view state). */
+    public SubstitutionLife subs() {
+        return subs;
     }
 
     /** ANIM-02: the two trainers (view state; walk on to a man who is down and help him off). */

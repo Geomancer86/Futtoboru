@@ -77,6 +77,9 @@ public final class MatchViewer {
         this.qualityProbe = com.rndmodgames.futtoboru.ui.gfx.QualityPick.firstOpen(frame.quality());
         MatchSystems.installDrawPasses(world, frame, extraPoses);
         this.interpolation = world.engine().getSystem(InterpolationPass.class);
+        if (world.params().rules != null) { // VIEW-SUBS: no bench before the era allows substitutes
+            frame.subs().setRule(world.params().rules.substitutesAllowed());
+        }
         if (interpolation == null) {
             throw new IllegalStateException("MatchSystems.installDrawPasses must install the InterpolationPass");
         }
@@ -265,6 +268,7 @@ public final class MatchViewer {
      * passes {@code live.events()} before the first frame). Null: ball and body cues only.
      */
     public void setEventLog(com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog log) {
+        frame.subs().setEventLog(log); // VIEW-SUBS: the substitutions logged are walked on and off
         if (sounds != null) {
             sounds.setEventLog(log);
         }

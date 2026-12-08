@@ -69,6 +69,7 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
     private double cold;
     private final AtmosphereEmitters atmosphere;
     private final Fireworks fireworks;
+    private final PressPhotographers press = new PressPhotographers();
 
     public VfxEventPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_EVENTS);
@@ -97,6 +98,7 @@ public final class VfxEventPass extends EntitySystem implements DrawPass {
         if (on && live) {
             atmosphere.emit();
             fireworks.emit();
+            press.emit(view);
         }
     }
 
