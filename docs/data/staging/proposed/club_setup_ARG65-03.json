@@ -58,14 +58,14 @@
     "capacity": 53000,
     "floodlights": true,
     "balance": 12179000,
-    "wageBill": 45669000,
+    "wageBill": 35520000,
     "socios": 60900,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "boca-juniors",
@@ -94,14 +94,14 @@
     "capacity": 61500,
     "floodlights": true,
     "balance": 11646000,
-    "wageBill": 43672000,
+    "wageBill": 33967000,
     "socios": 58200,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "chacarita-juniors",
@@ -196,14 +196,14 @@
     "capacity": 52000,
     "floodlights": true,
     "balance": 11141000,
-    "wageBill": 41778000,
+    "wageBill": 32494000,
     "socios": 55700,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-atletico-independiente",
@@ -234,14 +234,14 @@
     "capacity": 63000,
     "floodlights": true,
     "balance": 11635000,
-    "wageBill": 43631000,
+    "wageBill": 33935000,
     "socios": 58200,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-atletico-lanus",
@@ -306,14 +306,14 @@
     "capacity": 61500,
     "floodlights": true,
     "balance": 13011000,
-    "wageBill": 48789000,
+    "wageBill": 37947000,
     "socios": 65100,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "ferro-carril-oeste",
@@ -342,14 +342,14 @@
     "capacity": 57000,
     "floodlights": true,
     "balance": 12913000,
-    "wageBill": 48422000,
+    "wageBill": 37662000,
     "socios": 64600,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "gimnasia-y-esgrima-la-plata",
@@ -410,14 +410,14 @@
     "capacity": 48000,
     "floodlights": true,
     "balance": 12529000,
-    "wageBill": 46984000,
+    "wageBill": 36543000,
     "socios": 62600,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "platense",
@@ -444,14 +444,14 @@
     "capacity": 49000,
     "floodlights": true,
     "balance": 12263000,
-    "wageBill": 45985000,
+    "wageBill": 35766000,
     "socios": 61300,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "racing-club-avellaneda",
@@ -480,14 +480,14 @@
     "capacity": 48000,
     "floodlights": true,
     "balance": 12417000,
-    "wageBill": 46563000,
+    "wageBill": 36216000,
     "socios": 62100,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "river-plate-buenos-aires",
@@ -516,14 +516,14 @@
     "capacity": 60500,
     "floodlights": true,
     "balance": 12938000,
-    "wageBill": 48519000,
+    "wageBill": 37737000,
     "socios": 64700,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "rosario-central",
@@ -552,14 +552,14 @@
     "capacity": 60500,
     "floodlights": true,
     "balance": 10979000,
-    "wageBill": 41170000,
+    "wageBill": 32021000,
     "socios": 54900,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "san-lorenzo-de-almagro",
@@ -588,14 +588,14 @@
     "capacity": 59000,
     "floodlights": true,
     "balance": 12333000,
-    "wageBill": 46251000,
+    "wageBill": 35973000,
     "socios": 61700,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "velez-sarsfield",
@@ -626,14 +626,14 @@
     "capacity": 55000,
     "floodlights": true,
     "balance": 12950000,
-    "wageBill": 48564000,
+    "wageBill": 37772000,
     "socios": 64800,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "all-boys",
@@ -660,14 +660,14 @@
     "capacity": 61000,
     "floodlights": true,
     "balance": 11615000,
-    "wageBill": 43556000,
+    "wageBill": 33877000,
     "socios": 58100,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-almagro",
@@ -832,14 +832,14 @@
     "capacity": 61000,
     "floodlights": true,
     "balance": 11798000,
-    "wageBill": 44243000,
+    "wageBill": 34411000,
     "socios": 59000,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-atletico-defensores-de-belgrano",
@@ -934,14 +934,14 @@
     "capacity": 50500,
     "floodlights": true,
     "balance": 13102000,
-    "wageBill": 49132000,
+    "wageBill": 38214000,
     "socios": 65500,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "sportivo-dock-sud",
@@ -1104,14 +1104,14 @@
     "capacity": 59500,
     "floodlights": true,
     "balance": 11490000,
-    "wageBill": 43087000,
+    "wageBill": 33512000,
     "socios": 57400,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "nueva-chicago",
@@ -1172,14 +1172,14 @@
     "capacity": 51500,
     "floodlights": true,
     "balance": 12247000,
-    "wageBill": 45925000,
+    "wageBill": 35719000,
     "socios": 61200,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-atletico-san-telmo",
@@ -1478,14 +1478,14 @@
     "capacity": 48500,
     "floodlights": true,
     "balance": 12993000,
-    "wageBill": 48723000,
+    "wageBill": 37896000,
     "socios": 65000,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "club-atletico-colegiales-argentina",
@@ -2396,14 +2396,14 @@
     "capacity": 54500,
     "floodlights": true,
     "balance": 10963000,
-    "wageBill": 41111000,
+    "wageBill": 31975000,
     "socios": 54800,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py"
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
   },
   {
     "club": "general-san-martin-avellaneda-1965",

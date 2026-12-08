@@ -19,6 +19,7 @@
   "files": [
     "aliases.json",
     "clubs.json",
+    "economy/money_events.json",
     "grounds.json",
     "people.json",
     "press/papers.json",

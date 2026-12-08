@@ -49,7 +49,7 @@ TAG_SETUP = "ARG65-03 generated placeholder (D30): m$n band values, tools/data/f
 # opening balance, an annual wage bill and a socio count; capacity and floodlights by band.
 BANDS = (
     # band, min percentile, balance, wageBill (a year), socios, capacity centre, floodlight chance
-    (1, 75.0, 12_000_000, 45_000_000, 60_000, 55_000, 1.0),
+    (1, 75.0, 12_000_000, 35_000_000, 60_000, 55_000, 1.0),
     (2, 50.0, 6_000_000, 24_000_000, 25_000, 32_000, 1.0),
     (3, 25.0, 2_500_000, 9_000_000, 8_000, 15_000, 0.5),
     (4, 0.0, 800_000, 3_000_000, 2_000, 6_000, 0.0),

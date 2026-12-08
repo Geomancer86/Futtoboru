@@ -19,7 +19,6 @@ import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.PreseasonProgress;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
-import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
@@ -129,7 +128,7 @@ public final class Preseason {
         Message m = CommitteeManager.letter(game, club, c, MSG_WELCOME, today, "msg_preseason_welcome_title",
                 "msg_preseason_welcome_text", owner(game), members.toString().trim(), ground,
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO),
-                Money.format(Committee.bandWeekly(club)));
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, Committee.bandWeekly(club))); // FIX-WAGEBAND65
         m.setPlainTextMessage(m.getPlainTextMessage() + practiceParagraph(game, club, today));
         m.setActionScreen(GameScreenId.COMMITTEE);
         return m;

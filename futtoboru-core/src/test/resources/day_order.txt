@@ -51,6 +51,7 @@ detail.pending
 committee
 preseason
 money.redenominate
+money.events
 jobs.openings?
 money.monthReset?
 money.members?

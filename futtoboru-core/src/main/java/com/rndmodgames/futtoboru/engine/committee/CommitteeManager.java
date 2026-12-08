@@ -29,7 +29,6 @@ import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.recruitment.WageRecord;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
-import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager;
 import com.rndmodgames.futtoboru.engine.career.Honours;
 import com.rndmodgames.futtoboru.engine.jobs.SecretaryFame;
@@ -391,7 +390,7 @@ public final class CommitteeManager {
             int base = last != null ? (int) Math.round((sizeRank + last) / 2.0) : sizeRank;
             c.setTargetPosition(target(game, club, league, n, base, sizeRank));
             c.setLeagueSize(n);
-            c.setStanding(standing(sizeRank, n));
+            c.setStanding(standingIn(game, league, club));
             c.setCupTiesExpected("leading".equals(c.getStanding()) ? 1 : 0);
         }
         // ECO-11: the club's country's own bands (in its money) first, else the default country's (data)
@@ -500,7 +499,16 @@ public final class CommitteeManager {
 
     /** ALL-01e: true for a league below the Football League (the Alliance) */
     static boolean isAllianceLeague(SaveGame game, League league) {
-        return league != null && !com.rndmodgames.futtoboru.engine.season.Leagues.isTopOf(game, league, com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid());
+        if (league == null) {
+            return false;
+        }
+        // L6-AUDIT: another country's divisions are no Alliance (a pyramid of their own); only the legacy pyramid and
+        // the leagues outside every pyramid are measured against the League
+        String pyramid = com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOf(game, league);
+        if (pyramid != null && !pyramid.equals(com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid())) {
+            return false;
+        }
+        return !com.rndmodgames.futtoboru.engine.season.Leagues.isTopOf(game, league, com.rndmodgames.futtoboru.engine.season.Leagues.legacyPyramid());
     }
 
     /** @return 1 for the biggest club of {@code members} by {@link #size}, and so on */
@@ -535,7 +543,33 @@ public final class CommitteeManager {
         if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()) {
             return "small";
         }
-        return standing(sizeRank(club, league.getLeagueClubs()), league.getLeagueClubs().size());
+        return standingIn(game, league, club);
+    }
+
+    /**
+     * FIX-STANDING65 (D31): the club's standing by its size among every club of its country's pyramid (all divisions),
+     * not only its own division: a Division One club that is small for Division One is still no small club. A league
+     * outside every pyramid (the Alliance) ranks among its own members, as before; a pyramid of one division reads
+     * the same as that division's own thirds.
+     */
+    static String standingIn(SaveGame game, League league, Club club) {
+        List<Club> members = new java.util.ArrayList<>();
+        java.util.Set<Club> seen = java.util.Collections.newSetFromMap(new java.util.IdentityHashMap<>());
+        String pyramid = com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOf(game, league);
+        for (League l : pyramid == null ? List.of(league) : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
+            if (l != null && l.getLeagueClubs() != null && (pyramid == null
+                    || pyramid.equals(com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOf(game, l)))) {
+                for (Club m : l.getLeagueClubs()) {
+                    if (m != null && m.getId() != null && seen.add(m)) {
+                        members.add(m);
+                    }
+                }
+            }
+        }
+        if (members.isEmpty()) {
+            members = league.getLeagueClubs();
+        }
+        return standing(sizeRank(club, members), members.size());
     }
 
     /**
@@ -548,7 +582,7 @@ public final class CommitteeManager {
         if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()) {
             return standingOf(game, club);
         }
-        return standing(sizeRank(club, league.getLeagueClubs()), league.getLeagueClubs().size());
+        return standingIn(game, league, club);
     }
 
     /** The club's size for its expectations: its ground and its balance (placeholder weights, D30). */
@@ -1054,7 +1088,7 @@ public final class CommitteeManager {
             lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
         lines.add(LanguageModLoader.format("committee_exp_wage_band",
-                Money.format(Committee.bandWeekly(club))));
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, Committee.bandWeekly(club)))); // FIX-WAGEBAND65: club money, not pounds
         if (ours(game, club) && c.getTargetPosition() != null) {
             String why = DifficultyDial.why(game, DifficultyDial.TARGET); // DIFF-02
             if (!why.isEmpty()) {

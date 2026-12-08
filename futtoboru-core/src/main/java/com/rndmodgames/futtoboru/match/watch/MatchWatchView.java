@@ -3067,7 +3067,7 @@ public final class MatchWatchView {
         int minute = log.minuteOf(tick);
         String replayTag = LanguageModLoader.getValue("watch_replay_tag");
         minuteLabel.setText(aet ? LanguageModLoader.getValue("fix_et_watch_after_extra_time")
-                        : over() ? LanguageModLoader.getValue("watch_full_time")
+                        : over() ? LanguageModLoader.getValue(frame.darkStop() ? "view_darkstop_caption" : "watch_full_time")
                                 : LanguageModLoader.format("match_goal_minute", minute));
         String clockLine = aet ? LanguageModLoader.getValue("fix_et_watch_aet_mark")
                 : Scoreboard.clockText(minute, secondHalf, over());

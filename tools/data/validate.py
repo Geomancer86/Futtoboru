@@ -171,6 +171,7 @@ ERA_ATMO_EFFECTS = {
 INSTITUTION_TYPES = {"church", "cricket", "rugby", "old-boys", "pub", "brewery", "works", "railway", "school", "athletic"}
 LINK_RELATIONS = {"founded-by", "landlord", "patron", "absorbed", "meeting-place", "section-of", "works-team-of"}
 LINK_CHANNELS = {"ground", "members", "money", "standing", "jobs"}
+MONEY_EVENT_KINDS = {"grant", "loan", "other"}  # MONEY-EVENTS
 LINK_END_REASONS = {"lapsed", "quarrel", "unknown"}
 OFFICIAL_ROLES = {"referee", "umpire", "linesman"}  # REF-02: era-bound, see check_official_season
 OFFICIAL_COMPETITIONS = {"football-league", "fa-cup"}
@@ -252,7 +253,7 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "weekday": WEEKDAYS, "cup_round": CUP_ROUNDS, "neutral_gate": NEUTRAL_GATES, "later_draws": LATER_DRAWS,
          "club_origin": CLUB_ORIGINS, "rating_role": RATING_ROLES, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
-         "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS,
+         "institution_type": INSTITUTION_TYPES, "link_relation": LINK_RELATIONS, "link_channel": LINK_CHANNELS, "money_event_kind": MONEY_EVENT_KINDS,
          "link_end_reason": LINK_END_REASONS, "place_kind": PLACE_KINDS, "currency_display": CURRENCY_DISPLAYS,
          "fx_pivot": FX_PIVOTS, "fx_regime": FX_REGIMES, "fx_market": FX_MARKETS,
          "official_role": OFFICIAL_ROLES, "official_competition": OFFICIAL_COMPETITIONS,
@@ -781,6 +782,13 @@ SPECS = {
     "member_club": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
                     "baseSocios": ("int", True), "duesPence": ("int", True), "duesTop": ("int", False),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # MONEY-EVENTS (FUT-05 G6): a dated real club money event (MoneyEvents): signed amount in the club's book money
+    "club_money_event": {"id": ("str", True), "club": ("ref:club", True), "date": ("date", True),
+                          "amount": ("num", True), "kind": ("enum:money_event_kind", True),
+                          "principal": ("num", False), "repaymentPerSeason": ("num", False),
+                          "years": ("int", False), "reason": ("str", False),
+                          "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                          "notes": ("str", False)},
     # ECO-12 (D73, ECONOMY_1965): a country's admission from a day in that day's money; `monthly` steps each month
     # toward the country's next record (AdmissionTables)
     "admission_price": {"id": ("str", True), "country": ("ref:country", True), "currency": ("ref:currency", True),
@@ -1308,6 +1316,7 @@ PACK_FILES = {
     "finances/bank_rate.json": ("bank_rate", None),
     "finances/league_distributions.json": ("league_distribution", None),
     "finances/member_clubs.json": ("member_club", None),
+    "economy/money_events.json": ("club_money_event", None),
     "finances/admission.json": ("admission_price", None),
     "finances/gate_shares.json": ("gate_share", None),
     "transfers/markets.json": ("transfer_market", None),
@@ -1364,6 +1373,8 @@ SEASON_FILES = {
     "history.json": ("season_history", None),
     "contracts.json": ("contract_band", None),
     "economy.json": ("economy", None),
+    # WC66-AID: staging keeps a season's dated club money events here; the builder ships them as economy/money_events.json
+    "money_events.json": ("club_money_event", None),
 }
 
 
