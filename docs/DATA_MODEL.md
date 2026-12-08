@@ -707,6 +707,18 @@ laid over `engine/ticks.json`), `confidence`, `sources`, `note`. Before every ro
 their own CAL-00 numbers (factor 1); a country's rows replace the default rows at its clubs; the latest `from` of the
 chosen set wins. Mods add or replace rows by id; two rows of one country on one day are an error.
 
+## Club money events (MONEY-EVENTS, FUT-05 G6): `economy/money_events.json`
+A pack file (list it in `pack.json` `files`; `[]` when empty) of dated real club money: grants, loans, one-off sums.
+Spec `club_money_event`, no runtime number. Each record: `id`, `club` (club id, e.g. `newton-heath`), `date`
+(yyyy-mm-dd), `amount` (signed, in the club's own book money on that day, as `economy.json` money; a loan's amount is
+the cash received), `kind` (`grant` | `loan` | `other`), optional loan terms `principal` (owed back, default the amount),
+`repaymentPerSeason` (default principal / `years`), `years` (default 1), `reason` (short English words for the
+secretary's letter, "towards the World Cup works at Goodison"), `confidence`, `sources`, `notes`. On `date` the club's
+balance moves (AI and player clubs alike; a grant or other receipt is also season/month income, a loan is debt); a
+loan repays its per-season sum on each anniversary of `date` until clear. The player's club gets a letter and the
+Finances ledger shows "Grants and one-off money"; the debts show the loan owed. Engine: `MoneyEvents`, ledger
+`Club.getMoneyEvents()`.
+
 ## Rename log
 | Date | Kind | Old id | New id | Why | Approved by |
 |---|---|---|---|---|---|

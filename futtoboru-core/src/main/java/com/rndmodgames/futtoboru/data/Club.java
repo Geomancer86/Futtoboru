@@ -119,6 +119,8 @@ public class Club implements Serializable {
     private ClubRecords records;
     /** ECO-15: socios and dues (member clubs) or directors' loans and dividend (board clubs); optional in saves. */
     private ClubMembership membership;
+    /** MONEY-EVENTS: dated real grants, loans and their repayments ({@code engine.finances.MoneyEvents}); optional in saves. */
+    private java.util.List<ClubMoneyEntry> moneyEvents;
 
     /**
      * ECO65-PH2: the club's own members' money (season tickets and members' subscriptions), pounds a year, from its
@@ -676,6 +678,14 @@ public class Club implements Serializable {
 
     public void setMembership(ClubMembership membership) {
         this.membership = membership;
+    }
+
+    /** MONEY-EVENTS: the club's money-event ledger, oldest first (empty for a save without one) */
+    public java.util.List<ClubMoneyEntry> getMoneyEvents() {
+        if (moneyEvents == null) {
+            moneyEvents = new java.util.ArrayList<>();
+        }
+        return moneyEvents;
     }
 
     public ClubRecords getRecords() {

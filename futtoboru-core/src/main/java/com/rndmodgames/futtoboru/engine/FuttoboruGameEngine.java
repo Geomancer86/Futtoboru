@@ -1317,6 +1317,11 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(), newDate.toLocalDate(),
                 messageManager != null ? messageManager::deliverMessage : null));
 
+        // MONEY-EVENTS: a club's dated real grant or loan reaches its balance, and a loan its yearly repayment
+        step("money.events", () -> com.rndmodgames.futtoboru.engine.finances.MoneyEvents.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(),
+                messageManager != null ? messageManager::deliverMessage : null));
+
         // Update Job Openings (v1.0)
         if (gameInstance.getJobManager() != null) {
             step("jobs.openings", gameInstance.getJobManager()::updateJobOpenings);
