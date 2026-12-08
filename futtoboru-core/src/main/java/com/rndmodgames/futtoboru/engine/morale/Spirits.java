@@ -153,6 +153,17 @@ public final class Spirits {
         return 1.0 + rules.get(RESULT_WEIGHT) * (mean(rules, onField) - rules.get(LEVEL)) / 100.0;
     }
 
+    /**
+     * ENG-SPIRITS: one man's share of {@link #sideFactor} for the ECS engine, which plays men, not a side: x (1 +
+     * {@code result-weight} x (his spirits - {@code level}) / 100) on his ratings. The mean of the eleven's factors is
+     * the instant result's side factor (the rule is linear). Exactly 1 at level and with no spirits saved; no draw.
+     */
+    public static double manFactor(Player p) {
+        Map<String, Double> rules = rules();
+        double off = of(rules, p) - rules.get(LEVEL);
+        return off == 0 ? 1.0 : 1.0 + rules.get(RESULT_WEIGHT) * off / 100.0;
+    }
+
     /** MOR-03: -1 when these men are low enough to be a why ({@code why-low}), +1 in good heart ({@code why-high}), else 0. */
     public static int why(List<Player> men) {
         if (men == null || men.isEmpty()) {
