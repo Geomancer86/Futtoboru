@@ -9,7 +9,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-START-HOLIDAY + FIX-START-REENTRY + FIX-UI-OVERFLOW65 | WS | 2026-12-08 | D31 producer playtest halt (797dec0e): start-at-opening frozen on UI thread, Start Career re-entry, close-season text, Load Game / Choose a Season overflow |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | HON-a + POL-24 ("estimated" marks + Settings switch to hide them) | BOOK3PRO | `b3/HON-a` | 2026-12-08 |
