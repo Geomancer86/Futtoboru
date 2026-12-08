@@ -136,7 +136,12 @@ public class PersonDetailsScreenTable extends VisTable {
         // CAREER-12: retire, or the committee's men to follow him; the men before him
         if (save != null && game instanceof Futtoboru) {
             VisTable succession = SuccessionCard.of(save, person, ((Futtoboru) game).random(),
-                    () -> rebuildKeepingScroll(save.getOwner()));
+                    () -> rebuildKeepingScroll(save.getOwner()),
+                    () -> {
+                        if (menuManager != null && menuManager.getTopMenu() != null) {
+                            menuManager.getTopMenu().openSuccessionChoice();
+                        }
+                    });
             if (succession != null) {
                 add(succession).colspan(2).left().top().growX().padBottom(gap);
                 row();

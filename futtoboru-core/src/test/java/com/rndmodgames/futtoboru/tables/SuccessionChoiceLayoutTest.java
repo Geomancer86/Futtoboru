@@ -112,4 +112,30 @@ class SuccessionChoiceLayoutTest extends ScreenHarness {
             stage.dispose();
         }
     }
+    /** SUCC-07: a hand-over at 55 shows the cost why line and the three fates, fits, and stays on without change */
+    @Test
+    void aHandoverShowsTheCostLineAndTheFates() {
+        save.setSuccession(null);
+        save.getOwner().setReputation(90);
+        save.getOwner().setBirthDate(save.getGameDate().minusYears(55).minusDays(10));
+        Succession.handOver(save);
+        for (float[] size : WINDOWS) {
+            Stage stage = stage();
+            try {
+                SuccessionChoiceScreen screen = open(stage, size);
+                String where = where("handover choice", size);
+                assertFits(stage, screen, where);
+                assertEveryButtonListens(screen, where);
+                assertNotNull(screen.findActor(SuccessionChoiceScreen.COST_NAME), where + ": the why line");
+                for (String fate : new String[] { "committee", "elsewhere", "retired" }) {
+                    assertNotNull(named(screen, SuccessionChoiceScreen.FATE_NAME + fate), where + ": " + fate);
+                }
+                assertNotNull(named(screen, SuccessionChoiceScreen.STAY_NAME), where + ": a voluntary offer may be left");
+                press(named(screen, SuccessionChoiceScreen.FATE_NAME + "elsewhere"));
+                assertTrue(SuccessionOffer.FATE_ELSEWHERE.equals(save.getSuccession().getFate()), where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
 }

@@ -4,6 +4,7 @@ import java.util.List;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Touchable;
+import com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
@@ -41,6 +42,10 @@ public final class SuccessionChoiceScreen extends VisTable {
     public static final String NAME = "succession-choice";
     public static final String CHOOSE_NAME = "succession-choice-take-";
     public static final String END_NAME = "succession-choice-end";
+    /** SUCC-07: the old man's fate buttons, {@code FATE_NAME + "committee"|"elsewhere"|"retired"} */
+    public static final String FATE_NAME = "succession-choice-fate-";
+    /** SUCC-07: the early hand-over's why line */
+    public static final String COST_NAME = "succession-choice-handover-cost";
     public static final String STAY_NAME = "succession-choice-stay";
     public static final String MENU_NAME = "succession-choice-menu";
     public static final String SUMMARY_NAME = "succession-summary";
@@ -92,9 +97,20 @@ public final class SuccessionChoiceScreen extends VisTable {
     private void choice(VisTable content, SuccessionOffer offer) {
         Person owner = save.getOwner();
         boolean died = SuccessionOffer.DIED.equals(offer.getReason());
+        boolean handover = SuccessionOffer.HANDOVER.equals(offer.getReason());
         content.add(heading(LanguageModLoader.getValue(died ? "succession_offer_title_died"
-                : "succession_offer_title_retired"))).left().growX().row();
+                : handover ? "succession_offer_title_handover" : "succession_offer_title_retired"))).left().growX().row();
         content.add(WrapLabel.wrapped(Succession.whyLine(owner, offer.getReason(), save.getGameDate()))).left().growX().row();
+        if (handover) {
+            // SUCC-07: before 60 the legacy pays a share, said before the player confirms
+            String cost = Succession.handoverCostLine(save);
+            if (cost != null) {
+                VisLabel costLabel = WrapLabel.wrapped(cost);
+                costLabel.setName(COST_NAME);
+                content.add(costLabel).left().growX().padTop(UiTheme.space("xs")).row();
+            }
+            fateRow(content, offer);
+        }
         content.add(WrapLabel.wrapped(LanguageModLoader.getValue("succession_choice_prompt"))).left().growX()
                 .padBottom(UiTheme.space("sm")).row();
 
@@ -126,6 +142,33 @@ public final class SuccessionChoiceScreen extends VisTable {
         content.add(Cards.dim(LanguageModLoader.getValue("succession_end_note"))).left().growX()
                 .padTop(UiTheme.space("sm")).row();
         content.add(buttons).left().row();
+    }
+
+    /** SUCC-07: what becomes of the old man: a seat on the committee, a post elsewhere, or retirement */
+    private void fateRow(VisTable content, SuccessionOffer offer) {
+        content.add(Cards.titleLabel(LanguageModLoader.getValue("succession_fate_title"))).left().growX()
+                .padTop(UiTheme.space("xs")).row();
+        VisTable row = new VisTable(true);
+        row.left();
+        ButtonGroup<VisTextButton> group = new ButtonGroup<>();
+        String[][] fates = { { SuccessionOffer.FATE_COMMITTEE, "succession_fate_committee" },
+                { SuccessionOffer.FATE_ELSEWHERE, "succession_fate_elsewhere" },
+                { SuccessionOffer.FATE_RETIRED, "succession_fate_retired" } };
+        for (String[] pair : fates) {
+            final String fate = pair[0];
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(pair[1]), UiTheme.style("button.toggle"));
+            b.setName(FATE_NAME + fate);
+            b.setChecked(fate.equals(offer.getFate()));
+            b.addListener(changed(() -> {
+                if (b.isChecked()) {
+                    Succession.setFate(save, fate);
+                }
+            }));
+            group.add(b);
+            row.add(b).left();
+        }
+        content.add(row).left().row();
+        content.add(Cards.dim(LanguageModLoader.getValue("succession_fate_note"))).left().growX().row();
     }
 
     private VisTable choiceCard(SuccessionChoices.Choice choice, int index) {

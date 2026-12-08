@@ -29,6 +29,8 @@ public final class SuccessionCard {
     public static final String CARD_NAME = "succession-card";
     public static final String RETIRE_NAME = "succession-retire";
     public static final String STAY_NAME = "succession-stay";
+    /** SUCC-07: "Hand over the club", at any age */
+    public static final String HANDOVER_NAME = "succession-handover";
     public static final String CHOOSE_NAME = "succession-choose-";
 
     private SuccessionCard() {
@@ -36,12 +38,22 @@ public final class SuccessionCard {
 
     /** @return the card, or null when there is nothing to show (too young, no offer, no predecessors) */
     public static VisTable of(SaveGame save, Person owner, RandomSource root, Runnable refresh) {
+        return of(save, owner, root, refresh, null);
+    }
+
+    /**
+     * @param openChoice SUCC-07: opens the full-screen succession choice once a hand-over is opened (null: the card
+     *        only refreshes)
+     */
+    public static VisTable of(SaveGame save, Person owner, RandomSource root, Runnable refresh, Runnable openChoice) {
         if (save == null || owner == null) {
             return null;
         }
         SuccessionOffer offer = save.getSuccession();
         boolean mayRetire = Succession.mayRetire(save);
-        if (offer == null && !mayRetire && save.getPredecessors().isEmpty()) {
+        boolean mayHandOver = offer == null && owner == save.getOwner() && !owner.isRetired()
+                && owner.getCurrentClubId() != null;
+        if (offer == null && !mayRetire && !mayHandOver && save.getPredecessors().isEmpty()) {
             return null;
         }
         VisTable card = Cards.card("succession_card_title");
@@ -60,6 +72,23 @@ public final class SuccessionCard {
                 }
             });
             card.add(retire).left().padTop(UiTheme.space("xs")).row();
+        }
+        if (mayHandOver) {
+            card.add(new WrapLabel(LanguageModLoader.getValue("succession_handover_card"))).left().growX()
+                    .padTop(UiTheme.space("xs")).row();
+            VisTextButton hand = new VisTextButton(LanguageModLoader.getValue("succession_handover_button"));
+            hand.setName(HANDOVER_NAME);
+            hand.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    Succession.handOver(save);
+                    refresh.run();
+                    if (openChoice != null) {
+                        openChoice.run();
+                    }
+                }
+            });
+            card.add(hand).left().padTop(UiTheme.space("xs")).row();
         }
         if (!save.getPredecessors().isEmpty()) {
             card.add(Cards.titleLabel(LanguageModLoader.getValue("succession_predecessors_title"))).left().growX()
