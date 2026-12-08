@@ -9,7 +9,8 @@ import java.util.List;
  * latest entry whose {@code from} is on or before it, if that entry has not ended. Only a real chain of renames is
  * read (two entries or more: Newton Heath to Manchester United, Royal Arsenal to Arsenal); a lone entry is a
  * pre-name or a gap in the data and never changes the shown name, and nor does an entry that only lengthens the
- * record name (Newton Heath LYR, Ardwick Association Football Club).
+ * record name (Newton Heath LYR, Ardwick Association Football Club), unless it is marked {@code rename}
+ * (Stoke to Stoke City).
  */
 public final class ClubNames {
 
@@ -28,7 +29,7 @@ public final class ClubNames {
             }
         }
         if (inForce == null || (inForce.getTo() != 0 && inForce.getTo() < year)
-                || inForce.getName().toLowerCase().contains(base.toLowerCase())) {
+                || (!inForce.isRename() && inForce.getName().toLowerCase().contains(base.toLowerCase()))) {
             return base;
         }
         return inForce.getName();

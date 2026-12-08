@@ -421,7 +421,25 @@
       "https://en.wikipedia.org/wiki/Stoke_City_F.C.",
       "https://en.wikipedia.org/wiki/History_of_Stoke_City_F.C."
     ],
-    "notes": "H-01b (docs/data/history/clubs/stoke.md): founded 1863 is the club's own (official) year; 1868 is the first documented match and was the value here before. Both are defensible: disputed."
+    "notes": "H-01b (docs/data/history/clubs/stoke.md): founded 1863 is the club's own (official) year; 1868 is the first documented match and was the value here before. Both are defensible: disputed.",
+    "nameHistory": [
+      {
+        "name": "Stoke",
+        "from": 1863,
+        "to": 1925,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+        ]
+      },
+      {
+        "name": "Stoke City",
+        "from": 1925,
+        "rename": true,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+        ]
+      }
+    ]
   },
   {
     "id": "old-westminsters",
