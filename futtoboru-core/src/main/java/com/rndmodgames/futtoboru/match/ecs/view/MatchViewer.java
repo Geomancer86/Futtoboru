@@ -77,6 +77,9 @@ public final class MatchViewer {
         this.qualityProbe = com.rndmodgames.futtoboru.ui.gfx.QualityPick.firstOpen(frame.quality());
         MatchSystems.installDrawPasses(world, frame, extraPoses);
         this.interpolation = world.engine().getSystem(InterpolationPass.class);
+        if (world.params().rules != null) { // VIEW-SUBS: no bench before the era allows substitutes
+            frame.subs().setRule(world.params().rules.substitutesAllowed());
+        }
         if (interpolation == null) {
             throw new IllegalStateException("MatchSystems.installDrawPasses must install the InterpolationPass");
         }
@@ -109,6 +112,24 @@ public final class MatchViewer {
         this.atmosphere = atmosphere;
         frame.setExhibitionPlan(atmosphere == null ? null : atmosphere.exhibition());
         frame.setAtmosphere(atmosphere, era);
+        frame.setGroundCountry(countryOf(atmosphere));
+    }
+
+    /**
+     * VIEW-PAPELITOS: the home ground's country id from the game data (the home club's {@code country}), or null when
+     * there is no data (headless scenes) or no ground. The watch screen's region stays "england" for the older looks.
+     */
+    static String countryOf(AtmosphereContext ctx) {
+        if (ctx == null || ctx.groundId() == null) {
+            return null;
+        }
+        try {
+            var data = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getGameData();
+            var club = data == null ? null : data.get("club", ctx.groundId());
+            return club == null ? null : club.str("country", null);
+        } catch (RuntimeException | LinkageError e) {
+            return null;
+        }
     }
 
     /**
@@ -265,6 +286,7 @@ public final class MatchViewer {
      * passes {@code live.events()} before the first frame). Null: ball and body cues only.
      */
     public void setEventLog(com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog log) {
+        frame.subs().setEventLog(log); // VIEW-SUBS: the substitutions logged are walked on and off
         if (sounds != null) {
             sounds.setEventLog(log);
         }

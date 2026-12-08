@@ -21,6 +21,9 @@ public final class FlashPass extends EntitySystem implements DrawPass {
     public void draw(FrameContext frame) {
         ViewJuice juice = view.juice();
         alpha = (float) juice.flashAlpha(view.viewSeconds());
+        if (view.draws() && view.pitch() != null) {
+            pressFlashes(juice);
+        }
         if (!view.draws() || alpha <= 0 || view.pitch() == null) {
             return;
         }
@@ -36,6 +39,22 @@ public final class FlashPass extends EntitySystem implements DrawPass {
         ViewColors.set(batch, 0xFFFFFF, alpha);
         batch.draw(view.art().white(), left, bottom, right - left, top - bottom);
         ViewColors.white(batch);
+        batch.end();
+    }
+
+    /** VIEW-PRESSMEN: the flashes of the cameras behind the goal that scored (none with Reduce motion). */
+    private void pressFlashes(ViewJuice juice) {
+        PressPhotographers.Plan plan = PressPhotographers.plan(view);
+        double goalAt = view.moment().startSeconds();
+        double now = view.viewSeconds();
+        if (!plan.any() || view.moment().side() == null || now - goalAt > 1.0) {
+            return;
+        }
+        Batch batch = view.batch();
+        batch.begin();
+        PressPhotographers.drawFlashes(batch, view.art().white(), view.viewCamera(),
+                PressPhotographers.spots(view.vfxSeed(), plan, view.pitch().halfLength()), plan.style(),
+                PressPhotographers.endOf(view.moment().goalX()), goalAt, now, juice.strength());
         batch.end();
     }
 
