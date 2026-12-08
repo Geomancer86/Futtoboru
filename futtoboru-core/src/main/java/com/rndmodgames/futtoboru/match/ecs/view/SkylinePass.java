@@ -48,6 +48,7 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
     private double nextGust;
     private int puffsDrawn;
     private int lampsLit;
+    private int steamDrawn;
     private int starsDrawn;
 
     public SkylinePass(ViewFrame view) {
@@ -97,9 +98,44 @@ public final class SkylinePass extends EntitySystem implements DrawPass {
         if (smoke) {
             smoke(batch, white, sky, offset, base, width, frame.viewSeconds());
         }
+        steam(batch, white, sky, offset, base, width);
         lamps(batch, white, sky, offset, base, width);
         ViewColors.white(batch);
         batch.end();
+    }
+
+    /**
+     * VIEW-STEAM: the plume of a passing train behind the stand ({@link TrainSteam}), at a ground beside a railway when
+     * the era row allows it. A function of the match clock and the wind, so a scrubbed replay shows the same plume.
+     */
+    private void steam(Batch batch, TextureRegion white, SkylineArt sky, int offset, float base, float width) {
+        steamDrawn = 0;
+        if (!TrainSteam.active(view)) {
+            return;
+        }
+        double clock = view.tick() * view.tickSeconds();
+        double wind = TrainSteam.windPx(view.windX());
+        float line = base + 4;
+        for (TrainSteam.Puff p : TrainSteam.plume(view.vfxSeed(), clock, wind)) {
+            float sx = Math.floorMod(Math.round(p.along() * sky.width) - offset, sky.width);
+            if (sx > width + 24) {
+                sx -= sky.width;
+            }
+            float px = (float) Math.round(sx + p.dx());
+            float py = (float) Math.round(line + p.rise());
+            float r = (float) Math.round(p.radius());
+            if (px < -40 || px > width + 40) {
+                continue;
+            }
+            ViewColors.set(batch, p.steam() ? TrainSteam.STEAM_RGB : TrainSteam.COAL_RGB, (float) p.alpha());
+            batch.draw(white, px - r, py - r, r * 2, r * 2);
+            steamDrawn++;
+        }
+    }
+
+    /** Train puffs drawn in the last frame (0 headless, without the flag, or with the era row off). */
+    public int steamDrawn() {
+        return steamDrawn;
     }
 
     /** VIEW-NIGHT: stars in the night sky above the skyline: fixed spots (a hash of the index), they do not scroll. */

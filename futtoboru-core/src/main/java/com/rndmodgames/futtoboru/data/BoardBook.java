@@ -21,6 +21,32 @@ public class BoardBook implements Serializable {
     private String lastAsk;
     private String lastAnswer;
 
+    // GP-09b: the season's transfer purse, in pounds (currency-neutral): spent, given back by sales, granted on request
+    private int purseSeason;
+    private java.math.BigDecimal purseSpent = java.math.BigDecimal.ZERO;
+    private java.math.BigDecimal purseBack = java.math.BigDecimal.ZERO;
+    private java.math.BigDecimal purseExtra = java.math.BigDecimal.ZERO;
+    /** the football year the manager last asked for more money / for the ground, 0 = never */
+    private int moneyAskedSeason;
+    private int groundAskedSeason;
+    /** the chairman's last answer to an ask of the manager's: "money:yes", "ground:no" ... */
+    private String lastRequest;
+
+    public int getPurseSeason() { return purseSeason; }
+    public void setPurseSeason(int v) { this.purseSeason = v; }
+    public java.math.BigDecimal getPurseSpent() { return purseSpent != null ? purseSpent : java.math.BigDecimal.ZERO; }
+    public void setPurseSpent(java.math.BigDecimal v) { this.purseSpent = v; }
+    public java.math.BigDecimal getPurseBack() { return purseBack != null ? purseBack : java.math.BigDecimal.ZERO; }
+    public void setPurseBack(java.math.BigDecimal v) { this.purseBack = v; }
+    public java.math.BigDecimal getPurseExtra() { return purseExtra != null ? purseExtra : java.math.BigDecimal.ZERO; }
+    public void setPurseExtra(java.math.BigDecimal v) { this.purseExtra = v; }
+    public int getMoneyAskedSeason() { return moneyAskedSeason; }
+    public void setMoneyAskedSeason(int v) { this.moneyAskedSeason = v; }
+    public int getGroundAskedSeason() { return groundAskedSeason; }
+    public void setGroundAskedSeason(int v) { this.groundAskedSeason = v; }
+    public String getLastRequest() { return lastRequest; }
+    public void setLastRequest(String v) { this.lastRequest = v; }
+
     public String getChairmanTrait() {
         return chairmanTrait;
     }

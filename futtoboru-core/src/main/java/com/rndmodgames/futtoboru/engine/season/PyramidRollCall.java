@@ -15,6 +15,8 @@ import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
+import com.rndmodgames.futtoboru.engine.era.PostwarRules;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
@@ -254,8 +256,11 @@ public final class PyramidRollCall {
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(MSG_MOVES);
         m.setPriority(MessagePriority.URGENT);
-        String titleKey = promoted ? "move_pyr_up_title" : "move_pyr_down_title";
-        String textKey = promoted ? "move_pyr_up_text" : "move_pyr_down_text";
+        // ARG-RULES: the country's own relegation word (era league.relegation, data) rather than the English one
+        PostwarRules.Relegation rel = save.getGameDate() == null ? PostwarRules.Relegation.PLACES
+                : PostwarRules.relegation(EraRules.at(save.getGameDate().toLocalDate(), EraRules.countryOf(own), null));
+        String titleKey = moveKey(promoted, rel, "title");
+        String textKey = moveKey(promoted, rel, "text");
         String upper = promoted ? dest.getName() : league.getName();
         String lower = promoted ? league.getName() : dest.getName();
         m.setTitle(LanguageModLoader.format(titleKey, own.getName(), season));
@@ -263,6 +268,19 @@ public final class PyramidRollCall {
         m.setIsRead(false);
         m.setIsDeleted(false);
         messages.deliverMessage(m);
+    }
+
+    /**
+     * ARG-RULES: the bundle key of the own-club move letter; a drop under the averages system (the Argentine
+     * promedios, era {@code league.relegation} AVERAGES) has its own words, the descenso.
+     *
+     * @param part "title" or "text"
+     */
+    static String moveKey(boolean promoted, PostwarRules.Relegation rel, String part) {
+        if (promoted) {
+            return "move_pyr_up_" + part;
+        }
+        return "move_pyr_down_" + (rel == PostwarRules.Relegation.AVERAGES ? "avg_" : "") + part;
     }
 
     /** the rule and the place; empty when the final table or the link's count is not known */

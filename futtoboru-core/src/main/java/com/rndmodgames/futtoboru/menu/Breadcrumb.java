@@ -36,6 +36,7 @@ public final class Breadcrumb {
             Map.entry(GameScreenId.LEAGUE_DETAIL, "crumb_league"),
             Map.entry(GameScreenId.CUP_DETAIL, "crumb_cup"),
             Map.entry(GameScreenId.CUP_PLAYOFFS, "crumb_playoffs"),
+            Map.entry(GameScreenId.WORLD_CUP, "crumb_world_cup"),
             Map.entry(GameScreenId.COUNTRY, "crumb_country"),
             Map.entry(GameScreenId.TACTICS, "crumb_tactics"),
             Map.entry(GameScreenId.SEASON_PAGE, "crumb_season"),

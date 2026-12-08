@@ -649,6 +649,7 @@ public class GameData {
                 "cupAdmissionPence", "num!", "friendlyAdmissionPence", "num!", "friendlyCrowd", "num!",
                 "friendlyCrowdMax", "int!", "subscriptions", "num!", "overheads", "num!", "friendlyChance", "num!",
                 "friendlyGuarantee", "num", "domesticGuaranteeShare", "num", "friendlyGateShare", "num", "admissionSteps", "nums",
+                "leagueCrowdScale", "num", "leagueCrowdPull", "num", "leagueCrowdLevels", "nums",
                 "confidence", "enum:confidence!", "sources", "strs!", "notes", "str");
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
                 "startSeasons", "strs", "hiddenStart", "bool", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
@@ -813,6 +814,10 @@ public class GameData {
         spec("national_selection", "id", "str!", "country", "ref:country!", "from", "date!", "until", "date",
                 "mode", "str!", "person", "str", "clubMustRelease", "bool!", "leagueStops", "bool!",
                 "picksAbroad", "bool!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // H-14a: a World Cup match: a group match names both sides, a knockout one names slots ("1:A" = winner of group A, "W:qf1")
+        spec("tournament_fixture", "id", "str!", "competition", "str!", "stage", "str!", "group", "str", "date", "date!",
+                "home", "ref:country", "away", "ref:country", "homeSlot", "str", "awaySlot", "str", "venue", "str!",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("national_side", "id", "str!", "country", "ref:country!", "tier", "int!", "strength", "num!",
                 "colours", "strs", "homeGrounds", "strs", "standingSquad", "strs",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -842,11 +847,21 @@ public class GameData {
         // ECO-07 (D73, ECONOMY_1965 §4.3): a country's price level on a day, in that day's money (PriceIndex)
         spec("price_index", "id", "str!", "country", "ref:country!", "currency", "ref:currency!", "date", "date!",
                 "index", "num!", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // GP-01a (FUT-05 Q-4): a market's asking-price model from a day (AskingPrice); placeholder numbers (D30)
+        spec("transfer_fee_model", "id", "str!", "country", "ref:country!", "from", "date!", "basePounds", "num!",
+                "ratingPower", "num!", "levelScale", "nums!", "noLeagueScale", "num!", "yearLeftShare", "num!",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // TRF-16: a dated real move an AI buyer makes in Historical (HistoricalAnchors); ids are data ids, not refs: the
         // men and clubs may live in a pack or staging only, and an anchor whose man or club is absent is skipped
         spec("transfer_anchor", "id", "str!", "date", "date!", "dateCertainty", "str", "person", "str!", "from", "str!",
                 "to", "str!", "fee", "num", "currency", "ref:currency", "feeText", "str", "confidence",
                 "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // STAFF-ANCHOR: a dated real change in a club's staff post (StaffAnchors, Historical only); like transfer_anchor
+        // the ids are data ids, not refs: a man or club absent from the save leaves the anchor skipped. `role` is a
+        // profession data id (the manager's top post is `secretary`); `incoming` names a person record
+        spec("staff_anchor", "id", "str!", "date", "date!", "dateCertainty", "str", "club", "str!", "role", "str!",
+                "outgoing", "str", "incoming", "str!", "incomingName", "str", "confidence", "enum:data_confidence!",
+                "sources", "strs!", "notes", "str");
         // TRF-02: a country's transfer market from a day (TransferMarkets); the *Param fields point at era parameters
         spec("transfer_market", "id", "str!", "country", "ref:country!", "from", "date!", "system",
                 "enum:transfer_system!", "amateur", "enum:amateur_status", "eraCompetition", "str", "retainParam", "str",
@@ -935,7 +950,9 @@ public class GameData {
         PACK_FILES.put("finances/admission.json", new String[] { "admission_price", null });
         PACK_FILES.put("finances/gate_shares.json", new String[] { "gate_share", null });
         PACK_FILES.put("transfers/anchors.json", new String[] { "transfer_anchor", null });
+        PACK_FILES.put("staff/anchors.json", new String[] { "staff_anchor", null });
         PACK_FILES.put("transfers/markets.json", new String[] { "transfer_market", null });
+        PACK_FILES.put("transfers/fee_models.json", new String[] { "transfer_fee_model", null });
         PACK_FILES.put("contracts/advice.json", new String[] { "advice_rule", ADVICE_RULE });
         PACK_FILES.put("health/influenza.json", new String[] { "influenza_wave", null });
         PACK_FILES.put("health/tuning.json", new String[] { "vice_tuning", null });
@@ -955,6 +972,7 @@ public class GameData {
         PACK_FILES.put("internationals/competitions.json", new String[] { "international_competition", null });
         PACK_FILES.put("internationals/selection.json", new String[] { "national_selection", null });
         PACK_FILES.put("internationals/sides.json", new String[] { "national_side", null });
+        PACK_FILES.put("internationals/world_cup_1966.json", new String[] { "tournament_fixture", null });
         PACK_FILES.put("institutions.json", new String[] { "institution", INSTITUTION });
         PACK_FILES.put("club_links.json", new String[] { "club_link", CLUB_LINK });
         PACK_FILES.put("places.json", new String[] { "place", PLACE });
@@ -3038,7 +3056,8 @@ public class GameData {
     /** G-12a: money and admission are not negative; the crowd, overheads and friendly chance are shares 0-1. */
     private void checkEconomy(JsonValue b, String where) {
         for (String f : new String[] { "startingBalance", "leagueAdmissionPence", "cupAdmissionPence",
-                "friendlyAdmissionPence", "subscriptions", "friendlyCrowdMax", "friendlyGuarantee" }) {
+                "friendlyAdmissionPence", "subscriptions", "friendlyCrowdMax", "friendlyGuarantee", "leagueCrowdScale",
+                "leagueCrowdPull" }) {
             JsonValue v = b.get(f);
             if (v != null && v.isNumber() && v.asDouble() < 0) {
                 report.error(where, "`" + f + "` " + v.asDouble() + " is negative");

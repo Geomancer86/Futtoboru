@@ -782,6 +782,12 @@ public final class ContinentalCups {
      * ({@code cont:squad:<data id>}). A club with men already is left alone.
      */
     public static void ensureSquad(SaveGame game, Club club, LocalDate today, RandomSource random) {
+        ensureSquad(game, club, today, random, club == null ? List.of() : starsOf(club, today));
+    }
+
+    /** {@link #ensureSquad(SaveGame, Club, LocalDate, RandomSource)} with given named stars (GP-12). */
+    public static void ensureSquad(SaveGame game, Club club, LocalDate today, RandomSource random,
+            List<ContinentalCompetitions.Star> stars) {
         if (club == null || (club.getPlayers() != null && !club.getPlayers().isEmpty())) {
             return;
         }
@@ -804,8 +810,77 @@ public final class ContinentalCups {
             }
             club.getPlayers().add(player);
         }
+        int named = namedStars(club, stars, r);
         Log.info(Log.ENGINE_CUP, "ContinentalCups", club.getName() + " (" + dataId + ") meets a club of the world: "
-                + SQUAD.length + " generated men at level " + FOREIGN_LEVEL + " (placeholder)");
+                + (SQUAD.length - named) + " generated men at level " + FOREIGN_LEVEL + " (placeholder) and " + named
+                + " named stars");
+    }
+
+    /** GP-12: how far above the generated level a sourced star stands (placeholder, D30). */
+    public static final double STAR_BONUS = 3.0;
+
+    /** GP-12: the season key of a day ("1965-66" for any day from July 1965 to June 1966). */
+    static String seasonKeyOf(LocalDate day) {
+        int y = day.getMonthValue() >= 7 ? day.getYear() : day.getYear() - 1; // SEASON-WINDOW-OK: the continental data keys July-June in every career
+        return y + "-" + String.format("%02d", (y + 1) % 100);
+    }
+
+    /** GP-12: the club's named stars from the continental data, by data id then by the slug of its name. */
+    static List<ContinentalCompetitions.Star> starsOf(Club club, LocalDate today) {
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance();
+        if (db == null || db.getGameData() == null || club == null) {
+            return List.of();
+        }
+        return starsOf(db.getGameData().continental(), club, today);
+    }
+
+    /** {@link #starsOf(Club, LocalDate)} over given data. */
+    public static List<ContinentalCompetitions.Star> starsOf(ContinentalCompetitions data, Club club, LocalDate today) {
+        String key = seasonKeyOf(today);
+        List<ContinentalCompetitions.Star> out = club.getDataId() == null ? List.of() : data.stars(club.getDataId(), key);
+        if (out.isEmpty() && club.getName() != null) {
+            out = data.stars(club.getName().trim().toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]+", "-")
+                    .replaceAll("^-|-$", ""), key);
+        }
+        return out;
+    }
+
+    /**
+     * GP-12: puts the sourced stars of a foreign entrant into its generated squad, each in the place of a generated man
+     * of his position (a place beyond the squad's is added); the men left are the generated ones ({@code No. n}).
+     *
+     * @return how many named men the squad holds
+     */
+    private static int namedStars(Club club, List<ContinentalCompetitions.Star> stars, RandomSource r) {
+        int n = 0;
+        for (ContinentalCompetitions.Star s : stars) {
+            Position pos;
+            try {
+                pos = Position.valueOf(s.position());
+            } catch (IllegalArgumentException e) {
+                continue;
+            }
+            Player target = null;
+            for (Player p : club.getPlayers()) {
+                if (p.getPosition() == pos && p.getPerson() != null && p.getPerson().getName() != null
+                        && p.getPerson().getName().startsWith("No. ")) {
+                    target = p;
+                    break;
+                }
+            }
+            if (target == null) {
+                continue;
+            }
+            target.getPerson().setName(s.name());
+            target.getPerson().setLastname(s.lastname());
+            target.getPerson().setBirthDate(s.born().atStartOfDay());
+            for (BiConsumer<Player, Float> attribute : ATTRIBUTES) {
+                double v = FOREIGN_LEVEL + STAR_BONUS + (r.nextDouble() * 2 - 1) * FOREIGN_SPREAD;
+                attribute.accept(target, (float) Math.round(v));
+            }
+            n++;
+        }
+        return n;
     }
 
     /** Every attribute a foreign entrant's man gets at the level. */

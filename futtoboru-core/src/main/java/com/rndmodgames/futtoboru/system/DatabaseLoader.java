@@ -1390,6 +1390,17 @@ public class DatabaseLoader {
                 }
                 e.setAdmissionSteps(steps.stream().mapToDouble(Double::doubleValue).toArray());
             }
+            if (r.has("leagueCrowdScale")) { // CAL-GATE65b: the League crowd curve on members' money
+                java.util.List<Double> levels = new ArrayList<>();
+                if (r.has("leagueCrowdLevels")) {
+                    for (com.badlogic.gdx.utils.JsonValue x = r.raw("leagueCrowdLevels").child; x != null; x = x.next) {
+                        levels.add(x.asDouble());
+                    }
+                }
+                e.setLeagueCrowd(r.decimal("leagueCrowdScale").doubleValue(),
+                        r.has("leagueCrowdPull") ? r.decimal("leagueCrowdPull").doubleValue() : 1.0,
+                        levels.stream().mapToDouble(Double::doubleValue).toArray());
+            }
             e.setConfidence(r.str("confidence"));
             e.setSources(r.strs("sources")); // FILLER-MARK
             out.add(e);

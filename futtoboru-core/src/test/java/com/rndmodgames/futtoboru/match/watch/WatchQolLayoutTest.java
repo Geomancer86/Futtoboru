@@ -97,7 +97,7 @@ class WatchQolLayoutTest extends BaseTest {
     @Test
     void everyNewTextAndTooltipIsInTheFourBundles() throws IOException {
         List<String> keys = new ArrayList<>(List.of("watch_next", "watch_engine_note", "watch_engine_tip",
-                "uxd9a_keys_hint", "watch_men_none", "watch_tip_pause", "watch_tip_replay", "watch_tip_next",
+                "watch_men_none", "watch_tip_pause", "watch_tip_replay", "watch_tip_next",
                 "watch_tip_stats", "watch_tip_labels", "watch_tip_panels", "watch_tip_skip", "watch_tip_men",
                 MatchWatchView.menButtonKey(true), MatchWatchView.menButtonKey(false), MatchWatchView.speedTipKey(1),
                 MatchWatchView.speedTipKey(2), MatchWatchView.speedTipKey(4)));
@@ -131,9 +131,6 @@ class WatchQolLayoutTest extends BaseTest {
                     VisTextButton next = new VisTextButton(words.getProperty("watch_next"));
                     controls.add(replay).colspan(2).growX();
                     controls.add(next).colspan(2).growX().row();
-                    VisLabel hint = MatchWatchView.dressKeysHint(new VisLabel(), "ticker.ink.soft");
-                    hint.setText(words.getProperty("uxd9a_keys_hint"));
-                    controls.add(hint).colspan(4).growX();
                     VisTable column = new VisTable();
                     VisLabel note = MatchWatchView.dressEngineNote(new VisLabel(), "ticker.ink.soft");
                     note.setText(words.getProperty("watch_engine_note"));
@@ -153,10 +150,6 @@ class WatchQolLayoutTest extends BaseTest {
                     float[] r = bounds(replay);
                     float[] n = bounds(next);
                     assertTrue(r[2] <= n[0] + EPS, where + ": replay over next");
-                    float[] h = bounds(hint);
-                    assertTrue(h[0] >= c[0] - EPS && h[2] <= c[2] + EPS, where + ": keys line past the column");
-                    assertTrue(hint.getPrefHeight() < 4 * hint.getStyle().font.getLineHeight(), where
-                            + ": keys line more than three lines");
                     assertTrue(note.getPrefWidth() <= UiTheme.size("ticker.w"), where + ": engine note too wide");
                     assertTrue(note.getListeners().size > 0, "the engine note carries its why");
                 } finally {

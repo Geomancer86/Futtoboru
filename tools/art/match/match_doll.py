@@ -197,6 +197,54 @@ class Geo:
         return x0, y0, x1, y1
 
 
+def slab(plot, c, a, b, ha, hb, nn, key, step):
+    """A flat rectangle centred on c spanned by unit axes a and b (half sizes ha, hb), normal nn."""
+    i = -ha
+    while i <= ha + 1e-9:
+        j = -hb
+        while j <= hb + 1e-9:
+            plot(add(c, add(scl(a, i), scl(b, j))), nn, key)
+            j += step
+        i += step
+
+
+def draw_tray(look, item, tc, tR, tU, tF, neck_t, height, depth, plot, capsule, sphere, step):
+    """VIEW-HAWKERS-ART: the tray (on a neck strap) or box a vendor carries at the waist, and the wares on it.
+    look['ware'] is pies, drinks, cards or programmes; the ware materials are read by match_art.people_colour."""
+    hw = 0.27
+    if item == "tray":  # the strap tips the tray towards whoever looks at him
+        tilt = 0.5
+        tF, tU = norm(add(scl(tF, cos(tilt)), scl(tU, -sin(tilt)))), norm(add(scl(tU, cos(tilt)), scl(tF, sin(tilt))))
+    top = add(tc, scl(tU, height * 0.5))
+    wood = ("tray",)
+    slab(plot, top, tR, tF, hw, depth, tU, wood, step)                                # the top
+    hh = height * 0.5
+    slab(plot, add(tc, scl(tF, depth)), tR, tU, hw, hh, tF, wood, step)               # the front
+    for side in (1, -1):
+        slab(plot, add(tc, scl(tR, side * hw)), tF, tU, depth, hh, scl(tR, side), wood, step)
+    if item == "tray":  # the neck strap runs from his shoulders to the back corners of the tray
+        for side in (1, -1):
+            a = add(neck_t, scl(tR, side * 0.1))
+            b = add(add(top, scl(tR, side * hw)), scl(tF, -depth))
+            capsule(a, b, 0.022, lambda t, nn: ("strap",))
+    ware = look.get("ware")
+    if ware == "pies":
+        for r, z in enumerate((-0.09, 0.07)):
+            for c in (-0.18, 0.0, 0.18):
+                sphere(add(add(top, add(scl(tR, c), scl(tF, z))), scl(tU, 0.06)), 0.07, lambda nn: ("pie",))
+    elif ware == "drinks":
+        for c in (-0.2, -0.1, 0.0, 0.1, 0.2):
+            a = add(add(top, scl(tR, c)), scl(tF, -0.02))
+            capsule(add(a, scl(tU, 0.03)), add(a, scl(tU, 0.34)), 0.036, lambda t, nn: ("bottle",))
+    elif ware == "cards":  # a flat stack of printed cards
+        for k in range(6):
+            slab(plot, add(add(top, scl(tU, 0.012 + 0.022 * k)), scl(tR, 0.02 * (k % 2))), tR, tF, 0.16, 0.11, tU,
+                 ("card",), step)
+    elif ware == "programmes":  # booklets standing on end in a row, faces to the front
+        for c in (-0.2, -0.1, 0.0, 0.1, 0.2):
+            slab(plot, add(add(top, scl(tU, 0.13)), scl(tR, c)), tR, tU, 0.045, 0.13, tF, ("prog",), step)
+
+
 def render(state: str, frame: int, direction: int, S: int, look: dict) -> Geo:
     """Rasterise one doll pose. `look`: role ('player' or a clothed role), hat (None/'bowler'/'topper'/
     'helmet'/'cap'), item ('bucket' or None), body (height factor, 1.0 = BODY)."""
@@ -371,13 +419,25 @@ def render(state: str, frame: int, direction: int, S: int, look: dict) -> Geo:
             p = add(neck_t, add(scl(tR, 0.22 * rr * cx), scl(tF, 0.115 * rr * sz)))
             plot(p, tU, ("shirt", -0.22 * rr * cx, 1.0, th) if player else ("jacket",))
         rr += step / 0.19
-    if not player:  # coat skirt below the waist
+    if not player and look.get("coat") != "short":  # coat skirt below the waist
         for i in range(7):
             v = -i / 6 * 0.22
             for cx, sz, th in ring:
                 nn = norm(add(scl(tR, cx), scl(tF, sz)))
                 p = add(add(hip_t, scl(tU, v)), add(scl(tR, 0.16 * cx), scl(tF, 0.115 * sz)))
                 plot(p, nn, ("jacket",))
+
+    # a vendor's tray (VIEW-HAWKERS-ART): waist height, in front of him, his hands on its sides
+    item = look.get("item")
+    tray = item in ("tray", "box")
+    if tray:
+        tdep, thigh_ = (0.17, 0.05) if item == "tray" else (0.15, 0.17)
+        tc = add(add(hip_t, scl(tU, 0.16)), scl(tF, 0.12 + tdep))
+        for nm, side in (("L", 1), ("R", -1)):
+            A = arms[nm]
+            A["hand"] = add(tc, add(scl(tR, -side * 0.27), scl(tF, -0.04)))
+            mid = scl(add(A["sh"], A["hand"]), 0.5)
+            A["el"] = add(add(mid, scl(tR, -side * 0.07)), scl(tU, -0.04))
 
     # arms: long sleeves to the wrist
     for nm, side in (("L", 1), ("R", -1)):
@@ -422,7 +482,13 @@ def render(state: str, frame: int, direction: int, S: int, look: dict) -> Geo:
         capsule(add(head_t, scl(up_b, 0.09)), add(head_t, scl(up_b, 0.30)), 0.10, lambda t, nn: ("hat",))
     if hat == "helmet":  # custodian helmet
         sphere(add(head_t, scl(up_b, 0.1)), 0.12, lambda nn: ("hat",))
-    item = look.get("item")
+    if look.get("apron"):  # a white apron hung from the waist over the thighs
+        for i in range(0, 15):
+            v = 0.10 - i * 0.032
+            for j in range(-5, 6):
+                plot(add(add(hip_t, scl(tU, v)), add(scl(tR, j * 0.028), scl(tF, 0.128))), tF, ("apron",))
+    if tray:
+        draw_tray(look, item, tc, tR, tU, tF, neck_t, thigh_, tdep, plot, capsule, sphere, step)
     if item == "bucket":  # trainer: bucket in the right hand, sponge in the left
         hand = arms["R"]["hand"]
         capsule(add(hand, (0.0, -0.08, 0.0)), add(hand, (0.0, -0.26, 0.0)), 0.08, lambda t, nn: ("bucket",))

@@ -437,6 +437,13 @@ public final class AiParams {
     public double markingWeightGain = 0.6;
     /** B-17: metres the outfield lines move up (stance "go at them") or back ("hold what we have"), placeholder D30. */
     public double stanceLineM = 4;
+    /**
+     * CAL-65f (D78): from this minute (an average captain, on 90; {@link Captain#actsFrom} by leadership) a captain
+     * whose side is level calls "go at them" as when a goal behind, so fewer games stay level. Placeholder (D30) set
+     * only through the era scoring rows' {@code ecs} block; the default 999 never acts (1888 and every golden as
+     * before).
+     */
+    public double levelAttackMinute = 999;
     /** Area control: the keeper punches a high ball when an opponent is within {@code 2.5 m x (1.5 - areaControl)}. */
     public double areaControlCrowdM = 2.5;
     /** Rushing out: the margin (s) by which he must beat the quickest opponent to a loose ball, worst to best. */
@@ -574,7 +581,7 @@ public final class AiParams {
                 && senseHigh <= 1 && senseMaxExtraTicks >= 0 && senseMaxExtraTicks <= 15 && senseBallPull >= 0
                 && senseBallPull <= 1 && senseSimplicity >= 0 && eraSimplicity >= 0 && partnerMinSense >= 0,
                 "football sense");
-        req(perceptionNoiseGain >= 0 && behindPerceptionGain >= 0 && stanceLineM >= 0 && concentrationNoiseGain >= 0
+        req(perceptionNoiseGain >= 0 && behindPerceptionGain >= 0 && stanceLineM >= 0 && levelAttackMinute >= 0 && concentrationNoiseGain >= 0
                 && concentrationFatigueLoss >= 0
                 && concentrationFatigueLoss <= 1 && courageTackleGain >= 0 && determinationPaceGain >= 0
                 && determinationPaceGain <= 2 && leadershipTalkGain >= 0 && positioningRecoverM >= 0

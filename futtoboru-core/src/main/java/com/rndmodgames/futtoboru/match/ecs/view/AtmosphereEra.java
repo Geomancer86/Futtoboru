@@ -32,7 +32,7 @@ public final class AtmosphereEra {
             "lamp-moths", "whitewashed-ball", "fireworks-display", "fireworks-squibs", "umpires-with-flags",
             "referee-linesmen", "reporter-pigeon", "wall-watchers", "women-in-crowd", "band", "goal-handshake",
             "darkness-cue", "goal-toss-paper", "flares-smoke-bombs", "glowing-insects", "crowd-hats", "crowd-scarves",
-            "crowd-rosettes", "bunting", "flags", "gala-track");
+            "crowd-rosettes", "bunting", "flags", "gala-track", "press-photographers", "adverts", "adverts-boards", "tv-gantry", "hawkers", "hawkers-cards", "hawkers-programmes", "hawkers-short-jackets", "press-bulb");
 
     /** The event kinds of a fixture (1.3). */
     public static final Set<String> EVENTS = Set.of("league", "cup", "friendly", "cup-tie-big", "exhibition",
@@ -97,8 +97,9 @@ public final class AtmosphereEra {
      */
     public Verdict allow(String effect, LocalDate day, String region, Set<String> eventKinds) {
         Row best = null;
+        String reg = regionFor(effect, region);
         for (Row r : rows) {
-            if (!r.active() || !r.effect().equals(effect) || !r.covers(day) || !r.inRegion(region)) {
+            if (!r.active() || !r.effect().equals(effect) || !r.covers(day) || !r.inRegion(reg)) {
                 continue;
             }
             if (r.event() != null && (eventKinds == null || !eventKinds.contains(r.event()))) {
@@ -112,6 +113,26 @@ public final class AtmosphereEra {
             return Verdict.DENY;
         }
         return new Verdict(true, curve(best.share(), day), best.rarity(), best.id());
+    }
+
+    /**
+     * The region an effect is read in: {@code region} when any row of that effect covers it (by name or {@code *}),
+     * else the table's {@code defaultRegion} (per effect: a country with a row of its own for one effect still gets
+     * the default's rows of every other effect).
+     */
+    private String regionFor(String effect, String region) {
+        if (defaultRegion == null || defaultRegion.equals(region)) {
+            return region;
+        }
+        boolean named = false;
+        for (Row r : rows) {
+            if (r.effect().equals(effect) && r.inRegion(region)) {
+                return region;
+            }
+            named |= r.region().contains(region);
+        }
+        // a region no row names at all is left as it is (region() maps such a country to the default itself)
+        return named ? defaultRegion : region;
     }
 
     /** The share of the matching row (its curve value on that day, or 1.0); 0 when denied. */

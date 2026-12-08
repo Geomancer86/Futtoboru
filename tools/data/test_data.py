@@ -1162,6 +1162,19 @@ def test_scoring_two_rows_one_country_one_day_is_an_error(pack):
     assert "two scoring rows start on" in errors(pack)
 
 
+def test_scoring_competition_rows_draw_pull_range_and_a_knob(pack):
+    """CAL-65d/e: a row may scope a known competition, set only some knobs (or only `ecs`), a draw pull in range."""
+    scoring_edit(pack, lambda r: r.append({"id": "t-league", "from": "1965-07-01", "competition": "football-league",
+                                           "drawPull": 0.2, "ecs": {"ai.coverBehindMinM": 3.0},
+                                           "confidence": "placeholder", "sources": []}))
+    assert errors(pack) == ""
+    scoring_edit(pack, lambda r: r[-1].update({"competition": "atlantis-cup", "drawPull": 0.9}))
+    e = errors(pack)
+    assert "unknown competition `atlantis-cup`" in e and "must be a number -0.5..0.5" in e
+    scoring_edit(pack, lambda r: [r[-1].pop(k) for k in ("drawPull", "ecs")])
+    assert "sets no knob" in errors(pack)
+
+
 def test_scoring_unsourced_non_placeholder_is_an_error(pack):
     scoring_edit(pack, lambda r: r[0].update({"confidence": "high"}))
     assert "no source" in errors(pack)
@@ -1213,6 +1226,17 @@ def test_atmosphere_unknown_field_and_bad_rarity_are_errors(pack):
     atmo_edit(pack, lambda r: r[0].update({"rarity": "plenty", "colour": "red"}))
     out = errors(pack)
     assert "unknown field `colour`" in out and "plenty" in out
+
+
+def test_atmosphere_papelitos_row_is_argentine_and_a_placeholder(pack):
+    """VIEW-PAPELITOS: goal-toss-paper has one active row, Argentina only, and says it is a placeholder (D30)."""
+    import json
+    rows = json.loads((pack / "core" / "era" / "atmosphere.json").read_text(encoding="utf-8"))["rows"]
+    paper = [r for r in rows if r["effect"] == "goal-toss-paper" and r["status"] == "active"]
+    assert len(paper) == 1
+    assert paper[0]["region"] == ["argentina"]
+    assert paper[0]["confidence"] == "placeholder"
+    assert not errors(pack)
 
 
 def test_atmosphere_unlisted_file_is_an_error(pack):
