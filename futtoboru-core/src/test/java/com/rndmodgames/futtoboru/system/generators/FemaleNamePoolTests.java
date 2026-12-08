@@ -1,0 +1,92 @@
+package com.rndmodgames.futtoboru.system.generators;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Set;
+
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Test;
+
+import com.badlogic.gdx.utils.JsonValue;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.GameData;
+
+/** SUCC-12 (D83 Q-1): women's first names per country and decade; the men's draws do not move. */
+class FemaleNamePoolTests {
+
+    private static final Map<String, NamePool> POOLS = new HashMap<>();
+    private static final Map<String, DataRecord> RECORDS = new HashMap<>();
+
+    @BeforeAll
+    static void load() {
+        GameData data = GameData.load(new GameData.ClasspathSource("gamedata"));
+        for (DataRecord r : data.records("name_pool", null)) {
+            POOLS.put(r.ref("country"), NamePool.of(r));
+            RECORDS.put(r.ref("country"), r);
+        }
+    }
+
+    private static Set<String> femaleNames(String country, int decade) {
+        Set<String> out = new java.util.HashSet<>();
+        for (JsonValue d = RECORDS.get(country).raw("female").child; d != null; d = d.next) {
+            if (d.getInt("decade") == decade) {
+                for (JsonValue n = d.get("firstNames").child; n != null; n = n.next) {
+                    out.add(n.name);
+                }
+            }
+        }
+        return out;
+    }
+
+    @Test
+    void argentine1960sAndEnglish1890sWomenDrawTheirOwnLists() {
+        Set<String> arg = femaleNames("argentina", 1960);
+        Set<String> eng = femaleNames("england", 1890);
+        assertTrue(arg.contains("Susana") && eng.contains("Florence"));
+        for (int i = 0; i < 100; i++) {
+            String[] a = POOLS.get("argentina").drawFemale(1965, RandomSource.seeded(i));
+            String[] e = POOLS.get("england").drawFemale(1893, RandomSource.seeded(i));
+            assertTrue(arg.contains(a[0]), a[0]);
+            assertTrue(eng.contains(e[0]), e[0]);
+            assertTrue(!a[1].isEmpty() && !e[1].isEmpty());
+        }
+        assertEquals(1960, POOLS.get("argentina").femaleDecades().get(11));
+    }
+
+    @Test
+    void everyFemaleRowHasASourceAndAnUnlistedDecadeIsPlaceholder() {
+        for (DataRecord r : RECORDS.values()) {
+            for (JsonValue d = r.raw("female") == null ? null : r.raw("female").child; d != null; d = d.next) {
+                assertTrue(!d.getString("source").isEmpty());
+                String c = d.getString("confidence");
+                assertEquals("placeholder", c);
+                assertTrue(d.getString("source").startsWith("compiled from general knowledge"));
+            }
+        }
+        // Argentina lists no 1850s: it borrows the 1860s and says so
+        JsonValue first = RECORDS.get("argentina").raw("female").child;
+        assertEquals(1850, first.getInt("decade"));
+        assertEquals("placeholder", first.getString("confidence"));
+    }
+
+    @Test
+    void menDrawsAreUnchanged() {
+        NamePool eng = POOLS.get("england");
+        NamePool sco = POOLS.get("scotland");
+        NamePool arg = POOLS.get("argentina");
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < 5; i++) {
+            sb.append(String.join(" ", eng.draw(1860, RandomSource.seeded(i)))).append('|')
+              .append(String.join(" ", sco.draw(1865, RandomSource.seeded(i)))).append('|')
+              .append(String.join(" ", arg.draw(1941, RandomSource.seeded(i)))).append(';');
+        }
+        assertEquals(PINNED, sb.toString().hashCode());
+    }
+
+    /** String.hashCode of five seeded draws per country, taken before SUCC-12 touched the pools. */
+    private static final int PINNED = 1065941397;
+}

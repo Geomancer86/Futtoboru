@@ -481,6 +481,272 @@
       "Vidar Riseth",
       "Øivind Holmsen",
       "Øyvind Leonhardsen"
+    ],
+    "female": [
+      {
+        "decade": 1850,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      },
+      {
+        "decade": 1860,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      },
+      {
+        "decade": 1870,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      },
+      {
+        "decade": 1880,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      },
+      {
+        "decade": 1890,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      },
+      {
+        "decade": 1900,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      },
+      {
+        "decade": 1910,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      },
+      {
+        "decade": 1920,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      },
+      {
+        "decade": 1930,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      },
+      {
+        "decade": 1940,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      },
+      {
+        "decade": 1950,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      },
+      {
+        "decade": 1960,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Anna": 15,
+          "Marie": 14,
+          "Karen": 13,
+          "Kristine": 12,
+          "Ingeborg": 11,
+          "Margrethe": 10,
+          "Elisabeth": 9,
+          "Sofie": 8,
+          "Ingrid": 7,
+          "Astrid": 6,
+          "Signe": 5,
+          "Else": 4,
+          "Inger": 3,
+          "Gudrun": 2,
+          "Hanna": 1
+        }
+      }
     ]
   }
 ]

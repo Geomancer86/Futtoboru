@@ -5393,6 +5393,236 @@
       "Óscar Sastre",
       "Óscar Sánchez",
       "Óscar Trejo"
+    ],
+    "female": [
+      {
+        "decade": 1850,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1860s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Juana": 11,
+          "Rosa": 10,
+          "Ana": 9,
+          "Carmen": 8,
+          "Josefa": 7,
+          "Manuela": 6,
+          "Francisca": 5,
+          "Dolores": 4,
+          "Catalina": 3,
+          "Mercedes": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1860,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Juana": 11,
+          "Rosa": 10,
+          "Ana": 9,
+          "Carmen": 8,
+          "Josefa": 7,
+          "Manuela": 6,
+          "Francisca": 5,
+          "Dolores": 4,
+          "Catalina": 3,
+          "Mercedes": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1870,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Rosa": 11,
+          "Ana": 10,
+          "Juana": 9,
+          "Carmen": 8,
+          "Josefa": 7,
+          "Catalina": 6,
+          "Francisca": 5,
+          "Margarita": 4,
+          "Dolores": 3,
+          "Angela": 2,
+          "Teresa": 1
+        }
+      },
+      {
+        "decade": 1880,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Rosa": 11,
+          "Ana": 10,
+          "Juana": 9,
+          "Carmen": 8,
+          "Josefa": 7,
+          "Catalina": 6,
+          "Angela": 5,
+          "Teresa": 4,
+          "Margarita": 3,
+          "Antonia": 2,
+          "Luisa": 1
+        }
+      },
+      {
+        "decade": 1890,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Rosa": 11,
+          "Ana": 10,
+          "Carmen": 9,
+          "Juana": 8,
+          "Teresa": 7,
+          "Catalina": 6,
+          "Josefa": 5,
+          "Angela": 4,
+          "Antonia": 3,
+          "Margarita": 2,
+          "Luisa": 1
+        }
+      },
+      {
+        "decade": 1900,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Rosa": 11,
+          "Ana": 10,
+          "Carmen": 9,
+          "Teresa": 8,
+          "Juana": 7,
+          "Josefa": 6,
+          "Angela": 5,
+          "Antonia": 4,
+          "Catalina": 3,
+          "Margarita": 2,
+          "Elena": 1
+        }
+      },
+      {
+        "decade": 1910,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Rosa": 11,
+          "Ana": 10,
+          "Carmen": 9,
+          "Teresa": 8,
+          "Juana": 7,
+          "Elena": 6,
+          "Angela": 5,
+          "Antonia": 4,
+          "Josefa": 3,
+          "Catalina": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1920,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Rosa": 11,
+          "Ana": 10,
+          "Carmen": 9,
+          "Elena": 8,
+          "Teresa": 7,
+          "Juana": 6,
+          "Angela": 5,
+          "Antonia": 4,
+          "Margarita": 3,
+          "Josefa": 2,
+          "Catalina": 1
+        }
+      },
+      {
+        "decade": 1930,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Rosa": 11,
+          "Ana": 10,
+          "Elena": 9,
+          "Carmen": 8,
+          "Teresa": 7,
+          "Juana": 6,
+          "Antonia": 5,
+          "Angela": 4,
+          "Margarita": 3,
+          "Marta": 2,
+          "Irma": 1
+        }
+      },
+      {
+        "decade": 1940,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Ana": 11,
+          "Rosa": 10,
+          "Elena": 9,
+          "Marta": 8,
+          "Carmen": 7,
+          "Teresa": 6,
+          "Juana": 5,
+          "Irma": 4,
+          "Margarita": 3,
+          "Norma": 2,
+          "Nélida": 1
+        }
+      },
+      {
+        "decade": 1950,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Ana": 11,
+          "Marta": 10,
+          "Rosa": 9,
+          "Elena": 8,
+          "Norma": 7,
+          "Susana": 6,
+          "Carmen": 5,
+          "Graciela": 4,
+          "Beatriz": 3,
+          "Teresa": 2,
+          "Nélida": 1
+        }
+      },
+      {
+        "decade": 1960,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 12,
+          "Ana": 11,
+          "Susana": 10,
+          "Marta": 9,
+          "Claudia": 8,
+          "Graciela": 7,
+          "Silvia": 6,
+          "Mónica": 5,
+          "Patricia": 4,
+          "Liliana": 3,
+          "Adriana": 2,
+          "Alejandra": 1
+        }
+      }
     ]
   }
 ]
