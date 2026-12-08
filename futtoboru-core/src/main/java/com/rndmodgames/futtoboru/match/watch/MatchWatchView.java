@@ -295,7 +295,8 @@ public final class MatchWatchView {
     }
 
     /** MD-02g: one row of the strip as drawn: minute, the voice's label key (null: the reporter), words, ink, heavy type. */
-    record TickerRow(String minute, String labelKey, String text, String colour, boolean strong) {
+    record TickerRow(String minute, String labelKey, String text, String colour, boolean strong,
+            long goalTick) {
     }
 
     /** The last ~20 s up to a goal, copied from the viewer's ring when the replay starts (E-21j). */
@@ -2351,12 +2352,13 @@ public final class MatchWatchView {
             if (p.voice() != null) {
                 if (showsVoice(text.level(), p.voice())) {
                     out.add(new TickerRow(p.voice().minute() + "'", p.voice().voice().labelKey, p.voice().text(),
-                            "ticker.ink", false));
+                            "ticker.ink", false, -1L));
                 }
             } else if (text.shows(p.event())) {
                 MatchEvent e = p.event();
                 out.add(new TickerRow(e.minute() + "'", null, text.line(e),
-                        e.type() == MatchEventType.GOAL ? "ticker.goal" : "ticker.ink", MatchTickerText.emphasised(e)));
+                        e.type() == MatchEventType.GOAL ? "ticker.goal" : "ticker.ink", MatchTickerText.emphasised(e),
+                        e.type() == MatchEventType.GOAL ? e.tick() : -1L));
             }
         }
         return out;
@@ -3133,6 +3135,17 @@ public final class MatchWatchView {
             words.setColor(UiTheme.color(row.colour()));
             if (row.strong()) {
                 words.setFontScale(UiTheme.fontScale("subheading.minor"));
+            }
+            if (row.goalTick() >= 0) { // MATCH-UX-12: a click on a goal's row replays that goal
+                final long tick = row.goalTick();
+                com.badlogic.gdx.scenes.scene2d.utils.ClickListener replay = new com.badlogic.gdx.scenes.scene2d.utils.ClickListener() {
+                    @Override
+                    public void clicked(com.badlogic.gdx.scenes.scene2d.InputEvent event, float x, float y) {
+                        replayIncident(tick);
+                    }
+                };
+                minute.addListener(replay);
+                words.addListener(replay);
             }
             lines.add(minute).top().left().width(UiTheme.size("col.short") * 0.8f);
             if (row.labelKey() == null) {

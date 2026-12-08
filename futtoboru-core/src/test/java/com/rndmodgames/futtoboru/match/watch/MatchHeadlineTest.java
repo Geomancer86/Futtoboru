@@ -61,4 +61,17 @@ class MatchHeadlineTest {
         assertSame(marks.get(2), hit);
         assertNull(MatchTimeline.markAt(marks, span, width, MatchTimeline.xOf(40, span, width), 12f));
     }
+
+    /** MATCH-UX-12: a push or a trip given, and the free kick it brings, are Full or Extended: the Key ticker prints neither */
+    @Test
+    void routineFreeKicksAreNotKeyEvents() {
+        MatchEventLog log = new MatchEventLog(HZ, 45, 0, 0);
+        log.add(5 * MINUTE, MatchEventType.FOUL, Team.HOME.ordinal(), 3, 20, 10, 0, MatchEvent.appeal(-1, -1, false, -1, true, 7));
+        log.add(5 * MINUTE, MatchEventType.FREE_KICK, Team.AWAY.ordinal(), -1, -1, 10, 0, 0);
+        log.add(6 * MINUTE, MatchEventType.GOAL, Team.AWAY.ordinal(), 17, -1, -40, 0, 0);
+        assertTrue(!MatchTickerText.passes(com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel.KEY, log.get(0)));
+        assertTrue(!MatchTickerText.passes(com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel.KEY, log.get(1)));
+        assertTrue(MatchTickerText.passes(com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel.KEY, log.get(2)));
+        assertTrue(MatchTickerText.passes(com.rndmodgames.futtoboru.match.ecs.events.MatchEventLevel.FULL, log.get(1)));
+    }
 }
