@@ -34,6 +34,7 @@
     "landValue": 2500,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["capacity", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Wellington_Road_(Perry_Barr)",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Aston_Villa_F.C._season",
@@ -51,6 +52,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Dudley_Road",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Wolverhampton_Wanderers_F.C._season"
@@ -66,6 +68,7 @@
     "landValue": 3000,
     "ownedByClub": false,
     "annualRent": 250,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Ewood_Park",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Blackburn_Rovers_F.C._season"
@@ -92,6 +95,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["value", "landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Leamington_Road"
     ],
@@ -107,6 +111,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Pike%27s_Lane",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Bolton_Wanderers_F.C._season"
@@ -137,6 +142,7 @@
     "landValue": 1500,
     "ownedByClub": false,
     "annualRent": 150,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Thorneyholme_Road",
       "https://en.wikipedia.org/wiki/Accrington_F.C."
@@ -152,6 +158,7 @@
     "landValue": 2500,
     "ownedByClub": false,
     "annualRent": 100,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Anfield",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Everton_F.C._season",
@@ -179,6 +186,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Turf_Moor",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Burnley_F.C._season"
@@ -205,6 +213,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Derby",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Derby_County_F.C._season",
@@ -223,6 +232,7 @@
     "landValue": 2500,
     "ownedByClub": false,
     "annualRent": 300,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Trent_Bridge",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Notts_County_F.C._season"
@@ -238,6 +248,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 50,
+    "estimates": ["landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Victoria_Ground",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Stoke_F.C._season",
@@ -266,6 +277,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Vincent_Square",
       "https://en.wikipedia.org/wiki/Old_Westminsters_F.C."
@@ -281,6 +293,7 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Slough_Town_F.C.#Grounds",
       "https://en.wikipedia.org/wiki/Swifts_F.C."
@@ -296,6 +309,7 @@
     "landValue": 300,
     "ownedByClub": false,
     "annualRent": 30,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Brighton_College",
       "https://en.wikipedia.org/wiki/Old_Brightonians_F.C."
@@ -336,6 +350,7 @@
     "landValue": 1000,
     "ownedByClub": false,
     "annualRent": 100,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Grounds"
     ]
@@ -350,6 +365,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Linfield_F.C.#Grounds",
       "https://en.wikipedia.org/wiki/Linfield_F.C."
@@ -366,6 +382,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
+    "estimates": ["capacity", "value", "landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Linfield_F.C."
     ],
@@ -381,6 +398,7 @@
     "landValue": 200,
     "ownedByClub": false,
     "annualRent": 20,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Witton_Albion_F.C.#Grounds"
     ]
@@ -394,6 +412,7 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
+    "estimates": ["capacity", "value", "landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Witton_F.C."
     ],
@@ -426,6 +445,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
       "https://en.wikipedia.org/wiki/Chatham_Town_F.C.#Grounds"
@@ -441,6 +461,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 0,
+    "estimates": ["value", "landValue"],
     "sources": [
       "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
       "https://en.wikipedia.org/wiki/South_Shore_F.C.",
@@ -488,6 +509,7 @@
     "landValue": 1500,
     "ownedByClub": true,
     "annualRent": 0,
+    "estimates": ["value", "landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Grimsby_Town_F.C.",
       "https://en.wikipedia.org/wiki/Abbey_Park_(Grimsby)",
@@ -505,6 +527,7 @@
     "landValue": 800,
     "ownedByClub": false,
     "annualRent": 80,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.",
       "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.#Grounds"
@@ -520,6 +543,7 @@
     "landValue": 600,
     "ownedByClub": false,
     "annualRent": 60,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Halliwell_F.C.",
       "https://en.wikipedia.org/wiki/Halliwell_F.C.#Grounds"
@@ -550,6 +574,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Charterhouse_School",
       "https://en.wikipedia.org/wiki/Old_Carthusians_F.C."
@@ -565,6 +590,7 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
     ]
@@ -579,6 +605,7 @@
     "landValue": 600,
     "ownedByClub": false,
     "annualRent": 60,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Notts_Rangers_F.C.",
       "https://en.wikipedia.org/wiki/Notts_Rangers_F.C.#Grounds"
@@ -595,6 +622,7 @@
     "landValue": 600,
     "ownedByClub": false,
     "annualRent": 60,
+    "estimates": ["capacity", "value", "landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Notts_Rangers_F.C."
     ],
@@ -610,6 +638,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Olive_Grove"
     ]
@@ -624,6 +653,7 @@
     "landValue": 800,
     "ownedByClub": false,
     "annualRent": 80,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.",
       "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.#Grounds"
@@ -639,6 +669,7 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C.",
       "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C.#Grounds"
@@ -668,6 +699,7 @@
     "landValue": 800,
     "ownedByClub": false,
     "annualRent": 80,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Walsall_F.C.#Grounds",
       "https://en.wikipedia.org/wiki/Walsall_F.C."
@@ -684,6 +716,7 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Heeley_F.C.",
       "https://en.wikipedia.org/wiki/Heeley_F.C.#Grounds"

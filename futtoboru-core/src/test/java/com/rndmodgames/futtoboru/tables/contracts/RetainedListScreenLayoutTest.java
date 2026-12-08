@@ -504,6 +504,39 @@ class RetainedListScreenLayoutTest extends BaseTest {
         assertEquals(new java.util.TreeSet<>(CONTROLS), pressed, "every control of the state table was pressed");
     }
 
+    /** HON-a: the terms panel marks the wage band "estimated" (the 1888-89 band is a placeholder) only with the switch on */
+    @Test
+    void theTermsPanelMarksAnEstimatedBandOnlyWithTheSwitchOn() {
+        boolean before = com.rndmodgames.futtoboru.system.GameOptions.recordMarks();
+        try {
+            for (boolean on : new boolean[] { true, false }) {
+                com.rndmodgames.futtoboru.system.GameOptions.setRecordMarks(on);
+                for (float[] size : SIZES) {
+                    scene("fresh");
+                    Stage stage = stage();
+                    try {
+                        RetainedListScreenTable screen = screen(stage, size);
+                        ((Button) screen.findActor("offer-asking")).toggle();
+                        settle(stage);
+                        String where = "band mark " + on + " " + (int) size[0] + "x" + (int) size[1] + " at " + size[2];
+                        assertNotNull(screen.findActor("band-bar"), where);
+                        Actor mark = screen.findActor(com.rndmodgames.futtoboru.ui.RecordMarks.ESTIMATED_NAME);
+                        if (on) {
+                            assertNotNull(mark, where + ": the band is marked");
+                        } else {
+                            assertNull(mark, where + ": no mark");
+                        }
+                        assertFits(stage, screen, where);
+                    } finally {
+                        stage.dispose();
+                    }
+                }
+            }
+        } finally {
+            com.rndmodgames.futtoboru.system.GameOptions.setRecordMarks(before);
+        }
+    }
+
     /** Each kind of press moves the row sentence, the header counts and the status strip, as the card asks */
     @Test
     void anOfferMovesTheRowTheCountsTheBillAndTheStatus() {

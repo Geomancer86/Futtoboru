@@ -359,6 +359,10 @@ plays exactly as before (`LivingHistoryData.Body`, test `BodySchemaV2Tests`). D4
 
 ## Grounds through time (GRD-01, D61 F4)
 
+HON-a: a ground record may list `"estimates": ["capacity", "value", "landValue", "annualRent"]`, the figures that are game
+estimates; the ground card shows a quiet "estimated" beside them ("Show estimate marks"). A capacity step with a
+`placeholder` confidence and a record gate of that confidence read the same.
+
 A `grounds.json` record may carry its history; every field below is optional and a record without them loads and plays
 exactly as before. D42: no historical values go into `gamedata/core` before 16 Dec (research goes to staging first).
 
