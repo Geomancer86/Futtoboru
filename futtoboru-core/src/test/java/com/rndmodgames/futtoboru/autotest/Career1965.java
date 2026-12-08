@@ -147,6 +147,7 @@ final class Career1965 {
     }
 
     static void finish() {
+        com.rndmodgames.localization.LanguageModLoader.useCountry(null);
         DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
     }
