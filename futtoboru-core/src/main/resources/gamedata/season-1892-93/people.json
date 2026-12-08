@@ -4907,9 +4907,9 @@
     "notes": "Generated man for notts-county 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "levy-coltman-1866",
-    "firstName": "Levy",
-    "lastName": "Coltman",
+    "id": "samson-charsley-1866",
+    "firstName": "Samson",
+    "lastName": "Charsley",
     "born": "1866",
     "country": "england",
     "confidence": "placeholder",
@@ -4920,9 +4920,9 @@
     "notes": "Generated man for notts-county 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "samson-charsley-1866",
-    "firstName": "Samson",
-    "lastName": "Charsley",
+    "id": "malcolm-forsyth-1866",
+    "firstName": "Malcolm",
+    "lastName": "Forsyth",
     "born": "1866",
     "country": "england",
     "confidence": "placeholder",
@@ -5245,9 +5245,9 @@
     "notes": "Generated man for bootle 1892-93 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
-    "id": "sid-dibsdale-1868",
-    "firstName": "Sid",
-    "lastName": "Dibsdale",
+    "id": "william-rendell-1868",
+    "firstName": "William",
+    "lastName": "Rendell",
     "born": "1868",
     "country": "england",
     "confidence": "placeholder",
@@ -8394,24 +8394,24 @@
     "birthArea": "lancashire"
   },
   {
-    "id": "john-h-gloak-1872",
-    "firstName": "John",
-    "lastName": "H Gloak",
-    "born": "1872",
-    "country": "england",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
-    ],
-    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the lancashire pool region; not a real man; name from the game's pool, birth year estimated.",
-    "birthArea": "lancashire"
-  },
-  {
     "id": "chris-mcnab-1873",
     "firstName": "Chris",
     "lastName": "McNab",
     "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)"
+    ],
+    "notes": "Generated free man for the 1892-93 start (START-89b, D65, placeholder D30): released at a 1892 retained list, from the liverpool pool region; not a real man; name from the game's pool, birth year estimated.",
+    "birthArea": "liverpool"
+  },
+  {
+    "id": "jack-ash-1867",
+    "firstName": "Jack",
+    "lastName": "Ash",
+    "born": "1867",
     "country": "england",
     "confidence": "placeholder",
     "generated": true,

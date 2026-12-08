@@ -3,7 +3,7 @@
     700000,
     709999
   ],
-  "next": 700924,
+  "next": 700927,
   "ids": {
     "continent": {},
     "country": {},
@@ -927,7 +927,10 @@
       "john-foulke-1872": 700920,
       "harry-leslie-1861": 700921,
       "john-h-gloak-1872": 700922,
-      "chris-mcnab-1873": 700923
+      "chris-mcnab-1873": 700923,
+      "malcolm-forsyth-1866": 700924,
+      "william-rendell-1868": 700925,
+      "jack-ash-1867": 700926
     },
     "region": {},
     "season": {
@@ -1008,8 +1011,10 @@
       "jeremiah-robinson-1861",
       "job-carter-1869",
       "job-williams-1865",
+      "john-h-gloak-1872",
       "jonas-cook-1866",
       "jonas-shaw-1865",
+      "levy-coltman-1866",
       "phillip-allen-1865",
       "phillip-hall-1872",
       "phillip-white-1868",
@@ -1019,6 +1024,7 @@
       "sampson-cooper-1870",
       "sampson-green-1868",
       "sampson-phillips-1865",
+      "sid-dibsdale-1868",
       "simeon-clark-1864",
       "simeon-king-1871",
       "simeon-ward-1866",

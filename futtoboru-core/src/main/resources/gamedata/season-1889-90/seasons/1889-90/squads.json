@@ -3506,7 +3506,7 @@
       "ralph-lewis-1866",
       "rees-thompson-1857",
       "moses-edwards-1865",
-      "james-c-brodie-1862"
+      "michael-tait-1862"
     ],
     "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). START-89b: balance 160 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -3546,7 +3546,7 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "james-c-brodie-1862": {
+      "michael-tait-1862": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -3605,7 +3605,7 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "james-c-brodie-1862": {
+      "michael-tait-1862": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -4884,7 +4884,7 @@
       "frederick-king-1861",
       "william-james-1867",
       "mark-edwards-1866",
-      "joseph-shepard-1866"
+      "john-bolton-1866"
     ],
     "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): andrew-mccreadie-1863. Sources: https://en.wikipedia.org/wiki/Andrew_McCreadie ; https://www.wikidata.org/wiki/Q4757929 START-89b: balance 160 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -4916,7 +4916,7 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "joseph-shepard-1866": {
+      "john-bolton-1866": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -4973,7 +4973,7 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "joseph-shepard-1866": {
+      "john-bolton-1866": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -6853,7 +6853,7 @@
       "philip-clarke-1867",
       "thomas-parker-1868",
       "levi-harrison-1863",
-      "james-hamer-1869"
+      "dick-davies-1869"
     ],
     "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad. START-89b: balance 160 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -6897,7 +6897,7 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "james-hamer-1869": {
+      "dick-davies-1869": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -6957,8 +6957,8 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "james-hamer-1869": {
-        "tier": 2,
+      "dick-davies-1869": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -7370,8 +7370,8 @@
       "levi-edwards-1863",
       "leitch-thomson-1865",
       "willie-williamson-1869",
-      "alf-whitelaw-1869",
-      "hugh-allan-1867"
+      "hugh-allan-1867",
+      "richard-stewart-1865"
     ],
     "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad. START-89b: balance 160 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -7411,12 +7411,12 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "alf-whitelaw-1869": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "hugh-allan-1867": {
         "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "richard-stewart-1865": {
+        "position": "left-wing",
         "source": "placeholder"
       },
       "hughie-wilson-1869": {
@@ -7470,12 +7470,12 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "alf-whitelaw-1869": {
-        "tier": 3,
+      "hugh-allan-1867": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "hugh-allan-1867": {
+      "richard-stewart-1865": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"

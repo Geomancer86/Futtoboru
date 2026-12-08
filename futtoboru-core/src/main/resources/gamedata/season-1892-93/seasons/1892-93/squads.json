@@ -4525,8 +4525,8 @@
       "billy-gunn-1858",
       "leonard-morris-1867",
       "christopher-walker-1869",
-      "levy-coltman-1866",
-      "samson-charsley-1866"
+      "samson-charsley-1866",
+      "malcolm-forsyth-1866"
     ],
     "notes": "R-37. County XIs v Everton (17 Dec 1892 at Trent Bridge, 7 Jan 1893 at Goodison) on the Blue Correspondent site (Athletic News gives D. Calderhead, A. Shelton, J. Oswald, J. Hendry, H.B. Daft). Pages: Calderhead County 1889-1900, Shelton 1888-96, Daft County to Jan 1893 then Forest. Oswald's infobox says 'Notts County 1893' and Third Lanark 1889-93: conflict with the Dec 1892 XI, unverified. Jack Hendry: first name from the Wikipedia disambiguation entry, no birth year in staging. Athletic News also prints T. McInnes in the 17 Dec XI, but he is a Forest man (Forest squad); not added here. Left out: Toone, Whitelaw, Bramley, McGregor, Bruce, Harper, Wilkinson, Burke (no full name found). Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://bluecorrespondent.co.uk/1892-93/january1893.html https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._players https://en.wikipedia.org/wiki/David_Calderhead https://en.wikipedia.org/wiki/Alf_Shelton https://en.wikipedia.org/wiki/Jimmy_Oswald https://en.wikipedia.org/wiki/Harry_Daft R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Daniel Bruce (1892-1895); Tom McInnes (1889-1893); Andrew McGregor (1890-1893); Archie Osborne (1890-1894); Harry Walkerdine (1889-1893). Items: https://www.wikidata.org/wiki/Q10552265 https://www.wikidata.org/wiki/Q4757953 https://www.wikidata.org/wiki/Q4786761 https://www.wikidata.org/wiki/Q5216674 https://www.wikidata.org/wiki/Q7816825 RS-SQ93: 1892/93 squad page, national-football-teams.com (secondary): https://www.national-football-teams.com/club/715/1892_1/Notts_County.html START-89b: balance 420 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "trent-bridge",
@@ -4539,11 +4539,11 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "levy-coltman-1866": {
-        "position": "right-wing",
+      "samson-charsley-1866": {
+        "position": "inside-right",
         "source": "placeholder"
       },
-      "samson-charsley-1866": {
+      "malcolm-forsyth-1866": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -4592,7 +4592,7 @@
         "source": "placeholder"
       },
       "andrew-whitelaw-1865": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "billy-gunn-1858": {
@@ -4611,12 +4611,12 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "levy-coltman-1866": {
+      "samson-charsley-1866": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "samson-charsley-1866": {
+      "malcolm-forsyth-1866": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -5251,7 +5251,7 @@
       "archibald-wood-1865",
       "adam-davies-1869",
       "nathan-evans-1869",
-      "sid-dibsdale-1868"
+      "william-rendell-1868"
     ],
     "notes": "R-37. footballfacts.co.uk Bootle page lists these eight for 1892-93 (Montgomery 22 apps, Gallacher 24, McLafferty 24, Hughes 24, Arridge 23, Hutcheson 22, Clarkin 10, Brandon 8). Six are also in the Bootle XI v Everton 26 Dec 1892 (Blue Correspondent: Hutchinson/Hutcheson, Arridge, Hughes, Clarkin, Gallagher, McLafferty, Montgomery, plus Robertson, McEwan, Grierson, McLoughlin by surname only). Hutchinson = Hutcheson is a spelling match. Sources: https://bluecorrespondent.co.uk/1892-93/december1892.html https://footballfacts.co.uk/clubs/england/bootle/bootle.php R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): James McEwen (1892-1893). Items: https://www.wikidata.org/wiki/Q2309179 R-386: John Whitehead, goalkeeper: Wikipedia infobox 'Bootle 1892, 7 apps' then Everton 1893, Liverpool 1894-95 (Bootle's only League season was 1892-93); birth and first name not printed, id is the staged Liverpool 1895-96 placeholder. Source: https://en.wikipedia.org/wiki/John_Whitehead_(footballer) R-509: William Hughes (printed season 1892-93). Source: https://footballfacts.co.uk/clubs/england/bootle/bootle.php (span read as first season to the season before the last year). R-731: Wikipedia Hope Robertson (lead Hope Ramsey Robertson, b. 17 Jan 1868), infobox row 1892 Bootle, 10 apps; Bootle's only League season was 1892-93 (same reading as John Whitehead). Staged hope-robertson-1868 is the only staged man of that name, birth equal. START-89b: balance 420 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "hawthorne-road",
@@ -5277,7 +5277,7 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "sid-dibsdale-1868": {
+      "william-rendell-1868": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -5346,7 +5346,7 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "sid-dibsdale-1868": {
+      "william-rendell-1868": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"

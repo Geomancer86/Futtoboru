@@ -3,7 +3,7 @@
     800000,
     809999
   ],
-  "next": 800961,
+  "next": 800965,
   "ids": {
     "continent": {},
     "country": {},
@@ -972,7 +972,11 @@
       "john-branston-1863": 800957,
       "arthur-horton-1866": 800958,
       "george-smith-1863": 800959,
-      "billy-turner-1867": 800960
+      "billy-turner-1867": 800960,
+      "michael-tait-1862": 800961,
+      "john-bolton-1866": 800962,
+      "dick-davies-1869": 800963,
+      "richard-stewart-1865": 800964
     },
     "region": {},
     "season": {
@@ -1015,6 +1019,7 @@
   },
   "retired": {
     "person": [
+      "alf-whitelaw-1869",
       "allen-moore-1869",
       "allen-parker-1865",
       "augustus-cooper-1865",
@@ -1049,6 +1054,8 @@
       "israel-harris-1861",
       "jabez-lee-1866",
       "jabez-taylor-1867",
+      "james-c-brodie-1862",
+      "james-hamer-1869",
       "jeremiah-brown-1866",
       "jeremiah-clarke-1867",
       "jeremiah-griffiths-1869",
@@ -1061,6 +1068,7 @@
       "jonas-davis-1862",
       "jonas-harris-1869",
       "jonas-jackson-1869",
+      "joseph-shepard-1866",
       "phillip-clark-1862",
       "phillip-jones-1864",
       "phillip-parker-1868",

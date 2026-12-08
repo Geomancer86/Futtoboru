@@ -3,7 +3,7 @@
     90000,
     99999
   ],
-  "next": 90148,
+  "next": 90152,
   "ids": {
     "continent": {},
     "country": {},
@@ -153,7 +153,11 @@
       "arnoldo-brown-1866": 90144,
       "pablo-watson-hutton-1869": 90145,
       "alberto-watson-hutton-1871": 90146,
-      "carlos-laforia-1869": 90147
+      "carlos-laforia-1869": 90147,
+      "carlos-altamira-1873": 90148,
+      "fabricio-lloyd-1869": 90149,
+      "mario-weigandt-1872": 90150,
+      "nicolas-comber-1870": 90151
     },
     "region": {},
     "season": {
@@ -244,7 +248,11 @@
       "sam-wilson-1873",
       "squire-hall-1873",
       "william-thompson-1861",
-      "wilson-robinson-1870"
+      "wilson-robinson-1870",
+      "carlos-altamira-1873",
+      "fabricio-lloyd-1869",
+      "mario-weigandt-1872",
+      "nicolas-comber-1870"
     ]
   }
 }
