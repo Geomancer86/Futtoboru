@@ -346,5 +346,185 @@
 "confidence": "placeholder",
 "sources": [],
 "notes": "GP-09a: placeholder (D30): the change when he refuses."
+},
+{
+"id": "budget-leeway-thrifty-1888",
+"group": "budget-leeway",
+"key": "thrifty",
+"value": 0,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the share of the transfer budget a chairman of this trait lets the manager overspend before he refuses a bid."
+},
+{
+"id": "budget-leeway-ambitious-1888",
+"group": "budget-leeway",
+"key": "ambitious",
+"value": 0.3,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the share of the transfer budget a chairman of this trait lets the manager overspend before he refuses a bid."
+},
+{
+"id": "budget-leeway-patient-1888",
+"group": "budget-leeway",
+"key": "patient",
+"value": 0.1,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the share of the transfer budget a chairman of this trait lets the manager overspend before he refuses a bid."
+},
+{
+"id": "budget-leeway-meddling-1888",
+"group": "budget-leeway",
+"key": "meddling",
+"value": 0.2,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the share of the transfer budget a chairman of this trait lets the manager overspend before he refuses a bid."
+},
+{
+"id": "request-money-confidence-thrifty-1888",
+"group": "request-money-confidence",
+"key": "thrifty",
+"value": 75,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the board confidence a manager needs for a chairman of this trait to grant more money for a signing."
+},
+{
+"id": "request-money-confidence-ambitious-1888",
+"group": "request-money-confidence",
+"key": "ambitious",
+"value": 40,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the board confidence a manager needs for a chairman of this trait to grant more money for a signing."
+},
+{
+"id": "request-money-confidence-patient-1888",
+"group": "request-money-confidence",
+"key": "patient",
+"value": 55,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the board confidence a manager needs for a chairman of this trait to grant more money for a signing."
+},
+{
+"id": "request-money-confidence-meddling-1888",
+"group": "request-money-confidence",
+"key": "meddling",
+"value": 50,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the board confidence a manager needs for a chairman of this trait to grant more money for a signing."
+},
+{
+"id": "request-ground-confidence-thrifty-1888",
+"group": "request-ground-confidence",
+"key": "thrifty",
+"value": 80,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the board confidence a manager needs for a chairman of this trait to take up extending the ground."
+},
+{
+"id": "request-ground-confidence-ambitious-1888",
+"group": "request-ground-confidence",
+"key": "ambitious",
+"value": 45,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the board confidence a manager needs for a chairman of this trait to take up extending the ground."
+},
+{
+"id": "request-ground-confidence-patient-1888",
+"group": "request-ground-confidence",
+"key": "patient",
+"value": 60,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the board confidence a manager needs for a chairman of this trait to take up extending the ground."
+},
+{
+"id": "request-ground-confidence-meddling-1888",
+"group": "request-ground-confidence",
+"key": "meddling",
+"value": 65,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the board confidence a manager needs for a chairman of this trait to take up extending the ground."
+},
+{
+"id": "request-extra-share-1888",
+"group": "request",
+"key": "extra-share",
+"value": 0.25,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the share of the season's transfer budget a granted request for more money adds."
+},
+{
+"id": "request-sale-share-1888",
+"group": "request",
+"key": "sale-share",
+"value": 0.5,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): the share of a sale fee that goes back into the transfer budget."
+},
+{
+"id": "ai-offer-rate-youth-minded-1888",
+"group": "ai-offer-rate",
+"key": "youth-minded",
+"value": 1,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): how often an AI manager of this trait bids, against the base weekly chance (1 = as is)."
+},
+{
+"id": "ai-offer-rate-cautious-1888",
+"group": "ai-offer-rate",
+"key": "cautious",
+"value": 0.5,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): how often an AI manager of this trait bids, against the base weekly chance (1 = as is)."
+},
+{
+"id": "ai-offer-rate-attacking-1888",
+"group": "ai-offer-rate",
+"key": "attacking",
+"value": 1.25,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): how often an AI manager of this trait bids, against the base weekly chance (1 = as is)."
+},
+{
+"id": "ai-offer-rate-wheeler-dealer-1888",
+"group": "ai-offer-rate",
+"key": "wheeler-dealer",
+"value": 2,
+"from": 1888,
+"confidence": "placeholder",
+"sources": [],
+"notes": "GP-09b: placeholder (D30): how often an AI manager of this trait bids, against the base weekly chance (1 = as is)."
 }
 ]

@@ -87,6 +87,13 @@ public final class ManagerWeek {
             out.add(new Line("request", LanguageModLoader.format(KEY + (requests == 1 ? "request_one" : "request_many"),
                     String.valueOf(requests)), GameScreenId.INBOX, false));
         }
+        com.rndmodgames.futtoboru.data.BoardBook board = club.getBoard(); // GP-09b: the chairman's open ask
+        if (board != null && board.getOpenAsk() != null) {
+            String by = board.getAskReplyBy() != null
+                    ? com.rndmodgames.localization.GameFormat.mediumDate(board.getAskReplyBy()) : "?";
+            out.add(new Line("chairman", LanguageModLoader.format("gp09b_week_ask", club.getName(), by), GameScreenId.INBOX,
+                    board.getAskReplyBy() != null && !board.getAskReplyBy().isAfter(today)));
+        }
         return out;
     }
 
