@@ -73,9 +73,7 @@
    "person": "smart-arridge-1872",
    "season": "1895-96",
    "club": "everton",
-   "caps": 8,
-   "capsCountry": "Wales",
-   "notes": "Infobox total only (1893-1896, 8 apps), no match rows; the page prints no 1896-97 cap, so the printed total is carried. Staged note from R-61 lists 6 (4 Irish XIs were missing there): numbers differ, nothing decided.",
+   "notes": "caps left out, sources disagree: the page infobox prints Wales 1893-1896, 8 apps (no match rows); the staged R-61 note lists 6 (4 Irish XIs were missing there). Both kept, nothing decided.",
    "source": [
     "https://en.wikipedia.org/wiki/Smart_Arridge (infobox: Wales 1893-1896, 8 apps)"
    ]
@@ -84,9 +82,7 @@
    "person": "smart-arridge-1872",
    "season": "1896-97",
    "club": "everton",
-   "caps": 8,
-   "capsCountry": "Wales",
-   "notes": "Infobox total only (1893-1896, 8 apps), no match rows; the page prints no 1896-97 cap, so the printed total is carried. Staged note from R-61 lists 6 (4 Irish XIs were missing there): numbers differ, nothing decided.",
+   "notes": "caps left out, sources disagree: the page infobox prints Wales 1893-1896, 8 apps (no match rows); the staged R-61 note lists 6 (4 Irish XIs were missing there). Both kept, nothing decided.",
    "source": [
     "https://en.wikipedia.org/wiki/Smart_Arridge (infobox: Wales 1893-1896, 8 apps)"
    ]
@@ -407,9 +403,7 @@
    "person": "alex-latta-1867",
    "season": "1895-96",
    "club": "everton",
-   "caps": 2,
-   "capsCountry": "Scotland",
-   "notes": "Infobox 2 apps (debut 10 Mar 1888 v Wales). The staged R-61/R-11 note lists 1 cap (13 Apr 1889): numbers differ, both kept. The 1890-91 title appears only in prose, not an honours line, so not entered.",
+   "notes": "caps left out, sources disagree: the page infobox prints Scotland 1888-1889, 2 apps (debut 10 Mar 1888 v Wales); the staged R-11 note lists 1 cap (13 Apr 1889). Both kept, nothing decided. The 1890-91 title appears only in prose, not an honours line, so not entered.",
    "source": [
     "https://en.wikipedia.org/wiki/Alex_Latta (infobox Scotland 1888-1889: 2 apps)"
    ]

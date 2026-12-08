@@ -22,3 +22,6 @@ Only men already in `evidence_R-RAT90.json` (mapped there through a link to an a
 ## Searched (all read once, none retried)
 Wikipedia: Billy_Meredith, Hugh_Morris_(footballer,_born_1872), Smart_Arridge, Charlie_Parry, Frank_Becton, George_Allan_(footballer,_born_1875), Fred_Wheldon, Tommy_Hyslop, William_Maxwell_(footballer), Alex_Raisbeck, Hugh_Morgan_(footballer,_born_1869), John_Walker_(footballer,_born_1873), John_Patrick_(footballer,_born_1870), Tommy_Robertson, Archie_Turner_(footballer), Dan_Cunliffe, Lewis_Vaughan_Lodge, Robert_Jones_(footballer,_born_1868), Bill_Sawers, Jack_Hillman, David_Storrier, Alex_Latta, Jack_Hallam_(footballer), 1897_FA_Cup_final, 1900_FA_Cup_final.
 Dead: `Willie_Maxwell_(footballer,_born_1876)` returned 404 (a guessed title, not the staged record's cited article; not retried, variant not tried).
+
+## Validate warnings (9, all kept)
+All nine are "`caps` is null in one evidence row and 0 in another": the same man-season has `caps: null` in `evidence_R-RAT90.json` (caps not read) and `caps: 0` here (page prints his first or only cap later): Allan 1895-96, Wheldon 1895-96, Hillman 1895-96, Storrier 1895-96 and 1896-97, Maxwell 1895-96 and 1896-97, Raisbeck 1897-98, Cunliffe 1897-98. Not a format issue: the RAT90 null means "not read", this 0 is a read value.
