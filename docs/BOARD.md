@@ -22,7 +22,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| HON-a + POL-24 | "estimated" mark from the data label on the ground card, Finances and contract band; a Settings switch to hide marks (quiet marks, D82) | Sonnet | FUT-05 Q-7 |
 | HON-b | "15 of 20 men from the record" on the club page; a mark on a generated man's own page (H-15) | Sonnet | FUT-05 Q-7 |
 | HON-c | New Career card: sourced / generated / placeholder share per country from the gate report (V-15) | Sonnet | DOC-01 merged |
 | POL-23 | slow sweep on a 1965 world (long names, 24-club tables) at three sizes; findings fixed at the widget | Sonnet | FUT-05 |
