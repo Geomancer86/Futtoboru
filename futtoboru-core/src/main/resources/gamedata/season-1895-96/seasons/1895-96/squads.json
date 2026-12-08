@@ -1569,21 +1569,22 @@
     },
     "ratings": {
       "jack-hillman-1871": {
-        "R": 0.67,
-        "confidence": 0.8,
+        "R": 0.71,
+        "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hillman-1871:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hillman-1871:1895-96, https://en.wikipedia.org/wiki/Jack_Hillman (1 cap, 18 Feb 1899), https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 0,
-          "cupApps": 3
+          "cupApps": 3,
+          "caps": 0
         }
       },
       "smart-arridge-1872": {
-        "R": 0.6739,
+        "R": 0.6886,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:smart-arridge-1872:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:smart-arridge-1872:1895-96, https://en.wikipedia.org/wiki/Smart_Arridge (infobox: Wales 1893-1896, 8 apps), https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 0,
@@ -1591,7 +1592,7 @@
         }
       },
       "hugh-goldie-1865-3": {
-        "R": 0.8002,
+        "R": 0.8009,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-goldie-1865-3:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
@@ -1613,29 +1614,34 @@
         }
       },
       "charlie-parry-1869": {
-        "R": 0.6197,
-        "confidence": 0.16,
+        "R": 0.6807,
+        "confidence": 0.2,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-parry-1869:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-parry-1869:1895-96, https://en.wikipedia.org/wiki/Charlie_Parry (13-row Wales table 1891-1898; honours list), https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
-          "cupApps": 0
+          "cupApps": 0,
+          "caps": 9,
+          "honours": [
+            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+          ]
         }
       },
       "david-storrier-1865": {
-        "R": 0.5676,
-        "confidence": 0.32,
+        "R": 0.4898,
+        "confidence": 0.36,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-storrier-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-storrier-1865:1895-96, https://en.wikipedia.org/wiki/David_Storrier (Scotland 1899: 3), https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
-          "cupApps": 1
+          "cupApps": 1,
+          "caps": 0
         }
       },
       "abe-hartley-1865": {
-        "R": 0.8617,
+        "R": 0.8627,
         "confidence": 0.7,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:abe-hartley-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
@@ -1645,7 +1651,7 @@
         }
       },
       "john-cameron-1865-5": {
-        "R": 0.8563,
+        "R": 0.857,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-cameron-1865-5:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
@@ -1656,10 +1662,10 @@
         }
       },
       "alex-latta-1867": {
-        "R": 0.6391,
+        "R": 0.6412,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alex-latta-1867:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alex-latta-1867:1895-96, https://en.wikipedia.org/wiki/Alex_Latta (infobox Scotland 1888-1889: 2 apps), https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 1,
@@ -1667,7 +1673,7 @@
         }
       },
       "alf-schofield-1865": {
-        "R": 0.6604,
+        "R": 0.6605,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-schofield-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
@@ -1678,7 +1684,7 @@
         }
       },
       "james-adams-1864": {
-        "R": 0.8984,
+        "R": 0.8991,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-adams-1864:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Everton_F.C._season (squad statistics table)",
@@ -1948,7 +1954,7 @@
     },
     "ratings": {
       "walter-bowman-1865": {
-        "R": 0.174,
+        "R": 0.19,
         "confidence": 0.56,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-bowman-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
@@ -1970,7 +1976,7 @@
         }
       },
       "charlie-ditchfield-1865-2": {
-        "R": 0.3153,
+        "R": 0.3082,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-ditchfield-1865-2:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
@@ -1981,7 +1987,7 @@
         }
       },
       "frank-dyer-1865": {
-        "R": 0.3276,
+        "R": 0.3269,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-dyer-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
@@ -1992,7 +1998,7 @@
         }
       },
       "jock-espie-1865": {
-        "R": 0.3276,
+        "R": 0.3269,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jock-espie-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
@@ -2003,7 +2009,7 @@
         }
       },
       "pat-finnerhan-1872": {
-        "R": 0.5882,
+        "R": 0.5955,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
@@ -2016,7 +2022,7 @@
         }
       },
       "alex-gillies-1865": {
-        "R": 0.3363,
+        "R": 0.3223,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alex-gillies-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
@@ -2027,7 +2033,7 @@
         }
       },
       "bob-hill-1865": {
-        "R": 0.5155,
+        "R": 0.5227,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-hill-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
@@ -2038,7 +2044,7 @@
         }
       },
       "tommy-little-1865": {
-        "R": 0.5401,
+        "R": 0.5527,
         "confidence": 0.72,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-little-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
@@ -2060,17 +2066,21 @@
         }
       },
       "billy-meredith-1874": {
-        "R": 0.87,
-        "confidence": 0.8,
+        "R": 0.8,
+        "confidence": 1.0,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-meredith-1874:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-meredith-1874:1895-96, https://en.wikipedia.org/wiki/Billy_Meredith (Wales year table 1895 2, 1896 2, 1897 3; total 48; honours list), https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 12,
-          "cupApps": 4
+          "cupApps": 4,
+          "caps": 4,
+          "honours": [
+            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'Welsh Cup', 'club': 'chirk'}"
+          ]
         }
       },
       "bobby-moffatt-1865": {
@@ -2085,18 +2095,19 @@
         }
       },
       "hugh-morris-1865": {
-        "R": 0.7336,
-        "confidence": 0.8,
+        "R": 0.8614,
+        "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-morris-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-morris-1865:1895-96, https://en.wikipedia.org/wiki/Hugh_Morris_(footballer,_born_1872) (3 caps: 24 Mar 1894, Mar 1896, Mar 1897), https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 9,
-          "cupApps": 4
+          "cupApps": 4,
+          "caps": 2
         }
       },
       "tom-porteous-1865-2": {
-        "R": 0.3433,
+        "R": 0.3293,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-porteous-1865-2:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
@@ -2107,7 +2118,7 @@
         }
       },
       "jimmie-robertson-1865": {
-        "R": 0.3755,
+        "R": 0.3713,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmie-robertson-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
@@ -2129,7 +2140,7 @@
         }
       },
       "alexander-rowan-1865": {
-        "R": 0.6609,
+        "R": 0.7409,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alexander-rowan-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Manchester_City_F.C._season (squad statistics table)",
@@ -2302,20 +2313,24 @@
     },
     "ratings": {
       "george-allan-1865": {
-        "R": 0.87,
-        "confidence": 0.8,
+        "R": 0.7273,
+        "confidence": 1.0,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-allan-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-allan-1865:1895-96, https://en.wikipedia.org/wiki/George_Allan_(footballer,_born_1875) (1 cap, 3 Apr 1897; honours), https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 25,
-          "cupApps": 2
+          "cupApps": 2,
+          "caps": 0,
+          "honours": [
+            "{'kind': 'champion', 'year': 1896, 'competition': 'Football League Second Division', 'club': 'liverpool'}"
+          ]
         }
       },
       "bernard-battles-1865": {
-        "R": 0.5546,
+        "R": 0.5489,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bernard-battles-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)",
@@ -2339,7 +2354,7 @@
         }
       },
       "ben-bull-1865": {
-        "R": 0.6012,
+        "R": 0.5998,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ben-bull-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)",
@@ -2350,7 +2365,7 @@
         }
       },
       "thomas-cleghorn-1865": {
-        "R": 0.5416,
+        "R": 0.5332,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:thomas-cleghorn-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)",
@@ -2361,7 +2376,7 @@
         }
       },
       "john-curran-liverpool-1864": {
-        "R": 0.4984,
+        "R": 0.49,
         "confidence": 0.48,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-curran-liverpool-1864:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)",
@@ -2405,7 +2420,7 @@
         }
       },
       "johnny-holmes-1865": {
-        "R": 0.643,
+        "R": 0.657,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:johnny-holmes-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)",
@@ -2416,7 +2431,7 @@
         }
       },
       "john-mclean-liverpool-1872": {
-        "R": 0.4921,
+        "R": 0.4809,
         "confidence": 0.64,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-mclean-liverpool-1872:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Liverpool_F.C._season (squad statistics table)",
@@ -2833,7 +2848,7 @@
     },
     "ratings": {
       "albert-boardman-1865": {
-        "R": 0.5549,
+        "R": 0.5541,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:albert-boardman-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -2855,7 +2870,7 @@
         }
       },
       "bill-capewell-1865": {
-        "R": 0.5707,
+        "R": 0.5715,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-capewell-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -2866,7 +2881,7 @@
         }
       },
       "davy-brodie-1863": {
-        "R": 0.7621,
+        "R": 0.763,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-brodie-1863:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -2877,7 +2892,7 @@
         }
       },
       "jimmy-grewer-1865": {
-        "R": 0.9025,
+        "R": 0.9033,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-grewer-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -2888,7 +2903,7 @@
         }
       },
       "alf-wood-1865-2": {
-        "R": 0.6122,
+        "R": 0.6152,
         "confidence": 0.32,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-wood-1865-2:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -2899,7 +2914,7 @@
         }
       },
       "arthur-brookfield-1865": {
-        "R": 0.5777,
+        "R": 0.5772,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-brookfield-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -2910,7 +2925,7 @@
         }
       },
       "billy-heames-1865": {
-        "R": 0.3122,
+        "R": 0.3285,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-heames-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -2921,21 +2936,22 @@
         }
       },
       "tommy-hyslop-1865": {
-        "R": 0.7912,
-        "confidence": 0.8,
+        "R": 0.9305,
+        "confidence": 0.9,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-hyslop-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-hyslop-1865:1895-96, https://en.wikipedia.org/wiki/Tommy_Hyslop (appearances table 1896: 1, 1897: 1), https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 17,
-          "cupApps": 3
+          "cupApps": 3,
+          "caps": 1
         }
       },
       "freddie-johnson-1865": {
-        "R": 0.155,
+        "R": 0.1507,
         "confidence": 0.72,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:freddie-johnson-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -2946,7 +2962,7 @@
         }
       },
       "tom-lonie-1865": {
-        "R": 0.7385,
+        "R": 0.7398,
         "confidence": 0.72,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-lonie-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -2957,7 +2973,7 @@
         }
       },
       "alan-maxwell-1865": {
-        "R": 0.6779,
+        "R": 0.6928,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alan-maxwell-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -2968,18 +2984,19 @@
         }
       },
       "william-maxwell-1865-2": {
-        "R": 0.3912,
-        "confidence": 0.8,
+        "R": 0.2759,
+        "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-maxwell-1865-2:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-maxwell-1865-2:1895-96, https://en.wikipedia.org/wiki/William_Maxwell_(footballer) (Scotland 1898: 1 app, \"his only full cap\"), https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 7,
-          "cupApps": 4
+          "cupApps": 4,
+          "caps": 0
         }
       },
       "edward-proctor-1865": {
-        "R": 0.6181,
+        "R": 0.6214,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:edward-proctor-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -2990,7 +3007,7 @@
         }
       },
       "teddy-sandland-1865": {
-        "R": 0.6313,
+        "R": 0.6339,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:teddy-sandland-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
@@ -3001,14 +3018,15 @@
         }
       },
       "william-sawers-1865": {
-        "R": 0.6102,
-        "confidence": 0.08,
+        "R": 0.6168,
+        "confidence": 0.09,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-sawers-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-sawers-1865:1895-96, https://en.wikipedia.org/wiki/Bill_Sawers (Scotland 1895: 1, March 1895 v Wales), https://en.wikipedia.org/wiki/1895%E2%80%9396_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
-          "cupApps": 0
+          "cupApps": 0,
+          "caps": 1
         }
       }
     }
@@ -3192,20 +3210,24 @@
     },
     "ratings": {
       "fred-wheldon-1869": {
-        "R": 0.3973,
-        "confidence": 0.8,
+        "R": 0.3636,
+        "confidence": 1.0,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-wheldon-1869:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-wheldon-1869:1895-96, https://en.wikipedia.org/wiki/Fred_Wheldon (England 4 caps, first printed 20 Feb 1897; honours), https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 7,
-          "cupApps": 4
+          "cupApps": 4,
+          "caps": 0,
+          "honours": [
+            "{'kind': 'champion', 'year': 1893, 'competition': 'Football League Second Division', 'club': 'small-heath'}"
+          ]
         }
       },
       "john-oliver-1865-2": {
-        "R": 0.7167,
+        "R": 0.7121,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-oliver-1865-2:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3216,7 +3238,7 @@
         }
       },
       "frank-mobley-1865": {
-        "R": 0.8991,
+        "R": 0.8946,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-mobley-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3227,7 +3249,7 @@
         }
       },
       "tommy-hands-1870": {
-        "R": 0.8149,
+        "R": 0.8104,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-hands-1870:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3249,7 +3271,7 @@
         }
       },
       "adam-fraser-1865-2": {
-        "R": 0.5763,
+        "R": 0.5858,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:adam-fraser-1865-2:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3260,7 +3282,7 @@
         }
       },
       "billy-ollis-1871": {
-        "R": 0.7868,
+        "R": 0.7823,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-ollis-1871:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3271,7 +3293,7 @@
         }
       },
       "jim-roach-1865": {
-        "R": 0.5623,
+        "R": 0.5577,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jim-roach-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3282,7 +3304,7 @@
         }
       },
       "alex-leake-1871": {
-        "R": 0.71,
+        "R": 0.88,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alex-leake-1871:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3293,7 +3315,7 @@
         }
       },
       "bill-meates-1865": {
-        "R": 0.4921,
+        "R": 0.4735,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-meates-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3304,7 +3326,7 @@
         }
       },
       "thomas-farnall-1865": {
-        "R": 0.55,
+        "R": 0.56,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:thomas-farnall-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3315,18 +3337,19 @@
         }
       },
       "jack-hallam-1865": {
-        "R": 0.7026,
-        "confidence": 0.8,
+        "R": 0.4806,
+        "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hallam-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hallam-1865:1895-96, https://en.wikipedia.org/wiki/Jack_Hallam_(footballer) (Wales 1889: 1, 23 Feb 1889), https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 12,
           "leagueGoals": 1,
-          "cupApps": 3
+          "cupApps": 3,
+          "caps": 1
         }
       },
       "william-robertson-1865-3": {
-        "R": 0.6886,
+        "R": 0.6981,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-robertson-1865-3:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3337,7 +3360,7 @@
         }
       },
       "harry-haynes-1865": {
-        "R": 0.242,
+        "R": 0.256,
         "confidence": 0.72,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-haynes-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3348,7 +3371,7 @@
         }
       },
       "teddy-jolley-1865": {
-        "R": 0.39,
+        "R": 0.4,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:teddy-jolley-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3359,7 +3382,7 @@
         }
       },
       "billy-walton-1865": {
-        "R": 0.6184,
+        "R": 0.6279,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-walton-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3381,7 +3404,7 @@
         }
       },
       "james-adlington-1865": {
-        "R": 0.6311,
+        "R": 0.6276,
         "confidence": 0.48,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-adlington-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3392,7 +3415,7 @@
         }
       },
       "charles-izon-1865": {
-        "R": 0.4626,
+        "R": 0.4339,
         "confidence": 0.48,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charles-izon-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3403,7 +3426,7 @@
         }
       },
       "harry-haddon-1865": {
-        "R": 0.5781,
+        "R": 0.5714,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-haddon-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3414,7 +3437,7 @@
         }
       },
       "thomas-dunlop-1865": {
-        "R": 0.4826,
+        "R": 0.4569,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:thomas-dunlop-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3425,7 +3448,7 @@
         }
       },
       "joe-fall-1865": {
-        "R": 0.5005,
+        "R": 0.4786,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-fall-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3436,18 +3459,19 @@
         }
       },
       "lewis-vaughan-lodge-1865": {
-        "R": 0.5261,
-        "confidence": 0.08,
+        "R": 0.5241,
+        "confidence": 0.09,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:lewis-vaughan-lodge-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:lewis-vaughan-lodge-1865:1895-96, https://en.wikipedia.org/wiki/Lewis_Vaughan_Lodge (infobox England 1894-1896, 5 caps), https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
-          "cupApps": 0
+          "cupApps": 0,
+          "caps": 5
         }
       },
       "walter-abbott-1865": {
-        "R": 0.5219,
+        "R": 0.5009,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-abbott-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3458,7 +3482,7 @@
         }
       },
       "james-deeley-1865": {
-        "R": 0.5261,
+        "R": 0.5045,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-deeley-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3469,7 +3493,7 @@
         }
       },
       "joe-fountain-1865": {
-        "R": 0.5261,
+        "R": 0.5045,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-fountain-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",
@@ -3480,7 +3504,7 @@
         }
       },
       "bill-lewis-1865": {
-        "R": 0.5658,
+        "R": 0.543,
         "confidence": 0.0,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-lewis-1865:1895-96, https://en.wikipedia.org/wiki/1895%E2%80%9396_Small_Heath_F.C._season (squad statistics table)",

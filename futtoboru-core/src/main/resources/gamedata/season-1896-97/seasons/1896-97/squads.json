@@ -1733,43 +1733,51 @@
     },
     "ratings": {
       "bob-menham-1865": {
-        "R": 0.543,
-        "confidence": 0.8,
+        "R": 0.5087,
+        "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-menham-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-menham-1865:1896-97, https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 0,
-          "cupApps": 5
+          "cupApps": 5,
+          "honours": [
+            "{'kind': 'cup-finalist', 'year': 1897, 'competition': 'FA Cup', 'club': 'everton'}"
+          ]
         }
       },
       "john-patrick-1865": {
-        "R": 0.536,
-        "confidence": 0.08,
+        "R": 0.4894,
+        "confidence": 0.09,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-patrick-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-patrick-1865:1896-97, https://en.wikipedia.org/wiki/John_Patrick_(footballer,_born_1870) (Scotland 1897: 2 apps), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
-          "cupApps": 0
+          "cupApps": 0,
+          "caps": 2
         }
       },
       "david-storrier-1865": {
-        "R": 0.7291,
-        "confidence": 0.8,
+        "R": 0.3488,
+        "confidence": 1.0,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-storrier-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-storrier-1865:1896-97, https://en.wikipedia.org/wiki/David_Storrier (Scotland 1899: 3), https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up, link to David_Storrier; the fetch inferred which block is Everton from scorers and the manager), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 0,
-          "cupApps": 3
+          "cupApps": 3,
+          "caps": 0,
+          "honours": [
+            "{'kind': 'cup-finalist', 'year': 1897, 'competition': 'FA Cup', 'club': 'everton'}"
+          ]
         }
       },
       "smart-arridge-1872": {
         "R": 0.6919,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:smart-arridge-1872:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:smart-arridge-1872:1896-97, https://en.wikipedia.org/wiki/Smart_Arridge (infobox: Wales 1893-1896, 8 apps), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 0,
@@ -1788,7 +1796,7 @@
         }
       },
       "hugh-goldie-1865-3": {
-        "R": 0.4765,
+        "R": 0.4002,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-goldie-1865-3:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
@@ -1810,14 +1818,17 @@
         }
       },
       "abe-hartley-1865": {
-        "R": 0.8035,
-        "confidence": 0.8,
+        "R": 0.7599,
+        "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:abe-hartley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:abe-hartley-1865:1896-97, https://en.wikipedia.org/wiki/1897_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 14,
           "leagueGoals": 6,
-          "cupApps": 5
+          "cupApps": 5,
+          "honours": [
+            "{'kind': 'cup-finalist', 'year': 1897, 'competition': 'FA Cup', 'club': 'everton'}"
+          ]
         }
       },
       "william-campbell-1865-3": {
@@ -1832,7 +1843,7 @@
         }
       },
       "alf-schofield-1865": {
-        "R": 0.536,
+        "R": 0.4495,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-schofield-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Everton_F.C._season (squad statistics table)",
@@ -2008,7 +2019,7 @@
     },
     "ratings": {
       "charlie-bannister-1865": {
-        "R": 0.5568,
+        "R": 0.5785,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-bannister-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
@@ -2019,7 +2030,7 @@
         }
       },
       "walter-bowman-1865": {
-        "R": 0.399,
+        "R": 0.469,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-bowman-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
@@ -2030,7 +2041,7 @@
         }
       },
       "charlie-ditchfield-1865-2": {
-        "R": 0.4173,
+        "R": 0.4204,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-ditchfield-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
@@ -2041,7 +2052,7 @@
         }
       },
       "pat-finnerhan-1872": {
-        "R": 0.295,
+        "R": 0.3117,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:pat-finnerhan-1872:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
@@ -2052,7 +2063,7 @@
         }
       },
       "frank-hesham-1865": {
-        "R": 0.3647,
+        "R": 0.374,
         "confidence": 0.16,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-hesham-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
@@ -2063,7 +2074,7 @@
         }
       },
       "bob-hill-1865": {
-        "R": 0.695,
+        "R": 0.8117,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-hill-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
@@ -2085,14 +2096,18 @@
         }
       },
       "billy-meredith-1874": {
-        "R": 0.795,
-        "confidence": 0.8,
+        "R": 1.0,
+        "confidence": 1.0,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-meredith-1874:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-meredith-1874:1896-97, https://en.wikipedia.org/wiki/Billy_Meredith (Wales year table 1895 2, 1896 2, 1897 3; total 48; honours list), https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 10,
-          "cupApps": 1
+          "cupApps": 1,
+          "caps": 7,
+          "honours": [
+            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'Welsh Cup', 'club': 'chirk'}"
+          ]
         }
       },
       "bobby-moffatt-1865": {
@@ -2129,7 +2144,7 @@
         }
       },
       "fred-williams-1865": {
-        "R": 0.6219,
+        "R": 0.6436,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-williams-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Manchester_City_F.C._season (squad statistics table)",
@@ -2305,7 +2320,7 @@
     },
     "ratings": {
       "albert-boardman-1865": {
-        "R": 0.3763,
+        "R": 0.3891,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:albert-boardman-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2316,7 +2331,7 @@
         }
       },
       "zeke-johnston-1865": {
-        "R": 0.3977,
+        "R": 0.4005,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:zeke-johnston-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2327,7 +2342,7 @@
         }
       },
       "fred-latham-1865": {
-        "R": 0.3465,
+        "R": 0.3456,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-latham-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2338,7 +2353,7 @@
         }
       },
       "fred-sheldon-1865": {
-        "R": 0.3465,
+        "R": 0.3456,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-sheldon-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2349,7 +2364,7 @@
         }
       },
       "peter-durber-1865": {
-        "R": 0.4721,
+        "R": 0.4749,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:peter-durber-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2371,7 +2386,7 @@
         }
       },
       "davy-brodie-1863": {
-        "R": 0.4535,
+        "R": 0.4563,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-brodie-1863:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2382,7 +2397,7 @@
         }
       },
       "bill-fearns-1865": {
-        "R": 0.34,
+        "R": 0.342,
         "confidence": 0.32,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-fearns-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2393,7 +2408,7 @@
         }
       },
       "jimmy-grewer-1865": {
-        "R": 0.4907,
+        "R": 0.5121,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-grewer-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2415,7 +2430,7 @@
         }
       },
       "jim-peacock-1865": {
-        "R": 0.3763,
+        "R": 0.3891,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jim-peacock-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2426,7 +2441,7 @@
         }
       },
       "arthur-rowley-1865": {
-        "R": 0.5279,
+        "R": 0.5493,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-rowley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2437,7 +2452,7 @@
         }
       },
       "alf-wood-1865-2": {
-        "R": 0.5837,
+        "R": 0.6051,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-wood-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2448,7 +2463,7 @@
         }
       },
       "billy-baird-1865": {
-        "R": 0.3428,
+        "R": 0.3478,
         "confidence": 0.24,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-baird-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2459,7 +2474,7 @@
         }
       },
       "arthur-bentley-1865": {
-        "R": 0.3465,
+        "R": 0.3456,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-bentley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2470,7 +2485,7 @@
         }
       },
       "bill-dickson-1865": {
-        "R": 0.34,
+        "R": 0.342,
         "confidence": 0.32,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-dickson-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2481,7 +2496,7 @@
         }
       },
       "billy-eardley-1865": {
-        "R": 0.4349,
+        "R": 0.4377,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-eardley-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2503,7 +2518,7 @@
         }
       },
       "jimmy-hill-1865-2": {
-        "R": 0.5558,
+        "R": 0.5772,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-hill-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2514,7 +2529,7 @@
         }
       },
       "jim-hingerty-1865": {
-        "R": 0.6023,
+        "R": 0.6237,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jim-hingerty-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2536,7 +2551,7 @@
         }
       },
       "alan-maxwell-1865": {
-        "R": 0.7512,
+        "R": 0.7726,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alan-maxwell-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2547,21 +2562,22 @@
         }
       },
       "william-maxwell-1865-2": {
-        "R": 0.87,
-        "confidence": 0.8,
+        "R": 0.71,
+        "confidence": 0.9,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-maxwell-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-maxwell-1865-2:1896-97, https://en.wikipedia.org/wiki/William_Maxwell_(footballer) (Scotland 1898: 1 app, \"his only full cap\"), https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 13,
-          "cupApps": 2
+          "cupApps": 2,
+          "caps": 0
         }
       },
       "samuel-woods-1865-2": {
-        "R": 0.3763,
+        "R": 0.3891,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:samuel-woods-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Stoke_F.C._season (squad statistics table)",
@@ -2812,7 +2828,7 @@
     },
     "ratings": {
       "bob-birket-1865": {
-        "R": 0.5553,
+        "R": 0.5577,
         "confidence": 0.08,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-birket-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
@@ -2836,7 +2852,7 @@
         }
       },
       "george-colville-1865-2": {
-        "R": 0.3999,
+        "R": 0.3867,
         "confidence": 0.64,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-colville-1865-2:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
@@ -2860,7 +2876,7 @@
         }
       },
       "harry-stirzaker-1865": {
-        "R": 0.8216,
+        "R": 0.8226,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-stirzaker-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
@@ -2871,7 +2887,7 @@
         }
       },
       "tom-bradshaw-1865": {
-        "R": 0.7658,
+        "R": 0.7853,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-bradshaw-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
@@ -2882,7 +2898,7 @@
         }
       },
       "john-clarkin-1865-3": {
-        "R": 0.8495,
+        "R": 0.8505,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-clarkin-1865-3:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
@@ -2893,7 +2909,7 @@
         }
       },
       "sam-donnelly-1865": {
-        "R": 0.6728,
+        "R": 0.6923,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:sam-donnelly-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Blackpool_F.C._season (squad statistics table)",
@@ -3145,7 +3161,7 @@
         }
       },
       "jack-farrell-1865-2": {
-        "R": 0.9371,
+        "R": 0.9378,
         "confidence": 0.8,
         "roles": [
           "captain-leader",
@@ -3171,7 +3187,7 @@
         }
       },
       "john-hodgkinson-1871": {
-        "R": 0.7696,
+        "R": 0.789,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-hodgkinson-1871:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
@@ -3208,7 +3224,7 @@
         }
       },
       "donald-mckay-1875": {
-        "R": 0.4848,
+        "R": 0.4862,
         "confidence": 0.64,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:donald-mckay-1875:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
@@ -3219,7 +3235,7 @@
         }
       },
       "samuel-meston-1865": {
-        "R": 0.8998,
+        "R": 0.9006,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:samuel-meston-1865:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
@@ -3230,7 +3246,7 @@
         }
       },
       "willie-naughton-1870": {
-        "R": 0.8719,
+        "R": 0.8727,
         "confidence": 0.8,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:willie-naughton-1870:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
@@ -3241,7 +3257,7 @@
         }
       },
       "william-ponting-1872": {
-        "R": 0.5414,
+        "R": 0.5344,
         "confidence": 0.4,
         "roles": [],
         "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-ponting-1872:1896-97, https://en.wikipedia.org/wiki/1896%E2%80%9397_Southampton_St._Mary%27s_F.C._season (squad statistics table)",
@@ -3252,7 +3268,7 @@
         }
       },
       "joe-turner-1865-2": {
-        "R": 0.9184,
+        "R": 0.9192,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
