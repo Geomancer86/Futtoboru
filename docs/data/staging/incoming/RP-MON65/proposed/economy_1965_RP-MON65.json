@@ -10,7 +10,7 @@
       "year": "1965-66",
       "source": "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt",
       "confidence": "unverified",
-      "note": "Chester Report para 437 (OCR tail, offset 400000+): 'in spite of an overall loss of £1.4 million' English League clubs paid tax. Short fetch quote only. Divisional sums, no per-club figure.",
+      "note": "Chester Report para 437 (OCR tail, offset 400000+): 'in spite of an overall loss of Â£1.4 million' English League clubs paid tax. Short fetch quote only. Divisional sums, no per-club figure.",
       "decimalPounds": 1400000
     },
     {
@@ -22,7 +22,7 @@
       "year": "1965-66",
       "source": "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt",
       "confidence": "unverified",
-      "note": "Chester Report para 437: 'English League clubs paid £258,000 net in Income, now Corporation Tax' (fetch quote). Same figure in a search-result summary of the Spectator 7 June 1968 article (page itself empty, not read).",
+      "note": "Chester Report para 437: 'English League clubs paid Â£258,000 net in Income, now Corporation Tax' (fetch quote). Same figure in a search-result summary of the Spectator 7 June 1968 article (page itself empty, not read).",
       "decimalPounds": 258000
     },
     {
@@ -34,7 +34,7 @@
       "year": "1963-64 to 1965-66",
       "source": "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt",
       "confidence": "unverified",
-      "note": "Chester Report para 434: 'there would still have remained a deficit of £587,QQQ' (OCR; last three digits garbled; read as 587,000 by the fetcher, digits not verifiable). The surplus figure itself is not given.",
+      "note": "Chester Report para 434: 'there would still have remained a deficit of Â£587,QQQ' (OCR; last three digits garbled; read as 587,000 by the fetcher, digits not verifiable). The surplus figure itself is not given.",
       "decimalPounds": 587000
     },
     {
@@ -46,7 +46,7 @@
       "year": "1966-67",
       "source": "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt",
       "confidence": "unverified",
-      "note": "Chester Report para 444: Football League received £822,000 in all (806,000 from pools promoters per the first summary, not re-quoted). Outside the 1964-66 window, nearest year kept. Shared among 92 clubs equally (para 433, summary).",
+      "note": "Chester Report para 444: Football League received Â£822,000 in all (806,000 from pools promoters per the first summary, not re-quoted). Outside the 1964-66 window, nearest year kept. Shared among 92 clubs equally (para 433, summary).",
       "decimalPounds": 822000
     },
     {
@@ -58,7 +58,7 @@
       "year": "1966",
       "source": "https://archive.org/stream/op1269254-1001/op1269254-1001_djvu.txt",
       "confidence": "unverified",
-      "note": "Chester Report para 447: 'an annual income of some £300,000 in 1966'; spent only two-thirds. Governing body, not a club.",
+      "note": "Chester Report para 447: 'an annual income of some Â£300,000 in 1966'; spent only two-thirds. Governing body, not a club.",
       "decimalPounds": 300000
     },
     {
@@ -70,7 +70,7 @@
       "year": "1965",
       "source": "https://api.parliament.uk/historic-hansard/commons/1969/oct/15/football-chester-committee-report",
       "confidence": "unverified",
-      "note": "Hansard HC 15 Oct 1969, Mr Edward Milne: 'in 1965 it had reserves and a surplus totalling over £300,000' ('over'). Governing body, not a club.",
+      "note": "Hansard HC 15 Oct 1969, Mr Edward Milne: 'in 1965 it had reserves and a surplus totalling over Â£300,000' ('over'). Governing body, not a club.",
       "decimalPounds": 300000
     },
     {
@@ -172,7 +172,7 @@
       "year": "1965",
       "source": "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm",
       "confidence": "unverified",
-      "note": "Revista Panorama, October 1965 (as reproduced on magicasruinas.com.ar; author not printed): players 'reciben apenas 33.800 pesos anuales (12 meses, más aguinaldo)'. Magazine reproduction, not the original."
+      "note": "Revista Panorama, October 1965 (as reproduced on magicasruinas.com.ar; author not printed): players 'reciben apenas 33.800 pesos anuales (12 meses, mÃ¡s aguinaldo)'. Magazine reproduction, not the original."
     },
     {
       "country": "Argentina",
@@ -206,7 +206,7 @@
       "year": "1965",
       "source": "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm",
       "confidence": "unverified",
-      "note": "Panorama Oct 1965: 'uno de los ochenta futbolistas que perciben en la Argentina sumas superiores al millón de pesos' (period of the million not printed in the sentence)."
+      "note": "Panorama Oct 1965: 'uno de los ochenta futbolistas que perciben en la Argentina sumas superiores al millÃ³n de pesos' (period of the million not printed in the sentence)."
     },
     {
       "country": "Argentina",
@@ -217,7 +217,7 @@
       "year": "1965",
       "source": "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm",
       "confidence": "unverified",
-      "note": "Panorama Oct 1965: 'veinte jugadores, en su mayoría de Boca y River, tienen ingresos superiores a los 320.000 pesos mensuales'."
+      "note": "Panorama Oct 1965: 'veinte jugadores, en su mayorÃ­a de Boca y River, tienen ingresos superiores a los 320.000 pesos mensuales'."
     },
     {
       "country": "Argentina",
@@ -239,7 +239,7 @@
       "year": "1965",
       "source": "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm",
       "confidence": "unverified",
-      "note": "Panorama Oct 1965: 'las entradas de favor a entregarse en 1965 significarán una merma de 80 millones de pesos en las recaudaciones de las primeras A y B'; estimate attributed to Pedro Candía (San Lorenzo delegate to the AFA)."
+      "note": "Panorama Oct 1965: 'las entradas de favor a entregarse en 1965 significarÃ¡n una merma de 80 millones de pesos en las recaudaciones de las primeras A y B'; estimate attributed to Pedro CandÃ­a (San Lorenzo delegate to the AFA)."
     },
     {
       "country": "Argentina",
@@ -262,7 +262,7 @@
       "year": "1965",
       "source": "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm",
       "confidence": "unverified",
-      "note": "Panorama Oct 1965: '(5.192.374 pesos, Vélez Sarsfield; 12.551.651, Racing; 15.162.793, Independiente'. Debt year not printed beyond the article date.",
+      "note": "Panorama Oct 1965: '(5.192.374 pesos, VÃ©lez Sarsfield; 12.551.651, Racing; 15.162.793, Independiente'. Debt year not printed beyond the article date.",
       "club": "velez-sarsfield"
     },
     {
