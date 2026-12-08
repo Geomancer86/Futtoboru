@@ -135,6 +135,52 @@ class LeagueStatsLayoutTest extends BaseTest {
         }
     }
 
+    /** GP-08b: the per-team table of a 22-club division fits 960x540, and a heading click sorts it */
+    @Test
+    void theTeamTableOfAFullDivisionFitsAndSorts() {
+        EngineTestWorld w = new EngineTestWorld(application, 22);
+        for (int i = 0; i < 22; i++) {
+            Club h = w.club(i);
+            Club a = w.club((i + 1) % 22);
+            Match m = w.leagueMatch(h, a);
+            EngineTestWorld.score(m, i % 4, 1);
+            h.getPlayedMatches().add(m);
+            a.getPlayedMatches().add(m);
+        }
+        Batch batch = (Batch) Proxy.newProxyInstance(Batch.class.getClassLoader(), new Class<?>[] { Batch.class },
+                (proxy, method, args) -> defaultOf(method.getReturnType()));
+        Stage stage = new Stage(new ScreenViewport(), batch);
+        try {
+            ((ScreenViewport) stage.getViewport()).update(960, 540, true);
+            LeagueDetailScreenTable screen = new LeagueDetailScreenTable(application);
+            screen.setSelectedLeague(w.league);
+            screen.setStatsView(true);
+            float gap = UiTheme.size("game.gap");
+            Table root = new Table();
+            root.setFillParent(true);
+            root.add(screen).grow().top().pad(gap).padLeft(UiTheme.size("game.nav.w") + 3 * gap);
+            stage.addActor(root);
+            for (int i = 0; i < 4; i++) {
+                validate(stage.getRoot());
+            }
+            Table teams = (Table) find(screen, LeagueStatsView.TEAMS_NAME);
+            assertNotNull(teams);
+            assertEquals(23, teams.getRows(), "a heading line and a line a club");
+            assertNull(find(screen, LeagueStatsView.SORT_PREFIX + "CAUTIONS"), "no cautions before the era has cards");
+            check(screen, stage.getViewport().getWorldWidth(), "960x540");
+            LeagueStatsView view = (LeagueStatsView) find(screen, LeagueStatsView.NAME);
+            view.sortBy(LeagueTeamStats.Col.GOALS_FOR);
+            assertEquals(LeagueTeamStats.Col.GOALS_FOR, view.sortedBy());
+            for (int i = 0; i < 4; i++) {
+                validate(stage.getRoot());
+            }
+            assertEquals(23, ((Table) find(screen, LeagueStatsView.TEAMS_NAME)).getRows());
+            check(screen, stage.getViewport().getWorldWidth(), "960x540 sorted");
+        } finally {
+            stage.dispose();
+        }
+    }
+
     private static Actor find(Actor root, String name) {
         if (name.equals(root.getName())) {
             return root;
