@@ -3920,9 +3920,9 @@
     "activation": "E",
     "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Association_football_transfer_rules"
+      "https://github.com/Geomancer86/Futtoboru/blob/develop/docs/design/ECONOMY_1965.md"
     ],
-    "notes": "DC-06r2: from 1946 a large cross-border fee is paid in two halves (CrossBorderFees); the year is a placeholder (D30), moved here from code. Unscoped: read for the move, not a country."
+    "notes": "placeholder (D30): game-design rule moved from code, not researched; authority unresearched (the schema needs a body, 'fa' is a stand-in). DC-06r2: from 1946 a large cross-border fee is paid in two halves (CrossBorderFees); the year is a placeholder (D30), moved here from code. Unscoped: read for the move, not a country."
   },
   {
     "id": "trial-1889-gate",
@@ -3946,8 +3946,8 @@
     "activation": "E",
     "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Association_football_transfer_rules"
+      "https://github.com/Geomancer86/Futtoboru/blob/develop/docs/design/RECRUITMENT_AND_TRIALS.md"
     ],
-    "notes": "DC-06r2: from the 1889-90 season a trial match draws a gate (1888 played it behind no turnstile, TS-02b); placeholder (D30) date, moved here from TrialMatches. Unscoped."
+    "notes": "placeholder (D30): game-design rule moved from code, not researched; authority unresearched (the schema needs a body, 'fa' is a stand-in). DC-06r2: from the 1889-90 season a trial match draws a gate (1888 played it behind no turnstile, TS-02b); placeholder (D30) date, moved here from TrialMatches. Unscoped."
   }
 ]
