@@ -167,14 +167,14 @@ class ClubArrivalsTests extends BaseTest {
     void anArrivedClubStandsForElection() {
         PlayerBot bot = newGame();
         SaveGame g = bot.game();
-        for (int d = 0; d < 60 && Leagues.topOf(g, Leagues.ENGLAND_FL) == null; d++) {
+        for (int d = 0; d < 60 && Leagues.topOf(g, "england-fl") == null; d++) {
             bot.playDay(); // the League is formed in April 1888
         }
-        assertNotNull(Leagues.topOf(g, Leagues.ENGLAND_FL), "the League exists");
+        assertNotNull(Leagues.topOf(g, "england-fl"), "the League exists");
         g.setGameDate(SHEFFIELD_DAY);
         Club su = ClubArrivals.daily(ctx(bot, null), SHEFFIELD_DAY).get(0);
         ReElectionManager rm = bot.app.getGameEngine().getAuthorityManager().getReElectionManager();
-        assertTrue(rm.eligibleApplicants(Leagues.topOf(g, Leagues.ENGLAND_FL)).contains(su),
+        assertTrue(rm.eligibleApplicants(Leagues.topOf(g, "england-fl")).contains(su),
                 "Sheffield United may apply to the League by the save's own vote");
     }
 

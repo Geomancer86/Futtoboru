@@ -1144,6 +1144,29 @@ def test_street_lamps_unlisted_file_is_an_error(pack):
     assert errors(pack)
 
 
+# CAL-DATA engine scoring level by date and country (era/scoring.json)
+def scoring_edit(pack, fn):
+    edit(pack / "core" / "era" / "scoring.json", lambda d: fn(d["rows"]))
+
+
+def test_scoring_bad_values_are_errors(pack):
+    scoring_edit(pack, lambda r: r[0].update({"from": "1946", "goals": 0, "country": "atlantis",
+                                              "ecs": {"cover": "x"}}))
+    e = errors(pack)
+    assert "yyyy-mm-dd" in e and "must be above 0" in e and "unknown country `atlantis`" in e
+    assert "not a tuning path" in e and "must be a number" in e
+
+
+def test_scoring_two_rows_one_country_one_day_is_an_error(pack):
+    scoring_edit(pack, lambda r: r[1].pop("country"))
+    assert "two scoring rows start on" in errors(pack)
+
+
+def test_scoring_unsourced_non_placeholder_is_an_error(pack):
+    scoring_edit(pack, lambda r: r[0].update({"confidence": "high"}))
+    assert "no source" in errors(pack)
+
+
 # E-02 atmosphere era gate table (era/atmosphere.json)
 def atmo_edit(pack, fn):
     edit(pack / "core" / "era" / "atmosphere.json", lambda d: fn(d["rows"]))

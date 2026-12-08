@@ -9,6 +9,15 @@
     "notes": "START-89: generated ground for ac-viktoria-wien 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "andover-ground",
+    "name": "Andover ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for andover 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "bedminster-ground",
     "name": "Bedminster ground",
     "capacity": 3000,
@@ -24,7 +33,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
     ],
-    "notes": "START-89: generated ground for brentford 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for brentford 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "brighton-united-ground",
@@ -87,6 +96,24 @@
     "capacity": 10000
   },
   {
+    "id": "cowes-ground",
+    "name": "Cowes ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for cowes 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "eastleigh-athletic-ground",
+    "name": "Eastleigh Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for eastleigh-athletic 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "first-vienna-fc-ground",
     "name": "First Vienna ground",
     "capacity": 3000,
@@ -96,13 +123,22 @@
     "notes": "START-89: generated ground for first-vienna-fc 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "freemantle-ground",
+    "name": "Freemantle ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for freemantle 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "fulham-ground",
     "name": "Fulham ground",
     "capacity": 3000,
     "sources": [
       "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
     ],
-    "notes": "START-89: generated ground for fulham 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for fulham 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "gravesend-united-ground",
@@ -207,6 +243,24 @@
     "notes": "START-89: generated ground for royal-artillery-portsmouth 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "ryde-ground",
+    "name": "Ryde ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for ryde 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "sandown-bay-ground",
+    "name": "Sandown Bay ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
+    ],
+    "notes": "START-89: generated ground for sandown-bay 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "shepherds-bush-ground",
     "name": "Shepherds Bush ground",
     "capacity": 3000,
@@ -270,7 +324,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
     ],
-    "notes": "START-89: generated ground for watford 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for watford 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "west-ham-united-ground",
@@ -279,7 +333,7 @@
     "sources": [
       "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
     ],
-    "notes": "START-89: generated ground for west-ham-united 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for west-ham-united 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "wolverton-lnwr-ground",

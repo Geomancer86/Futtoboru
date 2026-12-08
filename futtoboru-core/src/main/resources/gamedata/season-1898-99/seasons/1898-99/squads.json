@@ -2469,11 +2469,11 @@
       "eckstein-1865",
       "hans-1865",
       "soldat-1865",
-      "franz-drapella-1870"
+      "josef-hultel-1870"
     ],
     "notes": "XI of the 5 Mar 1899, First Vienna 4-1 Viktoria Challenge Cup final (Vienna), names as printed by RSSSF (surnames only; some may be initials or nicknames). Eleven men of the final only, not a season squad. START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
-      "franz-drapella-1870": {
+      "josef-hultel-1870": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -2523,7 +2523,7 @@
       }
     },
     "ratings": {
-      "franz-drapella-1870": {
+      "josef-hultel-1870": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -2546,11 +2546,11 @@
       "sohr-i-1865",
       "e-zander-1865",
       "geiringer-1865",
-      "karl-krampf-1877"
+      "hugo-muller-1877"
     ],
     "notes": "XI of the 5 Mar 1899, First Vienna 4-1 Viktoria Challenge Cup final (Victoria), names as printed by RSSSF (surnames only; some may be initials or nicknames). Eleven men of the final only, not a season squad. START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
-      "karl-krampf-1877": {
+      "hugo-muller-1877": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
@@ -2600,7 +2600,7 @@
       }
     },
     "ratings": {
-      "karl-krampf-1877": {
+      "hugo-muller-1877": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -3669,17 +3669,17 @@
       "jimmy-jamieson-1865",
       "william-dryburgh-1865",
       "arthur-brady-sheffield-wednesday-1865",
-      "sydney-smith-1870",
-      "matthew-jackson-1870"
+      "matthew-jackson-1870",
+      "joe-wilcox-1875"
     ],
     "notes": "R-503: men printed with full names in the cited 1898-99 sources (Liverpool 1898-99 First Division match pages on lfchistory.net for the opposition XIs; Wikipedia/Wikidata spans covering 1898-99 for the Second Division clubs); not a full squad. Sources: https://www.lfchistory.net/games/4620 https://www.lfchistory.net/games/4636 Ground source: https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C. ('in 1887 built the Olive Grove ground'; caption: opening match at Olive Grove, The Wednesday v Blackburn Rovers, 12 September 1887) + https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C. ('would have to find a new ground for the 1899–1900 season') + https://en.wikipedia.org/wiki/Hillsborough_Stadium (remained at Olive Grove for the rest of 1898-99). START-89b: balance 420 is a placeholder (D30): the club's 16 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "ground": "olive-grove",
     "positions": {
-      "sydney-smith-1870": {
-        "position": "right-wing",
+      "matthew-jackson-1870": {
+        "position": "inside-right",
         "source": "placeholder"
       },
-      "matthew-jackson-1870": {
+      "joe-wilcox-1875": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -3700,7 +3700,7 @@
         "source": "placeholder"
       },
       "tommy-crawshaw-1865": {
-        "position": "centre-forward",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "herrod-ruddlesdin-1865": {
@@ -3708,7 +3708,7 @@
         "source": "placeholder"
       },
       "albert-kaye-1865": {
-        "position": "inside-left",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "harry-davis-1873": {
@@ -3716,7 +3716,7 @@
         "source": "placeholder"
       },
       "bill-hemmingfield-1865": {
-        "position": "left-wing",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "fred-spiksley-1870": {
@@ -3732,22 +3732,22 @@
         "source": "placeholder"
       },
       "william-dryburgh-1865": {
-        "position": "right-wing",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "arthur-brady-sheffield-wednesday-1865": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       }
     },
     "ratings": {
-      "sydney-smith-1870": {
+      "matthew-jackson-1870": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "matthew-jackson-1870": {
-        "tier": 3,
+      "joe-wilcox-1875": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -6272,25 +6272,21 @@
   {
     "club": "new-brompton",
     "players": [
-      "sydney-wright-1870",
       "josiah-parker-1877",
       "james-walker-1873",
       "benjamin-griffiths-1869",
-      "sydney-king-1870",
       "moses-robinson-1871",
       "wilson-morris-1877",
       "nathaniel-parker-1871",
       "gilbert-jones-1876",
       "william-fountain-1874",
       "john-beer-1876",
-      "ralph-cairns-1870"
+      "ralph-cairns-1870",
+      "bill-morgan-1873",
+      "harry-lees-1877"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
-      "sydney-wright-1870": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "josiah-parker-1877": {
         "position": "full-back",
         "source": "placeholder"
@@ -6301,10 +6297,6 @@
       },
       "benjamin-griffiths-1869": {
         "position": "inside-right",
-        "source": "placeholder"
-      },
-      "sydney-king-1870": {
-        "position": "half-back",
         "source": "placeholder"
       },
       "moses-robinson-1871": {
@@ -6334,14 +6326,17 @@
       "ralph-cairns-1870": {
         "position": "goalkeeper",
         "source": "placeholder"
+      },
+      "bill-morgan-1873": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "harry-lees-1877": {
+        "position": "goalkeeper",
+        "source": "placeholder"
       }
     },
     "ratings": {
-      "sydney-wright-1870": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "josiah-parker-1877": {
         "tier": 3,
         "roles": [],
@@ -6354,11 +6349,6 @@
       },
       "benjamin-griffiths-1869": {
         "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "sydney-king-1870": {
-        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
@@ -6394,6 +6384,16 @@
       },
       "ralph-cairns-1870": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bill-morgan-1873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "harry-lees-1877": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -7594,7 +7594,6 @@
     "players": [
       "tommy-watts-1875",
       "harry-almond-1878",
-      "george-eaton-1866",
       "teddy-taylor-1873",
       "ted-sanderson-1870",
       "frederick-becton-1872",
@@ -7603,7 +7602,8 @@
       "arthur-schofield-1875",
       "john-mellor-1878",
       "billy-cleghorn-1875",
-      "charlie-cunliffe-1877"
+      "charlie-cunliffe-1877",
+      "harry-richards-1878"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -7613,10 +7613,6 @@
       },
       "harry-almond-1878": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "george-eaton-1866": {
-        "position": "half-back",
         "source": "placeholder"
       },
       "teddy-taylor-1873": {
@@ -7654,6 +7650,10 @@
       "charlie-cunliffe-1877": {
         "position": "goalkeeper",
         "source": "placeholder"
+      },
+      "harry-richards-1878": {
+        "position": "half-back",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -7663,11 +7663,6 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "harry-almond-1878": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "george-eaton-1866": {
         "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -7714,6 +7709,11 @@
       },
       "charlie-cunliffe-1877": {
         "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "harry-richards-1878": {
+        "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -8652,14 +8652,14 @@
       "wilf-molyneux-1878",
       "joe-allsopp-1870",
       "charlie-joyce-1870",
-      "will-shenton-1868",
       "abraham-milward-1876",
       "bill-hill-1877",
       "edward-dunn-1874",
       "rupert-jolley-1878",
       "bill-pearson-1874",
       "teddy-bach-1869",
-      "walter-williamson-1876"
+      "walter-williamson-1876",
+      "edwin-delves-1877"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -8677,10 +8677,6 @@
       },
       "charlie-joyce-1870": {
         "position": "right-wing",
-        "source": "placeholder"
-      },
-      "will-shenton-1868": {
-        "position": "inside-right",
         "source": "placeholder"
       },
       "abraham-milward-1876": {
@@ -8710,6 +8706,10 @@
       "walter-williamson-1876": {
         "position": "goalkeeper",
         "source": "placeholder"
+      },
+      "edwin-delves-1877": {
+        "position": "inside-right",
+        "source": "placeholder"
       }
     },
     "ratings": {
@@ -8729,11 +8729,6 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "charlie-joyce-1870": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "will-shenton-1868": {
         "tier": 2,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
@@ -8770,6 +8765,11 @@
       },
       "walter-williamson-1876": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edwin-delves-1877": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -9049,13 +9049,13 @@
       "richard-simpson-1873",
       "rowland-ashby-1874",
       "hillary-delves-1870",
-      "harry-waterhouse-1868",
       "john-farrell-1872",
       "george-birchenough-1872",
       "thomas-bailey-1866",
       "arthur-higgins-1878",
       "frank-gilligan-1870",
-      "edwin-murphy-1874"
+      "edwin-murphy-1874",
+      "albert-gaudie-1870"
     ],
     "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
     "positions": {
@@ -9077,10 +9077,6 @@
       },
       "hillary-delves-1870": {
         "position": "inside-right",
-        "source": "placeholder"
-      },
-      "harry-waterhouse-1868": {
-        "position": "half-back",
         "source": "placeholder"
       },
       "john-farrell-1872": {
@@ -9105,6 +9101,10 @@
       },
       "edwin-murphy-1874": {
         "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "albert-gaudie-1870": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
@@ -9134,11 +9134,6 @@
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
-      "harry-waterhouse-1868": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
       "john-farrell-1872": {
         "tier": 2,
         "roles": [],
@@ -9166,6 +9161,11 @@
       },
       "edwin-murphy-1874": {
         "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "albert-gaudie-1870": {
+        "tier": 3,
         "roles": [],
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       }
@@ -9436,5 +9436,797 @@
     },
     "balance": 100,
     "ground": "maidenhead-ground"
+  },
+  {
+    "club": "cowes",
+    "players": [
+      "peter-watson-1877",
+      "billy-wigmore-1878",
+      "harry-spilsbury-1873",
+      "harry-parsons-1871",
+      "fred-izon-1876",
+      "jack-hood-1871",
+      "bob-nock-1873",
+      "enoch-pedley-1868",
+      "ezra-whitehead-1866",
+      "robert-deakin-1872",
+      "joseph-kingsley-1876",
+      "billy-evans-1871"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "peter-watson-1877": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "billy-wigmore-1878": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "harry-spilsbury-1873": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "harry-parsons-1871": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "fred-izon-1876": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jack-hood-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bob-nock-1873": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "enoch-pedley-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ezra-whitehead-1866": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "robert-deakin-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joseph-kingsley-1876": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "billy-evans-1871": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "peter-watson-1877": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "billy-wigmore-1878": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "harry-spilsbury-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "harry-parsons-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "fred-izon-1876": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jack-hood-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bob-nock-1873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "enoch-pedley-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ezra-whitehead-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "robert-deakin-1872": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joseph-kingsley-1876": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "billy-evans-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 100,
+    "ground": "cowes-ground"
+  },
+  {
+    "club": "ryde",
+    "players": [
+      "jackery-richardson-1870",
+      "jack-caldwell-1871",
+      "robert-pimlott-1875",
+      "joseph-athersmith-1870",
+      "ralph-williamson-1876",
+      "fred-mainman-1872",
+      "jack-carnelly-1870",
+      "billy-whittaker-1871",
+      "bob-spiksley-1877",
+      "joe-wood-1877",
+      "fred-settle-1879",
+      "victor-bach-1871"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "jackery-richardson-1870": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jack-caldwell-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-pimlott-1875": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joseph-athersmith-1870": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ralph-williamson-1876": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "fred-mainman-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jack-carnelly-1870": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "billy-whittaker-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "bob-spiksley-1877": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "joe-wood-1877": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "fred-settle-1879": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "victor-bach-1871": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "jackery-richardson-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jack-caldwell-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "robert-pimlott-1875": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joseph-athersmith-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ralph-williamson-1876": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "fred-mainman-1872": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jack-carnelly-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "billy-whittaker-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bob-spiksley-1877": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joe-wood-1877": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "fred-settle-1879": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "victor-bach-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 100,
+    "ground": "ryde-ground"
+  },
+  {
+    "club": "freemantle",
+    "players": [
+      "abraham-mountain-1873",
+      "arthur-lees-1874",
+      "harry-garraty-1872",
+      "hamlet-rothwell-1873",
+      "ted-stothert-1870",
+      "george-watson-1869",
+      "alexander-dale-1876",
+      "walter-leake-1875",
+      "billy-jefferson-1880",
+      "arthur-halsall-1871",
+      "charlie-brawn-1878",
+      "jimmy-beckett-1867"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "abraham-mountain-1873": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "arthur-lees-1874": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "harry-garraty-1872": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hamlet-rothwell-1873": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ted-stothert-1870": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-watson-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alexander-dale-1876": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "walter-leake-1875": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "billy-jefferson-1880": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "arthur-halsall-1871": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "charlie-brawn-1878": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "jimmy-beckett-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "abraham-mountain-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "arthur-lees-1874": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "harry-garraty-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hamlet-rothwell-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ted-stothert-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "george-watson-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alexander-dale-1876": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "walter-leake-1875": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "billy-jefferson-1880": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "arthur-halsall-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "charlie-brawn-1878": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jimmy-beckett-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 100,
+    "ground": "freemantle-ground"
+  },
+  {
+    "club": "sandown-bay",
+    "players": [
+      "archie-fisher-1877",
+      "ben-hislop-1872",
+      "billy-cox-1874",
+      "walter-cunliffe-1872",
+      "john-davis-1870",
+      "robert-collinson-1873",
+      "joseph-hyslop-1870",
+      "jim-sharp-1871",
+      "percy-griffin-1877",
+      "shirley-balmer-1880",
+      "david-rhodes-1880",
+      "sandy-cooper-1869"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "archie-fisher-1877": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ben-hislop-1872": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "billy-cox-1874": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "walter-cunliffe-1872": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-davis-1870": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "robert-collinson-1873": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joseph-hyslop-1870": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "jim-sharp-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "percy-griffin-1877": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "shirley-balmer-1880": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "david-rhodes-1880": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "sandy-cooper-1869": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "archie-fisher-1877": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ben-hislop-1872": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "billy-cox-1874": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "walter-cunliffe-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "john-davis-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "robert-collinson-1873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joseph-hyslop-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jim-sharp-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "percy-griffin-1877": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "shirley-balmer-1880": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "david-rhodes-1880": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "sandy-cooper-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 100,
+    "ground": "sandown-bay-ground"
+  },
+  {
+    "club": "eastleigh-athletic",
+    "players": [
+      "billy-hollands-1877",
+      "george-griffiths-1880",
+      "billy-allan-1866",
+      "bernard-davies-1871",
+      "harry-kingsley-1878",
+      "george-waterson-1877",
+      "john-satterthwaite-1874",
+      "charlie-collinson-1873",
+      "george-mcmain-1871",
+      "james-fall-1878",
+      "jack-thacker-1872",
+      "james-palmer-1880"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "billy-hollands-1877": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "george-griffiths-1880": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "billy-allan-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bernard-davies-1871": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "harry-kingsley-1878": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-waterson-1877": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-satterthwaite-1874": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "charlie-collinson-1873": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "george-mcmain-1871": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-fall-1878": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jack-thacker-1872": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "james-palmer-1880": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "billy-hollands-1877": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "george-griffiths-1880": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "billy-allan-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bernard-davies-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "harry-kingsley-1878": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "george-waterson-1877": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "john-satterthwaite-1874": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "charlie-collinson-1873": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "george-mcmain-1871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "james-fall-1878": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jack-thacker-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "james-palmer-1880": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 100,
+    "ground": "eastleigh-athletic-ground"
+  },
+  {
+    "club": "andover",
+    "players": [
+      "elijah-mason-1877",
+      "stephen-henderson-1873",
+      "jackie-preston-1880",
+      "arthur-mcconnell-1870",
+      "general-turner-1874",
+      "joe-munro-1870",
+      "joseph-higgins-1876",
+      "fred-raby-1878",
+      "herve-thacker-1870",
+      "charlie-peacock-1878",
+      "joe-bissett-1880",
+      "leon-capes-1874"
+    ],
+    "notes": "START-89: no sourced squad; generated men (D65). START-89b: balance 100 is a placeholder (D30): the club's 12 men at about 26 pounds a League man keep it at or above nought on 1 September with no player action.",
+    "positions": {
+      "elijah-mason-1877": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "stephen-henderson-1873": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jackie-preston-1880": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "arthur-mcconnell-1870": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "general-turner-1874": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "joe-munro-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joseph-higgins-1876": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "fred-raby-1878": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "herve-thacker-1870": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "charlie-peacock-1878": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joe-bissett-1880": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "leon-capes-1874": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "elijah-mason-1877": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "stephen-henderson-1873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jackie-preston-1880": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "arthur-mcconnell-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "general-turner-1874": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joe-munro-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joseph-higgins-1876": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "fred-raby-1878": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "herve-thacker-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "charlie-peacock-1878": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joe-bissett-1880": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "leon-capes-1874": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "balance": 100,
+    "ground": "andover-ground"
   }
 ]

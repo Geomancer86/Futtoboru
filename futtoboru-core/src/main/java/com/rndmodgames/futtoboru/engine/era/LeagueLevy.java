@@ -29,7 +29,7 @@ public final class LeagueLevy {
         if (game == null || pence <= 0) {
             return 0;
         }
-        League league = Leagues.topOf(game, Leagues.ENGLAND_FL);
+        League league = Leagues.topOf(game, Leagues.legacyPyramid());
         if (league == null || league.getLeagueClubs() == null) {
             return 0;
         }

@@ -214,7 +214,7 @@ class AiSigningRateTest extends BaseTest {
 
     /** @return whether the Football League's table shows a match played (false again once it rolls over) */
     private static boolean footballLeaguePlayed(SaveGame game) {
-        com.rndmodgames.futtoboru.data.League fl = com.rndmodgames.futtoboru.engine.season.Leagues.topOf(game, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL);
+        com.rndmodgames.futtoboru.data.League fl = com.rndmodgames.futtoboru.engine.season.Leagues.topOf(game, "england-fl");
         if (fl == null || fl.getLeagueClubs() == null) {
             return false;
         }

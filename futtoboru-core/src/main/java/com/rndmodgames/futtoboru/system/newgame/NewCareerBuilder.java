@@ -1112,6 +1112,9 @@ public final class NewCareerBuilder {
         }
         // Step 12b (FIX-RED2): every club's committee from day one (a vote before the first Continue has members)
         com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(currentGame, Futtoboru.randomOf(app));
+        // GP-09a: every club's chairman and AI manager get their trait (named draws)
+        com.rndmodgames.futtoboru.engine.club.BoardTraits.ensureAll(currentGame, database().getGameData(),
+                Futtoboru.randomOf(app));
         // START65-09 (D31): a pack naming its squads' presidents gives every committee its chairman by name
         com.rndmodgames.futtoboru.engine.club.PackPosts.chairmen(currentGame);
         // FU-FLOODLIT: a ground whose data says its lights were on by the start day has them built (AI and player)
@@ -1144,8 +1147,9 @@ public final class NewCareerBuilder {
 
         // Step 12c (DESK-PRESET, D57 Q-G2): the desk preset's standing policies for the starting club
         Club deskClub = currentGame.getCurrentClub();
-        int handed = choices.deskPreset().apply(currentGame, deskClub, currentGame.getGameStartDate());
-        Log.info(Log.UI_MENU, TAG, "desk preset " + choices.deskPreset().id() + ": " + handed + " desks handed on");
+        com.rndmodgames.futtoboru.engine.inbox.DeskPreset desk = choices.deskPresetFor(startRung);
+        int handed = desk.apply(currentGame, deskClub, currentGame.getGameStartDate());
+        Log.info(Log.UI_MENU, TAG, "desk preset " + desk.id() + ": " + handed + " desks handed on");
 
         // Step 12d (START-AUG): the committee's letter on what it did in the close season and why
         if (closeSeason != null && app.getGameEngine() != null && app.getGameEngine().getMessageManager() != null) {

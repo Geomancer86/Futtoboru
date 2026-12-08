@@ -178,7 +178,7 @@ class ScheduleAndPlayerFlowTest extends SaveScreenHarness {
         Club rival = null;
         for (Club c : game.getAllClubs()) {
             if (c != null && c != mine && !com.rndmodgames.futtoboru.engine.season.Leagues.lists(
-                    com.rndmodgames.futtoboru.engine.season.Leagues.topOf(game, com.rndmodgames.futtoboru.engine.season.Leagues.ENGLAND_FL), c)) {
+                    com.rndmodgames.futtoboru.engine.season.Leagues.topOf(game, "england-fl"), c)) {
                 rival = c;
                 break;
             }

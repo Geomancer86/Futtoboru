@@ -477,6 +477,16 @@ class NewCareerScreenLayoutTest extends BaseTest {
         NewCareerScreen screen = new NewCareerScreen(application, stage());
         try {
             assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY, screen.choices().deskPreset());
+            // POL-18: untouched, the dial shows the preset of the start rung; a pick wins
+            com.rndmodgames.futtoboru.engine.inbox.DeskPreset manager = com.rndmodgames.futtoboru.engine.inbox.DeskPreset.MANAGER;
+            assertEquals(manager, NewCareerScreen.shownDesk(screen.choices(),
+                    new com.rndmodgames.futtoboru.engine.club.StartPost.Card("manager", "Manager", "")));
+            assertEquals(com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY, NewCareerScreen.shownDesk(
+                    screen.choices(), new com.rndmodgames.futtoboru.engine.club.StartPost.Card("secretary", "Secretary", "")));
+            screen.buildStepNow(NewCareerScreen.START, false);
+            assertEquals(com.rndmodgames.localization.LanguageModLoader.getValue(
+                    com.rndmodgames.futtoboru.engine.inbox.DeskPreset.SECRETARY.whyKey()),
+                    ((com.badlogic.gdx.scenes.scene2d.ui.Label) screen.stage().getRoot().findActor("desk-why")).getText().toString());
             for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
                 for (com.rndmodgames.futtoboru.engine.inbox.DeskPreset p
                         : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.values()) {

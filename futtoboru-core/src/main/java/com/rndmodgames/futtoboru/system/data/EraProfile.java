@@ -51,7 +51,21 @@ public final class EraProfile {
             List<String> countries, List<String> competitions, List<Effect> effects, String messageKey,
             List<String> requires, List<String> messageArgs, String priority, boolean mandatory, boolean newsOnly,
             String confidence, List<String> sources, String activation, LocalDate earliest, String pressure,
-            boolean coded, String affordability, String power, List<ClubOp> clubOps) {
+            boolean coded, String affordability, String power, List<ClubOp> clubOps, boolean silent) {
+
+        /**
+         * An event that is announced (every event before DC-06w2); {@code silent} (message {@code silent: true}) marks
+         * a row read by the engine only (a placeholder era boundary): never an inbox message.
+         */
+        public Event(String id, String kind, String authority, LocalDate announced, LocalDate effective,
+                List<String> countries, List<String> competitions, List<Effect> effects, String messageKey,
+                List<String> requires, List<String> messageArgs, String priority, boolean mandatory, boolean newsOnly,
+                String confidence, List<String> sources, String activation, LocalDate earliest, String pressure,
+                boolean coded, String affordability, String power, List<ClubOp> clubOps) {
+            this(id, kind, authority, announced, effective, countries, competitions, effects, messageKey, requires,
+                    messageArgs, priority, mandatory, newsOnly, confidence, sources, activation, earliest, pressure,
+                    coded, affordability, power, clubOps, false);
+        }
 
         /** An event with no club ops (every event before ER66-08). */
         public Event(String id, String kind, String authority, LocalDate announced, LocalDate effective,
@@ -299,7 +313,8 @@ public final class EraProfile {
                 e.getString("confidence", null), strings(e.get("sources")), // FILLER-MARK: the source line
                 activation, earliest, pressure, e.getBoolean("coded", false),
                 e.has("affordability") && !e.get("affordability").isNull() ? e.getString("affordability") : null,
-                e.has("power") && !e.get("power").isNull() ? e.getString("power") : null, clubOps(id, e.get("clubOps")));
+                e.has("power") && !e.get("power").isNull() ? e.getString("power") : null, clubOps(id, e.get("clubOps")),
+                e.get("message").getBoolean("silent", false));
     }
 
     private static List<ClubOp> clubOps(String id, JsonValue list) {
@@ -527,7 +542,7 @@ public final class EraProfile {
         return new Event(e.id(), e.kind(), e.authority(), e.announced().plusDays(shift), effective, e.countries(),
                 e.competitions(), e.effects(), e.messageKey(), e.requires(), e.messageArgs(), e.priority(),
                 e.mandatory(), e.newsOnly(), e.confidence(), e.sources(), e.activation(), e.earliest(), e.pressure(),
-                e.coded(), e.affordability(), e.power(), e.clubOps());
+                e.coded(), e.affordability(), e.power(), e.clubOps(), e.silent());
     }
 
     /** Events announced after {@code after} (exclusive) and up to {@code upTo} (inclusive), in announcement order. */

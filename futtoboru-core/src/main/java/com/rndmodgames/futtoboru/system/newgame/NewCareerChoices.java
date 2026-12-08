@@ -43,12 +43,25 @@ public final class NewCareerChoices {
     private com.rndmodgames.futtoboru.engine.inbox.DeskPreset deskPreset =
             com.rndmodgames.futtoboru.engine.inbox.DeskPreset.DEFAULT;
 
+    /** POL-18: true once the player (or a test) picked a preset; else the club's rung decides at the start */
+    private boolean deskPresetPicked;
+
     public com.rndmodgames.futtoboru.engine.inbox.DeskPreset deskPreset() {
         return deskPreset;
     }
 
+    public boolean deskPresetPicked() {
+        return deskPresetPicked;
+    }
+
+    /** POL-18: the preset the career starts on: the picked one, else the one of the start rung */
+    public com.rndmodgames.futtoboru.engine.inbox.DeskPreset deskPresetFor(String rung) {
+        return deskPresetPicked ? deskPreset : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.forRung(rung);
+    }
+
     public NewCareerChoices deskPreset(com.rndmodgames.futtoboru.engine.inbox.DeskPreset preset) {
         this.deskPreset = preset != null ? preset : com.rndmodgames.futtoboru.engine.inbox.DeskPreset.DEFAULT;
+        this.deskPresetPicked = preset != null;
         return this;
     }
 

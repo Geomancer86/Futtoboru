@@ -142,6 +142,33 @@ class WageBudgetLayoutTest extends BaseTest {
         }
     }
 
+    /** GP-09a: the transfer budget line sits beside the wage budget, names the chairman's trait and fits */
+    @Test
+    void theFinancesScreenShowsTheTransferBudgetBesideTheWageBudgetAndFits() {
+        com.rndmodgames.futtoboru.data.BoardBook book = new com.rndmodgames.futtoboru.data.BoardBook();
+        book.setChairmanTrait("thrifty");
+        book.setManagerTrait("cautious");
+        club.setBoard(book);
+        BigDecimal budget = com.rndmodgames.futtoboru.engine.finances.TransferBudget.of(world.game, club);
+        assertNotNull(budget, "a thrifty chairman sets a transfer budget");
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                FinancesScreenTable screen = screen(stage, size);
+                String where = (int) size[0] + "x" + (int) size[1];
+                Label line = screen.findActor(FinancesScreenTable.TRANSFER_BUDGET_NAME);
+                assertNotNull(line, where + ": the transfer budget line");
+                String shown = line.getText().toString();
+                assertTrue(shown.contains(LanguageModLoader.getValue("board_trait_chairman_thrifty")), where + ": " + shown);
+                assertFalse(shown.contains("{"), where + ": " + shown);
+                assertNotNull(screen.findActor(FinancesScreenTable.WAGE_BUDGET_NAME), where);
+                assertFitsSideways(stage, screen, where);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     private static Stage stage() {
         Batch batch = (Batch) Proxy.newProxyInstance(Batch.class.getClassLoader(), new Class<?>[] { Batch.class },
                 (proxy, method, args) -> defaultOf(method.getReturnType()));

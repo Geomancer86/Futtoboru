@@ -28,7 +28,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * at the agreement day's rate (D73 Q4: every cross-border fee is recorded in US$; in the seller's money when the table
  * has no US$ rate that day, before Bretton Woods). Each payment converts the record into each club's money on its own
  * pay day ({@link FxRates}), with the same memo line on both ledgers naming both amounts and the rate's day; so a
- * devaluation between instalments changes what lands (the "devaluation windfall"). From {@link #INSTALMENTS_FROM} a
+ * devaluation between instalments changes what lands (the "devaluation windfall"). From {@link #INSTALMENTS_FLAG} a
  * large fee is paid in two halves; where the paying club's country keeps exchange control each payment waits for the
  * central bank's permission (the country's {@code exchangeControls}). All rules and numbers are placeholders (D30).
  * <p>
@@ -40,7 +40,7 @@ public final class CrossBorderFees {
     /** the money cross-border fees are recorded in (D73 Q4) */
     public static final String USD = "usd";
     /** large fees are paid in instalments from this day: placeholder (D30) */
-    static final LocalDate INSTALMENTS_FROM = LocalDate.of(1946, 1, 1);
+    static final String INSTALMENTS_FLAG = "league.feeInstalments"; // DC-06r2: dated row in core/era/events.json
     /** a fee of at least this many US$ is paid in two halves: placeholder (D30) */
     static final BigDecimal INSTALMENT_USD = new BigDecimal("20000");
     /** the second half falls due this many days after the first: placeholder (D30) */
@@ -83,9 +83,9 @@ public final class CrossBorderFees {
         return sellerMoney;
     }
 
-    /** @return the halves of the record (one part, or two from {@link #INSTALMENTS_FROM} for a large fee) */
+    /** @return the halves of the record (one part, or two from {@link #INSTALMENTS_FLAG} for a large fee) */
     static int parts(String recordMoney, BigDecimal record, LocalDate day) {
-        return USD.equals(recordMoney) && !day.isBefore(INSTALMENTS_FROM) && record.compareTo(INSTALMENT_USD) >= 0 ? 2
+        return USD.equals(recordMoney) && com.rndmodgames.futtoboru.engine.era.EraRules.on(day, null, INSTALMENTS_FLAG) && record.compareTo(INSTALMENT_USD) >= 0 ? 2
                 : 1;
     }
 

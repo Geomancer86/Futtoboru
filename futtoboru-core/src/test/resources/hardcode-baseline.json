@@ -1,8 +1,7 @@
 {
   "note": "DC-01 ratchet: per-file hardcode counts, may only go down. Lower with -Dhardcode.write=true.",
-  "total": 60,
+  "total": 36,
   "files": {
-    "com/rndmodgames/futtoboru/engine/club/ChairmanLetter.java": 2,
     "com/rndmodgames/futtoboru/engine/committee/CommitteeSelection.java": 1,
     "com/rndmodgames/futtoboru/engine/country/CountryContext.java": 1,
     "com/rndmodgames/futtoboru/engine/era/Committee.java": 1,
@@ -16,25 +15,11 @@
     "com/rndmodgames/futtoboru/engine/internationals/CallUps.java": 2,
     "com/rndmodgames/futtoboru/engine/jobs/ClubStaffManager.java": 1,
     "com/rndmodgames/futtoboru/engine/jobs/Succession.java": 1,
-    "com/rndmodgames/futtoboru/engine/recruitment/CrossBorderFees.java": 1,
     "com/rndmodgames/futtoboru/engine/recruitment/OutlawLeagues.java": 1,
-    "com/rndmodgames/futtoboru/engine/recruitment/TrialMatches.java": 1,
-    "com/rndmodgames/futtoboru/engine/season/ArgentineSplitYear.java": 2,
-    "com/rndmodgames/futtoboru/engine/season/ExpansionCampaign.java": 1,
-    "com/rndmodgames/futtoboru/engine/season/Leagues.java": 2,
-    "com/rndmodgames/futtoboru/engine/season/ReElectionManager.java": 2,
-    "com/rndmodgames/futtoboru/engine/season/SecondDivision.java": 1,
-    "com/rndmodgames/futtoboru/engine/season/ThirdDivision.java": 1,
-    "com/rndmodgames/futtoboru/engine/simulation/EraScoring.java": 2,
     "com/rndmodgames/futtoboru/engine/team/ReserveCompetitions.java": 1,
-    "com/rndmodgames/futtoboru/engine/temporal/CalendarRules.java": 1,
     "com/rndmodgames/futtoboru/engine/travel/Tours.java": 1,
     "com/rndmodgames/futtoboru/engine/travel/Travel.java": 1,
     "com/rndmodgames/futtoboru/history/ArchiveLine.java": 1,
-    "com/rndmodgames/futtoboru/match/watch/MatchStatsTable.java": 1,
-    "com/rndmodgames/futtoboru/match/watch/MatchWatchView.java": 4,
-    "com/rndmodgames/futtoboru/screens/NewCareerScreen.java": 1,
-    "com/rndmodgames/futtoboru/system/DatabaseLoader.java": 1,
     "com/rndmodgames/futtoboru/system/data/GameData.java": 3,
     "com/rndmodgames/futtoboru/system/generators/LanguageGenerator.java": 2,
     "com/rndmodgames/futtoboru/system/generators/NameGenerator.java": 1,
@@ -42,7 +27,6 @@
     "com/rndmodgames/futtoboru/system/newgame/Inflation.java": 1,
     "com/rndmodgames/futtoboru/system/newgame/LeagueDetail.java": 1,
     "com/rndmodgames/futtoboru/system/newgame/WorldOptions.java": 1,
-    "com/rndmodgames/futtoboru/system/save/SaveCodec.java": 1,
-    "com/rndmodgames/futtoboru/tables/authority/AuthorityOverview.java": 1
+    "com/rndmodgames/futtoboru/system/save/SaveCodec.java": 1
   }
 }

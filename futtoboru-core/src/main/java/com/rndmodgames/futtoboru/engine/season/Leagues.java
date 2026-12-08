@@ -8,7 +8,9 @@ import java.util.List;
 import com.rndmodgames.futtoboru.data.Authority;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
@@ -27,8 +29,13 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  */
 public final class Leagues {
 
-    /** The data id of the Football League's competition record (a data id only: era scope, lookups by id). */
-    public static final String FOOTBALL_LEAGUE = "football-league";
+    /**
+     * DC-06w2 (D80): the legacy pyramid's first top division (the Football League's competition data id; a data id
+     * only: era scope, lookups by id), read from the data ({@link #legacyPyramid}).
+     */
+    public static String legacyTop() {
+        return Pyramids.topOfCountryWithoutLoading(CountryContext.LEGACY_COUNTRY);
+    }
 
     private Leagues() {
     }
@@ -152,14 +159,14 @@ public final class Leagues {
 
     // ------------------------------------------------------------------------------------------ pyramids (C2-05a)
 
-    /** C2-05a (D73): the data id of England's Football League pyramid ({@code pyramids.json}). */
-    public static final String ENGLAND_FL = "england-fl";
-
     /**
-     * C2-05a: the pyramid a league with no data id belongs to (a save made before ALL-01a, a test world held one
-     * league: England's).
+     * C2-05a (D73), DC-06w2 (D80): the one resolver of the legacy pyramid, the pyramid ({@code pyramids.json}) of
+     * {@link CountryContext#LEGACY_COUNTRY} (England's Football League): the pyramid a league with no data id belongs
+     * to (a save made before ALL-01a, a test world held one league: England's). Never builds the database.
      */
-    static final String LEGACY_PYRAMID = ENGLAND_FL;
+    public static String legacyPyramid() {
+        return Pyramids.ofCountryWithoutLoading(CountryContext.LEGACY_COUNTRY);
+    }
 
     /**
      * C2-05a: the top division of a pyramid in the game: the league that declares one of its level-1 divisions, else
@@ -173,7 +180,7 @@ public final class Leagues {
                 return l;
             }
         }
-        if (!LEGACY_PYRAMID.equals(pyramidId)) {
+        if (pyramidId == null || !pyramidId.equals(legacyPyramid())) {
             return null;
         }
         List<League> leagues = all(game);
@@ -207,7 +214,7 @@ public final class Leagues {
         if (id != null) {
             return Pyramids.ofDivision(id);
         }
-        return league == topOf(game, LEGACY_PYRAMID) ? LEGACY_PYRAMID : null;
+        return league == topOf(game, legacyPyramid()) ? legacyPyramid() : null;
     }
 
     /** C2-05a: the pyramid's id for a league created with this data id (stored as {@link League#getPyramidId}) */
@@ -374,13 +381,23 @@ public final class Leagues {
         }
         for (League other : all(game)) {
             if (other != league) {
-                leave(other, club);
+                leave(game, other, club);
             }
         }
     }
 
     /** The club leaves the league (and stops playing in it). @return true when it was listed */
     public static boolean leave(League league, Club club) {
+        return leave(null, league, club);
+    }
+
+    /**
+     * The one leave path (FIX-SECTION-VOTE, FIX-L1892, D31): the club comes off the league's list and, when it was
+     * listed or still sits in one of the league's unfinished seasons (the old league drew up its next season before
+     * the club was elected away), {@link #expunge}s it. {@code game} (may be null) lets the expunge reach opponents
+     * that are no longer the league's members.
+     */
+    public static boolean leave(SaveGame game, League league, Club club) {
         if (league == null || club == null || club.getId() == null || league.getLeagueClubs() == null) {
             return false;
         }
@@ -389,7 +406,115 @@ public final class Leagues {
         if (club.getCurrentLeague() == league) {
             club.setCurrentLeague(null);
         }
+        if (removed || seatedInUnfinished(league, id)) {
+            expunge(game, league, club);
+        }
         return removed;
+    }
+
+    static int expunge(League league, Club club) {
+        return expunge(null, league, club);
+    }
+
+    /**
+     * FIX-SECTION-VOTE (D31): a club that leaves a league takes its unplayed fixtures in it along (they are expunged
+     * from both sides' lists: a league match against one of the league's clubs, or any fixture of one of the league's
+     * unfinished seasons, FIX-L1892) and leaves the league's unfinished seasons (participants and sections), so the
+     * tables and the season's completion count the same clubs and no orphan fixture is left to play. A season the
+     * club has already played in keeps it seated (its record stands, FIX-L1892). AI and player clubs alike.
+     */
+    static int expunge(SaveGame game, League league, Club club) {
+        int gone = 0;
+        Long id = club.getId();
+        java.util.Set<Long> unfinished = new java.util.HashSet<>();
+        if (league.getEditions() != null) {
+            for (CompetitionEdition e : league.getEditions()) {
+                if (e != null && e.getId() != null && e.getFinalStandings().isEmpty()) {
+                    unfinished.add(e.getId());
+                }
+            }
+        }
+        if (club.getScheduledMatches() != null) {
+            for (Match m : new ArrayList<>(club.getScheduledMatches())) {
+                if (m == null || Boolean.TRUE.equals(m.getIsPlayed())) {
+                    continue;
+                }
+                Long otherId = id.equals(m.getHomeClubId()) ? m.getAwayClubId()
+                        : id.equals(m.getAwayClubId()) ? m.getHomeClubId() : null;
+                Club other = memberById(league, otherId);
+                boolean ofLeague = other != null && m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH;
+                boolean ofSeason = m.getCompetitionEditionId() != null && unfinished.contains(m.getCompetitionEditionId());
+                if (!ofLeague && !ofSeason) {
+                    continue; // not a fixture of this league (the club's other league, or a stale entry)
+                }
+                if (other == null && game != null && otherId != null) {
+                    other = game.getClubById(otherId);
+                }
+                club.getScheduledMatches().remove(m);
+                if (other != null && other.getScheduledMatches() != null) {
+                    other.getScheduledMatches().remove(m);
+                }
+                gone++;
+            }
+        }
+        if (league.getEditions() != null) {
+            for (CompetitionEdition e : league.getEditions()) {
+                if (e == null || !e.getFinalStandings().isEmpty() || playedIn(club, e)) {
+                    continue;
+                }
+                if (e.getParticipantClubsIds() != null && e.getParticipantClubsIds().remove(id)) {
+                    e.setParticipantClubs(e.getParticipantClubsIds().size());
+                }
+                for (com.rndmodgames.futtoboru.data.CupSection s : e.getSections()) {
+                    if (s != null && s.getClubIds() != null) {
+                        s.getClubIds().remove(id);
+                    }
+                }
+            }
+        }
+        return gone;
+    }
+
+    /** FIX-L1892: the club still sits in one of the league's unfinished seasons */
+    private static boolean seatedInUnfinished(League league, Long id) {
+        if (league.getEditions() != null) {
+            for (CompetitionEdition e : league.getEditions()) {
+                if (e != null && e.getFinalStandings().isEmpty() && e.getParticipantClubsIds() != null
+                        && e.getParticipantClubsIds().contains(id)) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    /** FIX-L1892: the club has played a match of this season (its record there stands) */
+    private static boolean playedIn(Club club, CompetitionEdition e) {
+        if (e.getId() == null) {
+            return false;
+        }
+        for (List<Match> list : java.util.Arrays.asList(club.getScheduledMatches(), club.getPlayedMatches())) {
+            if (list != null) {
+                for (Match m : list) {
+                    if (m != null && e.getId().equals(m.getCompetitionEditionId()) && Boolean.TRUE.equals(m.getIsPlayed())) {
+                        return true;
+                    }
+                }
+            }
+        }
+        return false;
+    }
+
+    private static Club memberById(League league, Long id) {
+        if (id == null || league.getLeagueClubs() == null) {
+            return null;
+        }
+        for (Club c : league.getLeagueClubs()) {
+            if (c != null && id.equals(c.getId())) {
+                return c;
+            }
+        }
+        return null;
     }
 
     /** @return the clubs listed by more than one league of the game (empty when the one-league rule holds) */
@@ -445,11 +570,11 @@ public final class Leagues {
 
     /**
      * @return the league whose matches carry this competition id; null for none. A league match saved before
-     *         ALL-01a has no competition id: it is the Football League's ({@link #topOf} of {@link #ENGLAND_FL}).
+     *         ALL-01a has no competition id: it is the Football League's ({@link #topOf} of {@link #legacyPyramid}).
      */
     public static League ofMatchCompetition(SaveGame game, Long competitionId) {
         if (competitionId == null) {
-            return topOf(game, LEGACY_PYRAMID);
+            return topOf(game, legacyPyramid());
         }
         for (League l : all(game)) {
             if (competitionId.equals(competitionIdOf(game, l)) || competitionId.equals(l.getId())) {
@@ -469,7 +594,7 @@ public final class Leagues {
         }
         Club own = game != null ? game.getCurrentClub() : null;
         League ownLeague = of(game, own);
-        return ownLeague != null ? ownLeague == league : isTopOf(game, league, ENGLAND_FL);
+        return ownLeague != null ? ownLeague == league : isTopOf(game, league, legacyPyramid());
     }
 
     // ------------------------------------------------------------------------------------------ prizes

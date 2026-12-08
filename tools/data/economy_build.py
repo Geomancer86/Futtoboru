@@ -602,16 +602,24 @@ def _band65(pct: float) -> int:
     return 1 if pct >= 75.0 else 2 if pct >= 50.0 else 3 if pct >= 25.0 else 4
 
 
-def _wage_band65(standing: str, core_root: Path) -> dict:
+def default_country(core_root: Path = CORE_ROOT):
+    """D80/DC-03b: the data's default market country (the `default` row of core/transfers/markets.json), None when no row says."""
+    rows = _json(core_root / "core" / "transfers" / "markets.json", [])
+    return next((r.get("country") for r in rows if isinstance(r, dict) and r.get("default")), None)
+
+
+def _wage_band65(standing: str, core_root: Path, country=None) -> dict:
+    """The wage band of `country` (the build's country, else the default market country); rows with no country match any."""
+    country = country or default_country(core_root)
     rows = _json(core_root / "core" / "recruitment" / "wages.json", [])
-    hit = [r for r in rows if r.get("type") == "band" and r.get("standing") == standing and r.get("country") in (None, "", "england")
+    hit = [r for r in rows if r.get("type") == "band" and r.get("standing") == standing and r.get("country") in (None, "", country)
            and r.get("from") == "1961-01-18"]
     if not hit:
         raise SystemExit(f"no ECO-11 1961 wage band for {standing} in core recruitment/wages.json")
     return hit[0]
 
 
-def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool = False) -> list:
+def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool = False, country=None) -> list:
     import random
     prop = staging / "proposed"
     strength = _json(prop / "club_strength_1965-66.json", {})["clubs"]
@@ -625,7 +633,7 @@ def build_1965(staging: Path = STAGING, core_root: Path = CORE_ROOT, write: bool
         club, pct = s["club"], s["percentile_world"]
         _lo, standing, plo, phi = next(x for x in STAND65 if pct >= x[0])
         fit = LEAGUE_FIT.get(s.get("league"), {})
-        wb = dict(_wage_band65(standing, core_root))
+        wb = dict(_wage_band65(standing, core_root, country))
         for k in ("minWeeklyPence", "maxWeeklyPence"):
             wb[k] = int(round(wb[k] * fit.get("wage", 1.0)))
         t =(pct - plo) / (phi - plo)
@@ -717,9 +725,10 @@ def main(argv=None) -> int:
     ap.add_argument("--staging", type=Path, default=STAGING)
     ap.add_argument("--core-root", type=Path, default=CORE_ROOT)
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--country", help="the country the build is for (wage bands); default: the default market country in core data")
     a = ap.parse_args(argv)
     if a.season == SEASON65:
-        rows = build_1965(a.staging, a.core_root, a.write)
+        rows = build_1965(a.staging, a.core_root, a.write, a.country)
         kinds = {}
         for r in rows:
             for f in ("balance", "wageBill"):

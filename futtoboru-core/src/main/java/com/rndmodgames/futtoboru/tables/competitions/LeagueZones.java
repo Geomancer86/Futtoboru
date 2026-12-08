@@ -291,7 +291,7 @@ public final class LeagueZones {
             return 0;
         }
         if (day != null) {
-            rule = ReElectionManager.withEraPlaces(rule, dataId, EraRules.at(day, Leagues.FOOTBALL_LEAGUE));
+            rule = ReElectionManager.withEraPlaces(rule, dataId, EraRules.at(day, Leagues.legacyTop()));
         }
         return rule.appliesTo(startYear(game, league)) ? rule.getPlaces() : 0;
     }

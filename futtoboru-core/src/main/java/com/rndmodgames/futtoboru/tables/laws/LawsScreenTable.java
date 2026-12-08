@@ -91,7 +91,7 @@ public class LawsScreenTable extends VisTable {
         List<String[]> scopes = new ArrayList<>(); // {data id, name, kind}
         League league = club != null ? Leagues.of(save, club) : null;
         if (league == null) {
-            league = Leagues.topOf(save, Leagues.ENGLAND_FL);
+            league = Leagues.topOf(save, Leagues.legacyPyramid());
         }
         String leagueId = league == null ? null : Leagues.dataIdOf(save, league);
         if (leagueId != null) {

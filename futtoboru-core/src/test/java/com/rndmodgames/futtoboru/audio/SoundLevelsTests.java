@@ -17,17 +17,30 @@ import com.rndmodgames.PreferencesManager;
 /** SND-10: the sound settings round-trip through the preferences, and the game's mixer starts at the saved levels. */
 class SoundLevelsTests {
 
+    @Test
+    void soundOffMigrationRunsOnce() {
+        assertTrue(new PreferencesManager(new MemoryPreferences()).getSoundLevels().muted(), "fresh prefs: off");
+
+        MemoryPreferences old = new MemoryPreferences();
+        old.putString(SoundLevels.MUTE_PREF, "false");
+        PreferencesManager legacy = new PreferencesManager(old);
+        assertTrue(legacy.getSoundLevels().muted(), "old prefs, sound on, no key: off once");
+
+        legacy.updateSoundLevels(legacy.getSoundLevels().withMuted(false));
+        assertFalse(legacy.getSoundLevels().muted(), "key present, sound on: kept on");
+    }
+
     @AfterEach
     void forgetMixer() {
         GameAudio.stop();
     }
 
     @Test
-    void defaultsAreSoundOnMasterSeventy() {
+    void defaultsAreSoundOffMasterSeventy() {
         SoundLevels d = SoundLevels.read(key -> null);
         assertEquals(SoundLevels.defaults(), d);
         assertEquals(70, d.master());
-        assertFalse(d.muted());
+        assertTrue(d.muted());
         assertTrue(d.muteUnfocused());
     }
 

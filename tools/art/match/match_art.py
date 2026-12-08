@@ -136,6 +136,8 @@ def pattern_colour(kit: dict, u: float, v: float, th: float, S: int):
         return a if math.floor(v * 5) % 2 == 1 else b
     if p == "sash":  # left shoulder to right hip
         return b if abs(u / 0.17 + (v - 0.5) * 1.7) < 0.32 else a
+    if p == "band":  # one horizontal band across the chest (Boca Juniors)
+        return b if 0.3 < v < 0.62 else a
     if p == "spots":
         nth, nv = (8, 3) if S < 8 else (14, 5)
         i, j = int(th * nth), int(v * nv)

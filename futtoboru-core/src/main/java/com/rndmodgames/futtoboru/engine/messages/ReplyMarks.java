@@ -125,6 +125,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.committee.TabledMotions.MSG_TABLED.equals(type)) {
             return com.rndmodgames.futtoboru.engine.committee.TabledMotions.answered(game, m); // DEPTH-PRESS
         }
+        if (com.rndmodgames.futtoboru.engine.club.BoardAsks.MSG_ASK.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.club.BoardAsks.answered(game, m); // GP-09a
+        }
         if (PressLetters.MSG_REPORTER.equals(type)) {
             return PressLetters.answered(game, m); // DEPTH-PRESS
         }

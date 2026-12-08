@@ -63,4 +63,24 @@ public class CupSection implements Serializable {
     public int getLegs() {
         return legs != null ? legs : 2;
     }
+
+    /** RS-01: a league division's regional section: its data id and printed name (null for a cup's group). */
+    private String dataId;
+    private String name;
+
+    public String getDataId() {
+        return dataId;
+    }
+
+    public void setDataId(String dataId) {
+        this.dataId = dataId;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
 }

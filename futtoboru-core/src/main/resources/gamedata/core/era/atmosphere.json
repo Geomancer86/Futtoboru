@@ -1,5 +1,6 @@
 {
   "description": "Which atmosphere effects are accurate when. Default deny: no row, no effect. Design: docs/design/MATCH_ERA_ATMOSPHERE.md 1.2.",
+  "defaultRegion": "england",
   "rows": [
     {
       "id": "goal-toss-hats",

@@ -55,12 +55,12 @@ class GdPackTests {
 
     @Test
     void secondDivisionLoadsAsALeagueCompetition() {
-        DataRecord c = data.get(GameData.COMPETITION, SecondDivision.DATA_ID);
+        DataRecord c = data.get(GameData.COMPETITION, "football-league-second");
         assertNotNull(c);
         assertEquals("LEAGUE", c.str("type"));
         DataRecord e = data.get(GameData.EDITION, "football-league-second-1892-93");
         assertNotNull(e);
-        assertEquals(SecondDivision.DATA_ID, e.ref("competition"));
+        assertEquals("football-league-second", e.ref("competition"));
         assertEquals(12, e.refs("participants").size());
     }
 
@@ -108,7 +108,7 @@ class GdPackTests {
 
     @Test
     void levelFromTheCompetitionRecordWinsOverTheRuleFile() {
-        assertEquals(2, data.competitionLevel(SecondDivision.DATA_ID));
+        assertEquals(2, data.competitionLevel("football-league-second"));
         assertNull(data.competitionLevel("fa-cup"));
         assertEquals(2, SecondDivision.level(data, 7), "data wins over a rule file's 7");
         assertEquals(7, SecondDivision.level(GameData.loadDefault(), 7), "core has no level: the rule file decides");
