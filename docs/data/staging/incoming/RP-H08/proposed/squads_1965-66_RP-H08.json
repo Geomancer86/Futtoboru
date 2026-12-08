@@ -218,20 +218,6 @@
      ]
     },
     {
-     "printed": "Willie Coburn",
-     "id": "willie-coburn-u",
-     "club": "st-johnstone",
-     "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15",
-     "born": null,
-     "position": null,
-     "overlapPack": [
-      "willie-coburn-1941"
-     ],
-     "overlapStaging": [
-      "willie-coburn-1941"
-     ]
-    },
-    {
      "printed": "Bill McCarry",
      "id": "bill-mccarry-u",
      "club": "st-johnstone",
@@ -241,20 +227,6 @@
      "overlapPack": [],
      "overlapStaging": [
       "bill-mccarry-1865"
-     ]
-    },
-    {
-     "printed": "Ron McKinven",
-     "id": "ron-mckinven-u",
-     "club": "st-johnstone",
-     "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15",
-     "born": null,
-     "position": null,
-     "overlapPack": [
-      "ron-mckinven-1936"
-     ],
-     "overlapStaging": [
-      "ron-mckinven-1936"
      ]
     },
     {
@@ -364,7 +336,7 @@
      "match": "Division 1, Hearts 0-0 St Johnstone"
     }
    ],
-   "count": 14
+   "count": 12
   },
   {
    "club": "clyde",
@@ -1362,20 +1334,6 @@
      "overlapStaging": []
     },
     {
-     "printed": "John Markie",
-     "id": "john-markie-u",
-     "club": "falkirk",
-     "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26",
-     "born": null,
-     "position": null,
-     "overlapPack": [
-      "john-markie-1944"
-     ],
-     "overlapStaging": [
-      "john-markie-1944"
-     ]
-    },
-    {
      "printed": "John (Ian) Hunter",
      "id": "john-hunter-u",
      "club": "falkirk",
@@ -1402,20 +1360,6 @@
      "position": null,
      "overlapPack": [],
      "overlapStaging": []
-    },
-    {
-     "printed": "Doug Baillie",
-     "id": "doug-baillie-u",
-     "club": "falkirk",
-     "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26",
-     "born": null,
-     "position": null,
-     "overlapPack": [
-      "doug-baillie-1937"
-     ],
-     "overlapStaging": [
-      "doug-baillie-1937"
-     ]
     },
     {
      "printed": "Billy Fulton",
@@ -1451,34 +1395,6 @@
      ]
     },
     {
-     "printed": "Doug Moran",
-     "id": "doug-moran-u",
-     "club": "falkirk",
-     "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26",
-     "born": null,
-     "position": null,
-     "overlapPack": [
-      "doug-moran-1934"
-     ],
-     "overlapStaging": [
-      "doug-moran-1934"
-     ]
-    },
-    {
-     "printed": "Johnny Graham",
-     "id": "johnny-graham-u",
-     "club": "falkirk",
-     "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26",
-     "born": null,
-     "position": null,
-     "overlapPack": [
-      "johnny-graham-1945"
-     ],
-     "overlapStaging": [
-      "johnny-graham-1945"
-     ]
-    },
-    {
      "printed": "Jim McManus",
      "id": "jim-mcmanus-u",
      "club": "falkirk",
@@ -1511,7 +1427,7 @@
      "match": "Division 1, Hearts 1-2 Falkirk"
     }
    ],
-   "count": 12
+   "count": 8
   },
   {
    "club": "dundee",
@@ -1531,21 +1447,25 @@
     },
     {
      "printed": "Kenny Cameron",
-     "id": "kenny-cameron-1943",
+     "id": "kenny-cameron-dundee-u",
      "club": "dundee",
      "evidence": "1965-66 Dundee season page table (Division One): 28 league apps, 12 league goals",
-     "born": "1943-07-15",
-     "bornSource": "https://en.wikipedia.org/wiki/Kenny_Cameron (infobox and lead agree)",
+     "born": null,
+     "bornSource": null,
      "position": "forward",
      "positionSource": "season page table, column Pos",
      "overlapPack": [],
      "overlapStaging": [
       "kenny-cameron-1943"
+     ],
+     "birth_dates_seen": [
+      "1943-07-15 (own article, infobox and lead)",
+      "1943-07-02 (existing staging record kenny-cameron-1943)"
      ]
     },
     {
      "printed": "Bobby Cox",
-     "id": "bobby-cox-1934",
+     "id": "bobby-cox-dundee-u",
      "club": "dundee",
      "evidence": "1965-66 Dundee season page table (Division One): 27 league apps, 0 league goals",
      "born": "1934-01-24",
@@ -1583,7 +1503,7 @@
     },
     {
      "printed": "Alex Hamilton",
-     "id": "alex-hamilton-1936",
+     "id": "alex-hamilton-dundee-u",
      "club": "dundee",
      "evidence": "1965-66 Dundee season page table (Division One): 22 league apps, 0 league goals",
      "born": "1936-04-05",
@@ -1598,21 +1518,25 @@
     },
     {
      "printed": "Jim McLean",
-     "id": "jim-mclean-1937",
+     "id": "jim-mclean-dundee-u",
      "club": "dundee",
      "evidence": "1965-66 Dundee season page table (Division One): 27 league apps, 6 league goals",
-     "born": "1937-08-02",
-     "bornSource": "https://en.wikipedia.org/wiki/Jim_McLean (infobox and lead agree)",
+     "born": null,
+     "bornSource": null,
      "position": "forward",
      "positionSource": "season page table, column Pos",
      "overlapPack": [],
      "overlapStaging": [
       "jim-mclean-1937"
+     ],
+     "birth_dates_seen": [
+      "1937-08-02 (own article, infobox and lead)",
+      "1937-04-21 (existing staging record jim-mclean-1937)"
      ]
     },
     {
      "printed": "George Ryden",
-     "id": "george-ryden-1940",
+     "id": "george-ryden-dundee-u",
      "club": "dundee",
      "evidence": "1965-66 Dundee season page table (Division One): 4 league apps, 0 league goals",
      "born": "1940-07-14",
@@ -1626,7 +1550,7 @@
     },
     {
      "printed": "Jocky Scott",
-     "id": "jocky-scott-1948",
+     "id": "jocky-scott-dundee-u",
      "club": "dundee",
      "evidence": "1965-66 Dundee season page table (Division One): 7 league apps, 0 league goals",
      "born": "1948-01-14",
@@ -1640,22 +1564,142 @@
     },
     {
      "printed": "Sammy Wilson",
-     "id": "sammy-wilson-1936",
+     "id": "sammy-wilson-dundee-u",
      "club": "dundee",
      "evidence": "1965-66 Dundee season page table (Division One): 7 league apps, 3 league goals",
-     "born": "1936-11-30",
-     "bornSource": "https://en.wikipedia.org/wiki/Sammy_Wilson_(footballer,_born_1937) (infobox and lead agree)",
+     "born": null,
+     "bornSource": null,
      "position": "forward",
      "positionSource": "season page table, column Pos",
      "overlapPack": [],
      "overlapStaging": [
       "sammy-wilson-1931",
       "sammy-wilson-1865"
+     ],
+     "birth_dates_seen": [
+      "1936-11-30 (infobox and lead)",
+      "1937 (page title Sammy_Wilson_(footballer,_born_1937))"
      ]
     }
    ],
    "count": 10
   }
  ],
- "notes": "Line-up evidence only (no birth dates, no positions printed) except Dundee, whose births come from each man's own Wikipedia article. overlapPack/overlapStaging = same-name records already present (name only: NOT linked, no claim they are the same man). Ids ending -u have unknown birth."
+ "notes": "Line-up evidence only (no birth dates, no positions printed) except Dundee, whose births come from each man's own Wikipedia article. overlapPack/overlapStaging = same-name records already present (name only: NOT linked, no claim they are the same man). Ids ending -u have unknown birth.",
+ "overlaps": [
+  {
+   "club": "st-johnstone",
+   "printed": "Willie Coburn",
+   "pack_ids_same_club": [
+    "willie-coburn-1941"
+   ],
+   "link": "none (name only)",
+   "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15"
+  },
+  {
+   "club": "st-johnstone",
+   "printed": "Ron McKinven",
+   "pack_ids_same_club": [
+    "ron-mckinven-1936"
+   ],
+   "link": "none (name only)",
+   "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15"
+  },
+  {
+   "club": "falkirk",
+   "printed": "John Markie",
+   "pack_ids_same_club": [
+    "john-markie-1944"
+   ],
+   "link": "none (name only)",
+   "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26"
+  },
+  {
+   "club": "falkirk",
+   "printed": "Doug Baillie",
+   "pack_ids_same_club": [
+    "doug-baillie-1937"
+   ],
+   "link": "none (name only)",
+   "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26"
+  },
+  {
+   "club": "falkirk",
+   "printed": "Doug Moran",
+   "pack_ids_same_club": [
+    "doug-moran-1934"
+   ],
+   "link": "none (name only)",
+   "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26"
+  },
+  {
+   "club": "falkirk",
+   "printed": "Johnny Graham",
+   "pack_ids_same_club": [
+    "johnny-graham-1945"
+   ],
+   "link": "none (name only)",
+   "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26"
+  },
+  {
+   "club": "dundee",
+   "printed": "Kenny Cameron",
+   "existing_staging_id": "kenny-cameron-1943",
+   "existing_born": "1943-07-02",
+   "article_born": "1943-07-15",
+   "article": "see birth_dates_seen",
+   "link": "none: staging record shows no club; PM to decide",
+   "proposed_id": "kenny-cameron-dundee-u"
+  },
+  {
+   "club": "dundee",
+   "printed": "Bobby Cox",
+   "existing_staging_id": "bobby-cox-1934",
+   "existing_born": "1934-01-24",
+   "article_born": "1934-01-24",
+   "article": "https://en.wikipedia.org/wiki/Bobby_Cox_(footballer) (infobox and lead agree)",
+   "link": "none: staging record shows no club; PM to decide",
+   "proposed_id": "bobby-cox-dundee-u"
+  },
+  {
+   "club": "dundee",
+   "printed": "Alex Hamilton",
+   "existing_staging_id": "alex-hamilton-1936",
+   "existing_born": "1936-04-05",
+   "article_born": "1936-04-05",
+   "article": "https://en.wikipedia.org/wiki/Alex_Hamilton_(footballer,_born_1936) (infobox and lead agree)",
+   "link": "none: staging record shows no club; PM to decide",
+   "proposed_id": "alex-hamilton-dundee-u"
+  },
+  {
+   "club": "dundee",
+   "printed": "Jim McLean",
+   "existing_staging_id": "jim-mclean-1937",
+   "existing_born": "1937-04-21",
+   "article_born": "1937-08-02",
+   "article": "see birth_dates_seen",
+   "link": "none: staging record shows no club; PM to decide",
+   "proposed_id": "jim-mclean-dundee-u"
+  },
+  {
+   "club": "dundee",
+   "printed": "George Ryden",
+   "existing_staging_id": "george-ryden-1940",
+   "existing_born": "1940-07-14",
+   "article_born": "1940-07-14",
+   "article": "https://en.wikipedia.org/wiki/George_Ryden (infobox and lead agree)",
+   "link": "none: staging record shows no club; PM to decide",
+   "proposed_id": "george-ryden-dundee-u"
+  },
+  {
+   "club": "dundee",
+   "printed": "Jocky Scott",
+   "existing_staging_id": "jocky-scott-1948",
+   "existing_born": "1948-01-14",
+   "article_born": "1948-01-14",
+   "article": "https://en.wikipedia.org/wiki/Jocky_Scott (infobox and lead agree)",
+   "link": "none: staging record shows no club; PM to decide",
+   "proposed_id": "jocky-scott-dundee-u"
+  }
+ ]
 }

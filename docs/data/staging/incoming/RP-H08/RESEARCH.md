@@ -17,3 +17,8 @@ Dead (not retried): en.wikipedia `1965-66_{Clyde,St_Johnstone,Partick_Thistle,Gr
 
 ## Not searched (time; no claim made)
 Celtic, Rangers, Hearts, Hibernian, Aberdeen, Dunfermline, Dundee United, Kilmarnock, Motherwell: all already at 10+ real men in the pack; not touched. Season pages of St Mirren, Stirling, Hamilton, Falkirk not requested (RP-07d records them as 404). A third source (Hearts only play each club twice in the league) is needed for St Mirren, St Johnstone, Falkirk, Hamilton.
+
+## Revision (PM rule fixes)
+- Sammy Wilson: own page disagrees (title 1937, infobox/lead 1936-11-30): born null, both readings in `birth_dates_seen`. Cameron and McLean: article vs existing staging date conflict: born null, both in `birth_dates_seen`.
+- Dundee Cox, Hamilton, Ryden, Scott, Cameron, McLean no longer reuse staging ids: own ids `<name>-dundee-u`; each is in the top-level `overlaps` list with the existing staging id and both dates (no link: staging shows no club).
+- Men whose name matches a pack man already in the SAME club's pack squad (St Johnstone Coburn, McKinven; Falkirk Baillie, Markie, Moran, Graham) are removed from the proposed squads and listed only in `overlaps` (name only, no link). Counts now: Clyde 16, Morton 16, Partick 16, St Mirren 14, Stirling 17, Hamilton 15, St Johnstone 12 (+2 pack), Falkirk 8 (+5 pack), Dundee 10 (+6 pack).
