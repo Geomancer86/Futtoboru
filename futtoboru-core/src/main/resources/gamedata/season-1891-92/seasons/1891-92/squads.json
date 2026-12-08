@@ -88,10 +88,10 @@
     },
     "ratings": {
       "ned-doig-1866": {
-        "R": 0.87,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ned-doig-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ned-doig-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 0,
@@ -99,10 +99,10 @@
         }
       },
       "donald-gow-1868": {
-        "R": 0.3777,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:donald-gow-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:donald-gow-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 0,
@@ -110,10 +110,10 @@
         }
       },
       "tom-porteous-1865": {
-        "R": 0.7163,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-porteous-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tom-porteous-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 0,
@@ -121,12 +121,12 @@
         }
       },
       "john-auld-1862": {
-        "R": 0.7811,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-auld-1862:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-auld-1862:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 4,
@@ -134,12 +134,12 @@
         }
       },
       "jimmy-hannah-1868": {
-        "R": 0.8274,
+        "R": 0.7395,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-hannah-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-hannah-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 16,
@@ -147,10 +147,10 @@
         }
       },
       "will-gibson-1865": {
-        "R": 0.5607,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:will-gibson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:will-gibson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 2,
@@ -158,10 +158,10 @@
         }
       },
       "hughie-wilson-1869": {
-        "R": 0.648,
+        "R": 0.6632,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hughie-wilson-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hughie-wilson-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 8,
@@ -169,13 +169,13 @@
         }
       },
       "john-campbell-1869": {
-        "R": 0.9092,
+        "R": 0.7558,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-campbell-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-campbell-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 30,
@@ -183,12 +183,12 @@
         }
       },
       "jimmy-millar-1871": {
-        "R": 0.8602,
+        "R": 0.7258,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-millar-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-millar-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 16,
@@ -196,12 +196,12 @@
         }
       },
       "john-scott-1865": {
-        "R": 0.8112,
+        "R": 0.6877,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-scott-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-scott-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 10,
@@ -209,10 +209,10 @@
         }
       },
       "james-logan-1865": {
-        "R": 0.5467,
+        "R": 0.5183,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-logan-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-logan-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -220,10 +220,10 @@
         }
       },
       "david-hannah-1867": {
-        "R": 0.5092,
+        "R": 0.6414,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-hannah-1867:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-hannah-1867:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 5,
@@ -231,10 +231,10 @@
         }
       },
       "john-oliver-1865": {
-        "R": 0.4553,
+        "R": 0.2381,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-oliver-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-oliver-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -371,106 +371,106 @@
     },
     "ratings": {
       "david-jardine-1867": {
-        "R": 0.26,
+        "R": 0.5307,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 17
         }
       },
       "duncan-mclean-1868": {
-        "R": 0.44,
+        "R": 0.496,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 20
         }
       },
       "bob-howarth-1865": {
-        "R": 0.16,
+        "R": 0.4041,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 11
         }
       },
       "bob-kelso-1865": {
-        "R": 0.5067,
+        "R": 0.496,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 23
         }
       },
       "johnny-holt-1865": {
-        "R": 0.4067,
+        "R": 0.496,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 21
         }
       },
       "hope-robertson-1868": {
-        "R": 0.36,
+        "R": 0.556,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 20
         }
       },
       "alex-latta-1867": {
-        "R": 0.7203,
+        "R": 0.592,
         "confidence": 0.6,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 25
         }
       },
       "tom-wylie-1865": {
-        "R": 0.21,
+        "R": 0.5096,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 16
         }
       },
       "alan-maxwell-1865": {
-        "R": 0.21,
+        "R": 0.5096,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 16
         }
       },
       "edgar-chadwick-1869": {
-        "R": 0.7203,
+        "R": 0.592,
         "confidence": 0.6,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 25
         }
       },
       "alf-milward-1865": {
-        "R": 0.7876,
+        "R": 0.592,
         "confidence": 0.6,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season",
         "evidence": {
           "leagueApps": 26
         }
@@ -582,10 +582,10 @@
     },
     "ratings": {
       "jack-hillman-1871": {
-        "R": 0.5589,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hillman-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-hillman-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 0,
@@ -593,12 +593,12 @@
         }
       },
       "billy-bowes-1865": {
-        "R": 0.5226,
+        "R": 0.5923,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-bowes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-bowes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 6,
@@ -606,10 +606,10 @@
         }
       },
       "jock-espie-1868": {
-        "R": 0.3103,
+        "R": 0.3506,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jock-espie-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jock-espie-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 2,
@@ -617,10 +617,10 @@
         }
       },
       "hugh-galbraith-1866": {
-        "R": 0.3758,
+        "R": 0.3334,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-galbraith-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hugh-galbraith-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 2,
@@ -628,10 +628,10 @@
         }
       },
       "william-graham-1865": {
-        "R": 0.294,
+        "R": 0.5355,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-graham-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-graham-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 2,
@@ -639,10 +639,10 @@
         }
       },
       "jimmy-hill-1865": {
-        "R": 0.4083,
+        "R": 0.5841,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-hill-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-hill-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 5,
@@ -650,10 +650,10 @@
         }
       },
       "robert-haresnape-1866": {
-        "R": 0.3482,
+        "R": 0.3977,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-haresnape-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-haresnape-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 1,
@@ -661,10 +661,10 @@
         }
       },
       "william-jeffrey-1865": {
-        "R": 0.2514,
+        "R": 0.3089,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-jeffrey-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-jeffrey-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 0,
@@ -672,10 +672,10 @@
         }
       },
       "jack-keenan-1865": {
-        "R": 0.2404,
+        "R": 0.3609,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-keenan-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-keenan-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 0,
@@ -683,10 +683,10 @@
         }
       },
       "sandy-lang-1865": {
-        "R": 0.8136,
+        "R": 0.5897,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:sandy-lang-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:sandy-lang-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 2,
@@ -694,10 +694,10 @@
         }
       },
       "james-matthew-1865": {
-        "R": 0.5959,
+        "R": 0.5297,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-matthew-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-matthew-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 1,
@@ -705,12 +705,12 @@
         }
       },
       "bill-mcfettridge-1865": {
-        "R": 0.4626,
+        "R": 0.5916,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-mcfettridge-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-mcfettridge-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 0,
@@ -718,12 +718,12 @@
         }
       },
       "alexander-mclardie-1865": {
-        "R": 0.7021,
+        "R": 0.6522,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alexander-mclardie-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alexander-mclardie-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 10,
@@ -731,13 +731,12 @@
         }
       },
       "tom-nicol-1870": {
-        "R": 0.8328,
+        "R": 0.6985,
         "confidence": 0.8,
         "roles": [
-          "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-nicol-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tom-nicol-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 17,
@@ -745,10 +744,10 @@
         }
       },
       "walter-place-1865": {
-        "R": 0.2745,
+        "R": 0.3161,
         "confidence": 0.64,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-place-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:walter-place-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 1,
@@ -756,10 +755,10 @@
         }
       },
       "daniel-spiers-1865": {
-        "R": 0.2427,
+        "R": 0.3083,
         "confidence": 0.48,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:daniel-spiers-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:daniel-spiers-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 6,
           "leagueGoals": 0,
@@ -767,10 +766,10 @@
         }
       },
       "alec-stewart-1865": {
-        "R": 0.245,
+        "R": 0.4951,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alec-stewart-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alec-stewart-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 0,
@@ -778,10 +777,10 @@
         }
       },
       "john-walker-1865": {
-        "R": 0.4751,
+        "R": 0.5897,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-walker-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-walker-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 0,
@@ -929,10 +928,10 @@
     },
     "ratings": {
       "ike-brookes-1865": {
-        "R": 0.3118,
+        "R": 0.2465,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ike-brookes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ike-brookes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -940,10 +939,10 @@
         }
       },
       "bill-rowley-1863": {
-        "R": 0.6922,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-rowley-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-rowley-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 0,
@@ -951,10 +950,10 @@
         }
       },
       "george-bateman-1865": {
-        "R": 0.2408,
+        "R": 0.2383,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-bateman-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-bateman-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 0,
@@ -962,10 +961,10 @@
         }
       },
       "tommy-clare-1865": {
-        "R": 0.6546,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-clare-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-clare-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -973,10 +972,10 @@
         }
       },
       "jesse-stanley-1865": {
-        "R": 0.266,
+        "R": 0.2381,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jesse-stanley-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jesse-stanley-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -984,10 +983,10 @@
         }
       },
       "alf-underwood-1869": {
-        "R": 0.6546,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-underwood-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-underwood-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -995,12 +994,12 @@
         }
       },
       "davy-brodie-1863": {
-        "R": 0.7006,
+        "R": 0.5986,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-brodie-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:davy-brodie-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 1,
@@ -1008,12 +1007,12 @@
         }
       },
       "davy-christie-1867": {
-        "R": 0.6561,
+        "R": 0.5986,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-christie-1867:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:davy-christie-1867:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 0,
@@ -1021,10 +1020,10 @@
         }
       },
       "hughie-clifford-1873": {
-        "R": 0.3894,
+        "R": 0.4523,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hughie-clifford-1873:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hughie-clifford-1873:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 13,
           "leagueGoals": 1,
@@ -1032,10 +1031,10 @@
         }
       },
       "billy-draycott-1865": {
-        "R": 0.3626,
+        "R": 0.4011,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-draycott-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-draycott-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1043,10 +1042,10 @@
         }
       },
       "jack-proctor-1865": {
-        "R": 0.3006,
+        "R": 0.4664,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-proctor-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-proctor-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 12,
           "leagueGoals": 0,
@@ -1054,10 +1053,10 @@
         }
       },
       "bobby-smith-1865": {
-        "R": 0.3626,
+        "R": 0.4011,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bobby-smith-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bobby-smith-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1065,10 +1064,10 @@
         }
       },
       "tommy-arthern-1865": {
-        "R": 0.3604,
+        "R": 0.4378,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-arthern-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-arthern-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1076,10 +1075,10 @@
         }
       },
       "lewis-ballham-1864": {
-        "R": 0.4618,
+        "R": 0.6149,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:lewis-ballham-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:lewis-ballham-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 5,
@@ -1087,10 +1086,10 @@
         }
       },
       "john-cameron-1865": {
-        "R": 0.5502,
+        "R": 0.3883,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-cameron-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-cameron-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 4,
@@ -1098,12 +1097,12 @@
         }
       },
       "billy-dunn-1865": {
-        "R": 0.4047,
+        "R": 0.5658,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-dunn-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-dunn-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 4,
@@ -1111,10 +1110,10 @@
         }
       },
       "ted-evans-1865": {
-        "R": 0.4863,
+        "R": 0.6079,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ted-evans-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ted-evans-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 5,
@@ -1122,10 +1121,10 @@
         }
       },
       "billy-forrester-1865": {
-        "R": 0.3604,
+        "R": 0.4378,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-forrester-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-forrester-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -1133,10 +1132,10 @@
         }
       },
       "billy-fraser-1865": {
-        "R": 0.3387,
+        "R": 0.3803,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-fraser-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-fraser-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -1144,10 +1143,10 @@
         }
       },
       "willie-naughton-1870": {
-        "R": 0.3394,
+        "R": 0.5399,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:willie-naughton-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:willie-naughton-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 3,
@@ -1155,10 +1154,10 @@
         }
       },
       "joe-schofield-1865": {
-        "R": 0.7312,
+        "R": 0.6911,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-schofield-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joe-schofield-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 9,
@@ -1166,10 +1165,10 @@
         }
       },
       "john-tunnicliffe-1865": {
-        "R": 0.3387,
+        "R": 0.3803,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-tunnicliffe-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-tunnicliffe-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -1177,12 +1176,12 @@
         }
       },
       "wilmot-turner-1865": {
-        "R": 0.5843,
+        "R": 0.5876,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:wilmot-turner-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:wilmot-turner-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 6,
@@ -1275,12 +1274,12 @@
     },
     "ratings": {
       "dennis-hodgetts-1863": {
-        "R": 0.7394,
+        "R": 0.6034,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Dennis_Hodgetts",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Dennis_Hodgetts",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 9,
@@ -1288,12 +1287,12 @@
         }
       },
       "billy-dickson-1866": {
-        "R": 0.8256,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/William_Dickson_(footballer,_born_1866)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/William_Dickson_(footballer,_born_1866)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 15,
@@ -1301,10 +1300,10 @@
         }
       },
       "jimmy-warner-1865": {
-        "R": 0.3367,
+        "R": 0.4674,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Jimmy_Warner",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Jimmy_Warner",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 0,
@@ -1312,10 +1311,10 @@
         }
       },
       "gershom-cox-1863": {
-        "R": 0.5623,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Gershom_Cox",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Gershom_Cox",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 0,
@@ -1323,10 +1322,10 @@
         }
       },
       "harry-devey-1864": {
-        "R": 0.5144,
+        "R": 0.4217,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Harry_Devey",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Harry_Devey",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 1,
@@ -1435,10 +1434,10 @@
     },
     "ratings": {
       "bob-roberts-1859": {
-        "R": 0.538,
+        "R": 0.5392,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 0,
@@ -2069,10 +2068,10 @@
     },
     "ratings": {
       "jack-robinson-1870": {
-        "R": 0.5589,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1870)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1870)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 0,
@@ -2080,10 +2079,10 @@
         }
       },
       "john-goodall-1863": {
-        "R": 0.5717,
+        "R": 0.532,
         "confidence": 0.7,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/John_Goodall",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/John_Goodall",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 15
@@ -2704,10 +2703,10 @@
     },
     "ratings": {
       "chris-charsley-1864": {
-        "R": 0.2478,
+        "R": 0.3054,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:chris-charsley-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:chris-charsley-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -2715,10 +2714,10 @@
         }
       },
       "george-hollis-1869": {
-        "R": 0.4256,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-hollis-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-hollis-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 0,
@@ -2726,10 +2725,10 @@
         }
       },
       "charlie-simms-1865": {
-        "R": 0.322,
+        "R": 0.2609,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-simms-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-simms-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2737,10 +2736,10 @@
         }
       },
       "tom-bayley-1868": {
-        "R": 0.7854,
+        "R": 0.5955,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-bayley-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tom-bayley-1868:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 0,
@@ -2748,10 +2747,10 @@
         }
       },
       "fred-speller-1863": {
-        "R": 0.9085,
+        "R": 0.5955,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-speller-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-speller-1863:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -2759,10 +2758,10 @@
         }
       },
       "bill-taylor-1865": {
-        "R": 0.2931,
+        "R": 0.3495,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-taylor-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-taylor-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 6,
           "leagueGoals": 0,
@@ -2770,12 +2769,12 @@
         }
       },
       "ted-devey-1871": {
-        "R": 0.9552,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ted-devey-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ted-devey-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 1,
@@ -2783,12 +2782,12 @@
         }
       },
       "caesar-jenkyns-1866": {
-        "R": 0.9107,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:caesar-jenkyns-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:caesar-jenkyns-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 2,
@@ -2796,10 +2795,10 @@
         }
       },
       "w-kendrick-1865": {
-        "R": 0.7227,
+        "R": 0.4817,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:w-kendrick-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:w-kendrick-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2807,12 +2806,12 @@
         }
       },
       "billy-ollis-1871": {
-        "R": 0.8219,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-ollis-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-ollis-1871:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -2820,10 +2819,10 @@
         }
       },
       "fred-allen-1865": {
-        "R": 0.453,
+        "R": 0.4269,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-allen-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-allen-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -2831,10 +2830,10 @@
         }
       },
       "walter-brown-1865": {
-        "R": 0.5706,
+        "R": 0.4381,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-brown-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:walter-brown-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 2,
@@ -2842,10 +2841,10 @@
         }
       },
       "edward-burton-1865": {
-        "R": 0.4948,
+        "R": 0.4902,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:edward-burton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:edward-burton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2853,10 +2852,10 @@
         }
       },
       "len-curryer-1865": {
-        "R": 0.4694,
+        "R": 0.4559,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:len-curryer-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:len-curryer-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2864,12 +2863,12 @@
         }
       },
       "jack-hallam-1865": {
-        "R": 0.8573,
+        "R": 0.6888,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hallam-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-hallam-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 10,
@@ -2877,12 +2876,12 @@
         }
       },
       "tommy-hands-1870": {
-        "R": 0.5308,
+        "R": 0.5935,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-hands-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-hands-1870:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 4,
@@ -2890,10 +2889,10 @@
         }
       },
       "wilbert-harrison-1865": {
-        "R": 0.5462,
+        "R": 0.4917,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:wilbert-harrison-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:wilbert-harrison-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 2,
@@ -2901,10 +2900,10 @@
         }
       },
       "arthur-millard-1865": {
-        "R": 0.4856,
+        "R": 0.4089,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-millard-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-millard-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 1,
@@ -2912,10 +2911,10 @@
         }
       },
       "harry-morris-1866": {
-        "R": 0.3186,
+        "R": 0.4561,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-morris-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-morris-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 1,
@@ -2923,10 +2922,10 @@
         }
       },
       "billy-pratt-1865": {
-        "R": 0.4948,
+        "R": 0.4902,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-pratt-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-pratt-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2934,10 +2933,10 @@
         }
       },
       "george-short-1866": {
-        "R": 0.4948,
+        "R": 0.4902,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-short-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-short-1866:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2945,10 +2944,10 @@
         }
       },
       "billy-walton-1865": {
-        "R": 0.6451,
+        "R": 0.6616,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-walton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-walton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 6,
@@ -2956,13 +2955,13 @@
         }
       },
       "fred-wheldon-1869": {
-        "R": 0.9063,
+        "R": 0.7296,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-wheldon-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-wheldon-1869:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 21,
@@ -2970,10 +2969,10 @@
         }
       },
       "frederick-wilkes-1865": {
-        "R": 0.4578,
+        "R": 0.392,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frederick-wilkes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:frederick-wilkes-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 1,
@@ -3066,10 +3065,10 @@
     },
     "ratings": {
       "william-douglas-1865": {
-        "R": 0.7811,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-douglas-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-douglas-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -3077,10 +3076,10 @@
         }
       },
       "john-milne-1865": {
-        "R": 0.5384,
+        "R": 0.6206,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-milne-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-milne-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 5,
@@ -3088,10 +3087,10 @@
         }
       },
       "david-robson-1865": {
-        "R": 0.4256,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-robson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-robson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 0,
@@ -3099,10 +3098,10 @@
         }
       },
       "danny-whittle-1865": {
-        "R": 0.3811,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:danny-whittle-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:danny-whittle-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 1,
@@ -3110,10 +3109,10 @@
         }
       },
       "alec-boggie-1865": {
-        "R": 0.6853,
+        "R": 0.5226,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alec-boggie-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alec-boggie-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 6,
@@ -3121,10 +3120,10 @@
         }
       },
       "william-hopkins-1865": {
-        "R": 0.2544,
+        "R": 0.2511,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-hopkins-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-hopkins-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 0,
@@ -3132,10 +3131,10 @@
         }
       },
       "harry-middleton-1865": {
-        "R": 0.294,
+        "R": 0.2485,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-middleton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-middleton-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -3143,12 +3142,12 @@
         }
       },
       "hugh-morris-1865": {
-        "R": 0.8159,
+        "R": 0.6832,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-morris-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hugh-morris-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 10,
@@ -3156,10 +3155,10 @@
         }
       },
       "robert-robinson-1865": {
-        "R": 0.4544,
+        "R": 0.4646,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-robinson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-robinson-1865:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -3167,10 +3166,10 @@
         }
       },
       "bob-milarvie-1864": {
-        "R": 0.3914,
+        "R": 0.5661,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-milarvie-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-milarvie-1864:1891-92, https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 19,
           "leagueGoals": 3,

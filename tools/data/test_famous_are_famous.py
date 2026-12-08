@@ -55,3 +55,11 @@ def test_a_regular_half_does_not_outrank_a_capped_forward_on_counts():
                                                                        "other": "forward"}, {})}
     assert out["fwd"]["R"] > out["half"]["R"]
     assert out["other"]["R"] <= er.FORM_CEILING  # counts alone stop at the form ceiling
+
+
+def test_no_shipped_squad_holds_dict_text_honours():
+    """H-02b: apply_evidence once wrote honours as Python dict reprs; every shipped pack holds kinds only."""
+    import validate
+    bad = [f.parent.name for f in sorted(validate.DEFAULT_ROOT.glob("season-*/seasons/*/squads.json"))
+           if "\"{'" in f.read_text(encoding="utf-8")]
+    assert not bad, f"dict-text honours in: {bad}"

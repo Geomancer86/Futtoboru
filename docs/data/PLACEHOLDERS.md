@@ -216,7 +216,7 @@ In the game's words: a guess 4549 (`placeholder`, no source yet), an estimate 10
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-2024 marked lines in 622 files.
+2029 marked lines in 623 files.
 
 | File | Lines |
 |---|---|
@@ -841,4 +841,5 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/ui/EstimateMarksLayoutTest.java` | 88 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/ui/EstimateMarksTest.java` | 82, 119, 121, 132, 140 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/ui/RecordMarksTest.java` | 36, 50, 51 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/ui/RecordMenCountTest.java` | 22, 50, 52, 54, 55 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/ui/VenueDisplayTests.java` | 69, 70 |

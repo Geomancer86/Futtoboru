@@ -1489,10 +1489,10 @@
     },
     "ratings": {
       "billy-hendry-1865": {
-        "R": 0.71,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-hendry-1865:1893-94, https://en.wikipedia.org/wiki/Billy_Hendry (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-hendry-1865:1893-94, https://en.wikipedia.org/wiki/Billy_Hendry (career statistics table)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 0,
@@ -1500,12 +1500,12 @@
         }
       },
       "ernest-needham-1873": {
-        "R": 0.6224,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ernest-needham-1873:1893-94, https://en.wikipedia.org/wiki/Ernest_Needham (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ernest-needham-1873:1893-94, https://en.wikipedia.org/wiki/Ernest_Needham (career statistics table)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 5,
@@ -1764,10 +1764,10 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "dan-allsopp-1865": {
-        "R": 0.87,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:dan-allsopp-1865:1893-94, https://en.wikipedia.org/wiki/Dan_Allsopp (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:dan-allsopp-1865:1893-94, https://en.wikipedia.org/wiki/Dan_Allsopp (career statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 0,
@@ -1877,22 +1877,22 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "john-goodall-1863": {
-        "R": 0.665,
+        "R": 0.5559,
         "confidence": 0.7,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-goodall-1863:1893-94, https://en.wikipedia.org/wiki/John_Goodall (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-goodall-1863:1893-94, https://en.wikipedia.org/wiki/John_Goodall (career statistics table)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 12
         }
       },
       "steve-bloomer-1874": {
-        "R": 0.8243,
+        "R": 0.6666,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:steve-bloomer-1874:1893-94, https://en.wikipedia.org/wiki/Steve_Bloomer (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:steve-bloomer-1874:1893-94, https://en.wikipedia.org/wiki/Steve_Bloomer (career statistics table)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 19,
@@ -2021,10 +2021,10 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "bob-chatt-1869": {
-        "R": 0.4319,
+        "R": 0.5547,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-chatt-1869:1893-94, https://en.wikipedia.org/wiki/Bob_Chatt (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-chatt-1869:1893-94, https://en.wikipedia.org/wiki/Bob_Chatt (career statistics table)",
         "evidence": {
           "leagueApps": 13,
           "leagueGoals": 5,
@@ -2032,12 +2032,12 @@
         }
       },
       "willie-groves-1869": {
-        "R": 0.405,
+        "R": 0.4843,
         "confidence": 0.7,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:willie-groves-1869:1893-94, https://en.wikipedia.org/wiki/Willie_Groves (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:willie-groves-1869:1893-94, https://en.wikipedia.org/wiki/Willie_Groves (career statistics table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 4
@@ -2402,13 +2402,13 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "william-townley-1866": {
-        "R": 0.755,
+        "R": 0.532,
         "confidence": 0.7,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-townley-1866:1893-94, https://en.wikipedia.org/wiki/Billy_Townley (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-townley-1866:1893-94, https://en.wikipedia.org/wiki/Billy_Townley (career statistics table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 10
@@ -2629,12 +2629,12 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "george-perrins-1873": {
-        "R": 0.7176,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-perrins-1873:1893-94, https://en.wikipedia.org/wiki/George_Perrins (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-perrins-1873:1893-94, https://en.wikipedia.org/wiki/George_Perrins (career statistics table)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 0,
@@ -2642,10 +2642,10 @@
         }
       },
       "fred-erentz-1865": {
-        "R": 0.72,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-erentz-1865:1893-94, https://en.wikipedia.org/wiki/Fred_Erentz (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-erentz-1865:1893-94, https://en.wikipedia.org/wiki/Fred_Erentz (career statistics table)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 3,
@@ -2653,10 +2653,10 @@
         }
       },
       "bob-donaldson-1868": {
-        "R": 0.451,
+        "R": 0.5956,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-donaldson-1868:1893-94, https://en.wikipedia.org/wiki/Bob_Donaldson (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-donaldson-1868:1893-94, https://en.wikipedia.org/wiki/Bob_Donaldson (career statistics table)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 7,
@@ -2664,10 +2664,10 @@
         }
       },
       "alf-farman-1869": {
-        "R": 0.5767,
+        "R": 0.6252,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-farman-1869:1893-94, https://en.wikipedia.org/wiki/Alf_Farman (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-farman-1869:1893-94, https://en.wikipedia.org/wiki/Alf_Farman (career statistics table)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 8,
@@ -2675,12 +2675,12 @@
         }
       },
       "jack-peden-1863": {
-        "R": 0.4307,
+        "R": 0.5636,
         "confidence": 0.7,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-peden-1863:1893-94, https://en.wikipedia.org/wiki/Jack_Peden (career statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-peden-1863:1893-94, https://en.wikipedia.org/wiki/Jack_Peden (career statistics table)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 7
@@ -2825,12 +2825,12 @@
     },
     "ratings": {
       "caesar-jenkyns-1866": {
-        "R": 0.6932,
+        "R": 0.6294,
         "confidence": 0.8,
         "roles": [
           "captain-leader"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 6,
@@ -2839,12 +2839,12 @@
         }
       },
       "ted-devey-1871": {
-        "R": 0.6551,
+        "R": 0.5974,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ted-devey-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ted-devey-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 1,
@@ -2852,10 +2852,10 @@
         }
       },
       "arthur-littleford-1868": {
-        "R": 0.3991,
+        "R": 0.1964,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-littleford-1868:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-littleford-1868:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -2863,10 +2863,10 @@
         }
       },
       "bernard-pumfrey-1873": {
-        "R": 0.5394,
+        "R": 0.2774,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bernard-pumfrey-1873:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bernard-pumfrey-1873:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 1,
@@ -2874,10 +2874,10 @@
         }
       },
       "bill-purves-1865": {
-        "R": 0.398,
+        "R": 0.2022,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-purves-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-purves-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -2885,12 +2885,12 @@
         }
       },
       "billy-walton-1865": {
-        "R": 0.8167,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-walton-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-walton-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 16,
@@ -2898,10 +2898,10 @@
         }
       },
       "charles-izon-1870": {
-        "R": 0.6017,
+        "R": 0.353,
         "confidence": 0.64,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charles-izon-1870:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charles-izon-1870:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 4,
@@ -2909,10 +2909,10 @@
         }
       },
       "charlie-partridge-1865": {
-        "R": 0.327,
+        "R": 0.2602,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-partridge-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-partridge-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -2920,10 +2920,10 @@
         }
       },
       "chris-charsley-1864": {
-        "R": 0.314,
+        "R": 0.3512,
         "confidence": 0.36,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:chris-charsley-1864:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table), https://www.englandstats.com/matches.php?mid=47 (England line-up, cap numbers as listed)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:chris-charsley-1864:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table), https://www.englandstats.com/matches.php?mid=47 (England line-up, cap numbers as listed)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -2932,12 +2932,12 @@
         }
       },
       "frank-mobley-1865": {
-        "R": 0.8867,
+        "R": 0.728,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-mobley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:frank-mobley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 24,
@@ -2945,10 +2945,10 @@
         }
       },
       "fred-speller-1863": {
-        "R": 0.402,
+        "R": 0.2079,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-speller-1863:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-speller-1863:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -2956,10 +2956,10 @@
         }
       },
       "george-hollis-1869": {
-        "R": 0.6033,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-hollis-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-hollis-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 0,
@@ -2967,10 +2967,10 @@
         }
       },
       "george-short-1866": {
-        "R": 0.4383,
+        "R": 0.2518,
         "confidence": 0.64,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-short-1866:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-short-1866:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 0,
@@ -2978,10 +2978,10 @@
         }
       },
       "gilbert-smith-1869": {
-        "R": 0.638,
+        "R": 0.4127,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:gilbert-smith-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:gilbert-smith-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 14,
           "leagueGoals": 0,
@@ -2989,10 +2989,10 @@
         }
       },
       "jack-hallam-1865": {
-        "R": 0.5667,
+        "R": 0.6273,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hallam-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-hallam-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 9,
@@ -3000,10 +3000,10 @@
         }
       },
       "john-lee-1869": {
-        "R": 0.5381,
+        "R": 0.3403,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-lee-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-lee-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 3,
@@ -3011,10 +3011,10 @@
         }
       },
       "teddy-jolley-1865": {
-        "R": 0.3575,
+        "R": 0.3159,
         "confidence": 0.56,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:teddy-jolley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:teddy-jolley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 7,
           "leagueGoals": 2,
@@ -3022,12 +3022,12 @@
         }
       },
       "tommy-hands-1870": {
-        "R": 0.8638,
+        "R": 0.665,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-hands-1870:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-hands-1870:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 14,
@@ -3035,10 +3035,10 @@
         }
       },
       "walter-jackson-1870": {
-        "R": 0.3684,
+        "R": 0.3323,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-jackson-1870:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:walter-jackson-1870:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 1,
@@ -3046,12 +3046,12 @@
         }
       },
       "billy-ollis-1871": {
-        "R": 0.4742,
+        "R": 0.5974,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-ollis-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-ollis-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 0,
@@ -3059,10 +3059,10 @@
         }
       },
       "william-reynolds-1870": {
-        "R": 0.613,
+        "R": 0.3736,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-reynolds-1870:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-reynolds-1870:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 12,
           "leagueGoals": 0,
@@ -3070,13 +3070,13 @@
         }
       },
       "fred-wheldon-1869": {
-        "R": 0.921,
+        "R": 0.707,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer",
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-wheldon-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-wheldon-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 22,
@@ -3084,10 +3084,10 @@
         }
       },
       "percy-watson-1865": {
-        "R": 0.402,
+        "R": 0.2079,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:percy-watson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:percy-watson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Small_Heath_F.C._season (appearances and goals table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -3347,10 +3347,10 @@
     },
     "ratings": {
       "tommy-clare-1865": {
-        "R": 0.3725,
+        "R": 0.7525,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tommy-clare-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=52 (England line-up, cap numbers as listed)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tommy-clare-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=52 (England line-up, cap numbers as listed)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 3,
@@ -3359,10 +3359,10 @@
         }
       },
       "jack-eccles-1865": {
-        "R": 0.57,
+        "R": 0.3486,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-eccles-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-eccles-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 0,
@@ -3370,12 +3370,12 @@
         }
       },
       "davy-brodie-1863": {
-        "R": 0.7049,
+        "R": 0.6099,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-brodie-1863:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:davy-brodie-1863:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 1,
@@ -3383,10 +3383,10 @@
         }
       },
       "bill-rowley-1863": {
-        "R": 0.5996,
+        "R": 0.4949,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bill-rowley-1863:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bill-rowley-1863:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 0,
@@ -3395,12 +3395,12 @@
         }
       },
       "davy-christie-1867": {
-        "R": 0.5525,
+        "R": 0.6099,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-christie-1867:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:davy-christie-1867:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 1,
@@ -3408,10 +3408,10 @@
         }
       },
       "willie-naughton-1870": {
-        "R": 0.5704,
+        "R": 0.6156,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:willie-naughton-1870:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:willie-naughton-1870:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 10,
@@ -3419,12 +3419,12 @@
         }
       },
       "joe-schofield-1865": {
-        "R": 0.5538,
+        "R": 0.7806,
         "confidence": 0.9,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-schofield-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=48 (England line-up, cap numbers as listed)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joe-schofield-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table), https://www.englandstats.com/matches.php?mid=48 (England line-up, cap numbers as listed)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 15,
@@ -3433,12 +3433,12 @@
         }
       },
       "billy-dickson-1866": {
-        "R": 0.5018,
+        "R": 0.5778,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-dickson-1866:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-dickson-1866:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 29,
           "leagueGoals": 8,
@@ -3446,10 +3446,10 @@
         }
       },
       "arthur-evans-1869": {
-        "R": 0.4188,
+        "R": 0.2521,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-evans-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-evans-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 0,
@@ -3457,10 +3457,10 @@
         }
       },
       "arthur-foster-1869": {
-        "R": 0.322,
+        "R": 0.26,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-foster-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-foster-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -3468,10 +3468,10 @@
         }
       },
       "william-sawers-1865": {
-        "R": 0.399,
+        "R": 0.5111,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-sawers-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-sawers-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 5,
@@ -3479,10 +3479,10 @@
         }
       },
       "billy-draycott-1865": {
-        "R": 0.356,
+        "R": 0.4528,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-draycott-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-draycott-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -3490,10 +3490,10 @@
         }
       },
       "billy-heames-1865": {
-        "R": 0.3644,
+        "R": 0.4304,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-heames-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-heames-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -3501,10 +3501,10 @@
         }
       },
       "hughie-clifford-1866": {
-        "R": 0.356,
+        "R": 0.4528,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hughie-clifford-1866:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hughie-clifford-1866:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -3512,10 +3512,10 @@
         }
       },
       "jimmy-robertson-1865": {
-        "R": 0.5133,
+        "R": 0.603,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-robertson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-robertson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 8,
@@ -3523,10 +3523,10 @@
         }
       },
       "lachie-thomson-1865": {
-        "R": 0.314,
+        "R": 0.245,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:lachie-thomson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:lachie-thomson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -3534,10 +3534,10 @@
         }
       },
       "peter-dowds-1871": {
-        "R": 0.2478,
+        "R": 0.5368,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:peter-dowds-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:peter-dowds-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 0,
@@ -3545,10 +3545,10 @@
         }
       },
       "ted-evans-1865": {
-        "R": 0.3876,
+        "R": 0.3339,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:ted-evans-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:ted-evans-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 3,
@@ -3556,10 +3556,10 @@
         }
       },
       "thomas-cain-1865": {
-        "R": 0.4742,
+        "R": 0.3072,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:thomas-cain-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:thomas-cain-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 0,
@@ -3567,12 +3567,12 @@
         }
       },
       "wally-mcreddie-1871": {
-        "R": 0.6961,
+        "R": 0.6114,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:wally-mcreddie-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:wally-mcreddie-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Stoke_F.C._season (squad statistics table)",
         "evidence": {
           "leagueApps": 30,
           "leagueGoals": 10,
@@ -3736,188 +3736,188 @@
     },
     "ratings": {
       "alf-milward-1865": {
-        "R": 0.3666,
+        "R": 0.812,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-milward-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-milward-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
         "evidence": {
           "leagueApps": 24,
           "caps": 2,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
       "edgar-chadwick-1869": {
-        "R": 0.7323,
+        "R": 0.8442,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:edgar-chadwick-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://www.englandstats.com/matches.php?mid=52 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:edgar-chadwick-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://www.englandstats.com/matches.php?mid=52 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
         "evidence": {
           "leagueApps": 24,
           "caps": 5,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
       "johnny-holt-1865": {
-        "R": 0.7367,
+        "R": 0.8514,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:johnny-holt-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://www.englandstats.com/matches.php?mid=52 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:johnny-holt-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://www.englandstats.com/matches.php?mid=52 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
         "evidence": {
           "leagueApps": 26,
           "caps": 8,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
       "david-jardine-1867": {
-        "R": 0.3272,
+        "R": 0.4597,
         "confidence": 0.14,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-jardine-1867:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-jardine-1867:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
         "evidence": {
           "leagueApps": 2,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
       "alex-latta-1867": {
-        "R": 0.7113,
+        "R": 0.7496,
         "confidence": 0.7,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alex-latta-1867:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alex-latta-1867:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
         "evidence": {
           "leagueApps": 29,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "cup-finalist",
+            "champion"
           ]
         }
       },
       "fred-geary-1868": {
-        "R": 0.2881,
+        "R": 0.629,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-geary-1868:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-geary-1868:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://www.englandstats.com/matches.php?mid=43 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
         "evidence": {
           "leagueApps": 9,
           "caps": 2,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       },
       "dickie-boyle-1869": {
-        "R": 0.2717,
+        "R": 0.5882,
         "confidence": 0.7,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:dickie-boyle-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:dickie-boyle-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
         "evidence": {
           "leagueApps": 21,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}"
+            "cup-finalist"
           ]
         }
       },
       "jack-southworth-1866": {
-        "R": 0.4703,
+        "R": 0.5635,
         "confidence": 0.6,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-southworth-1866:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-southworth-1866:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
         "evidence": {
           "leagueApps": 22
         }
       },
       "smart-arridge-1872": {
-        "R": 0.3267,
+        "R": 0.254,
         "confidence": 0.12,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:smart-arridge-1872:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:smart-arridge-1872:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
         "evidence": {
           "leagueApps": 2
         }
       },
       "bob-howarth-1865": {
-        "R": 0.795,
+        "R": 0.831,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-howarth-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://www.englandstats.com/matches.php?mid=50 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1889_FA_Cup_final (Preston North End line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-howarth-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://www.englandstats.com/matches.php?mid=50 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up), https://en.wikipedia.org/wiki/1889_FA_Cup_final (Preston North End line-up)",
         "evidence": {
           "leagueApps": 22,
           "caps": 5,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}",
-            "{'kind': 'cup-winner', 'year': 1889, 'competition': 'FA Cup (Preston North End)', 'club': 'everton'}"
+            "cup-finalist",
+            "cup-winner"
           ]
         }
       },
       "abe-hartley-1865": {
-        "R": 0.3719,
+        "R": 0.3553,
         "confidence": 0.36,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:abe-hartley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:abe-hartley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
         "evidence": {
           "leagueApps": 6
         }
       },
       "billy-lindsay-1865": {
-        "R": 0.431,
+        "R": 0.282,
         "confidence": 0.54,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-lindsay-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-lindsay-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
         "evidence": {
           "leagueApps": 9
         }
       },
       "david-storrier-1865": {
-        "R": 0.329,
+        "R": 0.2651,
         "confidence": 0.06,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-storrier-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-storrier-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
         "evidence": {
           "leagueApps": 1
         }
       },
       "alan-maxwell-1865": {
-        "R": 0.3551,
+        "R": 0.4354,
         "confidence": 0.28,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alan-maxwell-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alan-maxwell-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://en.wikipedia.org/wiki/1893_FA_Cup_final (Everton line-up)",
         "evidence": {
           "leagueApps": 4,
           "honours": [
-            "{'kind': 'cup-finalist', 'year': 1893, 'competition': 'FA Cup', 'club': 'everton'}"
+            "cup-finalist"
           ]
         }
       },
       "james-mcmillan-1869": {
-        "R": 0.369,
+        "R": 0.3713,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-mcmillan-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-mcmillan-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals)",
         "evidence": {
           "leagueApps": 4
         }
       },
       "jack-elliott-1865": {
-        "R": 0.2587,
+        "R": 0.4506,
         "confidence": 0.28,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-elliott-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-elliott-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Everton_F.C._season (squad tables: league appearances only, no goals), https://en.wikipedia.org/wiki/1890%E2%80%9391_Everton_F.C._season (squad table, League apps)",
         "evidence": {
           "leagueApps": 4,
           "honours": [
-            "{'kind': 'champion', 'year': 1891, 'competition': 'Football League', 'club': 'everton'}"
+            "champion"
           ]
         }
       }
@@ -4171,181 +4171,181 @@
     },
     "ratings": {
       "harry-daft-1866": {
-        "R": 0.8714,
+        "R": 0.8509,
         "confidence": 1.0,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-daft-1866:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up), https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-daft-1866:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://www.englandstats.com/matches.php?mid=45 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up), https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 7,
           "cupApps": 6,
           "caps": 5,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'FA Cup', 'club': 'notts-county'}",
-            "{'kind': 'cup-finalist', 'year': 1891, 'competition': 'FA Cup', 'club': 'notts-county'}"
+            "cup-winner",
+            "cup-finalist"
           ]
         }
       },
       "george-toone-1868": {
-        "R": 0.9375,
+        "R": 0.8007,
         "confidence": 1.0,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-toone-1868:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://www.englandstats.com/matches.php?mid=46 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-toone-1868:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://www.englandstats.com/matches.php?mid=46 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 0,
           "cupApps": 6,
           "caps": 2,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'FA Cup', 'club': 'notts-county'}"
+            "cup-winner"
           ]
         }
       },
       "fay-harper-1865": {
-        "R": 0.5131,
+        "R": 0.7149,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fay-harper-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fay-harper-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 0,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'FA Cup', 'club': 'notts-county'}"
+            "cup-winner"
           ]
         }
       },
       "jack-hendry-1865": {
-        "R": 0.8788,
+        "R": 0.7624,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jack-hendry-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up), https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jack-hendry-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up), https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 0,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'FA Cup', 'club': 'notts-county'}",
-            "{'kind': 'cup-finalist', 'year': 1891, 'competition': 'FA Cup', 'club': 'notts-county'}"
+            "cup-winner",
+            "cup-finalist"
           ]
         }
       },
       "charlie-bramley-1865": {
-        "R": 0.3398,
+        "R": 0.7322,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-bramley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-bramley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
         "evidence": {
           "leagueApps": 18,
           "leagueGoals": 1,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'FA Cup', 'club': 'notts-county'}"
+            "cup-winner"
           ]
         }
       },
       "david-calderhead-1864": {
-        "R": 0.854,
+        "R": 0.7768,
         "confidence": 0.9,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-calderhead-1864:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up), https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-calderhead-1864:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up), https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 0,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'FA Cup', 'club': 'notts-county'}",
-            "{'kind': 'cup-finalist', 'year': 1891, 'competition': 'FA Cup', 'club': 'notts-county'}"
+            "cup-winner",
+            "cup-finalist"
           ]
         }
       },
       "alf-shelton-1865": {
-        "R": 0.4048,
+        "R": 0.8656,
         "confidence": 1.0,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-shelton-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://www.englandstats.com/matches.php?mid=46 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up), https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-shelton-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://www.englandstats.com/matches.php?mid=46 (England line-up, cap numbers as listed), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up), https://en.wikipedia.org/wiki/1891_FA_Cup_final (Notts County line-up)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 1,
           "cupApps": 6,
           "caps": 6,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'FA Cup', 'club': 'notts-county'}",
-            "{'kind': 'cup-finalist', 'year': 1891, 'competition': 'FA Cup', 'club': 'notts-county'}"
+            "cup-winner",
+            "cup-finalist"
           ]
         }
       },
       "arthur-watson-1865-2": {
-        "R": 0.8017,
+        "R": 0.8071,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-watson-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-watson-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 13,
           "cupApps": 5,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'FA Cup', 'club': 'notts-county'}"
+            "cup-winner"
           ]
         }
       },
       "sam-donnelly-1865": {
-        "R": 0.3002,
+        "R": 0.6309,
         "confidence": 0.9,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:sam-donnelly-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:sam-donnelly-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 0,
           "cupApps": 5,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'FA Cup', 'club': 'notts-county'}"
+            "cup-winner"
           ]
         }
       },
       "james-logan-1865": {
-        "R": 0.866,
+        "R": 0.8258,
         "confidence": 0.9,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-logan-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-logan-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 21,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'FA Cup', 'club': 'notts-county'}"
+            "cup-winner"
           ]
         }
       },
       "daniel-bruce-1865": {
-        "R": 0.9302,
+        "R": 0.8105,
         "confidence": 0.9,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:daniel-bruce-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:daniel-bruce-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted), https://en.wikipedia.org/wiki/1894_FA_Cup_final (Notts County line-up)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 18,
           "cupApps": 6,
           "honours": [
-            "{'kind': 'cup-winner', 'year': 1894, 'competition': 'FA Cup', 'club': 'notts-county'}"
+            "cup-winner"
           ]
         }
       },
       "elijah-allsopp-1865": {
-        "R": 0.5708,
+        "R": 0.5052,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:elijah-allsopp-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:elijah-allsopp-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 1,
@@ -4353,10 +4353,10 @@
         }
       },
       "william-burrows-1865": {
-        "R": 0.347,
+        "R": 0.2603,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-burrows-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-burrows-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -4364,10 +4364,10 @@
         }
       },
       "harry-dixon-1865": {
-        "R": 0.4732,
+        "R": 0.4344,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-dixon-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-dixon-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -4375,10 +4375,10 @@
         }
       },
       "arthur-henfrey-1865": {
-        "R": 0.5148,
+        "R": 0.5032,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-henfrey-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-henfrey-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
         "evidence": {
           "leagueApps": 0,
           "leagueGoals": 0,
@@ -4386,10 +4386,10 @@
         }
       },
       "george-kerr-1865": {
-        "R": 0.4433,
+        "R": 0.5896,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-kerr-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-kerr-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 6,
@@ -4397,10 +4397,10 @@
         }
       },
       "louis-king-1865": {
-        "R": 0.5262,
+        "R": 0.5041,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:louis-king-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:louis-king-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -4408,10 +4408,10 @@
         }
       },
       "john-mabbott-1865": {
-        "R": 0.5262,
+        "R": 0.5041,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-mabbott-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-mabbott-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -4419,10 +4419,10 @@
         }
       },
       "jimmy-mclachlan-1865": {
-        "R": 0.4974,
+        "R": 0.467,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-mclachlan-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-mclachlan-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -4430,10 +4430,10 @@
         }
       },
       "george-shepperson-1865": {
-        "R": 0.5262,
+        "R": 0.5041,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-shepperson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-shepperson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -4441,10 +4441,10 @@
         }
       },
       "frank-wilkinson-1865": {
-        "R": 0.3308,
+        "R": 0.4196,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-wilkinson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:frank-wilkinson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Notts_County_F.C._season (player statistics table, Second Division columns; Test match and United Counties apps not counted)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -4568,12 +4568,12 @@
     },
     "ratings": {
       "harry-bradshaw-1873": {
-        "R": 0.4152,
+        "R": 0.4971,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-bradshaw-1873:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-bradshaw-1873:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 14,
           "leagueGoals": 8,
@@ -4581,10 +4581,10 @@
         }
       },
       "gerard-dewhurst-1865": {
-        "R": 0.4022,
+        "R": 0.4116,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:gerard-dewhurst-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:gerard-dewhurst-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -4592,10 +4592,10 @@
         }
       },
       "douglas-dick-1865": {
-        "R": 0.3262,
+        "R": 0.3458,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:douglas-dick-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:douglas-dick-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 2,
@@ -4603,10 +4603,10 @@
         }
       },
       "john-givens-1865": {
-        "R": 0.5329,
+        "R": 0.3431,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-givens-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-givens-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 3,
@@ -4614,10 +4614,10 @@
         }
       },
       "patrick-gordon-1865": {
-        "R": 0.5676,
+        "R": 0.6042,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:patrick-gordon-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:patrick-gordon-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 21,
           "leagueGoals": 6,
@@ -4625,10 +4625,10 @@
         }
       },
       "andrew-hannah-1864": {
-        "R": 0.8325,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:andrew-hannah-1864:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:andrew-hannah-1864:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 1,
@@ -4636,10 +4636,10 @@
         }
       },
       "davy-henderson-1865": {
-        "R": 0.669,
+        "R": 0.6619,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:davy-henderson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:davy-henderson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 20,
           "leagueGoals": 10,
@@ -4647,10 +4647,10 @@
         }
       },
       "james-henderson-1865-3": {
-        "R": 0.3406,
+        "R": 0.4269,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-henderson-1865-3:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-henderson-1865-3:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -4658,10 +4658,10 @@
         }
       },
       "abel-hughes-1865": {
-        "R": 0.7295,
+        "R": 0.481,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:abel-hughes-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:abel-hughes-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -4669,10 +4669,10 @@
         }
       },
       "james-mcbride-1865": {
-        "R": 0.4914,
+        "R": 0.6042,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-mcbride-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-mcbride-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 3,
@@ -4680,10 +4680,10 @@
         }
       },
       "john-mccartney-1865": {
-        "R": 0.301,
+        "R": 0.5233,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-mccartney-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-mccartney-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 1,
@@ -4691,10 +4691,10 @@
         }
       },
       "duncan-mclean-1868": {
-        "R": 0.9575,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:duncan-mclean-1868:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:duncan-mclean-1868:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 5,
@@ -4702,10 +4702,10 @@
         }
       },
       "billy-mcowen-1871": {
-        "R": 0.72,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-mcowen-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-mcowen-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 0,
@@ -4713,10 +4713,10 @@
         }
       },
       "joe-mcque-1873": {
-        "R": 0.9325,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-mcque-1873:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joe-mcque-1873:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 2,
@@ -4724,12 +4724,12 @@
         }
       },
       "hugh-mcqueen-1865": {
-        "R": 0.6576,
+        "R": 0.6157,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-mcqueen-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hugh-mcqueen-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 10,
@@ -4737,10 +4737,10 @@
         }
       },
       "matthew-mcqueen-1865": {
-        "R": 0.67,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:matthew-mcqueen-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:matthew-mcqueen-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 1,
@@ -4748,10 +4748,10 @@
         }
       },
       "malcolm-mcvean-1871": {
-        "R": 0.5867,
+        "R": 0.6042,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:malcolm-mcvean-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:malcolm-mcvean-1871:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 9,
@@ -4759,12 +4759,12 @@
         }
       },
       "jimmy-stott-1865": {
-        "R": 0.5295,
+        "R": 0.5102,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-stott-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-stott-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 15,
           "leagueGoals": 14,
@@ -4772,10 +4772,10 @@
         }
       },
       "albert-worgan-1865": {
-        "R": 0.4559,
+        "R": 0.4128,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:albert-worgan-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:albert-worgan-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Liverpool_F.C._season (squad table, Division 2 columns; Test match apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 2,
@@ -4925,10 +4925,10 @@
     },
     "ratings": {
       "william-lowery-1865": {
-        "R": 0.77,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-lowery-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-lowery-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 0,
@@ -4936,10 +4936,10 @@
         }
       },
       "andrew-ramsay-1865": {
-        "R": 0.327,
+        "R": 0.2602,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:andrew-ramsay-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:andrew-ramsay-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -4947,10 +4947,10 @@
         }
       },
       "joe-ryder-1865": {
-        "R": 0.327,
+        "R": 0.2602,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-ryder-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joe-ryder-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -4958,10 +4958,10 @@
         }
       },
       "harry-jeffrey-1865": {
-        "R": 0.8169,
+        "R": 0.5873,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:harry-jeffrey-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:harry-jeffrey-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 3,
@@ -4969,10 +4969,10 @@
         }
       },
       "james-miller-1865": {
-        "R": 0.5799,
+        "R": 0.317,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-miller-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-miller-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 0,
@@ -4980,10 +4980,10 @@
         }
       },
       "thomas-rodgers-1865": {
-        "R": 0.7169,
+        "R": 0.5193,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:thomas-rodgers-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:thomas-rodgers-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 0,
@@ -4991,12 +4991,12 @@
         }
       },
       "robert-crielly-1865": {
-        "R": 0.8208,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-crielly-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-crielly-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 1,
@@ -5004,12 +5004,12 @@
         }
       },
       "willie-graham-1865": {
-        "R": 0.897,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:willie-graham-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:willie-graham-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 5,
@@ -5017,12 +5017,12 @@
         }
       },
       "joseph-mckane-1865": {
-        "R": 0.6684,
+        "R": 0.616,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joseph-mckane-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joseph-mckane-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 0,
@@ -5030,10 +5030,10 @@
         }
       },
       "thomas-bartlett-1865": {
-        "R": 0.5342,
+        "R": 0.3772,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:thomas-bartlett-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:thomas-bartlett-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 3,
@@ -5041,10 +5041,10 @@
         }
       },
       "john-bowman-1865": {
-        "R": 0.4241,
+        "R": 0.4239,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-bowman-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-bowman-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -5052,12 +5052,12 @@
         }
       },
       "thomas-crate-1865": {
-        "R": 0.7995,
+        "R": 0.6415,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:thomas-crate-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:thomas-crate-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 12,
@@ -5065,10 +5065,10 @@
         }
       },
       "toby-gillespy-1865": {
-        "R": 0.3778,
+        "R": 0.3457,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:toby-gillespy-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:toby-gillespy-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -5076,10 +5076,10 @@
         }
       },
       "john-inglis-1865": {
-        "R": 0.3902,
+        "R": 0.3675,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-inglis-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-inglis-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 0,
@@ -5087,10 +5087,10 @@
         }
       },
       "matthew-keir-1865": {
-        "R": 0.4241,
+        "R": 0.4239,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:matthew-keir-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:matthew-keir-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -5098,10 +5098,10 @@
         }
       },
       "john-law-1865": {
-        "R": 0.3652,
+        "R": 0.3085,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-law-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-law-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 2,
@@ -5109,10 +5109,10 @@
         }
       },
       "john-patten-1865": {
-        "R": 0.4241,
+        "R": 0.4239,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-patten-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-patten-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -5120,10 +5120,10 @@
         }
       },
       "charlie-quinn-1865": {
-        "R": 0.3881,
+        "R": 0.5554,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charlie-quinn-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charlie-quinn-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 5,
@@ -5131,10 +5131,10 @@
         }
       },
       "isaac-ryder-1865": {
-        "R": 0.4241,
+        "R": 0.4239,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:isaac-ryder-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:isaac-ryder-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -5142,10 +5142,10 @@
         }
       },
       "william-simm-1865": {
-        "R": 0.4241,
+        "R": 0.4239,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-simm-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-simm-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -5153,10 +5153,10 @@
         }
       },
       "jock-sorley-1865": {
-        "R": 0.471,
+        "R": 0.425,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jock-sorley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jock-sorley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 1,
@@ -5164,12 +5164,12 @@
         }
       },
       "willie-thompson-1865": {
-        "R": 0.6281,
+        "R": 0.6226,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:willie-thompson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:willie-thompson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 10,
@@ -5177,10 +5177,10 @@
         }
       },
       "joseph-wallace-1865": {
-        "R": 0.8224,
+        "R": 0.6876,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joseph-wallace-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joseph-wallace-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 25,
           "leagueGoals": 15,
@@ -5188,10 +5188,10 @@
         }
       },
       "robert-willis-1865": {
-        "R": 0.4452,
+        "R": 0.5114,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-willis-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-willis-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Newcastle_United_F.C._season (squad table, League columns)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 5,
@@ -5326,10 +5326,10 @@
     },
     "ratings": {
       "tom-baddeley-1865": {
-        "R": 0.354,
+        "R": 0.2456,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:tom-baddeley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:tom-baddeley-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -5337,10 +5337,10 @@
         }
       },
       "joe-frail-1869": {
-        "R": 0.52,
+        "R": 0.3303,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joe-frail-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joe-frail-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 0,
@@ -5348,10 +5348,10 @@
         }
       },
       "hugh-mackay-1865-2": {
-        "R": 0.62,
+        "R": 0.474,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:hugh-mackay-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:hugh-mackay-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 0,
@@ -5359,10 +5359,10 @@
         }
       },
       "sam-bennion-1865": {
-        "R": 0.4708,
+        "R": 0.3338,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:sam-bennion-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:sam-bennion-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -5370,10 +5370,10 @@
         }
       },
       "william-corfield-1865": {
-        "R": 0.4485,
+        "R": 0.2971,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-corfield-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-corfield-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 3,
           "leagueGoals": 1,
@@ -5381,10 +5381,10 @@
         }
       },
       "g-s-eccles-1865": {
-        "R": 0.4282,
+        "R": 0.2812,
         "confidence": 0.48,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:g-s-eccles-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:g-s-eccles-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 6,
           "leagueGoals": 0,
@@ -5392,10 +5392,10 @@
         }
       },
       "bob-ramsay-1865": {
-        "R": 0.6763,
+        "R": 0.49,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-ramsay-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-ramsay-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 0,
@@ -5403,10 +5403,10 @@
         }
       },
       "william-rhodes-1865": {
-        "R": 0.4708,
+        "R": 0.3338,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-rhodes-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-rhodes-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -5414,10 +5414,10 @@
         }
       },
       "george-youds-1865": {
-        "R": 0.7262,
+        "R": 0.584,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:george-youds-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:george-youds-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 22,
           "leagueGoals": 0,
@@ -5425,10 +5425,10 @@
         }
       },
       "joseph-boughey-1865": {
-        "R": 0.3324,
+        "R": 0.3554,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joseph-boughey-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joseph-boughey-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 0,
@@ -5436,10 +5436,10 @@
         }
       },
       "john-edwards-1865": {
-        "R": 0.4017,
+        "R": 0.3454,
         "confidence": 0.48,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-edwards-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-edwards-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 6,
           "leagueGoals": 3,
@@ -5447,10 +5447,10 @@
         }
       },
       "billy-elson-1865": {
-        "R": 0.5267,
+        "R": 0.6087,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-elson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-elson-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 26,
           "leagueGoals": 2,
@@ -5458,10 +5458,10 @@
         }
       },
       "fred-farrington-1865": {
-        "R": 0.3229,
+        "R": 0.3488,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:fred-farrington-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:fred-farrington-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 0,
@@ -5469,12 +5469,12 @@
         }
       },
       "bob-mccrindle-1865": {
-        "R": 0.479,
+        "R": 0.6087,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:bob-mccrindle-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:bob-mccrindle-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 0,
@@ -5482,12 +5482,12 @@
         }
       },
       "jimmy-scarratt-1865": {
-        "R": 0.679,
+        "R": 0.6087,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-scarratt-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-scarratt-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 7,
@@ -5495,10 +5495,10 @@
         }
       },
       "james-smith-1865-2": {
-        "R": 0.241,
+        "R": 0.4624,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-smith-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-smith-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 14,
           "leagueGoals": 0,
@@ -5506,12 +5506,12 @@
         }
       },
       "alf-wood-1865-2": {
-        "R": 0.8886,
+        "R": 0.6087,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:alf-wood-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:alf-wood-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 12,
@@ -5519,12 +5519,12 @@
         }
       },
       "billy-beats-1865": {
-        "R": 0.9205,
+        "R": 0.7022,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-beats-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-beats-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 16,
@@ -5532,12 +5532,12 @@
         }
       },
       "lewis-campbell-1865": {
-        "R": 0.8176,
+        "R": 0.6728,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:lewis-campbell-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:lewis-campbell-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 13,
@@ -5545,10 +5545,10 @@
         }
       },
       "dick-danks-1865": {
-        "R": 0.6125,
+        "R": 0.5199,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:dick-danks-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:dick-danks-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -5556,12 +5556,12 @@
         }
       },
       "meshach-dean-1865": {
-        "R": 0.6005,
+        "R": 0.6015,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:meshach-dean-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:meshach-dean-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 28,
           "leagueGoals": 8,
@@ -5569,10 +5569,10 @@
         }
       },
       "james-clutton-1865": {
-        "R": 0.4792,
+        "R": 0.3006,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-clutton-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-clutton-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Burslem_Port_Vale_F.C._season (squad table, Second Division columns; 'Other' apps not counted)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 0,
@@ -5681,12 +5681,12 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "jimmy-turner-1865-2": {
-        "R": 0.3748,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:jimmy-turner-1865-2:1893-94, https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer) (career statistics)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:jimmy-turner-1865-2:1893-94, https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer) (career statistics)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 0,
@@ -5847,10 +5847,10 @@
     },
     "ratings": {
       "charles-booth-1865": {
-        "R": 0.3481,
+        "R": 0.5212,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:charles-booth-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:charles-booth-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 16,
           "leagueGoals": 2,
@@ -5858,10 +5858,10 @@
         }
       },
       "james-boyle-1865": {
-        "R": 0.5733,
+        "R": 0.3406,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-boyle-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-boyle-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 10,
           "leagueGoals": 1,
@@ -5869,10 +5869,10 @@
         }
       },
       "stanley-briggs-1865": {
-        "R": 0.4133,
+        "R": 0.3036,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:stanley-briggs-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:stanley-briggs-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -5880,10 +5880,10 @@
         }
       },
       "thomas-bryan-1865": {
-        "R": 0.5147,
+        "R": 0.317,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:thomas-bryan-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:thomas-bryan-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 9,
           "leagueGoals": 1,
@@ -5891,10 +5891,10 @@
         }
       },
       "robert-buist-1865": {
-        "R": 0.68,
+        "R": 0.5817,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:robert-buist-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:robert-buist-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 1,
@@ -5902,10 +5902,10 @@
         }
       },
       "lycurgus-burrows-1865": {
-        "R": 0.377,
+        "R": 0.2431,
         "confidence": 0.48,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:lycurgus-burrows-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:lycurgus-burrows-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 6,
           "leagueGoals": 0,
@@ -5913,10 +5913,10 @@
         }
       },
       "joseph-cooper-1865": {
-        "R": 0.3813,
+        "R": 0.2772,
         "confidence": 0.64,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:joseph-cooper-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:joseph-cooper-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 6,
           "leagueGoals": 0,
@@ -5924,10 +5924,10 @@
         }
       },
       "daniel-devine-1865": {
-        "R": 0.4027,
+        "R": 0.2852,
         "confidence": 0.24,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:daniel-devine-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:daniel-devine-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 0,
@@ -5935,12 +5935,12 @@
         }
       },
       "arthur-elliott-1865": {
-        "R": 0.691,
+        "R": 0.623,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-elliott-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-elliott-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 24,
           "leagueGoals": 10,
@@ -5948,10 +5948,10 @@
         }
       },
       "duncan-gemmell-1865": {
-        "R": 0.3867,
+        "R": 0.2769,
         "confidence": 0.4,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:duncan-gemmell-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:duncan-gemmell-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 5,
           "leagueGoals": 0,
@@ -5959,10 +5959,10 @@
         }
       },
       "billy-heath-1865-2": {
-        "R": 0.5822,
+        "R": 0.3433,
         "confidence": 0.72,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-heath-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-heath-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 8,
           "leagueGoals": 4,
@@ -5970,10 +5970,10 @@
         }
       },
       "james-henderson-1865-4": {
-        "R": 0.8933,
+        "R": 0.5817,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:james-henderson-1865-4:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:james-henderson-1865-4:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 23,
           "leagueGoals": 12,
@@ -5981,12 +5981,12 @@
         }
       },
       "david-howat-1865": {
-        "R": 0.851,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:david-howat-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:david-howat-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 27,
           "leagueGoals": 1,
@@ -5994,10 +5994,10 @@
         }
       },
       "william-jeffery-1865": {
-        "R": 0.44,
+        "R": 0.449,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-jeffery-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-jeffery-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 13,
           "leagueGoals": 0,
@@ -6005,10 +6005,10 @@
         }
       },
       "frank-kirk-1865": {
-        "R": 0.432,
+        "R": 0.3234,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:frank-kirk-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:frank-kirk-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -6016,10 +6016,10 @@
         }
       },
       "william-mcnab-1865": {
-        "R": 0.438,
+        "R": 0.3463,
         "confidence": 0.16,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:william-mcnab-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:william-mcnab-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 2,
           "leagueGoals": 1,
@@ -6027,12 +6027,12 @@
         }
       },
       "walter-shaw-1865-2": {
-        "R": 0.7867,
+        "R": 0.5817,
         "confidence": 0.8,
         "roles": [
           "prolific-scorer"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-shaw-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:walter-shaw-1865-2:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 17,
           "leagueGoals": 11,
@@ -6040,10 +6040,10 @@
         }
       },
       "john-storrs-1865": {
-        "R": 0.44,
+        "R": 0.449,
         "confidence": 0.8,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:john-storrs-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:john-storrs-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 12,
           "leagueGoals": 0,
@@ -6051,10 +6051,10 @@
         }
       },
       "walter-williams-1865": {
-        "R": 0.432,
+        "R": 0.3234,
         "confidence": 0.08,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:walter-williams-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:walter-williams-1865:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 1,
           "leagueGoals": 0,
@@ -6062,10 +6062,10 @@
         }
       },
       "arthur-worrall-1869": {
-        "R": 0.3812,
+        "R": 0.3105,
         "confidence": 0.32,
         "roles": [],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:arthur-worrall-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:arthur-worrall-1869:1893-94, https://en.wikipedia.org/wiki/1893%E2%80%9394_Woolwich_Arsenal_F.C._season (squad table, League columns; Friendlies not counted)",
         "evidence": {
           "leagueApps": 4,
           "leagueGoals": 1,
@@ -6783,12 +6783,12 @@
         "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
       },
       "billy-meredith-1874": {
-        "R": 0.7748,
+        "R": 0.568,
         "confidence": 0.8,
         "roles": [
           "tireless-runner"
         ],
-        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5): R-702:billy-meredith-1874:1893-94, https://en.wikipedia.org/wiki/Billy_Meredith (career statistics)",
+        "source": "RAT-E1 ratings from evidence (RATINGS_FROM_EVIDENCE 3.1-3.5, H-02a weights): R-702:billy-meredith-1874:1893-94, https://en.wikipedia.org/wiki/Billy_Meredith (career statistics)",
         "evidence": {
           "leagueApps": 11,
           "leagueGoals": 5,
