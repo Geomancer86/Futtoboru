@@ -65,9 +65,12 @@ public final class SightAdaptation {
         this.halfWidth = halfWidth;
     }
 
-    /** True when the day can make a side adapt (fog, unlit patches or dusk); false: no side ever changes. */
+    /**
+     * True when the day can make a side adapt (fog, unlit patches or dusk); false: no side ever changes. A sight of
+     * weight 0 changes nothing (ENG-FOGSTOP fix: SIGHT-c adapted to it, so SightNeutralityTest's weight-0 match moved).
+     */
     public static boolean applies(Sight sight) {
-        return sight != null && (!sight.clear() || sight.dusky());
+        return sight != null && sight.weight() > 0 && (!sight.clear() || sight.dusky());
     }
 
     /** The fog's murk, 0..1: none above {@link AiParams#sightFogStartM} of visibility, full at {@code sightFogFullM}. */
