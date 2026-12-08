@@ -301,11 +301,6 @@ TWINS = (
      "sources": ["https://en.wikipedia.org/wiki/Jimmy_Gabriel"],
      "note": "Jim Gabriel (Wikidata Q676161, born 1940-10-10, Dundee; Everton, Southampton, Scotland) and the squad-table Jimmy Gabriel "
              "are one man: the Everton wing-half of the 1966 FA Cup final; his own article prints born 1940-10-10 (ENG65D2)."},
-    {"club": "hamilton-academical", "keep": "andy-bowman-1934", "drop": "andrew-bowman-1865", "country": "scotland",
-     "sources": [],
-     "note": "Andy Bowman (Wikidata Q4760453, born 1934-03-07) and the line-up name Andrew Bowman are one man: Andy is the nickname of "
-             "Andrew, both stand in the same Hamilton Academical squad, no source gives a second Bowman "
-             "(the line-up record carried only the staging placeholder year)."},
 )
 
 

@@ -2423,6 +2423,18 @@
     "notes": "RP-02: birth 1941-11-11 as printed by the StatsCrew 1965-66 Newcastle United roster page (birthplace Chepstow, Wales); name as printed there. Country is the birthplace country (nationality not read)."
   },
   {
+    "id": "andrew-bowman-u",
+    "firstName": "Andrew",
+    "lastName": "Bowman",
+    "born": "1939-08-21",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08): 'Andrew Bowman' named for hamilton-academical in 1965-66. Evidence: named in the hamilton-academical line-up on londonhearts in: 1965-08-25. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hamilton-academical Andrew Bowman} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder andrew-bowman-1865."
+  },
+  {
     "id": "andrew-johnston-michie-u",
     "firstName": "Andrew Johnston",
     "lastName": "Michie",
@@ -2492,10 +2504,9 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q4760453",
-      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final",
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
     ],
-    "notes": "R-171: birth 1934-03-07 from Wikidata Q4760453 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). FIX-GABRIEL: same man as andrew-bowman-1865 (Andy Bowman (Wikidata Q4760453, born 1934-03-07) and the line-up name Andrew Bowman are one man: Andy is the nickname of Andrew, both stand in the same Hamilton Academical squad, no source gives a second Bowman (the line-up record carried only the staging placeholder year).) The record andrew-bowman-1865 is merged into this one."
+    "notes": "R-171: birth 1934-03-07 from Wikidata Q4760453 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
     "id": "andy-boyd-1929",
@@ -27855,19 +27866,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for crystal-palace 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 69.5 (START65-02)."
-  },
-  {
-    "id": "pat-craig-1945",
-    "firstName": "Pat",
-    "lastName": "Craig",
-    "born": "1945-12-28",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hamilton-academical 1965-66 (FIX-GABRIEL, tools/data/fill_sq6566_squads.py: refills the slot of a merged twin): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 24.2 (START65-02)."
   },
   {
     "id": "pat-dunne-1943",

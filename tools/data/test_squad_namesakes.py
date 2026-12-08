@@ -3,7 +3,7 @@
 A squad that holds two records with the same surname and first names that are the same name or a nickname pair
 (NICKNAME_GROUPS below) is flagged, UNLESS both records carry SOURCED birth dates that differ (different men: a full
 YYYY-MM-DD birth on a record that is neither `generated` nor `placeholder`), or the pair is listed in
-`squad_namesakes_allow.json` with its sources (real namesakes: brothers, father and son). A true duplicate is fixed like
+`squad_namesakes_allow.json` with its sources (real namesakes: brothers, father and son; or a `pending` row for a pair no source ties or separates). A true duplicate is fixed like
 Gabriel: merge into one record (dedupe row + alias, number kept), refill the freed slot with a generated filler of the
 club's band (fill_sq6566_squads.TWINS), never silenced here.
 
@@ -129,7 +129,11 @@ def load_pack(pack: str):
 
 
 def _allow() -> list:
-    return json.loads(ALLOW.read_text(encoding="utf-8"))["pairs"] if ALLOW.exists() else []
+    """Allowlisted pairs: `pairs` (real namesakes) and `pending` (unresolved: no source ties or separates them; visible, not merged)."""
+    if not ALLOW.exists():
+        return []
+    d = json.loads(ALLOW.read_text(encoding="utf-8"))
+    return list(d.get("pairs", [])) + list(d.get("pending", []))
 
 
 def test_allowlist_pairs_carry_sources():

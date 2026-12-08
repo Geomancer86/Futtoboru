@@ -48605,10 +48605,9 @@
     "confidence": "unverified",
     "sources": [
       "https://www.wikidata.org/wiki/Q4760453",
-      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final",
-      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+      "https://en.wikipedia.org/wiki/1959_Scottish_League_Cup_final"
     ],
-    "notes": "R-171: birth 1934-03-07 from Wikidata Q4760453 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read). FIX-GABRIEL: same man as andrew-bowman-1865 (Andy Bowman (Wikidata Q4760453, born 1934-03-07) and the line-up name Andrew Bowman are one man: Andy is the nickname of Andrew, both stand in the same Hamilton Academical squad, no source gives a second Bowman (the line-up record carried only the staging placeholder year).) The record andrew-bowman-1865 is merged into this one."
+    "notes": "R-171: birth 1934-03-07 from Wikidata Q4760453 (exact English label, footballer, club in his Wikidata club list: Hearts). Named in: press-1959-1024-scottish-league-cup-final-hearts-third-lanark. Country is the nation of his club or of the national side he played for in the matches printed (nationality not read)."
   },
   {
     "id": "andy-boyd-1929",
@@ -530464,19 +530463,6 @@
     "notes": "R-597: full name as printed on the fetched page(s) in sources, placing him at afc-bournemouth in 1928-29 and 1929-30; birth not given, placeholder 1865; nationality unsourced: England used as the staged default."
   },
   {
-    "id": "pat-craig-1945",
-    "firstName": "Pat",
-    "lastName": "Craig",
-    "born": "1945-12-28",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "tools/data/fill_start65_squads.py (generated placeholder, D30)"
-    ],
-    "notes": "Generated filler for hamilton-academical 1965-66 (FIX-GABRIEL, tools/data/fill_sq6566_squads.py: refills the slot of a merged twin): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 24.2 (START65-02)."
-  },
-  {
     "id": "pat-currie-1865-dundee",
     "firstName": "Pat",
     "lastName": "Currie",
@@ -699575,5 +699561,17 @@
       "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_squads"
     ],
     "notes": "R-196: 1972 Munich Olympic football squad of Poland (shirt 6, midfielder), club as printed 'Ruch Chorzów'; birth date as printed on the en.wikipedia squads page. Started in the 1972 Olympic gold-medal match, Poland 2-1 Hungary, Munich, 10 September 1972 (line-up from the en.wikipedia tournament page). Country is the team he played for. No Wikidata query: the squads page prints the birth date and club; no birthplace staged. R-195: 1974 FIFA World Cup squad of Poland (shirt 14), club as printed 'Ruch Chorzów'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Name order as printed on the page."
+  },
+  {
+    "id": "andrew-bowman-1865",
+    "firstName": "Andrew",
+    "lastName": "Bowman",
+    "born": "1865",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
+    ],
+    "notes": "SQ6566-DATA (RP-H08): 'Andrew Bowman' named for hamilton-academical in 1965-66. Evidence: named in the hamilton-academical line-up on londonhearts in: 1965-08-25. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 hamilton-academical Andrew Bowman}"
   }
 ]

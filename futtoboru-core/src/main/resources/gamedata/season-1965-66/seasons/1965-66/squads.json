@@ -19099,6 +19099,7 @@
       "billy-lamont-u",
       "sam-forrest-u",
       "pat-holton-u",
+      "andrew-bowman-u",
       "jim-small-u",
       "robert-mccann-u",
       "david-currie-u",
@@ -19113,8 +19114,7 @@
       "billy-miller-1939",
       "willie-gowans-1943",
       "ron-penman-1935",
-      "bobby-gilzean-1936",
-      "pat-craig-1945"
+      "bobby-gilzean-1936"
     ],
     "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Hamilton_Academical_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08 replace generated fillers. ARG65-04: balance 7000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 9300 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
     "ground": "hamilton-academical-ground-1965",
@@ -19135,10 +19135,6 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "pat-craig-1945": {
-        "position": "wing-half",
-        "source": "placeholder"
-      },
       "andy-bowman-1934": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -19155,48 +19151,52 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "jim-small-u": {
+      "andrew-bowman-u": {
         "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jim-small-u": {
+        "position": "full-back",
         "source": "placeholder"
       },
       "robert-mccann-u": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "david-currie-u": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "stan-anderson-u": {
+      "david-currie-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "willie-forsyth-u": {
+      "stan-anderson-u": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "john-gilmour-u": {
+      "willie-forsyth-u": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "john-frye-u": {
+      "john-gilmour-u": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "william-douglas-hinshelwood-u": {
+      "john-frye-u": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "bobby-gaughan-u": {
+      "william-douglas-hinshelwood-u": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "allan-king-u": {
+      "bobby-gaughan-u": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "robert-alexander-u": {
+      "allan-king-u": {
         "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-alexander-u": {
+        "position": "centre-forward",
         "source": "placeholder"
       }
     },
@@ -19217,11 +19217,6 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       },
       "bobby-gilzean-1936": {
-        "tier": 1,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "pat-craig-1945": {
         "tier": 1,
         "roles": [],
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
