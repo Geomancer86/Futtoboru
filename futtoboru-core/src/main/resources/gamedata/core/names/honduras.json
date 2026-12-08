@@ -296,6 +296,272 @@
       "Walter Martínez",
       "Wilson Palacios",
       "Édgar Álvarez"
+    ],
+    "female": [
+      {
+        "decade": 1850,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1860,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1870,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1880,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1890,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1900,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1910,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1920,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1930,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1940,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1950,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      },
+      {
+        "decade": 1960,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research); the 1900s list stands in",
+        "confidence": "placeholder",
+        "firstNames": {
+          "María": 15,
+          "Ana": 14,
+          "Carmen": 13,
+          "Rosa": 12,
+          "Josefa": 11,
+          "Teresa": 10,
+          "Dolores": 9,
+          "Isabel": 8,
+          "Francisca": 7,
+          "Antonia": 6,
+          "Manuela": 5,
+          "Luisa": 4,
+          "Juana": 3,
+          "Elena": 2,
+          "Margarita": 1
+        }
+      }
     ]
   }
 ]

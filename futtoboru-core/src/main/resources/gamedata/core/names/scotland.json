@@ -8470,6 +8470,236 @@
       "Wilson Wood",
       "Zak Johnson",
       "Zak Rudden"
+    ],
+    "female": [
+      {
+        "decade": 1850,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Margaret": 12,
+          "Mary": 11,
+          "Elizabeth": 10,
+          "Janet": 9,
+          "Isabella": 8,
+          "Agnes": 7,
+          "Jane": 6,
+          "Ann": 5,
+          "Helen": 4,
+          "Catherine": 3,
+          "Christina": 2,
+          "Jessie": 1
+        }
+      },
+      {
+        "decade": 1860,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Margaret": 12,
+          "Mary": 11,
+          "Jane": 10,
+          "Elizabeth": 9,
+          "Isabella": 8,
+          "Janet": 7,
+          "Agnes": 6,
+          "Ann": 5,
+          "Helen": 4,
+          "Catherine": 3,
+          "Jessie": 2,
+          "Christina": 1
+        }
+      },
+      {
+        "decade": 1870,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Margaret": 12,
+          "Mary": 11,
+          "Jane": 10,
+          "Elizabeth": 9,
+          "Isabella": 8,
+          "Agnes": 7,
+          "Janet": 6,
+          "Annie": 5,
+          "Helen": 4,
+          "Jessie": 3,
+          "Catherine": 2,
+          "Christina": 1
+        }
+      },
+      {
+        "decade": 1880,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Margaret": 12,
+          "Mary": 11,
+          "Jane": 10,
+          "Elizabeth": 9,
+          "Annie": 8,
+          "Agnes": 7,
+          "Isabella": 6,
+          "Jessie": 5,
+          "Helen": 4,
+          "Janet": 3,
+          "Catherine": 2,
+          "Christina": 1
+        }
+      },
+      {
+        "decade": 1890,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Margaret": 12,
+          "Mary": 11,
+          "Jane": 10,
+          "Elizabeth": 9,
+          "Annie": 8,
+          "Agnes": 7,
+          "Jessie": 6,
+          "Isabella": 5,
+          "Helen": 4,
+          "Catherine": 3,
+          "Janet": 2,
+          "Christina": 1
+        }
+      },
+      {
+        "decade": 1900,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Margaret": 12,
+          "Mary": 11,
+          "Jessie": 10,
+          "Agnes": 9,
+          "Helen": 8,
+          "Elizabeth": 7,
+          "Isabella": 6,
+          "Annie": 5,
+          "Catherine": 4,
+          "Janet": 3,
+          "Jane": 2,
+          "Williamina": 1
+        }
+      },
+      {
+        "decade": 1910,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Margaret": 12,
+          "Mary": 11,
+          "Jean": 10,
+          "Agnes": 9,
+          "Helen": 8,
+          "Elizabeth": 7,
+          "Catherine": 6,
+          "Isabella": 5,
+          "Jessie": 4,
+          "Janet": 3,
+          "Annie": 2,
+          "Christina": 1
+        }
+      },
+      {
+        "decade": 1920,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Margaret": 12,
+          "Mary": 11,
+          "Jean": 10,
+          "Helen": 9,
+          "Isabella": 8,
+          "Agnes": 7,
+          "Catherine": 6,
+          "Elizabeth": 5,
+          "Janet": 4,
+          "Jessie": 3,
+          "Annie": 2,
+          "Williamina": 1
+        }
+      },
+      {
+        "decade": 1930,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Margaret": 12,
+          "Mary": 11,
+          "Jean": 10,
+          "Isabella": 9,
+          "Helen": 8,
+          "Catherine": 7,
+          "Agnes": 6,
+          "Elizabeth": 5,
+          "Janet": 4,
+          "Ann": 3,
+          "Moira": 2,
+          "Marion": 1
+        }
+      },
+      {
+        "decade": 1940,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Margaret": 12,
+          "Catherine": 11,
+          "Mary": 10,
+          "Elizabeth": 9,
+          "Isobel": 8,
+          "Helen": 7,
+          "Jean": 6,
+          "Agnes": 5,
+          "Janet": 4,
+          "Anne": 3,
+          "Patricia": 2,
+          "Sheila": 1
+        }
+      },
+      {
+        "decade": 1950,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Elizabeth": 12,
+          "Margaret": 11,
+          "Catherine": 10,
+          "Mary": 9,
+          "Susan": 8,
+          "Linda": 7,
+          "Anne": 6,
+          "Janet": 5,
+          "Christine": 4,
+          "Isobel": 3,
+          "Helen": 2,
+          "Carol": 1
+        }
+      },
+      {
+        "decade": 1960,
+        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
+        "confidence": "placeholder",
+        "firstNames": {
+          "Susan": 12,
+          "Karen": 11,
+          "Elaine": 10,
+          "Lorraine": 9,
+          "Alison": 8,
+          "Lesley": 7,
+          "Fiona": 6,
+          "Julie": 5,
+          "Gillian": 4,
+          "Catherine": 3,
+          "Elizabeth": 2,
+          "Margaret": 1
+        }
+      }
     ]
   }
 ]
