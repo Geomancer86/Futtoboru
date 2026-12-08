@@ -7,7 +7,6 @@ import com.rndmodgames.futtoboru.engine.finances.FinanceForecast;
 import com.rndmodgames.futtoboru.engine.finances.FinanceWords;
 import com.rndmodgames.futtoboru.engine.finances.TodayValue;
 import com.rndmodgames.futtoboru.engine.finances.FriendlyGuarantee;
-import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.finances.Budget;
 import java.time.LocalDateTime;
 import java.util.List;
@@ -646,9 +645,9 @@ public class FinancesScreenTable extends VisTable {
         // ECO-06: the amounts are worked out in engine pounds and shown in the club's own money
         VisLabel why = new WrapLabel(LanguageModLoader.format("scotplay2_expenses_why",
                 LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.nameKey(policy)),
-                Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan))),
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan))),
                 GameFormat.integer(men),
-                Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, week)),
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, week)),
                 body != null ? body : "SFA")
                 + " " + LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.AmateurExpenses.whyKey(policy)));
         why.setWrap(true);
@@ -670,7 +669,7 @@ public class FinancesScreenTable extends VisTable {
             String key, String tipKey) {
         int perMan = com.rndmodgames.futtoboru.engine.era.AmateurExpenses.pencePerMan(policy);
         com.kotcrab.vis.ui.widget.VisTextButton button = new com.kotcrab.vis.ui.widget.VisTextButton(
-                LanguageModLoader.format(key, Money.format(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan)))));
+                LanguageModLoader.format(key, com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan)))));
         button.setName(name);
         button.setDisabled(policy.equals(current));
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, tipKey);
