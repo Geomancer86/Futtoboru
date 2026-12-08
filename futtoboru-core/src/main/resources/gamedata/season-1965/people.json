@@ -681,6 +681,18 @@
     "notes": "Generated filler for club-atletico-san-telmo 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
   },
   {
+    "id": "alejandro-galan-1907",
+    "firstName": "Alejandro",
+    "lastName": "Galán",
+    "born": "1907",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Alejandro \"Jim López\" Galán', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1907: placeholder (D30)."
+  },
+  {
     "id": "alejo-medina-1941",
     "firstName": "Alejo",
     "lastName": "Medina",
@@ -1652,6 +1664,18 @@
     "generated": true
   },
   {
+    "id": "angel-tulio-zof-1923",
+    "firstName": "Ángel Tulio",
+    "lastName": "Zof",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of newells-old-boys from 13 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 13 de junio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1923: placeholder (D30). [RP-ARG65M2 Ángel Tulio Zof]"
+  },
+  {
     "id": "angel-zapata-1945",
     "firstName": "Ángel",
     "lastName": "Zapata",
@@ -2080,6 +2104,18 @@
     "notes": "Generated filler for club-tristan-suarez 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 19.0 (START65-02)."
   },
   {
+    "id": "antonio-faldutti-1926",
+    "firstName": "Antonio",
+    "lastName": "Faldutti",
+    "born": "1926",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of platense in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Antonio Faldutti', 18 de abril de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1926: placeholder (D30)."
+  },
+  {
     "id": "antonio-fontana-1939",
     "firstName": "Antonio",
     "lastName": "Fontana",
@@ -2156,6 +2192,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for newells-old-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 86.1 (START65-02)."
+  },
+  {
+    "id": "antonio-mario-imbelloni-1908",
+    "firstName": "Antonio Mario",
+    "lastName": "Imbelloni",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-independiente from 25 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 25 de mayo de 1965 to 29 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1908: placeholder (D30). [RP-ARG65M2 Antonio Mario Imbelloni]"
   },
   {
     "id": "antonio-martinez-1937",
@@ -3428,6 +3476,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for victoriano-arenas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "benicio-jose-acosta-1914",
+    "firstName": "Benicio José",
+    "lastName": "Acosta",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of banfield-athletic-club in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Benicio José Acosta', 18 de abril de 1965 to 4 de julio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1914: placeholder (D30)."
   },
   {
     "id": "bernardo-acosta-miranda-1944",
@@ -6301,6 +6361,18 @@
     "generated": true
   },
   {
+    "id": "emilio-baldonedo-1908",
+    "firstName": "Emilio",
+    "lastName": "Baldonedo",
+    "born": "1908",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-huracan from 17 de octubre de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 17 de octubre de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1908: placeholder (D30). [RP-ARG65M2 Emilio Baldonedo]"
+  },
+  {
     "id": "emilio-castro-1938",
     "firstName": "Emilio",
     "lastName": "Castro",
@@ -6912,6 +6984,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for central-argentino-san-martin-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "ernesto-bernardo-cucchiaroni-1915",
+    "firstName": "Ernesto Bernardo",
+    "lastName": "Cucchiaroni",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-huracan in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Ernesto Bernardo Cucchiaroni', 18 de abril de 1965 to 10 de octubre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1915: placeholder (D30)."
   },
   {
     "id": "ernesto-bruno-1938",
@@ -8122,19 +8206,6 @@
     "notes": "Generated filler for liniers-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 46.8 (START65-02)."
   },
   {
-    "id": "gabriel-pontoni-1925",
-    "firstName": "Gabriel",
-    "lastName": "Pontoni",
-    "born": "1925",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of racing-club-avellaneda 1965 (MGR65-DATA, D30): not a real man; RP-ARG65M prints several undated 1965 men for the club (conflict). Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "gabriel-reynoso-1944",
     "firstName": "Gabriel",
     "lastName": "Reynoso",
@@ -8497,6 +8568,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for quilmes-cricket-club 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 91.1 (START65-02)."
+  },
+  {
+    "id": "geronimo-diaz-1924",
+    "firstName": "Gerónimo",
+    "lastName": "Díaz",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of newells-old-boys in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Gerónimo Díaz', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1924: placeholder (D30)."
   },
   {
     "id": "gregorio-bianchi-1942",
@@ -9083,19 +9166,6 @@
     "notes": "Generated filler for club-atletico-huracan 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 75.9 (START65-02)."
   },
   {
-    "id": "hector-morales-1913",
-    "firstName": "Héctor",
-    "lastName": "Morales",
-    "born": "1913",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of san-lorenzo-de-almagro 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "hector-palacios-1937",
     "firstName": "Héctor",
     "lastName": "Palacios",
@@ -9509,6 +9579,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for 9-de-julio-merlo-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "horacio-amable-torres-1917",
+    "firstName": "Horacio Amable",
+    "lastName": "Torres",
+    "born": "1917",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata from 13 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 13 de junio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1917: placeholder (D30). [RP-ARG65M2 Horacio Amable Torres]"
   },
   {
     "id": "horacio-avila-1944",
@@ -11693,6 +11775,18 @@
     "notes": "President of the comision directiva of velez-sarsfield at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield ('José Amalfitani', 1941 to 1969); new person by name as printed, never matched to an existing man on name + year (PR-01a). Birth year estimated 1909: placeholder (D30). Source note: Single es Wikipedia list; years only."
   },
   {
+    "id": "jose-antonio-morales-1927",
+    "firstName": "José Antonio",
+    "lastName": "Morales",
+    "born": "1927",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of argentinos-juniors from 3 de octubre de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 3 de octubre de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1927: placeholder (D30). [RP-ARG65M2 José Antonio Morales]"
+  },
+  {
     "id": "jose-arregui-1916",
     "firstName": "José",
     "lastName": "Arregui",
@@ -11823,6 +11917,18 @@
     "notes": "Director tecnico of rosario-central in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José D'Amico', 26/04/1964 to 20/06/1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Jos%C3%A9_D'Amico), which lists him as this club's coach in 1965; José D'Amico, born 11 March 1914, Buenos Aires. Id year corrected from the placeholder (jose-damico-1911)."
   },
   {
+    "id": "jose-damico-1919",
+    "firstName": "José",
+    "lastName": "D'Amico",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of banfield-athletic-club from 18 de julio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 18 de julio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 José D'Amico]"
+  },
+  {
     "id": "jose-diano-1918",
     "firstName": "José",
     "lastName": "Diano",
@@ -11846,19 +11952,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated director tecnico of club-atletico-defensores-unidos 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "jose-fontana-1911",
-    "firstName": "José",
-    "lastName": "Fontana",
-    "born": "1911",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of gimnasia-y-esgrima-la-plata 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
     "generated": true
   },
   {
@@ -12120,6 +12213,18 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "Printed 'José Malleo' in the AFA 1965 first-division line-ups of argentinos-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Jos%C3%A9_Malleo: full name as on the article 'José Malleo', born 1944-01-29 at Rosario, Argentina, position as printed 'delantero', club span quoted 'Argentinos Juniors infobox 1965-1968, clubs table 1965-1969; text \"en cuatro temporadas (1965-1968)\"'. Research note: URL from es Argentinos Juniors category"
+  },
+  {
+    "id": "jose-manuel-garcia-perez-1909",
+    "firstName": "José Manuel García",
+    "lastName": "Pérez",
+    "born": "1909",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of racing-club-avellaneda in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('José Manuel García Pérez', 18 de abril de 1965 to 13 de junio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1909: placeholder (D30)."
   },
   {
     "id": "jose-maria-casullo-1911",
@@ -12394,6 +12499,18 @@
     "notes": "Generated filler for club-deportivo-moron 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 87.3 (START65-02)."
   },
   {
+    "id": "juan-carlos-gimenez-1912",
+    "firstName": "Juan Carlos",
+    "lastName": "Giménez",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of racing-club-avellaneda from 17 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 17 de junio de 1965 to 18 de julio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1912: placeholder (D30). [RP-ARG65M2 Juan Carlos Giménez]"
+  },
+  {
     "id": "juan-carlos-gomez-1937",
     "firstName": "Juan Carlos",
     "lastName": "Gómez",
@@ -12462,6 +12579,18 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "R-177: 1963 South American Championship squad of argentina (club printed 'Argentinos Juniors'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for. ARG65-SQ-LINK: linked to his own article https://es.wikipedia.org/wiki/Juan_Lallana (same name, same full birth date 1938-12-24 on both, same 1965 club); AFA 1965 line-up PDF added; position from the article."
+  },
+  {
+    "id": "juan-carlos-lorenzo-1916",
+    "firstName": "Juan Carlos",
+    "lastName": "Lorenzo",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of san-lorenzo-de-almagro from 4 de julio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 4 de julio de 1965 to 12 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1916: placeholder (D30). [RP-ARG65M2 Juan Carlos Lorenzo]"
   },
   {
     "id": "juan-carlos-mansilla-1944",
@@ -12691,6 +12820,19 @@
     "notes": "Printed 'Juan De Mario' in the AFA 1965 first-division line-ups of club-atletico-lanus (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_De_Mario: full name as on the article 'Juan José De Mario', born 1941-09-29 at Buenos Aires, position as printed 'delantero', club span quoted 'CA Lanús | Argentina | 1964-1969'. Research note: URL from es Anexo list"
   },
   {
+    "id": "juan-jose-pizzuti-1918",
+    "firstName": "Juan José",
+    "lastName": "Pizzuti",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://es.wikipedia.org/wiki/Juan_José_Pizzuti"
+    ],
+    "notes": "Director tecnico of chacarita-juniors in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Juan José Pizzuti', 18 de abril de 1965 to 12 de septiembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1918: placeholder (D30)."
+  },
+  {
     "id": "juan-lombardi-1940",
     "firstName": "Juan",
     "lastName": "Lombardi",
@@ -12857,19 +12999,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for arsenal-de-llavallol-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 32.9 (START65-02)."
-  },
-  {
-    "id": "julio-cesar-caruso-1915",
-    "firstName": "Julio César",
-    "lastName": "Caruso",
-    "born": "1915",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of banfield-athletic-club 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "julio-cesar-colombo-1938",
@@ -14014,6 +14143,18 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "Printed 'Luis Pentrelli' in the AFA 1965 first-division line-ups of racing-club-avellaneda (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Luis_Pentrelli: full name as on the article 'Luis Pentrelli', born unset at Buenos Aires, Argentina, position as printed 'mediocampista ofensivo, wing derecho', club span quoted 'infobox Racing Club (1964-1965)'. The page gives no one birth date (seen: 1932-06-15; 1932-03-17); birth year 1932 is a placeholder (D30). Weaker evidence: weaker: infobox only. Research note: weaker: article body gives no Racing years, only the infobox; birth date conflict inside the page: infobox 15 June 1932, lead 17 March 1932; neither set; URL from es Gimnasia category"
+  },
+  {
+    "id": "luis-raul-cardoso-1919",
+    "firstName": "Luis Raúl",
+    "lastName": "Cardoso",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-atlanta in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Luis Raúl Cardoso', 18 de abril de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1919: placeholder (D30)."
   },
   {
     "id": "luis-sosa-1943",
@@ -15701,19 +15842,6 @@
     "notes": "Generated filler for club-atletico-defensores-de-belgrano 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 51.9 (START65-02)."
   },
   {
-    "id": "nestor-fabian-pereyra-1908",
-    "firstName": "Néstor Fabián",
-    "lastName": "Pereyra",
-    "born": "1908",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of chacarita-juniors 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "nestor-fabian-sequeira-1945",
     "firstName": "Néstor Fabián",
     "lastName": "Sequeira",
@@ -16090,6 +16218,18 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for juventud-de-bernal-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
+  },
+  {
+    "id": "nicolas-palma-1912",
+    "firstName": "Nicolás",
+    "lastName": "Palma",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of san-lorenzo-de-almagro in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Nicolás Palma', 18 de abril de 1965 to 2 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1912: placeholder (D30)."
   },
   {
     "id": "nicolas-rizzo-1939",
@@ -18046,19 +18186,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for newells-old-boys 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 86.1 (START65-02)."
-  },
-  {
-    "id": "pascual-marino-1925",
-    "firstName": "Pascual",
-    "lastName": "Marino",
-    "born": "1925",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of platense 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "pascual-mena-1939",
@@ -20575,6 +20702,18 @@
     "notes": "R-179: 1966 World Cup squad of Argentina (shirt 4), club as printed 'Racing Club'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
+    "id": "roberto-resquin-1919",
+    "firstName": "Roberto",
+    "lastName": "Resquín",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of san-lorenzo-de-almagro from 9 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 9 de mayo de 1965 to 27 de junio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 Roberto Resquín]"
+  },
+  {
     "id": "roberto-reynoso-1938",
     "firstName": "Roberto",
     "lastName": "Reynoso",
@@ -21652,19 +21791,6 @@
     "notes": "Generated filler for club-atletico-defensores-unidos 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
-    "id": "ruben-pereyra-1923",
-    "firstName": "Rubén",
-    "lastName": "Pereyra",
-    "born": "1923",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-huracan 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "ruben-sosa-1936",
     "firstName": "Rubén",
     "lastName": "Sosa",
@@ -22690,19 +22816,6 @@
     "notes": "Generated filler for central-cordoba-rosario 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 41.8 (START65-02)."
   },
   {
-    "id": "ubaldo-ledesma-1914",
-    "firstName": "Ubaldo",
-    "lastName": "Ledesma",
-    "born": "1914",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of newells-old-boys 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "ubaldo-lucero-1939",
     "firstName": "Ubaldo",
     "lastName": "Lucero",
@@ -22937,6 +23050,18 @@
     "notes": "Generated filler for atlas-buenos-aires-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
+    "id": "vicente-de-la-mata-1914",
+    "firstName": "Vicente De la",
+    "lastName": "Mata",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-independiente from 18 de julio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 18 de julio de 1965 to 12 de septiembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1914: placeholder (D30). [RP-ARG65M2 Vicente De la Mata]"
+  },
+  {
     "id": "vicente-de-la-mata-1944",
     "firstName": "Vicente",
     "lastName": "de la Mata",
@@ -23015,19 +23140,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated president of the comision directiva of club-atletico-san-telmo 1965 (ARG65-03, D30): not a real man; RP-17b prints no Argentine presidents. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "vicente-ledesma-1918",
-    "firstName": "Vicente",
-    "lastName": "Ledesma",
-    "born": "1918",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-atlanta 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
     "generated": true
   },
   {

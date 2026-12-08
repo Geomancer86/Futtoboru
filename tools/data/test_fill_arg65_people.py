@@ -51,15 +51,15 @@ def test_placeholder_markers():
 def test_sourced_dts_kept_and_1966_only_men_not_used():
     clubs, setup, people, _g = _state()
     src = fp.manager_choice(fp.PROPOSED, set(clubs))
-    assert len(src) == 8  # MGR65-DATA: Boca (Deambrossi), Rosario Central (D'Amico), Ferro (Dellacha) + 5 single-name clubs
+    assert len(src) == 17  # MGR65-DATA: 8 (Boca, Rosario Central, Ferro + 5 single-name clubs) + 9 AFA round-1 men (MGR65-DATA2)
     for c, row in src.items():
         m = people[setup[c]["manager"]]
         assert setup[c]["managerSource"]["kind"] == "sourced"
-        assert f"{m['firstName']} {m['lastName']}" == row["nameAsPrinted"]
+        assert f"{m['firstName']} {m['lastName']}" == " ".join(fp.split_name(row["nameAsPrinted"])[0].split() + [fp.split_name(row["nameAsPrinted"])[1]])
         assert "generated" not in m
-    for c in ("san-lorenzo-de-almagro", "racing-club-avellaneda", "newells-old-boys"):  # several undated 1965 men: conflict
-        assert setup[c]["managerSource"]["kind"] == "generated"
-    assert sum(1 for r in setup.values() if r["managerSource"]["kind"] == "generated") == 74
+    for c in ("san-lorenzo-de-almagro", "racing-club-avellaneda", "newells-old-boys"):  # RP-65M conflict, now the AFA round-1 man
+        assert setup[c]["managerSource"]["kind"] == "sourced"
+    assert sum(1 for r in setup.values() if r["managerSource"]["kind"] == "generated") == 65
 
 
 def test_in_post_at_start_dated_and_year_rows():
@@ -355,3 +355,67 @@ def test_birth_upgrade_overlap_linked_man_and_taken_id(tmp_path):
     (st / "people.json").write_text(json.dumps(_read(st / "people.json") + [other]), encoding="utf-8")
     rep = fp.apply_squad_men(st)  # tied by an exact overlap id, not by the name; the year-id is taken: -2
     assert [u[2] for u in rep["upgraded"]] == ["pepe-gomez-1939-2"]
+
+
+# ---- MGR65-DATA2: the AFA chronicle's DT per round (RP-ARG65M2) -> start men + dated staff anchors
+def _row(club, name, frm, to, note=""):
+    return {"club": club, "nameAsPrinted": name, "from": frm, "to": to, "source": ["https://x"], "note": note}
+
+
+def test_m2_rules_two_rounds_anchored_one_round_in_notes_doval_skipped():
+    assert fp.is_caretaker(_row("c", "A", "25 de mayo de 1965", "25 de mayo de 1965"))
+    assert fp.is_caretaker(_row("c", "A", "25 de mayo de 1965", "12 de septiembre de 1965", "Two printed matches, not a continuous spell"))
+    assert not fp.is_caretaker(_row("c", "A", "17 de junio de 1965", "18 de julio de 1965"))
+    assert fp.names_two_men(_row("argentinos-juniors", "Doval (Francisco Doval, Florencio Doval)", fp.ROUND1, "26 de septiembre de 1965"))
+    assert fp.split_name('Alejandro "Jim López" Galán') == ("Alejandro", "Galán")
+
+
+def test_m2_start_men_and_anchors_in_the_real_pack():
+    men = fp.start_men_65m2(clubs=None)
+    assert men["racing-club-avellaneda"]["nameAsPrinted"] == "José Manuel García Pérez"
+    assert "argentinos-juniors" not in men  # Doval skipped: the club keeps its manager
+    anchors = _read(fp.ANCHORS_65)
+    by_club = {}
+    for a in anchors:
+        by_club.setdefault(a["club"], []).append(a)
+    racing = by_club["racing-club-avellaneda"]
+    assert [(a["date"], a["incomingName"]) for a in racing] == [("1965-06-17", "Juan Carlos Giménez"), ("1965-09-19", "Juan José Pizzuti")]
+    # one-round or broken stints have no anchor of their own, only a line in the notes
+    names = {a["incomingName"] for a in anchors}
+    for caretaker in ("Remigio Iriondo", "Raúl Oscar Belén", "Italo Morelli", "Juan Montero", "Ricardo Roberto Infante",
+                      "Julio Elías Musimessi", "Jorge Elmer Banki"):
+        assert caretaker not in names
+    assert "Remigio Iriondo" in racing[0]["notes"]
+    assert "Doval" in by_club["argentinos-juniors"][0]["notes"]
+    assert [a["date"] for a in by_club["argentinos-juniors"]] == ["1965-10-03"]
+    # Rosario Central keeps the AFA dates; Independiente's breaks are anchors
+    assert [a["date"] for a in by_club["rosario-central"]] == ["1965-06-27", "1965-09-26"]
+    assert [a["date"] for a in by_club["club-atletico-independiente"]] == ["1965-05-25", "1965-06-13", "1965-07-18", "1965-09-19", "1965-10-17"]
+
+
+def test_m2_anchors_chain_and_same_printed_men_are_one_person():
+    anchors = _read(fp.ANCHORS_65)
+    people = {p["id"] for p in _read(fp.STAGING / "people.json")}
+    setup = {r["club"]: r["manager"] for r in _read(fp.STAGING / "proposed" / fp.SETUP)}
+    prev = {}
+    for a in sorted(anchors, key=lambda a: (a["club"], a["date"])):
+        if a["club"] in prev:
+            assert a["outgoing"] == prev[a["club"]], a["id"]
+        elif a["club"] in setup:
+            assert a["outgoing"] == setup[a["club"]], a["id"]
+        assert a["incoming"] in people, a["id"]
+        prev[a["club"]] = a["incoming"]
+    pizz = {a["incoming"] for a in anchors if a["incomingName"] == "Juan José Pizzuti"}
+    assert pizz == {setup["chacarita-juniors"]}  # Racing's incoming man is Chacarita's man of round 1
+    acosta = [a["incoming"] for a in anchors if a["incomingName"] == "Benicio José Acosta"]
+    assert acosta == [setup["banfield-athletic-club"]]
+    damico = [a["incoming"] for a in anchors if a["incomingName"] == "José D'Amico"]
+    assert damico and damico[0] != setup["rosario-central"]  # no name + year link to Rosario Central's D'Amico
+
+
+def test_m2_apply_staff_anchors_is_idempotent(tmp_path):
+    out = tmp_path / "anchors.json"
+    out.write_text(fp.ANCHORS_65.read_text(encoding="utf-8"), encoding="utf-8")
+    again = fp.apply_staff_anchors(write=False, anchors_path=out)
+    assert again["new_people"] == []
+    assert [a["id"] for a in again["anchors"]] == [a["id"] for a in _read(fp.ANCHORS_65) if a["club"] != "boca-juniors"]

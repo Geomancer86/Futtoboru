@@ -108,6 +108,14 @@ def check(d: Data, f: dict):
             if not hit:
                 return f"no staff anchor {f['person']} -> {nxt['person']} on {nxt['date']}"
         return None
+    if k == "staff_anchor":  # MGR65-DATA2: a dated manager change in staff/anchors.json whose incoming man has this name
+        for a in d.anchors:
+            if a.get("club") == f["club"] and a.get("date") == f["date"]:
+                p = d.people.get(a.get("incoming"), {})
+                if p.get("lastName") == f["last"] and p.get("firstName") == f["first"]:
+                    return None
+                return f"the {f['date']} anchor brings in {p.get('firstName')} {p.get('lastName')}"
+        return f"no staff anchor of {f['club']} on {f['date']}"
     return f"unknown fact kind {k}"
 
 

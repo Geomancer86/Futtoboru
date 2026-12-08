@@ -38,13 +38,15 @@
     "band": 1,
     "percentileWorld": 83.5,
     "currency": "ars-mn",
-    "manager": "julio-cesar-caruso-1915",
+    "manager": "benicio-jose-acosta-1914",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "4 de julio de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
     "president": "fermin-ayala-1922",
     "presidentSource": {
@@ -108,13 +110,16 @@
     "band": 2,
     "percentileWorld": 62.0,
     "currency": "ars-mn",
-    "manager": "nestor-fabian-pereyra-1908",
+    "manager": "juan-jose-pizzuti-1918",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "12 de septiembre de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+        "https://es.wikipedia.org/wiki/Juan_José_Pizzuti"
+      ],
+      "confidence": "probable"
     },
     "president": "bartolome-pellegrini-1900",
     "presidentSource": {
@@ -142,13 +147,15 @@
     "band": 2,
     "percentileWorld": 74.7,
     "currency": "ars-mn",
-    "manager": "vicente-ledesma-1918",
+    "manager": "luis-raul-cardoso-1919",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "19 de diciembre de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
     "president": "raul-alberto-costa-1901",
     "presidentSource": {
@@ -176,13 +183,15 @@
     "band": 1,
     "percentileWorld": 75.9,
     "currency": "ars-mn",
-    "manager": "ruben-pereyra-1923",
+    "manager": "ernesto-bernardo-cucchiaroni-1915",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "10 de octubre de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
     "president": "atilio-barrionuevo-1912",
     "presidentSource": {
@@ -356,13 +365,15 @@
     "band": 2,
     "percentileWorld": 63.3,
     "currency": "ars-mn",
-    "manager": "jose-fontana-1911",
+    "manager": "alejandro-galan-1907",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "25 de mayo de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
     "president": "anibal-ernesto-zarate-1901",
     "presidentSource": {
@@ -390,13 +401,15 @@
     "band": 1,
     "percentileWorld": 86.1,
     "currency": "ars-mn",
-    "manager": "ubaldo-ledesma-1914",
+    "manager": "geronimo-diaz-1924",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "25 de mayo de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
     "president": "walter-castro-1912",
     "presidentSource": {
@@ -424,13 +437,15 @@
     "band": 1,
     "percentileWorld": 94.9,
     "currency": "ars-mn",
-    "manager": "pascual-marino-1925",
+    "manager": "antonio-faldutti-1926",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "19 de diciembre de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
     "president": "juan-carlos-montenegro-1918",
     "presidentSource": {
@@ -458,13 +473,15 @@
     "band": 1,
     "percentileWorld": 96.2,
     "currency": "ars-mn",
-    "manager": "gabriel-pontoni-1925",
+    "manager": "jose-manuel-garcia-perez-1909",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "13 de junio de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
     "president": "santiago-saccol-1899",
     "presidentSource": {
@@ -566,13 +583,15 @@
     "band": 1,
     "percentileWorld": 88.6,
     "currency": "ars-mn",
-    "manager": "hector-morales-1913",
+    "manager": "nicolas-palma-1912",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "18 de abril de 1965",
+      "to": "2 de mayo de 1965",
       "sources": [
-        "https://www.rsssf.org/tablesa/arg65.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      ],
+      "confidence": "single-source"
     },
     "president": "ricardo-soriva-1922",
     "presidentSource": {
