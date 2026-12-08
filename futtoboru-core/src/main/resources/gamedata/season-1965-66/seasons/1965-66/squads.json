@@ -7832,22 +7832,14 @@
       "ian-young-1943",
       "jim-craig-1943-2",
       "bertie-auld-1938-2",
-      "ian-brand-1935",
-      "kai-smith-1943",
+      "john-fallon-1940-2",
+      "willie-oneill-1940-2",
       "sandy-wilson-1944",
       "johnny-knox-1935",
       "bob-miller-1936"
     ],
     "notes": "RP-07: membership only, from the StatsCrew 1965-66 roster page https://www.statscrew.com/worldfootball/roster/t-CELFC815/y-1965 (roster of the club's season; the page lists only part of the squad and prints no appearances; the stats page of the club is empty). Men without a printed birth date are not staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1918-19; replace when research finds the ground for this season. (START65-05 ground) SQ6566-DATA: men found by RP-H07/H07b/H08/H08b replace generated fillers. ARG65-04: balance 36600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 28200 gbp is a placeholder (D30): estimate: wage bill x 0.420, the Scotland Division 1 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 546 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.841, Scotland Division 1's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
-      "ian-brand-1935": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "kai-smith-1943": {
-        "position": "centre-half",
-        "source": "placeholder"
-      },
       "sandy-wilson-1944": {
         "position": "centre-forward",
         "source": "placeholder"
@@ -7867,6 +7859,14 @@
       "bertie-auld-1938-2": {
         "position": "inside-left",
         "source": "https://en.wikipedia.org/wiki/Bertie_Auld"
+      },
+      "john-fallon-1940-2": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/John_Fallon_(footballer)"
+      },
+      "willie-oneill-1940-2": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Willie_O'Neill_(footballer,_born_1940)"
       },
       "stevie-chalmers-1935": {
         "position": "forward",
@@ -7905,33 +7905,23 @@
         "source": "placeholder"
       },
       "bobby-lennox-1943": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "billy-mcneill-1940": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "bobby-murdoch-1944": {
+      "billy-mcneill-1940": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "ian-young-1943": {
+      "bobby-murdoch-1944": {
         "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ian-young-1943": {
+        "position": "half-back",
         "source": "placeholder"
       }
     },
     "ratings": {
-      "ian-brand-1935": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
-      "kai-smith-1943": {
-        "tier": 5,
-        "roles": [],
-        "source": "generated START65-02: banded by club strength percentile (RP-14)"
-      },
       "sandy-wilson-1944": {
         "tier": 5,
         "roles": [],
