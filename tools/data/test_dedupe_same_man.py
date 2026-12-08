@@ -36,7 +36,7 @@ WIKIDATA = "R-178: birth 1934-01-24 from Wikidata (footballer, club in his Wikid
 
 
 def _base(other_notes=WIKIDATA, **other_kw):
-    return [_p("bob-cox-1934-2", "Bob", "Cox", "1934-01-24", "SQ6566 {SQ6566 dundee Bob Cox}"),
+    return [_p("bob-cox-1934-2", "Bob", "Cox", "1934-01-24", "SQ6566 {SQ6566 dundee Bob Cox}", sources=("https://en.wikipedia.org/wiki/Bob_Cox",)),
             _p("bob-cox-1934", "Bob", "Cox", "1934-01-24", other_notes, **other_kw),
             _p("filler-1940", "Fi", "Ller", "1940-01-01", "", "placeholder", generated=True)]
 
@@ -95,7 +95,7 @@ def test_two_candidate_records_are_not_linked(tmp_path):
 
 
 def test_two_squad_men_for_one_record_are_not_linked(tmp_path):
-    people = _base() + [_p("bob-cox-1934-9", "Bob", "Cox", "1934-01-24", "")]
+    people = _base() + [_p("bob-cox-1934-9", "Bob", "Cox", "1934-01-24", "", sources=("https://en.wikipedia.org/wiki/Bob_Cox",))]
     st = _staging(tmp_path, people)
     sq_path = st / "seasons" / "1965-66" / "squads.json"
     rows = json.loads(sq_path.read_text(encoding="utf-8"))
@@ -111,6 +111,17 @@ def test_different_name_is_not_linked_and_printed_forms_are_noted(tmp_path):
     assert dm.name_match({"firstName": "Dave", "lastName": "Clements"}, {"firstName": "David", "lastName": "Clements"}) == "variant"
     assert dm.name_match({"firstName": "Hugh", "lastName": "McIlmoyle"}, {"firstName": "Hughie", "lastName": "McIlmoyle"}) == "variant"
     assert dm.name_match({"firstName": "Raúl", "lastName": "Savoy"}, {"firstName": "Raul", "lastName": "Savoy"}) == "same"
+
+
+def test_link_needs_the_squad_mans_own_article_and_cites_it_first(tmp_path):
+    people = _base()
+    people[0]["sources"] = ["docs/data/staging/proposed/squads_x.json"]
+    rep = dm.apply(_staging(tmp_path / "a", people))
+    assert rep["linked"] == [] and "(d)" in rep["near"][0][2]
+    st = _staging(tmp_path / "b", _base(sources=("https://www.wikidata.org/wiki/Q1",)))
+    dm.apply(st)
+    k = {p["id"]: p for p in json.loads((st / "people.json").read_text(encoding="utf-8"))}["bob-cox-1934"]
+    assert k["sources"][0] == "https://en.wikipedia.org/wiki/Bob_Cox" and "legacy provenance" in k["notes"]
 
 
 def test_named_clubs_of_the_wikidata_remark():

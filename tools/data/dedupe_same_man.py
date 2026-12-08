@@ -3,13 +3,15 @@
     python tools/data/dedupe_same_man.py [--dry-run]
 
 Rule (all five, else a near-miss that is listed, never linked):
-  (a) the other record has no club of its own: it stands in no squad of any staged season (this club's or another's) and in no
-      staff or officials file, has no `club` field, and the only club its notes name (the Wikidata club-list remark, not a
-      placement) is the squad man's own club; a record with any other club is never linked;
+  (a) the kept (older) record has no club, or only the SAME club as the squad man (named in its notes/sources, the Wikidata
+      club-list remark, not a placement), and stands in no squad (any staged season) and in no staff or officials file and has
+      no `club` field; a record with any other club is never linked;
   (b) the same name, accent-folded (first and last name; a first name that is the start of the other, Dave/David, Hugh/Hughie,
       counts as a printed form and is noted);
   (c) the SAME full birth date (YYYY-MM-DD) on both;
-  (d) both births sourced: confidence is not placeholder/generated, no generated flag, each record has a source;
+  (d) the link rests on the squad man's OWN sourced birth (his article, or the RP-H07/RP-H08 proposal row's bornSource) agreeing
+      with the old record's full date; the old record's Wikidata birth is legacy provenance only, never the evidence. Neither
+      record is placeholder/generated;
   (e) exactly ONE candidate: one other record matches the squad man, and no second squad man matches that record.
 The OLDER staged record (the other one) is kept; the squad man's id becomes the alias: squads, positions, ratings and moves are
 re-keyed, sources and notes merged, the merge recorded as an applied row of proposed/dedupe.json (the pack build writes the alias
@@ -100,7 +102,7 @@ def membership(staging: Path) -> dict:
     return mem
 
 
-def evaluate(people: dict, squadmen: dict, mem: dict, clubs: dict) -> tuple:
+def evaluate(people: dict, squadmen: dict, mem: dict, clubs: dict, article=None) -> tuple:
     """(links, near_misses). `squadmen`: id -> (season, club). links: (keep, drop, why-note); near_misses: (squad man, other, failing, why)."""
     by_key: dict = {}
     for p in people.values():
@@ -130,6 +132,8 @@ def evaluate(people: dict, squadmen: dict, mem: dict, clubs: dict) -> tuple:
                 fails.append("(a) other record has a club: " + ", ".join(dict.fromkeys(other)))
             if not (sourced(p) and sourced(o)):
                 fails.append("(d) a birth is not sourced")
+            elif article is not None and not article(p):
+                fails.append("(d) the squad man's own birth has no article or proposal-row source")
             if fails:
                 near.append((m, o["id"], "; ".join(fails), nm))
             else:
@@ -159,15 +163,21 @@ def _clubs(staging: Path) -> dict:
     return out
 
 
-def _born_urls(staging: Path, drop: dict) -> list:
-    """The article URL a squad-man proposal row printed for the birth (bornSource, text before the first space)."""
-    out = []
+def article_url(staging: Path, drop: dict):
+    """The squad man's OWN birth source: the bornSource URL of his RP-H07/H08 proposal row, else a source of his own record that is an
+    article (http, not Wikidata, not a season page or list) naming his surname; None when he has none."""
     for f in sorted((staging / "proposed").glob("squads_1965-66_RP-H0*.json")):
         t = f.read_text(encoding="utf-8")
-        for m in re.finditer(r'"printed":\s*"([^"]+)",[^{}]*?"bornSource":\s*"(https?://\S+)', t):
-            if m.group(1) == f"{drop['firstName']} {drop['lastName']}" and m.group(2) not in out:
-                out.append(m.group(2))
-    return out
+        for m in re.finditer(r'"printed":\s*"([^"]+)",[^{}]*?"bornSource":\s*"(https?://[^\s"]+)', t):
+            if m.group(1) == f"{drop['firstName']} {drop['lastName']}":
+                return m.group(2)
+    last = re.sub(r"[^a-z]", "", fold(drop["lastName"]))
+    for u in drop.get("sources", []):
+        low = u.lower()
+        if low.startswith("http") and "wikidata" not in low and "season" not in low and "list_of" not in low \
+                and last in re.sub(r"[^a-z]", "", unicodedata.normalize("NFKD", u).encode("ascii", "ignore").decode().lower()):
+            return u
+    return None
 
 
 def apply(staging: Path = STAGING, write: bool = True) -> dict:
@@ -176,7 +186,7 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
     paths = {s: staging / "seasons" / s / "squads.json" for s in SEASONS if (staging / "seasons" / s / "squads.json").exists()}
     squads = {s: _read(p) for s, p in paths.items()}
     squadmen = {m: (s, r["club"]) for s, rows in squads.items() for r in rows for m in r["players"]}
-    links, near = evaluate(people, squadmen, membership(staging), _clubs(staging))
+    links, near = evaluate(people, squadmen, membership(staging), _clubs(staging), lambda p: article_url(staging, p))
     dpath = staging / "proposed" / "dedupe.json"
     entries = _read(dpath)
     done = []
@@ -184,13 +194,14 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
         if drop not in people or keep not in people:
             continue
         k, d = people[keep], people.pop(drop)
-        for s in list(d.get("sources", [])) + _born_urls(staging, d):
-            if s not in k["sources"]:
-                k["sources"].append(s)
+        art = article_url(staging, d)
+        legacy = [u for u in k["sources"] if u != art]
+        k["sources"] = [art] + legacy + [u for u in d.get("sources", []) if u != art and u not in legacy]
         club = squadmen[drop][1]
         form = f" (names differ in print: '{d['firstName']}' / '{k['firstName']}', same surname)" if nm == "variant" else ""
         k["notes"] = (k.get("notes", "") + f" {TAG}: merged the same man {drop} (placed at {club} in {squadmen[drop][0]}): same name{form}, "
-                      f"same full birth date {k['born']}, both births sourced, this record had no other club. {d.get('notes', '')}").strip()
+                      f"same full birth date {k['born']}. Birth source: {art} (the squad man's own sourced birth); the Wikidata birth and the other sources "
+                      f"of this record are legacy provenance only. {d.get('notes', '')}").strip()
         for rows in squads.values():
             for sq in rows:
                 if drop in sq["players"]:
@@ -202,9 +213,10 @@ def apply(staging: Path = STAGING, write: bool = True) -> dict:
                 for mv in sq.get("moves", []):
                     if mv.get("person") == drop:
                         mv["person"] = keep
-        entries.append({"keep": keep, "drop": drop, "confidence": "certain", "sources": list(d.get("sources", [])),
-                        "notes": f"{TAG}: same man ({nm} name, same full birth date {k['born']}, both sourced; the kept record had no other club); "
-                                 f"the squad man's record merged into the older one.", "applied": True})
+        entries.append({"keep": keep, "drop": drop, "confidence": "certain", "sources": [art],
+                        "notes": f"{TAG}: same man ({nm} name, same full birth date {k['born']}); the link rests on the squad man's own sourced birth, {art}, "
+                                 f"agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only "
+                                 f"{club}, in no squad/staff/officials file; the squad man's record merged into the older one.", "applied": True})
         done.append((keep, drop))
     if write and done:
         st.write_people(staging / "people.json", [people[p["id"]] for p in people_list if p["id"] in people])
