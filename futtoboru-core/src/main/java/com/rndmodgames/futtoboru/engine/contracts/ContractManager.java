@@ -1823,13 +1823,14 @@ public class ContractManager {
     }
 
     /**
-     * WAGE-NOCAP-SCO: "scotland" for a club of a league on Scotland's calendar (the Scottish League and its Second
-     * Division: Chester Report 1968 para 185, no maximum wage ever), else null. A club outside every league (a
-     * non-League side, English or Scottish) keeps the band of its standing. AI clubs alike (D31).
+     * WAGE-NOCAP-SCO: the country of the club's league (a Scottish League club: "scotland", Chester Report 1968 para
+     * 185, no maximum wage ever), else null. {@link ContractBand#forStanding(List, String, String, String)} reads a
+     * band carrying that country only when the season's data gives one (D80: which countries have their own bands is
+     * data), else the common band. A club outside every league keeps the band of its standing. AI clubs alike (D31).
      */
     static String bandCountry(SaveGame g, Club club) {
         com.rndmodgames.futtoboru.data.League l = com.rndmodgames.futtoboru.engine.season.Leagues.of(g, club);
-        return l != null && "scotland".equals(l.getCountryDataId()) ? "scotland" : null;
+        return l != null ? l.getCountryDataId() : null;
     }
 
     /**

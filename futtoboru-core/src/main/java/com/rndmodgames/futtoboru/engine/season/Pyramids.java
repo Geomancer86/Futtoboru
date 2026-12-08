@@ -23,7 +23,7 @@ public final class Pyramids {
     /** One pyramid's divisions by level, and its feeders. */
     record Pyramid(String id, Map<String, Integer> levels, List<String> tops, List<String> feeders,
             List<PyramidSeason.Link> links, Map<String, PyramidSeason.Formation> formations,
-            List<PyramidSeason.Lapse> lapses) {
+            List<PyramidSeason.Lapse> lapses, boolean movesByTable) {
     }
 
     private static GameData cachedFor;
@@ -90,7 +90,8 @@ public final class Pyramids {
                 links.add(PyramidSeason.Link.parse(ln)); // C2-07
             }
             out.put(r.id(), new Pyramid(r.id(), levels, tops, feeders != null ? feeders : List.of(),
-                    List.copyOf(links), formations, List.copyOf(lapses)));
+                    List.copyOf(links), formations, List.copyOf(lapses), r.raw("movesByTable") != null
+                            && r.raw("movesByTable").asBoolean()));
         }
         return out;
     }
@@ -168,6 +169,15 @@ public final class Pyramids {
     public static List<PyramidSeason.Link> dataLinks(String pyramidId) {
         Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
         return p != null ? p.links() : List.of();
+    }
+
+    /**
+     * ER66-06c (D80): true when the pyramid's data says its automatic links move clubs by the final table even where
+     * a down link exists ({@code movesByTable}: Argentina's AFA), so no vote is held; false otherwise or unknown
+     */
+    public static boolean movesByTable(String pyramidId) {
+        Pyramid p = pyramidId != null ? all().get(pyramidId) : null;
+        return p != null && p.movesByTable();
     }
 
     /** LD-13: the ids of the loaded pyramids, in data order */

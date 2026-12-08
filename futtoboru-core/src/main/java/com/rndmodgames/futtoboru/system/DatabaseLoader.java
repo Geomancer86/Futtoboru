@@ -2205,11 +2205,11 @@ public class DatabaseLoader {
                     getContractBands(startYear), club.getDataId(), leagueClubs.contains(club.getDataId()));
             // the club's money (economy, starting balance) stays that of its standing, whatever band its wages read
             String economyStanding = band.getStanding();
-            // WAGE-NOCAP-SCO: a club of a Scottish league starts on the Scottish band (same as ContractManager.bandOf)
-            if (leagueClubs.contains(club.getDataId()) && club.getCountry() != null
-                    && "scotland".equals(club.getCountry().getDataId())) {
+            // WAGE-NOCAP-SCO: a League club starts on its country's own band when the data gives one (a Scottish
+            // League club: the Scottish band; same as ContractManager.bandOf), else the common band (D80: data only)
+            if (leagueClubs.contains(club.getDataId()) && club.getCountry() != null) {
                 band = com.rndmodgames.futtoboru.data.ContractBand.forStanding(getContractBands(startYear),
-                        club.getDataId(), band.getStanding(), "scotland");
+                        club.getDataId(), band.getStanding(), club.getCountry().getDataId());
             }
             // WAGE-NOCAP: a band with no maximum starts on the wage band of an ordinary League club (the bill fits it)
             band = com.rndmodgames.futtoboru.engine.contracts.UncappedWages.resolve(band, "middling",

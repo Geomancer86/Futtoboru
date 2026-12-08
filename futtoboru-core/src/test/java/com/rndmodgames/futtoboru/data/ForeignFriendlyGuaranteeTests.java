@@ -5,13 +5,25 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.math.BigDecimal;
 
+import java.util.Map;
+
+import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.engine.temporal.FriendlyReach;
 
 /**
  * ECO65-PH3 (RP-31e): a foreign side's guarantee at a Division 3 home club is Exeter City's printed 650 pounds, a Division 1
  * club's is larger, a home-nations visitor takes a share of it, and a club without its own figure keeps the standing's row.
  */
 class ForeignFriendlyGuaranteeTests {
+
+    /** the data's friendlyReach groups (countries.json), as DatabaseLoader installs them */
+    @BeforeAll
+    static void groups() {
+        FriendlyReach.install(Map.of("england", "british-isles", "scotland", "british-isles", "wales", "british-isles",
+                "ireland", "british-isles", "republic-of-ireland", "british-isles"));
+    }
 
     private static ClubEconomy row() {
         ClubEconomy e = new ClubEconomy();

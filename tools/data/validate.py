@@ -338,6 +338,7 @@ SPECS = {
                 "southernHemisphere": ("bool", False),
                 # FIX-ARG-MATCHDAY: clubs of countries in one group are within reach of a friendly (FriendlyReach)
                 "friendlyReach": ("str", False),
+                "namesFrom": ("ref:country", False),  # ENG65-POOLS (D80): whose name pool its men take
                 # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
                 # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
                 "currencySymbol": ("str", False), "currencyCode": ("str", False),
@@ -956,6 +957,7 @@ SPECS.update({
     "pyramid": {"id": ("str", True), "name": ("str", False), "body": ("str", True), "country": ("ref:country", True),
                 "levels": ("list:pyramid_level", True), "links": ("list:pyramid_link", False),
                 "feeders": ("strs", False), "lapses": ("list:division_lapse", False),
+                "movesByTable": ("bool", False),  # ER66-06c (D80): auto links move clubs by the table, no votes
                 "sources": ("strs", True), "confidence": ("enum:data_confidence", True), "notes": ("str", False)},
     "pyramid_level": {**_DATED, "level": ("int", True), "divisions": ("refs:competition", True),
                       "formedBy": ("obj:division_formation", False), "notes": ("str", False)},

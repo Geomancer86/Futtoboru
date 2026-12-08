@@ -556,14 +556,11 @@ public final class CandidatePools {
     }
 
     /**
-     * ENG65-POOLS: a country whose men take another country's name pool: the Republic of Ireland's men take the
-     * Irish pool (it has none of its own).
+     * ENG65-POOLS: the country whose name pool a man of {@code heritage} draws from: a country with none of its own
+     * takes the one its data names ({@code namesFrom}: the Republic of Ireland's men take the Irish pool; D80).
      */
-    static final Map<String, String> NAME_POOL_OF = Map.of("republic-of-ireland", "ireland");
-
-    /** @return the country whose name pool a man of {@code heritage} draws from */
     static String nameCountryOf(String heritage) {
-        return NAME_POOL_OF.getOrDefault(heritage, heritage);
+        return com.rndmodgames.futtoboru.engine.country.CountryContext.namesFrom(heritage);
     }
 
     /** ENG65-POOLS: a native-born man's family heritage at the region's community shares, else his birth country's. */
