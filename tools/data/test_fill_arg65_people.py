@@ -55,6 +55,8 @@ def test_sourced_dts_kept_and_1966_only_men_not_used():
     for c, row in src.items():
         m = people[setup[c]["manager"]]
         assert setup[c]["managerSource"]["kind"] == "sourced"
+        if "VERIFY-STAFF65b: also the director tecnico" in m["notes"]:  # linked to his staged record: that record's name
+            continue
         assert f"{m['firstName']} {m['lastName']}" == " ".join(fp.split_name(row["nameAsPrinted"])[0].split() + [fp.split_name(row["nameAsPrinted"])[1]])
         assert "generated" not in m
     for c in ("san-lorenzo-de-almagro", "racing-club-avellaneda", "newells-old-boys"):  # RP-65M conflict, now the AFA round-1 man
@@ -419,3 +421,26 @@ def test_m2_apply_staff_anchors_is_idempotent(tmp_path):
     again = fp.apply_staff_anchors(write=False, anchors_path=out)
     assert again["new_people"] == []
     assert [a["id"] for a in again["anchors"]] == [a["id"] for a in _read(fp.ANCHORS_65) if a["club"] != "boca-juniors"]
+
+
+def test_verify_staff65b_manager_identities():
+    """Every seeded AFA manager is confirmed on his own article (full birth), linked to his staged record, or kept as an
+    unconfirmed placeholder whose id carries no year (`-u`); nothing embeds a seeded year as if sourced."""
+    _c, setup, people, _g = _state()
+    pack = {p["id"]: p for p in _read(PACK / "people.json")}
+    aliases = _read(PACK / "aliases.json")["person"]
+    for s in fp.MANAGER_IDENTITIES:
+        assert s["old"] not in people and s["old"] not in pack  # renamed or merged away
+        new = aliases[s["old"]]
+        assert new in people and new in pack
+        p = pack[new]
+        if s["do"] == "confirm":
+            assert p["born"] == s["born"] and p["confidence"] == "unverified" and new.endswith(s["born"][:4])
+        elif s["do"] == "link":
+            assert s["article"] in p["sources"] and "[RP-ARG65M2 " in p["notes"]
+        else:
+            assert new.endswith("-u") and p["confidence"] == "placeholder" and "NOT confirmed" in p["notes"]
+    anchors = _read(fp.ANCHORS_65)
+    used = {a[k] for a in anchors for k in ("outgoing", "incoming")} | {r["manager"] for r in setup.values()}
+    assert used <= set(pack) | set(people)
+    assert fp.apply_manager_identities(write=False)["done"] == []  # a second run changes nothing

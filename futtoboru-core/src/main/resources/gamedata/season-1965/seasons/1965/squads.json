@@ -112,7 +112,7 @@
     "balance": 11635000,
     "wageBill": 33935000,
     "socios": 58200,
-    "manager": "manuel-giudice-1919",
+    "manager": "manuel-giudice-1917",
     "president": "herminio-sande-1922",
     "fame": {
       "roberto-ferreiro-1935": {
@@ -522,7 +522,7 @@
     "balance": 12179000,
     "wageBill": 35520000,
     "socios": 60900,
-    "manager": "benicio-jose-acosta-1914",
+    "manager": "benicio-jose-acosta-u",
     "president": "fermin-ayala-1922",
     "fame": {
       "oscar-calics-1939": {
@@ -932,7 +932,7 @@
     "balance": 6031000,
     "wageBill": 24124000,
     "socios": 25100,
-    "manager": "juan-jose-pizzuti-1918",
+    "manager": "juan-jose-pizzuti-1927",
     "president": "bartolome-pellegrini-1900"
   },
   {
@@ -1119,7 +1119,7 @@
     "balance": 6367000,
     "wageBill": 25466000,
     "socios": 26500,
-    "manager": "luis-raul-cardoso-1919",
+    "manager": "luis-raul-cardoso-u",
     "president": "raul-alberto-costa-1901"
   },
   {
@@ -1301,7 +1301,7 @@
     "balance": 11141000,
     "wageBill": 32494000,
     "socios": 55700,
-    "manager": "ernesto-bernardo-cucchiaroni-1915",
+    "manager": "ernesto-bernardo-cucchiaroni-u",
     "president": "atilio-barrionuevo-1912",
     "fame": {
       "hector-facundo-1937": {
@@ -2025,7 +2025,7 @@
     "balance": 6570000,
     "wageBill": 26279000,
     "socios": 27400,
-    "manager": "alejandro-galan-1907",
+    "manager": "alejandro-galan-u",
     "president": "anibal-ernesto-zarate-1901"
   },
   {
@@ -2232,7 +2232,7 @@
     "balance": 12529000,
     "wageBill": 36543000,
     "socios": 62600,
-    "manager": "geronimo-diaz-1924",
+    "manager": "geronimo-diaz-u",
     "president": "walter-castro-1912",
     "fame": {
       "raul-belen-1931": {
@@ -2430,7 +2430,7 @@
     "balance": 12263000,
     "wageBill": 35766000,
     "socios": 61300,
-    "manager": "antonio-faldutti-1926",
+    "manager": "antonio-faldutti-u",
     "president": "juan-carlos-montenegro-1918"
   },
   {
@@ -2577,7 +2577,7 @@
     "balance": 12417000,
     "wageBill": 36216000,
     "socios": 62100,
-    "manager": "jose-manuel-garcia-perez-1909",
+    "manager": "jose-garcia-perez-1921",
     "president": "santiago-saccol-1899",
     "fame": {
       "roberto-perfumo-1942": {
@@ -3095,7 +3095,7 @@
     "balance": 12333000,
     "wageBill": 35973000,
     "socios": 61700,
-    "manager": "nicolas-palma-1912",
+    "manager": "nicolas-palma-u",
     "president": "ricardo-soriva-1922",
     "fame": {
       "raul-paez-1937": {

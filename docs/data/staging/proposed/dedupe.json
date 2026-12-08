@@ -20287,5 +20287,205 @@
     ],
     "notes": "DEDUPE65: same man (same name, same full birth date 1947-02-05); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Malcolm_Page_(footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only small-heath, in no squad/staff/officials file; the squad man's record merged into the older one.",
     "applied": true
+  },
+  {
+    "keep": "manuel-giudice-1917",
+    "drop": "manuel-giudice-1919",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Manuel_G%C3%BAdice"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "angel-tulio-zof-1928",
+    "drop": "angel-tulio-zof-1923",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/%C3%81ngel_Tulio_Zof"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (confirm)."
+  },
+  {
+    "keep": "juan-jose-pizzuti-1927",
+    "drop": "juan-jose-pizzuti-1918",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Pizzuti"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man (the SAME es article as the staged record (b. 1927-05-09): Chacarita 1964-65 ('a mediados de 1965 renunció'), Racing from September 1965)."
+  },
+  {
+    "keep": "juan-carlos-lorenzo-1922",
+    "drop": "juan-carlos-lorenzo-1916",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Juan_Carlos_Lorenzo"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man (his es article (b. 1922-10-27) has the 1965 San Lorenzo row (20 matches) and FC Nancy 1952-54 as player; the staged record is the Nancy Coupe de France 1953 man, birth year 1922)."
+  },
+  {
+    "keep": "jose-garcia-perez-1921",
+    "drop": "jose-manuel-garcia-perez-1909",
+    "confidence": "certain",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Garc%C3%ADa_P%C3%A9rez_(futbolista)"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man (es 'José García Pérez (futbolista)' (linked from the Racing Anexo for 1965; Racing player 1938-58, b. 1921-12-03) is the staged Racing man of the 1956 squad, same full date)."
+  },
+  {
+    "keep": "alejandro-galan-u",
+    "drop": "alejandro-galan-1907",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "antonio-faldutti-u",
+    "drop": "antonio-faldutti-1926",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "antonio-mario-imbelloni-u",
+    "drop": "antonio-mario-imbelloni-1908",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "benicio-jose-acosta-u",
+    "drop": "benicio-jose-acosta-1914",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "emilio-baldonedo-u",
+    "drop": "emilio-baldonedo-1908",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "ernesto-bernardo-cucchiaroni-u",
+    "drop": "ernesto-bernardo-cucchiaroni-1915",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "geronimo-diaz-u",
+    "drop": "geronimo-diaz-1924",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "horacio-amable-torres-u",
+    "drop": "horacio-amable-torres-1917",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "jose-antonio-morales-u",
+    "drop": "jose-antonio-morales-1927",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "jose-damico-u",
+    "drop": "jose-damico-1919",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "juan-carlos-gimenez-u",
+    "drop": "juan-carlos-gimenez-1912",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "luis-raul-cardoso-u",
+    "drop": "luis-raul-cardoso-1919",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "nicolas-palma-u",
+    "drop": "nicolas-palma-1912",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "roberto-resquin-u",
+    "drop": "roberto-resquin-1919",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
+  },
+  {
+    "keep": "vicente-de-la-mata-u",
+    "drop": "vicente-de-la-mata-1914",
+    "confidence": "certain",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "applied": true,
+    "notes": "VERIFY-STAFF65b: same man; the seeded birth year in the id was no source (unconfirmed)."
   }
 ]

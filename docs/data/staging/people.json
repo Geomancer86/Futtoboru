@@ -21514,7 +21514,7 @@
     "notes": "R-344: named in the 2025-26 squad table of girona-fc (https://en.wikipedia.org/wiki/2025%E2%80%9326_Girona_FC_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this exact English label had a club list holding the club (or the label matched several men, or none). Country = the nation of the club (nationality not read)."
   },
   {
-    "id": "alejandro-galan-1907",
+    "id": "alejandro-galan-u",
     "firstName": "Alejandro",
     "lastName": "Galán",
     "born": "1907",
@@ -21523,7 +21523,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Alejandro \"Jim López\" Galán', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1907: placeholder (D30)."
+    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Alejandro \"Jim López\" Galán', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1907: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Gimnasia (La Plata)'s 1965 coach); the birth year 1907 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (alejandro-galan-1907 -> -u)."
   },
   {
     "id": "alejandro-garnacho-2004",
@@ -51670,16 +51670,17 @@
     "notes": "R-377: named in the 2025-26 squad table of dynamo-kyiv (https://en.wikipedia.org/wiki/2025%E2%80%9326_FC_Dynamo_Kyiv_season). Birth is a placeholder (1865, Burnley precedent): no Wikidata footballer with this article title or exact English label had a club list holding the club (or two different births, or none). Country = the nation of the club (nationality not read)."
   },
   {
-    "id": "angel-tulio-zof-1923",
+    "id": "angel-tulio-zof-1928",
     "firstName": "Ángel Tulio",
     "lastName": "Zof",
-    "born": "1923",
+    "born": "1928-07-08",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "https://es.wikipedia.org/wiki/%C3%81ngel_Tulio_Zof"
     ],
-    "notes": "Director tecnico of newells-old-boys from 13 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 13 de junio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1923: placeholder (D30). [RP-ARG65M2 Ángel Tulio Zof]"
+    "notes": "Director tecnico of newells-old-boys from 13 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 13 de junio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1923: placeholder (D30). [RP-ARG65M2 Ángel Tulio Zof] VERIFY-STAFF65b: identity checked on his own es.wikipedia article https://es.wikipedia.org/wiki/%C3%81ngel_Tulio_Zof reached by a link; Ángel Tulio Zof, b. 1928-07-08 Rosario; the es article lists Newell's Old Boys (1965-67), debut 13 June 1965 (reached from the Newell's Anexo). Birth 1928-07-08 replaces the seeded placeholder; id year corrected from angel-tulio-zof-1923."
   },
   {
     "id": "angel-uribe-1937",
@@ -56113,7 +56114,7 @@
     "notes": "R-108: named in the es.wikipedia XI / league page for Real Unión 1924; Real Unión 1927 (as printed). No birth read (no unique Wikidata footballer match with his club): 1865 placeholder."
   },
   {
-    "id": "antonio-faldutti-1926",
+    "id": "antonio-faldutti-u",
     "firstName": "Antonio",
     "lastName": "Faldutti",
     "born": "1926",
@@ -56122,7 +56123,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of platense in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Antonio Faldutti', 18 de abril de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1926: placeholder (D30)."
+    "notes": "Director tecnico of platense in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Antonio Faldutti', 18 de abril de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1926: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (the es Independiente Anexo prints a Faldutti for 1966-67 as a red link: no article); the birth year 1926 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (antonio-faldutti-1926 -> -u)."
   },
   {
     "id": "antonio-fayenz-1899",
@@ -56563,7 +56564,7 @@
     "notes": "R-112: 1930 World Cup squad of Peru (DF, club printed 'Tarapacá Ferroviario'). Birth from the en.wikipedia squads page."
   },
   {
-    "id": "antonio-mario-imbelloni-1908",
+    "id": "antonio-mario-imbelloni-u",
     "firstName": "Antonio Mario",
     "lastName": "Imbelloni",
     "born": "1908",
@@ -56572,7 +56573,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of club-atletico-independiente from 25 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 25 de mayo de 1965 to 29 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1908: placeholder (D30). [RP-ARG65M2 Antonio Mario Imbelloni]"
+    "notes": "Director tecnico of club-atletico-independiente from 25 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 25 de mayo de 1965 to 29 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1908: placeholder (D30). [RP-ARG65M2 Antonio Mario Imbelloni] VERIFY-STAFF65b: identity NOT confirmed (not on the es Independiente Anexo, no article reached); the birth year 1908 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (antonio-mario-imbelloni-1908 -> -u)."
   },
   {
     "id": "antonio-marques-sporting-1865",
@@ -77922,7 +77923,7 @@
     "notes": "R-211: birth 1959-06-12 from Wikidata Q817291 (exact English label, footballer, a club of the match in his Wikidata club list: Juventus FC). Country is the nation of his club or national side (nationality not read). Seen at: Juventus 1984-85."
   },
   {
-    "id": "benicio-jose-acosta-1914",
+    "id": "benicio-jose-acosta-u",
     "firstName": "Benicio José",
     "lastName": "Acosta",
     "born": "1914",
@@ -77931,7 +77932,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of banfield-athletic-club in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Benicio José Acosta', 18 de abril de 1965 to 4 de julio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1914: placeholder (D30)."
+    "notes": "Director tecnico of banfield-athletic-club in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Benicio José Acosta', 18 de abril de 1965 to 4 de julio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1914: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (the es 'Benicio Acosta' article lists Banfield 1960-62 and 1964, Chacarita 1963, Tigre in 1965: not Banfield or Chacarita in 1965, so not tied); the birth year 1914 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (benicio-jose-acosta-1914 -> -u)."
   },
   {
     "id": "benie-traore-fc-basel-1865",
@@ -191272,7 +191273,7 @@
     "notes": "Birth not found (1865 placeholder, Burnley precedent). Italian FA president 1907-09."
   },
   {
-    "id": "emilio-baldonedo-1908",
+    "id": "emilio-baldonedo-u",
     "firstName": "Emilio",
     "lastName": "Baldonedo",
     "born": "1908",
@@ -191281,7 +191282,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of club-atletico-huracan from 17 de octubre de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 17 de octubre de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1908: placeholder (D30). [RP-ARG65M2 Emilio Baldonedo]"
+    "notes": "Director tecnico of club-atletico-huracan from 17 de octubre de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 17 de octubre de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1908: placeholder (D30). [RP-ARG65M2 Emilio Baldonedo] VERIFY-STAFF65b: identity NOT confirmed (es 'Emilio Baldonedo' (b. 1916-06-23) names Huracán only for youth divisions, no 1965 spell: not tied); the birth year 1908 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (emilio-baldonedo-1908 -> -u)."
   },
   {
     "id": "emilio-bartolo-firpo-1881",
@@ -199276,7 +199277,7 @@
     "notes": "R-120: 1934 World Cup squad of argentina (club printed 'Defensores de Belgrano'); birth from the en.wikipedia squads page."
   },
   {
-    "id": "ernesto-bernardo-cucchiaroni-1915",
+    "id": "ernesto-bernardo-cucchiaroni-u",
     "firstName": "Ernesto Bernardo",
     "lastName": "Cucchiaroni",
     "born": "1915",
@@ -199285,7 +199286,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of club-atletico-huracan in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Ernesto Bernardo Cucchiaroni', 18 de abril de 1965 to 10 de octubre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1915: placeholder (D30)."
+    "notes": "Director tecnico of club-atletico-huracan in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Ernesto Bernardo Cucchiaroni', 18 de abril de 1965 to 10 de octubre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1915: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (es 'Ernesto Cucchiaroni' (b. 1927-11-16) lists no coaching spell or year: not tied (the staged footballer ernesto-cucchiaroni-1927 stays apart)); the birth year 1915 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (ernesto-bernardo-cucchiaroni-1915 -> -u)."
   },
   {
     "id": "ernesto-betancour-1865",
@@ -259037,7 +259038,7 @@
     "notes": "R-209: 1982 FIFA World Cup squad of Peru (shirt 7, FW, club UANL; birth date as printed on the squads page). Country = the national team."
   },
   {
-    "id": "geronimo-diaz-1924",
+    "id": "geronimo-diaz-u",
     "firstName": "Gerónimo",
     "lastName": "Díaz",
     "born": "1924",
@@ -259046,7 +259047,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of newells-old-boys in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Gerónimo Díaz', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1924: placeholder (D30)."
+    "notes": "Director tecnico of newells-old-boys in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Gerónimo Díaz', 18 de abril de 1965 to 25 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1924: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (red link on the es Newell's Anexo: no article); the birth year 1924 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (geronimo-diaz-1924 -> -u)."
   },
   {
     "id": "geronimo-gando-1865",
@@ -298060,7 +298061,7 @@
     "notes": "Generated filler for stockport-county 1918-19 (D65, tools/data/gen_war.py): not a real man; Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
   },
   {
-    "id": "horacio-amable-torres-1917",
+    "id": "horacio-amable-torres-u",
     "firstName": "Horacio Amable",
     "lastName": "Torres",
     "born": "1917",
@@ -298069,7 +298070,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata from 13 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 13 de junio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1917: placeholder (D30). [RP-ARG65M2 Horacio Amable Torres]"
+    "notes": "Director tecnico of gimnasia-y-esgrima-la-plata from 13 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 13 de junio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1917: placeholder (D30). [RP-ARG65M2 Horacio Amable Torres] VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Gimnasia (La Plata)'s 1965 coach); the birth year 1917 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (horacio-amable-torres-1917 -> -u)."
   },
   {
     "id": "horacio-avila-1944",
@@ -404602,7 +404603,7 @@
     "notes": "R-87: Printed in an es.wikipedia Copa XI (red link or no article); no birth read, 1865 placeholder. The 1917 page prints 'Juan Antonio Erice' (taken as the same Madrid defender)."
   },
   {
-    "id": "jose-antonio-morales-1927",
+    "id": "jose-antonio-morales-u",
     "firstName": "José Antonio",
     "lastName": "Morales",
     "born": "1927",
@@ -404611,7 +404612,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of argentinos-juniors from 3 de octubre de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 3 de octubre de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1927: placeholder (D30). [RP-ARG65M2 José Antonio Morales]"
+    "notes": "Director tecnico of argentinos-juniors from 3 de octubre de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 3 de octubre de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1927: placeholder (D30). [RP-ARG65M2 José Antonio Morales] VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Argentinos Juniors' 1965 coach); the birth year 1927 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (jose-antonio-morales-1927 -> -u)."
   },
   {
     "id": "jose-antonio-redondo-1865",
@@ -405659,7 +405660,7 @@
     "notes": "Director tecnico of rosario-central in post at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central ('José D'Amico', 26/04/1964 to 20/06/1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). VERIFY-STAFF65: identity checked on his own es.wikipedia article (https://es.wikipedia.org/wiki/Jos%C3%A9_D'Amico), which lists him as this club's coach in 1965; José D'Amico, born 11 March 1914, Buenos Aires. Id year corrected from the placeholder (jose-damico-1911)."
   },
   {
-    "id": "jose-damico-1919",
+    "id": "jose-damico-u",
     "firstName": "José",
     "lastName": "D'Amico",
     "born": "1919",
@@ -405668,7 +405669,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of banfield-athletic-club from 18 de julio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 18 de julio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 José D'Amico]"
+    "notes": "Director tecnico of banfield-athletic-club from 18 de julio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 18 de julio de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 José D'Amico] VERIFY-STAFF65b: identity NOT confirmed (es 'José D'Amico' (b. 1914-03-11) lists Rosario Central 1964 (to mid-1965) and Banfield in 1966, not Banfield in 1965: not tied to jose-damico-1914); the birth year 1919 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (jose-damico-1919 -> -u)."
   },
   {
     "id": "jose-daniel-carreno-1865",
@@ -406176,9 +406177,11 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads"
+      "https://en.wikipedia.org/wiki/1956_South_American_Championship_squads",
+      "https://es.wikipedia.org/wiki/Jos%C3%A9_Garc%C3%ADa_P%C3%A9rez_(futbolista)",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia)."
+    "notes": "R-164: 1956 South American Championship squad of argentina (club printed 'Racing Club'). Birth as printed on the squads page (en.wikipedia). VERIFY-STAFF65b: also the director tecnico printed by the AFA 1965 chronicle as 'José Manuel García Pérez' (RP-ARG65M2; es 'José García Pérez (futbolista)' (linked from the Racing Anexo for 1965; Racing player 1938-58, b. 1921-12-03) is the staged Racing man of the 1956 squad, same full date). [RP-ARG65M2 José Manuel García Pérez]"
   },
   {
     "id": "jose-garrahan-1865",
@@ -407447,18 +407450,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "Printed 'José Malleo' in the AFA 1965 first-division line-ups of argentinos-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Jos%C3%A9_Malleo: full name as on the article 'José Malleo', born 1944-01-29 at Rosario, Argentina, position as printed 'delantero', club span quoted 'Argentinos Juniors infobox 1965-1968, clubs table 1965-1969; text \"en cuatro temporadas (1965-1968)\"'. Research note: URL from es Argentinos Juniors category"
-  },
-  {
-    "id": "jose-manuel-garcia-perez-1909",
-    "firstName": "José Manuel García",
-    "lastName": "Pérez",
-    "born": "1909",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "Director tecnico of racing-club-avellaneda in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('José Manuel García Pérez', 18 de abril de 1965 to 13 de junio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1909: placeholder (D30)."
   },
   {
     "id": "jose-manuel-jurado-1986",
@@ -417397,7 +417388,7 @@
     "notes": "R-289: 2014 FIFA World Cup squad of Honduras (shirt 6, DF; club Wigan Athletic (ENG) as printed; birth date as printed on the squads page wikitext, read through the fetch tool; a small model summarised the page). Country = the national team. Wikipedia article title as printed: Juan Carlos García (Honduran footballer)."
   },
   {
-    "id": "juan-carlos-gimenez-1912",
+    "id": "juan-carlos-gimenez-u",
     "firstName": "Juan Carlos",
     "lastName": "Giménez",
     "born": "1912",
@@ -417406,7 +417397,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of racing-club-avellaneda from 17 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 17 de junio de 1965 to 18 de julio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1912: placeholder (D30). [RP-ARG65M2 Juan Carlos Giménez]"
+    "notes": "Director tecnico of racing-club-avellaneda from 17 de junio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 17 de junio de 1965 to 18 de julio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1912: placeholder (D30). [RP-ARG65M2 Juan Carlos Giménez] VERIFY-STAFF65b: identity NOT confirmed (red link on the es Racing Anexo: no article); the birth year 1912 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (juan-carlos-gimenez-1912 -> -u)."
   },
   {
     "id": "juan-carlos-girona-fc-1865",
@@ -417598,29 +417589,19 @@
     "notes": "R-206: birth from Wikidata (exact label, footballer, the club list holds Cobreloa, the club the match page places him at; date as printed). Country = the club's country (nationality not read on the pages). Printed in Copa Libertadores 1982 final, second leg."
   },
   {
-    "id": "juan-carlos-lorenzo-1916",
-    "firstName": "Juan Carlos",
-    "lastName": "Lorenzo",
-    "born": "1916",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "Director tecnico of san-lorenzo-de-almagro from 4 de julio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 4 de julio de 1965 to 12 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1916: placeholder (D30). [RP-ARG65M2 Juan Carlos Lorenzo]"
-  },
-  {
     "id": "juan-carlos-lorenzo-1922",
     "firstName": "Juan Carlos",
     "lastName": "Lorenzo",
-    "born": "1922",
+    "born": "1922-10-27",
     "country": "france",
     "confidence": "unverified",
     "sources": [
       "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1952-1953",
-      "https://www.wikidata.org/wiki/Q967859"
+      "https://www.wikidata.org/wiki/Q967859",
+      "https://es.wikipedia.org/wiki/Juan_Carlos_Lorenzo",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-160: in the XI printed for Nancy Coupe de France final 1953 (as printed; country is the country of his club career, nationality not read on the pages). Birth 1922 from Wikidata https://www.wikidata.org/wiki/Q967859 (SPARQL, label \"Juan Carlos Lorenzo\", footballer, his club list holds the club of the final); Wikidata gives two different days or a 1 January placeholder, so the year only is staged."
+    "notes": "R-160: in the XI printed for Nancy Coupe de France final 1953 (as printed; country is the country of his club career, nationality not read on the pages). Birth 1922 from Wikidata https://www.wikidata.org/wiki/Q967859 (SPARQL, label \"Juan Carlos Lorenzo\", footballer, his club list holds the club of the final); Wikidata gives two different days or a 1 January placeholder, so the year only is staged. VERIFY-STAFF65b: also the director tecnico printed by the AFA 1965 chronicle as 'Juan Carlos Lorenzo' (RP-ARG65M2; his es article (b. 1922-10-27) has the 1965 San Lorenzo row (20 matches) and FC Nancy 1952-54 as player; the staged record is the Nancy Coupe de France 1953 man, birth year 1922). [RP-ARG65M2 Juan Carlos Lorenzo]"
   },
   {
     "id": "juan-carlos-mamelli-1948",
@@ -418993,19 +418974,6 @@
     "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: not yet found on a Wikidata club list holding this club. Country = the nationality code printed on the squad page (COL). Merged duplicate juan-jose-perez-gimnasia-y-esgrima-la-plata-1865. R-343: first-team squad of 2025 printed on the season page (club gimnasia-y-esgrima-la-plata), read through the fetch tool; a small model copied the squad list. Birth is a placeholder: no Wikidata footballer with this exact English label had a club list holding this club (or none was queried). Country = the nationality code printed on the squad page (COL)."
   },
   {
-    "id": "juan-jose-pizzuti-1918",
-    "firstName": "Juan José",
-    "lastName": "Pizzuti",
-    "born": "1918",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
-      "https://es.wikipedia.org/wiki/Juan_José_Pizzuti"
-    ],
-    "notes": "Director tecnico of chacarita-juniors in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Juan José Pizzuti', 18 de abril de 1965 to 12 de septiembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1918: placeholder (D30)."
-  },
-  {
     "id": "juan-jose-pizzuti-1927",
     "firstName": "Juan José",
     "lastName": "Pizzuti",
@@ -419013,9 +418981,10 @@
     "country": "argentina",
     "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Pizzuti"
+      "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Pizzuti",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-138: Banfield joint top scorer of the 1949 Primera (26 goals). Wikidata birth 1927-05-09; Banfield is in his club list."
+    "notes": "R-138: Banfield joint top scorer of the 1949 Primera (26 goals). Wikidata birth 1927-05-09; Banfield is in his club list. VERIFY-STAFF65b: also the director tecnico printed by the AFA 1965 chronicle as 'Juan José Pizzuti' (RP-ARG65M2; the SAME es article as the staged record (b. 1927-05-09): Chacarita 1964-65 ('a mediados de 1965 renunció'), Racing from September 1965). [RP-ARG65M2 Juan José Pizzuti]"
   },
   {
     "id": "juan-jose-rithner-1890",
@@ -461208,18 +461177,6 @@
     "notes": "R-179: 1966 World Cup squad of Uruguay (shirt 20), club as printed 'Nacional'; birth date as printed on the squads page (en.wikipedia). Country is the team he played for. Merged duplicate luis-ramos-1865. R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
   },
   {
-    "id": "luis-raul-cardoso-1919",
-    "firstName": "Luis Raúl",
-    "lastName": "Cardoso",
-    "born": "1919",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "Director tecnico of club-atletico-atlanta in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Luis Raúl Cardoso', 18 de abril de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1919: placeholder (D30)."
-  },
-  {
     "id": "luis-raul-cardoso-1930",
     "firstName": "Luis Raúl",
     "lastName": "Cardoso",
@@ -461230,6 +461187,18 @@
       "https://en.wikipedia.org/wiki/1959_South_American_Championship_(Argentina)_squads"
     ],
     "notes": "R-170: 1959 South American Championship (Argentina) squad of argentina (club printed 'Boca Juniors'). Birth as printed on the squads page (en.wikipedia)."
+  },
+  {
+    "id": "luis-raul-cardoso-u",
+    "firstName": "Luis Raúl",
+    "lastName": "Cardoso",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-atlanta in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Luis Raúl Cardoso', 18 de abril de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1919: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (no linked article reached for Atlanta's 1965 coach); the birth year 1919 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (luis-raul-cardoso-1919 -> -u)."
   },
   {
     "id": "luis-regueiro-1908",
@@ -467054,16 +467023,17 @@
     "notes": "R-138: 1947 South American Championship squad of paraguay (club printed 'Libertad'). Birth as printed on the squads page (en.wikipedia)."
   },
   {
-    "id": "manuel-giudice-1919",
+    "id": "manuel-giudice-1917",
     "firstName": "Manuel",
     "lastName": "Giudice",
-    "born": "1919",
+    "born": "1917-12-10",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
-      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente",
+      "https://es.wikipedia.org/wiki/Manuel_G%C3%BAdice"
     ],
-    "notes": "Director tecnico of club-atletico-independiente at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente ('Manuel Giudice', 1963 to 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1919: placeholder (D30)."
+    "notes": "Director tecnico of club-atletico-independiente at the 1965 start as printed by https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente ('Manuel Giudice', 1963 to 1966); new person by name as printed, never matched to an existing man on name + year (ARG65-03). Birth year estimated 1919: placeholder (D30). VERIFY-STAFF65b: identity checked on his own es.wikipedia article https://es.wikipedia.org/wiki/Manuel_G%C3%BAdice reached by a link; Manuel Giúdice, b. 1917-12-10 Córdoba; the es article lists him as Independiente's coach 1963-1966 (photo 'entrenador de Independiente en 1965'). Birth 1917-12-10 replaces the seeded placeholder; id year corrected from manuel-giudice-1919."
   },
   {
     "id": "manuel-gonzalez-1865",
@@ -512705,7 +512675,7 @@
     "notes": "R-135: 1945 South American Championship squad of argentina (club printed 'Estudiantes (LP)'). No birth read: 1865 placeholder (Burnley precedent)."
   },
   {
-    "id": "nicolas-palma-1912",
+    "id": "nicolas-palma-u",
     "firstName": "Nicolás",
     "lastName": "Palma",
     "born": "1912",
@@ -512714,7 +512684,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of san-lorenzo-de-almagro in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Nicolás Palma', 18 de abril de 1965 to 2 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1912: placeholder (D30)."
+    "notes": "Director tecnico of san-lorenzo-de-almagro in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Nicolás Palma', 18 de abril de 1965 to 2 de mayo de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1912: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (the es Anexo link 'Nicolás Palma' is another (Chilean) man, per RESEARCH_RP_ARG65M2); the birth year 1912 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (nicolas-palma-1912 -> -u)."
   },
   {
     "id": "nicolas-pareja-1984",
@@ -579686,7 +579656,7 @@
     "notes": "R-346: first-team squad of 2025 printed on the season page (club godoy-cruz-antonio-tomba). Birth from Wikidata (SPARQL on the full club statements p:P54/ps:P54: the man's club list holds the club), entity Q50365682; exactly one birth date and one footballer of this exact English label with this club. Country = the nationality code printed on the squad page."
   },
   {
-    "id": "roberto-resquin-1919",
+    "id": "roberto-resquin-u",
     "firstName": "Roberto",
     "lastName": "Resquín",
     "born": "1919",
@@ -579695,7 +579665,7 @@
     "sources": [
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "Director tecnico of san-lorenzo-de-almagro from 9 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 9 de mayo de 1965 to 27 de junio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 Roberto Resquín]"
+    "notes": "Director tecnico of san-lorenzo-de-almagro from 9 de mayo de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 9 de mayo de 1965 to 27 de junio de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1919: placeholder (D30). [RP-ARG65M2 Roberto Resquín] VERIFY-STAFF65b: identity NOT confirmed (red link ('Roberto Resquin') on the es San Lorenzo Anexo: no article); the birth year 1919 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (roberto-resquin-1919 -> -u)."
   },
   {
     "id": "roberto-reynoso-1938",
@@ -661504,18 +661474,6 @@
     "notes": "R-177: 1963 South American Championship squad of paraguay (club printed 'Sol de América'). Birth as printed on the squads page (en.wikipedia). Country is the team he played for."
   },
   {
-    "id": "vicente-de-la-mata-1914",
-    "firstName": "Vicente De la",
-    "lastName": "Mata",
-    "born": "1914",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
-    ],
-    "notes": "Director tecnico of club-atletico-independiente from 18 de julio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 18 de julio de 1965 to 12 de septiembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1914: placeholder (D30). [RP-ARG65M2 Vicente De la Mata]"
-  },
-  {
     "id": "vicente-de-la-mata-1918",
     "firstName": "Vicente",
     "lastName": "de la Mata",
@@ -661543,6 +661501,18 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "R-257: Independiente 1965 Copa Libertadores final (named in the XI and as scorer). Wikidata Q7925218: Vicente de la Mata b. 1944-07-02, club list holds Independiente (exact label; the 1918 man Q2706722 is a different man, vicente-de-la-mata-1918). ARG65-SQ-LINK: linked to his own article https://es.wikipedia.org/wiki/Vicente_de_la_Mata_(hijo) (same name, same full birth date 1944-07-02 on both, same 1965 club); AFA 1965 line-up PDF added; position from the article."
+  },
+  {
+    "id": "vicente-de-la-mata-u",
+    "firstName": "Vicente De la",
+    "lastName": "Mata",
+    "born": "1914",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "Director tecnico of club-atletico-independiente from 18 de julio de 1965 as printed by the AFA 1965 chronicle (https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf, 'DT:' per match; 18 de julio de 1965 to 12 de septiembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA2, RP-ARG65M2). Birth year estimated 1914: placeholder (D30). [RP-ARG65M2 Vicente De la Mata] VERIFY-STAFF65b: identity NOT confirmed (es 'Vicente de la Mata' (b. 1918-01-15, staged as vicente-de-la-mata-1918) lists Independiente staff roles without years and no 1965 coaching: not tied); the birth year 1914 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (vicente-de-la-mata-1914 -> -u)."
   },
   {
     "id": "vicente-del-bosque-1950",
