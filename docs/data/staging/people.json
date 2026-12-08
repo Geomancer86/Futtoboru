@@ -461469,20 +461469,6 @@
     "notes": "R-184: printed in Copa Libertadores 1970 final, second leg (substitute); no birth printed on the pages read (placeholder). Country = the club's country (nationality not printed)."
   },
   {
-    "id": "luis-suarez-1865",
-    "firstName": "Luis",
-    "lastName": "Suárez",
-    "born": "1865-01-01",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
-      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
-    ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder)."
-  },
-  {
     "id": "luis-suarez-1926",
     "firstName": "Luis",
     "lastName": "Suárez",
@@ -461519,6 +461505,22 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for arsenal-de-sarandi 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 72.2 (START65-02)."
+  },
+  {
+    "id": "luis-suarez-1938-2",
+    "firstName": "Luis",
+    "lastName": "Suárez",
+    "born": "1938-07-15",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores_Finals",
+      "https://en.wikipedia.org/wiki/1964_Copa_Libertadores",
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+      "https://es.wikipedia.org/wiki/Luis_Eduardo_Su%C3%A1rez",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
+    ],
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1964 final, first leg; no birth printed on the pages read (placeholder). BIRTH65-ID: birth 1938-07-15 from his own article https://es.wikipedia.org/wiki/Luis_Eduardo_Su%C3%A1rez (same printed name at the same 1965 club, club span quoted 'infobox Independiente de Avellaneda (1961-1966); Copa Libertadores table lists Independiente 1965', one full date); replaces the placeholder '1865-01-01'."
   },
   {
     "id": "luis-suarez-1987",
@@ -558965,18 +558967,20 @@
     "notes": "R-142: Mexico 1950 World Cup squad (club printed 'San Sebastián'); birth as printed on the squads page (en.wikipedia)."
   },
   {
-    "id": "raul-decaria-1865",
+    "id": "raul-decaria-1939",
     "firstName": "Raúl",
     "lastName": "Decaria",
-    "born": "1865-01-01",
+    "born": "1939-05-22",
     "country": "argentina",
-    "confidence": "placeholder",
+    "confidence": "unverified",
     "sources": [
       "https://en.wikipedia.org/wiki/1965_Copa_Libertadores_Finals",
       "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
-      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
+      "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+      "https://es.wikipedia.org/wiki/Ra%C3%BAl_Decaria",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
-    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; no birth printed on the pages read (placeholder)."
+    "notes": "R-177: printed in the XI/substitutes of the Copa Libertadores 1965 final, first leg; no birth printed on the pages read (placeholder). BIRTH65-ID: birth 1939-05-22 from his own article https://es.wikipedia.org/wiki/Ra%C3%BAl_Decaria (same printed name at the same 1965 club, club span quoted 'Independiente \"1960-1965\"', one full date); replaces the placeholder '1865-01-01'."
   },
   {
     "id": "raul-decaria-club-atletico-independiente-1865",
