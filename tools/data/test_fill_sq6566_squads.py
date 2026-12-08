@@ -168,3 +168,50 @@ def test_eng65d1_mover_starts_at_the_selling_club_and_x(tmp_path, monkeypatch):
     assert rep["movers"] == [("bob-bell-1946", "club-y", "club-x")]
     assert rows["club-y"]["players"] == ["bob-bell-1946"] and "sell-fill-1940" in rows["club-x"]["players"] and len(rows["club-x"]["players"]) == 5
     assert fs.apply(st)["movers"] == []
+
+
+def test_swapped_filler_gets_the_new_clubs_band(tmp_path, monkeypatch):
+    """FIX-SWAP-BAND: a filler swapped into a club is re-banded by that club's strength, not his old club's."""
+    import gen_fill
+    st = _mini(tmp_path, [])
+    people = json.loads((st / "people.json").read_text(encoding="utf-8")) + [_person("sell-fill-1940", "Sell", "Fill", "1940-01-01", True)]
+    _w(st / "people.json", people)
+    sqp = st / "seasons" / "1965-66" / "squads.json"
+    sq = json.loads(sqp.read_text(encoding="utf-8"))
+    sq.append({"club": "club-y", "players": ["sell-fill-1940"], "positions": {},
+               "ratings": {"sell-fill-1940": gen_fill.rating_for("sell-fill-1940", "1965-66", 0.95)}})
+    _w(sqp, sq)
+    _w(st / "proposed" / "club_strength_1965-66.json", {"clubs": [{"club": "club-x", "percentile_world": 3.0},
+                                                                  {"club": "club-y", "percentile_world": 95.0}]})
+    low, high = gen_fill.rating_for("sell-fill-1940", "1965-66", 0.03), gen_fill.rating_for("sell-fill-1940", "1965-66", 0.95)
+    assert low["tier"] != high["tier"]
+    monkeypatch.setattr(fs, "MOVERS", ({"man": "bob-bell-1946", "swap": True, "start": "club-y", "dest": "club-x",
+                                        "article": "https://en.wikipedia.org/wiki/Bob_Bell", "note": "joined club-x in 1966."},))
+    fs.apply(st)
+    rows = {r["club"]: r for r in json.loads(sqp.read_text(encoding="utf-8"))}
+    assert rows["club-x"]["ratings"]["sell-fill-1940"] == low
+
+
+def test_eng65d2_nickname_pair_is_a_near_miss_and_two_birth_dates_enrich_only(tmp_path):
+    """ENG65D2: Jim and Jimmy with the same surname and date are two candidates (none upgraded); a man whose article gives two
+    birth dates keeps his line-up record and its placeholder birth, gaining the source and the position; a second run changes nothing."""
+    st = _mini(tmp_path, [])
+    jim = _lineup("jim-gab-1865", "Jim", "Gab")
+    jim["born"] = "1940-10-10"
+    people = json.loads((st / "people.json").read_text(encoding="utf-8")) + [jim, _lineup("jimmy-gab-1865", "Jimmy", "Gab"), _lineup("joe-gil-1865", "Joe", "Gil")]
+    _w(st / "people.json", people)
+    sq = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))
+    sq[0]["players"] += ["jim-gab-1865", "jimmy-gab-1865", "joe-gil-1865"]
+    _w(st / "seasons" / "1965-66" / "squads.json", sq)
+    gil = _eman("Joe Gil", None, "CF")
+    gil["birth_dates_seen"] = ["1940-10-19", "1941-10-19"]
+    _w(st / "proposed" / fs.FILES[6], {"batch": "RP-ENG65D2", "clubs": [{"club": "club-x", "players": [_eman("Jimmy Gab", "1940-10-10", "DM"), gil]}]})
+    rep = fs.apply(st)
+    assert [n[1] for n in rep["near"]] == ["Jimmy Gab"] and len(rep["upgraded"]) == 1
+    people = {p["id"]: p for p in json.loads((st / "people.json").read_text(encoding="utf-8"))}
+    assert "jim-gab-1865" in people and "jimmy-gab-1865" in people  # neither upgraded
+    g = people["joe-gil-1865"]
+    assert g["born"] == "1865" and g["sources"][0] == "https://en.wikipedia.org/wiki/Joe_Gil" and "1941-10-19" in g["notes"]
+    row = json.loads((st / "seasons" / "1965-66" / "squads.json").read_text(encoding="utf-8"))[0]
+    assert row["positions"]["joe-gil-1865"]["position"] == "centre-forward"
+    assert fs.apply(st)["upgraded"] == []

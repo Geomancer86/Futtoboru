@@ -396,12 +396,12 @@
   },
   {
    "id": "G13",
-   "what": "Boca Juniors play at La Bombonera (Estadio de Boca Juniors in 1965)",
+   "what": "Boca Juniors play at La Bombonera, officially the Estadio de Boca Juniors in 1965",
    "kind": "ground_name",
    "club": "boca-juniors",
    "ground": "boca-juniors-ground",
-   "name_contains": "Bombonera",
-   "source": "https://en.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+   "name_contains": "Estadio de Boca Juniors",
+   "source": "https://en.wikipedia.org/wiki/La_Bombonera"
   },
   {
    "id": "G14",

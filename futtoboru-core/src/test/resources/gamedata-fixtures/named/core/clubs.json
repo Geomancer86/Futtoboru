@@ -1,0 +1,34 @@
+[
+  {
+    "id": "alpha",
+    "name": "Alpha",
+    "country": "england",
+    "sources": [
+      "https://example.org/alpha"
+    ]
+  },
+  {
+    "id": "beta",
+    "name": "Beta",
+    "country": "england",
+    "sources": [
+      "https://example.org/beta"
+    ]
+  },
+  {
+    "id": "gamma",
+    "name": "Gamma",
+    "country": "england",
+    "sources": [
+      "https://example.org/gamma"
+    ]
+  },
+  {
+    "id": "delta",
+    "name": "Delta",
+    "country": "england",
+    "sources": [
+      "https://example.org/delta"
+    ]
+  }
+]

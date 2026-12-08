@@ -201,13 +201,18 @@ def names_second_man(r: dict) -> bool:
     return False
 
 
+# PR-01b: a club whose printed rows name ONE man but a note names a second man with no role printed is decided by the PM:
+# Boca's Alberto J. Armando 1960-80 (three sources agree; the unlabelled "Zappino (1960-1973)" line prints no role).
+DECIDED_PRESIDENTS = {"boca-juniors": "alberto j. armando"}
+
+
 def sourced_presidents(proposed: Path = PROPOSED, clubs=None) -> tuple:
     """PR-01a: (club -> the staged `presidente` row whose printed years cover 1965, conflicts: club -> its rows).
     A row covers 1965 only when its printed `from` is <= 1965 AND its printed `to` is >= 1965: a start year with no end
     year does not cover. Two covering rows naming different men disagree, and so does a row whose note names a second man for an overlapping
     term: none is taken, the club is listed."""
     found = {}
-    for path in sorted(proposed.glob("chairmen_*.json")):
+    for path in sorted([*proposed.glob("chairmen_*.json"), *proposed.glob("presidents_1965_*.json")]):
         for r in _read(path)["rows"]:
             c = r.get("club")
             if (clubs is not None and c not in clubs) or r.get("role") != "presidente" or not r.get("name"):
@@ -218,10 +223,13 @@ def sourced_presidents(proposed: Path = PROPOSED, clubs=None) -> tuple:
             found.setdefault(c, []).append(r)
     out, conflicts = {}, {}
     for c, rows in found.items():
-        if len({r["name"].strip().lower() for r in rows}) > 1 or any(names_second_man(r) for r in rows):
-            conflicts[c] = rows
+        names = {r["name"].strip().lower() for r in rows}
+        decided = len(names) == 1 and DECIDED_PRESIDENTS.get(c) in names
+        if len(names) > 1 or any(r.get("confidence") == "conflict" for r in rows) or (
+                not decided and any(names_second_man(r) for r in rows)):
+            conflicts[c] = rows  # a row the research itself marks "conflict" (River: Liberti) is never taken
         else:
-            out[c] = rows[0]
+            out[c] = max(rows, key=lambda r: len(r.get("source") or []))
     return out, conflicts
 
 
@@ -235,6 +243,9 @@ def apply_presidents(staging: Path = STAGING, write: bool = True) -> dict:
     core_people = fill_squad.CORE / "people.json"
     if core_people.exists():
         taken |= {p["id"] for p in _read(core_people)}
+    reg = fill_squad.CORE.parent / "season-1965" / "ids.json"  # a retired number's id is never reused (append-only)
+    if reg.exists():
+        taken |= set((_read(reg).get("retired") or {}).get("person") or [])
     setup_path = staging / "proposed" / SETUP
     setup = _read(setup_path)
     sourced, conflicts = sourced_presidents(staging / "proposed", {r["club"] for r in setup})
@@ -931,9 +942,13 @@ def apply_dupe_links(staging: Path = STAGING, write: bool = True) -> list:
 
 GROUNDS_65G ="grounds_1965_RP-ARG65G.json"
 # RP-ARG65G: a club's ground named as the source prints it for 1965 (not a later name): River's "Monumental" (1938), Independiente's
-# "La Doble Visera" (the 1928 ground). Boca's page prints only its present name (Alberto J. Armando, 1986) and Racing's no 1965 name
-# (El Cilindro is not printed): those stay the generated "<club> ground" until a source names them.
-GROUND_NAMES_65 = {"river-plate-buenos-aires": "Monumental", "club-atletico-independiente": "La Doble Visera"}
+# "La Doble Visera" (the 1928 ground). PR-01b: Boca's 1965 name "Estadio de Boca Juniors" (en infobox 1940-86; Camilo Cichero from
+# 1986, Alberto J. Armando from 2000), "La Bombonera" a note; its row is RP-PR01B's. Racing's no 1965 name (El Cilindro is not
+# printed): stays the generated "<club> ground" until a source names it.
+GROUND_NAMES_65 = {"river-plate-buenos-aires": "Monumental", "club-atletico-independiente": "La Doble Visera",
+                   "boca-juniors": "Estadio de Boca Juniors"}
+GROUNDS_PR01B = "grounds_1965_RP-PR01B.json"
+GROUND_ROW_PR01B = {"boca-juniors"}  # clubs whose ground row is RP-PR01B's, not RP-ARG65G's
 
 
 def apply_ground_names(staging: Path = STAGING, write: bool = True) -> dict:
@@ -941,6 +956,9 @@ def apply_ground_names(staging: Path = STAGING, write: bool = True) -> dict:
     sources). Capacity stays the band placeholder (no 1965 figure printed). A second run changes nothing."""
     path = staging / "proposed" / GROUNDS_65G
     rows = {r["club"]: r for r in _read(path)["rows"]} if path.exists() else {}
+    p2 = staging / "proposed" / GROUNDS_PR01B
+    if p2.exists():
+        rows.update({r["club"]: r for r in _read(p2)["rows"] if r["club"] in GROUND_ROW_PR01B})
     setup = {r["club"]: r for r in _read(staging / "proposed" / SETUP)}
     grounds = _read(staging / "grounds.json")
     by_id = {g["id"]: g for g in grounds}
@@ -953,6 +971,9 @@ def apply_ground_names(staging: Path = STAGING, write: bool = True) -> dict:
         g["sources"] = list(g.get("sources") or []) + [s for s in row["sources"] if s not in (g.get("sources") or [])]
         g["notes"] = (g.get("notes", "") + f" ARG65-SQ-DATA: named '{name}' as the RP-ARG65G source prints the ground for 1965; "
                       f"capacity stays the band placeholder (no 1965 figure printed).").strip()
+        if club == "boca-juniors":
+            g["notes"] += (" PR-01b: official name in 1965 was 'Estadio de Boca Juniors' (en infobox 1940-86; 'Camilo Cichero' from 1986, "
+                           "'Alberto J. Armando' from 27 Dec 2000); known as 'La Bombonera'. No capacity printed for 1960-70; placeholder.")
         changed[club] = name
     if write and changed:
         st.write(staging / "grounds.json", grounds)

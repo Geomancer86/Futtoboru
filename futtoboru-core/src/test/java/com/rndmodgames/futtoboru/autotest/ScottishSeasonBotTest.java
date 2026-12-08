@@ -77,7 +77,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // End, 29 Nov 1890, voided and replayed 1 Dec) that GameInvariants now reads as rearranged, not left unplayed
     // batch 33 develop merge re-pin (was 14b02f65e055f696/1433): B3's POL-KICKOFF-LIGHT (AI kick-off times from sunset and bad-light
     // risk) and POL-DARKGATE (gate of a stopped match) change when matches kick off and which stop for darkness
-    static final String ENGLAND_TO_FOUNDING = "04b8f3a2b4fe90ef/1435";
+    // FIX-START-HOLIDAY re-pin (was 04b8f3a2b4fe90ef/1435): close-season days before the desk day are lighter (instant results, no
+    // open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened)
+    static final String ENGLAND_TO_FOUNDING = "e2dcb74cf14d5392/1440";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -97,7 +99,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-UNPLAYED90 re-pin (was 3ca5aeee22d0f4f5/320): the same batch 33 drift (see ENGLAND_TO_FOUNDING)
     // batch 33 develop merge re-pin (was c37e62eefd8b45c8/320): B3's POL-KICKOFF-LIGHT (AI kick-off times from sunset and bad-light
     // risk) and POL-DARKGATE (gate of a stopped match) change when matches kick off and which stop for darkness
-    static final String ENGLAND_FIXTURES_1890 = "853c22c81bf53350/320";
+    // FIX-START-HOLIDAY re-pin (was 853c22c81bf53350/320): close-season days before the desk day are lighter (instant results, no
+    // open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened)
+    static final String ENGLAND_FIXTURES_1890 = "82a0da993e08cf83/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -117,7 +121,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-UNPLAYED90 (reported only; was ea7cf4bfc8c4d998/2448): the same batch 33 drift
     // batch 33 develop merge re-pin (was 4db3c0185e4c05a0/2455): B3's POL-KICKOFF-LIGHT (AI kick-off times from sunset and bad-light
     // risk) and POL-DARKGATE (gate of a stopped match) change when matches kick off and which stop for darkness
-    static final String ENGLAND_TO_1891 = "d73c6359493d1dc3/2458";
+    // FIX-START-HOLIDAY re-pin (was d73c6359493d1dc3/2458): close-season days before the desk day are lighter (instant results, no
+    // open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened)
+    static final String ENGLAND_TO_1891 = "86e8879d0128ca78/2451";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
@@ -144,7 +150,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // ENGLAND_TO_FOUNDING; 1890-91's Scottish squads also took PACK-POS-CARRY's sourced positions and RAT-E1 ratings):
     // 36 ties, 5 replays, Hurlford win
     // batch 33 develop merge re-pin (was 0229e2df244d3c04/36): B3's POL-KICKOFF-LIGHT / POL-DARKGATE (see above)
-    static final String SCOTTISH_CUP_1891 = "ead4084bbeb2d5b9/38";
+    // FIX-START-HOLIDAY re-pin (was ead4084bbeb2d5b9/38): lighter close-season days (see ENGLAND_TO_FOUNDING)
+    static final String SCOTTISH_CUP_1891 = "ba326f60f208328b/37";
 
     @AfterAll
     static void finish() {

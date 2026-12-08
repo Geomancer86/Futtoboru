@@ -1,0 +1,67 @@
+[
+  {
+    "id": "ann-able-1870",
+    "firstName": "Ann",
+    "lastName": "Able",
+    "born": "1870-03-01",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://example.org/able"
+    ]
+  },
+  {
+    "id": "bob-baker-1871",
+    "firstName": "Bob",
+    "lastName": "Baker",
+    "born": "1871-05-02",
+    "country": "england",
+    "confidence": "verified",
+    "sources": [
+      "https://example.org/baker"
+    ]
+  },
+  {
+    "id": "carl-cole-1872",
+    "firstName": "Carl",
+    "lastName": "Cole",
+    "born": "1872",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://example.org/cole"
+    ]
+  },
+  {
+    "id": "dan-dale-1873",
+    "firstName": "Dan",
+    "lastName": "Dale",
+    "born": "1873",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": []
+  },
+  {
+    "id": "eve-east-1874",
+    "firstName": "Eve",
+    "lastName": "East",
+    "born": "1874",
+    "country": "england",
+    "confidence": "placeholder",
+    "sources": [
+      "https://example.org/lineup"
+    ]
+  },
+  {
+    "id": "fay-fox-1875",
+    "firstName": "Fay",
+    "lastName": "Fox",
+    "born": "1875-01-01",
+    "country": "england",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://example.org/lineup"
+    ]
+  }
+]

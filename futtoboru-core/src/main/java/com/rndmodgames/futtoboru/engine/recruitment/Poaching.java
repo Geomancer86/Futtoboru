@@ -90,7 +90,9 @@ public final class Poaching {
                 approach(game, now, root);
             }
             approachesBetweenClubs(game, now, root);
-            AiOffers.weekly(game, now, root); // GP-01c: open-market bids, the player's men included
+            if (!game.isCommitteeInCharge()) { // FIX-START-HOLIDAY (D31): the open market opens with the desk day
+                AiOffers.weekly(game, now, root); // GP-01c: open-market bids, the player's men included
+            }
         }
         prune(game, day);
     }
