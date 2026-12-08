@@ -2695,7 +2695,38 @@
       "https://en.wikipedia.org/wiki/Fratton_Park"
     ],
     "notes": "ER65-03 (D73): the Football League, which had refused to sanction floodlit play since the 1930s, sees its first match under lights at Fratton Park, Portsmouth v Newcastle United, 22 February 1956 (Floodlight page). The day the League's permission was given is not sourced; the first match is used."
+  },  {
+    "id": "sfl-1956-floodlit-matches",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-01-01",
+    "effective": "1956-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.floodlitMatches",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1956-floodlit-matches",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floodlight"
+    ],
+    "notes": "FIX-ERA-FLOODLIT placeholder (D30): the English floodlit events are scoped to england (Argentina's 1950 row pre-set the flag in an unscoped read); Scotland kept the flag from 1956 when they were unscoped, so this row keeps it. The year is a stand-in until research dates the Scottish League's first night match."
   },
+
   {
     "id": "afa-1957-relegation-averages",
     "kind": "rule",
