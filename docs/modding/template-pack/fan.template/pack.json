@@ -1,0 +1,33 @@
+{
+ "id": "fan.template",
+ "name": "Template pack: a fictional country, data only (copy me)",
+ "version": 1,
+ "dataVersion": 1,
+ "seasons": [
+  "1900"
+ ],
+ "startSeasons": [
+  "1900"
+ ],
+ "squadTarget": 14,
+ "sources": [
+  "fictional: DC-01 test data"
+ ],
+ "notes": "DC-01 fictional",
+ "files": [
+  "authorities.json",
+  "clubs.json",
+  "competitions.json",
+  "countries.json",
+  "currencies.json",
+  "grounds.json",
+  "people.json",
+  "pyramids.json",
+  "recruitment/pools.json",
+  "seasons/1900/contracts.json",
+  "seasons/1900/economy.json",
+  "seasons/1900/season.json",
+  "seasons/1900/squads.json",
+  "ids.json"
+ ]
+}
