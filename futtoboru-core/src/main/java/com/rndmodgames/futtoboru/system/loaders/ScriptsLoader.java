@@ -36,6 +36,8 @@ public class ScriptsLoader {
     public static final String LEAGUE_RULES             = "LEAGUE_RULES";
     public static final String LEAGUE_COMPETITION       = "LEAGUE_COMPETITION"; // competition runtime id
     public static final String LEAGUE_EDITION           = "LEAGUE_EDITION"; // the season's edition runtime id (P2-9)
+    /** FIX-COMPANION-SEASON: the script's own season start when it is not the career's (a companion season) */
+    public static final String SEASON_START             = "SEASON_START";
     
     // Cup Support
     public static final String CUP_NAME                 = "CUP_NAME";

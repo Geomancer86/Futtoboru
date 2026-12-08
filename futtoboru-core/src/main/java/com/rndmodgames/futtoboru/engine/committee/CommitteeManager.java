@@ -16,6 +16,7 @@ import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.CommitteeMover;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
@@ -330,7 +331,7 @@ public final class CommitteeManager {
         Country country = club.getCountry();
         if (country == null || DatabaseLoader.getInstance().getFirstNames(country).size() < 2
                 || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
-            country = DatabaseLoader.getInstance().getCountryByDataId("england");
+            country = DatabaseLoader.getInstance().getCountryByDataId(CountryContext.economyDefault());
         }
         int thisYear = game != null && game.getGameDate() != null ? game.getGameDate().getYear()
                 : 1888; // a bare club with no game (a forecast): the first season's year
@@ -393,7 +394,7 @@ public final class CommitteeManager {
             c.setStanding(standing(sizeRank, n));
             c.setCupTiesExpected("leading".equals(c.getStanding()) ? 1 : 0);
         }
-        // ECO-11: the club's country's own bands (in its money) first, else England's
+        // ECO-11: the club's country's own bands (in its money) first, else the default country's (data)
         WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
                 ? DatabaseLoader.getInstance().getRecruitmentData().band(c.getStanding(), today.toLocalDate(),
                         club.getCountry() != null ? club.getCountry().getDataId() : null) : null;
@@ -714,9 +715,18 @@ public final class CommitteeManager {
      * (before the League's opening Saturday) a club has no gates and runs into the red as every club did then: only a
      * debt over the bank's limit (level 3) counts.
      */
-    static int balanceWeight(Club club, ClubCommittee c, LocalDateTime today) {
+    /**
+     * FIX-APRIL-WINDOW: the League's opening Saturday of the season being played on a day: an April day is still the
+     * closing season's (forDate named the next season, so April counted as close season and the committee went easy).
+     */
+    public static java.time.LocalDate openingOfPlayedSeason(LocalDateTime day) {
+        return SeasonCalendar.forSeason(SeasonCalendar.playedSeasonOf(day.toLocalDate()), SeasonCalendar.activeCountry())
+                .leagueOpening();
+    }
+
+    static int balanceWeight(Club club,ClubCommittee c, LocalDateTime today) {
         int weight = debtWeight(club);
-        if (today != null && today.toLocalDate().isBefore(SeasonCalendar.forDate(today).leagueOpening())) {
+        if (today != null && today.toLocalDate().isBefore(openingOfPlayedSeason(today))) {
             return weight >= 2 ? weight : 0;
         }
         int broken = c.isKeepBalancePositive() && balance(club).signum() < 0 ? 1 : 0;

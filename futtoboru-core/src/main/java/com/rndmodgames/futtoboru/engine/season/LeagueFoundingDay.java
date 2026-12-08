@@ -72,6 +72,7 @@ public final class LeagueFoundingDay {
         }
         for (FoundedLeague f : ctx.database().getFoundedLeagues()) {
             if (now.isBefore(f.founded()) || !f.founded().isAfter(ctx.game().getGameStartDate())
+                    || !selected(ctx.game(), f.countryDataId()) // DC-03c: a country the career did not tick has no league
                     || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
                     || opensByEdition(ctx.database(), f.competitionDataId()) // FIX-ARG-DOUBLE: started with it
                     || replacedBy(ctx.database(), f.competitionDataId(), now) // FOUND-DIV3: taken over
@@ -106,6 +107,7 @@ public final class LeagueFoundingDay {
         LocalDateTime start = ctx.game().getGameStartDate();
         for (FoundedLeague f : ctx.database().getFoundedLeagues()) {
             if (f.founded().isAfter(start) || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
+                    || !selected(ctx.game(), f.countryDataId()) // DC-03c
                     || opensByEdition(ctx.database(), f.competitionDataId())
                     || replacedBy(ctx.database(), f.competitionDataId(), start)
                     || f.replaces() != null // FOUND-DIV3: a take-over is a day of play, never a start
@@ -120,6 +122,23 @@ public final class LeagueFoundingDay {
         }
         com.rndmodgames.futtoboru.engine.cup.NationalCups.join(ctx.game(), ctx.database()); // SCO-CUP
         return out;
+    }
+
+    /**
+     * DC-03c (D80): true when the league's country is one the career selected (any country, from data). A game with no
+     * selected countries recorded (a bare test game) and a league of no country are not filtered.
+     */
+    public static boolean selected(SaveGame game, String countryDataId) {
+        if (game == null || countryDataId == null || game.getSelectedCountries() == null
+                || game.getSelectedCountries().isEmpty()) {
+            return true;
+        }
+        for (com.rndmodgames.futtoboru.data.Country c : game.getSelectedCountries()) {
+            if (c != null && countryDataId.equals(c.getDataId())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**

@@ -17,6 +17,7 @@
       "inverted": true,
       "rollover": "01-01",
       "league": {
+        "founding": "04-17",
         "opens": {
           "onOrAfter": "04-12",
           "weekday": "sunday",

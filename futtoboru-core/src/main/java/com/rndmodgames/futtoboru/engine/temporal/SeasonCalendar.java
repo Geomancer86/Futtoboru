@@ -97,7 +97,7 @@ public final class SeasonCalendar {
 
     /** MC-03: the day the country's league is founded in this season's year when no authority says (17 April) */
     public LocalDate foundingDay() {
-        return rules.founding.atYear(startYear);
+        return (rules.founding != null ? rules.founding : CalendarRules.DEFAULTS.founding).atYear(startYear);
     }
 
     private LocalDate in(CalendarRules.DayRule rule) {

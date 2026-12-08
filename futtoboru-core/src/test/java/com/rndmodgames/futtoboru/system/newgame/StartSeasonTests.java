@@ -183,7 +183,7 @@ class StartSeasonTests extends BaseTest {
     void aLeagueFoundedBeforeTheStartExistsFromTheStart() {
         DatabaseLoader.load(withPack(), RandomSource.seeded(SEED));
         application.prepareNewGame();
-        SaveGame game = career(START_1892, "small-heath");
+        SaveGame game = career(START_1892, "small-heath", "scotland"); // D80 DC-03c: an unticked country founds no league
         League scottish = Leagues.byDataId(game, "scottish-league");
         assertNotNull(scottish, "the Scottish League (30 April 1890) is there on 1 April 1892");
         assertEquals(11, scottish.getLeagueClubs().size(), "its founders, from their latest squads");
@@ -258,7 +258,7 @@ class StartSeasonTests extends BaseTest {
     }
 
     /** a new career in {@code seasonId} as secretary-manager of {@code clubDataId} */
-    private static SaveGame career(String seasonId, String clubDataId) {
+    private static SaveGame career(String seasonId, String clubDataId, String... alsoCountries) {
         NewCareerBuilder builder = new NewCareerBuilder(application);
         Season season = useSeason(builder, seasonId);
         assertNotNull(season, seasonId);
@@ -271,6 +271,9 @@ class StartSeasonTests extends BaseTest {
         owner.setCountry(england);
         List<Country> selected = new ArrayList<>();
         selected.add(england);
+        for (String c : alsoCountries) {
+            selected.add(db.getCountryByDataId(c));
+        }
         Club club = db.getClubByDataId(clubDataId);
         assertNotNull(club, clubDataId);
         return builder.start(new NewCareerChoices().season(season).manager(owner).countries(selected)

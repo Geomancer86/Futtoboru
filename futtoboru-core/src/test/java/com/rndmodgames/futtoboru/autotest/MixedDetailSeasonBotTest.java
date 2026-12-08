@@ -28,15 +28,16 @@ import com.rndmodgames.futtoboru.system.newgame.LeagueDetail;
  * LD-14 (D73, LEAGUE_DETAIL section 3.7): one headless season in a mixed world. A bot career at Nottingham Forest from
  * the 1893-94 new game (seed 1893), in which on day one the player asks Argentina (a background league at Scores) to
  * run at Squads and the Football League's Second Division (Full, AI) to run Quick, both from their next season. The
- * bot plays to 1 June 1894: Argentina's 1894 season opens (its clubs get squads) and England's 1 May rollover applies
- * the Second Division's change. {@link LeagueDetailInvariants} holds on the first of every month and at the end.
+ * bot plays to 15 June 1894: Argentina's 1894 season opens (its clubs get squads) and England's rollover applies the
+ * Second Division's change (PACK-94: the Southern League is founded on 1 June 1894 from some of its clubs, so the
+ * Second Division's next season is made on 2 June, not at the 1 May rollover). {@link LeagueDetailInvariants} holds on the first of every month and at the end.
  * Slow tier: Jenkins nightly runs it.
  */
 @Tag("slow")
 class MixedDetailSeasonBotTest extends BaseTest {
 
     static final long SEED = 1893L;
-    static final LocalDate STOP = LocalDate.of(1894, 6, 1);
+    static final LocalDate STOP = LocalDate.of(1894, 6, 15);
     static final String ARG = ForeignLeagues.ARGENTINA;
 
     @AfterAll

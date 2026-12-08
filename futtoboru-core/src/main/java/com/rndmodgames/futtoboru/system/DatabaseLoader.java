@@ -145,6 +145,10 @@ public class DatabaseLoader {
     private Set<String> startEditions = new HashSet<>();
     /** FIX-ARG65-WORLD: data ids of the editions a companion season brings (play editions of other countries) */
     private Set<String> companionEditions = new HashSet<>();
+    /** FIX-COMPANION-SEASON: each companion edition's own season start (England 1965-66: 1 April 1965) */
+    private Map<String, LocalDateTime> companionStarts = new HashMap<>();
+    /** FIX-COMPANION-SEASON: the day each companion country joins (its own season's start), by country data id */
+    private Map<String, LocalDateTime> companionJoins = new HashMap<>();
     /** FIX-ARG65-WORLD: the creation scripts of those editions, kept apart: a career takes those of ticked countries */
     private List<com.rndmodgames.futtoboru.data.scripts.BasicScript> companionScripts = new ArrayList<>();
     private java.util.TreeMap<Integer, List<com.rndmodgames.futtoboru.data.ContractBand>> contractBands =
@@ -623,6 +627,8 @@ public class DatabaseLoader {
         seasonLeagueClubs = new java.util.TreeMap<>();
         startEditions = new HashSet<>();
         companionEditions = new HashSet<>();
+        companionStarts = new HashMap<>();
+        companionJoins = new HashMap<>();
         companionScripts = new ArrayList<>();
         mainAuthority = null;
     }
@@ -983,6 +989,7 @@ public class DatabaseLoader {
                 new HashMap<>();
         Map<String, java.util.NavigableMap<Integer, com.rndmodgames.futtoboru.engine.cup.NeutralVenues.Rules>> neutral =
                 new HashMap<>();
+        java.util.Set<String> base = new java.util.HashSet<>();
         Map<String, Integer[]> earliest = new HashMap<>(); // PACK-91: country -> {first key, its start day's season}
         for (DataRecord r : data.all(GameData.SEASON)) {
             int startYear = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.defaultStartYearOf(
@@ -1000,6 +1007,7 @@ public class DatabaseLoader {
                     continue; // unknown country (reported by GameData)
                 }
                 if (shellCalendar(c)) {
+                    base.add(country); // D80 DC-03a2: England's explicit entry: its calendar is the seasons' own block
                     // START65-09: an entry with no rules of its own (the 1965-66 England shell, notes only) is no own
                     // calendar: read as one it took the code defaults, FA Cup included, and moved the FA Cup of every
                     // English career (an 1888 start too) onto a country calendar (NationalCups.ownCalendar)
@@ -1036,6 +1044,7 @@ public class DatabaseLoader {
             own.putIfAbsent(first[1], own.get(first[0]));
         });
         com.rndmodgames.futtoboru.engine.temporal.CalendarRules.install(calendars, countryCalendars);
+        com.rndmodgames.futtoboru.engine.temporal.CalendarRules.installBase(base);
         com.rndmodgames.futtoboru.engine.cup.NeutralVenues.install(neutral);
         useContractYear(data);
         Log.info(Log.DATA_LOADING, "Season calendars: " + calendars.keySet() + "; neutral grounds: " + neutral.keySet());
@@ -1549,8 +1558,6 @@ public class DatabaseLoader {
         }
     }
 
-    /** FIX-ARG65-WORLD (placeholder, D30): companion seasons are read for calendar-year starts from this year on */
-    private static final int COMPANION_FROM_YEAR = 1946;
     /** FIX-ARG65-WORLD: a companion season starts within this many days of the career's start */
     private static final long COMPANION_REACH_DAYS = 366;
 
@@ -1563,7 +1570,7 @@ public class DatabaseLoader {
      */
     private void loadCompanions(GameData data, Season start, IdAllocator dataIds, RandomSource rng) {
         DataRecord startRecord = data.get(GameData.SEASON, start.getDataId());
-        if (startRecord == null || start.getStartDate().getYear() < COMPANION_FROM_YEAR
+        if (startRecord == null || !startRecord.bool("companions", false)
                 || !isCalendarYearRecord(startRecord)) {
             return;
         }
@@ -1613,6 +1620,9 @@ public class DatabaseLoader {
                 source.getCountries().add(countriesByDataId.get(country));
             }
         }
+        for (String country : countries) {
+            companionJoins.put(country, day);
+        }
         Set<String> leagueClubs = new HashSet<>();
         Map<CompetitionEdition, Competition> editions = new LinkedHashMap<>();
         List<DataRecord> records = new ArrayList<>();
@@ -1633,7 +1643,9 @@ public class DatabaseLoader {
         Set<String> here = new java.util.LinkedHashSet<>();
         for (DataRecord sq : data.records("squad", r.id())) {
             DataRecord club = data.get(GameData.CLUB, sq.ref("club"));
-            if (club != null && countries.contains(club.ref("country"))) {
+            // FIX-FACUP-252: a club of another country that plays in a ticked country's league (Cardiff in the English
+            // divisions) loads with it
+            if (club != null && (countries.contains(club.ref("country")) || leagueClubs.contains(club.id()))) {
                 here.add(club.id());
             }
         }
@@ -1658,10 +1670,16 @@ public class DatabaseLoader {
             sourcedQualifying(e, edition);
             startEditions.add(canonical(GameData.EDITION, edition.getDataId()));
             companionEditions.add(canonical(GameData.EDITION, edition.getDataId()));
+            companionStarts.put(canonical(GameData.EDITION, edition.getDataId()), day);
             competition.getEditions().add(edition);
             editions.put(edition, competition);
         }
         ScriptsLoader.load(source, editions, id -> countriesById(id), c -> authorityFounded(c));
+        for (com.rndmodgames.futtoboru.data.scripts.BasicScript script : source.getSeasonScripts()) {
+            // FIX-COMPANION-SEASON: the league is made, dated and labelled on its own season (1965-66), never the
+            // career's (an Argentine 1 January 1965 start gave England's leagues the 1964-65 calendar)
+            script.getScriptValues().put(ScriptsLoader.SEASON_START, day);
+        }
         companionScripts.addAll(source.getSeasonScripts());
         Log.info(Log.DATA_LOADING, "Companion season " + r.id() + " for " + countries + ": " + here.size() + " clubs, "
                 + editions.size() + " editions");
@@ -1672,6 +1690,28 @@ public class DatabaseLoader {
         synchronized (DatabaseLoader.class) {
             return edition != null && edition.getDataId() != null
                     && companionEditions.contains(canonical(GameData.EDITION, edition.getDataId()));
+        }
+    }
+
+    /**
+     * FIX-COMPANION-SEASON: the day a companion edition's own season starts (England 1965-66: 1 April 1965), or null
+     * for any other edition. A ticked country joins the career on that day: its competitions wait for their scripts.
+     */
+    public LocalDateTime getCompanionStart(CompetitionEdition edition) {
+        synchronized (DatabaseLoader.class) {
+            return edition == null || edition.getDataId() == null ? null
+                    : companionStarts.get(canonical(GameData.EDITION, edition.getDataId()));
+        }
+    }
+
+    /**
+     * FIX-COMPANION-SEASON: the day a ticked country of a companion season joins the career (England and Scotland:
+     * 1 April 1965 in an Argentina 1965 start), or null when the country is no companion. Before it, its clubs play no
+     * competition (no charity cup of the season before either).
+     */
+    public LocalDateTime getCompanionJoin(String countryDataId) {
+        synchronized (DatabaseLoader.class) {
+            return countryDataId == null ? null : companionJoins.get(countryDataId);
         }
     }
 
@@ -1848,7 +1888,7 @@ public class DatabaseLoader {
         Club club = new Club();
         club.setId(record.runtimeId());
         club.setDataId(record.id());
-        club.setName(record.str("name"));
+        club.setName(com.rndmodgames.futtoboru.system.data.ClubNames.nameIn(data, record, season));
         club.setFullName(record.str("fullName", record.str("name")));
         club.setUrlSource(record.first("sources"));
         club.setYear(record.integer("founded"));
@@ -1911,7 +1951,7 @@ public class DatabaseLoader {
         Club club = new Club();
         club.setId(record.runtimeId());
         club.setDataId(record.id());
-        club.setName(record.str("name"));
+        club.setName(com.rndmodgames.futtoboru.system.data.ClubNames.nameIn(data, record, year));
         club.setFullName(record.str("fullName", record.str("name")));
         club.setUrlSource(record.first("sources"));
         club.setYear(record.integer("founded"));
@@ -2098,7 +2138,7 @@ public class DatabaseLoader {
             Club club = new Club();
             club.setId(clubRecord.runtimeId());
             club.setDataId(clubRecord.id());
-            club.setName(clubRecord.str("name"));
+            club.setName(com.rndmodgames.futtoboru.system.data.ClubNames.nameIn(data, clubRecord, startYear));
             club.setFullName(clubRecord.str("fullName", clubRecord.str("name")));
             club.setUrlSource(clubRecord.first("sources"));
             club.setYear(clubRecord.integer("founded"));
@@ -2264,7 +2304,8 @@ public class DatabaseLoader {
             // FIX-STOKE: reserves on expenses, a League club's wages within what its ground takes (no draw)
             boolean league = leagueClubs.contains(club.getDataId());
             if (sq.has("wageBill")) { // START65-09: the squad's own yearly bill (1965-66 pack) sets its wages
-                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fitToBill(club, band, sq.decimal("wageBill"));
+                com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fitToBill(club, band,
+                        billInPounds(data, club, sq.ref("currency"), sq.decimal("wageBill"), start.toLocalDate()));
             } else {
                 com.rndmodgames.futtoboru.engine.contracts.StartingTerms.fit(club, band,
                         com.rndmodgames.futtoboru.data.ClubEconomy.forStanding(getEconomies(startYear),
@@ -2664,6 +2705,21 @@ public class DatabaseLoader {
     /** @return a Club by data id (aliases followed) or null */
     public Club getClubByDataId(String dataId) {
         return clubsByDataId.get(canonical(GameData.CLUB, dataId));
+    }
+
+    /**
+     * FIX-START-TERMS-MN (D31): a start squad's yearly wage bill in engine pounds. Contracts are fitted in pounds and
+     * {@code BookMoney.assign} turns them into the club's money once; a bill the pack states in its own money (m$n)
+     * is divided by that money's rate first, so it is converted once and not twice. Pounds (or no rate) unchanged.
+     */
+    public static java.math.BigDecimal billInPounds(GameData data, Club club, String currency, java.math.BigDecimal bill,
+            java.time.LocalDate day) {
+        if (bill == null || currency == null || club.getCountry() == null) {
+            return bill;
+        }
+        java.math.BigDecimal rate = com.rndmodgames.futtoboru.engine.finances.BookMoney
+                .perPound(club.getCountry().getDataId(), currency, data, day);
+        return rate == null ? bill : bill.divide(rate, 6, java.math.RoundingMode.HALF_UP);
     }
 
     /** ARG65-08: the books the loaded pack's squads state in their own money, by club data id */

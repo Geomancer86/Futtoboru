@@ -227,36 +227,36 @@ class AmateurismoMarronTests extends BaseTest {
     }
 
     /**
-     * FIX-LINDEBT3 (D31): an AI club's points verdict is the record of its table's deduction: the case is kept a year
-     * (pruned after {@code PRUNE_DAYS} before, the table stood below its matches with no sanction on record; a league
-     * may play past the contracts' 30 April); a fine is pruned as before.
+     * FIX-CAMBUSLANG (D31): an AI club's points verdict stays on record while the table it docked runs (to the end of
+     * its season); a fine of the same age is pruned after PRUNE_DAYS as before.
      */
     @Test
-    void aPointsVerdictStaysOnRecordAYear() {
-        Club a = club(1, "argentina", 14, 10f);
-        Club b = club(2, "argentina", 14, 15f);
-        Club mine = club(3, "argentina", 14, 10f);
-        SaveGame g = game(mine, a, b);
-        LocalDateTime made = LocalDateTime.of(1893, 9, 4, 4, 0);
-        UnderTheTable points = new UnderTheTable(1L, 2L, 205L, UnderTheTable.LURE, UnderTheTable.MONEY, 0, made);
+    void aPointsVerdictStaysOnRecordToTheEndOfItsSeason() {
+        Club human = club(1, "scotland", 14, 10f);
+        Club cambuslang = club(2, "scotland", 14, 12f);
+        Club renton = club(3, "scotland", 14, 12f);
+        SaveGame g = game(human, cambuslang, renton);
+        LocalDateTime ruled = LocalDateTime.of(1890, 9, 6, 0, 0); // 1890-91
+        UnderTheTable points = new UnderTheTable(cambuslang.getId(), renton.getId(), 301L, UnderTheTable.LURE,
+                UnderTheTable.MONEY, 100, ruled.minusDays(20));
         points.setStatus(UnderTheTable.JOINED);
-        points.setInquiry(made.plusDays(7));
+        points.setInquiry(ruled);
         points.setVerdict(UnderTheTable.POINTS);
-        UnderTheTable fine = new UnderTheTable(1L, 2L, 206L, UnderTheTable.LURE, UnderTheTable.MONEY, 0, made);
+        UnderTheTable fine = new UnderTheTable(renton.getId(), cambuslang.getId(), 201L, UnderTheTable.LURE,
+                UnderTheTable.MONEY, 100, ruled.minusDays(20));
         fine.setStatus(UnderTheTable.JOINED);
-        fine.setInquiry(made.plusDays(7));
+        fine.setInquiry(ruled);
         fine.setVerdict(UnderTheTable.FINE);
         g.getUnderTheTable().add(points);
         g.getUnderTheTable().add(fine);
         RandomSource root = RandomSource.seeded(1L);
-        LocalDateTime later = made.plusDays(7 + AmateurismoMarron.PRUNE_DAYS + 7); // a Monday in the season
-        AmateurismoMarron.daily(g, later.plusDays(1), root);
-        assertTrue(g.getUnderTheTable().contains(points), "the deduction stays on record while its season runs");
-        assertFalse(g.getUnderTheTable().contains(fine), "a fine goes as before");
-        AmateurismoMarron.daily(g, LocalDateTime.of(1894, 5, 8, 4, 0), root);
-        assertTrue(g.getUnderTheTable().contains(points), "still there in May: a league may play into it");
-        AmateurismoMarron.daily(g, LocalDateTime.of(1894, 9, 18, 4, 0), root);
-        assertFalse(g.getUnderTheTable().contains(points), "gone a year after the verdict");
+        AmateurismoMarron.daily(g, LocalDateTime.of(1891, 3, 10, 4, 0), root); // a Tuesday, past PRUNE_DAYS
+        assertTrue(g.getUnderTheTable().contains(points), "the points off stand in the 1890-91 table");
+        assertFalse(g.getUnderTheTable().contains(fine), "an old fine is pruned");
+        AmateurismoMarron.daily(g, LocalDateTime.of(1891, 5, 5, 4, 0), root); // the Scottish table runs into May
+        assertTrue(g.getUnderTheTable().contains(points), "kept past the 1 May rollover while the table may run");
+        AmateurismoMarron.daily(g, LocalDateTime.of(1891, 10, 14, 4, 0), root); // 1891-92 under way
+        assertFalse(g.getUnderTheTable().contains(points), "pruned once its season is surely over");
     }
 
     @Test

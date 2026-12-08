@@ -98,8 +98,8 @@ class OutlawLeaguesTests extends BaseTest {
         assertEquals(before.factor(), after.factor(), 1e-9, "over by winter 1949");
         assertTrue(during.weigh(0.4) > before.weigh(0.4));
         assertTrue(during.why().contains("on strike") && !before.why().contains("on strike"), during.why());
-        assertTrue(OutlawLeagues.striking(OutlawLeagues.STRIKE_FROM)
-                && !OutlawLeagues.striking(OutlawLeagues.STRIKE_TO));
+        assertTrue(OutlawLeagues.striking(OutlawLeagues.strikeFrom())
+                && !OutlawLeagues.striking(OutlawLeagues.strikeTo()));
         // an English club's man in the same weeks: no strike at home
         Club arsenal = club("Arsenal", "england");
         Player gunner = man(arsenal, "england");
@@ -147,17 +147,17 @@ class OutlawLeaguesTests extends BaseTest {
         Player p = man(river, "argentina");
         game.getAllPlayers().add(p);
         moveOn(p, river, millonarios, MAY_1950);
-        LocalDate dayBefore = OutlawLeagues.AMNESTY.minusDays(1);
+        LocalDate dayBefore = OutlawLeagues.amnesty().minusDays(1);
         assertEquals(0, OutlawLeagues.amnesty(game, dayBefore), "nothing before the day");
         assertFalse(TransferGates.allowed(p, millonarios, river, dayBefore));
         // read on or after the day the bar no longer stands, even before the day's step has run
-        assertTrue(TransferGates.allowed(p, millonarios, river, OutlawLeagues.AMNESTY));
-        OutlawLeagues.daily(game, OutlawLeagues.AMNESTY);
-        assertEquals(OutlawLeagues.AMNESTY, Bars.of(p).get(0).getUntil(), "lifted on the amnesty day");
+        assertTrue(TransferGates.allowed(p, millonarios, river, OutlawLeagues.amnesty()));
+        OutlawLeagues.daily(game, OutlawLeagues.amnesty());
+        assertEquals(OutlawLeagues.amnesty(), Bars.of(p).get(0).getUntil(), "lifted on the amnesty day");
         assertNull(OutlawLeagues.outlawBar(p, LocalDate.of(1955, 3, 1)));
         assertTrue(TransferGates.allowed(p, millonarios, river, LocalDate.of(1955, 3, 1)));
         // a move to Colombia on or after the amnesty makes no outlaw
-        assertFalse(OutlawLeagues.laysBar(river, millonarios, OutlawLeagues.AMNESTY));
+        assertFalse(OutlawLeagues.laysBar(river, millonarios, OutlawLeagues.amnesty()));
     }
 
     @Test

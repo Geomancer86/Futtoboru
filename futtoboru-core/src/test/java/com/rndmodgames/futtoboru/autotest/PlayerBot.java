@@ -69,6 +69,8 @@ public final class PlayerBot {
     /** Every choice the bot makes that a player could make differently. */
     public static final class Strategy {
         public String clubDataId = "preston-north-end";
+        /** DC-03c: further countries (data ids) ticked beside England */
+        public List<String> alsoCountries = List.of();
         /** chance a month that he moves a bench man into the side */
         public double tinkerChance = 0.3;
         /** RET-02g: chance the retained list follows the trainer (else the committee), as the bulk presses do */
@@ -215,7 +217,12 @@ public final class PlayerBot {
     /** LD-14: as {@link #newGame(long, Strategy)}, starting in the season of that data id ("1893-94") */
     public static PlayerBot newGame(long seed, Strategy strategy, String seasonDataId) {
         Futtoboru app = new Futtoboru(seed);
-        app.prepareNewGame();
+        if ("1888-89".equals(seasonDataId)) {
+            app.prepareNewGame();
+        } else {
+            // the database is built for one start season (pack.json startSeasons), as New Game's season step does
+            app.prepareNewGame(null, seasonDataId);
+        }
 
         Season season = DatabaseLoader.getInstance().getSeasonByDataId(seasonDataId);
         if (season == null) {
@@ -234,6 +241,9 @@ public final class PlayerBot {
         }
         List<Country> selected = new ArrayList<>();
         selected.add(england);
+        for (String id : strategy.alsoCountries) {
+            selected.add(DatabaseLoader.getInstance().getCountryByDataId(id));
+        }
         SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(season).manager(owner)
                 .countries(selected).startingCountry(england).profession(secretary).club(start)
                 .deskPreset(strategy.deskPreset)

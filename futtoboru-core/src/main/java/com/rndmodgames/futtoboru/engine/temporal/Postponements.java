@@ -367,12 +367,21 @@ public final class Postponements {
     }
 
     /**
+     * FIX-APRIL-WINDOW: the calendar of the season a match is played in: an April match belongs to the season still
+     * being played (forDate would send it to the next season, whose closing is a year away).
+     */
+    static SeasonCalendar seasonOfMatch(Match match, LocalDate today) {
+        return SeasonCalendar.forSeason(SeasonCalendar.playedSeasonOf(
+                match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : today),
+                SeasonCalendar.activeCountry());
+    }
+
+    /**
      * The League's rule (placeholder, D30): the first allowed day from {@code today + NOTICE_DAYS} to the closing on
      * which both clubs are free and rested; else free; else the first free day after the closing.
      */
     public static LocalDate leagueDate(SaveGame game, Match match, LocalDate today) {
-        SeasonCalendar calendar = SeasonCalendar.forDate(match.getMatchDateTime() != null
-                ? match.getMatchDateTime().toLocalDate() : today);
+        SeasonCalendar calendar = seasonOfMatch(match, today);
         LocalDate closing = calendar.leagueClosing();
         Set<LocalDate> blocked = calendar.leagueBlockedDates();
         LocalDate first = today.plusDays(NOTICE_DAYS);

@@ -43,8 +43,14 @@ public final class NewGameClubs {
                 if (companionOfAnotherCountry(comp, selectedCountries)) {
                     continue; // FIX-ARG65-WORLD: England 1965-66's league, not ticked, brings no clubs to an Argentine one
                 }
+                // FIX-COMPANION-SEASON: a ticked country on another calendar (England 1965-66 in an Argentine 1 January
+                // 1965 start) joins on its own season's day: its leagues and cups enter the lists by their creation
+                // scripts, never before (an "FA Cup 1964-65" opened in January 1965); its clubs are there from day one
+                boolean joinsLater = companionJoinsLater(game, comp);
                 // FIX-CUPSHARE: the game gets its own copy (the loaded data stays as loaded), once per competition id
-                if (Competition.COMPETITION_CUP.equals(comp.getCompetitionType())) {
+                if (joinsLater) {
+                    Log.info(Log.UI_MENU, "NewGameClubs", comp.getName() + " joins on its own season's day");
+                } else if (Competition.COMPETITION_CUP.equals(comp.getCompetitionType())) {
                     if (!listsCompetition(game.getAllCups(), comp)) {
                         game.getAllCups().add(comp.copyForGame());
                     }
@@ -149,6 +155,28 @@ public final class NewGameClubs {
             }
         }
         return companion;
+    }
+
+    /**
+     * FIX-COMPANION-SEASON: true for a competition whose play editions all come from a companion season that starts
+     * after the career's first day (England's 1965-66 leagues and cups in an Argentina 1965 start).
+     */
+    static boolean companionJoinsLater(SaveGame game, Competition comp) {
+        if (comp.getEditions() == null || game.getGameStartDate() == null) {
+            return false;
+        }
+        boolean later = false;
+        for (CompetitionEdition e : comp.getEditions()) {
+            if (!DatabaseLoader.getInstance().isPlayEdition(e)) {
+                continue;
+            }
+            java.time.LocalDateTime start = DatabaseLoader.getInstance().getCompanionStart(e);
+            if (start == null || !start.isAfter(game.getGameStartDate())) {
+                return false;
+            }
+            later = true;
+        }
+        return later;
     }
 
     /** SCO-1890: true when the competition is a league founded after the game's start (competitions.json `founded`). */

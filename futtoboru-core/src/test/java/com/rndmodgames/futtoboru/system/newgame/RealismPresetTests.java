@@ -73,7 +73,7 @@ class RealismPresetTests {
         WorldOptions.recordPreset(balanced, RealismPreset.BALANCED);
         assertEquals("balanced", WorldOptions.nonDefault(balanced).get(WorldOptions.PRESET));
         String text = SaveCodec.encode(balanced, "World", LocalDateTime.of(2000, 1, 1, 0, 0));
-        assertEquals(12, SaveCodec.SAVE_VERSION); // v9 = ECO-05, v10 = ECO-11, v11 = MGR-03b (rung latch, title), v12 = RG-4 (regen pool); not the world options
+        assertEquals(13, SaveCodec.SAVE_VERSION); // v9 = ECO-05, v10 = ECO-11, v11 = MGR-03b (rung latch, title), v12 = RG-4 (regen pool), v13 = DC-02 (countries); not the world options
         LoadResult result = SaveCodec.decode(text);
         assertNotNull(result.getGame(), String.valueOf(result.getMessage()));
         assertEquals(RealismPreset.BALANCED, WorldOptions.preset(result.getGame()));
