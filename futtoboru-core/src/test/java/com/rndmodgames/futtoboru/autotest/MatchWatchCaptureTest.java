@@ -51,6 +51,7 @@ class MatchWatchCaptureTest extends BaseTest {
     private static final Path OUT = Path.of("target", "match-ux");
     private static boolean loadedVisUi;
     private static Career1965 run;
+    private static boolean headlineSeen;
 
     private static Object dflt(Class<?> type) {
         if (type == boolean.class) {
@@ -157,6 +158,12 @@ class MatchWatchCaptureTest extends BaseTest {
         view.skipIntro();
         frames(view, 30);
         written.addAll(capture(view, stage, live, "1_kickoff", header));
+        // MATCH-UX-7: a long headline (the real goal comes with the half-time panel up, which hides it) at every size
+        Object head = field(view, "headline");
+        java.lang.reflect.Method show = head.getClass().getDeclaredMethod("show", String.class, double.class);
+        show.setAccessible(true);
+        show.invoke(head, "GOAL! Wilkinson-Featherstonehaugh, 89 min", shownSeconds(view, live));
+        written.addAll(capture(view, stage, live, "1b_headline", header));
 
         boolean mid = false;
         boolean goal = false;
@@ -201,6 +208,7 @@ class MatchWatchCaptureTest extends BaseTest {
         written.addAll(capture(view, stage, live, "5b_full_time_panel", header));
         view.dispose();
 
+        assertTrue(headlineSeen, "the goal's headline was up at some size");
         assertTrue(mid && half, "mid-first-half and half-time reached");
         assertTrue(live.finished(), "full time reached");
         for (String name : written) {
@@ -291,6 +299,13 @@ class MatchWatchCaptureTest extends BaseTest {
         view.render(0f);
     }
 
+    /** the match seconds the screen has got to (what the headline's clock reads) */
+    private static double shownSeconds(MatchWatchView view, EcsMatchEngine.Live live) throws ReflectiveOperationException {
+        java.lang.reflect.Method m = MatchWatchView.class.getDeclaredMethod("shownTickLimit");
+        m.setAccessible(true);
+        return ((Number) m.invoke(view)).doubleValue() * live.world().tickSeconds();
+    }
+
     private static void frames(MatchWatchView view, int n) {
         for (int i = 0; i < n; i++) {
             view.render(1f / 30f);
@@ -369,6 +384,25 @@ class MatchWatchCaptureTest extends BaseTest {
             assertTrue(lo.y + strip.getHeight() <= board.getY() + 0.5f, where + ": the strip is under the scoreboard");
             assertTrue(lo.y >= h / 2f, where + ": the strip is in the top half, off the pitch's centre: " + lo.y);
         }
+        // MATCH-UX-7: the headline, when up, lies inside the pitch area and clear of the scoreboard, timeline and strip
+        Actor head = (Actor) field(view, "headlineLabel");
+        if (head.isVisible()) {
+            Vector2 lo = head.localToStageCoordinates(new Vector2(0, 0));
+            assertTrue(lo.x >= -0.5f && lo.x + head.getWidth() <= colX + 0.5f && lo.y >= -0.5f
+                    && lo.y + head.getHeight() <= h + 0.5f, where + ": the headline outside the pitch area: " + lo + " "
+                    + head.getWidth() + "x" + head.getHeight());
+            Actor line = (Actor) field(view, "timeline");
+            assertTrue(lo.y + head.getHeight() <= board.getY() + 0.5f && lo.y + head.getHeight() <= line.getY() + 0.5f,
+                    where + ": the headline overlaps the scoreboard or the timeline");
+            if (strip.isVisible()) {
+                assertTrue(lo.y + head.getHeight() <= strip.getY() + 0.5f, where + ": the headline overlaps the strip");
+            }
+            headlineSeen = true;
+        }
+        // MATCH-UX-8: the scoreboard ends left of the ticker column
+        assertTrue(board.getX() >= -0.5f && board.getX() + board.getWidth() <= colX + 0.5f, where
+                + ": the scoreboard reaches into the ticker column: right edge " + (board.getX() + board.getWidth())
+                + " column " + colX);
         assertTrue(scroll.getHeight() > 0, where + ": the commentary has height");
         Actor stats = (Actor) field(view, "statsPanel");
         if (stats.isVisible()) {
