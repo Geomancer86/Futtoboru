@@ -1,0 +1,205 @@
+{
+  "batch": "RP-ARG65S6",
+  "season": "1965",
+  "source_batch": "RP-ARG65S",
+  "source": "laferropedia.com persona pages (Ferro) and one Newell's list blog; each page fetched once; values as printed on the page",
+  "identities": [
+    {
+      "printed": "Julio Etchevest",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/julio-alfredo-etchevest/",
+      "full_name": "Julio Alfredo Etchevest",
+      "birth_date": "1939-07-13",
+      "birthplace": null,
+      "position": "defensor (marcador central)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 34 | 0; debut 28 oct 1962, last match 13 mar 1966",
+      "note": "printed Julio, page Julio Alfredo"
+    },
+    {
+      "printed": "Sergio De Gioia",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/sergio-de-gioia/",
+      "full_name": "Sergio De Gioia",
+      "birth_date": "1937-12-23",
+      "birthplace": null,
+      "position": "defensor (back izquierdo)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 34 | 0 (rows 1960-1966)"
+    },
+    {
+      "printed": "Héctor Berón",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/hector-cochero-beron-jugador-ferro/",
+      "full_name": "Héctor Rubén Berón",
+      "birth_date": "1932-06-19",
+      "birthplace": "Ciudad de Buenos Aires",
+      "position": "mediocampista (entreala derecho)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 32 | 7",
+      "note": "nickname Cochero; printed Héctor, page Héctor Rubén"
+    },
+    {
+      "printed": "Alberto Mogaburu",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/alberto-pedro-mogaburu/",
+      "full_name": "Alberto Pedro Mogaburu",
+      "birth_date": "1933-10-29",
+      "birthplace": "Azul (Buenos Aires)",
+      "position": "defensor (marcador central)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 33 | 0",
+      "note": "printed Alberto, page Alberto Pedro"
+    },
+    {
+      "printed": "José Leonardi",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/jose-bernabe-leonardi/",
+      "full_name": "José Bernabé Leonardi",
+      "birth_date": "1939-06-11",
+      "birthplace": "Ciudad de Buenos Aires",
+      "position": "defensor (marcador lateral)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 31 | 1",
+      "note": "printed José, page José Bernabé"
+    },
+    {
+      "printed": "Eduardo Collado",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/eduardo-collado-2/",
+      "full_name": "Eduardo Collado Solari",
+      "birth_date": "1942-07-31",
+      "birthplace": "Montevideo (Uruguay)",
+      "position": "mediocampista (volante central)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 32 | 0; debut 14 jun 1964",
+      "note": "page adds second surname Solari; slug eduardo-collado-2"
+    },
+    {
+      "printed": "Rodolfo Piazza",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/rodolfo-francisco-piazza/",
+      "full_name": "Rodolfo Francisco Piazza",
+      "birth_date": null,
+      "birthplace": "Villa Fiorito (Buenos Aires)",
+      "position": "arquero",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 15 matches; 'reemplazó en el entretiempo a Roque Marapodi, frente a Gimnasia (La Plata)'",
+      "note": "page prints no birth date (only death 13 Mar 2016)"
+    },
+    {
+      "printed": "Roque Marapodi",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/roque-saverio-marapodi/",
+      "full_name": "Roque Saverio Marapodi",
+      "birth_date": "1929-06-18",
+      "birthplace": "Guaminí (Buenos Aires)",
+      "position": "arquero",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 20 | 0 | 16; last match 16 dic 1965 Ferro 2-Chacarita 1",
+      "note": "printed Roque, page Roque Saverio"
+    },
+    {
+      "printed": "Héctor Luppo",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/hector-luis-luppo/",
+      "full_name": "Héctor Luis Luppo",
+      "birth_date": "1944-04-01",
+      "birthplace": "Justiniano Posse (Córdoba)",
+      "position": "mediocampista (entreala izquierdo)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 4 | 0",
+      "note": "printed Héctor, page Héctor Luis"
+    },
+    {
+      "printed": "Juan Orrego",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/juan-carlos-orrego/",
+      "full_name": "Juan Carlos Orrego",
+      "birth_date": null,
+      "birthplace": null,
+      "position": "defensor (marcador de punta)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 3 | 0; debut 13 mayo 1965, last 4 jul 1965",
+      "note": "page prints only 'Nacimiento: 1944' (year, no full date)"
+    },
+    {
+      "printed": "Lionel D'Aversa",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/lionel-osvaldo-daversa/",
+      "full_name": "Lionel Osvaldo D'Aversa",
+      "birth_date": null,
+      "birthplace": null,
+      "position": "mediocampista (volante izquierdo)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 2 | 0; debut 20 jun 1965, last 31 oct 1965",
+      "note": "no birth date on page; printed Lionel, page Lionel Osvaldo"
+    },
+    {
+      "printed": "Héctor Carrasco",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/hector-roberto-carrasco/",
+      "full_name": "Héctor Roberto Carrasco",
+      "birth_date": null,
+      "birthplace": "General Pintos (Buenos Aires)",
+      "position": "mediocampista (centromedio)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 2 | 0 (rows 1961-1966)",
+      "note": "no birth date on page; a second page hector-gabriel-carrasco exists on the site, not fetched"
+    },
+    {
+      "printed": "Carlos M. Rodríguez",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/carlos-manuel-rodriguez/",
+      "full_name": "Carlos Manuel Rodríguez",
+      "birth_date": "1944-01-31",
+      "birthplace": "Ciudad de Buenos Aires",
+      "position": "mediocampista (volante)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 2 | 0; debut 12 dic 1965; 'Llegó procedente de River'",
+      "note": "printed middle initial M matches Manuel"
+    },
+    {
+      "printed": "José Díaz",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/jose-diaz/",
+      "full_name": "José Díaz",
+      "birth_date": null,
+      "birthplace": null,
+      "position": "defensor (half izquierdo)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 1 | 0 (also 1964); last match 9 mayo 1965 Ferro 0-Independiente 0",
+      "note": "page prints only 'José Diaz', no birth date; common name, matched on the page's own Ferro 1965 row"
+    },
+    {
+      "printed": "Juan Pastorini",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/juan-andres-pastorini/",
+      "full_name": "Juan Andrés Pastorini",
+      "birth_date": "1941-08-20",
+      "birthplace": "Chivilcoy (Buenos Aires)",
+      "position": "delantero",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 25 | 8",
+      "note": "printed Juan, page Juan Andrés"
+    },
+    {
+      "printed": "Angel Marcos",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/angel-alberto-marcos/",
+      "full_name": "Ángel Alberto Marcos",
+      "birth_date": "1943-04-07",
+      "birthplace": "Ciudad de Buenos Aires",
+      "position": "delantero (puntero derecho)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 11 | 2",
+      "note": "printed Angel, page Ángel Alberto"
+    },
+    {
+      "printed": "Rubén Fernández",
+      "club": "ferro-carril-oeste",
+      "article_url": "https://laferropedia.com/persona/ruben-emilio-fernandez/",
+      "full_name": "Rubén Emilio Fernández",
+      "birth_date": "1940-07-21",
+      "birthplace": null,
+      "position": "delantero (centrodelantero)",
+      "club_span_quoted": "Campañas table: 1965 | Primera División | 9 | 3; 'En 1965 regresó a Ferro.'",
+      "note": "printed Rubén, page Rubén Emilio"
+    },
+    {
+      "printed": "Alfredo Gironacci",
+      "club": "newells-old-boys",
+      "article_url": "http://almaleprosaensanmiguel.blogspot.com/2015/12/newells-listado-jugadores-1939-2015.html",
+      "full_name": "Alfredo Gironacci",
+      "birth_date": null,
+      "birthplace": null,
+      "position": "arquero",
+      "club_span_quoted": "Newell's player list row: 'GIRONACCI ALFREDO 167 1960 1966 ARQUERO' (matches, from, to)",
+      "note": "fan-blog list table, no birth date; row names the first name in full, so matched on the full printed name; other rows of that table are surname + initial only and were NOT accepted"
+    }
+  ]
+}
