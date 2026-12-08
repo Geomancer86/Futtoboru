@@ -35,3 +35,9 @@ Totals: real president 4 -> 8 (Boca, Estudiantes, Gimnasia, Rosario Central adde
 - Stadiums fetched: en La Bombonera, buenosaires.gob.ar Bombonera piece and turismo page, en El Cilindro, Cronista River 60-years piece. Web searches only (no usable page fetched): Rosario Central Gigante capacity 1960s, River pre-1978 capacity (search summaries, not used).
 - **NOT searched for stadium name/capacity**: Independiente, San Lorenzo, Velez, Huracan, Estudiantes, Gimnasia, Newell's, Argentinos, Atlanta, Banfield, Chacarita, Ferro, Lanus, Platense in this batch (RP-ARG65G/G2 covered them with no 1965 capacity). The 1978 World Cup pre-works route was only tried through one River search (no page with a dated pre-works capacity fetched).
 - No Wikidata, no curl; nothing inferred. Output: `proposed/presidents_1965_RP-PR01B.json` (7 rows), `proposed/grounds_1965_RP-PR01B.json` (3 rows, capacity null).
+
+## Fold (RP-PR01B, 2026-12-08)
+- `incoming/RP-PR01B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_1965_RP-PR01B.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/presidents_1965_RP-PR01B.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
