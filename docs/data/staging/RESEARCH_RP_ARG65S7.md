@@ -35,3 +35,8 @@ Total 32.
 
 ## Dead ends (never retried)
 No new dead URLs this run. Earlier S6 dead ends (bdfa, livefutbol, zerozero) were not touched.
+
+## Fold (RP-ARG65S7, 2026-12-08)
+- `incoming/RP-ARG65S7/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/identities_1965_RP-ARG65S7.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
