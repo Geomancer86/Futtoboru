@@ -41,6 +41,14 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/John_Auld_(footballer)"
       },
+      "jimmy-hannah-1868": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Hannah"
+      },
+      "john-winning-murray-1865": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1865)"
+      },
       "hughie-wilson-1869": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season"
@@ -65,24 +73,16 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Sunderland_A.F.C._season"
       },
+      "john-oliver-1865": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/John_Oliver_(footballer,_born_1867)"
+      },
       "tom-porteous-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jimmy-hannah-1868": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "john-winning-murray-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "will-gibson-1865": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "john-oliver-1865": {
-        "position": "full-back",
+        "position": "inside-right",
         "source": "placeholder"
       }
     },
@@ -1228,6 +1228,10 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Jack_Devey"
       },
+      "charlie-athersmith-1865": {
+        "position": "right-wing",
+        "source": "https://en.wikipedia.org/wiki/Charlie_Athersmith"
+      },
       "percy-hislop-1865": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Percy_Hislop"
@@ -1248,11 +1252,11 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Harry_Devey"
       },
-      "billy-dickson-1866": {
-        "position": "right-wing",
-        "source": "placeholder"
+      "john-baird-1865": {
+        "position": "full-back",
+        "source": "https://www.wikidata.org/wiki/Q16031155"
       },
-      "charlie-athersmith-1865": {
+      "billy-dickson-1866": {
         "position": "inside-right",
         "source": "placeholder"
       },
@@ -1260,16 +1264,12 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "john-baird-1865": {
+      "lewis-campbell-1864": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "lewis-campbell-1864": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "w-harper-1872": {
-        "position": "half-back",
+        "position": "inside-left",
         "source": "placeholder"
       }
     },
@@ -1404,6 +1404,10 @@
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Mark_Nicholson_(footballer)"
       },
+      "robert-crone-1870": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Bob_Crone"
+      },
       "tom-pearson-1866": {
         "position": "right-wing",
         "source": "placeholder"
@@ -1426,10 +1430,6 @@
       },
       "tom-mcculloch-1865": {
         "position": "half-back",
-        "source": "placeholder"
-      },
-      "robert-crone-1870": {
-        "position": "left-wing",
         "source": "placeholder"
       }
     },
@@ -1480,9 +1480,17 @@
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Thomas_McKeown_(footballer)"
       },
+      "tom-brandon-1867": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Tom_Brandon_(footballer,_born_1867)"
+      },
       "jimmy-forrest-1864": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Jimmy_Forrest_(footballer)"
+      },
+      "albert-smith-1869": {
+        "position": "half-back",
+        "source": "https://www.wikidata.org/wiki/Q4711233"
       },
       "john-barton-1866": {
         "position": "full-back",
@@ -1500,48 +1508,40 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Nat_Walton"
       },
+      "william-townley-1866": {
+        "position": "half-back",
+        "source": "https://www.wikidata.org/wiki/Q1364003"
+      },
       "willie-almond-1868": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Willie_Almond"
+      },
+      "coombe-hall-1871": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q16029325"
       },
       "john-forbes-1862": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "tom-brandon-1867": {
+      "geordie-dewar-1867": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "geordie-dewar-1867": {
+      "joe-lofthouse-1864": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "joe-lofthouse-1864": {
+      "jimmy-douglas-1859": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "albert-smith-1869": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "jimmy-douglas-1859": {
+      "henry-chippendale-1870": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "william-townley-1866": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "henry-chippendale-1870": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "coombe-hall-1871": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "rowland-pennington-1870": {
-        "position": "right-wing",
+        "position": "goalkeeper",
         "source": "placeholder"
       }
     }
@@ -1569,9 +1569,45 @@
     ],
     "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/662/1891/Bolton_Wanderers.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Alexander Barbour; David McFetteridge; Handel Bentley; Harry Gardiner; James McNee; Jim Cassidy; Jimmy Munro; John Somerville. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances) Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Alex Paton 1890-99; James Brogan 1884-92; Peter Bullough 1888-92. Year spans only, unverified.",
     "positions": {
+      "di-jones-1867": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      },
+      "jimmy-turner-1865-2": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Turner_(English_footballer)"
+      },
+      "kenny-davenport-1862": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Kenny_Davenport"
+      },
+      "alexander-barbour-1862": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q4718306"
+      },
+      "harry-gardiner-1865": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      },
+      "jimmy-munro-1870": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Munro_(footballer,_born_1870)"
+      },
       "handel-bentley-1865": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Handel_Bentley"
+      },
+      "john-somerville-1865": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      },
+      "jim-cassidy-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
+      },
+      "alex-paton-1865": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/1894_FA_Cup_final"
       },
       "james-brogan-1864": {
         "position": "forward",
@@ -1585,52 +1621,16 @@
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "di-jones-1867": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jimmy-turner-1865-2": {
+      "bob-roberts-1864": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "bob-roberts-1864": {
+      "james-mcnee-1865": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "kenny-davenport-1862": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alexander-barbour-1862": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "james-mcnee-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "harry-gardiner-1865": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "jimmy-munro-1870": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "david-mcfetteridge-1865": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "john-somerville-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "jim-cassidy-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "alex-paton-1865": {
-        "position": "half-back",
+        "position": "centre-forward",
         "source": "placeholder"
       }
     }
@@ -1677,6 +1677,10 @@
       }
     ],
     "positions": {
+      "william-rose-1861": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/1893_FA_Cup_final"
+      },
       "dickie-baugh-1864": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Dickie_Baugh"
@@ -1684,6 +1688,10 @@
       "charlie-mason-1863": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Charlie_Mason_(footballer,_born_1863)"
+      },
+      "george-kinsey-1866": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/George_Kinsey"
       },
       "harry-allen-1866": {
         "position": "half-back",
@@ -1701,6 +1709,10 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Albert_Fletcher_(footballer,_born_1867)"
       },
+      "robert-topham-1867": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/1893_FA_Cup_final"
+      },
       "harry-wood-1868": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Harry_Wood_(footballer,_born_1868)"
@@ -1708,6 +1720,14 @@
       "david-wykes-1867": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/David_Wykes"
+      },
+      "charles-booth-1865": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q5075679"
+      },
+      "george-swift-1870": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/George_Swift_(footballer)"
       },
       "billy-heath-1865-2": {
         "position": "forward",
@@ -1717,40 +1737,20 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Charles_Baker_(footballer)"
       },
-      "william-rose-1861": {
-        "position": "goalkeeper",
-        "source": "placeholder"
+      "will-devey-1866": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q8002785"
       },
-      "george-kinsey-1866": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "robert-topham-1867": {
-        "position": "inside-right",
-        "source": "placeholder"
+      "tommy-dunn-1865": {
+        "position": "full-back",
+        "source": "https://www.wikidata.org/wiki/Q2440972"
       },
       "jack-bowdler-1869": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "charles-booth-1865": {
-        "position": "inside-left",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "jim-burleigh-1869": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "george-swift-1870": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "will-devey-1866": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "tommy-dunn-1865": {
-        "position": "right-wing",
+        "position": "inside-right",
         "source": "placeholder"
       }
     }
@@ -1794,9 +1794,21 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869)"
       },
+      "jimmy-oswald-1868": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q6201008"
+      },
       "harry-daft-1866": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Harry_Daft"
+      },
+      "harry-walkerdine-1870": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q10552265"
+      },
+      "andrew-mcgregor-1865": {
+        "position": "half-back",
+        "source": "https://www.wikidata.org/wiki/Q4757953"
       },
       "archie-osborne-1869": {
         "position": "half-back",
@@ -1814,32 +1826,20 @@
         "position": "inside-right",
         "source": "placeholder"
       },
-      "jimmy-oswald-1868": {
+      "billy-gunn-1858": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "billy-gunn-1858": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "james-abrahams-1868": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "harry-walkerdine-1870": {
-        "position": "left-wing",
+        "position": "full-back",
         "source": "placeholder"
       },
       "jack-hendry-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "andrew-mcgregor-1865": {
-        "position": "full-back",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "charlie-bramley-1865": {
-        "position": "half-back",
+        "position": "left-wing",
         "source": "placeholder"
       }
     }
@@ -1855,6 +1855,10 @@
     ],
     "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/681/1891/Crewe_Alexandra.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Harry Stafford (1890-1896). Items: https://www.wikidata.org/wiki/Q2347898",
     "positions": {
+      "john-pearson-1868": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q255431"
+      },
       "edwin-williams-1868": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -1863,12 +1867,8 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "john-pearson-1868": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "harry-stafford-1869": {
-        "position": "right-wing",
+        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -1883,16 +1883,16 @@
     ],
     "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/712/1891/Grimsby_Town.html (only the players that page lists). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): John Ackroyd (1891-1894). Items: https://www.wikidata.org/wiki/Q6218109",
     "positions": {
+      "john-ackroyd-1868": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q6218109"
+      },
       "allan-elleman-1866": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
       "jimmy-lundie-1861": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "john-ackroyd-1868": {
-        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -1929,6 +1929,22 @@
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Bob_Holmes_(footballer)"
       },
+      "jack-gordon-1861": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jack_Gordon_(footballer,_born_1863)"
+      },
+      "jimmy-ross-1866": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Ross_(footballer,_born_1866)"
+      },
+      "thomas-towie-1865": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q16198137"
+      },
+      "hugh-gallacher-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Hugh_Gallacher_(footballer,_born_1870)"
+      },
       "james-trainer-1863": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -1949,32 +1965,16 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "jack-gordon-1861": {
+      "moses-sanders-1873": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "moses-sanders-1873": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "jimmy-ross-1866": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "george-drummond-1865": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       },
       "fred-dewhurst-1863": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "thomas-towie-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "hugh-gallacher-1865": {
-        "position": "full-back",
+        "position": "inside-left",
         "source": "placeholder"
       }
     }
@@ -2002,6 +2002,22 @@
     ],
     "notes": "SQUADS-02: national-football-teams.com club-season page https://www.national-football-teams.com/club/683/1891/Derby_County.html (only the players that page lists). R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jimmy Methven; Johnny McMillan; Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-91, unverified: Wikipedia 'List of Derby County F.C. players' gives Derby 1891-1901; the person record says only sporadic first-team games until 1898-99, so he is a squad man, not a regular. Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03, full statements; rule: first year to the year before the end year, as R-282): Charles Bunyan Sr. 1889-92; Ernest Hickinbottom 1888-93; Arthur Latham 1888-92; Jimmy McLachlan 1890-93; Arthur Hardy 1891-93 (Q4798973); George Ekins 1891-93 (Q5538929). Year spans only, unverified; Wikipedia gives Hardy and Ekins Derby 1891-1893. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Samuel Mills (1891-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Samuel_Mills_(footballer).",
     "positions": {
+      "jack-robinson-1870": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1870)"
+      },
+      "john-cox-1870": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/John_Cox_(footballer)"
+      },
+      "walter-roulstone-1864": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Walter_Roulstone"
+      },
+      "johnny-mcmillan-1871": {
+        "position": "inside-left",
+        "source": "https://en.wikipedia.org/wiki/Johnny_McMillan"
+      },
       "jimmy-methven-1868": {
         "position": "full-back",
         "source": "https://en.wikipedia.org/wiki/Jimmy_Methven"
@@ -2026,40 +2042,24 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/George_Ekins"
       },
-      "jack-robinson-1870": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "john-cox-1870": {
+      "archie-goodall-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "archie-goodall-1865": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
       "john-goodall-1863": {
-        "position": "half-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "steve-bloomer-1874": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "walter-roulstone-1864": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "johnny-mcmillan-1871": {
+      "ernest-hickinbottom-1864": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "ernest-hickinbottom-1864": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "jimmy-mclachlan-1865": {
-        "position": "goalkeeper",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "samuel-mills-1871": {
@@ -2126,6 +2126,18 @@
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/John_Lindsay_(footballer,_born_1862)"
       },
+      "john-mcvicker-1868": {
+        "position": "full-back",
+        "source": "https://www.wikidata.org/wiki/Q16066707"
+      },
+      "jimmy-whitehead-1870": {
+        "position": "inside-right",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Whitehead"
+      },
+      "john-b-kirkham-1869": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/John_B._Kirkham"
+      },
       "pat-gallocher-1865": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Pat_Gallocher"
@@ -2133,6 +2145,10 @@
       "tom-pendergast-1870": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Tom_Pendergast_(footballer)"
+      },
+      "arthur-elliott-1865": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q16066728"
       },
       "joe-clegg-1869": {
         "position": "half-back",
@@ -2146,40 +2162,24 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/William_Shuttleworth_(footballer)"
       },
-      "john-mcvicker-1868": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "george-haworth-1863": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jimmy-whitehead-1870": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "john-b-kirkham-1869": {
+      "john-mclellan-1863": {
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "john-mclellan-1863": {
+      "john-stevenson-1862": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "john-stevenson-1862": {
+      "james-tattersall-1864": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "james-tattersall-1864": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "arthur-elliott-1865": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
       "joe-barr-1868": {
-        "position": "goalkeeper",
+        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -2214,6 +2214,14 @@
       }
     ],
     "positions": {
+      "john-mcpherson-1863": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1867)"
+      },
+      "alex-higgins-1863": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q4717180"
+      },
       "archie-ritchie-1872": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -2222,24 +2230,16 @@
         "position": "full-back",
         "source": "placeholder"
       },
-      "john-mcpherson-1863": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "alex-higgins-1863": {
+      "tinsley-lindley-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "tinsley-lindley-1865": {
+      "frank-burton-1865": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "frank-burton-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "david-russel-1863": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -2387,6 +2387,14 @@
     ],
     "notes": "Champions 1891-92 (37 points). Source: https://en.wikipedia.org/wiki/1891%E2%80%9392_Dumbarton_F.C._season. The fetch cut the table after John Taylor/Willie Thomson; surname-only entries (Richmond, Black, Buchan, Hodge, W. Bell) and Richard Hunter, John Gillan were not staged. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189201021.html R-443: Duncan Stewart: Dumbarton 1887-1892 (Wikipedia infobox; year span) - https://en.wikipedia.org/wiki/Duncan_Stewart_(footballer,_born_1860). Year-level club span on the man's own article, not an appearance record.",
     "positions": {
+      "jack-bell-1868": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jack_Bell_(footballer,_born_1869)"
+      },
+      "john-miller-1870": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q3413117"
+      },
       "john-barr-1865": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -2423,40 +2431,32 @@
         "position": "inside-left",
         "source": "placeholder"
       },
-      "jack-bell-1868": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "james-mcnaught-1870": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "john-miller-1870": {
-        "position": "goalkeeper",
+        "position": "half-back",
         "source": "placeholder"
       },
       "james-galbraith-1865": {
-        "position": "full-back",
+        "position": "left-wing",
         "source": "placeholder"
       },
       "jack-taylor-1872": {
-        "position": "half-back",
+        "position": "goalkeeper",
         "source": "placeholder"
       },
       "william-thomson-1865": {
-        "position": "right-wing",
+        "position": "full-back",
         "source": "placeholder"
       },
       "thomas-mcmillan-1865": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "john-daniel-taylor-1865": {
         "position": "half-back",
         "source": "placeholder"
       },
+      "john-daniel-taylor-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
       "duncan-stewart-1860": {
-        "position": "centre-forward",
+        "position": "inside-right",
         "source": "placeholder"
       }
     }
@@ -3019,6 +3019,10 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
       },
+      "david-robson-1865": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/David_Robson_(footballer,_born_1873)"
+      },
       "alec-boggie-1865": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
@@ -3034,10 +3038,6 @@
       "bob-milarvie-1864": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season"
-      },
-      "david-robson-1865": {
-        "position": "full-back",
-        "source": "placeholder"
       },
       "davie-weir-1863": {
         "position": "half-back",
@@ -3229,84 +3229,84 @@
     ],
     "notes": "3rd in 1891-92. Names from the Hearts line-ups on the London Hearts match pages (league and Scottish Cup); surname-only entries (Hastie, Thomson, A Greig, R Davy) skipped. John McPherson: only the 7 May 1892 line-up (Wikipedia: Forest from 1891, back at Hearts on loan in 1892). Sources: https://londonhearts.com/scores/games/189108151.html, https://londonhearts.com/scores/games/189108221.html, https://londonhearts.com/scores/games/189109051.html, https://londonhearts.com/scores/games/189109121.html, https://londonhearts.com/scores/games/189109191.html, https://londonhearts.com/scores/games/189109211.html (and 18 more match pages). R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1891-92; not a full squad. Sources: https://londonhearts.com/scores/games/189108081.html, https://londonhearts.com/scores/games/189108181.html, https://londonhearts.com/scores/games/189108291.html, https://londonhearts.com/scores/games/189111211.html, https://londonhearts.com/scores/games/189111281.html, https://londonhearts.com/scores/games/189112121.html, https://londonhearts.com/scores/games/189112191.html, https://londonhearts.com/scores/games/189201011.html, https://londonhearts.com/scores/games/189201021.html, https://londonhearts.com/scores/games/189202131.html, https://londonhearts.com/scores/games/189202271.html, https://londonhearts.com/scores/games/189204021.html, https://londonhearts.com/scores/games/189204181.html, https://londonhearts.com/scores/games/189204231.html, https://londonhearts.com/scores/games/189205141.html, https://londonhearts.com/scores/games/189205161.html, https://londonhearts.com/scores/games/189205201.html, https://londonhearts.com/scores/games/189205211.html, https://londonhearts.com/scores/games/189205281.html, https://londonhearts.com/scores/games/189205311.html | PREP-DEDUPE2: removed john-mcpherson-1863 (wrong listing for 1891-92: at Nottingham Forest 1891-1901). Source: https://en.wikipedia.org/wiki/John_McPherson_(footballer,_born_1863)",
     "positions": {
+      "george-goodfellow-1865": {
+        "position": "full-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00242.html"
+      },
+      "johnny-hill-1860": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00217.html"
+      },
+      "davie-ross-1865": {
+        "position": "inside-right",
+        "source": "https://londonhearts.com/scores/newplayers/h00273.html"
+      },
+      "john-waterston-1865": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00274.html"
+      },
+      "william-nicoll-1865": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00283.html"
+      },
+      "james-fairbairn-1865": {
+        "position": "forward",
+        "source": "https://londonhearts.com/scores/newplayers/h01996.html"
+      },
+      "robert-craigie-gray-1865": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00280.html"
+      },
+      "robert-baird-moyes-1865": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h02514.html"
+      },
+      "john-stirling-1865": {
+        "position": "half-back",
+        "source": "https://londonhearts.com/scores/newplayers/h00255.html"
+      },
       "jock-fairbairn-1871": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
       "jimmy-adams-1864": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "george-goodfellow-1865": {
-        "position": "half-back",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "isaac-begbie-1868": {
-        "position": "right-wing",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "james-masterton-1865": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "johnny-hill-1860": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       },
       "willie-taylor-1869": {
-        "position": "centre-forward",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "davie-baird-1869": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "davie-russell-1871": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "davie-ross-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "george-scott-1865": {
         "position": "left-wing",
         "source": "placeholder"
       },
-      "john-waterston-1865": {
+      "davie-russell-1871": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "william-nicoll-1865": {
+      "george-scott-1865": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "james-fairbairn-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "robert-craigie-gray-1865": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "robert-baird-moyes-1865": {
-        "position": "inside-right",
         "source": "placeholder"
       },
       "david-ellis-1865": {
-        "position": "half-back",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "bob-brand-1865-2": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "john-stirling-1865": {
-        "position": "full-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "james-fraser-1868": {
-        "position": "inside-left",
+        "position": "centre-forward",
         "source": "placeholder"
       }
     }
@@ -3374,6 +3374,10 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/James_Kelly_(footballer,_born_1865)"
       },
+      "peter-dowds-1871": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/Peter_Dowds"
+      },
       "neil-mccallum-1868": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Neil_McCallum_(footballer,_born_1868)"
@@ -3406,16 +3410,12 @@
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "peter-dowds-1871": {
+      "alec-brady-1865": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "alec-brady-1865": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
       "john-madden-1865": {
-        "position": "half-back",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "james-mcghee-1865-2": {
@@ -3739,6 +3739,14 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/John_McNicol"
       },
+      "daniel-bruce-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Daniel_Bruce_(footballer,_born_1868)"
+      },
+      "john-cowan-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/John_Cowan_(footballer,_born_1870)"
+      },
       "walter-bruce-1865": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Walter_Bruce_(Scottish_footballer)"
@@ -3763,20 +3771,12 @@
         "position": "centre-forward",
         "source": "placeholder"
       },
-      "daniel-bruce-1865": {
+      "peter-mcfarlane-1865": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "john-cowan-1865": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "peter-mcfarlane-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "jimmy-mclachlan-1865-2": {
-        "position": "left-wing",
+        "position": "inside-left",
         "source": "placeholder"
       }
     }
@@ -3896,6 +3896,14 @@
       }
     ],
     "positions": {
+      "andrew-hannah-1864": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Andrew_Hannah"
+      },
+      "james-mcbride-1865": {
+        "position": "half-back",
+        "source": "https://en.wikipedia.org/wiki/James_McBride_(footballer)"
+      },
       "john-murray-1865-2": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1874)"
@@ -3904,19 +3912,11 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Joseph_Lindsay"
       },
-      "andrew-hannah-1864": {
+      "archibald-mccall-1865": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "archibald-mccall-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "daniel-gerard-devine-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "james-mcbride-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
@@ -3979,6 +3979,10 @@
       }
     ],
     "positions": {
+      "claude-lambie-1868": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q5128921"
+      },
       "thomas-mcinnes-1865": {
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1873)"
@@ -3999,36 +4003,32 @@
         "position": "right-wing",
         "source": "placeholder"
       },
-      "claude-lambie-1868": {
+      "john-harvey-1865": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "john-harvey-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
       "john-mclachlan-1865": {
-        "position": "centre-forward",
+        "position": "half-back",
         "source": "placeholder"
       },
       "thomas-mcintosh-1865": {
-        "position": "full-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "john-mccorkindale-1865": {
-        "position": "inside-left",
+        "position": "full-back",
         "source": "placeholder"
       },
       "william-bowie-1865": {
-        "position": "half-back",
+        "position": "inside-left",
         "source": "placeholder"
       },
       "john-cherrie-1865": {
-        "position": "left-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "andrew-johnstone-1865": {
-        "position": "goalkeeper",
+        "position": "left-wing",
         "source": "placeholder"
       }
     }
@@ -4128,6 +4128,14 @@
     "notes": "Irish League and Irish Cup winners 1891-92 (Cup final 12 Mar 1892, 7-0 v Black Watch; scorers Hill 4, S Torrans, R Torrans, Dalton). Same four men from their Wikipedia pages. Not the full squad. Sources: https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_Cup, https://en.wikipedia.org/wiki/George_Gaffikin, https://en.wikipedia.org/wiki/Sam_Torrans, https://en.wikipedia.org/wiki/Jack_Peden, https://en.wikipedia.org/wiki/William_Dalton_(footballer). R-11: added from the Home Championship line-ups of 1891-92 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-hill-1865. Sources: https://en.wikipedia.org/wiki/Bob_Hill_(footballer) ; https://www.wikidata.org/wiki/Q4932795 R-446: only the men added by this lane (fold unions them into the staged squad). Sources: international_caps_1888-93.json rows for the Ireland XIs of 25 Mar and 8 Apr 1893 (clubs as printed) and Wikipedia player articles (Milne, Forbes) for club spans.",
     "moves": [],
     "positions": {
+      "jack-peden-1863": {
+        "position": "left-wing",
+        "source": "https://en.wikipedia.org/wiki/Jack_Peden"
+      },
+      "bob-hill-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Bob_Hill_(footballer)"
+      },
       "samuel-torrans-1869": {
         "position": "goalkeeper",
         "source": "placeholder"
@@ -4140,24 +4148,16 @@
         "position": "half-back",
         "source": "placeholder"
       },
-      "jack-peden-1863": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
       "nathaniel-mckeown-1868": {
-        "position": "inside-right",
+        "position": "right-wing",
         "source": "placeholder"
       },
       "william-gordon-1871": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "bob-hill-1865": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
       "robert-milne-1870": {
-        "position": "full-back",
+        "position": "inside-right",
         "source": "placeholder"
       }
     }
@@ -4257,12 +4257,12 @@
     ],
     "notes": "Partial: Chirk men in the 1892 Wales line-ups (archive ids 41, 42). Welsh Cup winners 1891-92 (2-1 v Westminster Rovers, 18 April 1892). Not a full squad.",
     "positions": {
+      "william-egan-1872": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q8008498"
+      },
       "billy-owen-1865": {
         "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "william-egan-1872": {
-        "position": "full-back",
         "source": "placeholder"
       }
     },
@@ -4413,11 +4413,23 @@
     ],
     "positions": {
       "e-lilley-1868": {
-        "position": "goalkeeper",
-        "source": "placeholder"
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Harry_Lilley"
+      },
+      "sandy-wallace-1865": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Sandy_Wallace"
+      },
+      "bob-cain-1866": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Bob_Cain_(footballer)"
+      },
+      "harry-hammond-1868": {
+        "position": "left-wing",
+        "source": "https://en.wikipedia.org/wiki/Harry_Hammond_(footballer)"
       },
       "michael-whitham-1867": {
-        "position": "full-back",
+        "position": "goalkeeper",
         "source": "placeholder"
       },
       "fred-davies-1865": {
@@ -4429,35 +4441,23 @@
         "source": "placeholder"
       },
       "will-lilley-1865": {
-        "position": "inside-right",
+        "position": "half-back",
         "source": "placeholder"
       },
       "ned-stringer-1865": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "sandy-wallace-1865": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "bob-cain-1866": {
-        "position": "full-back",
+        "position": "inside-right",
         "source": "placeholder"
       },
       "billy-hendry-1865": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "harry-hammond-1868": {
-        "position": "half-back",
+        "position": "centre-forward",
         "source": "placeholder"
       },
       "charlie-howlett-1865": {
-        "position": "left-wing",
+        "position": "half-back",
         "source": "placeholder"
       },
       "john-drummond-1865": {
-        "position": "goalkeeper",
+        "position": "inside-left",
         "source": "placeholder"
       }
     }
@@ -4474,23 +4474,23 @@
     ],
     "notes": "Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial. McVicker 1891 (then Accrington); Harrison 1891-92 per his infobox (also given as 1886-); Perrins until 1892. Club finished bottom, lost two points for two ineligible players at Walsall. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/John_McVicker, https://en.wikipedia.org/wiki/Wilbert_Harrison_(footballer), https://en.wikipedia.org/wiki/George_Perrins ALL-00: Joe Wilson, Birmingham St George's 1891-92 (https://en.wikipedia.org/wiki/Joe_Wilson_(footballer,_born_1861)); Jimmy Whitehouse 1890-92 (Wikidata Q6201561).",
     "positions": {
-      "wilbert-harrison-1865": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "john-mcvicker-1868": {
         "position": "full-back",
-        "source": "placeholder"
+        "source": "https://www.wikidata.org/wiki/Q16066707"
       },
-      "george-perrins-1873": {
+      "james-whitehouse-1865": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/Jimmy_Whitehouse_(footballer,_born_1873)"
+      },
+      "wilbert-harrison-1865": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "joe-wilson-1865": {
+      "george-perrins-1873": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "james-whitehouse-1865": {
+      "joe-wilson-1865": {
         "position": "inside-right",
         "source": "placeholder"
       }
@@ -4548,6 +4548,14 @@
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/James_Haddow"
       },
+      "david-alexander-1869": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/David_Alexander_(footballer)"
+      },
+      "jonty-entwistle-1868": {
+        "position": "forward",
+        "source": "https://en.wikipedia.org/wiki/Jonty_Entwistle"
+      },
       "joseph-walton-1868": {
         "position": "goalkeeper",
         "source": "https://en.wikipedia.org/wiki/Joseph_Walton_(footballer,_born_1868)"
@@ -4576,24 +4584,16 @@
         "position": "forward",
         "source": "https://en.wikipedia.org/wiki/Robert_Smith_(Darwen_footballer)"
       },
-      "david-alexander-1869": {
+      "billy-mcowen-1871": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "jonty-entwistle-1868": {
+      "john-leach-1866": {
         "position": "inside-right",
         "source": "placeholder"
       },
-      "billy-mcowen-1871": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "john-leach-1866": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "michael-mcavoy-1865": {
-        "position": "inside-left",
+        "position": "centre-forward",
         "source": "placeholder"
       }
     }
@@ -4642,16 +4642,16 @@
     ],
     "notes": "Midland League champions. Wharton 1889-94 (Wikipedia). Herrod joined after a short spell at Leicester Fosse (signed Sept 1891), and Rotherham beat Leicester 11-0 in April 1892 (https://en.wikipedia.org/wiki/Bob_Herrod). McCabe moved from Rotherham to Sheffield United in July 1892 (https://en.wikipedia.org/wiki/Arthur_McCabe_(footballer)): placed in 1891-92 by that transfer only, unverified; id is the staged placeholder arthur-mccabe-1865 (Wikipedia gives b. 1871 Sheffield).",
     "positions": {
+      "arthur-mccabe-1865": {
+        "position": "forward",
+        "source": "https://www.wikidata.org/wiki/Q10553379"
+      },
       "arthur-wharton-1865": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
       "bob-herrod-1866": {
         "position": "full-back",
-        "source": "placeholder"
-      },
-      "arthur-mccabe-1865": {
-        "position": "half-back",
         "source": "placeholder"
       }
     }
@@ -4866,20 +4866,32 @@
     ],
     "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1891-92 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1892_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders.",
     "positions": {
-      "thomas-robertson-1863": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
       "walter-arnott-1861": {
         "position": "full-back",
-        "source": "placeholder"
+        "source": "https://en.wikipedia.org/wiki/Walter_Arnott"
       },
-      "william-gulliland-1871": {
+      "andrew-baird-1866": {
+        "position": "goalkeeper",
+        "source": "https://en.wikipedia.org/wiki/Andrew_Baird_(footballer)"
+      },
+      "james-hamilton-1869": {
+        "position": "centre-forward",
+        "source": "https://en.wikipedia.org/wiki/James_Hamilton_(footballer,_born_1869)"
+      },
+      "robert-smellie-1867": {
+        "position": "full-back",
+        "source": "https://en.wikipedia.org/wiki/Bob_Smellie"
+      },
+      "thomas-robertson-1863": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "donald-sillars-1868": {
+      "william-gulliland-1871": {
         "position": "right-wing",
+        "source": "placeholder"
+      },
+      "donald-sillars-1868": {
+        "position": "half-back",
         "source": "placeholder"
       },
       "thomas-waddell-1870": {
@@ -4887,22 +4899,10 @@
         "source": "placeholder"
       },
       "william-sellar-1864": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "andrew-baird-1866": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "william-lambie-1873": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "james-hamilton-1869": {
         "position": "inside-left",
         "source": "placeholder"
       },
-      "robert-smellie-1867": {
+      "william-lambie-1873": {
         "position": "half-back",
         "source": "placeholder"
       },
@@ -5157,32 +5157,32 @@
     "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Frank Smallman; John Irving; Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players | R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Isaac Moore (1890-1893). Items: https://www.wikidata.org/wiki/Q6076799 R-440: Wikipedia/Wikidata P54 club spans cover the season: Herbert Simpson Lincoln 1884-93 (https://en.wikipedia.org/wiki/Herbert_Simpson), Ned Mettam 1889-96 (Wikidata Q10556411), Slotch Shaw 1887-96 (Wikidata Q7541419); spans read as first season to the season before the last year.",
     "ground": "john-o-gaunts",
     "positions": {
+      "isaac-moore-1865": {
+        "position": "half-back",
+        "source": "https://www.wikidata.org/wiki/Q6076799"
+      },
+      "herbert-simpson-1863": {
+        "position": "full-back",
+        "source": "https://www.wikidata.org/wiki/Q16030203"
+      },
       "ned-mettam-1868": {
         "position": "half-back",
         "source": "https://en.wikipedia.org/wiki/Ned_Mettam"
+      },
+      "slotch-shaw-1865": {
+        "position": "half-back",
+        "source": "https://www.wikidata.org/wiki/Q7541419"
       },
       "quentin-neill-1865": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
       "john-irving-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "frank-smallman-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "isaac-moore-1865": {
+      "frank-smallman-1865": {
         "position": "inside-right",
-        "source": "placeholder"
-      },
-      "herbert-simpson-1863": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "slotch-shaw-1865": {
-        "position": "centre-forward",
         "source": "placeholder"
       }
     }
@@ -5210,32 +5210,32 @@
       }
     ],
     "positions": {
-      "peter-connolly-1865": {
+      "charlie-williams-1873": {
         "position": "goalkeeper",
-        "source": "placeholder"
+        "source": "https://www.wikidata.org/wiki/Q2658342"
       },
-      "jack-mcbean-1865": {
+      "charles-ambler-1868": {
+        "position": "goalkeeper",
+        "source": "https://www.wikidata.org/wiki/Q5075104"
+      },
+      "peter-connolly-1865": {
         "position": "full-back",
         "source": "placeholder"
       },
-      "edmund-bee-1865": {
+      "jack-mcbean-1865": {
         "position": "half-back",
         "source": "placeholder"
       },
-      "bill-julian-1865": {
+      "edmund-bee-1865": {
         "position": "right-wing",
         "source": "placeholder"
       },
-      "charlie-williams-1873": {
+      "bill-julian-1865": {
         "position": "inside-right",
         "source": "placeholder"
       },
       "gavin-crawford-1865": {
         "position": "half-back",
-        "source": "placeholder"
-      },
-      "charles-ambler-1868": {
-        "position": "centre-forward",
         "source": "placeholder"
       }
     }
@@ -5250,16 +5250,16 @@
     "notes": "R-440: Johnny Horne: Wikipedia infobox John_Kay_Horne lists Burton Swifts 1891-1892 (https://en.wikipedia.org/wiki/Johnny_Horne); Teddy May: Wikipedia lists Burton Swifts 1891-1893 (https://en.wikipedia.org/wiki/Teddy_May); Ted Hadley: the Birmingham St George's club page says the goalkeeper left for Burton Swifts before 1891-92 (https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.). No printed XI of the season found; thin. PM (R-451): ground None → peel-croft: No ground set; staged peel-croft note: Swifts bought the ground in 1890 and it was officially opened as a football stadium on 2 September 1891 (Swifts used it 1890-1901). Sources: https://en.wikipedia.org/wiki/Peel_Croft https://en.wikipedia.org/wiki/Burton_Swifts_F.C.",
     "ground": "peel-croft",
     "positions": {
+      "teddy-may-1865": {
+        "position": "left-wing",
+        "source": "https://en.wikipedia.org/wiki/Teddy_May"
+      },
       "johnny-horne-1862": {
         "position": "goalkeeper",
         "source": "placeholder"
       },
-      "teddy-may-1865": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
       "ted-hadley-1865": {
-        "position": "half-back",
+        "position": "full-back",
         "source": "placeholder"
       }
     }
