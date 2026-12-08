@@ -29,3 +29,8 @@ Output: `proposed/chairmen_1965_66_RP-H06.json` (14 rows, person null everywhere
 
 ## Method note
 Search summaries were used to find a list page, then the page was fetched and quoted; only fetched quotes are staged as facts. No Wikidata, no curl. Wikipedia club articles are very long and rarely print a chairmen list; "List of X chairmen" exists for Rangers; club-history sites worked best (mightyleeds, playupliverpool, safcstats).
+
+## Fold (RP-H06, 2026-12-08)
+- `incoming/RP-H06/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/chairmen_1965_66_RP-H06.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
