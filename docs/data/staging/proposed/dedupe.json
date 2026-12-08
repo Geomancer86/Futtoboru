@@ -20287,5 +20287,65 @@
     ],
     "notes": "DEDUPE65: same man (same name, same full birth date 1947-02-05); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Malcolm_Page_(footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only small-heath, in no squad/staff/officials file; the squad man's record merged into the older one.",
     "applied": true
+  },
+  {
+    "keep": "alex-willoughby-1944",
+    "drop": "alex-willoughby-1944-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alex_Willoughby"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1944-09-17); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Alex_Willoughby, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only rangers, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "bobby-watson-1946",
+    "drop": "bobby-watson-1946-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Watson_(footballer)"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1946-05-15); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Bobby_Watson_(footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only rangers, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "david-provan-1941",
+    "drop": "dave-provan-1941",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941)"
+    ],
+    "notes": "DEDUPE65: same man (variant name, same full birth date 1941-03-11); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only rangers, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "roald-jensen-1943",
+    "drop": "roald-jensen-1943-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roald_Jensen"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1943-01-11); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Roald_Jensen, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only heart-of-midlothian, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "roy-barry-1942",
+    "drop": "roy-barry-1942-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roy_Barry"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1942-09-19); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Roy_Barry, agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only heart-of-midlothian, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
+  },
+  {
+    "keep": "wilson-wood-1943",
+    "drop": "wilson-wood-1943-2",
+    "confidence": "certain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wilson_Wood_(footballer)"
+    ],
+    "notes": "DEDUPE65: same man (same name, same full birth date 1943-01-25); the link rests on the squad man's own sourced birth, https://en.wikipedia.org/wiki/Wilson_Wood_(footballer), agreeing with the old record's date (its Wikidata birth is legacy provenance only); the kept record has no club or only rangers, in no squad/staff/officials file; the squad man's record merged into the older one.",
+    "applied": true
   }
 ]
