@@ -377,7 +377,8 @@ public final class CraftLearning {
             }
             double progress = c.getProgress().getOrDefault(skill, 0.0)
                     + K * e.getValue() * headroom(level) * age * rates.rate() * com.rndmodgames.futtoboru.system.newgame.RpgPicks.growthFactor(man, skill)
-                    * StaffSchool.multiplier(school, skill);
+                    * StaffSchool.multiplier(school, skill)
+                    * c.relearnFactor(skill); // SUCC-02: points lost at a succession come back faster
             int gained = c.getSeasonGain().getOrDefault(skill, 0);
             while (progress >= 1) {
                 if (level >= StaffJudgement.MAX) {
@@ -395,6 +396,7 @@ public final class CraftLearning {
                 gained++;
                 progress -= 1;
                 setLevel(man, skill, level);
+                c.spendRelearn(skill);
                 String kind = c.getLastKind().get(skill);
                 why(man, WhyLine.of("craft_why_grew", WhyLine.word(skillKey(skill)), WhyLine.word(wordKey(level)),
                         WhyLine.word(kind != null ? "craft_kind_" + kind : "craft_kind_work")));
