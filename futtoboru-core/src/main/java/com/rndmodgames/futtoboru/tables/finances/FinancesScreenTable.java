@@ -26,6 +26,7 @@ import com.rndmodgames.futtoboru.data.MatchIncome;
 import com.rndmodgames.futtoboru.data.PlayerContract;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.finances.FinanceEstimates;
 import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -153,16 +154,17 @@ public class FinancesScreenTable extends VisTable {
         moneyHeader(income, LanguageModLoader.getValue("finances_avg_attendance"));
         moneyHeader(income, LanguageModLoader.getValue("finances_matches"));
         income.row();
+        String gate = gateMark(club); // HON-a
         // FIX-INCOME (bug 8): away ties count in Matches ("0 + 1 away"): the gate is the home club's
         displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_league_matches"),
-                calculateMatchIncomeStats(club, Match.LEAGUE_MATCH), awayPlayed(club, Match.LEAGUE_MATCH));
+                calculateMatchIncomeStats(club, Match.LEAGUE_MATCH), awayPlayed(club, Match.LEAGUE_MATCH), gate);
         displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_cup_matches"),
-                calculateMatchIncomeStats(club, Match.CUP_MATCH), awayPlayed(club, Match.CUP_MATCH));
+                calculateMatchIncomeStats(club, Match.CUP_MATCH), awayPlayed(club, Match.CUP_MATCH), gate);
         displayMatchIncomeRow(income, LanguageModLoader.getValue("finances_friendly_matches"),
-                calculateMatchIncomeStats(club, Match.FRIENDLY_MATCH), awayPlayed(club, Match.FRIENDLY_MATCH));
+                calculateMatchIncomeStats(club, Match.FRIENDLY_MATCH), awayPlayed(club, Match.FRIENDLY_MATCH), gate);
         // CONT-14: each continental cup has its own line, by name (its gates are out of the cup row)
         for (String competition : continentalNames(club)) {
-            displayMatchIncomeRow(income, competition, calculateMatchIncomeStats(club, Match.CUP_MATCH, competition), 0);
+            displayMatchIncomeRow(income, competition, calculateMatchIncomeStats(club, Match.CUP_MATCH, competition), 0, gate);
         }
         // FIX-INCOME (playtest 4 Dec, bug 6): the rows add up to the total: tickets already sold for a home match
         // still to come, and any match of another kind, were in the total but in no row
@@ -280,24 +282,28 @@ public class FinancesScreenTable extends VisTable {
         expenses.add(Cards.header(LanguageModLoader.getValue("finances_category"))).left().minWidth(UiTheme.size("col.xwide"));
         moneyHeader(expenses, LanguageModLoader.getValue("finances_amount"));
         expenses.row();
-        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_stadium_maintenance"), breakdown.stadiumMaintenance);
-        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_pitch_maintenance"), breakdown.pitchMaintenance);
-        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_materials"), breakdown.materialsEquipment);
-        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_staff_wages"), breakdown.staffWages);
+        // HON-a: a row built from placeholder rules, fares, wages or gate figures carries a quiet "estimated" mark
+        String running = estimateMark(FinanceEstimates.runningCosts(gameData()), "record_estimated_costs_tip");
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_stadium_maintenance"), breakdown.stadiumMaintenance, running);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_pitch_maintenance"), breakdown.pitchMaintenance, running);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_materials"), breakdown.materialsEquipment, running);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_staff_wages"), breakdown.staffWages, running);
         // BUG-10: the secretary's salary, every week
-        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_secretary"), breakdown.secretaryWage);
-        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_administrative"), breakdown.administrativeExpenses);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_secretary"), breakdown.secretaryWage,
+                estimateMark(FinanceEstimates.secretary(gameData()), "record_estimated_costs_tip"));
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_administrative"), breakdown.administrativeExpenses, running);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_stadium_rent"), breakdown.stadiumRent);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_other"), breakdown.otherExpenses);
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_interest"), breakdown.interest);
-        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_player_wages"), breakdown.playerWages);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_player_wages"), breakdown.playerWages, wageMark(club));
         if (breakdown.menExpenses.signum() != 0 || menExpensesApply(club)) { // SCOT-PLAY-2: amateur Scots' expenses
             displayExpenseRow(expenses, LanguageModLoader.getValue("scotplay2_finances_men_expenses"),
                     breakdown.menExpenses);
         }
         // FIX-INCOME (bug 8): the journeys and the friendly guarantees paid were in the season's expenditure but in
         // no row; whatever else the club booked shows as its own line, so the rows add up to the total
-        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_travel"), breakdown.travel);
+        displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_travel"), breakdown.travel,
+                estimateMark(FinanceEstimates.fares(gameData()), "record_estimated_fares_tip"));
         BigDecimal guaranteesPaid = FriendlyGuarantee.paid(club, getCurrentSeasonStart());
         displayExpenseRow(expenses, LanguageModLoader.getValue("finances_expense_guarantees"), guaranteesPaid);
         // MONEY-EVENTS-b: a loan repayment is an expense line of its own
@@ -934,6 +940,18 @@ public class FinancesScreenTable extends VisTable {
         t.add(tipped(Cards.tinted(text, "text.secondary"), text)).left();
     }
 
+    /** HON-a: the category label with a quiet "estimated" mark beside it when {@code whyKey} is not null */
+    private static void category(VisTable t, String text, String whyKey) {
+        if (whyKey == null) {
+            category(t, text);
+            return;
+        }
+        VisTable cell = new VisTable();
+        cell.add(tipped(Cards.tinted(text, "text.secondary"), text)).left();
+        cell.add(com.rndmodgames.futtoboru.ui.RecordMarks.estimated(whyKey)).left().padLeft(UiTheme.space("xs"));
+        t.add(cell).left();
+    }
+
     /** an amount: right-aligned in its column, in a colour token (null: the plain text) */
     private void amount(VisTable t, BigDecimal money, String token) {
         amount(t, books(money), token, money);
@@ -998,7 +1016,32 @@ public class FinancesScreenTable extends VisTable {
 
     /** a row of the expense breakdown: the category dim, the amount right (dim when nothing was spent) */
     private void displayExpenseRow(VisTable t, String category, BigDecimal amount) {
-        category(t, category);
+        displayExpenseRow(t, category, amount, null);
+    }
+
+    /** HON-a: the tooltip key of an "estimated" mark, or null when the switch is off or the line rests on sources */
+    private static String estimateMark(boolean estimated, String whyKey) {
+        return estimated && com.rndmodgames.futtoboru.ui.RecordMarks.enabled() ? whyKey : null;
+    }
+
+    /** HON-a: the wage lines' mark, from the band the club's engagements are made in */
+    private String wageMark(Club club) {
+        com.rndmodgames.futtoboru.data.ContractBand band = currentGame == null || currentGame.getGameDate() == null ? null
+                : ContractManager.bandOf(currentGame, club, ContractCalendar.seasonOf(currentGame.getGameDate().toLocalDate()));
+        return estimateMark(FinanceEstimates.wageBand(band), "record_estimated_wages_tip");
+    }
+
+    /** HON-a: the gate lines' mark, from the club's economy (admission prices, friendly crowds) */
+    private String gateMark(Club club) {
+        com.rndmodgames.futtoboru.data.ClubEconomy e = currentGame == null || currentGame.getGameDate() == null ? null
+                : com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(currentGame, club,
+                        currentGame.getGameDate().toLocalDate());
+        return estimateMark(FinanceEstimates.gate(e), "record_estimated_gate_tip");
+    }
+
+    /** a row of the expense breakdown with an "estimated" mark (tooltip {@code whyKey}) beside the category, or none */
+    private void displayExpenseRow(VisTable t, String category, BigDecimal amount, String whyKey) {
+        category(t, category, whyKey);
         amount(t, amount, amount.signum() == 0 ? "text.muted" : null);
         t.row();
     }
@@ -1059,8 +1102,9 @@ public class FinancesScreenTable extends VisTable {
     }
 
     /** a row of the match income table */
-    private void displayMatchIncomeRow(VisTable t, String matchTypeLabel, MatchIncomeStats stats, int away) {
-        category(t, matchTypeLabel);
+    private void displayMatchIncomeRow(VisTable t, String matchTypeLabel, MatchIncomeStats stats, int away,
+            String whyKey) {
+        category(t, matchTypeLabel, whyKey);
         amount(t, stats.totalRevenue, null);
         amount(t, stats.matchCount > 0 ? GameFormat.integer((int) Math.round(stats.getAverageAttendance())) : "-", null);
         amount(t, away > 0 ? LanguageModLoader.format("finances_matches_away", GameFormat.integer(stats.matchCount),
@@ -1107,11 +1151,12 @@ public class FinancesScreenTable extends VisTable {
         t.row();
         // ECO-06: the bill is contract terms (engine pounds), shown as the books will pay it
         BigDecimal seasonBill = ContractTerms.wageBill(club, false);
-        displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_season"), seasonBill);
+        String wageMark = wageMark(club); // HON-a
+        displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_season"), seasonBill, wageMark);
         poundLine(t, "finance-wage-pound-line", seasonBill);
         t.row();
         displayExpenseRow(t, LanguageModLoader.getValue("finances_wage_bill_summer"),
-                ContractTerms.wageBill(club, true));
+                ContractTerms.wageBill(club, true), wageMark);
         VisLabel men = Cards.tinted(LanguageModLoader.format("finances_wage_bill_men", professionals, amateurs),
                 "text.secondary");
         men.setName("finance-wage-men");

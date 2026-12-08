@@ -617,12 +617,19 @@ public class RetainedListScreenTable extends VisTable {
             panel.add(new WrapLabel(LanguageModLoader.format("retained_terms_amateur",
                     com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(c.getWeeklyExpenses())))).left().colspan(2).row();
         } else {
-            BandBar bar = new BandBar(RetainedTerms.marks(manager.bandOf(currentClub, season + 1), asks, c));
+            ContractBand wageBand = manager.bandOf(currentClub, season + 1);
+            BandBar bar = new BandBar(RetainedTerms.marks(wageBand, asks, c));
             panel.add(bar).left();
             VisLabel askLine = new WrapLabel(LanguageModLoader.format("retained_terms_ask", com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(asks),
                     com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(c.getOfferedWage() != null ? c.getOfferedWage() : c.getWeeklyWage())));
             askLine.setName("terms-ask");
             panel.add(askLine).left().padLeft(UiTheme.space("sm")).row();
+            // HON-a: the band the wage is set in is an estimate where the data does not source it
+            if (com.rndmodgames.futtoboru.ui.RecordMarks.enabled()
+                    && com.rndmodgames.futtoboru.engine.finances.FinanceEstimates.wageBand(wageBand)) {
+                panel.add(com.rndmodgames.futtoboru.ui.RecordMarks.estimated("record_estimated_wages_tip")).left()
+                        .colspan(2).row();
+            }
         }
 
         if (RetainedTerms.termsEditable(c)) {
