@@ -82,7 +82,7 @@ public final class WageRecord {
         return "cap".equals(type);
     }
 
-    /** @return the country the record belongs to, or null (England and every country without its own) */
+    /** @return the country the record belongs to, or null (a record of no one country) */
     public String getCountryId() {
         return countryId;
     }

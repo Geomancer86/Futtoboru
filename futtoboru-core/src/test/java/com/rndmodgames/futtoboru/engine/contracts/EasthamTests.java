@@ -57,9 +57,9 @@ class EasthamTests extends BaseTest {
 
     @Test
     void theMarketRowCarriesTheRuleFromTheJudgmentDay() {
-        assertEquals("RETAIN_1893", TransferMarkets.england(LocalDate.of(1963, 7, 3)).system());
-        assertEquals(Eastham.SYSTEM, TransferMarkets.england(LocalDate.of(1963, 7, 4)).system());
-        assertTrue(TransferMarkets.england(LocalDate.of(1963, 7, 4)).holdingSystem());
+        assertEquals("RETAIN_1893", TransferMarkets.defaultMarket(LocalDate.of(1963, 7, 3)).system());
+        assertEquals(Eastham.SYSTEM, TransferMarkets.defaultMarket(LocalDate.of(1963, 7, 4)).system());
+        assertTrue(TransferMarkets.defaultMarket(LocalDate.of(1963, 7, 4)).holdingSystem());
         assertFalse(Eastham.system(mine, LocalDate.of(1888, 9, 1)));
     }
 

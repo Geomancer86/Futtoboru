@@ -131,6 +131,15 @@ public final class CountryContext {
         return calendar != null ? calendar : LEGACY_COUNTRY;
     }
 
+    /**
+     * DC-03b (D80): the default country (data id) of the money, contract and name rules: the one the data flags with
+     * {@code default: true} in {@code transfers/markets.json} (England's in the shipped data). What a country with no
+     * rows of its own reads, never a name in the code.
+     */
+    public static String economyDefault() {
+        return com.rndmodgames.futtoboru.engine.recruitment.TransferMarkets.defaultCountry();
+    }
+
     /** @return the loaded {@link Country} of a data id, or null (no database, unknown id) */
     public static Country country(String dataId) {
         DatabaseLoader db = dataId == null ? null : DatabaseLoader.loadedOrNull();
