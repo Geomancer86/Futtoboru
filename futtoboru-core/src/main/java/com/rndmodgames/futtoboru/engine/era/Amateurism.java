@@ -16,7 +16,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  * {@code amateurUntil} in authorities.json (the Argentine Association Football League, to 1931) allows no
  * professionals before that day: its clubs pay no wages (their band becomes an amateur band, professional share 0),
  * take and pay no transfer fees and hold no man by retain and transfer; a man's engagement is club membership, a
- * registration only. The English rules (RETAIN_AND_TRANSFER_FROM, fees, the maximum wage) never reach such a club.
+ * registration only. The English rules (league.retainAndTransfer, fees, the maximum wage) never reach such a club.
  *
  * <p>The body that governs a club is the authority of its league's competition (competitions.json {@code authority});
  * a club in no league (before its league is formed) answers to the first strictly amateur body of its country. A club

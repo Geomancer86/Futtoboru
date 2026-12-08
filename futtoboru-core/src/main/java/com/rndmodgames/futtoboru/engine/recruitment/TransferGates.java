@@ -50,7 +50,12 @@ public final class TransferGates {
     static final String HOME_NATIONS = "home-nations";
     static final String BODY_FIFA = "fifa";
     /** FIFA's founding (21 May 1904): international clearance from here; placeholder for each body's entry (verify) */
-    static final LocalDate FIFA_FROM = LocalDate.of(1904, 5, 21);
+    static final String FIFA_FLAG = "league.fifaMembers"; // DC-04a: dated in core/era/events.json (FIFA, 21 May 1904)
+
+    /** DC-04a: true from the day FIFA exists (era flag {@code league.fifaMembers}). */
+    static boolean fifaExists(LocalDate day) {
+        return com.rndmodgames.futtoboru.engine.era.EraRules.on(day, null, FIFA_FLAG);
+    }
 
     static final String KEY = "trf10_";
 
@@ -166,7 +171,7 @@ public final class TransferGates {
                 return new Gate(CLEARANCE, false, LanguageModLoader.format(KEY + "clearance_bar", Bars.whyLine(b)));
             }
         }
-        if (day.isBefore(FIFA_FROM)) {
+        if (!fifaExists(day)) {
             return new Gate(CLEARANCE, true, line("clearance_none"));
         }
         if (sell != null && sell.outsideFifa()) {
