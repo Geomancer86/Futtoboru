@@ -121,7 +121,7 @@ class TopPostSaveTests {
         String once = SaveCodec.encode(g, "MGR-03b", AT);
         JsonValue saved = new JsonReader().parse(once);
         assertEquals(SaveCodec.SAVE_VERSION, saved.getInt("saveVersion"));
-        assertEquals(11, SaveCodec.SAVE_VERSION);
+        assertEquals(13, SaveCodec.SAVE_VERSION); // v12 RG-4, v13 DC-02
         LoadResult again = SaveCodec.decode(once);
         assertTrue(again.isLoaded(), again.toString());
         assertEquals(TopPost.LEGACY_MANAGER_TITLE,
