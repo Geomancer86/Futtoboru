@@ -27,7 +27,8 @@ import com.rndmodgames.futtoboru.engine.jobs.SecretaryFame;
  * <li>legacy (4.4): a score from the old man's record (fame about 50, honours, seasons, how it ended), split into fame,
  * committee trust and fan standing by kind; a stained name passes as a negative legacy.</li>
  * </ul>
- * {@link #preview} says exactly what each skill and its XP keeps and loses (SUCC-04's cards, SUCC-17's levels);
+ * {@link #preview} says exactly what each skill and its XP keeps and loses (SUCC-04's cards), and in levels and XP
+ * kept, lost and to relearn ({@link Preview#levels}, SUCC-17);
  * {@link #apply} does the same and writes it onto the successor. No country or year in code (D80): the caller passes them.
  */
 public final class Inheritance {
@@ -72,10 +73,15 @@ public final class Inheritance {
     /** The whole hand-over: per skill, the network, the languages and the legacy. {@link #apply} returns the same. */
     public record Preview(String kind, Map<String, SkillPass> skills, double relearnRate, List<String> networkKept,
             List<String> networkLost, List<LanguageSkill> languages, String homeLanguage, double legacyScore, int fame,
-            int committeeTrust, int fans) {
+            int committeeTrust, int fans, Map<String, CareerLevels.LevelPass> levels) {
 
         public SkillPass skill(String id) {
             return skills.get(id);
+        }
+
+        /** SUCC-17: the levels and XP one craft skill keeps, loses and pools */
+        public CareerLevels.LevelPass level(String id) {
+            return levels.get(id);
         }
     }
 
@@ -188,7 +194,13 @@ public final class Inheritance {
         int fame = part(score, kind, "fame", c, y);
         int trust = part(score, kind, "committee", c, y);
         int fans = part(score, kind, "fans", c, y);
-        return new Preview(kind, skills, pool ? rate : 0, kept, lostRegions, langs, home, score, fame, trust, fans);
+        // SUCC-17: the same hand-over in levels and XP, per craft skill
+        Map<String, CareerLevels.LevelPass> levels = new LinkedHashMap<>();
+        for (String skill : CraftLearning.SKILLS) {
+            levels.put(skill, CareerLevels.pass(skills.get(skill)));
+        }
+        return new Preview(kind, skills, pool ? rate : 0, kept, lostRegions, langs, home, score, fame, trust, fans,
+                levels);
     }
 
     /**

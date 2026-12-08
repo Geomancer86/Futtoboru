@@ -1511,7 +1511,7 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(), newDate.toLocalDate()));
         // CAREER-04a: the secretary learns by doing: answered letters, outcomes now plain, matches; Mondays they grow
         step("secretary.craft", () -> com.rndmodgames.futtoboru.engine.career.CraftLearning.daily(
-                gameInstance.getCurrentGame(), newDate.toLocalDate()));
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
         // NP-03: the week's informational letters past the cap fold into one digest; a quiet week gets one line
         step("inbox.budget", () -> com.rndmodgames.futtoboru.engine.messages.InboxBudget.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate()));

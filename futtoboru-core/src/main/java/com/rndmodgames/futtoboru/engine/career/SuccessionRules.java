@@ -68,6 +68,11 @@ public final class SuccessionRules {
         return TABLE.placeholder(group, key, country, year);
     }
 
+    /** SUCC-17: the same table for the XP/level curve ({@link CareerLevels}) */
+    static DatedRules table() {
+        return TABLE;
+    }
+
     public static int rowCount() {
         return TABLE.size();
     }
