@@ -1256,6 +1256,9 @@ public class FuttoboruGameEngine {
         // CALL-UP (D44): a Home Championship day takes the chosen men of every club away; letter a week before
         step("internationals.callups", () -> com.rndmodgames.futtoboru.engine.internationals.CallUps.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // H-14b (D82 Q-10): the 1966 World Cup squads leave their clubs, and come back with a name
+        step("internationals.worldcup", () -> com.rndmodgames.futtoboru.engine.internationals.WorldCupCallUps.daily(
+                gameInstance.getCurrentGame(), newDate, messageManager));
 
         // Check Game Scripts (may create new scheduled messages)
         step("scripts", scriptsManager::checkGameScripts);
