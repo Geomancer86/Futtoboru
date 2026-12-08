@@ -1373,6 +1373,8 @@ SEASON_FILES = {
     "history.json": ("season_history", None),
     "contracts.json": ("contract_band", None),
     "economy.json": ("economy", None),
+    # WC66-AID: staging keeps a season's dated club money events here; the builder ships them as economy/money_events.json
+    "money_events.json": ("club_money_event", None),
 }
 
 
