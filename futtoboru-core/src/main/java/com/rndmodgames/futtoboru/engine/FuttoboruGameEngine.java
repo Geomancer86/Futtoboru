@@ -1457,6 +1457,9 @@ public class FuttoboruGameEngine {
         // DEL-01a: Mondays, unhappy supporters petition the committee (AI clubs answer at once); old petitions lapse
         step("supporters.petitions", () -> com.rndmodgames.futtoboru.engine.fans.SupportersPetitions.daily(
                 gameInstance.getCurrentGame(), newDate, messageManager));
+        // POL-DARKGATE: a stopped match's gate the secretary left unanswered: the committee's choice is taken
+        step("darkgate.lapse", () -> com.rndmodgames.futtoboru.engine.finances.DarkGates.daily(
+                gameInstance.getCurrentGame(), newDate));
 
         /**
          * STEP 5: Deliver scheduled messages AFTER advancing date
