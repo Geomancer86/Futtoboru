@@ -17,3 +17,9 @@ Not found: mother's age at first birth (any country), Scotland marriage ages by 
 
 ## Notes for the PM
 Everything in successions is a Wikipedia page read, `unverified`. Paisley 1974 and Cobbold 1976 are after 1965 (models only). The 1 April 1947 day is from a search summary, not a page read.
+
+## Fold (SUCC-R, 2026-12-08)
+- `incoming/SUCC-R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/demography_SUCC-R.json`: 28 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/successions_SUCC-R.json`: 6 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
