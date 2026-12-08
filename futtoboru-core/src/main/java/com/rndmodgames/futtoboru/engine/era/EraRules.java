@@ -152,7 +152,7 @@ public final class EraRules {
 
     /** POL-01: the club's country data id for a friendly's scope (null when unknown). */
     public static String countryOf(com.rndmodgames.futtoboru.data.Club club) {
-        return club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
+        return com.rndmodgames.futtoboru.engine.country.CountryContext.of(club); // DC-02
     }
 
     /** POL-01: the country data id of {@code match}'s home club in {@code save} (null when unknown). */

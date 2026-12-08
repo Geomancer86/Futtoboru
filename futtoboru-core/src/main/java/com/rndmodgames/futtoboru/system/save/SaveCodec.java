@@ -90,9 +90,11 @@ public final class SaveCodec {
      * {@code manager} loads as a secretary-manager and every club latches its rung on load
      * ({@link com.rndmodgames.futtoboru.engine.club.TopPost}), MGR-03b;
      * 12: the game holds its regen profile pool ({@code game.regenProfiles}); an older save gets it built from the
-     * record (source A) on load ({@link com.rndmodgames.futtoboru.engine.regen.RegenProfiles#ensure}), RG-4).
+     * record (source A) on load ({@link com.rndmodgames.futtoboru.engine.regen.RegenProfiles#ensure}), RG-4;
+     * 13: every league, club and domestic competition carries its country ({@code country}, {@code countryId}); an
+     * older save's objects without one get England's ({@link SaveMigrations#addCountries}), DC-02).
      */
-    public static final int SAVE_VERSION = 12;
+    public static final int SAVE_VERSION = 13;
 
     /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
     public static final int FAME_BACKFILL_BEFORE = 7;

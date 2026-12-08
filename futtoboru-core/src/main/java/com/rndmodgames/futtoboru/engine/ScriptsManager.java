@@ -291,7 +291,7 @@ public class ScriptsManager {
         // Assign default competition rules to the league
         // For historical leagues (1888), use historical rules (2-1-0, goal average)
         // For modern leagues, use modern rules (3-1-0, goal difference)
-        java.time.LocalDateTime startDate = currentGame.getGameStartDate();
+        java.time.LocalDateTime startDate = seasonStartOf(script); // FIX-COMPANION-SEASON
         // START-1892: scoped to the league's own competition (the Second Division in an 1892-93 start)
         Long competitionId = (Long) script.getScriptValues().get(ScriptsLoader.LEAGUE_COMPETITION);
         String scope = "football-league";
@@ -416,7 +416,7 @@ public class ScriptsManager {
             Log.info(Log.ENGINE_SCRIPTS, "ScriptsManager: Generating fixtures for league: " + league.getName());
             
             // Get season dates (use game start date or current date)
-            java.time.LocalDateTime seasonStart = currentGame.getGameStartDate();
+            java.time.LocalDateTime seasonStart = seasonStartOf(script);
             if (seasonStart == null) {
                 seasonStart = currentGame.getGameDate();
                 Log.warn(Log.ENGINE_SCRIPTS, "gameStartDate is null, using current date: " + seasonStart);
@@ -530,7 +530,7 @@ public class ScriptsManager {
                     Log.info(Log.ENGINE_SCRIPTS, "Total messages in SaveGame after delivery: " + messageCount);
                     
                     // Send welcome message to each club in the league
-                    java.time.LocalDateTime seasonStart = currentGame.getGameStartDate();
+                    java.time.LocalDateTime seasonStart = seasonStartOf(script);
                     if (seasonStart == null) {
                         seasonStart = currentGame.getGameDate();
                     }
@@ -675,6 +675,16 @@ public class ScriptsManager {
             return true;
         }
         return leagueCountry.equals(country.getDataId());
+    }
+
+    /**
+     * FIX-COMPANION-SEASON: the season a league script makes its league for: its own season's start when it carries
+     * one (a ticked country's companion season, England 1965-66 in an Argentine 1 January 1965 start), else the
+     * career's start day as before
+     */
+    private java.time.LocalDateTime seasonStartOf(BasicScript script) {
+        Object own = script.getScriptValues().get(ScriptsLoader.SEASON_START);
+        return own instanceof java.time.LocalDateTime ? (java.time.LocalDateTime) own : currentGame.getGameStartDate();
     }
 
     /**

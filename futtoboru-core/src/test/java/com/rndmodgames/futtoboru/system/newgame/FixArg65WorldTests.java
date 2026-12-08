@@ -91,7 +91,9 @@ class FixArg65WorldTests extends BaseTest {
     void faCup1965HasItsRealEntrants() {
         SaveGame game = start(List.of("argentina", "england", "scotland"));
         int entrants = 0;
-        for (Competition cup : game.getAllCups()) {
+        // FIX-COMPANION-SEASON: the FA Cup joins the game by its script on England's 1965-66 calendar, not on day one
+        assertTrue(game.getAllCups().stream().noneMatch(c -> "fa-cup".equals(c.getDataId())), "no FA Cup yet");
+        for (Competition cup : DatabaseLoader.getInstance().getCompetitions()) {
             if ("fa-cup".equals(cup.getDataId())) {
                 for (CompetitionEdition e : cup.getEditions()) {
                     entrants = Math.max(entrants, e.getParticipantClubsIds().size());
@@ -101,6 +103,28 @@ class FixArg65WorldTests extends BaseTest {
         assertTrue(entrants > 0, "FA Cup entrants: " + entrants);
         assertTrue(game.getGameScripts().stream().anyMatch(s -> s.getName() != null && s.getName().contains("FA Cup")),
                 "the FA Cup creation script is in the game");
+    }
+
+    /** FIX-FACUP-252: Welsh clubs in English divisions load with the ticked England; the cup edition resolves all */
+    @Test
+    void welshClubsOfEnglishLeaguesLoadAndCupResolvesAll() {
+        SaveGame game = start(List.of("argentina", "england", "scotland"));
+        List<String> ids = new ArrayList<>();
+        for (Club c : game.getAllClubs()) {
+            ids.add(c.getDataId());
+        }
+        for (String id : List.of("cardiff-city", "swansea-town", "newport-county", "wrexham")) {
+            assertTrue(ids.contains(id), id + " plays in the English divisions");
+        }
+        for (Competition cup : DatabaseLoader.getInstance().getCompetitions()) {
+            if ("fa-cup".equals(cup.getDataId())) {
+                for (CompetitionEdition e : cup.getEditions()) {
+                    if (e.getDataId() != null && e.getDataId().contains("1965")) {
+                        assertEquals(252, e.getParticipantClubsIds().size(), e.getDataId());
+                    }
+                }
+            }
+        }
     }
 
     @Test

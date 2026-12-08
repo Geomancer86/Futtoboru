@@ -11,6 +11,7 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.Tactic;
 import com.rndmodgames.futtoboru.data.language.LanguageSkill;
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
@@ -54,6 +55,8 @@ public final class SaveMigrations {
         // RG-4: v11 -> v12 adds game.regenProfiles; an older save has none, so the load builds it from source A
         // (RegenProfiles.ensure, SaveCodec) from the men the save holds
         STEPS.put(11, UnaryOperator.identity());
+        // DC-02 (D80): v12 -> v13 gives every league, club and domestic competition without a country England's
+        STEPS.put(12, SaveMigrations::addCountries);
     }
 
     private SaveMigrations() {
@@ -304,6 +307,68 @@ public final class SaveMigrations {
         }
         game.addChild("bodies", list);
         return root;
+    }
+
+    /**
+     * v12 -> v13 (DC-02, D80): every league, club and domestic competition carries its country. A league without a
+     * {@code country} gets its calendar country ({@code countryDataId}), else {@link CountryContext#LEGACY_COUNTRY}; a
+     * club without one gets the legacy country; a competition without a {@code countryId} (and not continental) gets
+     * its data record's country, else (no record: one made in play) the legacy country; a record of no country (an
+     * international tournament) stays without. England was the only country that could be missing before. No dice.
+     */
+    static JsonValue addCountries(JsonValue root) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        GameData data = db != null ? db.getGameData() : null;
+        return addCountries(root, id -> {
+            com.rndmodgames.futtoboru.data.Country c = db != null ? db.getCountryByDataId(id) : null;
+            return c != null ? c.getId() : null;
+        }, competition -> {
+            DataRecord r = data != null && competition != null ? data.get(GameData.COMPETITION, competition) : null;
+            return r == null ? CountryContext.LEGACY_COUNTRY : r.ref("country");
+        });
+    }
+
+    /**
+     * The v12 -> v13 step with its lookups given (public for tests).
+     *
+     * @param countryRuntimeId a country data id to its runtime id (null when unknown)
+     * @param competitionCountry a competition data id (or null) to its country data id (null: a competition of no
+     *            country)
+     */
+    public static JsonValue addCountries(JsonValue root, java.util.function.Function<String, Long> countryRuntimeId,
+            java.util.function.Function<String, String> competitionCountry) {
+        for (JsonValue l = child(root, "leagues"); l != null; l = l.next) {
+            if (missing(l, "country")) {
+                String calendar = l.has("countryDataId") && l.get("countryDataId").isString()
+                        ? l.getString("countryDataId") : null;
+                put(l, "country", calendar != null ? calendar : CountryContext.LEGACY_COUNTRY);
+            }
+        }
+        for (JsonValue c = child(root, "clubs"); c != null; c = c.next) {
+            if (missing(c, "country")) {
+                put(c, "country", CountryContext.LEGACY_COUNTRY);
+            }
+        }
+        for (JsonValue c = child(root, "competitions"); c != null; c = c.next) {
+            if (!missing(c, "countryId") || "CONTINENTAL".equals(c.getString("kind", null))) {
+                continue;
+            }
+            String dataId = c.has("dataId") && c.get("dataId").isString() ? c.getString("dataId") : null;
+            String country = competitionCountry.apply(dataId);
+            Long id = country != null ? countryRuntimeId.apply(country) : null;
+            if (id != null) {
+                if (c.has("countryId")) {
+                    c.remove("countryId");
+                }
+                c.addChild("countryId", new JsonValue(id));
+            }
+        }
+        return root;
+    }
+
+    private static boolean missing(JsonValue o, String field) {
+        JsonValue v = o.get(field);
+        return v == null || v.isNull();
     }
 
     private static JsonValue child(JsonValue v, String field) {
