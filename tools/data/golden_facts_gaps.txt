@@ -7,3 +7,11 @@ C05 | Ibrox 1965 capacity is the 44000 strength-band placeholder; record crowd 1
 Q03 | Ron Yeats is a right-wing in the Liverpool 1965-66 squad (placeholder position); he was a centre-half
 Q04 | Jimmy Greaves is a full-back in the Tottenham 1965-66 squad (placeholder position); he was a forward
 Q06 | Billy McNeill is a full-back in the Celtic 1965-66 squad (placeholder position); he was a centre-half
+G13 | Boca Juniors ground is named "Boca Juniors ground" (generic), not La Bombonera (Estadio de Boca Juniors in 1965)
+G14 | River Plate ground is named "River Plate ground" (generic), not the Monumental
+G15 | Racing Club ground is named "Racing Club ground" (generic), not El Cilindro (Estadio Presidente Peron)
+G16 | Independiente ground is named "Independiente ground" (generic), not La Doble Visera (1928 ground)
+P11 | Luis Artime (striker, Independiente 1965/66-67) is not in the Independiente 1965 squad and not in people.json
+Q07 | Antonio Rattin is a full-back in the Boca 1965 squad (placeholder position); he was a holding midfielder
+Q09 | Billy Bremner is a right-wing in the Leeds 1965-66 squad (placeholder position); he was a midfielder
+Q12 | Ray Wilson is a half-back in the Everton 1965-66 squad (placeholder position); he was a left-back

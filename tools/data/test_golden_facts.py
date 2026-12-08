@@ -15,7 +15,8 @@ ROOT = validate.DEFAULT_ROOT
 FACTS = HERE / "golden_facts_1965.json"
 GAPS = HERE / "golden_facts_gaps.txt"
 START = 1965
-SQUAD_FILES = ["season-1965-66/seasons/1965-66/squads.json"]
+SQUAD_FILES = ["season-1965-66/seasons/1965-66/squads.json",
+               "season-1965/seasons/1965/squads.json"]  # H-16b: Argentina 1965
 
 
 def _read(path: Path):
@@ -66,6 +67,9 @@ def check(d: Data, f: dict):
         if ed is None:
             return f"edition {f['edition']} not found"
         return None if f["club"] in ed["participants"] else f"{f['club']} is not in {f['edition']}"
+    if k == "person_not_manager":
+        who = [c for c, s in d.squads.items() if s.get("manager") == f["person"]]
+        return None if not who else f"{f['person']} is listed as manager of {who}"
     if sq is None:
         return f"no 1965-66 squad for club {f.get('club')}"
     if k in ("ground_name", "ground_capacity"):

@@ -1,5 +1,5 @@
 {
- "about": "H-16a golden facts, first 30: things a 1965-66 fan spots at once, about the game's data (never match results, D17). Checked by tools/data/test_golden_facts.py; failures are listed in golden_facts_gaps.txt.",
+ "about": "H-16a golden facts, first 71 (H-16a 30, H-16b 41: Scotland, Argentina, England): things a 1965-66 fan spots at once, about the game's data (never match results, D17). Checked by tools/data/test_golden_facts.py; failures are listed in golden_facts_gaps.txt.",
  "facts": [
   {
    "id": "G01",
@@ -292,6 +292,393 @@
    "edition": "argentine-primera-division-1965",
    "club": "boca-juniors",
    "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+  },
+  {
+   "id": "G08",
+   "what": "Hearts play at Tynecastle",
+   "kind": "ground_name",
+   "club": "heart-of-midlothian",
+   "ground": "tynecastle-park",
+   "name_contains": "Tynecastle",
+   "source": "https://en.wikipedia.org/wiki/Tynecastle_Park"
+  },
+  {
+   "id": "G09",
+   "what": "Hibernian play at Easter Road",
+   "kind": "ground_name",
+   "club": "hibernian",
+   "ground": "easter-road",
+   "name_contains": "Easter Road",
+   "source": "https://en.wikipedia.org/wiki/Easter_Road"
+  },
+  {
+   "id": "G10",
+   "what": "Aberdeen play at Pittodrie",
+   "kind": "ground_name",
+   "club": "aberdeen",
+   "ground": "pittodrie",
+   "name_contains": "Pittodrie",
+   "source": "https://en.wikipedia.org/wiki/Pittodrie_Stadium"
+  },
+  {
+   "id": "G11",
+   "what": "Dundee play at Dens Park",
+   "kind": "ground_name",
+   "club": "dundee",
+   "ground": "dens-park",
+   "name_contains": "Dens Park",
+   "source": "https://en.wikipedia.org/wiki/Dens_Park"
+  },
+  {
+   "id": "G12",
+   "what": "Kilmarnock play at Rugby Park",
+   "kind": "ground_name",
+   "club": "kilmarnock",
+   "ground": "rugby-park",
+   "name_contains": "Rugby Park",
+   "source": "https://en.wikipedia.org/wiki/Rugby_Park"
+  },
+  {
+   "id": "M04",
+   "what": "Scot Symon manages Rangers (1954-1967)",
+   "kind": "club_manager",
+   "club": "rangers",
+   "person": "scot-symon-1926",
+   "source": "https://en.wikipedia.org/wiki/Scot_Symon"
+  },
+  {
+   "id": "M05",
+   "what": "Tommy Walker manages Hearts (1951-1966)",
+   "kind": "club_manager",
+   "club": "heart-of-midlothian",
+   "person": "tommy-walker-1916",
+   "source": "https://en.wikipedia.org/wiki/Tommy_Walker_(footballer,_born_1915)"
+  },
+  {
+   "id": "M06",
+   "what": "Bob Shankly manages Hibernian (1965-1969)",
+   "kind": "club_manager",
+   "club": "hibernian",
+   "person": "bob-shankly-1918",
+   "source": "https://en.wikipedia.org/wiki/Bob_Shankly"
+  },
+  {
+   "id": "M07",
+   "what": "Eddie Turnbull manages Aberdeen (1965-1971)",
+   "kind": "club_manager",
+   "club": "aberdeen",
+   "person": "eddie-turnbull-1917",
+   "source": "https://en.wikipedia.org/wiki/Eddie_Turnbull"
+  },
+  {
+   "id": "M08",
+   "what": "Malky MacDonald manages Kilmarnock (second spell from 1 July 1965)",
+   "kind": "club_manager",
+   "club": "kilmarnock",
+   "person": "malky-macdonald-1922",
+   "source": "https://en.wikipedia.org/wiki/Malky_MacDonald"
+  },
+  {
+   "id": "M09",
+   "what": "Bobby Ancell manages Dundee (1965-1968)",
+   "kind": "club_manager",
+   "club": "dundee",
+   "person": "bobby-ancell-1919",
+   "source": "https://en.wikipedia.org/wiki/Bobby_Ancell"
+  },
+  {
+   "id": "D03",
+   "what": "Kilmarnock are in the 1965-66 Scottish First Division (finished third)",
+   "kind": "club_in_edition",
+   "edition": "scottish-league-1965-66",
+   "club": "kilmarnock",
+   "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_One"
+  },
+  {
+   "id": "G13",
+   "what": "Boca Juniors play at La Bombonera (Estadio de Boca Juniors in 1965)",
+   "kind": "ground_name",
+   "club": "boca-juniors",
+   "ground": "boca-juniors-ground",
+   "name_contains": "Bombonera",
+   "source": "https://en.wikipedia.org/wiki/Estadio_Alberto_J._Armando"
+  },
+  {
+   "id": "G14",
+   "what": "River Plate play at the Monumental",
+   "kind": "ground_name",
+   "club": "river-plate-buenos-aires",
+   "ground": "river-plate-buenos-aires-ground",
+   "name_contains": "Monumental",
+   "source": "https://en.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
+  },
+  {
+   "id": "G15",
+   "what": "Racing Club play at El Cilindro, Avellaneda (Estadio Presidente Peron)",
+   "kind": "ground_name",
+   "club": "racing-club-avellaneda",
+   "ground": "racing-club-avellaneda-ground",
+   "name_contains": "Cilindro",
+   "source": "https://en.wikipedia.org/wiki/Estadio_Presidente_Per%C3%B3n"
+  },
+  {
+   "id": "G16",
+   "what": "Independiente play at La Doble Visera, Avellaneda (the 1928 ground, used to 2006)",
+   "kind": "ground_name",
+   "club": "club-atletico-independiente",
+   "ground": "club-atletico-independiente-ground",
+   "name_contains": "Doble Visera",
+   "source": "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+  },
+  {
+   "id": "P09",
+   "what": "Antonio Rattin is a Boca Juniors man (1956-1970)",
+   "kind": "person_club",
+   "person": "antonio-rattin-1937",
+   "club": "boca-juniors",
+   "source": "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+  },
+  {
+   "id": "P10",
+   "what": "Ermindo Onega is a River Plate man (1957-1968)",
+   "kind": "person_club",
+   "person": "ermindo-onega-1940",
+   "club": "river-plate-buenos-aires",
+   "source": "https://en.wikipedia.org/wiki/Ermindo_Onega"
+  },
+  {
+   "id": "P11",
+   "what": "Luis Artime is at Independiente from 1965 or 1966 (infobox 1965-1967; text says 1966)",
+   "kind": "person_club",
+   "person": "luis-artime-1938",
+   "club": "club-atletico-independiente",
+   "source": "https://en.wikipedia.org/wiki/Luis_Artime"
+  },
+  {
+   "id": "P12",
+   "what": "Roberto Perfumo is a Racing Club man (1962-1970)",
+   "kind": "person_club",
+   "person": "roberto-perfumo-1942",
+   "club": "racing-club-avellaneda",
+   "source": "https://en.wikipedia.org/wiki/Roberto_Perfumo"
+  },
+  {
+   "id": "Q07",
+   "what": "Antonio Rattin is a holding midfielder (half-back)",
+   "kind": "person_position",
+   "person": "antonio-rattin-1937",
+   "club": "boca-juniors",
+   "any_of": [
+    "half-back",
+    "wing-half",
+    "centre-half"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Antonio_Ratt%C3%ADn"
+  },
+  {
+   "id": "Q08",
+   "what": "Roberto Perfumo is a defender (centre-half or half-back)",
+   "kind": "person_position",
+   "person": "roberto-perfumo-1942",
+   "club": "racing-club-avellaneda",
+   "any_of": [
+    "centre-half",
+    "half-back",
+    "full-back"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Roberto_Perfumo"
+  },
+  {
+   "id": "M10",
+   "what": "Osvaldo Zubeldia manages Estudiantes (1965-1970)",
+   "kind": "club_manager",
+   "club": "estudiantes-la-plata",
+   "person": "osvaldo-zubeldia-1926",
+   "source": "https://en.wikipedia.org/wiki/Osvaldo_Zubeld%C3%ADa"
+  },
+  {
+   "id": "M11",
+   "what": "Juan Jose Pizzuti manages Racing Club (from 1965 to 1969)",
+   "kind": "club_manager",
+   "club": "racing-club-avellaneda",
+   "person": "juan-jose-pizzuti-1911",
+   "source": "https://en.wikipedia.org/wiki/Juan_Jos%C3%A9_Pizzuti"
+  },
+  {
+   "id": "M12",
+   "what": "Renato Cesarini manages River Plate (1965-66)",
+   "kind": "club_manager",
+   "club": "river-plate-buenos-aires",
+   "person": "renato-cesarini-1916",
+   "source": "https://en.wikipedia.org/wiki/Renato_Cesarini"
+  },
+  {
+   "id": "M13",
+   "what": "Nestor Rossi manages Boca Juniors (1965-66)",
+   "kind": "club_manager",
+   "club": "boca-juniors",
+   "person": "nestor-rossi-1911",
+   "source": "https://en.wikipedia.org/wiki/N%C3%A9stor_Rossi"
+  },
+  {
+   "id": "M14",
+   "what": "Manuel Giudice manages Independiente (1963-1966)",
+   "kind": "club_manager",
+   "club": "club-atletico-independiente",
+   "person": "manuel-giudice-1919",
+   "source": "https://en.wikipedia.org/wiki/Manuel_Gi%C3%BAdice"
+  },
+  {
+   "id": "G17",
+   "what": "Arsenal play at Highbury (1913-2006)",
+   "kind": "ground_name",
+   "club": "royal-arsenal",
+   "ground": "highbury",
+   "name_contains": "Highbury",
+   "source": "https://en.wikipedia.org/wiki/Highbury"
+  },
+  {
+   "id": "G18",
+   "what": "Sheffield Wednesday play at Hillsborough (opened 1899)",
+   "kind": "ground_name",
+   "club": "sheffield-wednesday",
+   "ground": "owlerton-hillsborough",
+   "name_contains": "Hillsborough",
+   "source": "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+  },
+  {
+   "id": "G19",
+   "what": "Birmingham City play at St Andrew's (since 1906)",
+   "kind": "ground_name",
+   "club": "small-heath",
+   "ground": "st-andrews-birmingham",
+   "name_contains": "St Andrew",
+   "source": "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+  },
+  {
+   "id": "G20",
+   "what": "Leeds United play at Elland Road (since 1919)",
+   "kind": "ground_name",
+   "club": "leeds-united",
+   "ground": "elland-road",
+   "name_contains": "Elland Road",
+   "source": "https://en.wikipedia.org/wiki/Elland_Road"
+  },
+  {
+   "id": "M15",
+   "what": "Don Revie manages Leeds United (March 1961 to 1974)",
+   "kind": "club_manager",
+   "club": "leeds-united",
+   "person": "don-revie-1915",
+   "source": "https://en.wikipedia.org/wiki/Don_Revie"
+  },
+  {
+   "id": "M16",
+   "what": "Matt Gillies manages Leicester City (1958-1968)",
+   "kind": "club_manager",
+   "club": "leicester-fosse",
+   "person": "matt-gillies-1911",
+   "source": "https://en.wikipedia.org/wiki/Matt_Gillies"
+  },
+  {
+   "id": "M17",
+   "what": "Harry Catterick manages Everton (1961-1973)",
+   "kind": "club_manager",
+   "club": "everton",
+   "person": "harry-catterick-1917",
+   "source": "https://en.wikipedia.org/wiki/Harry_Catterick"
+  },
+  {
+   "id": "M18",
+   "what": "Alf Ramsey manages England, not a club: no club has him as manager in 1965-66 (left Ipswich 1963)",
+   "kind": "person_not_manager",
+   "person": "alf-ramsey-1920",
+   "source": "https://en.wikipedia.org/wiki/Alf_Ramsey"
+  },
+  {
+   "id": "P13",
+   "what": "Billy Bremner is a Leeds United man (1960-1976)",
+   "kind": "person_club",
+   "person": "billy-bremner-1942",
+   "club": "leeds-united",
+   "source": "https://en.wikipedia.org/wiki/Billy_Bremner"
+  },
+  {
+   "id": "P14",
+   "what": "Gordon Banks is a Leicester City man (1959-1967)",
+   "kind": "person_club",
+   "person": "gordon-banks-1937",
+   "club": "leicester-fosse",
+   "source": "https://en.wikipedia.org/wiki/Gordon_Banks"
+  },
+  {
+   "id": "P15",
+   "what": "Roger Hunt is a Liverpool man (1958-1969)",
+   "kind": "person_club",
+   "person": "roger-hunt-1938",
+   "club": "liverpool",
+   "source": "https://en.wikipedia.org/wiki/Roger_Hunt"
+  },
+  {
+   "id": "P16",
+   "what": "Ray Wilson is an Everton man (1964-1969)",
+   "kind": "person_club",
+   "person": "ray-wilson-1934",
+   "club": "everton",
+   "source": "https://en.wikipedia.org/wiki/Ray_Wilson_(English_footballer)"
+  },
+  {
+   "id": "Q09",
+   "what": "Billy Bremner is a midfielder",
+   "kind": "person_position",
+   "person": "billy-bremner-1942",
+   "club": "leeds-united",
+   "any_of": [
+    "half-back",
+    "wing-half",
+    "inside-right",
+    "inside-left"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Billy_Bremner"
+  },
+  {
+   "id": "Q10",
+   "what": "Gordon Banks is a goalkeeper",
+   "kind": "person_position",
+   "person": "gordon-banks-1937",
+   "club": "leicester-fosse",
+   "any_of": [
+    "goalkeeper"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Gordon_Banks"
+  },
+  {
+   "id": "Q11",
+   "what": "Roger Hunt is a forward",
+   "kind": "person_position",
+   "person": "roger-hunt-1938",
+   "club": "liverpool",
+   "any_of": [
+    "forward",
+    "centre-forward",
+    "striker",
+    "inside-right",
+    "inside-left",
+    "right-wing",
+    "left-wing"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Roger_Hunt"
+  },
+  {
+   "id": "Q12",
+   "what": "Ray Wilson is a left-back",
+   "kind": "person_position",
+   "person": "ray-wilson-1934",
+   "club": "everton",
+   "any_of": [
+    "full-back"
+   ],
+   "source": "https://en.wikipedia.org/wiki/Ray_Wilson_(English_footballer)"
   }
  ]
 }
