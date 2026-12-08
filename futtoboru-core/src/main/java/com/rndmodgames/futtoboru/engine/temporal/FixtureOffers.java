@@ -81,8 +81,10 @@ public final class FixtureOffers {
         match.setHomeClubId(fromHome ? from.getId() : to.getId());
         match.setAwayClubId(fromHome ? to.getId() : from.getId());
         match.setProposeDateTime(game.getGameDate());
-        match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.Floodlights.kickOff(fromHome ? from : to,
-                day)); // ECO-14: AI offers light a weekday friendly the same way
+        // ECO-14: AI offers light a weekday friendly the same way; POL-KICKOFF-LIGHT (D31): an afternoon one is set
+        // at the time with the best gate whose light should hold
+        match.setMatchDateTime(com.rndmodgames.futtoboru.engine.grounds.KickOffLight.aiKickOff(atmosphere(),
+                fromHome ? from : to, day));
         match.setIsProposed(true);
         match.setIsAccepted(false);
         match.setFriendlyTerms(terms);
@@ -100,6 +102,12 @@ public final class FixtureOffers {
         Log.info(Log.ENGINE_SCHEDULING, "FixtureOffers", from.getName() + " offer " + to.getName() + " a friendly on "
                 + day + (fromHome ? " at their ground" : " at yours") + ", " + describe(terms));
         return match;
+    }
+
+    /** POL-KICKOFF-LIGHT: the darkness law's table of the loaded data; null without a database (no law known). */
+    static com.rndmodgames.futtoboru.match.ecs.view.AtmosphereEra atmosphere() {
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance();
+        return db != null && db.getGameData() != null ? db.getGameData().atmosphere() : null;
     }
 
     /**

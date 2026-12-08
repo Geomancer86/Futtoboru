@@ -99,7 +99,8 @@ public final class GateBook {
         // the sale a day: the model's share of the ground, a friendly's own share, the crowd's answer to the price (GATE-01)
         double share = (friendly ? economy.getFriendlyCrowd() : 1.0) * GatePrice.crowd(game, home, match, economy)
                 * ExhibitionGate.crowdFactorOf(game, match, false) // E-05: the curiosity of a night under the lamps
-                * LeagueGate.crowdFactor(game, match); // ALL-01e: an Alliance match draws its league's share
+                * LeagueGate.crowdFactor(game, match) // ALL-01e: an Alliance match draws its league's share
+                * com.rndmodgames.futtoboru.engine.grounds.KickOffLight.crowdFactor(match); // POL-KICKOFF-LIGHT
         int maxPerDay = (int) ((capacity / 7) * share);
         int minPerDay = Math.max((int) ((friendly ? 5 : 20) * share), 1);
         if (friendly && economy.getFriendlyCrowdMax() > 0) {
@@ -167,13 +168,18 @@ public final class GateBook {
 
     /** What a friendly of the home club on {@code day} should bring, for the arrange panel (nothing is stored). */
     public static ExpectedGate forecastFriendly(SaveGame game, Club home, LocalDate day) {
+        return forecastFriendly(game, home, day, null);
+    }
+
+    /** POL-KICKOFF-LIGHT: the same at the kick-off the secretary picked (null: the usual one). */
+    public static ExpectedGate forecastFriendly(SaveGame game, Club home, LocalDate day, java.time.LocalTime kickOff) {
         if (game == null || home == null || day == null) {
             return null;
         }
         Match probe = new Match();
         probe.setMatchType(Match.FRIENDLY_MATCH);
         probe.setHomeClubId(home.getId());
-        probe.setMatchDateTime(day.atTime(FriendlyArranger.KICK_OFF_HOUR, 0));
+        probe.setMatchDateTime(kickOff != null ? day.atTime(kickOff) : day.atTime(FriendlyArranger.KICK_OFF_HOUR, 0));
         return forecast(game, probe, game.getGameDate() != null ? game.getGameDate().toLocalDate() : null);
     }
 

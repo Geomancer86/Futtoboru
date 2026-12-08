@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.tables.schedule;
 import java.time.LocalDate;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.time.LocalDateTime;
+import java.time.LocalTime;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -18,6 +19,7 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.finances.GateBook;
 import com.rndmodgames.futtoboru.engine.grounds.Floodlights;
+import com.rndmodgames.futtoboru.engine.grounds.KickOffLight;
 import com.rndmodgames.futtoboru.engine.temporal.ExhibitionArranger;
 import com.rndmodgames.futtoboru.engine.temporal.ExhibitionKinds;
 import com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger;
@@ -75,6 +77,11 @@ public class ArrangeFriendlyTable extends VisTable {
     private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisTable> galaCell;
     private final VisTextButton sendButton = new VisTextButton(text("friendly_send"),
             UiTheme.style("button.primary"));
+    /** POL-KICKOFF-LIGHT: the afternoon kick-off ({@link KickOffLight#CHOICES}), the light at the ground and the why */
+    private final VisSelectBox<String> kickOffBox = new VisSelectBox<>();
+    private final VisTable lightRow = new VisTable();
+    private final VisLabel lightLabel = new WrapLabel("", UiTheme.style("label.small"));
+    private final VisLabel kickOffWhy = new WrapLabel("", UiTheme.style("label.small"));
 
     public ArrangeFriendlyTable(Futtoboru parent, ScheduleScreenTable scheduleScreenTable) {
         super(true);
@@ -152,6 +159,31 @@ public class ArrangeFriendlyTable extends VisTable {
         this.add(fieldLabel("friendly_opponent")).left().minWidth(UiTheme.size("col.number"));
         this.add(opponentSelectBox).growX().minWidth(UiTheme.space("none"));
 
+        // POL-KICKOFF-LIGHT: the kick-off the secretary sets, the sunset and the light's risk, and the gate's trade-off
+        String[] times = new String[KickOffLight.CHOICES.size()];
+        for (int i = 0; i < times.length; i++) {
+            LocalTime t = KickOffLight.CHOICES.get(i);
+            String shown = com.rndmodgames.localization.GameFormat.time(t);
+            times[i] = t.equals(KickOffLight.USUAL) ? LanguageModLoader.format("kickoff_time_usual", shown) : shown;
+        }
+        kickOffBox.setItems(times);
+        kickOffBox.setSelectedIndex(KickOffLight.CHOICES.indexOf(KickOffLight.USUAL));
+        kickOffBox.setName("friendly-kickoff");
+        this.row();
+        this.add(fieldLabel("kickoff_time_label")).left().minWidth(UiTheme.size("col.number"));
+        this.add(kickOffBox).growX().minWidth(UiTheme.space("none"));
+        lightLabel.setWrap(true);
+        lightLabel.setName("friendly-light");
+        lightLabel.setColor(UiTheme.color("text.secondary"));
+        lightRow.setName("friendly-light-row");
+        this.row();
+        this.add(lightRow).colspan(2).left().growX().minWidth(UiTheme.space("none"));
+        kickOffWhy.setWrap(true);
+        kickOffWhy.setName("friendly-kickoff-why");
+        kickOffWhy.setColor(UiTheme.color("text.muted"));
+        this.row();
+        this.add(kickOffWhy).colspan(2).left().growX().minWidth(UiTheme.space("none"));
+
         ChangeListener validate = new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -163,6 +195,7 @@ public class ArrangeFriendlyTable extends VisTable {
         };
         opponentSelectBox.addListener(validate);
         groundSelectBox.addListener(validate);
+        kickOffBox.addListener(validate);
 
         lampsTable.add(lampsBox).left();
         lampsTable.add(lampsKindBox).growX().padLeft(UiTheme.space("sm"));
@@ -273,7 +306,67 @@ public class ArrangeFriendlyTable extends VisTable {
         sendButton.setDisabled(currentClub == null || selectedDate == null || selectedOpponent() == null);
         updateLamps();
         updateGala();
+        updateLight();
         updateExpected();
+    }
+
+    /** POL-KICKOFF-LIGHT: the host of the picked ground (null away with no opponent picked yet). */
+    private Club host() {
+        return groundSelectBox.getSelectedIndex() == 0 ? currentClub : selectedOpponent();
+    }
+
+    /** POL-KICKOFF-LIGHT: the picked afternoon kick-off, or null when the day's kick-off is not the secretary's. */
+    LocalTime pickedKickOff() {
+        if (selectedDate == null || lampsBox.isChecked() && lampsTable.isVisible()
+                || !KickOffLight.settable(host(), selectedDate.toLocalDate())) {
+            return null;
+        }
+        int i = kickOffBox.getSelectedIndex();
+        return i >= 0 && i < KickOffLight.CHOICES.size() ? KickOffLight.CHOICES.get(i) : KickOffLight.USUAL;
+    }
+
+    /**
+     * POL-KICKOFF-LIGHT: "Sunset 15:52; the light may fail" with its stars (D46), from DarkStops' own maths for the
+     * host's ground and the picked kick-off, and the why of the time: an earlier kick-off beats the dusk but the works
+     * are not out (a smaller gate); a later one brings more in but the dusk comes sooner.
+     */
+    private void updateLight() {
+        LocalTime time = pickedKickOff();
+        kickOffBox.setDisabled(time == null);
+        lightRow.clearChildren();
+        com.rndmodgames.futtoboru.system.data.GameData data = com.rndmodgames.futtoboru.system.DatabaseLoader
+                .getInstance().getGameData();
+        KickOffLight.Reading r = time == null ? null
+                : KickOffLight.read(data != null ? data.atmosphere() : null, host(), selectedDate.toLocalDate()
+                        .atTime(time));
+        String line = KickOffLight.line(r);
+        if (!line.isEmpty()) {
+            lightLabel.setText(line);
+            lightLabel.setColor(UiTheme.color(r.law() && r.band() >= 4 ? "state.negative"
+                    : r.law() && r.band() == 3 ? "state.warning" : "text.secondary"));
+            lightRow.add(lightLabel).left().growX().minWidth(UiTheme.space("none"));
+            if (r.law()) {
+                com.rndmodgames.futtoboru.tables.recruitment.StarRating stars = com.rndmodgames.futtoboru.tables
+                        .recruitment.PerceptionCard.stars(KickOffLight.stars(r));
+                stars.setName("friendly-light-stars");
+                lightRow.add(stars).left().padLeft(UiTheme.space("sm"));
+            }
+        }
+        kickOffWhy.setText(time == null ? "" : kickOffWhy(time));
+        invalidateHierarchy();
+    }
+
+    /** The trade-off of a kick-off: the gate it loses or wins against the usual one, and why. */
+    static String kickOffWhy(LocalTime time) {
+        long percent = Math.round(Math.abs(KickOffLight.gateFactor(time) - 1) * 100);
+        if (time.isBefore(KickOffLight.USUAL)) {
+            return LanguageModLoader.format("kickoff_time_why_early", com.rndmodgames.localization.GameFormat.integer(
+                    percent));
+        }
+        return time.isAfter(KickOffLight.USUAL)
+                ? LanguageModLoader.format("kickoff_time_why_late", com.rndmodgames.localization.GameFormat.integer(
+                        percent))
+                : text("kickoff_time_why_usual");
     }
 
     private GalaKinds.Kind pickedGala() {
@@ -396,7 +489,7 @@ public class ArrangeFriendlyTable extends VisTable {
                 : gala != null && home != null ? GateBook.forecastGala(save, home, selectedDate.toLocalDate(), gala)
                 : lamps != null && home != null
                         ? GateBook.forecastExhibition(save, home, selectedDate.toLocalDate(), lamps)
-                        : GateBook.forecastFriendly(save, home, selectedDate.toLocalDate());
+                        : GateBook.forecastFriendly(save, home, selectedDate.toLocalDate(), pickedKickOff());
         String expected = GateBook.describe(gate);
         String clash = allianceClashLine(save);
         expectedLabel.setText(expected.isEmpty() ? clash.trim() : expected + clash);
@@ -435,12 +528,18 @@ public class ArrangeFriendlyTable extends VisTable {
         ExhibitionKinds.Kind lamps = atHome && lampsBox.isChecked() && lampsTable.isVisible() && !lampKinds.isEmpty()
                 ? lampKinds.get(Math.max(0, lampsKindBox.getSelectedIndex())) : null;
         GalaKinds.Kind gala = atHome ? pickedGala() : null;
+        LocalTime kickOff = pickedKickOff();
         Match match = lamps != null
                 ? arranger.propose(currentClub, opponent, selectedDate.toLocalDate(), atHome, lamps)
                 : gala != null ? arranger.propose(currentClub, opponent, selectedDate.toLocalDate(), atHome, gala)
-                        : arranger.propose(currentClub, opponent, selectedDate.toLocalDate(), atHome);
+                        : arranger.propose(currentClub, opponent, selectedDate.toLocalDate(), atHome, kickOff);
         if (match == null) {
             return;
+        }
+        if (gala != null && kickOff != null && !kickOff.equals(match.getMatchDateTime().toLocalTime())) {
+            match.setMatchDateTime(selectedDate.toLocalDate().atTime(kickOff)); // POL-KICKOFF-LIGHT
+            match.setExpectedGate(null);
+            GateBook.fix(game.getSession().getGame(), match);
         }
         statusLabel.setColor(UiTheme.color("state.positive"));
         statusLabel.setText(FriendlyArranger.fill(text("friendly_sent"), opponent.getName(),
@@ -510,6 +609,10 @@ public class ArrangeFriendlyTable extends VisTable {
         Club home = groundSelectBox.getSelectedIndex() == 0 ? currentClub : selectedOpponent();
         LocalDateTime when = home != null ? Floodlights.kickOff(home, day)
                 : day.atTime(FriendlyArranger.KICK_OFF_HOUR, 0);
+        int picked = kickOffBox.getSelectedIndex();
+        if (KickOffLight.settable(home, day) && picked >= 0 && picked < KickOffLight.CHOICES.size()) {
+            when = day.atTime(KickOffLight.CHOICES.get(picked)); // POL-KICKOFF-LIGHT: the secretary's time
+        }
         return FriendlyArranger.fill(text("friendly_date_kickoff"), FriendlyArranger.formatDate(when),
                 com.rndmodgames.localization.GameFormat.time(when));
     }

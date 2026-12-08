@@ -131,21 +131,84 @@ public final class DarkStops {
             return 0;
         }
         LocalDate day = match.getMatchDateTime().toLocalDate();
-        String country = EraRules.countryOf(home);
-        if (!lawInForce(era, day, country)) {
+        if (!mayStop(era, day, home, neutral)) {
             return 0;
         }
-        if (!neutral && com.rndmodgames.futtoboru.engine.grounds.Floodlights.lit(home)
-                && com.rndmodgames.futtoboru.engine.grounds.Floodlights.allowed(home, day)) {
-            return 0; // the lights go on
-        }
-        GroundLocations.Place place = ground != null ? GroundLocations.shared().place(ground.getDataId()) : null;
-        if (place == null && com.rndmodgames.futtoboru.engine.temporal.Climate.isSouthern(country)) {
-            return 0; // no latitude known, and the default one is a northern ground
+        double[] place = place(home, ground);
+        if (place == null) {
+            return 0;
         }
         int late = match.getAwayLateMinutes() != null ? match.getAwayLateMinutes() : 0;
-        return stopMinute(match.getMatchDateTime(), late, place != null ? place.lat() : Double.NaN,
-                place != null ? place.lon() : Double.NaN, rng);
+        return stopMinute(match.getMatchDateTime(), late, place[0], place[1], rng);
+    }
+
+    /**
+     * POL-KICKOFF-LIGHT: true when the referee may stop a match at {@code home}'s ground on {@code day} for the light:
+     * the law in force for the home club's country, and no lit ground with its lights allowed (a neutral venue's
+     * lights are not counted). The same gates {@link #decide} reads.
+     */
+    public static boolean mayStop(AtmosphereEra era, LocalDate day, Club home, boolean neutral) {
+        if (home == null || !lawInForce(era, day, EraRules.countryOf(home))) {
+            return false;
+        }
+        return neutral || !(com.rndmodgames.futtoboru.engine.grounds.Floodlights.lit(home)
+                && com.rndmodgames.futtoboru.engine.grounds.Floodlights.allowed(home, day)); // the lights go on
+    }
+
+    /**
+     * POL-KICKOFF-LIGHT: the latitude and longitude {@link #decide} reads for a ground ({@code [lat, lon]}, NaN for
+     * the default ground of {@link LightGrade}); null when no latitude is known and the default one (a northern
+     * ground) would be wrong for the home club's southern country.
+     */
+    public static double[] place(Club home, Stadium ground) {
+        GroundLocations.Place place = ground != null ? GroundLocations.shared().place(ground.getDataId()) : null;
+        if (place == null && com.rndmodgames.futtoboru.engine.temporal.Climate.isSouthern(EraRules.countryOf(home))) {
+            return null; // no latitude known, and the default one is a northern ground
+        }
+        return new double[] { place != null ? place.lat() : Double.NaN, place != null ? place.lon() : Double.NaN };
+    }
+
+    /**
+     * POL-KICKOFF-LIGHT: the chance the referee stops a match kicked off at {@code kickOff} for the light, from the
+     * very minutes and hazards {@link #stopMinute} draws on (one minus the chance every minute in the gloom passes):
+     * 0 for a match kicked off in the dark or over before the light goes. No draw.
+     */
+    public static double stopChance(LocalDateTime kickOff, int lateMinutes, double latitude, double longitude) {
+        if (kickOff == null) {
+            return 0;
+        }
+        LocalDateTime start = startOf(kickOff, lateMinutes);
+        if (LightGrade.elevationAt(start, 0, latitude, longitude) <= START_ELEVATION
+                || LightGrade.elevationAt(start, LAST_MINUTE * 60.0, latitude, longitude) > START_ELEVATION) {
+            return 0;
+        }
+        double through = 1;
+        for (int minute = 1; minute <= LAST_MINUTE; minute++) {
+            through *= 1 - hazard(LightGrade.elevationAt(start, minute * 60.0, latitude, longitude));
+        }
+        return 1 - through;
+    }
+
+    /** Sun elevation (degrees) of sunset: the upper limb on the horizon, with the air's bending. */
+    static final double SUNSET_ELEVATION = -0.833;
+
+    /**
+     * POL-KICKOFF-LIGHT: sunset on {@code day} at a ground (NaN coordinates: the default ground), to the minute, from
+     * the sun of {@link LightGrade}; null when the sun does not set after noon (a polar day).
+     */
+    public static java.time.LocalTime sunset(LocalDate day, double latitude, double longitude) {
+        if (day == null) {
+            return null;
+        }
+        LocalDateTime noon = day.atTime(12, 0);
+        for (int minute = 0; minute < 12 * 60; minute++) {
+            if (LightGrade.sunElevation(day.getDayOfYear(), 12 + minute / 60.0,
+                    Double.isNaN(latitude) ? LightGrade.DEFAULT_LATITUDE : latitude,
+                    Double.isNaN(longitude) ? LightGrade.DEFAULT_LONGITUDE : longitude) <= SUNSET_ELEVATION) {
+                return noon.plusMinutes(minute).toLocalTime();
+            }
+        }
+        return null;
     }
 
     /** How many meetings of this fixture were stopped for bad light and voided. */
