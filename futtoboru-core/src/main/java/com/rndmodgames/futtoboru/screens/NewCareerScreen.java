@@ -2281,6 +2281,9 @@ public class NewCareerScreen implements Screen {
         if (!NewCareerBuilder.hasClub(choices.profession()) || unattached) {
             choices.club(null);
         }
+        if (!startGuard.tryBegin()) {
+            return; // FIX-START-REENTRY: a build is running; a second press must not start another
+        }
         Log.info(Log.UI_MENU, "NewCareerScreen", "=== START CAREER ===");
         if (!startPicked) {
             choices.startDate(builder.defaultStart(choices.season()));
@@ -2297,6 +2300,7 @@ public class NewCareerScreen implements Screen {
         } catch (RuntimeException e) {
             // the window stays open; the log has the details
             Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", e);
+            startGuard.finish();
             footerError.setText(text("newcareer_start_failed"));
             return;
         }
@@ -2304,6 +2308,9 @@ public class NewCareerScreen implements Screen {
         game.getSession().navigation().reset();
         game.changeScreen(Futtoboru.GAME_SCREEN);
     }
+
+    /** FIX-START-REENTRY: one start at a time; released on failure (a success leaves the screen) */
+    private final StartGuard startGuard = new StartGuard();
 
     /** START-AUG: the committee's close season takes some seconds: played off the render thread, the screen says so */
     private boolean starting = false;
@@ -2321,11 +2328,8 @@ public class NewCareerScreen implements Screen {
             return;
         }
         starting = true;
-        String workingKey = "newcareer_start_working";
-        if (choices.startDate() == StartDate.OPENING) {
-            workingKey = "newcareer_start_working_opening";
-        }
-        footerError.setText(text(workingKey));
+        footerError.setText(workingLine(choices.startDate(),
+                choices.club() != null ? choices.club().getName() : null, workingTarget()));
         Thread worker = new Thread(() -> {
             RuntimeException failure = null;
             try {
@@ -2338,6 +2342,7 @@ public class NewCareerScreen implements Screen {
                 starting = false;
                 if (failed != null) {
                     Log.error(Log.UI_MENU, "NewCareerScreen", "CRITICAL ERROR during game startup!", failed);
+                    startGuard.finish();
                     footerError.setText(text("newcareer_start_failed"));
                     return;
                 }
@@ -2348,6 +2353,26 @@ public class NewCareerScreen implements Screen {
         }, "august-start");
         worker.setDaemon(true);
         worker.start();
+    }
+
+    /** FIX-START-REENTRY: the day the running start takes the club to, from the country's calendar data */
+    private java.time.LocalDate workingTarget() {
+        if (choices.season() == null || choices.season().getStartDate() == null) {
+            return null;
+        }
+        java.time.LocalDateTime day = choices.startDate().target(choices.season().getStartDate(),
+                choices.startingCountry() != null ? choices.startingCountry().getDataId() : null);
+        return day != null ? day.toLocalDate() : null;
+    }
+
+    /** FIX-START-REENTRY: the status line while the start runs: what is running, for which club, up to which day */
+    static String workingLine(StartDate start, String club, java.time.LocalDate target) {
+        String date = target != null ? GameFormat.mediumDate(target) : "";
+        String base = start == StartDate.OPENING ? "newcareer_start_run_opening" : "newcareer_start_run_desk";
+        if (club == null || club.isEmpty()) {
+            return LanguageModLoader.format(base + "_world", date);
+        }
+        return LanguageModLoader.format(base, club, date);
     }
 
     private void leave(final int screen) {
