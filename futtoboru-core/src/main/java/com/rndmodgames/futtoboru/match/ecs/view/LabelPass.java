@@ -86,6 +86,7 @@ public final class LabelPass extends EntitySystem implements DrawPass {
     private final int[] speechAges = new int[SpeechLines.MAX];
     private final String[] speechText = new String[SpeechLines.MAX];
     private int speechCount;
+    private String darkCaption;
 
     public LabelPass(ViewFrame view, InterpolationPass interpolation) {
         super(SystemPriority.DRAW_LABELS);
@@ -100,6 +101,7 @@ public final class LabelPass extends EntitySystem implements DrawPass {
         carrier = -1;
         hover = -1;
         ballOutline();
+        drawDarknessCaption();
         Arrays.fill(officialLabels, null);
         ActorLabels.Names names = view.names();
         if (names == null) {
@@ -200,6 +202,48 @@ public final class LabelPass extends EntitySystem implements DrawPass {
             ViewColors.white(batch);
             batch.end();
         }
+    }
+
+    /**
+     * VIEW-DARKCUE: the one-time "The light is going" line, centred high on the view, words from the bundle through
+     * {@link ViewFrame#voiceWords()} (none set: nothing).
+     */
+    private void drawDarknessCaption() {
+        darkCaption = null;
+        java.util.function.UnaryOperator<String> words = view.voiceWords();
+        DarknessCue cue = view.darknessCue();
+        if (words == null || cue == null) {
+            return;
+        }
+        float a = cue.captionAlpha(view.viewSeconds());
+        if (a <= 0f) {
+            return;
+        }
+        String text = words.apply(DarknessCue.CAPTION_KEY);
+        if (text == null) {
+            return;
+        }
+        darkCaption = text;
+        if (!view.draws()) {
+            return;
+        }
+        Batch batch = view.batch();
+        TextureRegion white = view.art().white();
+        float w = PixelFont.width(text);
+        float x = Math.round((view.viewCamera().viewWidth() - w) / 2.0);
+        float y = Math.round(view.viewCamera().viewHeight() * 0.86);
+        batch.begin();
+        ViewColors.set(batch, INK, 0.6f * a);
+        batch.draw(white, x - 3, y - 3, w + 6, PixelFont.GLYPH_H + 6);
+        ViewColors.set(batch, PAPER, a);
+        PixelFont.draw(batch, white, text, x, y);
+        ViewColors.white(batch);
+        batch.end();
+    }
+
+    /** VIEW-DARKCUE: the caption shown in the last frame, or null (headless tests). */
+    public String darknessCaption() {
+        return darkCaption;
     }
 
     /** The collected entry of side {@code team}'s man of original slot {@code slot}, -1 when not on screen. */

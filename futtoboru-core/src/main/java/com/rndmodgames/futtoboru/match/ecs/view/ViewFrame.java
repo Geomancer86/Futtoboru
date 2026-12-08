@@ -517,6 +517,18 @@ public final class ViewFrame implements FrameContext {
         return runUp;
     }
 
+    /** VIEW-DARKCUE: the "light is going" cue of this view; null until the atmosphere emitters exist. */
+    public DarknessCue darknessCue() {
+        return darknessCue;
+    }
+
+    /** VIEW-DARKCUE: set by the atmosphere emitters, which own the cue. */
+    public void setDarknessCue(DarknessCue cue) {
+        this.darknessCue = cue;
+    }
+
+    private DarknessCue darknessCue;
+
     /** Action poses (kick, header, throw-in, keeper dive ...): view state fed from the tick's records (F-20). */
     public PoseCues cues() {
         return cues;
