@@ -118,15 +118,6 @@
     ]
   },
   {
-    "id": "brentford-ground",
-    "name": "Brentford ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
-    ],
-    "notes": "START-89: generated ground for brentford 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
     "id": "brighton-and-hove-albion-ground",
     "name": "Brighton & Hove Albion ground",
     "capacity": 3000,
@@ -253,15 +244,6 @@
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
     ]
-  },
-  {
-    "id": "fulham-ground",
-    "name": "Fulham ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
-    ],
-    "notes": "START-89: generated ground for fulham 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "kings-lynn-ground",
@@ -525,24 +507,6 @@
       "https://en.wikipedia.org/wiki/VfB_Leipzig"
     ],
     "notes": "START-89: generated ground for vfb-leipzig 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
-    "id": "watford-ground",
-    "name": "Watford ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Southern_Football_League"
-    ],
-    "notes": "START-89: generated ground for watford 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
-  },
-  {
-    "id": "west-ham-united-ground",
-    "name": "West Ham United ground",
-    "capacity": 3000,
-    "sources": [
-      "https://en.wikipedia.org/wiki/West_Ham_United_F.C."
-    ],
-    "notes": "START-89: generated ground for west-ham-united 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "worcester-city-ground",
