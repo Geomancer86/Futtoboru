@@ -152,3 +152,17 @@ def test_start_and_staged_seasons_are_built_and_inherit(tmp_path):
     # the 1890 6d League minimum stays in force (D65, GATE-GEN) through 1910-11 into 1919-20
     assert adm["status"] == "rule-in-force" and adm["value"] == 6
     assert _league(b, "1925-26", "economy")["provenance"]["leagueAdmissionPence"]["status"] == "sourced"
+
+
+def test_wage_band_follows_the_builds_country(tmp_path):
+    """ECO-BUILD-COUNTRY (D80): a fictional country's band rows are picked for that country's build, not England's."""
+    core = tmp_path / "gamedata"
+
+    def band(c, lo, i):
+        return {"type": "band", "standing": "top", "country": c, "from": "1961-01-18", "minWeeklyPence": lo, "id": i}
+    _w(core / "core" / "recruitment" / "wages.json", [band("england", 10, "e"), band("testland", 20, "t"), band(None, 30, "any")])
+    _w(core / "core" / "transfers" / "markets.json", [{"id": "m-e", "default": True, "country": "england"}])
+    assert eb.default_country(core) == "england"
+    assert eb._wage_band65("top", core)["id"] == "e"  # no country given: the data's default market country
+    assert eb._wage_band65("top", core, "testland")["id"] == "t"
+    assert eb._wage_band65("top", core, "nowhere")["id"] == "any"  # rows with no country still match
