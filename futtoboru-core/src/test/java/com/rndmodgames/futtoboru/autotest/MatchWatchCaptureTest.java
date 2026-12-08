@@ -170,6 +170,7 @@ class MatchWatchCaptureTest extends BaseTest {
                 written.addAll(capture(view, stage, live, "2_mid_first_half", header));
                 sheetsFit(view, stage); // MATCH-UX-4: the live team sheets (key T) inside the window at every size
                 assertKeysOverlayFits(view, stage);
+                assertOrdersPopFits(view, stage);
             }
             if (!goal && live.events().count(MatchEventType.GOAL) > 0) {
                 goal = true;
@@ -266,6 +267,30 @@ class MatchWatchCaptureTest extends BaseTest {
         view.render(0f);
     }
 
+    /** MATCH-UX-2: the Orders pop-out holds the shapes grid and lies inside the window at every size, then closes */
+    private static void assertOrdersPopFits(MatchWatchView view, Stage stage) throws ReflectiveOperationException {
+        for (int[] size : SIZES) {
+            view.resize(size[0], size[1]);
+            view.render(0f);
+            view.openOrders();
+            view.render(0f);
+            assertTrue(view.ordersPopShown(), "the orders pop-out opens at " + size[0] + "x" + size[1]);
+            Actor pop = (Actor) field(view, "ordersPop");
+            Vector2 lo = pop.localToStageCoordinates(new Vector2(0, 0));
+            String where = "orders pop-out " + size[0] + "x" + size[1] + " at " + lo + " " + pop.getWidth() + "x"
+                    + pop.getHeight();
+            assertTrue(lo.x >= -0.5f && lo.y >= -0.5f && lo.x + pop.getWidth() <= stage.getWidth() + 0.5f
+                    && lo.y + pop.getHeight() <= stage.getHeight() + 0.5f, where + " outside the window");
+            List<TextButton> inside = new ArrayList<>();
+            buttons(pop, inside);
+            assertTrue(inside.size() >= 8, where + ": the shapes and instructions are in it, " + inside.size());
+            view.closeOrders();
+            assertTrue(!view.ordersPopShown(), "the orders pop-out closes");
+        }
+        view.resize(SIZES[0][0], SIZES[0][1]);
+        view.render(0f);
+    }
+
     private static void frames(MatchWatchView view, int n) {
         for (int i = 0; i < n; i++) {
             view.render(1f / 30f);
@@ -332,6 +357,17 @@ class MatchWatchCaptureTest extends BaseTest {
             assertTrue(lo.x >= -0.5f && lo.x + b.getWidth() <= colX + 0.5f && lo.y >= -0.5f
                     && lo.y + b.getHeight() <= UiTheme.size("transport.h") + 0.5f, where + ": '" + b.getText()
                     + "' outside the window or over the pitch: " + lo + " " + b.getWidth() + "x" + b.getHeight());
+        }
+        // MATCH-UX-6: the stats strip sits under the scoreboard, inside the window, clear of the pitch's centre
+        Actor strip = (Actor) field(view, "strip");
+        Actor board = (Actor) field(view, "scoreboard");
+        if (strip.isVisible()) {
+            Vector2 lo = strip.localToStageCoordinates(new Vector2(0, 0));
+            assertTrue(lo.x >= -0.5f && lo.x + strip.getWidth() <= colX + 0.5f && lo.y >= -0.5f
+                    && lo.y + strip.getHeight() <= h + 0.5f, where + ": the stats strip outside the window over the pitch: "
+                    + lo + " " + strip.getWidth() + "x" + strip.getHeight());
+            assertTrue(lo.y + strip.getHeight() <= board.getY() + 0.5f, where + ": the strip is under the scoreboard");
+            assertTrue(lo.y >= h / 2f, where + ": the strip is in the top half, off the pitch's centre: " + lo.y);
         }
         assertTrue(scroll.getHeight() > 0, where + ": the commentary has height");
         Actor stats = (Actor) field(view, "statsPanel");

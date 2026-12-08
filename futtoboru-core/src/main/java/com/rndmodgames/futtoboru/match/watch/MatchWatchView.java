@@ -154,6 +154,13 @@ public final class MatchWatchView {
     /** TAC65-09: the dock's cell of the orders, which holds the substitute picker while it is open */
     private com.badlogic.gdx.scenes.scene2d.ui.Cell<Actor> ordersCell;
     private VisTable ordersTable;
+    /** MATCH-UX-2: the dock's one Orders button with the one-line summary; the orders themselves are in {@link #ordersPop} */
+    private final VisTable ordersBar = new VisTable(true);
+    private final VisTextButton ordersOpenButton = new VisTextButton(LanguageModLoader.getValue("watch_orders_button"));
+    private final VisLabel ordersSummary = new WrapLabel();
+    private final VisTable ordersPop = new VisTable();
+    private final VisScrollPane ordersPopPane = new VisScrollPane(null);
+    private boolean pausedBeforeOrders;
     /** TAC65-09: the manager's substitute order sent and not yet made or refused (null: none), and the log read */
     private MatchCommand pendingSub;
     private int pendingSubRead;
@@ -259,6 +266,8 @@ public final class MatchWatchView {
     /** STAT-WIDGETS: the movable stat panels over the pitch, their saved layout and the button of their menu (key P) */
     private final StatPanelLayout panelLayout;
     private StatPanels panels;
+    /** MATCH-UX-6: the thin stats strip under the timeline */
+    private final StatsStrip strip;
     private final VisTextButton panelsButton = new VisTextButton("");
     private float panelsAge = 1f;
     /** the panels' refresh period, real seconds */
@@ -487,6 +496,8 @@ public final class MatchWatchView {
         stage.addActor(scoreboard);
         timeline = new MatchTimeline(live.events()); // FUT-03 D-13: goals, cards, injuries and the interval under it
         stage.addActor(timeline);
+        strip = new StatsStrip();
+        stage.addActor(strip);
         panels = new StatPanels(stage.getRoot(), panelLayout, this::savePanels, homeClub.getName(), awayClub.getName(),
                 surnameOf);
         buildBanner();
@@ -907,7 +918,8 @@ public final class MatchWatchView {
         // U-20 lane C: the orders and the controls sit in a dock; on a front-end theme it takes the theme's panel and
         // the theme's buttons and fonts (dressed every frame in render), the newsprint ticker above stays as it is
         ordersTable = orders();
-        ordersCell = fit(dock.add((Actor) ordersTable)).growX();
+        buildOrdersPop();
+        ordersCell = fit(dock.add((Actor) ordersBar)).growX(); // MATCH-UX-2: one button, the grid pops out
         ordersCell.row();
         fit(dock.add(subPanel)).growX().padTop(UiTheme.space("xs")).row(); // TAC65-09
         boolean themed = themedDock();
@@ -1195,6 +1207,7 @@ public final class MatchWatchView {
             b.setDisabled(session.readOnly() || !OrderMenu.open(orderKinds.get(i), interval, atBreak));
         }
         orderNote.setText(LanguageModLoader.getValue(OrdersMarks.noteKey(st, interval)));
+        ordersSummary.setText(ordersSummaryLine());
         int instruction = st.pendingInstruction() >= 0 ? st.pendingInstruction() : st.instruction();
         int band = instruction < 0 ? OrderAdvice.NONE
                 : OrderAdvice.band(MatchCommand.Kind.INSTRUCTION, instruction, goalDiff(), minuteNow());
@@ -1237,7 +1250,12 @@ public final class MatchWatchView {
         int team = managerSide.ordinal();
         SubstituteMenu.State st = SubstituteMenu.of(live, managerSide,
                 slot -> surnameOf.apply(MatchEvent.ref(team, slot)), this::benchName);
-        st = SubstituteMenu.competition(st, competitionSubWhy()); // CONT-12: greyed with the competition's why
+        // MATCH-UX-5: "Substitute used/allowed" from the era's laws; no substitute allowed: greyed with the why (1888 too)
+        com.rndmodgames.futtoboru.match.ecs.body.SubstitutionSystem subs = live.substitutes();
+        SubCount count = SubCount.of(live.world().params().rules, subs == null ? 0 : subs.used(managerSide),
+                competitionSubWhy());
+        subPanel.setCount(count);
+        st = SubstituteMenu.competition(st, count.any() ? competitionSubWhy() : count.why()); // CONT-12: greyed with the why
         if (pendingSub != null && !st.off().stream().anyMatch(m -> m.index() == pendingSub.subSlot())) {
             pendingSub = null; // the man named has left the field
         }
@@ -1277,7 +1295,7 @@ public final class MatchWatchView {
     /** TAC65-09: the substitute picker takes the place of the orders while it is open. */
     private void showSubPicker(boolean open) {
         if (ordersCell != null) {
-            ordersCell.setActor(open ? subPanel.picker() : ordersTable);
+            ordersCell.setActor(open ? subPanel.picker() : ordersBar);
             dock.invalidateHierarchy();
         }
     }
@@ -1654,7 +1672,8 @@ public final class MatchWatchView {
     /** WATCH-QOL: whether the jump to the next incident may start now */
     private boolean canJumpNow() {
         return NextIncident.canJump(intro.active(), skipping, over(), viewer.replaying(), playback.phase(),
-                statsPanel.isVisible() || pauseMenu.isVisible() || keysOverlay.isVisible() || halfTimeActive() || outroActive());
+                statsPanel.isVisible() || pauseMenu.isVisible() || keysOverlay.isVisible() || ordersPop.isVisible()
+                        || halfTimeActive() || outroActive());
     }
 
     /**
@@ -1772,6 +1791,12 @@ public final class MatchWatchView {
                     skipHalfTime();
                     return true;
                 }
+                if (ordersPop.isVisible()) { // MATCH-UX-2: Esc or O closes the orders, the other keys wait
+                    if (keycode == Input.Keys.ESCAPE || keycode == Input.Keys.O) {
+                        closeOrders();
+                    }
+                    return true;
+                }
                 if (keysOverlay.isVisible()) { // MATCH-UX-11: Esc or F1 closes it, the other keys wait
                     if (keycode == Input.Keys.ESCAPE || KeysOverlay.isToggleKey(keycode)) {
                         closeKeys();
@@ -1825,6 +1850,9 @@ public final class MatchWatchView {
                     return true;
                 case Input.Keys.NUM_4:
                     setSpeed(4);
+                    return true;
+                case Input.Keys.O: // MATCH-UX-2
+                    openOrders();
                     return true;
                 case Input.Keys.R:
                     toggleReplay();
@@ -1981,6 +2009,7 @@ public final class MatchWatchView {
         layoutSheets();
         layoutPauseMenu();
         layoutKeys();
+        layoutOrdersPop();
         layoutScoreboard();
         layoutPanels(delta);
         dressDock();
@@ -2651,12 +2680,111 @@ public final class MatchWatchView {
         pauseMenu.pack();
     }
 
+    // ---- MATCH-UX-2: the Orders pop-out ----------------------------------------------------------------------------
+
+    /** The dock's bar (button and summary) and the pop-out that holds the existing orders grid, moved not rewritten. */
+    private void buildOrdersPop() {
+        ordersOpenButton.setProgrammaticChangeEvents(false);
+        ordersOpenButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (ordersPop.isVisible()) {
+                    closeOrders();
+                } else {
+                    openOrders();
+                }
+            }
+        });
+        ordersSummary.setWrap(true);
+        ordersSummary.setColor(UiTheme.color("ticker.ink.soft"));
+        ordersBar.add(tip(ordersOpenButton, "watch_orders_tip")).growX().row();
+        fit(ordersBar.add(ordersSummary)).growX();
+        ordersSummary.setText(LanguageModLoader.getValue("watch_orders_summary_none"));
+        ordersPop.setBackground(tinted("ticker.paper"));
+        ordersPop.pad(UiTheme.space("md"));
+        ordersPopPane.setFadeScrollBars(false);
+        ordersPopPane.setScrollingDisabled(true, false);
+        ordersPopPane.setActor(ordersTable);
+        VisTextButton close = new VisTextButton(LanguageModLoader.getValue("watch_orders_close"));
+        close.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                closeOrders();
+            }
+        });
+        ordersPop.add(ordersPopPane).growX().row();
+        ordersPop.add(close).growX().padTop(UiTheme.space("xs"));
+        ordersPop.setVisible(false);
+    }
+
+    /** the one-line summary of the orders in force: the shape, the style and the instruction chosen, else none */
+    private String ordersSummaryLine() {
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < ordersButtons.size() && i < orderLabels.size(); i++) {
+            if (ordersButtons.get(i).isChecked()) {
+                sb.append(sb.length() == 0 ? "" : ", ").append(orderLabels.get(i));
+            }
+        }
+        return sb.length() == 0 ? LanguageModLoader.getValue("watch_orders_summary_none") : sb.toString();
+    }
+
+    /** "O" or the dock's Orders button: the shapes grid and the instructions in a pop-out over the pitch; the match pauses */
+    public void openOrders() {
+        if (ordersPop.isVisible() || keysOverlay.isVisible() || pauseMenu.isVisible() || statsPanel.isVisible()
+                || skipping || over() || intro.active() || halfTimeActive() || outroActive() || shootoutActive()
+                || subPanel.picking()) {
+            return;
+        }
+        pausedBeforeOrders = viewer.paused();
+        setPaused(true);
+        refreshOrders();
+        if (ordersPop.getStage() == null) {
+            stage.addActor(ordersPop);
+        }
+        ordersPop.setVisible(true);
+        layoutOrdersPop();
+    }
+
+    public void closeOrders() {
+        if (!ordersPop.isVisible()) {
+            return;
+        }
+        ordersPop.setVisible(false);
+        setPaused(pausedBeforeOrders);
+    }
+
+    public boolean ordersPopShown() {
+        return ordersPop.isVisible();
+    }
+
+    /** centred over the pitch like the menu and the keys; the grid scrolls when the window is short */
+    private void layoutOrdersPop() {
+        if (!ordersPop.isVisible()) {
+            return;
+        }
+        float worldW = stage.getViewport().getWorldWidth();
+        float worldH = stage.getViewport().getWorldHeight();
+        float pitchW = worldW - UiTheme.size("ticker.w");
+        float w = Math.max(1f, Math.min(UiTheme.size("ticker.w") * 1.25f, pitchW - 2 * UiTheme.space("md")));
+        ordersPop.getCell(ordersPopPane).width(w).maxHeight(worldH * 0.8f);
+        ordersPop.invalidate();
+        ordersPop.pack();
+        if (ordersPop.getHeight() > worldH - 2 * UiTheme.space("md")) {
+            ordersPop.setHeight(worldH - 2 * UiTheme.space("md"));
+            ordersPop.validate();
+        }
+        float[] at = PauseMenu.position(worldW, worldH, UiTheme.size("ticker.w"), ordersPop.getWidth(),
+                ordersPop.getHeight());
+        ordersPop.setPosition(at[0], at[1]);
+        ordersPop.toFront();
+    }
+
     // ---- MATCH-UX-11: the keys overlay ----------------------------------------------------------------------------
 
     /** "?" or F1: the watch screen's keys in one list; the match pauses behind it. Not while the menu or the stats are up. */
     public void openKeys() {
-        if (keysOverlay.isVisible() || pauseMenu.isVisible() || statsPanel.isVisible() || skipping || over()
-                || intro.active()) {
+        if (keysOverlay.isVisible() || ordersPop.isVisible() || pauseMenu.isVisible() || statsPanel.isVisible()
+                || skipping || over() || intro.active()) {
             return;
         }
         pausedBeforeKeys = viewer.paused();
@@ -2845,6 +2973,10 @@ public final class MatchWatchView {
         timeline.sync(eventsRead);
         timeline.setSize(scoreboard.getWidth(), timeline.getPrefHeight());
         timeline.setPosition(scoreboard.getX(), scoreboard.getY() - timeline.getHeight());
+        float stripW = Math.min(scoreboard.getWidth(), pitchWidth(worldW)); // never into the ticker column
+        strip.setSize(stripW, strip.getPrefHeight());
+        strip.setPosition(Math.round(scoreboardX(worldW, stripW)), timeline.getY() - strip.getHeight());
+        strip.setVisible(!intro.active() && !statsPanel.isVisible());
     }
 
     /** STAT-WIDGETS: saves where the panels are (the preferences, never the save) */
@@ -2864,8 +2996,9 @@ public final class MatchWatchView {
         if (panels.consumeDirty() || panelsAge >= PANELS_REFRESH_SECONDS) {
             panelsAge = 0f;
             int year = match.getMatchDateTime() != null ? match.getMatchDateTime().getYear() : 0;
-            panels.update(MatchStats.fromEvents(live.events(), tally), year,
-                    MatchMarks.of(live.events(), managerSide.ordinal()));
+            MatchStats stats = MatchStats.fromEvents(live.events(), tally);
+            strip.update(stats, year);
+            panels.update(stats, year, MatchMarks.of(live.events(), managerSide.ordinal()));
         }
         panels.layout(pitchWidth(stage.getViewport().getWorldWidth()), stage.getViewport().getWorldHeight());
     }
