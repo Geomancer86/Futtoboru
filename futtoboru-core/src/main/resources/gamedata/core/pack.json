@@ -57,6 +57,7 @@
     "era/livinghistory.json",
     "era/street_lamps.json",
     "era/scoring.json",
+    "era/positions.json",
     "era/occasions.json",
     "fans.json",
     "finances/rules.json",

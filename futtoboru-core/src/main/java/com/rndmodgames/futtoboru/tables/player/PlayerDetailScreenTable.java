@@ -343,8 +343,7 @@ public class PlayerDetailScreenTable extends VisTable {
         addIndividualWorkRow(infoTable);
 
         infoTable.add(Cards.dim(LanguageModLoader.getValue("player_position"))).left().width(UiTheme.size("col.label"));
-        infoTable.add(new WrapLabel(currentPlayer.getPosition() == null ? LanguageModLoader.getValue("position_unknown")
-                : LanguageModLoader.getValue(currentPlayer.getPosition().labelKey()))).left();
+        infoTable.add(new WrapLabel(placeName(currentPlayer))).left(); // POS-a: the day's place
         infoTable.row();
         addRatingBasisRow(infoTable);
 
@@ -1394,8 +1393,7 @@ public class PlayerDetailScreenTable extends VisTable {
             text.row();
         }
         String age = PersonDisplay.ageText(person, save.getGameDate());
-        String position = currentPlayer.getPosition() == null ? LanguageModLoader.getValue("position_unknown")
-                : LanguageModLoader.getValue(currentPlayer.getPosition().labelKey());
+        String position = placeName(currentPlayer); // POS-a
         text.add(new WrapLabel(LanguageModLoader.format("player_age_years", age) + "  /  " + position)).left();
         text.row();
         VisTable clubLine = new VisTable(true);
@@ -1660,6 +1658,15 @@ public class PlayerDetailScreenTable extends VisTable {
             }
         });
         return link;
+    }
+
+    /** POS-a: his place on the game day, read for his club's country ("Unknown" without a position). */
+    private String placeName(Player player) {
+        com.rndmodgames.futtoboru.system.SaveGame save = futtoboru != null ? futtoboru.getSession().getGame() : null;
+        java.time.LocalDate day = save != null && save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
+        com.rndmodgames.futtoboru.engine.positions.Place place = com.rndmodgames.futtoboru.engine.positions.Places
+                .of(player, save != null ? squadOf(player) : null, day);
+        return LanguageModLoader.getValue(place == null ? "position_unknown" : place.labelKey(day));
     }
 
     /** G-01: the club whose squad holds this very player (a person listed twice has a copy per squad). */

@@ -1066,6 +1066,11 @@ public class GameData {
     private final List<String> streetLampWhere = new ArrayList<>();
     private com.rndmodgames.futtoboru.match.ecs.view.StreetLamps streetLamps =
             com.rndmodgames.futtoboru.match.ecs.view.StreetLamps.GAS_ONLY;
+    /** POS-a: era/positions.json of every pack in load order (the places by date and country). */
+    private final List<String> positionFiles = new ArrayList<>();
+    private final List<String> positionWhere = new ArrayList<>();
+    private com.rndmodgames.futtoboru.engine.positions.PositionEra positionEra =
+            com.rndmodgames.futtoboru.engine.positions.PositionEra.EMPTY;
     /** CAL-DATA: era/scoring.json of every pack in load order (null: none loaded, the shipped core file holds). */
     private final List<String> scoringFiles = new ArrayList<>();
     private final List<String> scoringWhere = new ArrayList<>();
@@ -1104,6 +1109,8 @@ public class GameData {
 
     /** RG-11: a regen archive in a mod folder (REGENS.md source C); never read as data records */
     public static final String ARCHIVE_FILE = "archive.json";
+    /** POS-a: the core places file on the classpath (read alone when no game data is loaded). */
+    public static final String POSITIONS_FILE = "gamedata/core/era/positions.json";
 
     /** MOD-01b: the folder {@link #loadDefault} reads mod packs from; null = none (tests, before the game starts) */
     private static volatile File modsFolder;
@@ -2045,6 +2052,9 @@ public class GameData {
         } else if (f.equals("era/street_lamps.json")) {
             streetLampFiles.add(text);
             streetLampWhere.add(where);
+        } else if (f.equals("era/positions.json")) {
+            positionFiles.add(text);
+            positionWhere.add(where);
         } else if (f.equals("era/scoring.json")) {
             scoringFiles.add(text);
             scoringWhere.add(where);
@@ -2060,7 +2070,7 @@ public class GameData {
         } else {
             report.error(where, "unknown era file (only era/baseline.json, era/events.json, era/atmosphere.json, "
                     + "era/exhibitions.json, era/occasions.json, era/bodies.json, era/livinghistory.json, era/street_lamps.json, "
-                    + "era/scoring.json)");
+                    + "era/scoring.json, era/positions.json)");
         }
     }
 
@@ -2146,6 +2156,13 @@ public class GameData {
                 report.error(String.join(", ", streetLampWhere), "street lamps: " + e.getMessage());
             }
         }
+        if (!positionFiles.isEmpty()) {
+            try {
+                positionEra = com.rndmodgames.futtoboru.engine.positions.PositionEra.parse(positionFiles);
+            } catch (RuntimeException e) {
+                report.error(String.join(", ", positionWhere), "positions: " + e.getMessage());
+            }
+        }
         if (!scoringFiles.isEmpty()) {
             try {
                 scoring = com.rndmodgames.futtoboru.engine.simulation.EraScoring.parse(scoringFiles);
@@ -2224,6 +2241,11 @@ public class GameData {
     /** CAL-DATA: the scoring rows by date and country of the loaded packs (null when none: the shipped file holds). */
     public com.rndmodgames.futtoboru.engine.simulation.EraScoring.Table scoring() {
         return scoring;
+    }
+
+    /** POS-a: the places by date and country of the loaded packs (the old places only when none). */
+    public com.rndmodgames.futtoboru.engine.positions.PositionEra positionEra() {
+        return positionEra;
     }
 
     /** VIEW-LAMPS-ERA: the street lamps by date of the loaded packs (gas only when none). */

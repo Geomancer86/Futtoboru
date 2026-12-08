@@ -45,6 +45,10 @@ POSITIONS = {"goalkeeper", "full-back", "half-back", "right-wing", "inside-right
 POSITION_ALIASES = {"defender", "fullback", "midfielder", "halfback", "inside-forward", "centre-back",
                     "centre-half-back"}
 POSITIONS |= POSITION_ALIASES
+# POS-a: the stored positions an era/positions.json place reads (data ids only, no aliases, no line word)
+STORED_POSITIONS = {"goalkeeper", "full-back", "half-back", "right-wing", "inside-right", "centre-forward",
+                    "inside-left", "left-wing", "centre-half", "libero", "wing-half", "striker"}
+PLACE_LINES = {"goal", "defence", "midfield", "attack"}
 # POS-91: `forward` = the source names the line only (a forward, no slot); the game gives him a free forward slot of
 # his squad (GameData.squadPositions; same list there)
 # where a position comes from: the slot named in docs/data/history/PLAYERS_1888-89.md, only the line named there
@@ -305,6 +309,9 @@ SPECS = {
                     "competition": ("str", False), "goals": ("num", False), "homeAdvantage": ("num", False),
                     "strengthExponent": ("num", False), "drawPull": ("num", False), "ecs": ("any", False),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "note": ("str", False)},
+    "era_position_row": {"id": ("str", True), "set": ("str", True), "from": ("str", True), "country": ("str", False),
+                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                         "note": ("str", False)},
     "era_street_lamp": {"id": ("str", True), "kind": ("str", True), "from": ("any", True), "to": ("any", False),
                         "rgb": ("str", True), "brightness": ("num", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", True), "note": ("str", False)},
@@ -3517,6 +3524,66 @@ SCORING_KNOBS = {"goals": (0.1, 3.0), "homeAdvantage": (0.8, 1.6), "strengthExpo
                  "drawPull": (-0.5, 0.5)}
 
 
+def check_positions(files: list, countries: set, rep: Report):
+    """POS-a: era/positions.json: sets of places (an id, a line goal/defence/midfield/attack, `from` stored position
+    data ids, optional `skills` names and `side` right/left) and dated rows (`set` known, `from` yyyy-mm-dd, a known
+    country or none, a source unless estimate/placeholder, no two rows of one country on one day). PositionEra.parse
+    repeats these checks."""
+    sets: set = set()
+    rows = []
+    for data, where in files:
+        if not isinstance(data, dict) or not isinstance(data.get("sets"), list) or not isinstance(data.get("rows"), list):
+            rep.error(where, "expected an object with `sets` and `rows` lists")
+            continue
+        for i, st in enumerate(data["sets"]):
+            w = f"{where}.sets[{i}]"
+            places = st.get("places") if isinstance(st, dict) else None
+            if not isinstance(st, dict) or not isinstance(st.get("id"), str) or not isinstance(places, list) or not places:
+                rep.error(w, "a set needs an `id` and a non-empty `places` list")
+                continue
+            sets.add(st["id"])
+            for j, pl in enumerate(places):
+                pw = f"{w}.places[{j}]"
+                if not isinstance(pl, dict) or not isinstance(pl.get("id"), str):
+                    rep.error(pw, "a place needs an `id`")
+                    continue
+                for k in pl:
+                    if k not in ("id", "line", "from", "skills", "side"):
+                        rep.error(pw, f"unknown field `{k}`")
+                if pl.get("line") not in PLACE_LINES:
+                    rep.error(f"{pw}.line", f"expected one of {sorted(PLACE_LINES)}")
+                frm = pl.get("from")
+                if not isinstance(frm, list) or not frm or any(x not in STORED_POSITIONS for x in frm):
+                    rep.error(f"{pw}.from", f"a non-empty list of stored positions {sorted(STORED_POSITIONS)}")
+                if "skills" in pl and not (isinstance(pl["skills"], list) and all(isinstance(x, str) for x in pl["skills"])):
+                    rep.error(f"{pw}.skills", "a list of attribute names")
+                if "side" in pl and pl["side"] not in ("right", "left"):
+                    rep.error(f"{pw}.side", "right or left")
+        for i, row in enumerate(data["rows"]):
+            rows.append((row, f"{where}.rows[{i}]"))
+    starts: dict = {}
+    for row, w in rows:
+        check_record(row, "era_position_row", w, rep, [])
+        if not isinstance(row, dict):
+            continue
+        if isinstance(row.get("set"), str) and row["set"] not in sets:
+            rep.error(f"{w}.set", f"unknown set `{row['set']}`")
+        country = row.get("country")
+        if isinstance(country, str) and country not in countries:
+            rep.error(f"{w}.country", f"unknown country `{country}`")
+        frm = row.get("from")
+        if isinstance(frm, str):
+            try:
+                date.fromisoformat(frm)
+            except ValueError:
+                rep.error(f"{w}.from", "must be a date yyyy-mm-dd")
+            key = (frm, country)
+            if key in starts and starts[key] != row.get("id"):
+                rep.error(w, f"two position rows start on {frm} for {country or 'the default'}")
+            starts[key] = row.get("id")
+        check_sourced(row, w, rep)
+
+
 def check_scoring(files: list, countries: set, competitions: set, rep: Report):
     """CAL-DATA, CAL-65d/e: era/scoring.json rows (the engines' scoring level by date, country and competition): a
     `from` date yyyy-mm-dd, a known country and/or competition or none (the default), at least one knob (goals /
@@ -5773,6 +5840,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     era_atmo: list[tuple[object, str]] = []
     era_lamps: list[tuple[object, str]] = []
     era_scoring: list[tuple[object, str]] = []
+    era_positions: list[tuple[object, str]] = []
     era_exh: list[tuple[object, str]] = []
     era_occ: list[tuple[object, str]] = []
     continental: list[tuple[dict, str]] = []  # CONT-01: (competition, where), checked against era bodies after
@@ -5850,6 +5918,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                     era_lamps.append((data, where))
                 elif f == "era/scoring.json":
                     era_scoring.append((data, where))
+                elif f == "era/positions.json":
+                    era_positions.append((data, where))
                 elif f == "era/exhibitions.json":
                     era_exh.append((data, where))
                 elif f == "era/occasions.json":
@@ -5862,7 +5932,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 else:
                     rep.error(where, "unknown era file (baseline.json, events.json, atmosphere.json, exhibitions.json, "
                                      "occasions.json, bodies.json, livinghistory.json, street_lamps.json, "
-                                     "scoring.json)")
+                                     "scoring.json, positions.json)")
                 continue
             if f == "ids.json":
                 s.registries[pack] = (data, where)
@@ -6012,6 +6082,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_exhibitions(era_exh, rep, refs)
     check_street_lamps(era_lamps, rep)
     check_scoring(era_scoring, set(ids["country"]), set(ids["competition"]), rep)
+    check_positions(era_positions, set(ids["country"]), rep)
     adverts_file = Path(root).resolve().parent / "gfx" / "adverts.json"
     if adverts_file.is_file() and era_atmo:  # VIEW-ADVERTS: the viewer data sits beside the gamedata folder
         check_adverts(json.loads(adverts_file.read_text(encoding="utf-8")), "gfx/adverts.json", era_atmo, rep)

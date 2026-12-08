@@ -1159,6 +1159,17 @@ def test_street_lamps_unlisted_file_is_an_error(pack):
     assert errors(pack)
 
 
+# POS-a places by date and country (era/positions.json)
+def test_positions_bad_rows_and_places_are_errors(pack):
+    def bad(d):
+        d["rows"][0].update({"set": "wm", "country": "atlantis", "from": "1925"})
+        d["sets"][0]["places"][0].update({"line": "back", "from": ["forward"], "side": "middle"})
+    edit(pack / "core" / "era" / "positions.json", bad)
+    e = errors(pack)
+    assert "unknown set `wm`" in e and "unknown country `atlantis`" in e and "yyyy-mm-dd" in e
+    assert "goal" in e and "stored positions" in e and "right or left" in e
+
+
 # CAL-DATA engine scoring level by date and country (era/scoring.json)
 def scoring_edit(pack, fn):
     edit(pack / "core" / "era" / "scoring.json", lambda d: fn(d["rows"]))
