@@ -19,6 +19,7 @@ public final class NationalSideState implements Serializable {
     private List<Long> watch = new ArrayList<>();
     private List<Long> squad = new ArrayList<>();
     private List<Long> xi = new ArrayList<>();
+    private List<NationalBudget.Entry> ledger = new ArrayList<>();
 
     /** For the save codec. */
     public NationalSideState() {
@@ -77,6 +78,14 @@ public final class NationalSideState implements Serializable {
             xi = new ArrayList<>();
         }
         return xi;
+    }
+
+    /** NAT-17: the Association's yearly ledger for the side, live (never null) */
+    public List<NationalBudget.Entry> ledger() {
+        if (ledger == null) {
+            ledger = new ArrayList<>();
+        }
+        return ledger;
     }
 
     /** @return true when the player has named a squad */

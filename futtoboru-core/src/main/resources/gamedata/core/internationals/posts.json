@@ -15,7 +15,13 @@
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched."
+    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched. NAT-17 (D30): placeholder budget gbp 400 a year, away travel 15 near / 60 far a match (not researched).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 400,
+      "travelNear": 15,
+      "travelFar": 60
+    }
   },
   {
     "id": "posts-football-association-1950",
@@ -52,7 +58,13 @@
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched. NAT-17 (D30): placeholder budget gbp 8,000 a year, away travel 150 near / 600 far a match (not researched).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 8000,
+      "travelNear": 150,
+      "travelFar": 600
+    }
   },
   {
     "id": "posts-scottish-fa-1900",
@@ -70,7 +82,13 @@
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched."
+    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched. NAT-17 (D30): placeholder budget gbp 250 a year, away travel 12 near / 50 far a match (not researched).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 250,
+      "travelNear": 12,
+      "travelFar": 50
+    }
   },
   {
     "id": "posts-scottish-fa-1950",
@@ -107,7 +125,13 @@
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched. NAT-17 (D30): placeholder budget gbp 4,500 a year, away travel 100 near / 400 far a match (not researched).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 4500,
+      "travelNear": 100,
+      "travelFar": 400
+    }
   },
   {
     "id": "posts-fa-wales-1900",
@@ -125,7 +149,13 @@
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched."
+    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched. NAT-17 (D30): placeholder budget gbp 150 a year, away travel 10 near / 40 far a match (not researched).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 150,
+      "travelNear": 10,
+      "travelFar": 40
+    }
   },
   {
     "id": "posts-fa-wales-1950",
@@ -162,7 +192,13 @@
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched. NAT-17 (D30): placeholder budget gbp 2,500 a year, away travel 80 near / 300 far a match (not researched).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2500,
+      "travelNear": 80,
+      "travelFar": 300
+    }
   },
   {
     "id": "posts-irish-fa-1900",
@@ -180,7 +216,13 @@
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched."
+    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched. NAT-17 (D30): placeholder budget gbp 150 a year, away travel 10 near / 40 far a match (not researched).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 150,
+      "travelNear": 10,
+      "travelFar": 40
+    }
   },
   {
     "id": "posts-irish-fa-1950",
@@ -217,7 +259,13 @@
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched. NAT-17 (D30): placeholder budget gbp 2,500 a year, away travel 80 near / 300 far a match (not researched).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2500,
+      "travelNear": 80,
+      "travelFar": 300
+    }
   },
   {
     "id": "posts-afa-1900",
@@ -235,7 +283,13 @@
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched."
+    "notes": "NAT-16 (D30): placeholder. A national trainer from 1900 (the earliest era this side kept one is not yet researched); no physio, doctor, assistant or scouts before 1950. Dual role 'forbidden' keeps the current behaviour (a national post leaves the club) until researched. NAT-17 (D30): placeholder budget ars-mn 5,000 a year, away travel 200 near / 900 far a match (not researched).",
+    "budget": {
+      "currency": "ars-mn",
+      "perYear": 5000,
+      "travelNear": 200,
+      "travelFar": 900
+    }
   },
   {
     "id": "posts-afa-1950",
@@ -272,7 +326,13 @@
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched. NAT-17 (D30): placeholder budget ars-mn 600,000 a year, away travel 15000 near / 60000 far a match (not researched).",
+    "budget": {
+      "currency": "ars-mn",
+      "perYear": 600000,
+      "travelNear": 15000,
+      "travelFar": 60000
+    }
   },
   {
     "id": "posts-fai-1950",
@@ -309,6 +369,12 @@
     "friendlyRule": "body-arranges",
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched."
+    "notes": "NAT-16 (D30): placeholder staff posts for this side from 1950 (trainer, assistant, physio, doctor, two scouts), not yet dated by research. No budget row (NAT-17). Dual role 'forbidden' keeps the current behaviour until researched. NAT-17 (D30): placeholder budget gbp 2,000 a year, away travel 80 near / 300 far a match (not researched).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2000,
+      "travelNear": 80,
+      "travelFar": 300
+    }
   }
 ]

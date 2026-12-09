@@ -85,11 +85,28 @@ public final class InternationalPlay {
             game.getNationalRecord().add(e);
             Caps.award(xi(home), r.homeScorerIds(), r.home(), r.away(), e.date());
             Caps.award(xi(away), r.awayScorerIds(), r.away(), r.home(), e.date());
+            matchFees(game, nat, f);
             ClubLevers.afterMatch(game, root, f, xi(home), xi(away), messages); // NAT-22: hurt and tired men
             played.add(e);
             NationalManagers.result(game, nat, e); // NAT-13: the run of results judges a generated manager
         }
         return played;
+    }
+
+    /** NAT-17: each Association pays the match fee of its selection row for every man of its XI. */
+    private static void matchFees(SaveGame game, NationalData nat, CallUps.Fixture f) {
+        for (String country : new String[] { f.home(), f.away() }) {
+            NationalData.Selection sel = CallUps.rule(nat, country, f.date());
+            NationalData.SelectionRules rules = sel == null ? null : sel.rules();
+            if (rules == null || rules.matchFee() <= 0) {
+                continue;
+            }
+            NationalData.Posts row = NationalBudget.row(country, f.date());
+            double each = NationalBudget.convert(rules.matchFee(), rules.feeCurrency() == null ? "gbp" : rules.feeCurrency(),
+                    NationalBudget.currency(row), f.date());
+            String other = country.equals(f.home()) ? f.away() : f.home();
+            NationalBudget.charge(game, row, country, f.date(), NationalBudget.FEE, other, each * CallUps.SIDE);
+        }
     }
 
     /** The men the selectors called up for {@code f} for {@code country}, best first (the order of the choice). */

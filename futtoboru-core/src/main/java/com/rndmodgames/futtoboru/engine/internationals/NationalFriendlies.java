@@ -39,6 +39,8 @@ public final class NationalFriendlies {
     public static final String R_BUSY = "busy";
     public static final String R_LIMIT = "limit";
     public static final String R_DECLINED = "declined";
+    /** NAT-17: the body's budget for the year has no room for the trip */
+    public static final String R_BUDGET = "budget";
 
     public static final String RULE_BODY = "body-arranges";
     public static final String RULE_COMMITTEE = "committee-approves";
@@ -137,9 +139,14 @@ public final class NationalFriendlies {
             return no(R_LIMIT);
         }
         boolean far = !String.valueOf(continent.apply(mine)).equals(String.valueOf(continent.apply(opponent)));
+        boolean tour = AiWindows.KIND_TOUR.equals(ours.kind());
+        NationalData.Posts budget = today == null ? null : national.posts(ours.body(), today);
+        double trip = budget == null || (home && !tour) ? 0 : (far || tour ? budget.travelFar() : budget.travelNear());
+        if (trip > 0 && !NationalBudget.canAfford(game, budget, mine, today, trip)) {
+            return no(R_BUDGET);
+        }
         NationalManagers.Post post = NationalManagers.post(game, mine);
         int band = post == null ? 3 : Math.min(5, Math.max(1, post.confidence() / 20 + 1));
-        boolean tour = AiWindows.KIND_TOUR.equals(ours.kind());
         double p = BASE_ACCEPT + PER_BAND * (band - 3) - (far && !tour ? FAR_PENALTY : 0) + (home ? 0 : HOSTING_BONUS);
         RandomSource r = RandomSource.seeded(game.getSeed() == null ? 0L : game.getSeed())
                 .fork("nat-friendly:" + mine + ":" + opponent + ":" + date);
@@ -151,6 +158,7 @@ public final class NationalFriendlies {
         CallUps.Fixture f = new CallUps.Fixture("arr-" + date + "-" + h + "-v-" + a, date, h, a, "",
                 tour ? AiWindows.KIND_TOUR : AiWindows.KIND_FRIENDLY);
         game.getArrangedFriendlies().add(f);
+        NationalBudget.charge(game, budget, mine, today, NationalBudget.TRAVEL, opponent, trip);
         return new Reply(true, R_ACCEPTED, f);
     }
 

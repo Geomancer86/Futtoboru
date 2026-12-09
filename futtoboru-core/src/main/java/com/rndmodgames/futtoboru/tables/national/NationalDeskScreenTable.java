@@ -48,6 +48,11 @@ public class NationalDeskScreenTable extends VisTable {
     public static final String HISTORY_NAME = "nat-desk-history";
     /** NAT-23: the name of a side's history link is this plus the country id */
     public static final String HISTORY_LINK_PREFIX = "nat-desk-history-";
+    /** NAT-17: the Association's money card and its pieces */
+    public static final String BUDGET_NAME = NationalBudgetCard.CARD_NAME;
+    public static final String BUDGET_LEFT_NAME = NationalBudgetCard.LEFT_NAME;
+    public static final String BUDGET_LEDGER_NAME = NationalBudgetCard.LEDGER_NAME;
+    public static final String BUDGET_ROW_PREFIX = NationalBudgetCard.ROW_NAME;
     public static final String ARRANGE_NAME = "nat-desk-arrange";
     public static final String ARRANGE_REPLY_NAME = "nat-desk-arrange-reply";
     /** the last answer to an offer, kept across the rebuild */
@@ -113,6 +118,9 @@ public class NationalDeskScreenTable extends VisTable {
         VisTable staff = staffCard.build(save, desk.country(), Futtoboru.randomOf((Futtoboru) game),
                 this::updateDynamicComponents); // NAT-16
         content.add(staff).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+
+        content.add(NationalBudgetCard.build(save, desk.country(), day)).padLeft(pad).padTop(UiTheme.space("md")).left()
+                .row(); // NAT-17
 
         VisTable standing = card(STANDING_NAME, LanguageModLoader.getValue("nat_desk_standing"));
         String word = LanguageModLoader.getValue(CONFIDENCE_KEYS[desk.confidenceBand() - 1]);
@@ -283,6 +291,8 @@ public class NationalDeskScreenTable extends VisTable {
             return "nat18_reason_busy";
         case NationalFriendlies.R_LIMIT:
             return "nat18_reason_limit";
+        case NationalFriendlies.R_BUDGET:
+            return "nat18_reason_budget";
         default:
             return "nat18_reason_declined";
         }

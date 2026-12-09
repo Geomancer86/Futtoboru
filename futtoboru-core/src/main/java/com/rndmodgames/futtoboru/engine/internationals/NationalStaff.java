@@ -228,19 +228,22 @@ public final class NationalStaff {
         return total;
     }
 
-    /** @return true when the body's row lets it pay the wage: the role is covered and the year's wages stay in its budget */
-    static boolean allowed(SaveGame game, NationalData.Posts row, String country, String role, int askPence) {
+    /** @return true when the body's row lets it pay the wage: the role is covered and the year's ledger has room (NAT-17) */
+    static boolean allowed(SaveGame game, NationalData.Posts row, String country, String role, int askPence,
+            LocalDate day) {
         if (row == null) {
             return false;
         }
         if (!row.covers().isEmpty() && !row.covers().contains(role)) {
             return false;
         }
-        if (row.currency() == null || row.perYear() <= 0) {
-            return true; // the row names no budget: nothing caps it
-        }
-        double add = Shortlists.pounds(askPence).doubleValue() * WEEKS;
-        return yearlyWages(game, country) + add <= row.perYear(); // placeholder (D30) until NAT-17's currency ledger
+        return NationalBudget.canAfford(game, row, country, day, wageCost(row, askPence, day));
+    }
+
+    /** @return a wage from {@code day} to the year's end, in the row's money */
+    static double wageCost(NationalData.Posts row, int weekPence, LocalDate day) {
+        return NationalBudget.fromPounds(row, Shortlists.pounds(weekPence).doubleValue()
+                * NationalBudget.weeksLeft(day), day);
     }
 
     // --------------------------------------------------------------------------------------------- the short list
@@ -277,7 +280,7 @@ public final class NationalStaff {
                 continue;
             }
             int ask = s.asks.get(i);
-            boolean pays = allowed(game, row, country, role, ask);
+            boolean pays = allowed(game, row, country, role, ask, today.toLocalDate());
             String why = LanguageModLoader.format("nat_staff_why", LanguageModLoader.getValue(skillKey(man, post)),
                     Money.format(Shortlists.pounds(ask)),
                     LanguageModLoader.getValue(pays ? "nat_staff_assoc_pays" : "nat_staff_assoc_over"));
@@ -330,12 +333,14 @@ public final class NationalStaff {
             return Result.GONE;
         }
         int ask = s.asks.get(at);
-        if (!allowed(game, row, country, role, ask)) {
+        if (!allowed(game, row, country, role, ask, today.toLocalDate())) {
             return Result.OVER_BUDGET;
         }
         s.personId = personId;
         s.weekPence = ask;
         s.since = today.toLocalDate().toString();
+        NationalBudget.charge(game, row, country, today.toLocalDate(), NationalBudget.WAGE, role,
+                wageCost(row, ask, today.toLocalDate()));
         s.applicants.clear();
         s.asks.clear();
         return Result.HIRED;
@@ -351,10 +356,11 @@ public final class NationalStaff {
             return;
         }
         for (String country : new TreeSet<>(bodyCountry.values())) {
+            NationalData.Posts row = row(data, bodyCountry, country, today.toLocalDate());
+            renew(game, row, country, today.toLocalDate());
             if (NationalJob.holds(game, country)) {
                 continue;
             }
-            NationalData.Posts row = row(data, bodyCountry, country, today.toLocalDate());
             for (Slot s : slots(game, row, country)) {
                 if (!s.vacant() || !s.applicants.isEmpty()) {
                     continue; // held, or looked at once and nobody fit the budget
@@ -364,6 +370,19 @@ public final class NationalStaff {
                         break;
                     }
                 }
+            }
+        }
+    }
+
+    /** NAT-17: on 1 January the Association books the whole year's wages of the men it keeps (every side, the player's too). */
+    static void renew(SaveGame game, NationalData.Posts row, String country, LocalDate day) {
+        if (row == null || day.getMonthValue() != 1 || day.getDayOfMonth() != 1) {
+            return;
+        }
+        for (Slot s : game.getNationalStaff()) {
+            if (country.equals(s.country) && s.personId != null) {
+                NationalBudget.charge(game, row, country, day, NationalBudget.WAGE, s.role,
+                        NationalBudget.fromPounds(row, Shortlists.pounds(s.weekPence).doubleValue() * WEEKS, day));
             }
         }
     }
