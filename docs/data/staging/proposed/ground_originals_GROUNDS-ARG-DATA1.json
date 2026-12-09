@@ -1,0 +1,445 @@
+{
+  "_comment": "GROUNDS-ARG-DATA1: the value each ground held before fill_arg_grounds1 set a field (None = no such field); the module restores these and re-applies its spec on every run, so a spec change or removal propagates.",
+  "grounds": {
+    "argentinos-juniors-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null
+    },
+    "banfield-athletic-club-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null
+    },
+    "bartolome-mitre-posadas-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+      ],
+      "opened": null,
+      "description": null
+    },
+    "boca-juniors-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html",
+        "https://en.wikipedia.org/wiki/La_Bombonera",
+        "https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-la-bombonera"
+      ],
+      "description": null,
+      "floodlights": {
+        "date": "1960-01-01",
+        "confidence": "placeholder"
+      }
+    },
+    "chacarita-juniors-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null
+    },
+    "chaco-for-ever-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Chaco_For_Ever"
+      ],
+      "opened": null,
+      "description": null
+    },
+    "club-almagro-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "name": "Almagro ground",
+      "opened": null,
+      "description": null,
+      "works": null
+    },
+    "club-atletico-atlanta-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null,
+      "works": null
+    },
+    "club-atletico-belgrano-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Belgrano"
+      ],
+      "name": "Belgrano ground",
+      "opened": null,
+      "description": null,
+      "floodlights": null
+    },
+    "club-atletico-central-cordoba-santiago-del-estero-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Santiago_del_Estero)"
+      ],
+      "opened": null,
+      "description": null
+    },
+    "club-atletico-huracan-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null,
+      "works": null
+    },
+    "club-atletico-independiente-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html",
+        "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+      ],
+      "description": null
+    },
+    "club-atletico-lanus-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null
+    },
+    "club-atletico-san-martin-mendoza-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+      ],
+      "opened": null
+    },
+    "club-atletico-san-martin-san-juan-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(San_Juan)"
+      ],
+      "opened": null
+    },
+    "club-atletico-san-martin-tucuman-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Mart%C3%ADn_(Tucum%C3%A1n)"
+      ],
+      "name": "San Martín de Tucumán ground",
+      "opened": null,
+      "description": null,
+      "floodlights": null,
+      "works": null,
+      "capacityHistory": null,
+      "capacity": null
+    },
+    "club-atletico-tigre-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "name": "Tigre ground",
+      "opened": null,
+      "description": null,
+      "works": null
+    },
+    "club-atletico-union-santa-fe-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "name": "Unión de Santa Fe ground",
+      "opened": null,
+      "description": null,
+      "works": null
+    },
+    "club-huracan-ingeniero-white-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      ],
+      "description": null
+    },
+    "club-sportivo-desamparados-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+      ],
+      "name": "Desamparados ground",
+      "opened": null,
+      "description": null
+    },
+    "club-sportivo-independiente-rivadavia-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sportivo_Independiente_Rivadavia"
+      ],
+      "opened": null,
+      "description": null,
+      "works": null
+    },
+    "colon-santa-fe-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "name": "Colón (Santa Fe) ground",
+      "opened": null,
+      "description": null,
+      "floodlights": {
+        "date": "1960-01-01",
+        "confidence": "placeholder"
+      },
+      "works": null
+    },
+    "don-orione-barranqueras-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+      ],
+      "opened": null,
+      "description": null
+    },
+    "estudiantes-la-plata-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null,
+      "floodlights": {
+        "date": "1960-01-01",
+        "confidence": "placeholder"
+      }
+    },
+    "ferro-carril-oeste-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null,
+      "works": [
+        {
+          "date": "1931",
+          "kind": "stand",
+          "name": "stand rebuilt after the fire",
+          "confidence": "medium",
+          "sources": [
+            "https://es.wikipedia.org/wiki/Estadio_Ricardo_Etcheverri"
+          ]
+        }
+      ]
+    },
+    "gimnasia-y-esgrima-de-jujuy-ground": {
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Jujuy"
+      ],
+      "name": "Gimnasia de Jujuy ground"
+    },
+    "gimnasia-y-esgrima-de-mendoza-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Mendoza"
+      ],
+      "opened": null,
+      "description": null,
+      "floodlights": null,
+      "works": null
+    },
+    "gimnasia-y-esgrima-la-plata-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null
+    },
+    "guarani-antonio-franco-posadas-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+      ],
+      "opened": null,
+      "description": null
+    },
+    "huracan-comodoro-rivadavia-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+      ],
+      "opened": null,
+      "description": null
+    },
+    "independiente-trelew-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+      ],
+      "opened": null,
+      "description": null
+    },
+    "juventud-antoniana-salta-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+      ],
+      "opened": null
+    },
+    "kimberley-mar-del-plata-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+      ],
+      "name": "Kimberley (Mar del Plata) ground",
+      "opened": null
+    },
+    "newells-old-boys-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null,
+      "works": [
+        {
+          "date": "1918-07-09",
+          "kind": "enlargement",
+          "name": "first enlargement",
+          "places": 10000,
+          "confidence": "medium",
+          "sources": [
+            "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+          ]
+        },
+        {
+          "date": "1919",
+          "kind": "stand",
+          "name": "popular stand",
+          "confidence": "medium",
+          "sources": [
+            "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+          ]
+        },
+        {
+          "date": "1925",
+          "kind": "stand",
+          "name": "north end",
+          "confidence": "medium",
+          "sources": [
+            "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+          ]
+        },
+        {
+          "date": "1929",
+          "kind": "stand",
+          "name": "visera stand",
+          "confidence": "medium",
+          "sources": [
+            "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+          ]
+        },
+        {
+          "date": "1929-05-26",
+          "kind": "stand",
+          "name": "west stand",
+          "confidence": "medium",
+          "sources": [
+            "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+          ]
+        },
+        {
+          "date": "1930",
+          "kind": "stand",
+          "name": "north end in concrete",
+          "places": 30000,
+          "confidence": "medium",
+          "sources": [
+            "https://es.wikipedia.org/wiki/Estadio_Marcelo_Bielsa"
+          ]
+        }
+      ]
+    },
+    "nueva-chicago-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null,
+      "floodlights": {
+        "date": "1960-01-01",
+        "confidence": "placeholder"
+      },
+      "works": null
+    },
+    "platense-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null
+    },
+    "racing-club-avellaneda-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null,
+      "works": null,
+      "capacity": 48000,
+      "setupCapacity": 48000
+    },
+    "river-plate-buenos-aires-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html",
+        "https://es.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
+      ],
+      "description": null
+    },
+    "rosario-central-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null,
+      "works": [
+        {
+          "date": "1957",
+          "kind": "stand",
+          "name": "first codo (north)",
+          "confidence": "medium",
+          "sources": [
+            "https://es.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
+          ]
+        },
+        {
+          "date": "1963",
+          "kind": "stand",
+          "name": "second codo",
+          "confidence": "medium",
+          "sources": [
+            "https://es.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
+          ]
+        }
+      ]
+    },
+    "san-lorenzo-de-almagro-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null,
+      "works": null
+    },
+    "san-lorenzo-mar-del-plata-1965-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+      ],
+      "name": "San Lorenzo ground",
+      "opened": null
+    },
+    "talleres-cordoba-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(C%C3%B3rdoba)"
+      ],
+      "name": "Talleres (Córdoba) ground",
+      "opened": null,
+      "description": null,
+      "floodlights": null,
+      "works": null
+    },
+    "velez-sarsfield-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "description": null,
+      "floodlights": {
+        "date": "1960-01-01",
+        "confidence": "placeholder"
+      },
+      "works": [
+        {
+          "date": "1944",
+          "kind": "stand",
+          "name": "60 m stand",
+          "places": 10000,
+          "confidence": "medium",
+          "sources": [
+            "https://es.wikipedia.org/wiki/Estadio_Jos%C3%A9_Amalfitani"
+          ]
+        },
+        {
+          "date": "1951-04-22",
+          "kind": "stadium",
+          "name": "new, almost entirely concrete stadium",
+          "confidence": "medium",
+          "sources": [
+            "https://es.wikipedia.org/wiki/Estadio_Jos%C3%A9_Amalfitani"
+          ]
+        }
+      ]
+    }
+  }
+}
