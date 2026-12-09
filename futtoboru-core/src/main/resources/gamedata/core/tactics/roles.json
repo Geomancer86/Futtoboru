@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "confidence": "placeholder",
+  "notes": "TAC66-09 (D84 Q-2): dated roles per place kind (TACTICS_MODERN.md section 2). A role is set on a slot of a tactic's shape, not on a man; a slot with no role plays its shape's own duty. `places` are place ids of era/positions.json (a slot admits a role when one of those places reads the slot's stored position). `duty` is a match.ecs.body.Shape.Duty name (absent: the shape's own); `knobs` are per-man deltas the engine will read later (TAC66-10+). Gates: fromSeason/untilSeason/countryFrom and eraFrom/eraUntil (an event of era/events.json) as the steps of options.json. All dates and numbers are placeholders (D30).",
+  "roles": [
+    {
+      "id": "stay-back",
+      "places": [
+        "rb",
+        "lb"
+      ],
+      "labelKey": "tac_role_stay_back",
+      "doesKey": "tac_role_does_stay_back",
+      "whyKey": "tac_role_why_stay_back",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "STAY"
+    },
+    {
+      "id": "push-on",
+      "places": [
+        "rb",
+        "lb"
+      ],
+      "labelKey": "tac_role_push_on",
+      "doesKey": "tac_role_does_push_on",
+      "whyKey": "tac_role_why_push_on",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "PUSH"
+    },
+    {
+      "id": "overlap",
+      "places": [
+        "rb",
+        "lb"
+      ],
+      "labelKey": "tac_role_overlap",
+      "doesKey": "tac_role_does_overlap",
+      "whyKey": "tac_role_why_overlap",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "OVERLAP"
+    },
+    {
+      "id": "stopper",
+      "places": [
+        "cb"
+      ],
+      "labelKey": "tac_role_stopper",
+      "doesKey": "tac_role_does_stopper",
+      "whyKey": "tac_role_why_stopper",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "MARK"
+    },
+    {
+      "id": "cover",
+      "places": [
+        "cb"
+      ],
+      "labelKey": "tac_role_cover",
+      "doesKey": "tac_role_does_cover",
+      "whyKey": "tac_role_why_cover",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "HOLD"
+    },
+    {
+      "id": "sweeper",
+      "places": [
+        "cb"
+      ],
+      "labelKey": "tac_role_sweeper",
+      "doesKey": "tac_role_does_sweeper",
+      "whyKey": "tac_role_why_sweeper",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "SWEEP"
+    },
+    {
+      "id": "ball-winner",
+      "places": [
+        "dm"
+      ],
+      "labelKey": "tac_role_ball_winner",
+      "doesKey": "tac_role_does_ball_winner",
+      "whyKey": "tac_role_why_ball_winner",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "SCREEN",
+      "knobs": {
+        "chaser": 1.0
+      }
+    },
+    {
+      "id": "holding",
+      "places": [
+        "dm",
+        "cm"
+      ],
+      "labelKey": "tac_role_holding",
+      "doesKey": "tac_role_does_holding",
+      "whyKey": "tac_role_why_holding",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "HOLD"
+    },
+    {
+      "id": "link",
+      "places": [
+        "dm",
+        "cm"
+      ],
+      "labelKey": "tac_role_link",
+      "doesKey": "tac_role_does_link",
+      "whyKey": "tac_role_why_link",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "LINK"
+    },
+    {
+      "id": "playmaker",
+      "places": [
+        "cm",
+        "am"
+      ],
+      "labelKey": "tac_role_playmaker",
+      "doesKey": "tac_role_does_playmaker",
+      "whyKey": "tac_role_why_playmaker",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "LINK",
+      "knobs": {
+        "outletWeight": 1.0
+      }
+    },
+    {
+      "id": "free-role",
+      "places": [
+        "am",
+        "st"
+      ],
+      "labelKey": "tac_role_free_role",
+      "doesKey": "tac_role_does_free_role",
+      "whyKey": "tac_role_why_free_role",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "knobs": {
+        "freedom": 1.0
+      }
+    },
+    {
+      "id": "target-man",
+      "places": [
+        "st"
+      ],
+      "labelKey": "tac_role_target_man",
+      "doesKey": "tac_role_does_target_man",
+      "whyKey": "tac_role_why_target_man",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "LEAD",
+      "knobs": {
+        "targetWeight": 1.0
+      }
+    },
+    {
+      "id": "hug-the-line",
+      "places": [
+        "rw",
+        "lw"
+      ],
+      "labelKey": "tac_role_hug_the_line",
+      "doesKey": "tac_role_does_hug_the_line",
+      "whyKey": "tac_role_why_hug_the_line",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "WIDE",
+      "knobs": {
+        "width": 1.2,
+        "crossEarly": 1.0
+      }
+    },
+    {
+      "id": "cut-inside",
+      "places": [
+        "rw",
+        "lw"
+      ],
+      "labelKey": "tac_role_cut_inside",
+      "doesKey": "tac_role_does_cut_inside",
+      "whyKey": "tac_role_why_cut_inside",
+      "fromSeason": 1958,
+      "source": {
+        "tag": "M",
+        "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
+      },
+      "duty": "WIDE",
+      "knobs": {
+        "width": 0.7,
+        "wShot": 1.0
+      }
+    }
+  ]
+}

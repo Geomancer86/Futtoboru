@@ -5426,6 +5426,112 @@ def check_youth_intake(data, where: str, rep: Report):
         rep.error(where, "needs an entry for region `*` (every other region)")
 
 
+# TAC66-09: the names of match.ecs.body.Shape.Duty a role may play (a test keeps them equal)
+ROLE_DUTIES = {"HOLD", "STAY", "PUSH", "OVERLAP", "LINK", "WIDE", "LEAD", "SWEEP", "MARK", "SCREEN"}
+
+
+def check_tactics_roles(data, where: str, rep: Report, root: Path | None = None):
+    """TAC66-09 (D84 Q-2): tactics/roles.json, the dated roles per place kind. Each role: a unique kebab-case `id`,
+    non-empty `places` (place ids of era/positions.json), `labelKey`/`doesKey`/`whyKey` text keys `tac_...` in the
+    language bundles, an optional `duty` (a Shape.Duty name; absent = the shape's own), optional numeric `knobs`, a
+    source {tag H|M|L, ref}, and an optional era gate as the steps of options.json (`fromSeason`/`untilSeason`,
+    `countryFrom`, `eraFrom`/`eraUntil` naming an era event whose season the bound must equal). Same reading as
+    RoleCatalogue.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("version", "confidence", "notes", "roles"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    roles = data.get("roles")
+    if not isinstance(roles, list) or not roles:
+        rep.error(where, "`roles` must be a non-empty list")
+        return
+    bundles = read_bundle_values(root) if root is not None else None
+    english = bundles.get("BaseBundle_en_uk") if bundles else None
+    era_seasons = tactic_era_seasons(root)
+    countries = tactic_country_ids(root)
+    place_ids = None
+    pf = root / "core" / "era" / "positions.json" if root is not None else None
+    if pf is not None and pf.is_file():
+        try:
+            place_ids = {p.get("id") for st in json.loads(pf.read_text(encoding="utf-8")).get("sets", [])
+                         for p in st.get("places", [])}
+        except (ValueError, AttributeError):
+            place_ids = None
+    seen = set()
+    for i, r in enumerate(roles):
+        w = f"{where}.roles[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "a role must be an object")
+            continue
+        rid = r.get("id")
+        if not isinstance(rid, str) or not re.fullmatch(r"[a-z][a-z0-9-]*", rid):
+            rep.error(w, "`id` must be lower-case kebab text")
+        elif rid in seen:
+            rep.error(w, f"duplicate role `{rid}`")
+        else:
+            seen.add(rid)
+            w = f"{w} `{rid}`"
+        for k in r:
+            if k not in ("id", "places", "labelKey", "doesKey", "whyKey", "duty", "knobs", "source", "fromSeason",
+                         "untilSeason", "countryFrom", "eraFrom", "eraUntil", "note"):
+                rep.error(w, f"unknown field `{k}`")
+        pl = r.get("places")
+        if not isinstance(pl, list) or not pl or not all(isinstance(x, str) for x in pl):
+            rep.error(w, "`places` must be a non-empty list of place ids")
+        elif place_ids is not None:
+            for x in pl:
+                if x not in place_ids:
+                    rep.error(w, f"`places` `{x}` is not a place of era/positions.json")
+        for k in ("labelKey", "doesKey", "whyKey"):
+            v = r.get(k)
+            if not isinstance(v, str) or not re.fullmatch(r"tac_[a-z0-9_]+", v):
+                rep.error(w, f"`{k}` must be a text key `tac_...`")
+            elif english is not None and v not in english:
+                rep.error(w, f"`{k}` `{v}` is not in the language bundles")
+        if "duty" in r and r["duty"] not in ROLE_DUTIES:
+            rep.error(w, f"`duty` must be one of {sorted(ROLE_DUTIES)}")
+        kn = r.get("knobs", {})
+        if not isinstance(kn, dict) or not all(isinstance(k, str) and is_num(v) for k, v in kn.items()):
+            rep.error(w, "`knobs` must map names to numbers")
+        s = r.get("source")
+        if not isinstance(s, dict) or s.get("tag") not in TACTIC_SOURCE_TAGS \
+                or not isinstance(s.get("ref"), str) or not s["ref"].strip():
+            rep.error(w, "`source` must be {tag: H|M|L, ref: text}")
+        fr, un = r.get("fromSeason"), r.get("untilSeason")
+        for k, v in (("fromSeason", fr), ("untilSeason", un)):
+            if v is not None and (not is_int(v) or not 1888 <= v <= 2100):
+                rep.error(w, f"`{k}` must be a season start year within the data range (1888 on)")
+        if is_int(fr) and is_int(un) and fr > un:
+            rep.error(w, "`fromSeason` is after `untilSeason`")
+        cf = r.get("countryFrom")
+        if cf is not None:
+            if not isinstance(cf, dict) or not cf:
+                rep.error(w, "`countryFrom` must be an object of country id -> season start year")
+                cf = {}
+            for c, v in cf.items():
+                if not isinstance(c, str) or (countries is not None and c not in countries):
+                    rep.error(w, f"`countryFrom` `{c}` is not a country id (core countries.json)")
+                if not is_int(v) or not 1888 <= v <= 2100:
+                    rep.error(w, f"`countryFrom.{c}` must be a season start year within the data range")
+        for field, bound, delta, name in (("eraFrom", fr, 0, "fromSeason"), ("eraUntil", un, -1, "untilSeason")):
+            ev = r.get(field)
+            if ev is None:
+                continue
+            if bound is None:
+                rep.error(w, f"`{field}` needs {name}")
+            elif era_seasons is None or ev not in era_seasons:
+                rep.error(w, f"`{field}` `{ev}` is not an era event (core era/events.json)")
+            elif bound != era_seasons[ev] + delta:
+                rep.error(w, f"`{name}` {bound} differs from era event `{ev}` "
+                             f"(season {era_seasons[ev]}: expected {era_seasons[ev] + delta})")
+
+
 def check_tactics_presets(data, where: str, rep: Report, options, root: Path | None = None):
     """TAC-09 (Tactics Core section 10): tactics/presets.json, the sourced period presets. Each preset has a unique id,
     a name and a description text key, a shape step of the catalogue's `shape` setting, steps naming real
@@ -5956,6 +6062,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
             if parts[0] == "tactics":
                 if f == "tactics/options.json":
                     check_tactics_options(data, where, rep, root)
+                elif f == "tactics/roles.json":
+                    check_tactics_roles(data, where, rep, root)
                 elif f == "tactics/identities.json":
                     options = pdir / "tactics" / "options.json"
                     opts = json.loads(options.read_text(encoding="utf-8")) if options.exists() else None
@@ -5970,7 +6078,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                             options = None
                     check_tactics_presets(data, where, rep, options, root)
                 else:
-                    rep.error(where, "unknown tactics file (options.json, presets.json, identities.json)")
+                    rep.error(where, "unknown tactics file (options.json, presets.json, identities.json, roles.json)")
                 continue
             if parts[0] == "youth":
                 if f == "youth/intake.json":

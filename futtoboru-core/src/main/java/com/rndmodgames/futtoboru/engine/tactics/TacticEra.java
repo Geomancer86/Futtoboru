@@ -273,20 +273,34 @@ public final class TacticEra {
      * uses {@code fromSeason}/{@code untilSeason}. The season is open to a rule that comes into force inside it.
      */
     public static boolean allowedIn(Step step, int season, String country) {
-        Integer own = country == null ? null : step.countryFrom().get(country);
-        Boolean fromEvent = own == null && step.eraFrom() != null ? inForce(step.eraFrom(), season, country) : null;
-        Integer from = step.fromSeason(country);
+        return allowedIn(step.eraFrom(), step.eraUntil(), step.fromSeason(), step.untilSeason(), step.countryFrom(),
+                season, country);
+    }
+
+    /**
+     * TAC66-09: the same gate for any dated row (a role of {@code roles.json}): {@code countryFrom} entry, else the
+     * {@code eraFrom} event, else {@code fromSeason}; closed by {@code eraUntil} or {@code untilSeason}.
+     */
+    public static boolean allowedIn(String eraFrom, String eraUntil, Integer fromSeason, Integer untilSeason,
+            Map<String, Integer> countryFrom, int season, String country) {
+        Integer own = country == null ? null : countryFrom.get(country);
+        Boolean fromEvent = own == null && eraFrom != null ? inForce(eraFrom, season, country) : null;
+        Integer from = own != null ? own : fromSeason;
         boolean fromOk = fromEvent != null ? fromEvent : from == null || season >= from;
-        return fromOk && !tooLate(step, season, country);
+        return fromOk && !tooLate(eraUntil, untilSeason, season, country);
     }
 
     /** TAC66-03: true when the step's last season (its {@code eraUntil} event in force, else {@code untilSeason}) is past. */
     static boolean tooLate(Step step, int season, String country) {
-        Boolean untilEvent = step.eraUntil() != null ? inForce(step.eraUntil(), season, country) : null;
+        return tooLate(step.eraUntil(), step.untilSeason(), season, country);
+    }
+
+    private static boolean tooLate(String eraUntil, Integer untilSeason, int season, String country) {
+        Boolean untilEvent = eraUntil != null ? inForce(eraUntil, season, country) : null;
         if (untilEvent != null) {
             return untilEvent;
         }
-        return step.untilSeason() != null && season > step.untilSeason();
+        return untilSeason != null && season > untilSeason;
     }
 
     /** The first season to name in a "not before" reason: the career's own date of the {@code eraFrom} event, else the data. */

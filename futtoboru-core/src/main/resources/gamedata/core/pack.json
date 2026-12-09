@@ -187,6 +187,7 @@
     "tactics/identities.json",
     "tactics/options.json",
     "tactics/presets.json",
+    "tactics/roles.json",
     "text/en/history.json",
     "text/es/history.json",
     "training/activities.json",
