@@ -5,7 +5,7 @@
 eras and sources: corruption in the game is fiction, tied to no real club or person. No person is named anywhere in
 this batch; kinds with no published decision carry no club example.
 
-Rows: `proposed/arg_governance_event_kinds_RES-ARG-CORR.json` (18 kinds). Every fact read twice (second request for the
+Rows: `proposed/arg_governance_event_kinds_RES-ARG-CORR.json` (20 kinds). Every fact read twice (second request for the
 exact line) unless `verified` says otherwise; quotes are ASCII-folded (accents dropped), a personal name in a printed line
 is shown as `[persona]`. `first_year` = first year in the sources read, not a claim of the historical first.
 
@@ -20,7 +20,11 @@ is shown as `[persona]`. `first_year` = first year in the sources read, not a cl
   printed); private management (gerenciamiento, 2000-2008). Described barra forms: club funding, ticket resale, parking,
   extortion (1980s-90s, no club); illicit-association prosecution.
 - **2013 onward:** league-wide away-fan ban (body not printed). Continental (CONMEBOL): disqualification after a fan
-  attack (2015); fine US$400,000 + two games behind closed doors + final moved abroad (2018).
+  attack (2015); fine US$400,000 + two games behind closed doors + final moved abroad (2018). Association level: tied
+  presidential election in the assembly (Dec 2015, ballot envelope with two ballots); FIFA intervention with a
+  normalisation committee, elections in 2017.
+- **Excluded:** the es AFA page's 2025-26 items (a federal investigation with raids, a sponsor's audit demand, a charity
+  match funds dispute) concern living people and have no published decision: not rows.
 
 ## Disagreements and gaps
 - 1971 Nueva Chicago: arg71 prints the 14-point deduction with no reason; arg2-71 gives "alleged bribery attempt". Kept both.

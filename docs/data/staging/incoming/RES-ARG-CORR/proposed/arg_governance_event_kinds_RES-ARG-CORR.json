@@ -11,7 +11,13 @@
    "era_notes": "1967-72 era: seen once in the 1968 Metropolitano. The pitch score is replaced by won/lost on points (wp/lp), no goals.",
    "sanction_typical": "match lost on points (lp-wp); the pitch score is struck",
    "staging_only_examples": [
-    {"club": "Newell's Old Boys (v Lanus)", "year": 1968, "sanction": "2-0 pitch win overturned, points awarded to Lanus (Metropolitano Group A, round 16)", "source": "https://www.rsssf.org/tablesa/arg68.html", "staging_only": true}
+    {
+     "club": "Newell's Old Boys (v Lanus)",
+     "year": 1968,
+     "sanction": "2-0 pitch win overturned, points awarded to Lanus (Metropolitano Group A, round 16)",
+     "source": "https://www.rsssf.org/tablesa/arg68.html",
+     "staging_only": true
+    }
    ],
    "quote": "Newell's Old Boys awd Lanus [originally 2-0, Newell's fielded 1 ineligible player]",
    "source": "https://www.rsssf.org/tablesa/arg68.html",
@@ -26,7 +32,13 @@
    "era_notes": "1986 era: seen in the 1986/87 Primera Division (round 7, 24 Aug 1986). The page prints 'Doping Awd 0-1'.",
    "sanction_typical": "pitch win replaced by a 0-1 awarded defeat",
    "staging_only_examples": [
-    {"club": "River Plate (v Temperley)", "year": 1986, "sanction": "3-1 pitch win awarded 0-1 to Temperley for doping", "source": "https://www.rsssf.org/tablesa/arg87.html", "staging_only": true}
+    {
+     "club": "River Plate (v Temperley)",
+     "year": 1986,
+     "sanction": "3-1 pitch win awarded 0-1 to Temperley for doping",
+     "source": "https://www.rsssf.org/tablesa/arg87.html",
+     "staging_only": true
+    }
    ],
    "quote": "River Plate 3-1 Temperley [persona] (RP) Doping Awd 0-1 (the personal name is withheld here)",
    "source": "https://www.rsssf.org/tablesa/arg87.html",
@@ -41,7 +53,13 @@
    "era_notes": "1967-72 era: seen in the 1970 Nacional and (per RB3-ARG69R staging notes) the 1972 Metropolitano. The reason for the abandonment is not printed.",
    "sanction_typical": "points to the side that was not at fault (lp-wp); the pitch score at abandonment is noted, not counted",
    "staging_only_examples": [
-    {"club": "San Martin (Tucuman) (v Chacarita Juniors)", "year": 1970, "sanction": "abandoned at 0-1 in 86', awarded lp-wp (Nacional Group A, round 12)", "source": "https://www.rsssf.org/tablesa/arg70.html", "staging_only": true}
+    {
+     "club": "San Martin (Tucuman) (v Chacarita Juniors)",
+     "year": 1970,
+     "sanction": "abandoned at 0-1 in 86', awarded lp-wp (Nacional Group A, round 12)",
+     "source": "https://www.rsssf.org/tablesa/arg70.html",
+     "staging_only": true
+    }
    ],
    "quote": "San Martin (T) abd Chacarita Juniors [abandonded at 0-1 in 86'] / San Martin (T) awd Chacarita Juniors [awarded lp-wp]",
    "source": "https://www.rsssf.org/tablesa/arg70.html",
@@ -56,8 +74,20 @@
    "era_notes": "Seen in 1970 (Nacional) and again in 1986/87 (Primera). Rain suspensions continued the next day are also printed in 1978 (not an irregularity).",
    "sanction_typical": "no sanction printed; the match resumes for the remaining minutes",
    "staging_only_examples": [
-    {"club": "Banfield (v Kimberley (Mar del Plata))", "year": 1970, "sanction": "abandoned at 3-0 in 21', remaining 69' played, final 6-1", "source": "https://www.rsssf.org/tablesa/arg70.html", "staging_only": true},
-    {"club": "Estudiantes (La Plata) (v Boca Juniors)", "year": 1986, "sanction": "abandoned at 0-1 in 39' (30 Nov 1986), remaining 51' played 5 Mar 1987, final 0-3", "source": "https://www.rsssf.org/tablesa/arg87.html", "staging_only": true}
+    {
+     "club": "Banfield (v Kimberley (Mar del Plata))",
+     "year": 1970,
+     "sanction": "abandoned at 3-0 in 21', remaining 69' played, final 6-1",
+     "source": "https://www.rsssf.org/tablesa/arg70.html",
+     "staging_only": true
+    },
+    {
+     "club": "Estudiantes (La Plata) (v Boca Juniors)",
+     "year": 1986,
+     "sanction": "abandoned at 0-1 in 39' (30 Nov 1986), remaining 51' played 5 Mar 1987, final 0-3",
+     "source": "https://www.rsssf.org/tablesa/arg87.html",
+     "staging_only": true
+    }
    ],
    "quote": "Banfield abd Kimberley (MdP) [abandoned at 3-0 in 21'] / Banfield 6-1 Kimberley (MdP) [remaining 69']; Estudiantes (La Plata) 0-1 Boca Juniors Abandoned at 39' / Estudiantes (La Plata) 0-3 Boca Juniors Remaining 51'",
    "source": "https://www.rsssf.org/tablesa/arg70.html; https://www.rsssf.org/tablesa/arg87.html",
@@ -72,8 +102,20 @@
    "era_notes": "1978 era: three such lines in the 1978 Nacional groups. Game use: generic 'result overturned by the tribunal' event.",
    "sanction_typical": "awarded 0-1 or 1-0",
    "staging_only_examples": [
-    {"club": "Platense (v Huracan)", "year": 1978, "sanction": "1-1 pitch draw later awarded 0-1 (Nacional Group B, round 12)", "source": "https://www.rsssf.org/tablesa/arg78.html", "staging_only": true},
-    {"club": "San Martin (Tucuman) (v Quilmes)", "year": 1978, "sanction": "0-0 pitch draw later awarded 0-1 (Nacional Group D, round 1)", "source": "https://www.rsssf.org/tablesa/arg78.html", "staging_only": true}
+    {
+     "club": "Platense (v Huracan)",
+     "year": 1978,
+     "sanction": "1-1 pitch draw later awarded 0-1 (Nacional Group B, round 12)",
+     "source": "https://www.rsssf.org/tablesa/arg78.html",
+     "staging_only": true
+    },
+    {
+     "club": "San Martin (Tucuman) (v Quilmes)",
+     "year": 1978,
+     "sanction": "0-0 pitch draw later awarded 0-1 (Nacional Group D, round 1)",
+     "source": "https://www.rsssf.org/tablesa/arg78.html",
+     "staging_only": true
+    }
    ],
    "quote": "Platense 1-1 Huracan [Later, awarded 0-1]; San Martin (Tucuman) 0-0 Quilmes [Later awarded 0-1]; San Martin (Mendoza) 0-0 San Martin (Tucuman) [San Martin (Mza.) won points; awarded 1-0]",
    "source": "https://www.rsssf.org/tablesa/arg78.html",
@@ -88,8 +130,20 @@
    "era_notes": "1967-72 era: 2-point deductions in the 1970 and 1971 Nacional; a 14-point deduction in 1971 Primera B is shown on arg71 without a reason and explained on arg2-71 (see bribery_attempt_points_deduction): the two pages differ in detail.",
    "sanction_typical": "2 points (two-points-for-a-win era)",
    "staging_only_examples": [
-    {"club": "Platense (VL)", "year": 1970, "sanction": "2 points deducted (Nacional, intergroup round 14)", "source": "https://www.rsssf.org/tablesa/arg70.html", "staging_only": true},
-    {"club": "Huracan (Bahia Blanca)", "year": 1971, "sanction": "2 points deducted (Nacional Group B)", "source": "https://www.rsssf.org/tablesa/arg71.html", "staging_only": true}
+    {
+     "club": "Platense (VL)",
+     "year": 1970,
+     "sanction": "2 points deducted (Nacional, intergroup round 14)",
+     "source": "https://www.rsssf.org/tablesa/arg70.html",
+     "staging_only": true
+    },
+    {
+     "club": "Huracan (Bahia Blanca)",
+     "year": 1971,
+     "sanction": "2 points deducted (Nacional Group B)",
+     "source": "https://www.rsssf.org/tablesa/arg71.html",
+     "staging_only": true
+    }
    ],
    "quote": "Banfield 4-1 Platense (VL) [Platense (VL) 2 points deducted]; Huracan (Bahia Blanca): 2 points deducted.",
    "source": "https://www.rsssf.org/tablesa/arg70.html; https://www.rsssf.org/tablesa/arg71.html",
@@ -104,7 +158,13 @@
    "era_notes": "1967-72 era: 1971 Nacional (interior club in a national group).",
    "sanction_typical": "walkover 1-0 to the opponent, plus 2 points deducted in the one case read",
    "staging_only_examples": [
-    {"club": "Huracan (Bahia Blanca) (v Boca Juniors)", "year": 1971, "sanction": "withdrew; Boca Juniors won by walkover 1-0; 2 points deducted", "source": "https://www.rsssf.org/tablesa/arg71.html", "staging_only": true}
+    {
+     "club": "Huracan (Bahia Blanca) (v Boca Juniors)",
+     "year": 1971,
+     "sanction": "withdrew; Boca Juniors won by walkover 1-0; 2 points deducted",
+     "source": "https://www.rsssf.org/tablesa/arg71.html",
+     "staging_only": true
+    }
    ],
    "quote": "Boca Juniors - Huracan (Bahia Blanca), Boca Juniors won by walk over (1-0). / Boca Juniors wp-lp Huracan (Bahia Blanca) [Huracan (BB) withdrew]",
    "source": "https://www.rsssf.org/tablesa/arg71.html",
@@ -119,7 +179,13 @@
    "era_notes": "1967-72 era: 1971 Primera B (second level). The suspended fixture was played later (3-1); the page does not say whether that was a replay or a separate meeting.",
    "sanction_typical": "14 points deducted (the one case read)",
    "staging_only_examples": [
-    {"club": "Nueva Chicago", "year": 1971, "sanction": "14 points deducted (Primera B); match v Temperley suspended", "source": "https://www.rsssf.org/tablesa/arg2-71.html", "staging_only": true}
+    {
+     "club": "Nueva Chicago",
+     "year": 1971,
+     "sanction": "14 points deducted (Primera B); match v Temperley suspended",
+     "source": "https://www.rsssf.org/tablesa/arg2-71.html",
+     "staging_only": true
+    }
    ],
    "quote": "Nueva Chicago had 14 points deducted because of an alleged bribery attempt around their match at Temperley. / Nueva Chicago x-x Temperley [Suspended, bribery attempt]",
    "source": "https://www.rsssf.org/tablesa/arg2-71.html (reason); https://www.rsssf.org/tablesa/arg71.html (deduction, no reason: differs in detail)",
@@ -147,7 +213,13 @@
    "era_notes": "Modern era (Copa Libertadores). Continental, not an AFA decision.",
    "sanction_typical": "disqualification from the tournament",
    "staging_only_examples": [
-    {"club": "Boca Juniors", "year": 2015, "sanction": "disqualified from the Copa Libertadores by CONMEBOL (16 May 2015) after the round-of-16 second leg was suspended", "source": "https://en.wikipedia.org/wiki/2015_Copa_Libertadores", "staging_only": true}
+    {
+     "club": "Boca Juniors",
+     "year": 2015,
+     "sanction": "disqualified from the Copa Libertadores by CONMEBOL (16 May 2015) after the round-of-16 second leg was suspended",
+     "source": "https://en.wikipedia.org/wiki/2015_Copa_Libertadores",
+     "staging_only": true
+    }
    ],
    "quote": "The second leg of Boca Juniors against River Plate was suspended after River Plate players were attacked with pepper spray ... CONMEBOL opened disciplinary proceedings against Boca Juniors and decided to disqualify them from the tournament on May 16, 2015",
    "source": "https://en.wikipedia.org/wiki/2015_Copa_Libertadores (footnote 1)",
@@ -162,7 +234,13 @@
    "era_notes": "Modern era (Copa Libertadores final).",
    "sanction_typical": "fine of US$400,000 and two home games behind closed doors (the one case read)",
    "staging_only_examples": [
-    {"club": "River Plate", "year": 2018, "sanction": "reprimanded, fined $400,000, two games behind closed doors at its stadium; final second leg moved outside Argentina", "source": "https://en.wikipedia.org/wiki/2018_Copa_Libertadores_Finals", "staging_only": true}
+    {
+     "club": "River Plate",
+     "year": 2018,
+     "sanction": "reprimanded, fined $400,000, two games behind closed doors at its stadium; final second leg moved outside Argentina",
+     "source": "https://en.wikipedia.org/wiki/2018_Copa_Libertadores_Finals",
+     "staging_only": true
+    }
    ],
    "quote": "River Plate was later reprimanded for the bus attack, fined $400,000, ... ordered to play two games behind closed doors in the Estadio Monumental. / CONMEBOL confirmed the second leg would be played outside Argentina due to safety concerns",
    "source": "https://en.wikipedia.org/wiki/2018_Copa_Libertadores_Finals",
@@ -177,7 +255,13 @@
    "era_notes": "Late 1990s. Supporters lobbied the judiciary to stop the bankruptcy, the liquidation and the auction of the club seat.",
    "sanction_typical": "closure of the club as a civil association; liquidation of assets",
    "staging_only_examples": [
-    {"club": "Racing Club", "year": 1999, "sanction": "bankruptcy requested 10 Jul 1998; club closed 4 Mar 1999 by the trustee", "source": "https://es.wikipedia.org/wiki/Racing_Club", "staging_only": true}
+    {
+     "club": "Racing Club",
+     "year": 1999,
+     "sanction": "bankruptcy requested 10 Jul 1998; club closed 4 Mar 1999 by the trustee",
+     "source": "https://es.wikipedia.org/wiki/Racing_Club",
+     "staging_only": true
+    }
    ],
    "quote": "el 10 de julio de 1998, el presidente [persona] solicitase la quiebra al no poder hacer frente a las abrumadoras deudas / Ha dejado de existir Racing Club Asociacion Civil",
    "source": "https://es.wikipedia.org/wiki/Racing_Club",
@@ -205,7 +289,13 @@
    "era_notes": "29 Dec 2000 to Dec 2008 in the one case read.",
    "sanction_typical": "n/a",
    "staging_only_examples": [
-    {"club": "Racing Club", "year": 2000, "sanction": "run by a management company from 29 Dec 2000; elections restored Dec 2008", "source": "https://es.wikipedia.org/wiki/Racing_Club", "staging_only": true}
+    {
+     "club": "Racing Club",
+     "year": 2000,
+     "sanction": "run by a management company from 29 Dec 2000; elections restored Dec 2008",
+     "source": "https://es.wikipedia.org/wiki/Racing_Club",
+     "staging_only": true
+    }
    ],
    "quote": "el 29 de diciembre de ese mismo ano, el club comenzase a ser gestionado por la empresa Blanquiceleste / contra el gerenciamiento debido a numerosas deudas y problemas financieros",
    "source": "https://es.wikipedia.org/wiki/Racing_Club",
@@ -217,12 +307,12 @@
    "body": "none (no published decision)",
    "basis": "n/a",
    "first_year": 1987,
-   "era_notes": "Late 1980s to late 1990s. Kind-level only: no club example given (no published decision).",
+   "era_notes": "Late 1980s to late 1990s (page dates the period 1987-1998). Kind-level only: no club example (no published decision).",
    "sanction_typical": "none printed",
    "staging_only_examples": [],
    "quote": "una crisis economica sin precedentes debido a gastos excesivos y desvios de fondos",
    "source": "https://es.wikipedia.org/wiki/Racing_Club",
-   "verified": "single read of the exact phrase (first request); not re-requested"
+   "verified": "verified (two reads; second read: no court ruling or published decision on the page)"
   },
   {
    "kind": "barra_funded_by_club_leadership",
@@ -262,6 +352,32 @@
    "quote": "La justicia empleo por primera vez el termino «barrabrava» (es) / the Argentine justice can judge the members as participants of an illicit association (en)",
    "source": "https://es.wikipedia.org/wiki/Barra_brava; https://en.wikipedia.org/wiki/Barra_brava",
    "verified": "verified (two reads of each page)"
+  },
+  {
+   "kind": "fifa_intervention_normalisation_committee",
+   "description": "After an institutional crisis of the national association (court disputes, resignations, no leadership), FIFA intervenes and imposes a normalisation committee; new elections follow.",
+   "body": "FIFA",
+   "basis": "not printed",
+   "first_year": 2016,
+   "era_notes": "Modern era. The es AFA page gives no year in the passage; new elections 'celebradas en 2017'. RES-ARG-GOV dates the committee period to 2016-17. The 1966-74 state 'intervencion' of the AFA is in RES-ARG-GOV (not re-read here).",
+   "sanction_typical": "n/a (governance takeover until elections)",
+   "staging_only_examples": [],
+   "quote": "Con esto vinieron conflictos judiciales, renuncias, acefalia e intervencion de la FIFA, que impuso una comision normalizadora / En elecciones nuevas, celebradas en 2017",
+   "source": "https://es.wikipedia.org/wiki/Asociación_del_Fútbol_Argentino (second half of the page)",
+   "verified": "verified (two reads)"
+  },
+  {
+   "kind": "disputed_association_election_tie",
+   "description": "An association presidential election in the assembly ends in a tie the assembly cannot resolve, caused by a ballot envelope holding two ballots stuck together; it was broadcast live.",
+   "body": "AFA assembly",
+   "basis": "not printed",
+   "first_year": 2015,
+   "era_notes": "December 2015. Game use: generic 'contested election at the association' event. No person named.",
+   "sanction_typical": "n/a",
+   "staging_only_examples": [],
+   "quote": "38 votos para [persona] y 38 para [persona], un total de 76 votos entre ambos / El causante de esto fue un sobre que contenia dos papeletas pegadas que fue pasado de largo.",
+   "source": "https://es.wikipedia.org/wiki/Asociación_del_Fútbol_Argentino (second half of the page)",
+   "verified": "verified (two reads)"
   }
  ]
 }
