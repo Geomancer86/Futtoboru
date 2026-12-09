@@ -51,3 +51,7 @@ Every table was re-summed from its result rows. Exact equality for all of 1984 (
 1. Line-ups, goals, referees of the 1983 and 1984 deciders and top scorers 1983-84 (printed on the same pages), plus the earlier deciders from 73B/77B.
 2. es Wikipedia `Campeonato de Primera B 1981..1984` as a second source for the unlocated table faults and the 1984 SF outcome.
 3. Primera C 1981-84 (RSSSF arg3-nn) to complete the promotion ledger (Chacarita, Lanus 1981, Central Cordoba and Villa Dalmine 1982, Argentino (Ros.) and Talleres 1983, San Miguel 1984 entered from C) and resolve Argentino de Rosario and Deportivo Armenio.
+
+## Fold (RB3-ARG81B, 2026-12-09)
+- `incoming/RB3-ARG81B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

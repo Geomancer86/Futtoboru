@@ -72,3 +72,7 @@ All four lists are in the qualifiers files with the printed names. Regional tour
 1. Resolve the 183 `-ar-unresolved` clubs (es Wikipedia / federation pages) and stage them with grounds and places; start with the Nacional guests 1981-84 (Loma Negra, Renato Cesarini, Huracan San Rafael, Mariano Moreno Junin, Union San Vicente, Union General Pinedo, Ferro General Pico, Atletico Santa Rosa, Atletico Concepcion, Estudiantes Santiago del Estero, Andino) and fix the `concepcion-tucuman` pair with ARG77R.
 2. Scorers, line-ups and referees of the finals and decisive rounds 1981-84 from arg81-arg84, the top-scorer lists, and the Regional discrepancy rows against es Wikipedia / El Grafico; the Torneo Provincial (Cordoba) 1981-83 pages for the Racing and Estudiantes (Rio Cuarto) qualifications.
 3. Metropolitano/Nacional 1985-86 (arg85, arg86, argint85..) and Primera B 1981-84 from the second-level pages next to these.
+
+## Fold (RB3-ARG81R, 2026-12-09)
+- `incoming/RB3-ARG81R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
