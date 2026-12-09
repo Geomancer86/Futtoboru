@@ -677,8 +677,8 @@ class NewCareerScreenLayoutTest extends BaseTest {
         assertEquals("day", new DateOfBirthSelectBox(Locale.UK, 1888).order().get(0));
 
         assertEquals(1828, us.years()[0]);
-        assertEquals(1868, us.years()[1]);
-        assertEquals(LocalDate.of(1858, 1, 1), us.getDate()); // 30 at the start
+        assertEquals(1867, us.years()[1]); // FIX-OWNER-AGE: start - MIN_AGE - 1
+        assertEquals(LocalDate.of(1853, 1, 1), us.getDate()); // DEFAULT_AGE (35) at the start
 
         us.setDate(LocalDate.of(1860, 2, 29));
         assertEquals(29, us.dayCount());
@@ -695,7 +695,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
         assertEquals(1831, us.years()[0]);
         assertEquals(LocalDate.of(1861, 4, 1), us.getDate());
         us.reset();
-        assertEquals(LocalDate.of(1861, 1, 1), us.getDate());
+        assertEquals(LocalDate.of(1856, 1, 1), us.getDate()); // first year 1831 + MAX_AGE - DEFAULT_AGE
     }
 
     /** lays the stage out at this size and checks nothing reaches past its right edge or scrolls sideways */
