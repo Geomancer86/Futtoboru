@@ -1,0 +1,19 @@
+season,pos,club_id,pts_1994-95,pts_1995-96,pts_1996-97,pts_total,matches_played,average,status,source,average_computed
+1996-97,1,berazategui-ar-unresolved,42,43,48,133,106,1.255,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),1.2547
+1996-97,2,general-lamadrid-1965,,46,40,86,70,1.229,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),1.2286
+1996-97,3,ituzaingo-1965,,38,48,86,70,1.229,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),1.2286
+1996-97,4,brown-de-adrogue-1965,40,38,52,130,106,1.226,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),1.2264
+1996-97,5,defensores-de-cambaceres-1965,,,38,38,34,1.118,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),1.1176
+1996-97,6,flandria-1965,37,36,38,111,106,1.047,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),1.0472
+1996-97,7,jj-urquiza-1965,,43,29,72,70,1.029,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),1.0286
+1996-97,8,excursionistas-buenos-aires,,31,40,71,70,1.014,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),1.0143
+1996-97,9,canuelas-ar-unresolved,34,,,34,34,1.000,"the printed header lists PJ before the seasons, the cell order is seasons, Pts, PJ, average (read by value, sums check)",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),1.0000
+1996-97,10,deportivo-riestra,30,38,34,102,106,0.962,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),0.9623
+1996-97,11,deportivo-merlo-ar-unresolved,43,36,20,99,106,0.933,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),0.9340
+1996-97,12,lujan-1965,41,22,35,98,106,0.924,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),0.9245
+1996-97,13,deportivo-paraguayo-1965,36,35,23,94,106,0.887,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),0.8868
+1996-97,14,liniers-1965,34,29,31,94,106,0.887,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),0.8868
+1996-97,15,san-martin-de-burzaco-ar-unresolved,,,30,30,34,0.882,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),0.8824
+1996-97,16,barracas-central,30,33,22,85,106,0.802,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),0.8019
+1996-97,17,argentino-de-merlo-ar-unresolved,34,,38,72,106,0.726,"printed average 0.726, total/matches = 0.6792",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),0.6792
+1996-97,18,central-ballester-ar-unresolved,,,21,21,34,0.618,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_1996-97_(Argentina),0.6176

@@ -1,0 +1,7 @@
+season,pos,club_id,pts_total,seasons_played,average,status,source,printed_points,printed_matches,average_computed
+1995-96,1,deportivo-espanol-buenos-aires,101,3,0.886,"the page prints only the last 6 teams (G, P, Ave); pos = order of the six printed rows (the page prints no rank), per-season points not printed; points counted 2 per win for averages (printed)",SRC:https://www.rsssf.org/tablesa/arg96.html,101,114,0.8860
+1995-96,2,banfield-athletic-club,101,3,0.886,"the page prints only the last 6 teams (G, P, Ave); pos = order of the six printed rows (the page prints no rank), per-season points not printed; points counted 2 per win for averages (printed)",SRC:https://www.rsssf.org/tablesa/arg96.html,101,114,0.8860
+1995-96,3,ferro-carril-oeste,101,3,0.886,"the page prints only the last 6 teams (G, P, Ave); pos = order of the six printed rows (the page prints no rank), per-season points not printed; points counted 2 per win for averages (printed)",SRC:https://www.rsssf.org/tablesa/arg96.html,101,114,0.8860
+1995-96,4,gimnasia-y-esgrima-de-jujuy,67,2,0.882,"the page prints only the last 6 teams (G, P, Ave); pos = order of the six printed rows (the page prints no rank), per-season points not printed; points counted 2 per win for averages (printed)",SRC:https://www.rsssf.org/tablesa/arg96.html,67,76,0.8816
+1995-96,5,club-atletico-belgrano,98,3,0.860,printed: RELEGATED,SRC:https://www.rsssf.org/tablesa/arg96.html,98,114,0.8596
+1995-96,6,argentinos-juniors,94,3,0.825,printed: RELEGATED,SRC:https://www.rsssf.org/tablesa/arg96.html,94,114,0.8246

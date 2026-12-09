@@ -1,0 +1,308 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1998-08-29,club-almirante-brown,club-tristan-suarez,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,1,
+1998-08-29,sportivo-dock-sud,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,1,
+1998-08-29,argentino-de-rosario-ar-unresolved,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,1,
+1998-08-29,general-lamadrid-1965,leandro-n-alem-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,1,
+1998-08-29,club-atletico-temperley,brown-de-adrogue-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,1,
+1998-08-29,flandria-1965,deportivo-italiano-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,1,
+1998-08-29,berazategui-ar-unresolved,deportivo-armenio-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,1,
+1998-08-29,club-atletico-sarmiento-junin,club-atletico-san-telmo,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,1,
+1998-08-29,talleres-remedios-de-escalada,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,1,
+1998-09-05,talleres-remedios-de-escalada,club-almirante-brown,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,2,
+1998-09-05,deportivo-laferrere-ar-unresolved,club-atletico-sarmiento-junin,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,2,
+1998-09-05,club-atletico-san-telmo,berazategui-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,2,
+1998-09-05,deportivo-armenio-ar-unresolved,flandria-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,2,
+1998-09-05,deportivo-italiano-buenos-aires,club-atletico-temperley,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,2,
+1998-09-05,brown-de-adrogue-1965,general-lamadrid-1965,6,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,2,
+1998-09-05,leandro-n-alem-1965,argentino-de-rosario-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,2,
+1998-09-05,argentino-de-quilmes,sportivo-dock-sud,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,2,
+1998-09-05,club-atletico-defensores-de-belgrano,club-tristan-suarez,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,2,
+1998-09-12,club-almirante-brown,club-atletico-defensores-de-belgrano,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,3,
+1998-09-12,club-tristan-suarez,argentino-de-quilmes,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,3,
+1998-09-12,sportivo-dock-sud,leandro-n-alem-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,3,
+1998-09-12,argentino-de-rosario-ar-unresolved,brown-de-adrogue-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,3,
+1998-09-12,general-lamadrid-1965,deportivo-italiano-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,3,
+1998-09-12,club-atletico-temperley,deportivo-armenio-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,3,
+1998-09-12,flandria-1965,club-atletico-san-telmo,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,3,
+1998-09-12,berazategui-ar-unresolved,deportivo-laferrere-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,3,
+1998-09-12,club-atletico-sarmiento-junin,talleres-remedios-de-escalada,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,3,
+1998-09-19,club-atletico-sarmiento-junin,club-almirante-brown,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,4,
+1998-09-19,talleres-remedios-de-escalada,berazategui-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,4,
+1998-09-19,deportivo-laferrere-ar-unresolved,flandria-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,4,
+1998-09-19,club-atletico-san-telmo,club-atletico-temperley,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,4,
+1998-09-19,deportivo-armenio-ar-unresolved,general-lamadrid-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,4,
+1998-09-19,deportivo-italiano-buenos-aires,argentino-de-rosario-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,4,
+1998-09-19,brown-de-adrogue-1965,sportivo-dock-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,4,
+1998-09-19,leandro-n-alem-1965,club-tristan-suarez,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,4,
+1998-09-19,argentino-de-quilmes,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,4,
+1998-09-26,club-almirante-brown,argentino-de-quilmes,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,5,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,club-atletico-defensores-de-belgrano,leandro-n-alem-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,5,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,club-tristan-suarez,brown-de-adrogue-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,5,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,sportivo-dock-sud,deportivo-italiano-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,5,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,argentino-de-rosario-ar-unresolved,deportivo-armenio-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,5,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,general-lamadrid-1965,club-atletico-san-telmo,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,5,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,club-atletico-temperley,deportivo-laferrere-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,5,"printed ""abd"" (no played score in the row); the abandoned score is stored; printed: [Abandoned 2-2 at 67' because of rain]; round date window printed [Sep 26-29]; first day staged, match day not printed; abandoned match, replayed later (the replay is the next row for this pairing, dated 1998-09-29); this row is not counted in the re-sum"
+1998-09-26,flandria-1965,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,5,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-26,berazategui-ar-unresolved,club-atletico-sarmiento-junin,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,5,"round date window printed [Sep 26-29]; first day staged, match day not printed"
+1998-09-29,club-atletico-temperley,deportivo-laferrere-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,5,printed: [Remaining 23']
+1998-10-03,berazategui-ar-unresolved,club-almirante-brown,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,6,
+1998-10-03,club-atletico-sarmiento-junin,flandria-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,6,
+1998-10-03,talleres-remedios-de-escalada,club-atletico-temperley,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,6,
+1998-10-03,deportivo-laferrere-ar-unresolved,general-lamadrid-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,6,
+1998-10-03,club-atletico-san-telmo,argentino-de-rosario-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,6,
+1998-10-03,deportivo-armenio-ar-unresolved,sportivo-dock-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,6,
+1998-10-03,deportivo-italiano-buenos-aires,club-tristan-suarez,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,6,
+1998-10-03,brown-de-adrogue-1965,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,6,
+1998-10-03,leandro-n-alem-1965,argentino-de-quilmes,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,6,
+1998-10-10,club-almirante-brown,leandro-n-alem-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,7,"round date window printed [Oct 10-13]; first day staged, match day not printed"
+1998-10-10,argentino-de-quilmes,brown-de-adrogue-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,7,"round date window printed [Oct 10-13]; first day staged, match day not printed"
+1998-10-10,club-atletico-defensores-de-belgrano,deportivo-italiano-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,7,"round date window printed [Oct 10-13]; first day staged, match day not printed"
+1998-10-10,club-tristan-suarez,deportivo-armenio-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,7,"round date window printed [Oct 10-13]; first day staged, match day not printed"
+1998-10-10,sportivo-dock-sud,club-atletico-san-telmo,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,7,"round date window printed [Oct 10-13]; first day staged, match day not printed"
+1998-10-10,argentino-de-rosario-ar-unresolved,deportivo-laferrere-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,7,"round date window printed [Oct 10-13]; first day staged, match day not printed"
+1998-10-10,club-atletico-temperley,club-atletico-sarmiento-junin,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,7,"round date window printed [Oct 10-13]; first day staged, match day not printed"
+1998-10-10,flandria-1965,berazategui-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,7,"round date window printed [Oct 10-13]; first day staged, match day not printed"
+1998-11-03,general-lamadrid-1965,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,7,
+1998-10-17,flandria-1965,club-almirante-brown,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,8,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,berazategui-ar-unresolved,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,8,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,club-atletico-sarmiento-junin,general-lamadrid-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,8,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,talleres-remedios-de-escalada,argentino-de-rosario-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,8,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,deportivo-laferrere-ar-unresolved,sportivo-dock-sud,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,8,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,club-atletico-san-telmo,club-tristan-suarez,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,8,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,deportivo-armenio-ar-unresolved,club-atletico-defensores-de-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,8,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,brown-de-adrogue-1965,leandro-n-alem-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,8,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-17,deportivo-italiano-buenos-aires,argentino-de-quilmes,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,8,"round date window printed [Oct 17-20]; first day staged, match day not printed"
+1998-10-24,club-almirante-brown,brown-de-adrogue-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,9,"round date window printed [Oct 24-27]; first day staged, match day not printed"
+1998-10-24,leandro-n-alem-1965,deportivo-italiano-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,9,"round date window printed [Oct 24-27]; first day staged, match day not printed"
+1998-10-24,argentino-de-quilmes,deportivo-armenio-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,9,"round date window printed [Oct 24-27]; first day staged, match day not printed"
+1998-10-24,club-atletico-defensores-de-belgrano,club-atletico-san-telmo,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,9,"round date window printed [Oct 24-27]; first day staged, match day not printed"
+1998-10-24,club-tristan-suarez,deportivo-laferrere-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,9,"printed ""abd"" (no played score in the row); the abandoned score is stored; printed: [Abandoned 3-1 at 89' because of incidents. Score allowed to stand]; round date window printed [Oct 24-27]; first day staged, match day not printed"
+1998-10-24,sportivo-dock-sud,talleres-remedios-de-escalada,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,9,"round date window printed [Oct 24-27]; first day staged, match day not printed"
+1998-10-24,argentino-de-rosario-ar-unresolved,club-atletico-sarmiento-junin,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,9,"round date window printed [Oct 24-27]; first day staged, match day not printed"
+1998-10-24,general-lamadrid-1965,berazategui-ar-unresolved,5,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,9,"round date window printed [Oct 24-27]; first day staged, match day not printed"
+1998-10-24,club-atletico-temperley,flandria-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,9,"round date window printed [Oct 24-27]; first day staged, match day not printed"
+1998-10-31,club-atletico-temperley,club-almirante-brown,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,10,
+1998-10-31,flandria-1965,general-lamadrid-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,10,
+1998-10-31,berazategui-ar-unresolved,argentino-de-rosario-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,10,
+1998-10-31,club-atletico-sarmiento-junin,sportivo-dock-sud,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,10,
+1998-10-31,talleres-remedios-de-escalada,club-tristan-suarez,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,10,
+1998-10-31,deportivo-laferrere-ar-unresolved,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,10,
+1998-10-31,club-atletico-san-telmo,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,10,
+1998-10-31,deportivo-armenio-ar-unresolved,leandro-n-alem-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,10,
+1998-10-31,deportivo-italiano-buenos-aires,brown-de-adrogue-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,10,
+1998-11-07,club-almirante-brown,deportivo-italiano-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,11,"round date window printed [Nov 7-10]; first day staged, match day not printed"
+1998-11-07,brown-de-adrogue-1965,deportivo-armenio-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,11,"round date window printed [Nov 7-10]; first day staged, match day not printed"
+1998-11-07,leandro-n-alem-1965,club-atletico-san-telmo,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,11,"round date window printed [Nov 7-10]; first day staged, match day not printed"
+1998-11-07,argentino-de-quilmes,deportivo-laferrere-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,11,"round date window printed [Nov 7-10]; first day staged, match day not printed"
+1998-11-07,club-atletico-defensores-de-belgrano,talleres-remedios-de-escalada,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,11,"round date window printed [Nov 7-10]; first day staged, match day not printed"
+1998-11-07,club-tristan-suarez,club-atletico-sarmiento-junin,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,11,"round date window printed [Nov 7-10]; first day staged, match day not printed"
+1998-11-07,sportivo-dock-sud,berazategui-ar-unresolved,3,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,11,"round date window printed [Nov 7-10]; first day staged, match day not printed"
+1998-11-07,argentino-de-rosario-ar-unresolved,flandria-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,11,"round date window printed [Nov 7-10]; first day staged, match day not printed"
+1998-11-07,general-lamadrid-1965,club-atletico-temperley,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,11,"round date window printed [Nov 7-10]; first day staged, match day not printed"
+1998-11-14,general-lamadrid-1965,club-almirante-brown,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,12,"round date window printed [Nov 14-15]; first day staged, match day not printed"
+1998-11-14,club-atletico-temperley,argentino-de-rosario-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,12,"round date window printed [Nov 14-15]; first day staged, match day not printed"
+1998-11-14,flandria-1965,sportivo-dock-sud,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,12,"round date window printed [Nov 14-15]; first day staged, match day not printed"
+1998-11-14,berazategui-ar-unresolved,club-tristan-suarez,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,12,"round date window printed [Nov 14-15]; first day staged, match day not printed"
+1998-11-14,club-atletico-sarmiento-junin,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,12,"round date window printed [Nov 14-15]; first day staged, match day not printed"
+1998-11-14,talleres-remedios-de-escalada,argentino-de-quilmes,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,12,"round date window printed [Nov 14-15]; first day staged, match day not printed"
+1998-11-14,deportivo-laferrere-ar-unresolved,leandro-n-alem-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,12,"round date window printed [Nov 14-15]; first day staged, match day not printed"
+1998-11-14,club-atletico-san-telmo,brown-de-adrogue-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,12,"round date window printed [Nov 14-15]; first day staged, match day not printed"
+1998-11-14,deportivo-armenio-ar-unresolved,deportivo-italiano-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,12,"round date window printed [Nov 14-15]; first day staged, match day not printed"
+1998-11-21,club-almirante-brown,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,13,"round date window printed [Nov 21-22]; first day staged, match day not printed"
+1998-11-21,deportivo-italiano-buenos-aires,club-atletico-san-telmo,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,13,"round date window printed [Nov 21-22]; first day staged, match day not printed"
+1998-11-21,brown-de-adrogue-1965,deportivo-laferrere-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,13,"round date window printed [Nov 21-22]; first day staged, match day not printed"
+1998-11-21,leandro-n-alem-1965,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,13,"round date window printed [Nov 21-22]; first day staged, match day not printed"
+1998-11-21,argentino-de-quilmes,club-atletico-sarmiento-junin,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,13,"round date window printed [Nov 21-22]; first day staged, match day not printed"
+1998-11-21,club-atletico-defensores-de-belgrano,berazategui-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,13,"round date window printed [Nov 21-22]; first day staged, match day not printed"
+1998-11-21,club-tristan-suarez,flandria-1965,4,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,13,"round date window printed [Nov 21-22]; first day staged, match day not printed"
+1998-11-21,sportivo-dock-sud,club-atletico-temperley,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,13,"round date window printed [Nov 21-22]; first day staged, match day not printed"
+1998-11-21,argentino-de-rosario-ar-unresolved,general-lamadrid-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,13,"round date window printed [Nov 21-22]; first day staged, match day not printed"
+1998-11-28,argentino-de-rosario-ar-unresolved,club-almirante-brown,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,general-lamadrid-1965,sportivo-dock-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,club-atletico-temperley,club-tristan-suarez,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,flandria-1965,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,berazategui-ar-unresolved,argentino-de-quilmes,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,club-atletico-sarmiento-junin,leandro-n-alem-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,talleres-remedios-de-escalada,brown-de-adrogue-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,deportivo-laferrere-ar-unresolved,deportivo-italiano-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-11-28,club-atletico-san-telmo,deportivo-armenio-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,14,"round date window printed [Nov 28-29]; first day staged, match day not printed"
+1998-12-05,club-almirante-brown,club-atletico-san-telmo,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,15,
+1998-12-05,deportivo-armenio-ar-unresolved,deportivo-laferrere-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,15,
+1998-12-05,deportivo-italiano-buenos-aires,talleres-remedios-de-escalada,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,15,
+1998-12-05,brown-de-adrogue-1965,club-atletico-sarmiento-junin,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,15,
+1998-12-05,leandro-n-alem-1965,berazategui-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,15,
+1998-12-05,argentino-de-quilmes,flandria-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,15,
+1998-12-05,club-atletico-defensores-de-belgrano,club-atletico-temperley,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,15,
+1998-12-05,club-tristan-suarez,general-lamadrid-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,15,
+1998-12-05,sportivo-dock-sud,argentino-de-rosario-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,15,
+1999-03-06,sportivo-dock-sud,club-almirante-brown,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,16,
+1999-03-06,argentino-de-rosario-ar-unresolved,club-tristan-suarez,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,16,
+1999-03-06,general-lamadrid-1965,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,16,
+1999-03-06,club-atletico-temperley,argentino-de-quilmes,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,16,
+1999-03-06,flandria-1965,leandro-n-alem-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,16,
+1999-03-06,berazategui-ar-unresolved,brown-de-adrogue-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,16,
+1999-03-06,club-atletico-sarmiento-junin,deportivo-italiano-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,16,
+1999-03-06,talleres-remedios-de-escalada,deportivo-armenio-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,16,
+1999-03-06,deportivo-laferrere-ar-unresolved,club-atletico-san-telmo,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,16,
+1999-03-13,club-almirante-brown,deportivo-laferrere-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,17,
+1999-03-13,club-atletico-san-telmo,talleres-remedios-de-escalada,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,17,
+1999-03-13,deportivo-italiano-buenos-aires,berazategui-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,17,
+1999-03-13,brown-de-adrogue-1965,flandria-1965,4,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,17,
+1999-03-13,leandro-n-alem-1965,club-atletico-temperley,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,17,
+1999-03-13,argentino-de-quilmes,general-lamadrid-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,17,
+1999-03-13,club-tristan-suarez,sportivo-dock-sud,4,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,17,
+1999-03-23,club-atletico-defensores-de-belgrano,argentino-de-rosario-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,17,
+1999-03-24,deportivo-armenio-ar-unresolved,club-atletico-sarmiento-junin,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,apertura,17,
+1999-03-20,club-tristan-suarez,club-almirante-brown,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,1,
+1999-03-20,club-atletico-defensores-de-belgrano,sportivo-dock-sud,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,1,
+1999-03-20,argentino-de-quilmes,argentino-de-rosario-ar-unresolved,2,4,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,1,
+1999-03-20,leandro-n-alem-1965,general-lamadrid-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,1,
+1999-03-20,brown-de-adrogue-1965,club-atletico-temperley,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,1,
+1999-03-20,deportivo-italiano-buenos-aires,flandria-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,1,
+1999-03-20,deportivo-armenio-ar-unresolved,berazategui-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,1,
+1999-03-20,club-atletico-san-telmo,club-atletico-sarmiento-junin,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,1,
+1999-03-20,deportivo-laferrere-ar-unresolved,talleres-remedios-de-escalada,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,1,
+1999-03-27,club-atletico-sarmiento-junin,deportivo-laferrere-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,2,
+1999-03-27,berazategui-ar-unresolved,club-atletico-san-telmo,4,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,2,
+1999-03-27,flandria-1965,deportivo-armenio-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,2,
+1999-03-27,club-atletico-temperley,deportivo-italiano-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,2,
+1999-03-27,general-lamadrid-1965,brown-de-adrogue-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,2,
+1999-03-27,argentino-de-rosario-ar-unresolved,leandro-n-alem-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,2,
+1999-03-27,sportivo-dock-sud,argentino-de-quilmes,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,2,
+1999-03-27,club-tristan-suarez,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,2,
+1999-04-21,club-almirante-brown,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,2,
+1999-04-03,club-atletico-defensores-de-belgrano,club-almirante-brown,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,3,
+1999-04-03,argentino-de-quilmes,club-tristan-suarez,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,3,
+1999-04-03,leandro-n-alem-1965,sportivo-dock-sud,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,3,
+1999-04-03,brown-de-adrogue-1965,argentino-de-rosario-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,3,
+1999-04-03,deportivo-italiano-buenos-aires,general-lamadrid-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,3,
+1999-04-03,deportivo-armenio-ar-unresolved,club-atletico-temperley,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,3,
+1999-04-03,club-atletico-san-telmo,flandria-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,3,
+1999-04-03,talleres-remedios-de-escalada,club-atletico-sarmiento-junin,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,3,
+1999-05-20,deportivo-laferrere-ar-unresolved,berazategui-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,3,
+1999-04-06,club-almirante-brown,club-atletico-sarmiento-junin,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,4,"round date window printed [Apr 6-7]; first day staged, match day not printed"
+1999-04-06,berazategui-ar-unresolved,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,4,"round date window printed [Apr 6-7]; first day staged, match day not printed"
+1999-04-06,flandria-1965,deportivo-laferrere-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,4,"round date window printed [Apr 6-7]; first day staged, match day not printed"
+1999-04-06,club-atletico-temperley,club-atletico-san-telmo,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,4,"round date window printed [Apr 6-7]; first day staged, match day not printed"
+1999-04-06,general-lamadrid-1965,deportivo-armenio-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,4,"round date window printed [Apr 6-7]; first day staged, match day not printed"
+1999-04-06,argentino-de-rosario-ar-unresolved,deportivo-italiano-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,4,"round date window printed [Apr 6-7]; first day staged, match day not printed"
+1999-04-06,sportivo-dock-sud,brown-de-adrogue-1965,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,4,"round date window printed [Apr 6-7]; first day staged, match day not printed"
+1999-04-06,club-tristan-suarez,leandro-n-alem-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,4,"round date window printed [Apr 6-7]; first day staged, match day not printed"
+1999-04-06,club-atletico-defensores-de-belgrano,argentino-de-quilmes,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,4,"round date window printed [Apr 6-7]; first day staged, match day not printed"
+1999-04-10,argentino-de-quilmes,club-almirante-brown,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,5,
+1999-04-10,brown-de-adrogue-1965,club-tristan-suarez,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,5,
+1999-04-10,deportivo-italiano-buenos-aires,sportivo-dock-sud,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,5,
+1999-04-10,deportivo-armenio-ar-unresolved,argentino-de-rosario-ar-unresolved,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,5,
+1999-04-10,club-atletico-san-telmo,general-lamadrid-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,5,
+1999-04-10,deportivo-laferrere-ar-unresolved,club-atletico-temperley,3,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,5,
+1999-04-10,talleres-remedios-de-escalada,flandria-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,5,
+1999-04-10,club-atletico-sarmiento-junin,berazategui-ar-unresolved,5,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,5,
+1999-04-28,leandro-n-alem-1965,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,5,
+1999-04-17,club-almirante-brown,berazategui-ar-unresolved,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,6,
+1999-04-17,flandria-1965,club-atletico-sarmiento-junin,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,6,
+1999-04-17,club-atletico-temperley,talleres-remedios-de-escalada,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,6,
+1999-04-17,argentino-de-rosario-ar-unresolved,club-atletico-san-telmo,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,6,
+1999-04-17,sportivo-dock-sud,deportivo-armenio-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,6,
+1999-04-17,club-tristan-suarez,deportivo-italiano-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,6,
+1999-04-17,club-atletico-defensores-de-belgrano,brown-de-adrogue-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,6,
+1999-04-17,argentino-de-quilmes,leandro-n-alem-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,6,
+1999-06-03,general-lamadrid-1965,deportivo-laferrere-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,6,
+1999-04-24,leandro-n-alem-1965,club-almirante-brown,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,7,"round date window printed [Apr 24-25]; first day staged, match day not printed"
+1999-04-24,brown-de-adrogue-1965,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,7,"round date window printed [Apr 24-25]; first day staged, match day not printed"
+1999-04-24,deportivo-italiano-buenos-aires,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,7,"round date window printed [Apr 24-25]; first day staged, match day not printed"
+1999-04-24,deportivo-armenio-ar-unresolved,club-tristan-suarez,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,7,"round date window printed [Apr 24-25]; first day staged, match day not printed"
+1999-04-24,club-atletico-san-telmo,sportivo-dock-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,7,"round date window printed [Apr 24-25]; first day staged, match day not printed"
+1999-04-24,deportivo-laferrere-ar-unresolved,argentino-de-rosario-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,7,"round date window printed [Apr 24-25]; first day staged, match day not printed"
+1999-04-24,talleres-remedios-de-escalada,general-lamadrid-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,7,"round date window printed [Apr 24-25]; first day staged, match day not printed"
+1999-04-24,club-atletico-sarmiento-junin,club-atletico-temperley,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,7,"round date window printed [Apr 24-25]; first day staged, match day not printed"
+1999-04-24,berazategui-ar-unresolved,flandria-1965,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,7,"round date window printed [Apr 24-25]; first day staged, match day not printed"
+1999-04-30,club-almirante-brown,flandria-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,8,
+1999-04-30,club-atletico-temperley,berazategui-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,8,
+1999-04-30,general-lamadrid-1965,club-atletico-sarmiento-junin,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,8,
+1999-04-30,argentino-de-rosario-ar-unresolved,talleres-remedios-de-escalada,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,8,
+1999-04-30,sportivo-dock-sud,deportivo-laferrere-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,8,
+1999-04-30,club-tristan-suarez,club-atletico-san-telmo,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,8,
+1999-04-30,club-atletico-defensores-de-belgrano,deportivo-armenio-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,8,
+1999-04-30,argentino-de-quilmes,deportivo-italiano-buenos-aires,0,5,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,8,
+1999-04-30,leandro-n-alem-1965,brown-de-adrogue-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,8,
+1999-05-08,brown-de-adrogue-1965,club-almirante-brown,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,9,
+1999-05-08,deportivo-italiano-buenos-aires,leandro-n-alem-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,9,
+1999-05-08,deportivo-armenio-ar-unresolved,argentino-de-quilmes,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,9,
+1999-05-08,club-atletico-san-telmo,club-atletico-defensores-de-belgrano,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,9,
+1999-05-08,talleres-remedios-de-escalada,sportivo-dock-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,9,
+1999-05-08,club-atletico-sarmiento-junin,argentino-de-rosario-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,9,
+1999-05-08,berazategui-ar-unresolved,general-lamadrid-1965,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,9,
+1999-05-08,flandria-1965,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,9,
+1999-06-08,deportivo-laferrere-ar-unresolved,club-tristan-suarez,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,9,
+1999-05-11,club-almirante-brown,club-atletico-temperley,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,10,
+1999-05-11,general-lamadrid-1965,flandria-1965,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,10,
+1999-05-11,argentino-de-rosario-ar-unresolved,berazategui-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,10,
+1999-05-11,sportivo-dock-sud,club-atletico-sarmiento-junin,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,10,
+1999-05-11,club-tristan-suarez,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,10,
+1999-05-11,club-atletico-defensores-de-belgrano,deportivo-laferrere-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,10,
+1999-05-11,argentino-de-quilmes,club-atletico-san-telmo,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,10,
+1999-05-11,leandro-n-alem-1965,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,10,
+1999-05-11,brown-de-adrogue-1965,deportivo-italiano-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,10,
+1999-05-15,deportivo-italiano-buenos-aires,club-almirante-brown,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,11,
+1999-05-15,deportivo-armenio-ar-unresolved,brown-de-adrogue-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,11,
+1999-05-15,club-atletico-san-telmo,leandro-n-alem-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,11,
+1999-05-15,deportivo-laferrere-ar-unresolved,argentino-de-quilmes,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,11,
+1999-05-15,talleres-remedios-de-escalada,club-atletico-defensores-de-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,11,
+1999-05-15,club-atletico-sarmiento-junin,club-tristan-suarez,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,11,
+1999-05-15,berazategui-ar-unresolved,sportivo-dock-sud,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,11,
+1999-05-15,flandria-1965,argentino-de-rosario-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,11,
+1999-05-15,club-atletico-temperley,general-lamadrid-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,11,
+1999-05-22,club-almirante-brown,general-lamadrid-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,12,
+1999-05-22,argentino-de-rosario-ar-unresolved,club-atletico-temperley,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,12,
+1999-05-22,sportivo-dock-sud,flandria-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,12,
+1999-05-22,club-tristan-suarez,berazategui-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,12,
+1999-05-22,club-atletico-defensores-de-belgrano,club-atletico-sarmiento-junin,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,12,
+1999-05-22,argentino-de-quilmes,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,12,
+1999-05-22,leandro-n-alem-1965,deportivo-laferrere-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,12,
+1999-05-22,brown-de-adrogue-1965,club-atletico-san-telmo,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,12,
+1999-05-22,deportivo-italiano-buenos-aires,deportivo-armenio-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,12,
+1999-05-26,deportivo-armenio-ar-unresolved,club-almirante-brown,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,13,
+1999-05-26,club-atletico-san-telmo,deportivo-italiano-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,13,
+1999-05-26,deportivo-laferrere-ar-unresolved,brown-de-adrogue-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,13,
+1999-05-26,talleres-remedios-de-escalada,leandro-n-alem-1965,5,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,13,
+1999-05-26,club-atletico-sarmiento-junin,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,13,
+1999-05-26,berazategui-ar-unresolved,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,13,
+1999-05-26,flandria-1965,club-tristan-suarez,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,13,
+1999-05-26,club-atletico-temperley,sportivo-dock-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,13,
+1999-05-26,general-lamadrid-1965,argentino-de-rosario-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,13,
+1999-05-29,club-almirante-brown,argentino-de-rosario-ar-unresolved,1,4,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,14,
+1999-05-29,sportivo-dock-sud,general-lamadrid-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,14,
+1999-05-29,club-tristan-suarez,club-atletico-temperley,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,14,
+1999-05-29,club-atletico-defensores-de-belgrano,flandria-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,14,
+1999-05-29,argentino-de-quilmes,berazategui-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,14,
+1999-05-29,leandro-n-alem-1965,club-atletico-sarmiento-junin,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,14,
+1999-05-29,brown-de-adrogue-1965,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,14,
+1999-05-29,deportivo-italiano-buenos-aires,deportivo-laferrere-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,14,
+1999-05-29,deportivo-armenio-ar-unresolved,club-atletico-san-telmo,5,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,14,
+1999-06-05,club-atletico-san-telmo,club-almirante-brown,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,15,
+1999-06-05,deportivo-laferrere-ar-unresolved,deportivo-armenio-ar-unresolved,3,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,15,
+1999-06-05,talleres-remedios-de-escalada,deportivo-italiano-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,15,
+1999-06-05,club-atletico-sarmiento-junin,brown-de-adrogue-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,15,
+1999-06-05,berazategui-ar-unresolved,leandro-n-alem-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,15,
+1999-06-05,flandria-1965,argentino-de-quilmes,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,15,
+1999-06-05,club-atletico-temperley,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,15,
+1999-06-05,general-lamadrid-1965,club-tristan-suarez,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,15,
+1999-06-05,argentino-de-rosario-ar-unresolved,sportivo-dock-sud,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,15,
+1999-06-12,club-almirante-brown,sportivo-dock-sud,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,16,
+1999-06-12,club-tristan-suarez,argentino-de-rosario-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,16,
+1999-06-12,club-atletico-defensores-de-belgrano,general-lamadrid-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,16,
+1999-06-12,argentino-de-quilmes,club-atletico-temperley,4,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,16,
+1999-06-12,leandro-n-alem-1965,flandria-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,16,
+1999-06-12,brown-de-adrogue-1965,berazategui-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,16,
+1999-06-12,deportivo-italiano-buenos-aires,club-atletico-sarmiento-junin,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,16,
+1999-06-12,deportivo-armenio-ar-unresolved,talleres-remedios-de-escalada,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,16,
+1999-06-12,club-atletico-san-telmo,deportivo-laferrere-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,16,
+1999-06-19,deportivo-laferrere-ar-unresolved,club-almirante-brown,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,17,
+1999-06-19,talleres-remedios-de-escalada,club-atletico-san-telmo,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,17,
+1999-06-19,club-atletico-sarmiento-junin,deportivo-armenio-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,17,
+1999-06-19,berazategui-ar-unresolved,deportivo-italiano-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,17,
+1999-06-19,flandria-1965,brown-de-adrogue-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,17,
+1999-06-19,club-atletico-temperley,leandro-n-alem-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,17,
+1999-06-19,general-lamadrid-1965,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,17,
+1999-06-19,argentino-de-rosario-ar-unresolved,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,17,
+1999-06-19,sportivo-dock-sud,club-tristan-suarez,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-99.html,,clausura,17,

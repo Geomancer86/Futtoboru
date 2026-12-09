@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1970,1,ferro-carril-oeste,7,5,0,2,15,9,10,to Primera A Reclassification,SRC:https://www.rsssf.org/tablesa/arg2-70.html
+1970,2,club-almirante-brown,7,4,1,2,18,15,9,to Primera A Reclassification,SRC:https://www.rsssf.org/tablesa/arg2-70.html
+1970,3,arsenal-de-sarandi,7,4,1,2,12,8,9,,SRC:https://www.rsssf.org/tablesa/arg2-70.html
+1970,4,estudiantes-buenos-aires,7,4,1,2,11,9,9,,SRC:https://www.rsssf.org/tablesa/arg2-70.html
+1970,5,all-boys,7,2,3,2,13,14,7,,SRC:https://www.rsssf.org/tablesa/arg2-70.html
+1970,6,club-atletico-san-telmo,7,2,1,4,6,9,5,,SRC:https://www.rsssf.org/tablesa/arg2-70.html
+1970,7,excursionistas-buenos-aires,7,1,2,4,7,11,4,,SRC:https://www.rsssf.org/tablesa/arg2-70.html
+1970,8,club-deportivo-moron,7,1,1,5,5,12,3,,SRC:https://www.rsssf.org/tablesa/arg2-70.html

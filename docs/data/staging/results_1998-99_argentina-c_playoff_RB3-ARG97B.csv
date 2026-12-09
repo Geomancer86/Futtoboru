@@ -1,0 +1,15 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1999-06-19,comunicaciones-buenos-aires-1965,san-martin-de-burzaco-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,qf-leg1,
+1999-06-19,lujan-1965,ituzaingo-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,qf-leg1,
+1999-06-19,canuelas-ar-unresolved,villa-dalmine,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,qf-leg1,
+1999-06-19,club-atletico-colegiales-argentina,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,qf-leg1,
+1999-06-26,san-martin-de-burzaco-ar-unresolved,comunicaciones-buenos-aires-1965,3,3,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,qf-leg2,printed in capitals (the side that went through): COMUNICACIONES
+1999-06-26,ituzaingo-1965,lujan-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,qf-leg2,printed in capitals (the side that went through): ITUZAINGÓ
+1999-06-26,villa-dalmine,canuelas-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,qf-leg2,printed in capitals (the side that went through): ATLÉTICO CAMPANA
+1999-06-26,excursionistas-buenos-aires,club-atletico-colegiales-argentina,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,qf-leg2,printed in capitals (the side that went through): COLEGIALES
+1999-07-03,comunicaciones-buenos-aires-1965,ituzaingo-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,sf-leg1,
+1999-07-03,club-atletico-colegiales-argentina,villa-dalmine,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,sf-leg1,
+1999-07-10,ituzaingo-1965,comunicaciones-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,sf-leg2,printed: [Agg: 1-1 - Ituzaingó qualified on better record]; printed in capitals (the side that went through): ITUZAINGÓ
+1999-07-10,villa-dalmine,club-atletico-colegiales-argentina,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,sf-leg2,printed in capitals (the side that went through): COLEGIALES
+1999-07-17,club-atletico-colegiales-argentina,ituzaingo-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,final-leg1,
+1999-07-24,ituzaingo-1965,club-atletico-colegiales-argentina,0,2,,SRC:https://www.rsssf.org/tablesa/arg4-99.html,,second-promotion-playoff,final-leg2,printed in capitals (the side that went through): COLEGIALES

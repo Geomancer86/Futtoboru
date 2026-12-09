@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2005-06,1,platense,22,12,6,4,36,20,42,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,2,club-atletico-sarmiento-junin,22,10,6,6,43,31,36,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,3,deportivo-armenio-ar-unresolved,22,10,6,6,24,19,36,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,4,social-espanol-ar-unresolved,22,7,10,5,24,23,31,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,5,club-almirante-brown,22,8,6,8,33,30,30,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,6,club-atletico-atlanta,22,8,6,8,31,29,30,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,7,estudiantes-buenos-aires,22,6,12,4,22,20,30,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,8,defensores-de-cambaceres-1965,22,5,10,7,25,29,25,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,9,club-atletico-san-telmo,22,4,10,8,16,25,22,"the difference is the San Telmo v Talleres (RE) match, not played and awarded 0-1 against both clubs (a 0-1 defeat for each in the printed table); re-sum from printed results differs (P W D L GF GA Pts): 21-4-10-7-16-24-22; printed table differs from the printed results; kept as printed; printed results list holds 21 of the 22 matches",SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,10,club-atletico-los-andes,22,3,10,9,21,28,19,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,11,brown-de-adrogue-1965,22,3,8,11,22,40,17,,SRC:https://www.rsssf.org/tablesa/arg3-06.html

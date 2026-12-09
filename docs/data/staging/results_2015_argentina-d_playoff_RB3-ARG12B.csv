@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2015-11-01,club-el-porvenir,liniers-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Gildo Francisco Ghersinich, Gerli, B",reducido,semifinals-first-leg,
+2015-11-01,central-ballester-ar-unresolved,atlas-ar-unresolved,1,4,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Ramón Roque Martín, El Libertador, B",reducido,semifinals-first-leg,
+2015-11-06,atlas-ar-unresolved,central-ballester-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Ricardo Puga, Las Malvinas, B",reducido,semifinals-second-leg,
+2015-11-06,liniers-1965,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Juan Antonio Arias, San Justo, B",reducido,semifinals-second-leg,
+2015-11-14,liniers-1965,atlas-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Juan Antonio Arias, San Justo, B",reducido,final-first-leg,
+2015-11-27,atlas-ar-unresolved,liniers-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Ricardo Puga, Las Malvinas, B",reducido,final-second-leg,

@@ -1,0 +1,11 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2018-05-22,jj-urquiza-1965,leandro-n-alem-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Malvinas Argentinas, Los Polvorines, B",reducido,quarterfinals,
+2018-05-22,argentino-de-quilmes,deportivo-merlo-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Argentino de Quilmes, Quilmes, B",reducido,quarterfinals,
+2018-05-22,central-cordoba-rosario,canuelas-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"José Alfredo Arín, Cañuelas, B",reducido,quarterfinals,
+2018-05-22,lujan-1965,club-atletico-ferrocarril-midland,2,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Municipal, Luján, B",reducido,quarterfinals,
+2018-05-26,jj-urquiza-1965,central-cordoba-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Malvinas Argentinas, Los Polvorines, B",reducido,semifinals-leg1,
+2018-05-26,lujan-1965,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Municipal, Luján, B",reducido,semifinals-leg1,
+2018-05-30,argentino-de-quilmes,lujan-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Argentino de Quilmes, Quilmes, B",reducido,semifinals-leg2,
+2018-05-30,central-cordoba-rosario,jj-urquiza-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Gabino Sosa, Rosario, S",reducido,semifinals-leg2,
+2018-06-02,jj-urquiza-1965,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Malvinas Argentinas, Los Polvorines, B",reducido,final-leg1,
+2018-06-09,argentino-de-quilmes,jj-urquiza-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2018.html,"Argentino de Quilmes, Quilmes, B",reducido,final-leg2,

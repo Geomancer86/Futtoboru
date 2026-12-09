@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1992-93,1,boca-juniors,19,10,7,2,24,11,27,printed note: Champion,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,2,river-plate-buenos-aires,19,10,5,4,28,13,23,printed note: 2 points deducted (the printed table has them applied),SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,3,san-lorenzo-de-almagro,19,9,5,5,28,19,23,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,4,ferro-carril-oeste,19,6,10,3,16,9,22,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,5,club-atletico-huracan,19,9,4,6,26,22,22,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,6,velez-sarsfield,19,8,5,6,23,15,21,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,7,estudiantes-la-plata,19,7,6,6,21,14,20,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,8,club-atletico-belgrano,19,7,6,6,22,22,20,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,9,club-atletico-lanus,19,8,4,7,22,22,20,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,10,talleres-cordoba,19,6,8,5,18,20,20,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,11,deportivo-espanol-buenos-aires,19,7,5,7,19,18,19,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,12,club-atletico-san-martin-tucuman,19,6,8,5,18,14,18,printed note: 2 points deducted (the printed table has them applied),SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,13,deportivo-mandiyu,19,5,8,6,21,24,18,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,14,rosario-central,19,7,4,8,19,29,18,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,15,club-atletico-independiente,19,5,7,7,15,22,17,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,16,racing-club-avellaneda,19,4,7,8,14,20,15,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,17,gimnasia-y-esgrima-la-plata,19,4,7,8,19,27,15,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,18,platense,19,3,8,8,16,21,14,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,19,argentinos-juniors,19,3,8,8,17,25,14,,SRC:https://www.rsssf.org/tablesa/arg93.html
+1992-93,20,newells-old-boys,19,3,4,12,12,31,10,"printed home/away split (home 2-5-3, away 1-1-7) does not re-sum from the results (results: home W2 D3 L5, away W1 D1 L7); totals W3 D4 L12 agree; kept as printed",SRC:https://www.rsssf.org/tablesa/arg93.html

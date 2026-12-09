@@ -1,0 +1,1085 @@
+{
+  "about": "RP-H16 proposed golden facts (research half). Sources are WebFetch summaries, not verbatim; one read per page. Not for the game; for H-16 review.",
+  "facts": [
+    {
+      "id": "H16-001",
+      "what": "Liverpool are 1965-66 Football League First Division champions",
+      "kind": "edition_champion",
+      "category": "league_champion",
+      "season": "1965-66",
+      "competition": "football-league-1965-66",
+      "clubs": {
+        "club": "liverpool"
+      },
+      "value": "Liverpool",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; First Division Champions: Liverpool",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-002",
+      "what": "Leeds United finish second in the 1965-66 Football League First Division",
+      "kind": "edition_runner_up",
+      "category": "league_runner_up",
+      "season": "1965-66",
+      "competition": "football-league-1965-66",
+      "clubs": {
+        "club": "leeds-united"
+      },
+      "value": "Leeds United",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; First Division runners-up: Leeds United",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-003",
+      "what": "Manchester City are 1965-66 Football League Second Division champions",
+      "kind": "edition_champion",
+      "category": "league_champion",
+      "season": "1965-66",
+      "competition": "football-league-second-1965-66",
+      "clubs": {
+        "club": null
+      },
+      "value": "Manchester City",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Second Division Champions: Manchester City",
+      "quote_verbatim": false,
+      "status": "proposed",
+      "note": "Manchester City club id not matched (pack has only 'ardwick' lineage, not asserted)"
+    },
+    {
+      "id": "H16-004",
+      "what": "Southampton finish second in the 1965-66 Football League Second Division",
+      "kind": "edition_runner_up",
+      "category": "league_runner_up",
+      "season": "1965-66",
+      "competition": "football-league-second-1965-66",
+      "clubs": {
+        "club": "southampton"
+      },
+      "value": "Southampton",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Second Division runners-up: Southampton",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-005",
+      "what": "Hull City are 1965-66 Football League Third Division champions",
+      "kind": "edition_champion",
+      "category": "league_champion",
+      "season": "1965-66",
+      "competition": "football-league-third-1965-66",
+      "clubs": {
+        "club": "hull-city"
+      },
+      "value": "Hull City",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Third Division Champions: Hull City",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-006",
+      "what": "Millwall finish second in the 1965-66 Football League Third Division",
+      "kind": "edition_runner_up",
+      "category": "league_runner_up",
+      "season": "1965-66",
+      "competition": "football-league-third-1965-66",
+      "clubs": {
+        "club": "millwall-athletic"
+      },
+      "value": "Millwall",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Third Division runners-up: Millwall",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-007",
+      "what": "Doncaster Rovers are 1965-66 Football League Fourth Division champions",
+      "kind": "edition_champion",
+      "category": "league_champion",
+      "season": "1965-66",
+      "competition": "football-league-fourth-1965-66",
+      "clubs": {
+        "club": "doncaster-rovers"
+      },
+      "value": "Doncaster Rovers",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Fourth Division Champions: Doncaster Rovers",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-008",
+      "what": "Darlington finish second in the 1965-66 Football League Fourth Division",
+      "kind": "edition_runner_up",
+      "category": "league_runner_up",
+      "season": "1965-66",
+      "competition": "football-league-fourth-1965-66",
+      "clubs": {
+        "club": "darlington"
+      },
+      "value": "Darlington",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Fourth Division runners-up: Darlington",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-009",
+      "what": "Northampton Town and Blackburn Rovers are relegated from the 1965-66 First Division",
+      "kind": "relegated",
+      "category": "promotion_relegation",
+      "season": "1965-66",
+      "competition": "football-league-1965-66",
+      "clubs": {
+        "clubs": [
+          "northampton-town",
+          "blackburn-rovers"
+        ]
+      },
+      "value": [
+        "Northampton Town",
+        "Blackburn Rovers"
+      ],
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; First Division relegated: Northampton Town, Blackburn Rovers",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-010",
+      "what": "Manchester City and Southampton are promoted from the 1965-66 Second Division",
+      "kind": "promoted",
+      "category": "promotion_relegation",
+      "season": "1965-66",
+      "competition": "football-league-second-1965-66",
+      "clubs": {
+        "clubs": [
+          null,
+          "southampton"
+        ]
+      },
+      "value": [
+        "Manchester City",
+        "Southampton"
+      ],
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Second Division promoted: Manchester City, Southampton",
+      "quote_verbatim": false,
+      "status": "proposed",
+      "note": "Manchester City club id not matched"
+    },
+    {
+      "id": "H16-011",
+      "what": "Middlesbrough and Leyton Orient are relegated from the 1965-66 Second Division",
+      "kind": "relegated",
+      "category": "promotion_relegation",
+      "season": "1965-66",
+      "competition": "football-league-second-1965-66",
+      "clubs": {
+        "clubs": [
+          "middlesbrough",
+          null
+        ]
+      },
+      "value": [
+        "Middlesbrough",
+        "Leyton Orient"
+      ],
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Second Division relegated: Middlesbrough, Leyton Orient",
+      "quote_verbatim": false,
+      "status": "proposed",
+      "note": "Leyton Orient: pack has 'clapton-orient'; lineage not asserted"
+    },
+    {
+      "id": "H16-012",
+      "what": "Hull City and Millwall are promoted from the 1965-66 Third Division",
+      "kind": "promoted",
+      "category": "promotion_relegation",
+      "season": "1965-66",
+      "competition": "football-league-third-1965-66",
+      "clubs": {
+        "clubs": [
+          "hull-city",
+          "millwall-athletic"
+        ]
+      },
+      "value": [
+        "Hull City",
+        "Millwall"
+      ],
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Third Division promoted: Hull City, Millwall (infobox lists only Millwall, table marks both)",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-013",
+      "what": "Brentford, Exeter City, Southend United and York City are relegated from the 1965-66 Third Division",
+      "kind": "relegated",
+      "category": "promotion_relegation",
+      "season": "1965-66",
+      "competition": "football-league-third-1965-66",
+      "clubs": {
+        "clubs": [
+          "brentford",
+          "exeter-city",
+          "southend-united",
+          "york-city"
+        ]
+      },
+      "value": [
+        "Brentford",
+        "Exeter City",
+        "Southend United",
+        "York City"
+      ],
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Third Division relegated: Brentford, Exeter City, Southend United, York City",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-014",
+      "what": "Doncaster Rovers, Darlington, Torquay United and Colchester United are promoted from the 1965-66 Fourth Division",
+      "kind": "promoted",
+      "category": "promotion_relegation",
+      "season": "1965-66",
+      "competition": "football-league-fourth-1965-66",
+      "clubs": {
+        "clubs": [
+          "doncaster-rovers",
+          "darlington",
+          "torquay-united",
+          "colchester-united"
+        ]
+      },
+      "value": [
+        "Doncaster Rovers",
+        "Darlington",
+        "Torquay United",
+        "Colchester United"
+      ],
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Fourth Division promoted: Colchester United, Darlington, Torquay United, plus champions Doncaster Rovers; failed re-election: none",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-015",
+      "what": "Roger Hunt (Liverpool) and Willie Irvine share the 1965-66 First Division top scoring with 29 league goals",
+      "kind": "top_scorer",
+      "category": "top_scorer",
+      "season": "1965-66",
+      "competition": "football-league-1965-66",
+      "clubs": {
+        "club": "liverpool"
+      },
+      "value": {
+        "player": "Roger Hunt",
+        "club": "Liverpool",
+        "goals": 29,
+        "shared_with": "Willie Irvine (club not stated on this page)"
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Roger Hunt, Liverpool, 29; Willie Irvine, 29",
+      "quote_verbatim": false,
+      "status": "proposed",
+      "note": "Hunt 29 league confirmed by the Liverpool 1965-66 season page"
+    },
+    {
+      "id": "H16-016",
+      "what": "Martin Chivers tops the 1965-66 Second Division scorers with 30 goals",
+      "kind": "top_scorer",
+      "category": "top_scorer",
+      "season": "1965-66",
+      "competition": "football-league-second-1965-66",
+      "clubs": {},
+      "value": {
+        "player": "Martin Chivers",
+        "club": "not stated on page",
+        "goals": 30
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Martin Chivers, 30 goals",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-017",
+      "what": "Les Allen (Queens Park Rangers) tops the 1965-66 Third Division scorers with 30 goals",
+      "kind": "top_scorer",
+      "category": "top_scorer",
+      "season": "1965-66",
+      "competition": "football-league-third-1965-66",
+      "clubs": {
+        "club": "queens-park-rangers"
+      },
+      "value": {
+        "player": "Les Allen",
+        "club": "Queens Park Rangers",
+        "goals": 30
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Les Allen (Queens Park Rangers), 30",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-018",
+      "what": "Kevin Hector (Bradford Park Avenue) tops the 1965-66 Fourth Division scorers with 44 goals",
+      "kind": "top_scorer",
+      "category": "top_scorer",
+      "season": "1965-66",
+      "competition": "football-league-fourth-1965-66",
+      "clubs": {
+        "club": "bradford-park-avenue"
+      },
+      "value": {
+        "player": "Kevin Hector",
+        "club": "Bradford Park Avenue",
+        "goals": 44
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Kevin Hector (Bradford Park Avenue), 44",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-019",
+      "what": "Celtic are 1965-66 Scottish Division One champions (57 points)",
+      "kind": "edition_champion",
+      "category": "league_champion",
+      "season": "1965-66",
+      "competition": "scottish-league-1965-66",
+      "clubs": {
+        "club": "celtic"
+      },
+      "value": "Celtic",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Champions: Celtic (57 points, 27 wins from 34 games)",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-020",
+      "what": "Rangers finish second in Scottish Division One 1965-66 (55 points)",
+      "kind": "edition_runner_up",
+      "category": "league_runner_up",
+      "season": "1965-66",
+      "competition": "scottish-league-1965-66",
+      "clubs": {
+        "club": "rangers"
+      },
+      "value": "Rangers",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Runners-up: Rangers (55 points)",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-021",
+      "what": "Morton and Hamilton Academical are relegated from Scottish Division One 1965-66",
+      "kind": "relegated",
+      "category": "promotion_relegation",
+      "season": "1965-66",
+      "competition": "scottish-league-1965-66",
+      "clubs": {
+        "clubs": [
+          null,
+          "hamilton-academical"
+        ]
+      },
+      "value": [
+        "Morton",
+        "Hamilton Academical"
+      ],
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Relegated: Morton (17th), Hamilton Academical (18th)",
+      "quote_verbatim": false,
+      "status": "proposed",
+      "note": "Morton club id not matched by name search"
+    },
+    {
+      "id": "H16-022",
+      "what": "Ayr United are 1965-66 Scottish Division Two champions (53 points), promoted",
+      "kind": "edition_champion",
+      "category": "league_champion",
+      "season": "1965-66",
+      "competition": "scottish-league-second-1965-66",
+      "clubs": {
+        "club": "ayr-united"
+      },
+      "value": "Ayr United",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Champions: Ayr United (53 points); marked for promotion",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-023",
+      "what": "Airdrieonians finish second in Scottish Division Two 1965-66 (50 points)",
+      "kind": "edition_runner_up",
+      "category": "league_runner_up",
+      "season": "1965-66",
+      "competition": "scottish-league-second-1965-66",
+      "clubs": {
+        "club": "airdrieonians"
+      },
+      "value": "Airdrieonians",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Football_League",
+      "quote": "WebFetch summary of the page, not verbatim; Runners-up: Airdrieonians (50 points); page does not label them promoted (not inferred)",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-024",
+      "what": "Joe McBride (Celtic) and Alex Ferguson (Dunfermline) share Scottish League top scoring 1965-66 with 31 goals",
+      "kind": "top_scorer",
+      "category": "top_scorer",
+      "season": "1965-66",
+      "competition": "scottish-league-1965-66",
+      "clubs": {
+        "club": "celtic"
+      },
+      "value": {
+        "player": "Joe McBride",
+        "club": "Celtic",
+        "goals": 31,
+        "shared_with": "Alex Ferguson (Dunfermline)"
+      },
+      "source": "https://en.wikipedia.org/wiki/Joe_McBride_(footballer,_born_1938)",
+      "quote": "WebFetch summary of the page, not verbatim; Along with Alex Ferguson of Dunfermline, McBride was the top goalscorer in the 1965-66 Scottish League with 31 goals (quoted by the summary; no second read)",
+      "quote_verbatim": false,
+      "status": "proposed",
+      "note": "The Scottish Football League 1965-66 page prints no top scorers"
+    },
+    {
+      "id": "H16-025",
+      "what": "1966 FA Cup final: Everton beat Sheffield Wednesday 3-2",
+      "kind": "cup_final",
+      "category": "fa_cup",
+      "season": "1965-66",
+      "competition": "fa-cup-1965-66",
+      "clubs": {
+        "winner": "everton",
+        "finalist": "sheffield-wednesday"
+      },
+      "value": {
+        "winner": "Everton",
+        "finalist": "Sheffield Wednesday",
+        "score": "3-2",
+        "date": "1966-05-14",
+        "venue": "Wembley Stadium",
+        "attendance": 100000
+      },
+      "source": "https://en.wikipedia.org/wiki/1966_FA_Cup_final",
+      "quote": "WebFetch summary of the page, not verbatim; Everton came back from 2-0 down to win 3-2; 14 May 1966, Wembley; attendance 100,000",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-026",
+      "what": "1966 FA Cup final scorers: Trebilcock 2 and Temple (Everton); McCalliog and Ford (Sheffield Wednesday)",
+      "kind": "cup_final_scorers",
+      "category": "fa_cup",
+      "season": "1965-66",
+      "competition": "fa-cup-1965-66",
+      "clubs": {
+        "winner": "everton",
+        "finalist": "sheffield-wednesday"
+      },
+      "value": {
+        "Everton": [
+          "Mike Trebilcock 59",
+          "Mike Trebilcock 64",
+          "Derek Temple 74"
+        ],
+        "Sheffield Wednesday": [
+          "Jim McCalliog 4",
+          "David Ford 57"
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/1966_FA_Cup_final",
+      "quote": "WebFetch summary of the page, not verbatim; Trebilcock (59, 64) and Temple (74); McCalliog (4) and Ford (57)",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-027",
+      "what": "1966 FA Cup final: managers Harry Catterick (Everton) and Alan Brown (Sheffield Wednesday); captains Brian Labone and Don Megson",
+      "kind": "cup_final_staff",
+      "category": "manager_captain",
+      "season": "1965-66",
+      "competition": "fa-cup-1965-66",
+      "clubs": {
+        "a": "everton",
+        "b": "sheffield-wednesday"
+      },
+      "value": {
+        "Everton": {
+          "manager": "Harry Catterick",
+          "captain": "Brian Labone"
+        },
+        "Sheffield Wednesday": {
+          "manager": "Alan Brown",
+          "captain": "Don Megson"
+        }
+      },
+      "source": "https://en.wikipedia.org/wiki/1966_FA_Cup_final",
+      "quote": "WebFetch summary of the page, not verbatim; Managers Catterick, Brown; captains Labone, Megson (summary says it matched them to teams from line-ups because headings were out of order)",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-028",
+      "what": "1965-66 League Cup final first leg: West Ham United 2-1 West Bromwich Albion, 9 March 1966, Boleyn Ground",
+      "kind": "cup_final",
+      "category": "league_cup",
+      "season": "1965-66",
+      "competition": "football-league-cup-1965-66",
+      "clubs": {
+        "home": "west-ham-united",
+        "away": "west-bromwich-albion"
+      },
+      "value": {
+        "leg": 1,
+        "home": "West Ham United",
+        "away": "West Bromwich Albion",
+        "score": "2-1",
+        "date": "1966-03-09",
+        "venue": "Boleyn Ground",
+        "attendance": 28341,
+        "scorers": "Byrne, Moore; Astle"
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; First leg 9 March 1966 Boleyn Ground, attendance 28,341",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-029",
+      "what": "1965-66 League Cup final second leg: West Bromwich Albion 4-1 West Ham United, 23 March 1966, The Hawthorns; West Brom win 5-3 on aggregate",
+      "kind": "cup_final",
+      "category": "league_cup",
+      "season": "1965-66",
+      "competition": "football-league-cup-1965-66",
+      "clubs": {
+        "winner": "west-bromwich-albion",
+        "finalist": "west-ham-united"
+      },
+      "value": {
+        "leg": 2,
+        "home": "West Bromwich Albion",
+        "away": "West Ham United",
+        "score": "4-1",
+        "date": "1966-03-23",
+        "venue": "The Hawthorns",
+        "attendance": 31925,
+        "aggregate": "West Bromwich Albion 5-3",
+        "scorers": "Brown, Clark, Kaye, Williams; Peters"
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; West Bromwich Albion win 5-3 on aggregate.",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-030",
+      "what": "1965-66 Scottish Cup final: Rangers 0-0 Celtic, 23 April 1966, Hampden Park",
+      "kind": "cup_final",
+      "category": "scottish_cup",
+      "season": "1965-66",
+      "competition": "scottish-cup-1965-66",
+      "clubs": {
+        "a": "rangers",
+        "b": "celtic"
+      },
+      "value": {
+        "score": "0-0",
+        "date": "1966-04-23",
+        "venue": "Hampden Park",
+        "attendance": 126552
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; Final 23 April 1966, 0-0, attendance 126,552",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-031",
+      "what": "1965-66 Scottish Cup final replay: Rangers 1-0 Celtic, 27 April 1966, Hampden Park (Kai Johansen)",
+      "kind": "cup_final",
+      "category": "scottish_cup",
+      "season": "1965-66",
+      "competition": "scottish-cup-1965-66",
+      "clubs": {
+        "winner": "rangers",
+        "finalist": "celtic"
+      },
+      "value": {
+        "winner": "Rangers",
+        "finalist": "Celtic",
+        "score": "1-0",
+        "date": "1966-04-27",
+        "venue": "Hampden Park",
+        "attendance": 98202,
+        "scorer": "Kai Johansen"
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; Replay 27 April 1966, 1-0 to Rangers, goal Kai Johansen, attendance 98,202",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-032",
+      "what": "1965-66 Scottish League Cup final: Celtic beat Rangers 2-1, 23 October 1965, Hampden Park",
+      "kind": "cup_final",
+      "category": "scottish_league_cup",
+      "season": "1965-66",
+      "competition": "scottish-league-cup-1965-66",
+      "clubs": {
+        "winner": "celtic",
+        "finalist": "rangers"
+      },
+      "value": {
+        "winner": "Celtic",
+        "finalist": "Rangers",
+        "score": "2-1",
+        "date": "1965-10-23",
+        "venue": "Hampden Park",
+        "attendance": 107609
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_League_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; Rangers 1-2 Celtic, 23 October 1965, attendance 107,609 (scorers ambiguous in the summary: Young o.g., Hughes; not used)",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-033",
+      "what": "Bill Shankly manages champions Liverpool in 1965-66; Ron Yeats is captain in the Charity Shield and Cup Winners' Cup final line-ups (no season-long captain printed)",
+      "kind": "season_staff",
+      "category": "manager_captain",
+      "season": "1965-66",
+      "competition": "football-league-1965-66",
+      "clubs": {
+        "club": "liverpool"
+      },
+      "value": {
+        "manager": "Bill Shankly",
+        "captain": "Ron Yeats (match line-ups only)",
+        "points": 61,
+        "record": "26-9-7"
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Liverpool_F.C._season",
+      "quote": "WebFetch summary of the page, not verbatim; Manager Bill Shankly; Ron Yeats marked (c) in the Charity Shield and CWC final line-ups; 61 points; Hunt 29 league, 32 all competitions",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-034",
+      "what": "Jock Stein manages champions Celtic in 1965-66 (captain not printed on the season page)",
+      "kind": "season_staff",
+      "category": "manager_captain",
+      "season": "1965-66",
+      "competition": "scottish-league-1965-66",
+      "clubs": {
+        "club": "celtic"
+      },
+      "value": {
+        "manager": "Jock Stein",
+        "goals_for": 106,
+        "goals_against": 30
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Celtic_F.C._season",
+      "quote": "WebFetch summary of the page, not verbatim; Manager: Jock Stein; 106 goals for, 30 against",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-035",
+      "what": "1965-66 Cup Winners' Cup final: Borussia Dortmund beat Liverpool 2-1 after extra time at Hampden Park",
+      "kind": "european",
+      "category": "cup_winners_cup",
+      "season": "1965-66",
+      "competition": "cup-winners-cup-1965-66",
+      "clubs": {
+        "finalist": "liverpool"
+      },
+      "value": {
+        "winner": "Borussia Dortmund",
+        "finalist": "Liverpool",
+        "score": "2-1 aet",
+        "venue": "Hampden Park"
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; extra-time final victory over Liverpool at Hampden Park in Glasgow; no date read",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-036",
+      "what": "1965-66 Cup Winners' Cup entrants include Liverpool and West Ham United (England) and Celtic (Scotland)",
+      "kind": "european_entrants",
+      "category": "cup_winners_cup",
+      "season": "1965-66",
+      "competition": "cup-winners-cup-1965-66",
+      "clubs": {
+        "clubs": [
+          "liverpool",
+          "west-ham-united",
+          "celtic"
+        ]
+      },
+      "value": [
+        "Liverpool",
+        "West Ham United",
+        "Celtic"
+      ],
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; Liverpool (1964-65 FA Cup winners), West Ham (holders), Celtic (1964-65 Scottish Cup winners); West Ham lost the semi-final to Dortmund",
+      "quote_verbatim": false,
+      "status": "proposed",
+      "note": "Celtic season page: semi-finalists, lost to Liverpool 2-1 on aggregate"
+    },
+    {
+      "id": "H16-037",
+      "what": "1965-66 European Cup: Real Madrid beat Partizan 2-1, 11 May 1966, Heysel Stadium, Brussels",
+      "kind": "european",
+      "category": "european_cup",
+      "season": "1965-66",
+      "competition": "european-cup-1965-66",
+      "clubs": {},
+      "value": {
+        "winner": "Real Madrid",
+        "finalist": "Partizan",
+        "score": "2-1",
+        "date": "1966-05-11",
+        "venue": "Heysel Stadium"
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; beat Partizan 2-1 in a close final at Heysel Stadium in Brussels on 11 May 1966",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-038",
+      "what": "1965-66 European Cup entrants: Manchester United (England) and Kilmarnock (Scotland)",
+      "kind": "european_entrants",
+      "category": "european_cup",
+      "season": "1965-66",
+      "competition": "european-cup-1965-66",
+      "clubs": {
+        "clubs": [
+          "newton-heath",
+          "kilmarnock"
+        ]
+      },
+      "value": [
+        "Manchester United",
+        "Kilmarnock"
+      ],
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; Manchester United returned after seven years; Kilmarnock debut; Inter Milan holders entered",
+      "quote_verbatim": false,
+      "status": "proposed",
+      "note": "Manchester United id in the pack is newton-heath (as in golden facts G02)"
+    },
+    {
+      "id": "H16-039",
+      "what": "1965-66 Fairs Cup entrants include Chelsea, Leeds United, Everton (England) and Hibernian, Dunfermline Athletic, Heart of Midlothian (Scotland)",
+      "kind": "european_entrants",
+      "category": "fairs_cup",
+      "season": "1965-66",
+      "competition": "inter-cities-fairs-cup-1965-66",
+      "clubs": {
+        "clubs": [
+          "chelsea",
+          "leeds-united",
+          "everton",
+          "hibernian",
+          "dunfermline-athletic",
+          "heart-of-midlothian"
+        ]
+      },
+      "value": [
+        "Chelsea",
+        "Leeds United",
+        "Everton",
+        "Hibernian",
+        "Dunfermline Athletic",
+        "Heart of Midlothian"
+      ],
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; from first and second round tables only; later rounds not read, list may be incomplete",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-040",
+      "what": "1965-66 Fairs Cup: Barcelona beat Zaragoza over two legs in an all-Spanish final",
+      "kind": "european",
+      "category": "fairs_cup",
+      "season": "1965-66",
+      "competition": "inter-cities-fairs-cup-1965-66",
+      "clubs": {},
+      "value": {
+        "winner": "Barcelona",
+        "finalist": "Zaragoza"
+      },
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; won by Barcelona over two legs in an all-Spanish final against Zaragoza",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-041",
+      "what": "Celtic's 1966-67 European Cup began with FC Zurich, won 5-0 on aggregate (2-0, 3-0); context",
+      "kind": "european",
+      "category": "european_cup",
+      "season": "1966-67",
+      "competition": "european-cup-1966-67",
+      "clubs": {
+        "club": "celtic"
+      },
+      "value": {
+        "club": "Celtic",
+        "opponent": "FC Zurich",
+        "aggregate": "5-0"
+      },
+      "source": "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; Celtic won 5-0 on aggregate over two legs; dates not read",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-042",
+      "what": "1966-67 European Cup final: Celtic 2-1 Inter Milan, 25 May 1967, Estadio Nacional, Lisbon; context",
+      "kind": "european",
+      "category": "european_cup",
+      "season": "1966-67",
+      "competition": "european-cup-1966-67",
+      "clubs": {
+        "winner": "celtic",
+        "finalist": "internazionale-milano"
+      },
+      "value": {
+        "winner": "Celtic",
+        "finalist": "Internazionale",
+        "score": "2-1",
+        "date": "1967-05-25",
+        "venue": "Estadio Nacional, Lisbon"
+      },
+      "source": "https://en.wikipedia.org/wiki/1966%E2%80%9367_European_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; they beat Inter Milan 2-1 in the final at the Estadio Nacional, Lisbon, on 25 May 1967",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-043",
+      "what": "1966 World Cup (context): England host, 11-30 July 1966, final 30 July at Wembley, England 4-2 West Germany",
+      "kind": "world_cup",
+      "category": "world_cup",
+      "season": "1966",
+      "competition": "fifa-world-cup-1966",
+      "clubs": {},
+      "value": {
+        "start": "1966-07-11",
+        "end": "1966-07-30",
+        "host": "England",
+        "final": "England 4-2 West Germany (aet), Wembley, 30 July 1966",
+        "teams": 16
+      },
+      "source": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+      "quote": "WebFetch summary of the page, not verbatim; 11-30 July; England defeated West Germany 4-2 in the final",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-044",
+      "what": "British transfer record standing in 1965-66: Denis Law, Torino to Manchester United, July 1962, 115,000 pounds",
+      "kind": "transfer",
+      "category": "transfer",
+      "season": "1962-07",
+      "competition": "transfers",
+      "clubs": {
+        "to": "newton-heath"
+      },
+      "value": {
+        "player": "Denis Law",
+        "from": "Torino",
+        "to": "Manchester United",
+        "fee_gbp": 115000,
+        "date": "1962-07"
+      },
+      "source": "https://en.wikipedia.org/wiki/British_football_transfer_record",
+      "quote": "WebFetch summary of the page, not verbatim; July 1962 | Denis Law | Torino | Manchester United | 115,000 pounds (table restructured by the summary); next listed record Martin Chivers Jan 1968 125,000",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-045",
+      "what": "British transfer record: Jimmy Greaves, AC Milan to Tottenham Hotspur, December 1961, 99,999 pounds",
+      "kind": "transfer",
+      "category": "transfer",
+      "season": "1961-12",
+      "competition": "transfers",
+      "clubs": {
+        "to": "tottenham-hotspur"
+      },
+      "value": {
+        "player": "Jimmy Greaves",
+        "from": "AC Milan",
+        "to": "Tottenham Hotspur",
+        "fee_gbp": 99999
+      },
+      "source": "https://en.wikipedia.org/wiki/British_football_transfer_record",
+      "quote": "WebFetch summary of the page, not verbatim; December 1961 | Jimmy Greaves | AC Milan | Tottenham Hotspur | 99,999 pounds",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-046",
+      "what": "British transfer record: Gerry Hitchens, Aston Villa to Internazionale, June 1961, 85,000 pounds",
+      "kind": "transfer",
+      "category": "transfer",
+      "season": "1961-06",
+      "competition": "transfers",
+      "clubs": {
+        "from": "aston-villa",
+        "to": "internazionale-milano"
+      },
+      "value": {
+        "player": "Gerry Hitchens",
+        "from": "Aston Villa",
+        "to": "Internazionale",
+        "fee_gbp": 85000
+      },
+      "source": "https://en.wikipedia.org/wiki/British_football_transfer_record",
+      "quote": "WebFetch summary of the page, not verbatim; June 1961 | Gerry Hitchens | Aston Villa | Internazionale | 85,000 pounds",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-047",
+      "what": "Boca Juniors are 1965 Argentine Primera Division champions (50 points)",
+      "kind": "edition_champion",
+      "category": "league_champion",
+      "season": "1965",
+      "competition": "argentine-primera-division-1965",
+      "clubs": {
+        "club": "boca-juniors"
+      },
+      "value": "Boca Juniors",
+      "source": "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n",
+      "quote": "WebFetch summary of the page, not verbatim; Boca Juniors won its 16th league title with no teams relegated. Row: 1 Boca Juniors 34 19 12 3 55 30 +25 50",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-048",
+      "what": "River Plate finish second in the 1965 Argentine Primera Division (49 points)",
+      "kind": "edition_runner_up",
+      "category": "league_runner_up",
+      "season": "1965",
+      "competition": "argentine-primera-division-1965",
+      "clubs": {
+        "club": "river-plate-buenos-aires"
+      },
+      "value": "River Plate",
+      "source": "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n",
+      "quote": "WebFetch summary of the page, not verbatim; row: 2 River Plate 34 22 5 7 55 24 +31 49; page names no runner-up in words",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-049",
+      "what": "Velez Sarsfield finish third in the 1965 Argentine Primera Division (40 points)",
+      "kind": "table_position",
+      "category": "league_table",
+      "season": "1965",
+      "competition": "argentine-primera-division-1965",
+      "clubs": {
+        "club": "velez-sarsfield"
+      },
+      "value": {
+        "club": "Velez Sarsfield",
+        "pos": 3,
+        "pts": 40
+      },
+      "source": "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n",
+      "quote": "WebFetch summary of the page, not verbatim; 3 Velez Sarsfield 34 14 12 8 48 32 +16 40",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-050",
+      "what": "No club is relegated from the 1965 Argentine Primera Division; 18 teams, 34 matches each",
+      "kind": "relegated",
+      "category": "promotion_relegation",
+      "season": "1965",
+      "competition": "argentine-primera-division-1965",
+      "clubs": {},
+      "value": {
+        "relegated": [],
+        "teams": 18
+      },
+      "source": "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n",
+      "quote": "WebFetch summary of the page, not verbatim; no teams relegated; 18 teams",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-051",
+      "what": "Juan Carlos Carone tops the 1965 Argentine Primera scorers with 19 goals",
+      "kind": "top_scorer",
+      "category": "top_scorer",
+      "season": "1965",
+      "competition": "argentine-primera-division-1965",
+      "clubs": {},
+      "value": {
+        "player": "Juan Carlos Carone",
+        "goals": 19,
+        "club": "not stated on page"
+      },
+      "source": "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n",
+      "quote": "WebFetch summary of the page, not verbatim; Juan Carlos Carone, 19 goals",
+      "quote_verbatim": false,
+      "status": "proposed"
+    },
+    {
+      "id": "H16-052",
+      "what": "Independiente won the 1965 Copa Libertadores; Boca Juniors and River Plate qualified for the 1966 edition",
+      "kind": "continental",
+      "category": "continental",
+      "season": "1965",
+      "competition": "argentine-primera-division-1965",
+      "clubs": {
+        "clubs": [
+          null,
+          "boca-juniors",
+          "river-plate-buenos-aires"
+        ]
+      },
+      "value": {
+        "libertadores_1965": "Independiente",
+        "1966_qualifiers": [
+          "Boca Juniors",
+          "River Plate"
+        ]
+      },
+      "source": "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n",
+      "quote": "WebFetch summary of the page, not verbatim; Independiente 1965 Copa Libertadores winners; Boca and River qualified for 1966",
+      "quote_verbatim": false,
+      "status": "proposed",
+      "note": "independiente club id not matched by name search"
+    }
+  ]
+}

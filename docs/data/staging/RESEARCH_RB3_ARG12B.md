@@ -1,0 +1,62 @@
+# RB3-ARG12B: Argentine lower levels 2012-13, 2013-14, 2014 and 2015
+
+Primera B Nacional, Primera B Metropolitana, Primera C and Primera D: league tables, every result (date, score, venue where printed), playoffs, promedios and movements.
+63 CSV files, 6,065 data rows: results 16 files (5,362 rows), playoff results 15 files (89), league tables 20 files (322), promedios 11 files (220), movements 1 file (72).
+Names, keys and CSV shapes copied from RB3-ARG06B (`league_table_`, `results_`, `results_..._playoff`, `relegation_table_`, `movements_`). Season keys as the top-flight sister batch RB3-ARG12R: `2012-13`, `2013-14`, `2014` (one tournament, Aug-Dec 2014, two groups per level) and `2015`.
+
+## Sources
+- RSSSF, plain GET, HTTP 200, read as windows-1252, tags stripped, parsed by script (scratch scripts in the lane worktree `.scratch/`, untracked). No bot check met; no email or copyright footer staged. Every level of these seasons sits on the same page as the Primera of 12R, not on `arg2-13`-style pages (those names return 404; the 06B naming `arg2-07` stops at 2009):
+  - `arg2013.html` (2012-13): **only Primera B Nacional** (the page links `arg3-int2013.html`, Torneo Argentino interior, not part of this batch).
+  - `arg2014.html` (2013-14): B Nacional, Primera B (third level), Primera C, Primera D.
+  - `arg2015.html` (2014): B Nacional (Groups A and B), Primera B, C and D (Groups A and B plus Reducidos).
+  - `arg2015a.html` (2015): B Nacional, Primera B, C and D (note the `a`, as in 12R).
+- es Wikipedia raw wikitext (`action=raw`, plain GET) for the three levels RSSSF does not print for 2012-13: `Campeonato_de_Primera_B_2012-13_(Argentina)`, `Campeonato_de_Primera_C_2012-13_(Argentina)`, `Campeonato_de_Primera_D_2012-13`. They print a per-round result grid with date, ground and kick-off, the table, the promedios and the Reducido. Source strings: `SRC:https://es.wikipedia.org/wiki/<title>`.
+- Confidence: RSSSF tables and results medium-high (one page per season, every table re-summed from its printed results); Wikipedia 2012-13 files medium (one article per level, same re-sum check); promedios medium; movements medium-low (see below). Never a summary or an inference for a score, a date or a name.
+
+## Files
+| Level | 2012-13 | 2013-14 | 2014 | 2015 |
+|---|---|---|---|---|
+| B Nacional | 380 results (RSSSF), table 20, promedios 20 | 462 + 1 playoff, table 22, promedios 22 | Group A 110 + Group B 110, 2 group tables, 4 playoff rows | 462 + 7 playoff rows (Reducido 6, relegation playoff 1), table 22, promedios 22 |
+| B Metropolitana | 420 + 6 playoff (es Wikipedia), table 21, promedios 21 | 420 + 6 Reducido, table 21, promedios 21 | 2 x 110 + 6 Reducido, 2 group tables | 462 + 8 Reducido, table 22, promedios 22 |
+| C | 380 + 7 (Reducido 6, relegation tie-break 1) (es Wikipedia), table 20, promedios 20 | 380 + 6, table 20, promedios 20 | 2 x 90 + 7 (promotion playoff 1, Reducido 6), 2 group tables | 380 + 6, table 20 |
+| D | 306 + 6 (Reducido bracket) (es Wikipedia), table 18, promedios 18 | 306 + 6, table 18, promedios 18 | 2 x 72 + 7, 2 group tables | 240 + 6, table 16, promedios 16 |
+
+Results columns follow the precedent (`date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note`). Attendance is never printed (blank). Stages: `season` (one table), `group-a`/`group-b` (2014), playoff stages `reducido`, `promotion-playoff`, `relegation-playoff`, `4th-and-5th-positions-playoff`, `5th-position-playoff`, `playoff`; `round` is the round number or a slug of the printed sub-heading (`semifinals-first-leg`, `final`, `leg-1`, `match`...). Printed brackets stay in `note` as `printed note: [...]`; `venue` is the `[at X]` of 2012-14 pages or the ground that the 2014 and 2015 pages print for every match, as printed (with locality where printed). Wikipedia files put the kick-off in `note` (`kick-off as printed`).
+Table files: `league_table_<season>_argentina-<level>[-group-a|-group-b].csv` (`season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source`, status text printed beside the row in `note`). Promedios: `relegation_table_<season>_argentina-<level>.csv` with one `pts_` column per printed column (2012-13: 2010-11, 2011-12, 2012-13; 2013-14: 2011-12, 2012-13, 2013-14; 2015: 2012-13, 2013-14, 2014, 2015), `pts_total, matches_played, average, status, source, average_computed, note`; `-`/`--` become blank. No promedios file for 2014 (the pages print none: the 2015 tables carry the 2014 column `C14`) and none for 2015 Primera C (see Gaps).
+
+## Verification
+- Round-robin counts: every table has the full number of matches (380, 462, 420, 306, 240, 180, 144, 220, 462...) and every club plays once in every round of the RSSSF files (rounds with byes have one match less).
+- Every table was re-summed from its printed results (W/D/L, GF/GA, points = 3W+D). Differences, all kept as printed with a `note`:
+  - B Nacional 2012-13: Olimpo GA printed 23, re-summed 22; Atlético Tucumán GF printed 45, re-summed 44 (one goal in one match; the page prints Atlético Tucumán 2-0 Olimpo; the page's own two copies of the table agree, so the fault is in the match list or the table, not resolved).
+  - Primera D 2012-13 (es Wikipedia): Argentino de Quilmes GA printed 19, re-summed 20; Victoriano Arenas GF printed 37, re-summed 38.
+  - Primera C 2012-13 (es Wikipedia): Defensores Unidos points printed 50, 3W+D from the results 51 (a one-point difference with no printed reason).
+  - Primera B 2015: Deportivo Merlo 37 printed, 43 re-summed: the page's NB prints "6 points deducted due to FIFA resolution/decision" and the row carries `[-6]`; stored with the note `minus 6 points deducted (page NB ...)` (not counted as a fault).
+  - Primera C 2015: CS y Cultural Deportivo Laferrere v Club Sportivo Dock Sud (2 Mar 2015, round 4): abandoned 1-1 in the 72nd minute plus 8 and awarded on 13 Mar. The page prints `0-1` on one line and `1-1` on the next, and its NB says "awarded 0-1 for Laferrere and 1-1 for Dock Sud". Stored with blank goals and a full note; counted as a 0-1 defeat for Laferrere and a 1-1 draw for Dock Sud in the re-sum, which then matches both printed rows exactly.
+  - All other tables (B Nacional 2013-14, 2014, 2015; B Metro 2012-13 to 2015; C 2013-14 to 2015; D 2013-14 to 2015): 0 differences in P, W, D, L, GF, GA and points. Both printed copies of every RSSSF table (before and after the rounds) are identical.
+- Dates: RSSSF prints day and month only on the 2012-14 pages (July to December = first year, January to June = second year); the 2014 and 2015 pages print the weekday and all 595 weekday-bearing dates agree with the chosen year. Two typos of the page were read as printed intent: `[No 11]` as 11 Nov 2014 (B Metro 2014 Group A) and `Round 5 [Sep 3]:` headers that carry the date of their first match. A postponed match keeps its own printed date, so a round can span months. Wikipedia dates have no year and use the same Jul-Dec/Jan-Jun rule.
+- Abandoned and awarded matches keep the final score the page prints with the full bracket in `note` (`abd at 0-0 in 61m, remaining 29m on Sep 24` and so on); 2015 Primera D has several matches awarded after the fact (Centro Español six times 0-1, plus Sportivo Barracas, Liniers and Central Ballester; printed as `orig. 2-0, awd 0-1` and similar), stored with the awarded score and the original in the note.
+- Promedios: every row checked for total = sum of the printed season columns and average = total / MP. The page averages are truncated, not rounded (RSSSF), and are stored as printed with the 4-decimal quotient in `average_computed`. Struck-through values (RSSSF `<s>`, clubs absent from the division that season) are marked in `note` and not counted in the total (2015 B Metro: Defensores de Belgrano, Flandria; 2015 D: Deportivo Paraguayo, Puerto Nuevo).
+
+## Movements
+`movements_2012-13_2015_argentina-b.csv` (72 rows) comes from the season pages' own statements (table status text, promedios status, NB lines, "promoted to ..." lists, Reducido final tables) and, for the three 2012-13 levels without an RSSSF page, from the es Wikipedia infobox fields `ascendidos`/`descendidos`; each row quotes its line in `note` (a row of year Y = moves played from Y+1, as in 06B). Movements: `promoted`, `relegated`, `stayed_after_playoff`, `disjoined` (Deportivo Paraguayo 2013-14, Centro Español 2015: the page prints "Disjoined next season"/"disjoined"), `playoff_played_no_move_printed` (B Nacional 2013-14 Independiente v Huracán: the page prints no promotion line). `to_level` is filled only where the page prints the destination ("Relegated to Primera B/C") or the move is a promotion within the ladder; relegations printed only as "Relegated" and the "Relegated to Argentino A" (Talleres de Córdoba 2013-14) have a blank `to_level`.
+
+## Gaps
+- No per-match attendances, line-ups or scorers (RSSSF prints no scorers here; the one cell in 2015 Primera C that names scorers is in a `note`).
+- Torneo Argentino A/B, the interior levels and the Federal A/B/C tournaments printed on the same pages are not part of the batch. No promoted-from-interior movements.
+- Primera C 2015: the page prints under the Primera C "Relegation" heading a promedios table of the Primera B clubs (Defensores de Belgrano, Estudiantes, Brown ...), not the Primera C clubs, so no Primera C 2015 promedios file is staged (the Primera C relegations of 2015, Juventud Unida and General Lamadrid, come from the table status).
+- B Metro, C and D 2012-13 come from es Wikipedia (one article per level, no second source) because RSSSF prints only the B Nacional for 2012-13; the 2012-13 relegation tie-break of Primera C (San Miguel 0-1 aet Luján, 12 Jun 2013) and the Primera D Reducido bracket (no dates or grounds printed, legs reconstructed from the bracket and its hosting note) are stored with that provenance in the note.
+- 2013-14 and earlier RSSSF pages print grounds only for non-standard venues; the Reducido semifinals/finals of 2013-14 B Metro, C and D carry no venue.
+- Promotion playoff mini-tables and Reducido mini-tables (printed by the 2014 and 2015 pages) are not staged as tables: they equal the playoff results files; the first printed table copy (with headquarters and jurisdiction in brackets) is not staged either, only the after-results copy with the status text.
+
+## Club ids
+Reused staged/core ids and the `-ar-unresolved` ids of RB3-ARG03B and RB3-ARG06B (names matched by the clubs in each division; RB3-ARG06B's table ids are the anchors). **New ids** (not found in clubs.json or any earlier batch): `uai-urquiza-ar-unresolved` (Primera B/C), `union-mar-del-plata-ar-unresolved` (B Nacional 2015, Club Atlético Unión, headquarters Mar del Plata), `estudiantes-san-luis-ar-unresolved` (B Nacional 2015, Club Sportivo Estudiantes, San Luis), `atletico-parana-ar-unresolved` (B Nacional 2015, Club Atlético Paraná, Entre Ríos).
+Unsure pairs for the PM: `deportivo-espanol-buenos-aires` (staged for 1965-66) is used for Primera C 2013-14 "Deportivo Español" and Primera B 2014-15 "CS Deportivo y C. Español dlRAAC / CSD y Cultural Español de la RAAC", while 06B uses `social-espanol-ar-unresolved` for the Primera B club of 2006-09 (may be the same club or not; no page read here says); `sacachispas-1965` for "Mercado Central-Sacachispas" (2013-14 Primera C, the alliance printed on the page) and "Sacachispas Fútbol Club"; `brown-de-adrogue-1965` (Brown de Adrogué) as in 06B; `boca-unidos-corrientes` (staged) rather than the `boca-unidos-corrientes-ar-unresolved` of an earlier batch; `sportivo-belgrano-san-francisco` (staged for 1969) for B Nacional "Sportivo Belgrano"; `san-martin-de-burzaco-ar-unresolved` for "San Martín (Burzaco)", "San Martín (B)" and "C. Social y Deportivo San Martín"; `argentino-de-rosario-ar-unresolved` for "Argentino (Rosario)/(R)" and "Club Atlético Argentino" of Primera D.
+
+## Next ideas
+1. es Wikipedia season articles for B Nacional/B/C/D 2013-14 to 2015 for attendances, line-ups, scorers and referees (the RSSSF pages print none).
+2. RSSSF `arg3-int2013`, Torneo Argentino A/B and Federal A/B/C 2012-15: the interior promotions into B Nacional (Villa San Carlos is Metro, but Sportivo Belgrano, Brown, Talleres moves need the level list).
+3. Resolve the unsure Español/Social Español pair and the four new ids with club pages.
+
+## Fold (RB3-ARG12B, 2026-12-09)
+- `incoming/RB3-ARG12B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

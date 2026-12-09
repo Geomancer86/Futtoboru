@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1974-11-23,club-atletico-lanus,club-atletico-temperley,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Racing Club,championship,1,
+1974-11-23,estudiantes-buenos-aires,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Atlanta,championship,1,
+1974-11-30,club-atletico-temperley,estudiantes-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Huracán,championship,2,
+1974-11-30,club-atletico-union-santa-fe,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Sarmiento (Junín),championship,2,
+1974-12-07,club-atletico-temperley,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Sarmiento (Junín),championship,3,
+1974-12-07,estudiantes-buenos-aires,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Atlanta,championship,3,

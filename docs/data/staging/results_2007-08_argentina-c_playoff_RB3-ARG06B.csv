@@ -1,0 +1,15 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2008-05-28,fenix-buenos-aires-1965,villa-san-carlos-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,reducido-promotion-playoff-qualifying,quarterfinals,
+2008-05-28,deportivo-laferrere-ar-unresolved,leandro-n-alem-1965,4,2,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,reducido-promotion-playoff-qualifying,quarterfinals,
+2008-05-28,lujan-1965,argentino-de-merlo-ar-unresolved,6,2,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,reducido-promotion-playoff-qualifying,quarterfinals,
+2008-05-28,barracas-central,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,reducido-promotion-playoff-qualifying,quarterfinals,
+2008-06-01,barracas-central,fenix-buenos-aires-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,reducido-promotion-playoff-qualifying,semifinals-leg1,
+2008-06-01,lujan-1965,deportivo-laferrere-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,reducido-promotion-playoff-qualifying,semifinals-leg1,
+2008-06-04,fenix-buenos-aires-1965,barracas-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,reducido-promotion-playoff-qualifying,semifinals-leg2,
+2008-06-04,deportivo-laferrere-ar-unresolved,lujan-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,reducido-promotion-playoff-qualifying,semifinals-leg2,
+2008-06-07,barracas-central,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,reducido-promotion-playoff-qualifying,final-leg1,
+2008-06-16,deportivo-laferrere-ar-unresolved,barracas-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,reducido-promotion-playoff-qualifying,final-leg2,
+2008-06-21,barracas-central,club-atletico-san-telmo,2,3,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,promotion-relegation-playoff,leg1,
+2008-06-29,club-atletico-san-telmo,barracas-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,Def. de Belgrano,promotion-relegation-playoff,leg2,
+2008-06-22,berazategui-ar-unresolved,san-martin-de-burzaco-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,,promotion-relegation-playoff,leg1,as printed: in La Plata
+2008-06-28,san-martin-de-burzaco-ar-unresolved,berazategui-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-08.html,Banfield,promotion-relegation-playoff,leg2,

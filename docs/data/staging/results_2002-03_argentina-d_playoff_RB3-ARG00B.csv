@@ -1,0 +1,17 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2003-05-31,ferrocarril-urquiza-ar-unresolved,club-atletico-defensores-unidos,0,0,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,leg1,
+2003-05-31,victoriano-arenas-1965,juventud-unida-san-miguel-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,leg1,
+2003-05-31,fenix-buenos-aires-1965,yupanqui-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,leg1,
+2003-06-01,puerto-nuevo-ar-unresolved,sacachispas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,leg1,
+2003-06-07,juventud-unida-san-miguel-1965,victoriano-arenas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,leg2,printed in capitals (the side that went through): VICTORIANO ARENAS
+2003-06-07,yupanqui-ar-unresolved,fenix-buenos-aires-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,leg2,printed: [Agg: 2-3]; printed in capitals (the side that went through): FÉNIX
+2003-06-07,sacachispas-1965,puerto-nuevo-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,leg2,printed in capitals (the side that went through): SACACHISPAS
+2003-06-08,club-atletico-defensores-unidos,ferrocarril-urquiza-ar-unresolved,6,2,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,leg2,printed in capitals (the side that went through): DEFENSORES UNIDOS
+2003-06-14,victoriano-arenas-1965,club-atletico-defensores-unidos,3,1,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,sf-leg1,
+2003-06-14,fenix-buenos-aires-1965,sacachispas-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,sf-leg1,
+2003-06-21,sacachispas-1965,fenix-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,sf-leg2,printed: [Golden goal]; printed in capitals (the side that went through): SACACHISPAS
+2003-06-22,club-atletico-defensores-unidos,victoriano-arenas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,sf-leg2,printed in capitals (the side that went through): VICTORIANO ARENAS
+2003-06-28,victoriano-arenas-1965,sacachispas-1965,0,3,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,final-leg1,
+2003-07-05,sacachispas-1965,victoriano-arenas-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,championship-playoff,final-leg2,printed: [Agg: 4-2]; printed in capitals (the side that went through): SACACHISPAS
+2003-07-09,victoriano-arenas-1965,liniers-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,promotion-playoff,leg1,
+2003-07-12,liniers-1965,victoriano-arenas-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg5-03.html,,promotion-playoff,leg2,printed: [Agg: 3-2]; printed in capitals (the side that went through): LINIERS

@@ -1,0 +1,16 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1993-06-26,banfield-athletic-club,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,Córdoba,championship-playoff,playoff,after extra time; penalties 5-4 (home-away order as printed)
+1993-07-03,all-boys,colon-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,Ferro Carril Oeste,second-promotion-playoff,qf-leg1,
+1993-07-03,club-almirante-brown,club-de-gimnasia-y-tiro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,qf-leg1,
+1993-07-03,quilmes-cricket-club,deportivo-italiano-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,qf-leg1,
+1993-07-03,arsenal-de-sarandi,central-cordoba-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,qf-leg1,
+1993-07-10,deportivo-italiano-buenos-aires,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,qf-leg2,
+1993-07-10,central-cordoba-rosario,arsenal-de-sarandi,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,qf-leg2,
+1993-07-11,colon-santa-fe,all-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,qf-leg2,
+1993-07-11,club-de-gimnasia-y-tiro,club-almirante-brown,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,qf-leg2,
+1993-07-17,deportivo-italiano-buenos-aires,club-de-gimnasia-y-tiro,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,sf-leg1,
+1993-07-17,central-cordoba-rosario,colon-santa-fe,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,sf-leg1,
+1993-07-24,colon-santa-fe,central-cordoba-rosario,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,sf-leg2,
+1993-07-25,club-de-gimnasia-y-tiro,deportivo-italiano-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,sf-leg2,
+1993-07-31,central-cordoba-rosario,club-de-gimnasia-y-tiro,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,Rosario Central,second-promotion-playoff,final-leg1,
+1993-08-07,club-de-gimnasia-y-tiro,central-cordoba-rosario,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-93.html,,second-promotion-playoff,final-leg2,

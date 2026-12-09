@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2001-02,1,deportivo-laferrere-ar-unresolved,17,12,2,3,34,15,38,[Clausura Champions],SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,2,comunicaciones-buenos-aires-1965,17,10,2,5,31,27,32,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,3,argentino-de-merlo-ar-unresolved,17,9,3,5,31,21,30,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,4,sportivo-dock-sud,17,8,5,4,24,20,29,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,5,barracas-central,17,8,4,5,24,19,28,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,6,club-atletico-acassuso,17,8,3,6,37,25,27,re-sum from printed results differs (G W D L GF GA P): 17-8-3-6-37-26-27; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,7,club-atletico-colegiales-argentina,17,6,7,4,30,21,25,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,8,villa-dalmine,17,6,7,4,26,18,25,re-sum from printed results differs (G W D L GF GA P): 17-6-7-4-26-19-25; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,9,berazategui-ar-unresolved,17,7,4,6,24,17,25,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,10,lujan-1965,17,7,4,6,24,19,25,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,11,excursionistas-buenos-aires,17,6,7,4,22,18,25,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,12,general-lamadrid-1965,17,5,5,7,24,32,20,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,13,san-martin-de-burzaco-ar-unresolved,17,5,3,9,20,34,18,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,14,jj-urquiza-1965,17,5,2,10,20,27,17,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,15,club-atletico-ferrocarril-midland,17,4,5,8,19,27,17,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,16,liniers-1965,17,4,5,8,16,29,17,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,17,canuelas-ar-unresolved,17,4,2,11,20,30,14,,SRC:https://www.rsssf.org/tablesa/arg4-02.html
+2001-02,18,deportivo-riestra,17,3,2,12,15,40,11,,SRC:https://www.rsssf.org/tablesa/arg4-02.html

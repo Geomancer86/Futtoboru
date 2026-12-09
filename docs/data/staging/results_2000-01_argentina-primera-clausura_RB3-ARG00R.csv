@@ -1,0 +1,191 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2001-02-09,racing-club-avellaneda,talleres-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,1,scorers as printed: Albornos
+2001-02-10,club-atletico-huracan,colon-santa-fe,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,1,"scorers as printed: Gabrich - Delgado, Graf, Gigena"
+2001-02-10,club-atletico-union-santa-fe,chacarita-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,1,"scorers as printed: Mazzoni, M. Donnet (2)"
+2001-02-10,club-atletico-belgrano,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,1,
+2001-02-10,club-atletico-lanus,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,1,
+2001-02-11,river-plate-buenos-aires,estudiantes-la-plata,6,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,1,"scorers as printed: Ayala, Cardetti (3), Coudet, Saviola - Quatrocchi, Osorio"
+2001-02-11,argentinos-juniors,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,1,"scorers as printed: Medina, Hurtado - Barijho, O. Pérez"
+2001-02-11,newells-old-boys,club-atletico-los-andes,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,1,"scorers as printed: Rodríguez, Saldaña - Marzo"
+2001-02-11,club-almagro,rosario-central,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,1,"scorers as printed: Rivero - E. González, Vespa, Pierucci"
+2001-02-11,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,1,"scorers as printed: Pereyra, Sanguinetti - Romagnoli, Romeo"
+2001-02-13,club-atletico-independiente,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,2,"scorers as printed: Cambiasso, Páez - Rivero"
+2001-02-13,colon-santa-fe,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,2,"scorers as printed: Valencia, Gigena (pen) - Klimowicz (pen)"
+2001-02-13,boca-juniors,club-atletico-union-santa-fe,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,2,"scorers as printed: Riquelme - Silvera (2), M. Donnet"
+2001-02-14,talleres-cordoba,club-atletico-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,2,scorers as printed: J. López
+2001-02-14,estudiantes-la-plata,argentinos-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,2,"scorers as printed: Piersimone - Hurtado, Bennett"
+2001-02-14,rosario-central,club-atletico-huracan,4,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,2,"scorers as printed: Moreno y Fabianesi (2), Pizzi, E. González - Loeschbor (o.g), Juárez"
+2001-02-14,chacarita-juniors,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,2,scorers as printed: Pereyra
+2001-02-14,club-atletico-los-andes,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,2,"scorers as printed: Desagastizábal, Pieters - Rueda, Estévez"
+2001-02-14,san-lorenzo-de-almagro,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,2,"scorers as printed: Romeo, Pusineri - Cobelli"
+2001-02-14,velez-sarsfield,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,2,"scorers as printed: Cardetti, Coudet"
+2001-02-16,velez-sarsfield,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,3,scorers as printed: Castillo - Farías
+2001-02-17,river-plate-buenos-aires,colon-santa-fe,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,3,"scorers as printed: Cardetti, Ortega (2, 1 pen)"
+2001-02-18,gimnasia-y-esgrima-la-plata,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,3,scorers as printed: Barijho
+2001-02-18,club-atletico-union-santa-fe,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,3,"scorers as printed: Castillo,  Tilger, Silvera"
+2001-02-18,club-atletico-belgrano,club-atletico-los-andes,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,3,
+2001-02-18,club-atletico-lanus,rosario-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,3,"scorers as printed: Klimowicz (pen), A. López, Kmet, C. Álvarez - E. González"
+2001-02-18,newells-old-boys,chacarita-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,3,scorers as printed: Crosa - Brizuela (2)
+2001-02-18,club-atletico-huracan,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,3,"scorers as printed: Berti, Ortiz - Forlán"
+2001-02-18,racing-club-avellaneda,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,3,scorers as printed: Estévez (2)
+2001-02-19,club-almagro,talleres-cordoba,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,3,"scorers as printed: Bevacqua, Villalba - Garay, Buján"
+2001-02-23,san-lorenzo-de-almagro,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,4,"scorers as printed: Romeo, Rodríguez"
+2001-02-24,talleres-cordoba,club-atletico-huracan,4,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,4,"scorers as printed: Zelaya, Ríos (o.g), Alaniz, Sarmiento - Berti, D. Graieb"
+2001-02-25,rosario-central,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,4,scorers as printed: Pizzi - Ortega
+2001-02-25,argentinos-juniors,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,4,"scorers as printed: Hurtado, Bustos - Sava"
+2001-02-25,chacarita-juniors,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,4,"scorers as printed: Brizuela (2) - Bastía, Milito"
+2001-02-25,club-atletico-independiente,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,4,"scorers as printed: Ríos, Vuoso - Klimowicz"
+2001-02-25,club-atletico-los-andes,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,4,scorers as printed: Denis - Maciel
+2001-02-25,colon-santa-fe,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,4,scorers as printed: Biaggio (2)
+2001-02-25,boca-juniors,newells-old-boys,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,4,"scorers as printed: Burdisso, Gaitán - M. Rodríguez, Cejas (pen)"
+2001-02-26,estudiantes-la-plata,club-atletico-union-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,4,scorers as printed: Piersimone (2) - A. Donnet
+2001-03-02,velez-sarsfield,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,5,scorers as printed: F. Domínguez - Lequi
+2001-03-03,gimnasia-y-esgrima-la-plata,club-atletico-union-santa-fe,4,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,5,"scorers as printed: Sava (2), Cavallo, Enría - Tilger (2)"
+2001-03-04,racing-club-avellaneda,boca-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,5,"scorers as printed: Chatruc (pen), Rueda - Burdisso"
+2001-03-04,colon-santa-fe,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,5,scorers as printed: Gigena - Quatrocchi
+2001-03-04,club-atletico-belgrano,chacarita-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,5,"scorers as printed: Maldonado - Moreno, Brizuela"
+2001-03-04,club-atletico-lanus,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,5,"scorers as printed: Sarría, López - Astudillo"
+2001-03-04,club-atletico-huracan,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,5,"printed as awarded (the printed line has ""awd"" in place of a score): the match was abandoned and the page prints the award; the awarded score is stored, which is how the printed table counts it; printed: Abandoned 2-1 at 76' because of incidents; printed: Awarded 2-0; scorers as printed: Moner, Gabrich - Pieters"
+2001-03-04,club-almagro,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,5,scorers as printed: Romeo
+2001-03-04,river-plate-buenos-aires,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,5,"scorers as printed: Saviola (2), Cardetti - Forlán"
+2001-03-05,newells-old-boys,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,5,"scorers as printed: Almirón, Quintana - Bustos"
+2001-03-09,argentinos-juniors,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,6,scorers as printed: Insúa (2)
+2001-03-10,talleres-cordoba,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,6,"scorers as printed: Cuba (2), Astudillo - Coudet"
+2001-03-10,club-atletico-union-santa-fe,newells-old-boys,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,6,"scorers as printed: M. Donnet, Castillo (pen), Tilger - Crosa, Rodríguez"
+2001-03-11,san-lorenzo-de-almagro,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,6,scorers as printed: Estévez - Berti
+2001-03-11,boca-juniors,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,6,scorers as printed: Maldonado - O. Pérez
+2001-03-11,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,6,"scorers as printed: Galletti, Farías - Pereyra (pen)"
+2001-03-11,club-atletico-los-andes,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,6,"scorers as printed: Desagastizábal, Rochi - López"
+2001-03-11,chacarita-juniors,club-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,6,scorers as printed: Stalteri (2)
+2001-03-11,club-atletico-independiente,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,6,scorers as printed: F. Domínguez (pen)
+2001-03-12,rosario-central,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,6,
+2001-03-16,club-atletico-lanus,san-lorenzo-de-almagro,4,5,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,7,"scorers as printed: Caniza, Hoyos, González (2) - Romagnoli, Romeo (2), Estévez, Ameli"
+2001-03-17,club-almagro,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,7,scorers as printed: Bevacqua
+2001-03-17,estudiantes-la-plata,rosario-central,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,7,"scorers as printed: Farías, Galletti, Zapata"
+2001-03-17,newells-old-boys,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,7,
+2001-03-18,club-atletico-huracan,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,7,
+2001-03-18,racing-club-avellaneda,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,7,
+2001-03-18,velez-sarsfield,talleres-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,7,"scorers as printed: Camps, F. Domínguez (pen)"
+2001-03-18,river-plate-buenos-aires,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,7,"scorers as printed: Cardetti (pen), Pereyra"
+2001-03-19,colon-santa-fe,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,7,scorers as printed: Graf
+2001-03-19,club-atletico-belgrano,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,7,"scorers as printed: Hurtado, Insúa"
+2001-03-23,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,8,scorers as printed: Canobbio
+2001-03-25,argentinos-juniors,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,8,scorers as printed: Schiavi (pen) - Maciel
+2001-03-25,club-atletico-independiente,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,8,
+2001-03-25,newells-old-boys,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,8,scorers as printed: Rosales
+2001-03-25,boca-juniors,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,8,scorers as printed: Riquelme (pen)
+2001-03-25,club-atletico-los-andes,velez-sarsfield,4,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,8,"scorers as printed: V. López, Maggiolo (2), Netto - Bardaro, Camps"
+2001-03-25,chacarita-juniors,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,8,scorers as printed: Moreno (pen)
+2001-03-25,club-atletico-union-santa-fe,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,8,"scorers as printed: Castillo - Mugnaini, Giaccone"
+2001-03-25,san-lorenzo-de-almagro,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,8,"scorers as printed: Romeo - Cardetti (2, 1 pen), Saviola"
+2001-03-25,talleres-cordoba,colon-santa-fe,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,8,"scorers as printed: Cuba, Astudillo, Monrroy"
+2001-03-30,racing-club-avellaneda,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,9,"scorers as printed: Loscri, Canobbio"
+2001-03-31,estudiantes-la-plata,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,9,scorers as printed: Forlán (2)
+2001-03-31,rosario-central,talleres-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,9,scorers as printed: Astudillo
+2001-04-01,club-atletico-lanus,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,9,"scorers as printed: Klimowicz - Barijho, Bermúdez"
+2001-04-01,river-plate-buenos-aires,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,9,scorers as printed: Saviola
+2001-04-01,club-atletico-huracan,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,9,"scorers as printed: Gabrich, Padra - Zermattén"
+2001-04-01,club-almagro,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,9,
+2001-04-01,club-atletico-belgrano,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,9,
+2001-04-01,velez-sarsfield,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,9,"scorers as printed: Romeo, Rivarola (pen)"
+2001-04-02,colon-santa-fe,club-atletico-los-andes,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,9,scorers as printed: Graf - V. López
+2001-04-06,talleres-cordoba,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,10,scorers as printed: Zelaya
+2001-04-07,club-atletico-union-santa-fe,club-atletico-huracan,0,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,10,"scorers as printed: González, Morales, Padra"
+2001-04-07,san-lorenzo-de-almagro,colon-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,10,"scorers as printed: Coloccini, Rodríguez (pen), Quinteros - Graf"
+2001-04-07,argentinos-juniors,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,10,scorers as printed: Bennett - Klimowicz
+2001-04-07,newells-old-boys,club-atletico-belgrano,4,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,10,"scorers as printed: Pavlovich, Rodríguez, Crosa, Real - Mugnaini"
+2001-04-07,gimnasia-y-esgrima-la-plata,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,10,scorers as printed: Scotti - Bevaqcua
+2001-04-08,chacarita-juniors,velez-sarsfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,10,"scorers as printed: Arce, Mignini - Müller"
+2001-04-08,club-atletico-los-andes,rosario-central,1,4,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,10,"scorers as printed: Levato - E. González, Pizzi (2), Moreno y Fabianesi"
+2001-04-08,racing-club-avellaneda,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,10,
+2001-04-08,boca-juniors,river-plate-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,10,"scorers as printed: Ibarra, Riquelme, Gmo. Barros Schelotto (pen)"
+2001-04-10,club-almagro,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,11,"scorers as printed: Bevaqcua, Zaccardo"
+2001-04-10,club-atletico-huracan,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,11,"scorers as printed: Padra (2), González - Dueña"
+2001-04-11,rosario-central,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,11,"scorers as printed: Ameli, Rodríguez (pen), Romeo"
+2001-04-11,river-plate-buenos-aires,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,11,"scorers as printed: Cavenaghi, Coudet, Saviola - Bustos, Zagharián"
+2001-04-11,colon-santa-fe,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,11,scorers as printed: Moreno
+2001-04-11,velez-sarsfield,boca-juniors,5,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,11,"printed: Castillo, F. Domínguez (pen), E. Domínguez (2), Camps (pen) -; printed: Barros Schelotto (2, 1 pen)"
+2001-04-11,club-atletico-lanus,club-atletico-union-santa-fe,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,11,"scorers as printed: Hoyos (pen), González, Coria - Valli, Mazzoni"
+2001-04-11,club-atletico-belgrano,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,11,scorers as printed: Bastía
+2001-04-11,estudiantes-la-plata,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,11,scorers as printed: Testa
+2001-04-11,club-atletico-independiente,club-atletico-los-andes,4,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,11,"scorers as printed: Cambiasso, Vuoso, Forlán (2)"
+2001-04-13,newells-old-boys,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,12,"printed: Fuentes, Pavolvich (2)"
+2001-04-14,racing-club-avellaneda,club-almagro,0,4,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,12,"scorers as printed: Bevaqcua, Contreras (o.g), Castillo (o.g), Vidal"
+2001-04-14,club-atletico-union-santa-fe,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,12,"scorers as printed: Silvera, San Martín - Zapata, Ayala, Coudet"
+2001-04-15,argentinos-juniors,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,12,
+2001-04-15,club-atletico-belgrano,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,12,scorers as printed: Fernández (o.g) - Azconzábal
+2001-04-15,gimnasia-y-esgrima-la-plata,club-atletico-lanus,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,12,"scorers as printed: Sava - Klimowicz (2, 1 pen), Sarría"
+2001-04-15,chacarita-juniors,rosario-central,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,12,"scorers as printed: Romero, Brizuela, Moreno (pen) - Quinteros, Pierucci"
+2001-04-15,boca-juniors,colon-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,12,"scorers as printed: Bermúdez, Herrera, Riquelme - Gigena (pen)"
+2001-04-15,san-lorenzo-de-almagro,club-atletico-independiente,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,12,"scorers as printed: Romagnoli, Zurita, Romeo - Forlán, Prieto"
+2001-04-16,club-atletico-los-andes,talleres-cordoba,4,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,12,"scorers as printed: Maggiolo (2), Pajuelo, Domínguez - Cuba"
+2001-04-20,club-atletico-independiente,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,13,
+2001-04-21,estudiantes-la-plata,club-atletico-los-andes,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,13,
+2001-04-21,velez-sarsfield,club-atletico-union-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,13,"scorers as printed: Husain, J. Castillo, Camps - G. Castillo"
+2001-04-21,colon-santa-fe,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,13,scorers as printed: Bustos
+2001-04-21,club-atletico-huracan,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,13,scorers as printed: Soto - Canobbio
+2001-04-22,club-almagro,club-atletico-belgrano,4,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,13,"scorers as printed: Maciel, Couceiro, Bevaqcua (2)"
+2001-04-22,club-atletico-lanus,newells-old-boys,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,13,"scorers as printed: Crosa (o.g) - Filippini, Manso, Rosales"
+2001-04-22,rosario-central,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,13,"scorers as printed: Pérez - Riquelme, Delgado"
+2001-04-22,talleres-cordoba,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,13,"scorers as printed: Romeo (2), Serrizuela"
+2001-04-22,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,3,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,13,"scorers as printed: Coudet, Saviola, H. Díaz - Pereyra (pen), San Esteban (2)"
+2001-04-27,racing-club-avellaneda,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,14,scorers as printed: Canobbio - Sarría
+2001-04-28,club-atletico-union-santa-fe,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,14,scorers as printed: Silvera (pen) - Graf
+2001-04-28,gimnasia-y-esgrima-la-plata,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,14,"scorers as printed: Messera, Cufré - F. Domínguez (2, 1 pen)"
+2001-04-29,club-almagro,estudiantes-la-plata,0,4,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,14,"scorers as printed: Galletti, Farías (3, 1 pen)"
+2001-04-29,argentinos-juniors,rosario-central,4,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,14,"scorers as printed: Bustos, Yaqué, Hurtado (2)"
+2001-04-29,club-atletico-belgrano,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,14,"scorers as printed: E. González - Morquio, Berti"
+2001-04-29,san-lorenzo-de-almagro,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,14,scorers as printed: Coloccini
+2001-04-29,newells-old-boys,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,14,"scorers as printed: Pavlovich (pen), Damiani - Saviola, Yepes, Cardetti"
+2001-04-29,boca-juniors,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,14,"scorers as printed: Gmo. Barros Schelotto (2, 1 pen) - Forlán"
+2001-04-30,chacarita-juniors,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,14,scorers as printed: Carrario - F. Astudillo
+2001-05-11,club-atletico-independiente,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,15,"scorers as printed: Hurtado, Insúa"
+2001-05-12,club-atletico-huracan,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,15,"scorers as printed: Soto, Padra"
+2001-05-13,talleres-cordoba,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,15,
+2001-05-13,estudiantes-la-plata,san-lorenzo-de-almagro,0,5,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,15,"scorers as printed: Tuzzio, Coloccini, Estévez, Romagnoli, Santana"
+2001-05-13,club-atletico-lanus,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,15,scorers as printed: Zubeldía
+2001-05-13,colon-santa-fe,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,15,scorers as printed: Castagno Suárez
+2001-05-13,club-atletico-los-andes,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,15,scorers as printed: Maggiolo
+2001-05-13,velez-sarsfield,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,15,"scorers as printed: Camps, Husain"
+2001-05-13,rosario-central,club-atletico-union-santa-fe,3,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,15,"scorers as printed: Sánchez, Moreno y Fabianesi, Arias - Valli, M. Donnet, Silvera"
+2001-05-13,river-plate-buenos-aires,racing-club-avellaneda,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,15,"scorers as printed: Cardetti, Coudet, Ortega"
+2001-05-19,club-atletico-union-santa-fe,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,16,"scorers as printed: Silvera (2), Forlán, Vuoso"
+2001-05-20,club-almagro,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,16,scorers as printed: Demus (2) - Álvarez
+2001-05-20,argentinos-juniors,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,16,scorers as printed: Yaqué
+2001-05-20,chacarita-juniors,san-lorenzo-de-almagro,0,4,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,16,"scorers as printed: Abreu (2, 2 pen), Estévez, Romagnoli"
+2001-05-20,club-atletico-belgrano,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,16,"printed: Liendo - Yepes, Saviola (2)"
+2001-05-20,newells-old-boys,colon-santa-fe,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,16,"scorers as printed: M. Rodríguez - Castagno Suárez, Cabrol (2)"
+2001-05-20,racing-club-avellaneda,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,16,scorers as printed: Canobbio - Müller
+2001-05-20,gimnasia-y-esgrima-la-plata,rosario-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,16,scorers as printed: Pierucci
+2001-05-20,boca-juniors,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,16,scorers as printed: Gaitán
+2001-05-21,club-atletico-huracan,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,16,"scorers as printed: Lobos - Galletti, Quatrocchi"
+2001-05-25,club-atletico-independiente,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,17,scorers as printed: Rocha (o.g)
+2001-05-26,colon-santa-fe,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,17,scorers as printed: Graf - Milito
+2001-05-27,talleres-cordoba,club-atletico-union-santa-fe,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,17,"scorers as printed: R. Astudillo, Pino, Cuba"
+2001-05-27,estudiantes-la-plata,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,17,scorers as printed: Brizuela
+2001-05-27,club-atletico-los-andes,argentinos-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,17,"scorers as printed: Bidal (o.g), Levato - Pena, Bustos"
+2001-05-27,rosario-central,newells-old-boys,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,17,"scorers as printed: Pierucci - Pavlovich, Saldaña"
+2001-05-27,river-plate-buenos-aires,club-almagro,5,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,17,"scorers as printed: Saviola, Ortega (2), Cardetti (2) - Demus"
+2001-05-27,velez-sarsfield,club-atletico-belgrano,0,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,17,"scorers as printed: Artime, Liendo (2)"
+2001-05-27,san-lorenzo-de-almagro,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,17,scorers as printed: Abreu
+2001-05-28,club-atletico-lanus,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,17,scorers as printed: Galván - Lobos
+2001-06-04,boca-juniors,chacarita-juniors,4,4,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,18,"scorers as printed: La Paglia, Rodríguez, W. Gaitán (2) - Brizuela (2), Moreno, G. Gaitán"
+2001-06-04,newells-old-boys,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,18,scorers as printed: Ramírez
+2001-06-05,gimnasia-y-esgrima-la-plata,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,18,"scorers as printed: Pereyra (pen), Enría - Franco"
+2001-06-05,club-almagro,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,18,"scorers as printed: Bevaqcua - F. Domínguez, Camps"
+2001-06-05,racing-club-avellaneda,rosario-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,18,"scorers as printed: Estévez (2), Chatruc, Canobbio - Cámpora"
+2001-06-05,club-atletico-lanus,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,18,"scorers as printed: Colotto, Pompei"
+2001-06-05,club-atletico-union-santa-fe,club-atletico-los-andes,4,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,18,"scorers as printed: Valli, M. Donnet, Israelevich (2) - Maggiolo, Silvera (o.g)"
+2001-06-05,argentinos-juniors,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,18,scorers as printed: Romeo (2)
+2001-06-05,club-atletico-huracan,river-plate-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,18,"scorers as printed: Morales (2), Soto - Álvarez, Ortega"
+2001-06-05,club-atletico-belgrano,colon-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,18,"scorers as printed: Artime (2), E. González - Graf (pen)"
+2001-06-09,velez-sarsfield,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,19,"scorers as printed: Buján, Husain"
+2001-06-10,san-lorenzo-de-almagro,club-atletico-union-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,19,"printed: Abandoned 2-1 at 86' because San Lorenzo Fans invaded the playground; printed: Score allowed to stand; scorers as printed: Romeo (pen), Erviti - Castillo"
+2001-06-10,club-atletico-independiente,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,19,scorers as printed: Estévez (pen)
+2001-06-10,rosario-central,club-atletico-belgrano,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,19,"scorers as printed: Quinteros - Liendo (2), Artime"
+2001-06-10,chacarita-juniors,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,19,"scorers as printed: Brizuela, Rivero - Zermattén"
+2001-06-10,river-plate-buenos-aires,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,19,"scorers as printed: Ortega - Klimowicz (pen), Sarría"
+2001-06-10,estudiantes-la-plata,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,19,scorers as printed: Galletti - O. Pérez
+2001-06-10,talleres-cordoba,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,19,scorers as printed: Albornos - Real
+2001-06-10,colon-santa-fe,club-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,19,"scorers as printed: Cabrol, Graf - Bevaqcua, Sparapani, Chaile"
+2001-06-11,club-atletico-los-andes,gimnasia-y-esgrima-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,clausura,19,"printed: Abandoned 3-2 at 90' because Los Andes Fans invaded the playground; printed: Score allowed to stand; scorers as printed: Maggiolo, Netto (pen), Pieters - Cufré, Fernández"

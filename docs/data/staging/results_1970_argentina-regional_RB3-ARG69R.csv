@@ -1,0 +1,37 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1970-06-28,racing-trelew-ar-unresolved,conferpet-chubut-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-first-stage,leg1,
+1970-06-28,sol-de-mayo-viedma-ar-unresolved,all-boys-la-pampa-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-first-stage,leg1,
+1970-06-28,lipton-corrientes-ar-unresolved,mitre-misiones-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-first-stage,leg1,
+1970-06-28,estudiantes-san-luis-ar-unresolved,tesorieri-la-rioja-ar-unresolved,2,4,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-first-stage,leg1,
+1970-07-05,conferpet-chubut-ar-unresolved,racing-trelew-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-first-stage,leg2,
+1970-07-05,all-boys-la-pampa-ar-unresolved,sol-de-mayo-viedma-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-first-stage,leg2,
+1970-07-05,mitre-misiones-ar-unresolved,lipton-corrientes-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-first-stage,leg2,
+1970-07-05,tesorieri-la-rioja-ar-unresolved,estudiantes-san-luis-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-first-stage,leg2,
+1970-07-12,mitre-misiones-ar-unresolved,club-atletico-patronato,0,0,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg1,
+1970-07-12,sportivo-patria-formosa-ar-unresolved,central-norte-argentino-chaco-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg1,
+1970-07-12,juventud-antoniana-salta-ar-unresolved,sarmiento-catamarca-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg1,
+1970-07-12,gimnasia-y-esgrima-de-jujuy,club-atletico-central-cordoba-santiago-del-estero,2,2,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg1,
+1970-07-12,all-boys-la-pampa-ar-unresolved,racing-trelew-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg1,
+1970-07-12,tesorieri-la-rioja-ar-unresolved,independiente-neuquen-ar-unresolved,5,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg1,
+1970-07-19,club-atletico-patronato,mitre-misiones-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg2,penalties 3-2 (RSSSF [3]2-2[2])
+1970-07-19,central-norte-argentino-chaco-ar-unresolved,sportivo-patria-formosa-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg2,penalties 3-3 (RSSSF [3]1-1[3]); * printed on this side: qualified by toss of coin per the page note
+1970-07-19,sarmiento-catamarca-ar-unresolved,juventud-antoniana-salta-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg2,
+1970-07-19,club-atletico-central-cordoba-santiago-del-estero,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg2,penalties 2-3 (RSSSF [2]0-0[3])
+1970-07-19,racing-trelew-ar-unresolved,all-boys-la-pampa-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg2,
+1970-07-19,independiente-neuquen-ar-unresolved,tesorieri-la-rioja-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-second-stage,leg2,
+1970-07-26,club-atletico-patronato,central-norte-argentino-chaco-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-third-stage,leg1,
+1970-07-26,juventud-antoniana-salta-ar-unresolved,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-third-stage,leg1,
+1970-07-26,all-boys-la-pampa-ar-unresolved,rosario-puerto-belgrano-punta-alta-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-third-stage,leg1,
+1970-07-26,club-atletico-san-martin-san-juan,tesorieri-la-rioja-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-third-stage,leg1,
+1970-08-02,central-norte-argentino-chaco-ar-unresolved,club-atletico-patronato,1,2,,SRC:https://www.rsssf.org/tablesa/argint70.html,Chaco For Ever,regional-third-stage,leg2,
+1970-08-02,gimnasia-y-esgrima-de-jujuy,juventud-antoniana-salta-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-third-stage,leg2,
+1970-08-02,rosario-puerto-belgrano-punta-alta-ar-unresolved,all-boys-la-pampa-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-third-stage,leg2,penalties 0-3 (RSSSF [0]1-1[3])
+1970-08-02,tesorieri-la-rioja-ar-unresolved,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-third-stage,leg2,
+1970-08-09,club-atletico-patronato,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-final-stage,leg1,
+1970-08-09,all-boys-la-pampa-ar-unresolved,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-final-stage,leg1,
+1970-08-16,gimnasia-y-esgrima-de-jujuy,club-atletico-patronato,3,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-final-stage,leg2,
+1970-08-16,club-atletico-san-martin-san-juan,all-boys-la-pampa-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-final-stage,leg2,penalties 1-0 (RSSSF [1]1-1[0])
+1970-07-18,club-atletico-san-martin-mendoza,gimnasia-y-esgrima-de-mendoza,0,0,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-others-classified-in-direct-form,zone-mendoza-leg1,
+1970-07-19,gimnasia-y-esgrima-de-mendoza,club-atletico-san-martin-mendoza,1,0,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-others-classified-in-direct-form,zone-mendoza-leg2,
+1970-08-02,club-atletico-belgrano,talleres-cordoba,0,2,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-others-classified-in-direct-form,zone-cordoba-leg1,
+1970-08-09,talleres-cordoba,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/argint70.html,,regional-others-classified-in-direct-form,zone-cordoba-leg2,Suspended in 73'

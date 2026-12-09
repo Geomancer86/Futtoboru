@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1996-97,1,chaco-for-ever,16,9,2,5,26,16,29,to Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,2,cipolletti,16,8,4,4,28,17,28,to Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,3,instituto-atletico-central-cordoba,16,9,1,6,35,29,28,re-sum from printed results differs (G W D L GF GA P): 16-9-1-6-31-29-28; printed table kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,4,aldosivi,16,8,2,6,19,22,23,"re-sum points 26, printed 23 (difference 3); no deduction is printed for this row, left as printed",SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,5,club-atletico-san-martin-tucuman,16,6,4,6,26,26,22,re-sum from printed results differs (G W D L GF GA P): 16-6-4-6-26-22-22; printed table kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,6,gimnasia-y-esgrima-concepcion-del-uruguay-ar-unresolved,16,6,3,7,28,32,21,Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,7,douglas-haig-ar-unresolved,16,5,4,7,20,21,19,,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,8,juventud-antoniana-salta,16,4,4,8,18,27,16,Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg2-97.html
+1996-97,9,club-atletico-tucuman,16,4,2,10,20,30,14,,SRC:https://www.rsssf.org/tablesa/arg2-97.html

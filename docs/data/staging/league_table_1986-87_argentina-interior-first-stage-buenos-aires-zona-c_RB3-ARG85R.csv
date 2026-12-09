@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1986-87,1,ferrocarril-oeste-trenque-lauquen-ar-unresolved,10,7,2,1,18,7,16,printed: [Qualified]; table of first-stage/Buenos Aires/zona-c; printed table differs from the results: Gf printed 18 results 19,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,4,atletico-argentino-tres-lomas-ar-unresolved,10,2,2,6,12,16,6,table of first-stage/Buenos Aires/zona-c,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,5,estudiantes-unidos-pehuajo-ar-unresolved,10,2,2,6,11,17,6,table of first-stage/Buenos Aires/zona-c,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,6,independiente-san-jose-ar-unresolved,10,1,4,5,5,19,6,table of first-stage/Buenos Aires/zona-c,SRC:https://www.rsssf.org/tablesa/argint87.html

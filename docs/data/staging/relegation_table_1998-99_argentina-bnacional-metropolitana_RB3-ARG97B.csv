@@ -1,0 +1,18 @@
+season,pos,club_id,pts_1996-97,pts_1997-98,pts_1998-99,pts_total,matches_played,average,status,source,average_computed
+1998-99,1,chacarita-juniors,22,49,63,134,78,1.717,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.7179
+1998-99,2,banfield-athletic-club,,62,43,105,62,1.693,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.6935
+1998-99,3,all-boys,24,46,51,121,78,1.551,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.5513
+1998-99,4,quilmes-cricket-club,25,48,47,120,78,1.538,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.5385
+1998-99,5,arsenal-de-sarandi,16,46,57,119,78,1.525,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.5256
+1998-99,6,central-cordoba-rosario,23,48,43,114,78,1.461,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.4615
+1998-99,7,club-atletico-san-miguel,,45,43,88,62,1.419,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.4194
+1998-99,8,nueva-chicago,26,40,44,110,78,1.410,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.4103
+1998-99,9,club-el-porvenir,,,45,45,32,1.406,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.4062
+1998-99,10,defensa-y-justicia,,42,44,86,62,1.387,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.3871
+1998-99,11,club-atletico-los-andes,30,48,28,106,78,1.354,"printed average 1.354, computed 1.3590; kept as printed",SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.3590
+1998-99,12,deportivo-espanol-buenos-aires,,,43,43,32,1.343,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.3438
+1998-99,13,club-atletico-tigre,,,43,43,32,1.343,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.3438
+1998-99,14,club-almagro,27,22,36,85,78,1.089,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.0897
+1998-99,15,club-deportivo-moron,27,30,28,85,78,1.089,,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.0897
+1998-99,16,club-atletico-atlanta,22,27,35,84,78,1.076,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-99.html,1.0769
+1998-99,17,estudiantes-buenos-aires,10,45,21,76,78,0.974,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-99.html,0.9744

@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2010-05-19,all-boys,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg2010.html,,promotion-relegation-playoff,first-leg,
+2010-05-19,club-atletico-de-rafaela,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg2010.html,,promotion-relegation-playoff,first-leg,
+2010-05-23,rosario-central,all-boys,0,3,,SRC:https://www.rsssf.org/tablesa/arg2010.html,,promotion-relegation-playoff,second-leg,"printed outcome line: NB: All Boys promoted, Rosario Central relegated"
+2010-05-23,gimnasia-y-esgrima-la-plata,club-atletico-de-rafaela,3,1,,SRC:https://www.rsssf.org/tablesa/arg2010.html,,promotion-relegation-playoff,second-leg,"printed outcome line: NB: All Boys promoted, Rosario Central relegated"

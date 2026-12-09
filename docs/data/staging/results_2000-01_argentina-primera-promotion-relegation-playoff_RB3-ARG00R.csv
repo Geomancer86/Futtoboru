@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2001-06-13,quilmes-cricket-club,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,promotion-relegation-playoff,first-leg,scorers as printed: Alayes
+2001-06-13,instituto-atletico-central-cordoba,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,promotion-relegation-playoff,first-leg,
+2001-06-16,club-atletico-belgrano,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,promotion-relegation-playoff,second-leg,printed: Agg: 1-1 - Belgrano (Córdoba) qualified as First Level team; printed in capitals (the side that went through): BELGRANO CBA; scorers as printed: Mugnaini
+2001-06-16,argentinos-juniors,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,promotion-relegation-playoff,second-leg,printed: Agg: 1-1 - Argentinos Juniors qualified as First Level team; printed in capitals (the side that went through): ARGENTINOS JRS; scorers as printed: Zagharián - Sánchez

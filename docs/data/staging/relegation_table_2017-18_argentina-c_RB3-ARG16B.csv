@@ -1,0 +1,21 @@
+season,pos,club_id,pts_2015,pts_2016,pts_2016-17,pts_2017-18,pts_total,matches_played,average,status,source,average_computed,printed_matches,goal_average,note
+2017-18,1,argentino-de-quilmes,53,28,58,72,211,133,1.586,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.5865,38+19+38+38,,
+2017-18,2,club-atletico-defensores-unidos,45,19,71,76,211,133,1.586,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.5865,38+19+38+38,,
+2017-18,3,leandro-n-alem-1965,,,,57,57,38,1.500,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.5000,0+0+0+38,,
+2017-18,4,lujan-1965,57,25,50,64,196,133,1.473,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.4737,38+19+38+38,,
+2017-18,5,central-cordoba-rosario,60,16,45,73,194,133,1.458,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.4586,38+19+38+38,,
+2017-18,6,jj-urquiza-1965,52,37,44,60,193,133,1.451,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.4511,38+19+38+38,,
+2017-18,7,deportivo-merlo-ar-unresolved,,25,53,53,131,95,1.378,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.3789,0+19+38+38,,
+2017-18,8,deportivo-laferrere-ar-unresolved,63,33,38,49,183,133,1.375,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.3759,38+19+38+38,,
+2017-18,9,ituzaingo-1965,,,,52,52,38,1.368,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.3684,0+0+0+38,,
+2017-18,10,canuelas-ar-unresolved,47,19,63,52,181,133,1.360,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.3609,38+19+38+38,,
+2017-18,11,excursionistas-buenos-aires,48,41,,38,127,95,1.336,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.3368,38+19+0+38,,
+2017-18,12,sportivo-italiano-ar-unresolved,,39,48,37,124,95,1.305,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.3053,0+19+38+38,,
+2017-18,13,club-atletico-ferrocarril-midland,47,17,56,53,173,133,1.300,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.3008,38+19+38+38,,
+2017-18,14,san-martin-de-burzaco-ar-unresolved,48,35,39,48,170,133,1.278,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.2782,38+19+38+38,,
+2017-18,15,deportivo-armenio-ar-unresolved,,,51,44,95,76,1.250,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.2500,0+0+38+38,,
+2017-18,16,club-el-porvenir,,,52,43,95,76,1.250,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.2500,0+0+38+38,,
+2017-18,17,berazategui-ar-unresolved,54,36,34,40,164,133,1.233,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.2331,38+19+38+38,,
+2017-18,18,sportivo-barracas,,24,60,32,116,95,1.221,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.2211,0+19+38+38,,
+2017-18,19,sportivo-dock-sud,0,19,38,40,155,133,1.165,,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.1654,38+19+38+38,,printed total 155 != sum of the printed columns 97
+2017-18,20,defensores-de-cambaceres-1965,0,22,48,46,150,133,1.127,Relegation,SRC:https://www.rsssf.org/tablesa/arg2018.html,1.1278,38+19+38+38,,printed total 150 != sum of the printed columns 116

@@ -1,0 +1,16 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1999-2000,1,fenix-buenos-aires-1965,14,13,1,0,43,14,40,Clausura Champions,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,2,villa-san-carlos-ar-unresolved,14,8,5,1,31,13,29,,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,3,claypole-ar-unresolved,14,8,3,3,27,14,27,re-sum from printed results differs (G W D L GF GA P): 14-8-3-3-28-16-27; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,4,sportivo-barracas,14,6,5,3,27,24,23,re-sum from printed results differs (G W D L GF GA P): 14-6-5-3-28-25-23; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,5,central-ballester-ar-unresolved,14,7,1,6,23,18,22,,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,6,sacachispas-1965,14,6,4,4,19,15,22,,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,7,centro-espanol-villa-sarmiento-1965,14,7,1,6,21,25,22,,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,8,juventud-unida-san-miguel-1965,14,6,3,5,20,21,21,,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,9,club-atletico-acassuso,14,5,2,7,24,30,17,,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,10,lugano-ar-unresolved,14,4,2,8,19,28,14,,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,11,victoriano-arenas-1965,14,4,2,8,19,30,14,,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,12,atlas-ar-unresolved,14,3,4,7,22,32,13,,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,13,yupanqui-ar-unresolved,14,3,2,9,22,30,11,,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,14,puerto-nuevo-ar-unresolved,14,3,1,10,17,29,10,re-sum from printed results differs (G W D L GF GA P): 14-3-1-10-17-27-10; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg5-00.html
+1999-2000,15,muniz-ar-unresolved,14,2,4,8,13,25,10,,SRC:https://www.rsssf.org/tablesa/arg5-00.html

@@ -1,0 +1,10 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1976-12-14,boca-juniors,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg76.html,Racing Club,playoff-group-a,,
+1976-12-14,talleres-cordoba,newells-old-boys,3,1,,SRC:https://www.rsssf.org/tablesa/arg76.html,,playoff-group-d,,aet
+1976-12-16,boca-juniors,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg76.html,Racing Club,quarterfinal,,
+1976-12-16,club-atletico-huracan,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg76.html,Boca Juniors,quarterfinal,,
+1976-12-16,river-plate-buenos-aires,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg76.html,Huracán (Buenos Aires),quarterfinal,,
+1976-12-16,talleres-cordoba,club-atletico-union-santa-fe,4,0,,SRC:https://www.rsssf.org/tablesa/arg76.html,Instituto,quarterfinal,,
+1976-12-19,boca-juniors,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg76.html,Independiente (Avellaneda),semifinal,,
+1976-12-19,river-plate-buenos-aires,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg76.html,Boca Juniors,semifinal,,
+1976-12-22,boca-juniors,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg76.html,Racing Club,final,,

@@ -1,0 +1,10 @@
+season,movement,club_id,club_printed,from_level,to_level,note,source
+2011-12,promoted,villa-dalmine,Villa Dálmine,C,BM,"infobox ascendidos and text: champion, the only direct promotion (a row of year Y = moves played from Y+1)",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina)
+2011-12,promoted,central-cordoba-rosario,Central Córdoba (R),C,BM,won the Torneo reducido and the promotion tie against Sportivo Italiano (3-1 on aggregate),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina)
+2011-12,relegated,sportivo-italiano-ar-unresolved,Sportivo Italiano,BM,C,"penultimate of the Primera B promedios, lost the promotion tie to Central Córdoba (R) (3-1 on aggregate)",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina)
+2011-12,relegated,leandro-n-alem-1965,Leandro N. Alem,C,D,last of the promedios table (infobox descendidos),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina)
+2011-12,stayed_after_playoff,lujan-1965,Luján,C,C,penultimate of the promedios; beat Argentino de Quilmes (Primera D reducido winner) 3-2 on aggregate and stayed in Primera C,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina)
+2011-12,stayed_after_playoff,deportivo-espanol-buenos-aires,Deportivo Español,C,C,"won the tie-break for the 18th place (1-0 v Luján, 30 May) and kept the category",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_C_2011-12_(Argentina)
+2011-12,promoted,fenix-buenos-aires-1965,Fénix,D,C,"champion, direct promotion (infobox ascendidos)",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12
+2011-12,stayed_after_playoff,argentino-de-quilmes,Argentino de Quilmes,D,D,"won the Primera D Torneo reducido, lost the promotion tie to Luján 2-3 on aggregate",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12
+2011-12,disjoined,sportivo-barracas,Sportivo Barracas,D,,"last of the promedios (infobox descendidos): ""Desafiliado por una temporada"" (disaffiliated for one season)",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12

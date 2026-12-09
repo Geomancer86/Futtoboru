@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2002-03,1,river-plate-buenos-aires,38,24,7,7,78,41,79,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,2,boca-juniors,38,24,7,7,68,38,79,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,3,velez-sarsfield,38,20,6,12,50,31,66,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,4,rosario-central,38,17,11,10,76,52,62,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,5,club-atletico-independiente,38,17,10,11,61,44,61,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,6,colon-santa-fe,38,14,15,9,45,40,57,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,7,san-lorenzo-de-almagro,38,15,11,12,55,53,56,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,8,racing-club-avellaneda,38,14,11,13,54,52,53,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,9,club-atletico-lanus,38,13,12,13,48,53,51,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,10,club-atletico-olimpo,38,14,9,15,42,47,51,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,11,arsenal-de-sarandi,38,11,16,11,41,38,49,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,12,newells-old-boys,38,12,13,13,44,48,49,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,13,banfield-athletic-club,38,12,12,14,39,37,48,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,14,gimnasia-y-esgrima-la-plata,38,11,13,14,39,50,46,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,15,talleres-cordoba,38,10,14,14,46,53,44,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,16,estudiantes-la-plata,38,11,10,17,45,54,43,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,17,nueva-chicago,38,10,11,17,48,61,41,"check: Apertura + Clausura staged rows give 38/10/11/17/49/62/41 (played/won/drawn/lost/gf/ga/points), printed 38/10/11/17/48/61/41",SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,18,chacarita-juniors,38,11,8,19,30,45,41,,SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,19,club-atletico-union-santa-fe,38,10,10,17,44,57,40,"check: Apertura + Clausura staged rows give 38/10/10/18/44/57/40 (played/won/drawn/lost/gf/ga/points), printed 38/10/10/17/44/57/40",SRC:https://www.rsssf.org/tablesa/arg03.html
+2002-03,20,club-atletico-huracan,38,3,8,27,29,88,17,,SRC:https://www.rsssf.org/tablesa/arg03.html

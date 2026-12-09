@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1987-88,1,newells-old-boys,38,21,13,4,68,22,55,Champion (printed; title won in round 36 v Independiente 6-1); Libertadores 1988; printed city: Rosario,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,2,san-lorenzo-de-almagro,38,16,17,5,49,28,49,printed note: Position 2 to 8: Liguilla Pre-Libertadores tournament; printed city: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,3,racing-club-avellaneda,38,15,18,5,51,33,48,printed city: Avellaneda,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,4,river-plate-buenos-aires,38,17,12,9,51,40,46,printed city: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,5,gimnasia-y-esgrima-la-plata,38,11,21,6,44,36,43,printed city: La Plata,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,6,velez-sarsfield,38,14,13,11,51,41,41,printed city: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,7,rosario-central,38,12,16,10,53,41,40,"printed note: Position 8 was defined by goal difference: Rosario Central 12, Argentinos Juniors 5, Deportivo Espanol 2; printed city: Rosario",SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,7,argentinos-juniors,38,15,10,13,49,44,40,"printed note: Position 8 was defined by goal difference: Rosario Central 12, Argentinos Juniors 5, Deportivo Espanol 2; printed city: Buenos Aires; position number not printed (tied on points with the row above)",SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,7,deportivo-espanol-buenos-aires,38,11,18,9,49,47,40,"printed note: Position 8 was defined by goal difference: Rosario Central 12, Argentinos Juniors 5, Deportivo Espanol 2; printed city: Buenos Aires; position number not printed (tied on points with the row above)",SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,10,platense,38,12,14,12,42,45,38,printed city: Vicente López,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,11,club-atletico-independiente,38,12,13,13,37,44,37,printed city: Avellaneda,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,12,boca-juniors,38,12,11,15,40,55,35,printed city: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,13,deportivo-armenio-ar-unresolved,38,8,18,12,37,45,34,printed city: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,14,ferro-carril-oeste,38,7,19,12,27,35,33,printed city: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,14,instituto-atletico-central-cordoba,38,10,15,13,43,53,33,"printed city: Córdoba; 2 points deducted, as the page notes print (""Instituto: 2 points deducted""); results give 35, printed 33; the unplayed Instituto v San Lorenzo is counted as an awarded 0-1 loss; position number not printed (tied on points with the row above)",SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,16,estudiantes-la-plata,38,6,20,12,31,43,32,printed city: La Plata,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,17,racing-cordoba-1965,38,10,11,17,31,44,31,in the relegation averages (see relegation_table); printed city: Córdoba,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,18,club-atletico-union-santa-fe,38,8,12,18,39,52,28,in the relegation averages (see relegation_table); printed city: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,18,banfield-athletic-club,38,7,14,17,36,56,28,in the relegation averages (see relegation_table); printed city: Banfield; position number not printed (tied on points with the row above),SRC:https://www.rsssf.org/tablesa/arg88.html
+1987-88,20,talleres-cordoba,38,6,15,17,40,64,27,printed city: Córdoba,SRC:https://www.rsssf.org/tablesa/arg88.html

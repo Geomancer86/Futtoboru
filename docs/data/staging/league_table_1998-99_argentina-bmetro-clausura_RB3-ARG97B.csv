@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1998-99,1,argentino-de-rosario-ar-unresolved,17,11,3,3,31,16,36,Clausura Champions,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,2,club-atletico-defensores-de-belgrano,17,9,5,3,22,11,32,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,3,brown-de-adrogue-1965,17,8,6,3,28,19,30,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,4,club-atletico-sarmiento-junin,17,8,4,5,21,16,28,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,5,club-atletico-temperley,17,8,3,6,27,23,27,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,6,club-tristan-suarez,17,6,7,4,18,15,25,re-sum from printed results differs (G W D L GF GA P): 17-6-7-4-19-15-25; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,7,general-lamadrid-1965,17,6,6,5,21,19,24,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,8,club-almirante-brown,17,6,5,6,17,19,23,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,9,leandro-n-alem-1965,17,5,7,5,20,21,22,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,10,sportivo-dock-sud,17,5,6,6,15,20,21,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,11,talleres-remedios-de-escalada,17,4,8,5,18,19,20,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,12,club-atletico-san-telmo,17,5,5,7,17,23,20,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,13,deportivo-italiano-buenos-aires,17,5,4,8,24,19,19,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,14,flandria-1965,17,4,7,6,17,18,19,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,15,deportivo-armenio-ar-unresolved,17,4,6,7,23,27,18,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,16,argentino-de-quilmes,17,5,2,10,14,26,17,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,17,berazategui-ar-unresolved,17,4,5,8,24,37,17,,SRC:https://www.rsssf.org/tablesa/arg3-99.html
+1998-99,18,deportivo-laferrere-ar-unresolved,17,2,7,8,24,34,13,,SRC:https://www.rsssf.org/tablesa/arg3-99.html

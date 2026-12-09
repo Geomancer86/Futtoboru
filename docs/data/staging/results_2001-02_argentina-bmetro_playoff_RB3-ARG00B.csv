@@ -1,0 +1,19 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2002-06-04,all-boys,brown-de-adrogue-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r1-leg1,
+2002-06-04,flandria-1965,deportivo-italiano-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r1-leg1,
+2002-06-04,club-almirante-brown,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r1-leg1,
+2002-06-05,club-deportivo-moron,estudiantes-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r1-leg1,
+2002-06-08,brown-de-adrogue-1965,all-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r1-leg2,printed: [Abandoned 2-0 at 88' because of incidents. Score allowed to stand]; printed in capitals (the side that went through): BROWN (ADROGUÉ)
+2002-06-08,deportivo-italiano-buenos-aires,flandria-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r1-leg2,printed in capitals (the side that went through): SPORTIVO ITALIANO
+2002-06-08,deportivo-armenio-ar-unresolved,club-almirante-brown,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r1-leg2,printed: [Agg: 0-0 - Deportivo Armenio qualified on better record]; printed in capitals (the side that went through): DEPORTIVO ARMENIO
+2002-06-09,estudiantes-buenos-aires,club-deportivo-moron,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r1-leg2,printed: [Agg: 3-3 - Estudiantes (BA) qualified on better record]; printed in capitals (the side that went through): ESTUDIANTES (BA)
+2002-06-12,brown-de-adrogue-1965,deportivo-italiano-buenos-aires,3,3,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r2-leg1,
+2002-06-13,deportivo-armenio-ar-unresolved,estudiantes-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r2-leg1,
+2002-06-15,deportivo-italiano-buenos-aires,brown-de-adrogue-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r2-leg2,printed in capitals (the side that went through): BROWN (ADROGUÉ)
+2002-06-16,estudiantes-buenos-aires,deportivo-armenio-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,r2-leg2,printed in capitals (the side that went through): ESTUDIANTES (BA)
+2002-06-19,brown-de-adrogue-1965,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,sf-leg1,
+2002-06-19,estudiantes-buenos-aires,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,sf-leg1,
+2002-06-22,ferro-carril-oeste,brown-de-adrogue-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,sf-leg2,printed: [Agg: 1-1 - Ferro Carril Oeste qualified on better record]; printed in capitals (the side that went through): FERRO CARRIL OESTE
+2002-06-22,deportivo-espanol-buenos-aires,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,sf-leg2,printed: [Agg: 0-0 - Deportivo Español qualified on better record]; printed in capitals (the side that went through): DEPORTIVO ESPAÑOL
+2002-06-29,deportivo-espanol-buenos-aires,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,final-leg1,
+2002-07-06,ferro-carril-oeste,deportivo-espanol-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-02.html,,promotion-playoff,final-leg2,printed: [Agg: 2-3]; printed in capitals (the side that went through): DEPORTIVO ESPAÑOL

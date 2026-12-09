@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1969,1,banfield-athletic-club,3,2,0,1,5,2,4,1st level; Reclasificatorio A 1969 second step,SRC:https://www.rsssf.org/tablesa/arg69.html
+1969,2,club-deportivo-moron,3,1,1,1,4,5,3,Relegated; Reclasificatorio A 1969 second step,SRC:https://www.rsssf.org/tablesa/arg69.html
+1969,3,ferro-carril-oeste,3,1,1,1,4,5,3,2nd level; Reclasificatorio A 1969 second step,SRC:https://www.rsssf.org/tablesa/arg69.html
+1969,4,club-atletico-san-telmo,3,1,0,2,4,5,2,2nd level; Reclasificatorio A 1969 second step,SRC:https://www.rsssf.org/tablesa/arg69.html

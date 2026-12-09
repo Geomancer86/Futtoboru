@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1974-12-26,san-lorenzo-de-almagro,rosario-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg74.html,Racing Club,reducido,1,
+1974-12-28,newells-old-boys,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg74.html,Rosario Central,reducido,2,
+1974-12-30,rosario-central,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg74.html,,reducido,3,

@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1982,1,ferro-carril-oeste,16,13,3,0,39,9,29,"Qualified; Nacional 1982 Group B; printed note: Second place defined by goal difference: Unión (Sta.Fe) 20, Independiente 8.",SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,2,club-atletico-union-santa-fe,16,8,7,1,29,9,23,"Qualified; Nacional 1982 Group B; printed note: Second place defined by goal difference: Unión (Sta.Fe) 20, Independiente 8.",SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,3,club-atletico-independiente,16,9,5,2,27,19,23,"Nacional 1982 Group B; printed note: Second place defined by goal difference: Unión (Sta.Fe) 20, Independiente 8.",SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,4,argentinos-juniors,16,5,7,4,20,22,17,"Nacional 1982 Group B; printed note: Second place defined by goal difference: Unión (Sta.Fe) 20, Independiente 8.",SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,5,atletico-concepcion-tucuman-ar-unresolved,16,4,3,9,19,26,11,"Nacional 1982 Group B; printed note: Second place defined by goal difference: Unión (Sta.Fe) 20, Independiente 8.",SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,6,san-lorenzo-mar-del-plata-1965,16,3,4,9,24,33,10,"Nacional 1982 Group B; printed note: Second place defined by goal difference: Unión (Sta.Fe) 20, Independiente 8.",SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,7,union-san-vicente-cordoba-ar-unresolved,16,1,7,8,19,32,9,"Nacional 1982 Group B; printed note: Second place defined by goal difference: Unión (Sta.Fe) 20, Independiente 8.",SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,8,estudiantes-santiago-del-estero-ar-unresolved,16,1,2,13,13,41,4,"Nacional 1982 Group B; printed note: Second place defined by goal difference: Unión (Sta.Fe) 20, Independiente 8.",SRC:https://www.rsssf.org/tablesa/arg82.html

@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2002-03,1,club-atletico-de-rafaela,38,22,11,5,63,42,77,Promoted to First Level,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,2,argentinos-juniors,38,21,11,6,59,26,74,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,3,quilmes-cricket-club,38,17,13,8,62,40,64,Second Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,4,club-atletico-san-martin-mendoza,38,17,11,10,51,36,62,Third Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,5,instituto-atletico-central-cordoba,38,15,15,8,49,37,60,re-sum from printed results differs (G W D L GF GA P): 38-15-15-8-51-38-60; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,6,club-almagro,38,15,14,9,50,45,59,,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,7,godoy-cruz-antonio-tomba,38,16,10,12,61,47,58,,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,8,huracan-tres-arroyos-ar-unresolved,38,16,7,15,56,46,55,re-sum from printed results differs (G W D L GF GA P): 38-16-7-15-56-47-55; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,9,defensa-y-justicia,38,15,10,13,46,43,55,re-sum from printed results differs (G W D L GF GA P): 38-15-10-13-47-42-55; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,10,juventud-antoniana-salta,38,14,11,13,36,40,53,re-sum from printed results differs (G W D L GF GA P): 38-14-11-13-35-39-53; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,11,club-atletico-belgrano,38,13,13,12,41,40,52,,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,12,club-atletico-defensores-de-belgrano,38,13,10,15,44,43,49,,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,13,gimnasia-y-esgrima-de-jujuy,38,13,9,16,42,47,48,,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,14,club-atletico-los-andes,38,10,15,13,50,58,45,re-sum from printed results differs (G W D L GF GA P): 38-10-15-13-49-57-45; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,15,comision-actividades-infantiles-ar-unresolved,38,13,6,19,40,60,45,,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,16,club-el-porvenir,38,10,12,16,38,50,42,,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,17,club-atletico-san-martin-san-juan,38,8,12,18,35,48,36,re-sum from printed results differs (G W D L GF GA P): 37-8-12-17-35-47-36; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,18,gimnasia-y-esgrima-concepcion-del-uruguay,38,7,12,19,51,72,33,,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,19,almirante-brown-arrecifes-ar-unresolved,38,9,6,23,42,72,33,,SRC:https://www.rsssf.org/tablesa/arg2-03.html
+2002-03,20,deportivo-espanol-buenos-aires,38,7,10,21,37,63,31,,SRC:https://www.rsssf.org/tablesa/arg2-03.html

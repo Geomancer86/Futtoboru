@@ -30,3 +30,8 @@ Not found (3 requests). Sources only give Sam Longson chairman from 3 Dec 1965 (
 
 ## Method note
 Per-club "1965-66 X season" Wikipedia pages carry a Chairman infobox field for some clubs: cheap, one fetch each, but terms are not printed. thecityground.com and toffeeweb.com have real tables. One slip: two season-page fetches (Blackpool, Nottingham Forest) were sent in the same step instead of strictly one at a time. No Wikidata, no curl.
+
+## Fold (RP-H06B, 2026-12-08)
+- `incoming/RP-H06B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/chairmen_1965_66_RP-H06B.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

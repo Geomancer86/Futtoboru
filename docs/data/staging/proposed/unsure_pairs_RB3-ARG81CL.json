@@ -1,0 +1,83 @@
+{
+  "batch": "RB3-ARG81CL",
+  "pairs": [
+    {
+      "a": "sarmiento-santiago-del-estero",
+      "b": "Club Atlético Sarmiento (La Banda) (es Wikipedia)",
+      "question": "Is the 1983 Regional entry \"Sarmiento (Santiago del Estero)\" the club of La Banda?",
+      "evidence": "Only a Santiago del Estero province/city bracket is printed; La Banda is the neighbouring city and its Sarmiento is the best-known Sarmiento of the Liga Santiagueña. Taken as unverified."
+    },
+    {
+      "a": "el-progreso-mercedes",
+      "b": "Club Mercedes (Buenos Aires)",
+      "question": "Is \"El Progreso (Mercedes)\" (RSSSF 1982) the same club as \"Mercedes del Progreso\" / Club Mercedes?",
+      "evidence": "es Wikipedia 1982 table links \"Mercedes del Progreso\" to Club Mercedes (1875); RSSSF prints a different name. Left a stub."
+    },
+    {
+      "a": "aeronautico-sarmiento-bell-ville",
+      "b": "leones-bell-ville",
+      "question": "Are \"Aeronáutico Sarmiento (Bell Ville)\" (1982) and \"Leones (Bell Ville)\" (1981) the same club?",
+      "evidence": "Both come from the town of Leones and the Liga de Bell Ville, but es Wikipedia links the 1981 \"Leones\" to Biblioteca y Talleres (Leones), a different institution from Aeronáutico Biblioteca y Mutual Sarmiento."
+    },
+    {
+      "a": "americo-tesorieri-catamarca",
+      "b": "Club Atlético Américo Tesorieri (La Rioja city, es Wikipedia)",
+      "question": "Which Américo Tesorieri played the 1981 Regional?",
+      "evidence": "The 1981 es Wikipedia table lists it under Catamarca (Liga Catamarqueña) but links the La Rioja club article; the Catamarca club (Club Deportivo Américo Tesorieri, 1933) was taken."
+    },
+    {
+      "a": "el-linqueno-junin",
+      "b": "Club Atlético El Linqueño (Lincoln, es Wikipedia)",
+      "question": "Is the 1983 \"El Linqueño\" of Junín or of Lincoln?",
+      "evidence": "es Wikipedia 1983 table says Junín, the club article says Lincoln (and Rivadavia of Lincoln also played 1984). Left a stub under Junín."
+    },
+    {
+      "a": "defensores-unidos-san-pedro",
+      "b": "Club Atlético Defensores Unidos (Zárate)",
+      "question": "Is Defensores Unidos (San Pedro) the Zárate club?",
+      "evidence": "The es Wikipedia 1982 table links the San Pedro entry to the Zárate article; different towns and leagues. Left a stub."
+    },
+    {
+      "a": "sportivo-pampa-roque-saenz-pena",
+      "b": "sportivo-roque-saenz-pena-chaco (RB3-ARG77CL)",
+      "question": "Same club as \"Sportivo Roque Sáenz Peña\"?",
+      "evidence": "Same town and \"Sportivo\", but the 1984 name carries \"Pampa\"; not folded."
+    },
+    {
+      "a": "union-deportiva-roque-saenz-pena",
+      "b": "union-roque-saenz-pena (RB3-ARG73CL) / union-pampa-alegria-roque-saenz-pena (RB3-ARG77CL)",
+      "question": "Which of the Roque Sáenz Peña Unión clubs is \"Unión Deportiva (RSP)\" of 1983?",
+      "evidence": "Name only; not folded."
+    },
+    {
+      "a": "cultural-serrano-laboulaye",
+      "b": "deportes-serrano-laboulaye (RB3-ARG77CL)",
+      "question": "Cultural Serrano vs Deportes Serrano (Laboulaye): one club?",
+      "evidence": "Same town and \"Serrano\" (Sierra district of Laboulaye); names differ; not folded."
+    },
+    {
+      "a": "atletico-chabas-casilda",
+      "b": "huracan-de-chabas-casilda (RB3-ARG77CL)",
+      "question": "Two clubs of Chabás?",
+      "evidence": "Both are Liga Casildense clubs from Chabás; names differ; kept apart."
+    },
+    {
+      "a": "san-lorenzo-general-madariaga",
+      "b": "San Lorenzo de Villa Gesell (es Wikipedia 1982 table, Liga Madariaguense)",
+      "question": "Is \"San Lorenzo (General Madariaga)\" the San Lorenzo of Villa Gesell?",
+      "evidence": "The 1982 es Wikipedia table lists \"San Lorenzo de Villa Gesell\" in the Liga Madariaguense (red link); RSSSF prints General Madariaga (league seat). Probable but not folded; stub."
+    },
+    {
+      "a": "independiente-hipolito-yrigoyen",
+      "b": "independiente-el-bermejo (RB3-ARG77CL, province Mendoza)",
+      "question": "Same club, and is the ARG77CL province wrong?",
+      "evidence": "See the fold note: El Bermejo is the Salta league of Tabacal; folded as probable. PM: the ARG77CL province \"Mendoza\" should be checked."
+    },
+    {
+      "a": "atletico-concepcion-tucuman / concepcion-tucuman",
+      "b": "carried over from RB3-ARG77CL",
+      "question": "The pair fix proposed in RB3-ARG81R: `concepcion-tucuman-ar-unresolved` vs `atletico-concepcion-tucuman-ar-unresolved`.",
+      "evidence": "Already folded by RB3-ARG77CL (probable); 81R uses only the Atlético Concepción id, which is taken over here."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+season,pos,club_id,pts_2000-01,pts_2001-02,pts_2002-03,pts_total,matches_played,average,status,source,average_computed
+2002-03,1,argentinos-juniors,,,74,74,38,1.947,,SRC:https://www.rsssf.org/tablesa/arg2-03.html,1.9474
+2002-03,2,quilmes-cricket-club,50,65,64,179,100,1.790,,SRC:https://www.rsssf.org/tablesa/arg2-03.html,1.7900
+2002-03,3,defensa-y-justicia,29,57,55,141,100,1.410,,SRC:https://www.rsssf.org/tablesa/arg2-03.html,1.4100
+2002-03,4,club-atletico-defensores-de-belgrano,,56,49,105,76,1.381,,SRC:https://www.rsssf.org/tablesa/arg2-03.html,1.3816
+2002-03,5,club-almagro,,40,59,99,76,1.302,,SRC:https://www.rsssf.org/tablesa/arg2-03.html,1.3026
+2002-03,6,club-atletico-los-andes,,49,45,94,76,1.236,,SRC:https://www.rsssf.org/tablesa/arg2-03.html,1.2368
+2002-03,7,club-el-porvenir,19,59,42,120,100,1.200,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg2-03.html,1.2000
+2002-03,8,deportivo-espanol-buenos-aires,,,31,31,38,0.815,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-03.html,0.8158

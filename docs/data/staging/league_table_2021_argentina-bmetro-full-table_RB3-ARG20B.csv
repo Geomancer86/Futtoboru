@@ -1,0 +1,18 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2021,1,club-atletico-colegiales-argentina,38,21,6,11,54,33,69,"headquarters printed: Florida Oeste, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,2,flandria-1965,34,19,7,8,56,28,64,"headquarters printed: José María Jáuregui, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,3,sacachispas-1965,37,16,15,6,46,32,63,"headquarters printed: Villa Soldati, C",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,4,jj-urquiza-1965,35,17,6,12,49,42,57,"headquarters printed: Caseros, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,5,club-atletico-los-andes,35,13,14,8,36,21,53,"headquarters printed: Lomas de Zamora, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,6,talleres-remedios-de-escalada,36,12,15,9,44,37,51,"headquarters printed: Remedios de Escalada, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,7,comunicaciones-buenos-aires-1965,36,14,8,14,50,49,50,"headquarters printed: Agronomía, C",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,8,club-atletico-acassuso,33,12,13,8,39,30,49,"headquarters printed: San Isidro, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,9,deportivo-merlo-ar-unresolved,33,12,10,11,43,39,46,"headquarters printed: Parque San Martín, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,10,club-atletico-defensores-unidos,33,12,10,11,34,40,46,"headquarters printed: Zárate, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,11,canuelas-ar-unresolved,35,11,10,14,42,43,43,"headquarters printed: Cañuelas, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,12,club-atletico-san-miguel,34,11,8,15,31,44,41,"headquarters printed: San Miguel, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,13,deportivo-armenio-ar-unresolved,34,10,10,14,25,35,40,"headquarters printed: San Nicolás, C",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,14,uai-urquiza-ar-unresolved,35,9,11,15,44,57,38,"headquarters printed: Constitución, C",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,15,villa-san-carlos-ar-unresolved,34,7,12,15,34,46,33,"headquarters printed: Berisso, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,16,argentino-de-quilmes,34,5,14,15,32,53,29,"headquarters printed: Quilmes, B",SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,17,fenix-buenos-aires-1965,34,3,13,18,29,59,22,"headquarters printed: Chacarita, C",SRC:https://www.rsssf.org/tablesa/arg2021.html

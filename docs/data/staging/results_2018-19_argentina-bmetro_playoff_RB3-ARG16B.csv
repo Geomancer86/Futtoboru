@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2019-05-25,club-atletico-colegiales-argentina,club-atletico-san-telmo,0,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Club Atlético Colegiales, Florida Oeste, B",reducido,semifinals-leg1,
+2019-05-28,all-boys,club-atletico-acassuso,1,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Islas Malvinas, Monte Castro, C",reducido,semifinals-leg1,
+2019-06-01,club-atletico-san-telmo,club-atletico-colegiales-argentina,1,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Dr. Osvaldo Francisco Baletto, Dock Sud, B",reducido,semifinals-leg2,
+2019-06-03,club-atletico-acassuso,all-boys,1,2,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"República de Italia, Ciudad Evita, B",reducido,semifinals-leg2,
+2019-06-09,all-boys,club-atletico-san-telmo,3,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Islas Malvinas, Monte Castro, C",reducido,final-leg1,
+2019-06-20,club-atletico-san-telmo,all-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg2019.html,"Dr. Osvaldo Francisco Baletto, Dock Sud, B",reducido,final-leg2,

@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1972,1,san-lorenzo-de-almagro,34,18,13,3,59,33,49,"Champion; Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,2,racing-club-avellaneda,34,14,15,5,56,44,43,"Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,3,club-atletico-huracan,34,14,12,8,66,49,40,"Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,4,river-plate-buenos-aires,34,15,10,9,64,52,40,"Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,5,velez-sarsfield,34,14,11,9,59,50,39,"Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,6,rosario-central,34,14,10,10,51,39,38,"Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,7,newells-old-boys,34,13,12,9,49,49,38,"Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,8,chacarita-juniors,34,13,11,10,46,41,37,"Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,9,boca-juniors,34,12,12,10,56,44,36,"Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,10,colon-santa-fe,34,14,8,12,51,52,36,"Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,11,club-atletico-independiente,34,12,11,11,47,48,35,"Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,12,argentinos-juniors,34,10,14,10,52,37,34,"Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,13,estudiantes-la-plata,34,14,5,15,40,52,33,"Qualification; Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,14,club-atletico-atlanta,34,12,7,15,43,54,31,"Qualification; Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,15,gimnasia-y-esgrima-la-plata,34,8,10,16,40,55,26,"Qualification; Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,16,ferro-carril-oeste,34,6,12,16,39,55,24,"Qualification; Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,17,club-atletico-lanus,34,3,6,25,35,71,12,"Qualification; Metropolitano 1972 (18 clubs, double round)",SRC:https://www.rsssf.org/tablesa/arg72.html
+1972,18,banfield-athletic-club,34,7,7,20,25,53,0,"Qualification; Metropolitano 1972 (18 clubs, double round); 21 points deducted per the RSSSF note (suspension; points printed after the deduction)",SRC:https://www.rsssf.org/tablesa/arg72.html

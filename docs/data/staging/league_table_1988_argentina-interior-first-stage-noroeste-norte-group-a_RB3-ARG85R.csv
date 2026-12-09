@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1988,1,atletico-ledesma-libertador-general-san-martin-ar-unresolved,6,5,0,1,12,4,10,printed: [Qualified]; table of first-stage/noroeste/Norte/group-a,SRC:https://www.rsssf.org/tablesa/argint88.html
+1988,2,club-atletico-central-norte-salta,6,4,1,1,10,5,9,printed: [Qualified]; table of first-stage/noroeste/Norte/group-a,SRC:https://www.rsssf.org/tablesa/argint88.html
+1988,3,juventud-antoniana-salta,6,2,1,3,12,9,5,table of first-stage/noroeste/Norte/group-a,SRC:https://www.rsssf.org/tablesa/argint88.html
+1988,4,almirante-brown-tucuman-ar-unresolved,6,0,0,6,5,21,0,table of first-stage/noroeste/Norte/group-a,SRC:https://www.rsssf.org/tablesa/argint88.html

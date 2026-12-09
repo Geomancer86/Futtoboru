@@ -1,0 +1,16 @@
+season,pos,club_id,pts_total,matches_played,average,status,source,average_computed
+1998-99,1,argentino-de-merlo-ar-unresolved,115,56,2.054,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,2.0536
+1998-99,2,fenix-buenos-aires-1965,57,28,2.035,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,2.0357
+1998-99,3,claypole-ar-unresolved,101,54,1.870,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,1.8704
+1998-99,4,sacachispas-1965,150,82,1.829,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,1.8293
+1998-99,5,villa-san-carlos-ar-unresolved,146,82,1.780,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,1.7805
+1998-99,6,victoriano-arenas-1965,135,82,1.646,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,1.6463
+1998-99,7,club-atletico-ferrocarril-midland,44,28,1.571,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,1.5714
+1998-99,8,puerto-nuevo-ar-unresolved,107,82,1.304,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,1.3049
+1998-99,9,yupanqui-ar-unresolved,98,82,1.195,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,1.1951
+1998-99,10,centro-espanol-villa-sarmiento-1965,90,82,1.097,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,1.0976
+1998-99,11,sportivo-barracas,90,82,1.097,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,1.0976
+1998-99,12,club-atletico-acassuso,87,82,1.060,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,1.0610
+1998-99,13,central-ballester-ar-unresolved,53,56,0.946,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,0.9464
+1998-99,14,muniz-ar-unresolved,72,82,0.878,,SRC:https://www.rsssf.org/tablesa/arg5-99.html,0.8780
+1998-99,15,ferrocarril-urquiza-ar-unresolved,49,56,0.875,Relegated,SRC:https://www.rsssf.org/tablesa/arg5-99.html,0.8750

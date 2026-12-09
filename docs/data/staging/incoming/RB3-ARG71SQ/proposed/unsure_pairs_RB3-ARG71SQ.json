@@ -1,0 +1,2627 @@
+[
+  {
+    "season": 1971,
+    "club": "club-atletico-atlanta",
+    "printed": "Rodolfo Gregorio VICENTE",
+    "id": "rodolfo-vicente-1946",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-atlanta",
+    "printed": "Juan GOMEZ VOGLINO",
+    "id": "juan-antonio-gomez-voglino-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-atlanta",
+    "printed": "Ernesto Enrique MASTRANGELO",
+    "id": "ernesto-mastrangelo-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "colon-santa-fe",
+    "printed": "Daniel Juan Tomás SILGUERO",
+    "id": "daniel-juan-tomas-silguero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "colon-santa-fe",
+    "printed": "Luis Antonio PULCINI",
+    "id": "luis-antonio-pulcini-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "colon-santa-fe",
+    "printed": "Humberto ZUCCARELLI",
+    "id": "humberto-zuccarelli-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "colon-santa-fe",
+    "printed": "Mario Alberto RODRIGUEZ",
+    "id": "mario-alberto-rodriguez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "colon-santa-fe",
+    "printed": "Alberto Pompeo TARDIVO",
+    "id": "alberto-tardivo-1946",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "colon-santa-fe",
+    "printed": "José Enrique OCAÑO",
+    "id": "jose-enrique-ocano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "colon-santa-fe",
+    "printed": "Carlos Luis ZIBECCHI",
+    "id": "carlos-luis-zibecchi-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "banfield-athletic-club",
+    "printed": "Abraham Jorge AMADO",
+    "id": "abraham-jorge-amado-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "banfield-athletic-club",
+    "printed": "Roberto Rodolfo AGUIRRE",
+    "id": "roberto-rodolfo-aguirre-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "banfield-athletic-club",
+    "printed": "Héctor Salvador MINNITI",
+    "id": "hector-salvador-minniti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "banfield-athletic-club",
+    "printed": "Roberto Juan MARTINEZ",
+    "id": "roberto-juan-martinez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "banfield-athletic-club",
+    "printed": "Horacio René IBAÑEZ",
+    "id": "horacio-rene-ibanez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "argentinos-juniors",
+    "printed": "Osvaldo Alberto SOSA",
+    "id": "osvaldo-sosa-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "argentinos-juniors",
+    "printed": "Felipe RIBAUDO",
+    "id": "felipe-ramon-ribaudo-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Néstor Aníbal SINATRA",
+    "id": "nestor-anibal-sinatra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Ángel Hugo BARGAS",
+    "id": "angel-bargas-1946-2",
+    "kind": "exact-prefix-multi(angel-bargas-1865,angel-bargas-1946-2)"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Ángel Alberto MARCOS",
+    "id": "angel-marcos-1943",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Horacio Ricardo NEUMANN",
+    "id": "horacio-neumann-1946",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Rodolfo Alfredo ORIFE",
+    "id": "rodolfo-orife-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "boca-juniors",
+    "printed": "Luis María ATELA",
+    "id": "luis-maria-atela-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "boca-juniors",
+    "printed": "Roberto Domingo ROGEL",
+    "id": "roberto-domingo-rogel-1944",
+    "kind": "exact-multi(roberto-domingo-rogel-1865-2,roberto-domingo-rogel-1944)"
+  },
+  {
+    "season": 1971,
+    "club": "boca-juniors",
+    "printed": "Antonio Roberto CABRERA",
+    "id": "antonio-roberto-cabrera-1943",
+    "kind": "exact-multi(antonio-roberto-cabrera-1865,antonio-roberto-cabrera-1943)"
+  },
+  {
+    "season": 1971,
+    "club": "boca-juniors",
+    "printed": "José Rubén PALACIOS",
+    "id": "jose-palacios-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "boca-juniors",
+    "printed": "Jorge Antonio COCH",
+    "id": "jorge-coch-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "newells-old-boys",
+    "printed": "Victor Hugo JARA",
+    "id": "victor-hugo-jara-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "newells-old-boys",
+    "printed": "Ramón CABRERO",
+    "id": "ramon-cabrero-1947",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Enrique Ernesto WOLFF",
+    "id": "enrique-wolff-1949",
+    "kind": "exact-prefix-multi(enrique-wolff-1949,enrique-wolff-1949-2)"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Nelson Pedro CHABAY",
+    "id": "nelson-chabay-1865",
+    "kind": "exact-prefix-multi(nelson-chabay-1865,nelson-chabay-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "José Luis LUNA",
+    "id": "jose-luis-luna-1940",
+    "kind": "probable-multi(jose-luis-luna-1865,jose-luis-luna-1865-2,jose-luis-luna-1940)"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Antonio Justo ALCIBAR",
+    "id": "antonio-justo-alcibar-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Mario Gabriel FLORES",
+    "id": "mario-gabriel-flores-1865",
+    "kind": "exact-multi(mario-gabriel-flores-1865,mario-gabriel-flores-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Mario Gabriel Flores",
+    "id": "mario-gabriel-flores-1865",
+    "kind": "mixed-case-print"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Ramón Alberto AGUIRRE SUAREZ",
+    "id": "ramon-aguirre-suarez-1944",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Oscar Miguel MALBERNAT",
+    "id": "oscar-malbernat-1944",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Juan Miguel ECHECOPAR",
+    "id": "juan-echecopar-1946",
+    "kind": "exact-prefix-multi(juan-echecopar-1865,juan-echecopar-1865-2,juan-echecopar-1946)"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Carlos Oscar PACHAME",
+    "id": "carlos-pachame-1944",
+    "kind": "exact-prefix-multi(carlos-pachame-1944,carlos-pachame-1944-2)"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Eduardo Raúl FLORES",
+    "id": "eduardo-flores-1944",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Rubén Délfor BEDOGNI",
+    "id": "ruben-bedogni-1944",
+    "kind": "exact-prefix-multi(ruben-bedogni-1944,ruben-bedogni-1944-2)"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "José Hugo MEDINA",
+    "id": "jose-hugo-medina-1945",
+    "kind": "exact-multi(jose-hugo-medina-1865,jose-hugo-medina-1945)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Alberto José POLETTI",
+    "id": "alberto-jose-poletti-1865",
+    "kind": "probable-multi(alberto-jose-poletti-1865,alberto-jose-poletti-1946)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Luis Salvador RASPO",
+    "id": "luis-salvador-raspo-1865",
+    "kind": "probable-multi(luis-salvador-raspo-1865,luis-salvador-raspo-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Alfio BASILE",
+    "id": "alfio-basile-1943",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Luis MAIDANA",
+    "id": "luis-maidana-u",
+    "kind": "probable-multi(luis-maidana-1865,luis-maidana-1934,luis-maidana-u)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Miguel Ángel BRINDISI",
+    "id": "miguel-angel-brindisi-1950",
+    "kind": "exact-multi(miguel-angel-brindisi-1950,miguel-angel-brindisi-1950-2)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Carlos Alberto BABINGTON",
+    "id": "carlos-babington-1949",
+    "kind": "exact-prefix-multi(carlos-babington-1949,carlos-babington-1949-2)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Hugo Ángel TEDESCO",
+    "id": "hugo-tedesco-1947",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Eduardo Antonio COMMISSO",
+    "id": "eduardo-commisso-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Ricardo Elbio PAVONI",
+    "id": "ricardo-pavoni-1943",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "José Omar PASTORIZA",
+    "id": "jose-pastoriza-1942",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Alejandro Estanislao SEMENEWICZ",
+    "id": "alejandro-semenewicz-1949",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Agustín Alberto BALBUENA",
+    "id": "agustin-balbuena-1945",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Enzo Enrique GENNONI",
+    "id": "enzo-enrique-gennoni-1943",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Eduardo Andrés MAGLIONI",
+    "id": "eduardo-maglioni-1946",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "José Jorge GONZALEZ",
+    "id": "jose-jorge-gonzalez-1944",
+    "kind": "exact-multi(jose-jorge-gonzalez-1865,jose-jorge-gonzalez-1865-2,jose-jorge-gonzalez-1944)"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "Alberto Luis FANESI",
+    "id": "alberto-fanesi-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "Ángel Antonio LANDUCCI",
+    "id": "angel-landucci-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "Alberto GOMEZ",
+    "id": "alberto-jesus-gomez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "Aldo Virgilio VILLAGRA",
+    "id": "aldo-virgilio-villagra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Daniel Germán ONEGA",
+    "id": "daniel-onega-1945",
+    "kind": "exact-prefix-multi(daniel-onega-1945,daniel-onega-1945-2)"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Héctor Raúl PIGNANI",
+    "id": "hector-raul-pignani-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Oscar MAS",
+    "id": "oscar-mas-1946",
+    "kind": "exact-multi(oscar-mas-1946,oscar-mas-1946-2)"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Carlos Alberto BULLA",
+    "id": "carlos-alberto-bulla-1943",
+    "kind": "probable-multi(carlos-alberto-bulla-1865,carlos-alberto-bulla-1943)"
+  },
+  {
+    "season": 1971,
+    "club": "platense",
+    "printed": "Enrique José TOPINI",
+    "id": "enrique-jose-topini-1938",
+    "kind": "exact-multi(enrique-jose-topini-1865,enrique-jose-topini-1938)"
+  },
+  {
+    "season": 1971,
+    "club": "platense",
+    "printed": "Jorge Héctor MIRANDA",
+    "id": "jorge-hector-miranda-1946",
+    "kind": "exact-multi(jorge-hector-miranda-1865-2,jorge-hector-miranda-1946)"
+  },
+  {
+    "season": 1971,
+    "club": "platense",
+    "printed": "Alberto Rubén GONZALEZ",
+    "id": "alberto-ruben-gonzalez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "velez-sarsfield",
+    "printed": "José Miguel MARIN",
+    "id": "jose-marin-u",
+    "kind": "exact-prefix-multi(jose-marin-1865,jose-marin-u)"
+  },
+  {
+    "season": 1971,
+    "club": "velez-sarsfield",
+    "printed": "Miguel Ángel COTTON",
+    "id": "miguel-angel-cotton-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-los-andes",
+    "printed": "Melchor SABELLA",
+    "id": "melchor-sabella-u",
+    "kind": "probable-multi(melchor-sabella-1865,melchor-sabella-u)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-los-andes",
+    "printed": "Ramón Antonio ECHENAUSI",
+    "id": "ramon-antonio-echenausi-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Alfredo Gualterio ORTIZ",
+    "id": "alfredo-gualterio-ortiz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Horacio Miguel DE FILIPPO",
+    "id": "horacio-miguel-de-filippo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Jorge DOMINGUEZ",
+    "id": "jorge-dominguez-u",
+    "kind": "probable-multi(jorge-dominguez-1865,jorge-dominguez-u)"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Luis Félix LEEB",
+    "id": "luis-felix-leeb-1865",
+    "kind": "probable-multi(luis-felix-leeb-1865,luis-felix-leeb-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Luis Félix Leeb",
+    "id": "luis-felix-leeb-1865",
+    "kind": "mixed-case-print"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Roberto Marcelo SALOMONE",
+    "id": "roberto-marcelo-salomone-1865",
+    "kind": "probable-multi(roberto-marcelo-salomone-1865,roberto-marcelo-salomone-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "colon-santa-fe",
+    "printed": "Carlos Alberto TRULLET",
+    "id": "carlos-alberto-trullet-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "José María MARTINEZ",
+    "id": "jose-maria-martinez-1947",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Ricardo Omar MONTIVERO",
+    "id": "ricardo-omar-montivero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "newells-old-boys",
+    "printed": "Ángel Manuel SILVA",
+    "id": "angel-manuel-silva-1942",
+    "kind": "probable-multi(angel-manuel-silva-1865,angel-manuel-silva-1942)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-los-andes",
+    "printed": "Horacio CIRRINCIONE",
+    "id": "horacio-cirrincione-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Juan Ramón VERON",
+    "id": "juan-ramon-veron-1944",
+    "kind": "exact-multi(juan-ramon-veron-1944,juan-ramon-veron-1944-2)"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Carlos José VEGLIO",
+    "id": "carlos-veglio-1946",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Pedro Alexi GONZALEZ",
+    "id": "pedro-alexi-gonzalez-1865",
+    "kind": "exact-multi(pedro-alexi-gonzalez-1865,pedro-alexi-gonzalez-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Pedro Alexi Gonzalez",
+    "id": "pedro-alexi-gonzalez-1865",
+    "kind": "mixed-case-print"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Rubén Hugo AYALA",
+    "id": "ruben-ayala-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Rodolfo José FISCHER",
+    "id": "rodolfo-fischer-1944",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Francisco Pedro Manuel SA",
+    "id": "francisco-sa-1945",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Antonio Roberto MOREYRA",
+    "id": "antonio-roberto-moreyra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Carlos Vicente SQUEO",
+    "id": "carlos-squeo-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Miguel Angel BRINDISI",
+    "id": "miguel-angel-brindisi-1950",
+    "kind": "exact-multi(miguel-angel-brindisi-1950,miguel-angel-brindisi-1950-2)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Juan SICILIANO",
+    "id": "juan-siciliano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Daniel Mario ROMEO",
+    "id": "daniel-romeo-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "colon-santa-fe",
+    "printed": "Rubén Antonio SACCONI",
+    "id": "ruben-antonio-sacconi-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "boca-juniors",
+    "printed": "Rubén José SUÑE",
+    "id": "ruben-sune-1947",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-los-andes",
+    "printed": "Marcos Ernesto COMINELLI",
+    "id": "marcos-ernesto-cominelli-1865",
+    "kind": "probable-multi(marcos-ernesto-cominelli-1865,marcos-ernesto-cominelli-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Miguel Ángel TOJO",
+    "id": "miguel-tojo-1943",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "velez-sarsfield",
+    "printed": "Miguel Ángel REGUERA",
+    "id": "miguel-angel-reguera-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "boca-juniors",
+    "printed": "Julio MELENDEZ",
+    "id": "julio-guillermo-melendez-1942",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "boca-juniors",
+    "printed": "Silvio MARZOLINI",
+    "id": "silvio-marzolini-1940",
+    "kind": "exact-multi(silvio-marzolini-1940,silvio-marzolini-1940-2)"
+  },
+  {
+    "season": 1971,
+    "club": "boca-juniors",
+    "printed": "Raúl Armando SAVOY",
+    "id": "raul-savoy-1940",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Roberto TELCH",
+    "id": "roberto-telch-1943",
+    "kind": "exact-multi(roberto-telch-1943,roberto-telch-1943-2)"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Raúl Eduardo FORTEIS",
+    "id": "raul-eduardo-forteis-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "argentinos-juniors",
+    "printed": "Alfredo Mariano GIRONACCI",
+    "id": "alfredo-mariano-gironacci-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "argentinos-juniors",
+    "printed": "Roberto Hugo MORCILLO",
+    "id": "roberto-hugo-morcillo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "argentinos-juniors",
+    "printed": "Rafael Domingo MORENO",
+    "id": "rafael-domingo-moreno-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Jorge WEBER",
+    "id": "jorge-weber-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Oscar Santos MAY",
+    "id": "oscar-santos-may-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "newells-old-boys",
+    "printed": "Juan Carlos GUZMAN",
+    "id": "juan-carlos-guzman-1941",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Carlos Ernesto ORIOLO",
+    "id": "carlos-ernesto-oriolo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "argentinos-juniors",
+    "printed": "Ángel NICIEZA",
+    "id": "angel-nicieza-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "Aurelio José PASCUTTINI",
+    "id": "aurelio-pascuttini-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "boca-juniors",
+    "printed": "Antonio ROMA",
+    "id": "antonio-roma-1932",
+    "kind": "exact-multi(antonio-roma-1932,antonio-roma-1932-2)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-atlanta",
+    "printed": "Santiago RICO",
+    "id": "santiago-rico-u",
+    "kind": "exact-multi(santiago-rico-1865,santiago-rico-u)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Daniel Buglione",
+    "id": "daniel-buglione-1865",
+    "kind": "mixed-case-print"
+  },
+  {
+    "season": 1971,
+    "club": "velez-sarsfield",
+    "printed": "Miguel Ángel PATIRE",
+    "id": "miguel-angel-patire-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Oscar Hugo ESCALANTE",
+    "id": "oscar-hugo-escalante-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Antonio Oscar LAGINESTRA",
+    "id": "antonio-oscar-laginestra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Narciso DOVAL",
+    "id": "narciso-doval-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Narciso Doval",
+    "id": "narciso-doval-1865",
+    "kind": "mixed-case-print"
+  },
+  {
+    "season": 1971,
+    "club": "colon-santa-fe",
+    "printed": "Héctor Daniel VELAZQUEZ",
+    "id": "hector-velazquez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Oscar PEZZANO",
+    "id": "oscar-pezzano-1949",
+    "kind": "exact-multi(oscar-pezzano-1865,oscar-pezzano-1949)"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Oscar Andrés AMARILLA",
+    "id": "oscar-andres-amarilla-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Hugo SPADARO",
+    "id": "hugo-spadaro-u",
+    "kind": "exact-multi(hugo-spadaro-1865,hugo-spadaro-1865-2,hugo-spadaro-u)"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Héctor Horacio SCOTTA",
+    "id": "hector-scotta-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Rodolfo Antonio FUCCENECO",
+    "id": "rodolfo-antonio-fucceneco-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Reynaldo AIMONETTI",
+    "id": "reynaldo-silvio-aimonetti-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "platense",
+    "printed": "Rafael Gerardo PETRIELLA",
+    "id": "rafael-gerardo-petriella-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "colon-santa-fe",
+    "printed": "Jorge Luis GROSSO",
+    "id": "jorge-luis-grosso-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Jorge Omar VAZQUEZ",
+    "id": "jorge-vazquez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "Ramón QUIROGA",
+    "id": "ramon-quiroga-1950",
+    "kind": "exact-multi(ramon-quiroga-1950,ramon-quiroga-1950-2)"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Osvaldo Agustín BATOCLETTI",
+    "id": "osvaldo-batocletti-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "Carlos Daniel AIMAR",
+    "id": "carlos-aimar-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-atlanta",
+    "printed": "Rodolfo JUAREZ",
+    "id": "rodolfo-alfredo-juarez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Ricardo PELLERANO",
+    "id": "ricardo-osvaldo-pellerano-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Héctor Ángel ARREGUI",
+    "id": "hector-arregui-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-atlanta",
+    "printed": "Osvaldo Miguel CERQUEIRO",
+    "id": "osvaldo-cerqueiro-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Hugo RIVERO",
+    "id": "hugo-rivero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Omar WEHBE",
+    "id": "omar-wehbe-1944",
+    "kind": "probable-multi(omar-wehbe-1865,omar-wehbe-1944)"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Norberto Osvaldo ALONSO",
+    "id": "norberto-alonso-1953",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Osvaldo LAMELZA",
+    "id": "osvaldo-jose-lamelza-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Carlos GARCIA CAMBON",
+    "id": "carlos-maria-garcia-cambon-1865-2",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "platense",
+    "printed": "José CAFARO",
+    "id": "jose-cafaro-1948",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Carlos José BARISIO",
+    "id": "carlos-barisio-1951",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Reinaldo Carlos MERLO",
+    "id": "reinaldo-merlo-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Oscar Alberto ORTIZ",
+    "id": "oscar-ortiz-1953",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "José LEONARDI",
+    "id": "jose-bernabe-leonardi-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-los-andes",
+    "printed": "Alfredo Salvador FRENER",
+    "id": "alfredo-salvador-frener-1865",
+    "kind": "exact-multi(alfredo-salvador-frener-1865,alfredo-salvador-frener-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-los-andes",
+    "printed": "Alfredo Salvador Frener",
+    "id": "alfredo-salvador-frener-1865",
+    "kind": "mixed-case-print"
+  },
+  {
+    "season": 1971,
+    "club": "newells-old-boys",
+    "printed": "Santiago José DEDE",
+    "id": "santiago-jose-dede-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Antonio ALCIBAR",
+    "id": "antonio-alcibar-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "platense",
+    "printed": "Rogelio RECABARREN",
+    "id": "rogelio-antonio-recabarren-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-belgrano",
+    "printed": "Juan Carlos HEREDIA",
+    "id": "juan-carlos-heredia-1922",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "huracan-comodoro-rivadavia",
+    "printed": "Juan Carlos RODRIGUEZ",
+    "id": "juan-carlos-rodriguez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "huracan-comodoro-rivadavia",
+    "printed": "Alfredo PEREZ",
+    "id": "alfredo-perez-1929",
+    "kind": "probable-multi(alfredo-perez-1865,alfredo-perez-1929)"
+  },
+  {
+    "season": 1971,
+    "club": "juventud-antoniana-salta",
+    "printed": "Oscar José OCHOAIZPUR",
+    "id": "oscar-jose-ochoaizpur-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "juventud-antoniana-salta",
+    "printed": "Ricardo Eugenio CORONEL",
+    "id": "ricardo-eugenio-coronel-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "juventud-antoniana-salta",
+    "printed": "Raúl Alberto MENENDEZ",
+    "id": "raul-alberto-menendez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "juventud-antoniana-salta",
+    "printed": "José Artemio LUÑIZ",
+    "id": "jose-artemio-luniz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "banfield-athletic-club",
+    "printed": "Daniel TAGLIANI",
+    "id": "daniel-jose-tagliani-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Ricardo TARTAGLIA",
+    "id": "ricardo-alberto-tartaglia-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Roberto SALOMONE",
+    "id": "roberto-salomone-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Hugo GOTTFRIT",
+    "id": "hugo-marcelino-gottfrit-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Rubén AMBROGGI",
+    "id": "ruben-angel-ambroggi-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Teodoro FERNANDEZ",
+    "id": "teodoro-fernandez-1913",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Juan Felipe BARROSO",
+    "id": "juan-felipe-barroso-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Jorge Ubaldo TRAVERSO",
+    "id": "jorge-ubaldo-traverso-u",
+    "kind": "probable-multi(jorge-ubaldo-traverso-1865,jorge-ubaldo-traverso-1947,jorge-ubaldo-traverso-u)"
+  },
+  {
+    "season": 1971,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Elvio Martín CAPDEVILA",
+    "id": "elvio-martin-capdevila-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Julio Avelino COMESAÑA",
+    "id": "julio-avelino-comesana-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Mario Norberto CHALDU",
+    "id": "mario-norberto-chaldu-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Walter Horacio DURSO",
+    "id": "walter-horacio-durso-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Antonio Segundo VERGARA",
+    "id": "antonio-segundo-vergara-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Oscar Ramón FORNARI",
+    "id": "oscar-ramon-fornari-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Juan Victor GUZMAN",
+    "id": "juan-victor-guzman-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "guarani-antonio-franco-posadas",
+    "printed": "Corazón Bienvenido LEZCANO",
+    "id": "corazon-bienvenido-lezcano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Orlando Enrique GENOLET",
+    "id": "orlando-enrique-genolet-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Raúl RODRIGUEZ",
+    "id": "raul-roberto-rodriguez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Carlos Roque LIZONDO",
+    "id": "carlos-roque-lizondo-1865",
+    "kind": "exact-multi(carlos-roque-lizondo-1865,carlos-roque-lizondo-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Juan de la Cruz KAIRUZ",
+    "id": "juan-de-la-cruz-kairuz-1865",
+    "kind": "probable-multi(juan-de-la-cruz-kairuz-1865,juan-de-la-cruz-kairuz-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "velez-sarsfield",
+    "printed": "Roque NIEVA",
+    "id": "roque-salvador-nieva-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-huracan-ingeniero-white",
+    "printed": "Jorge MARTINEZ",
+    "id": "jorge-martinez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-huracan-ingeniero-white",
+    "printed": "Hugo Alberto ROSALES",
+    "id": "hugo-alberto-rosales-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-huracan-ingeniero-white",
+    "printed": "Ricardo Ovidio FERLICH",
+    "id": "ricardo-ovidio-ferlich-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-belgrano",
+    "printed": "Miguel Ángel GARAY",
+    "id": "miguel-angel-garay-1865",
+    "kind": "exact-multi(miguel-angel-garay-1865,miguel-angel-garay-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Luis Alberto CASSANO",
+    "id": "luis-alberto-cassano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "César LARAIGNEE",
+    "id": "cesar-augusto-laraignee-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Carlos MORETE",
+    "id": "carlos-manuel-morete-1952",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Carlos Rolando GOMEZ",
+    "id": "carlos-gomez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Miguel Ángel LOPEZ",
+    "id": "miguel-angel-lopez-1942",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Rubén Norberto Diaz",
+    "id": "ruben-norberto-diaz-1865",
+    "kind": "mixed-case-print"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Juan ECHECOPAR",
+    "id": "juan-echecopar-1946",
+    "kind": "exact-multi(juan-echecopar-1865,juan-echecopar-1865-2,juan-echecopar-1946)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Carlos BABINGTON",
+    "id": "carlos-babington-1949",
+    "kind": "exact-multi(carlos-babington-1949,carlos-babington-1949-2)"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Carlos BULLA",
+    "id": "carlos-bulla-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Alberto Rubén GONZALEZ",
+    "id": "alberto-ruben-gonzalez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "newells-old-boys",
+    "printed": "Héctor MARTINEZ",
+    "id": "hector-jesus-martinez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "banfield-athletic-club",
+    "printed": "Otmar PELLEGRINI",
+    "id": "otmar-ruben-pellegrini-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "José MEIJA",
+    "id": "jose-nestor-meija-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Roberto SANTIAGO",
+    "id": "roberto-jose-santiago-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Luis ROSELLI",
+    "id": "luis-alberto-roselli-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Jorge CASTIGLIA",
+    "id": "jorge-jose-castiglia-1865-2",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Cayetano Alberto GUAYAMA",
+    "id": "cayetano-alberto-santos-guayama-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Mario RODRIGUEZ",
+    "id": "mario-rodriguez-1937",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "newells-old-boys",
+    "printed": "Alfredo OBBERTI",
+    "id": "alfredo-domingo-obberti-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Valentín SANCHEZ",
+    "id": "valentin-horacio-sanchez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Alberto DOPACIO",
+    "id": "alberto-dopacio-u",
+    "kind": "exact-multi(alberto-dopacio-1865,alberto-dopacio-u)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Mario Enrique ZANOTTI",
+    "id": "mario-enrique-zanotti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Osvaldo SOSA",
+    "id": "osvaldo-marcelo-sosa-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Juan José PEREZ",
+    "id": "juan-jose-perez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Luis MARQUEZ",
+    "id": "luis-gabriel-marquez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Roberto LARRUBIA",
+    "id": "roberto-roman-larrubia-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Miguel GIACHELLO",
+    "id": "miguel-angel-giachello-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-belgrano",
+    "printed": "Luis BRACAMONTE",
+    "id": "luis-antonio-bracamonte-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-belgrano",
+    "printed": "Tomás CUELLAR",
+    "id": "tomas-rodolfo-cuellar-1865-2",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "velez-sarsfield",
+    "printed": "Mario LAMBERTI",
+    "id": "mario-hector-lamberti-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Carlos ROCCA",
+    "id": "carlos-francisco-rocca-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-atlanta",
+    "printed": "Aldo RODRIGUEZ",
+    "id": "aldo-fernando-rodriguez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "newells-old-boys",
+    "printed": "Carlos FENOY",
+    "id": "carlos-alberto-fenoy-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "newells-old-boys",
+    "printed": "José SOLORZANO",
+    "id": "jose-demetrio-solorzano-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "argentinos-juniors",
+    "printed": "Antonino SPILINGA",
+    "id": "antonino-rodolfo-spilinga-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "argentinos-juniors",
+    "printed": "Roberto RIESTRA",
+    "id": "roberto-domingo-riestra-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Carlos PACHAME",
+    "id": "carlos-pachame-1944",
+    "kind": "exact-multi(carlos-pachame-1944,carlos-pachame-1944-2)"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Victoriano DOMINE",
+    "id": "victoriano-gerardo-domine-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "Mario Estanislao KILLER",
+    "id": "mario-killer-1951",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Jorge TEIJON",
+    "id": "jorge-inocencio-teijon-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-atlanta",
+    "printed": "Osvaldo CORTES",
+    "id": "osvaldo-roberto-cortes-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Cayetano GUAYAMA",
+    "id": "cayetano-alberto-santos-guayama-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-belgrano",
+    "printed": "José María SUAREZ",
+    "id": "jose-maria-suarez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-belgrano",
+    "printed": "Jorge Omar SANITA",
+    "id": "jorge-omar-sanita-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-belgrano",
+    "printed": "Luciano FRATTURA",
+    "id": "luciano-frattura-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-belgrano",
+    "printed": "Héctor Oscar ARTICO",
+    "id": "hector-oscar-artico-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Roberto ZYWICA",
+    "id": "roberto-jaime-zywica-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Ricardo MONTIVERO",
+    "id": "ricardo-montivero-1946",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Carlos VIDAL",
+    "id": "carlos-alberto-vidal-1951",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Rodolfo DOMINGUEZ",
+    "id": "rodolfo-antulio-dominguez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Luis CASTELLANOS",
+    "id": "luis-esteban-castellanos-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "chacarita-juniors",
+    "printed": "Luis RECUPERO",
+    "id": "luis-leonardo-recupero-1865-2",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Roque AVALLAY",
+    "id": "roque-alberto-avallay-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "river-plate-buenos-aires",
+    "printed": "Joaquín MARTINEZ",
+    "id": "joaquin-pedro-martinez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "velez-sarsfield",
+    "printed": "Miguel BENITO",
+    "id": "miguel-angel-alfredo-benito-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "velez-sarsfield",
+    "printed": "Julio Antonio CORREA",
+    "id": "julio-antonio-correa-1945",
+    "kind": "probable-multi(julio-antonio-correa-1865,julio-antonio-correa-1945)"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Pedro Miguel BURGOS",
+    "id": "pedro-miguel-burgos-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Carlos Alfredo GAY",
+    "id": "carlos-gay-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Hugo José SAGGIORATTO",
+    "id": "hugo-saggioratto-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Osvaldo CLAUSI",
+    "id": "osvaldo-horacio-clausi-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "banfield-athletic-club",
+    "printed": "Manuel Jovino ALVAREZ",
+    "id": "manuel-jovino-alvarez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "boca-juniors",
+    "printed": "Roberto PEREYRA",
+    "id": "roberto-pereyra-1865",
+    "kind": "probable-multi(roberto-pereyra-1865,roberto-pereyra-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Miguel TOLEDO",
+    "id": "miguel-arnaldo-toledo-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Jorge Mario OLGUIN",
+    "id": "jorge-olguin-1952",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Horacio SALINAS",
+    "id": "horacio-oscar-salinas-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Alberto MARTINEZ",
+    "id": "alberto-martinez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "Gabriel Arias",
+    "id": "gabriel-arias-1865-2",
+    "kind": "mixed-case-print"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Guillermo BERRIOS",
+    "id": "guillermo-alfredo-berrios-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Jorge AGUAYO",
+    "id": "jorge-alberto-aguayo-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Osvaldo Miguel CARRICA",
+    "id": "osvaldo-carrica-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-independiente",
+    "printed": "Ricardo César RUIZ MORENO",
+    "id": "ricardo-ruiz-moreno-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Julio PEREZ",
+    "id": "julio-perez-1926",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Hugo PROMANZIO",
+    "id": "hugo-daniel-promanzio-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "estudiantes-la-plata",
+    "printed": "Héctor Rodolfo BALEY",
+    "id": "hector-baley-1950-2",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "José Héctor CABALEIRO",
+    "id": "jose-hector-cabaleiro-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-belgrano",
+    "printed": "Luis Vicente CASAL",
+    "id": "luis-vicente-casal-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1971,
+    "club": "racing-club-avellaneda",
+    "printed": "Antonio GOMEZ",
+    "id": "antonio-andres-gomez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-huracan",
+    "printed": "Néstor HERNANDORENA",
+    "id": "nestor-manuel-hernandorena-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "banfield-athletic-club",
+    "printed": "Daniel CANTERO",
+    "id": "daniel-pedro-cantero-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "ferro-carril-oeste",
+    "printed": "Héctor PELAEZ",
+    "id": "hector-carlos-pelaez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Alfredo TORRES",
+    "id": "alfredo-victorino-torres-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Victor LEGROTAGLIE",
+    "id": "victor-antonio-legrotaglie-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "Roberto GRAMAJO",
+    "id": "roberto-gramajo-1865",
+    "kind": "exact-multi(roberto-gramajo-1865,roberto-gramajo-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "rosario-central",
+    "printed": "Hugo ZAVAGNO",
+    "id": "hugo-ernesto-zavagno-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1971,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Carlos LIZONDO",
+    "id": "carlos-roque-lizondo-1865",
+    "kind": "exact-prefix-multi(carlos-roque-lizondo-1865,carlos-roque-lizondo-1865-2)"
+  },
+  {
+    "season": 1971,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Jorge SANTECCHIA",
+    "id": "jorge-oscar-santecchia-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "banfield-athletic-club",
+    "printed": "Juan Alberto TAVERNA",
+    "id": "juan-alberto-taverna-1948",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "argentinos-juniors",
+    "printed": "Alberto Pompeo TARDIVO",
+    "id": "alberto-pompeo-tardivo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "argentinos-juniors",
+    "printed": "Hugo Horacio ZERR",
+    "id": "hugo-horacio-zerr-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "argentinos-juniors",
+    "printed": "Horacio Jorge RODRIGUEZ",
+    "id": "horacio-jorge-rodriguez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "argentinos-juniors",
+    "printed": "Rafael Damacio ZUVIRIA",
+    "id": "rafael-damacio-zuviria-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "chacarita-juniors",
+    "printed": "Juan Alberto TROILO",
+    "id": "juan-alberto-troilo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Alberto CARDACI",
+    "id": "alberto-cardaci-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "José Artemio LUÑIZ",
+    "id": "jose-artemio-luniz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "colon-santa-fe",
+    "printed": "Hugo SPADARO",
+    "id": "hugo-spadaro-u",
+    "kind": "probable-multi(hugo-spadaro-1865,hugo-spadaro-1865-2,hugo-spadaro-u)"
+  },
+  {
+    "season": 1972,
+    "club": "colon-santa-fe",
+    "printed": "Edgardo DI MEOLA",
+    "id": "edgardo-roberto-di-meola-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-lanus",
+    "printed": "Jorge Ubaldo TRAVERSO",
+    "id": "jorge-ubaldo-traverso-u",
+    "kind": "probable-multi(jorge-ubaldo-traverso-1865,jorge-ubaldo-traverso-1947,jorge-ubaldo-traverso-u)"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-lanus",
+    "printed": "Jorge Raúl MOCOROA",
+    "id": "jorge-raul-mocoroa-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-lanus",
+    "printed": "Osvaldo José PIAZZA",
+    "id": "osvaldo-piazza-1947",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-lanus",
+    "printed": "Alfredo VEIRA",
+    "id": "alfredo-veira-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "ferro-carril-oeste",
+    "printed": "Victorino José VEGA",
+    "id": "victorino-jose-vega-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "ferro-carril-oeste",
+    "printed": "Osvaldo Alberto SOSA",
+    "id": "osvaldo-alberto-sosa-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "boca-juniors",
+    "printed": "Miguel Alberto NICOLAU",
+    "id": "miguel-alberto-nicolau-1946",
+    "kind": "exact-multi(miguel-alberto-nicolau-1865,miguel-alberto-nicolau-1946)"
+  },
+  {
+    "season": 1972,
+    "club": "racing-club-avellaneda",
+    "printed": "José Miguel SANCHEZ",
+    "id": "jose-miguel-sanchez-1865",
+    "kind": "probable-multi(jose-miguel-sanchez-1865,jose-miguel-sanchez-1865-2)"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-huracan",
+    "printed": "Ricardo José DE RIENZO",
+    "id": "ricardo-jose-de-rienzo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-huracan",
+    "printed": "Omar Rubén LARROSA",
+    "id": "omar-ruben-larrosa-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-huracan",
+    "printed": "Roberto Cecilio Raúl CABRAL",
+    "id": "roberto-cecilio-raul-cabral-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-independiente",
+    "printed": "Enrique Alberto CAVOLI",
+    "id": "enrique-alberto-cavoli-1865",
+    "kind": "probable-multi(enrique-alberto-cavoli-1865,enrique-alberto-cavoli-1865-2)"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-independiente",
+    "printed": "Carlos Alberto BULLA",
+    "id": "carlos-bulla-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "newells-old-boys",
+    "printed": "Armando Rafael CAPURRO",
+    "id": "armando-rafael-capurro-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "newells-old-boys",
+    "printed": "Alberto Federico BARRIL",
+    "id": "alberto-federico-barril-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "argentinos-juniors",
+    "printed": "Guillermo Luis QUIROGA",
+    "id": "guillermo-luis-quiroga-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-lanus",
+    "printed": "Abel Omar VIEITEZ",
+    "id": "abel-omar-vieitez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "banfield-athletic-club",
+    "printed": "Jorge David CASTIÑEIRAS",
+    "id": "jorge-david-castineiras-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Ramón Alberto ZANABRIA",
+    "id": "ramon-alberto-zanabria-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "velez-sarsfield",
+    "printed": "Oscar PEZZANO",
+    "id": "oscar-pezzano-1949",
+    "kind": "probable-multi(oscar-pezzano-1865,oscar-pezzano-1949)"
+  },
+  {
+    "season": 1972,
+    "club": "ferro-carril-oeste",
+    "printed": "Benito Emilio VALENCIA",
+    "id": "benito-emilio-valencia-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "newells-old-boys",
+    "printed": "Oscar Manuel CACERES",
+    "id": "oscar-manuel-caceres-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "banfield-athletic-club",
+    "printed": "Antonio Oscar LAGINESTRA",
+    "id": "antonio-oscar-laginestra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "river-plate-buenos-aires",
+    "printed": "Ernesto Enrique MASTRÁNGELO",
+    "id": "ernesto-mastrangelo-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "estudiantes-la-plata",
+    "printed": "Miguel Ángel GIACHELLO",
+    "id": "miguel-angel-giachello-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "newells-old-boys",
+    "printed": "Antonio SANSEVERINO",
+    "id": "antonio-sanseverino-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-lanus",
+    "printed": "Ricardo Ovidio FERLICH",
+    "id": "ricardo-ovidio-ferlich-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "chacarita-juniors",
+    "printed": "Oscar Pedro GOMEZ",
+    "id": "oscar-pedro-gomez-1865",
+    "kind": "probable-multi(oscar-pedro-gomez-1865,oscar-pedro-gomez-1865-2)"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-atlanta",
+    "printed": "José Luis LUNA",
+    "id": "jose-luna-1940",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "José Francisco SANFILIPPO",
+    "id": "jose-sanfilippo-1935",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-huracan",
+    "printed": "Carlos Roberto ZEBALLOS",
+    "id": "carlos-roberto-zeballos-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "chacarita-juniors",
+    "printed": "Pedro Roberto ORNAD",
+    "id": "pedro-roberto-ornad-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "banfield-athletic-club",
+    "printed": "Jorge DOMINGUEZ",
+    "id": "jorge-dominguez-u",
+    "kind": "probable-multi(jorge-dominguez-1865,jorge-dominguez-u)"
+  },
+  {
+    "season": 1972,
+    "club": "colon-santa-fe",
+    "printed": "Ernesto Juan ALVAREZ",
+    "id": "ernesto-juan-alvarez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "newells-old-boys",
+    "printed": "Mario Adolfo CORNEJO",
+    "id": "mario-adolfo-cornejo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "argentinos-juniors",
+    "printed": "Luis Salvador RASPO",
+    "id": "luis-salvador-raspo-1865",
+    "kind": "probable-multi(luis-salvador-raspo-1865,luis-salvador-raspo-1865-2)"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-huracan",
+    "printed": "Daniel Alberto WILLINGTON",
+    "id": "daniel-alberto-willington-1942",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-huracan",
+    "printed": "Francisco Faustino RUSSO",
+    "id": "francisco-faustino-russo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "banfield-athletic-club",
+    "printed": "Hugo Carlos Pini",
+    "id": "hugo-carlos-pini-1865",
+    "kind": "mixed-case-print"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-atlanta",
+    "printed": "Miguel Ramón JESUS",
+    "id": "miguel-jesus-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "racing-club-avellaneda",
+    "printed": "Luis Félix LEEB",
+    "id": "luis-felix-leeb-1865",
+    "kind": "probable-multi(luis-felix-leeb-1865,luis-felix-leeb-1865-2)"
+  },
+  {
+    "season": 1972,
+    "club": "racing-club-avellaneda",
+    "printed": "Luis Félix Leeb",
+    "id": "luis-felix-leeb-1865",
+    "kind": "mixed-case-print"
+  },
+  {
+    "season": 1972,
+    "club": "argentinos-juniors",
+    "printed": "Horacio Jorge RODRIGUEZ (",
+    "id": "horacio-jorge-rodriguez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "banfield-athletic-club",
+    "printed": "Jorge Alberto GARELLO",
+    "id": "jorge-alberto-garello-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "banfield-athletic-club",
+    "printed": "Juan Carlos GUZMAN",
+    "id": "juan-carlos-guzman-1941",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "estudiantes-la-plata",
+    "printed": "Vicente PERNIA",
+    "id": "vicente-alberto-pernia-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "newells-old-boys",
+    "printed": "Omar Valentín BARGAS",
+    "id": "omar-valentin-bargas-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "racing-club-avellaneda",
+    "printed": "Pablo Federico DIAZ",
+    "id": "pablo-federico-diaz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Juan Carlos CROCCI",
+    "id": "juan-carlos-crocci-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "newells-old-boys",
+    "printed": "Juan Ramón ROCHA",
+    "id": "juan-ramon-rocha-1954",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-independiente",
+    "printed": "Ricardo Enrique BOCHINI",
+    "id": "ricardo-bochini-1954",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Nelson Juan LOPEZ",
+    "id": "nelson-juan-lopez-1941",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Manuel Zacarías ZURITA",
+    "id": "manuel-zacarias-zurita-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Jorge MALDONADO",
+    "id": "jorge-maldonado-1929",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Juan Domingo LOYOLA",
+    "id": "juan-domingo-loyola-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Carlos Hipólito ROJAS",
+    "id": "carlos-hipolito-rojas-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "bartolome-mitre-posadas",
+    "printed": "Federico HORSTER",
+    "id": "federico-horster-u",
+    "kind": "probable-multi(federico-horster-1865,federico-horster-u)"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Santos Ricardo VELIZ",
+    "id": "santos-ricardo-veliz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-lanus",
+    "printed": "Victor DONATO",
+    "id": "victor-donato-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Francisco Nicolás MONARDEZ",
+    "id": "francisco-nicolas-monardez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Héctor Alfredo MILLICAY",
+    "id": "hector-alfredo-millicay-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "independiente-trelew",
+    "printed": "Alberto PARSECHIAN",
+    "id": "alberto-parsechian-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "newells-old-boys",
+    "printed": "Héctor Antonio VITALE",
+    "id": "hector-antonio-vitale-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-belgrano",
+    "printed": "Alberto Antonio DE SA",
+    "id": "alberto-antonio-de-sa-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Héctor Raúl ALGOSINO",
+    "id": "hector-raul-algosino-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Juan Carlos GRUDZIEN",
+    "id": "juan-carlos-grudzien-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "banfield-athletic-club",
+    "printed": "Luis Félix LEEB",
+    "id": "luis-felix-leeb-1865",
+    "kind": "probable-multi(luis-felix-leeb-1865,luis-felix-leeb-1865-2)"
+  },
+  {
+    "season": 1972,
+    "club": "banfield-athletic-club",
+    "printed": "Luis Félix Leeb",
+    "id": "luis-felix-leeb-1865",
+    "kind": "mixed-case-print"
+  },
+  {
+    "season": 1972,
+    "club": "club-sportivo-desamparados",
+    "printed": "Salvador Francisco SIGNORELLI",
+    "id": "salvador-francisco-signorelli-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-sportivo-desamparados",
+    "printed": "Julio GONZALEZ",
+    "id": "julio-gonzalez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Osmar Abel MIGUELUCCI",
+    "id": "osmar-abel-miguelucci-1941",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Juan Carlos OLENIAK",
+    "id": "juan-carlos-oleniak-1942",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Juan Victor GUZMAN",
+    "id": "juan-victor-guzman-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "argentinos-juniors",
+    "printed": "Luciano FRATTURA",
+    "id": "luciano-frattura-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-belgrano",
+    "printed": "Luis Edgardo ARTEAGA",
+    "id": "luis-edgardo-arteaga-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Miguel Ángel PATIRE",
+    "id": "miguel-angel-patire-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Miguel Ángel SERNIA",
+    "id": "miguel-angel-sernia-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Dionisio Gaspar NEUMANN",
+    "id": "dionisio-gaspar-neumann-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Walter DURSO",
+    "id": "walter-horacio-durso-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-belgrano",
+    "printed": "Juan Carlos COLMAN",
+    "id": "juan-carlos-colman-1922",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-sportivo-desamparados",
+    "printed": "Juan Carlos MONTANA",
+    "id": "juan-carlos-montana-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-sportivo-desamparados",
+    "printed": "Jesús Domingo RIVAROLA",
+    "id": "jesus-domingo-rivarola-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Hugo PEDRAZA",
+    "id": "hugo-ruben-pedraza-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Luis DISTEFANO",
+    "id": "luis-alberto-distefano-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Jorge Alberto GOMEZ",
+    "id": "jorge-alberto-gomez-1865",
+    "kind": "probable-multi(jorge-alberto-gomez-1865,jorge-alberto-gomez-1865-2)"
+  },
+  {
+    "season": 1972,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Juan Carlos PIRIS",
+    "id": "juan-carlos-piris-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-belgrano",
+    "printed": "Manuel Juan SERRANO",
+    "id": "manuel-juan-serrano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Rubén Alberto LUCANGIOLI",
+    "id": "ruben-alberto-lucangioli-1865",
+    "kind": "exact-multi(ruben-alberto-lucangioli-1865,ruben-alberto-lucangioli-1865-2,ruben-alberto-lucangioli-1865-3,ruben-alberto-lucangioli-1865-4)"
+  },
+  {
+    "season": 1972,
+    "club": "argentinos-juniors",
+    "printed": "Eduardo CICCARELLO",
+    "id": "eduardo-daniel-ciccarello-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "rosario-central",
+    "printed": "Juan Carlos LO BELLO",
+    "id": "juan-carlos-lo-bello-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "club-sportivo-desamparados",
+    "printed": "Carlos MASSUD",
+    "id": "carlos-emilio-massud-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1972,
+    "club": "club-atletico-belgrano",
+    "printed": "Rubén Dionisio COLETTI",
+    "id": "ruben-dionisio-coletti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1972,
+    "club": "banfield-athletic-club",
+    "printed": "Domingo Alfredo BETUCHI",
+    "id": "domingo-alfredo-betuchi-1865",
+    "kind": "probable"
+  }
+]

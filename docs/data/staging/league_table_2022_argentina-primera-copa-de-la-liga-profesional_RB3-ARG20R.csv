@@ -1,0 +1,29 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2022,1,racing-club-avellaneda,16,9,7,0,30,10,34,"printed note: (Avellaneda, B)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,2,boca-juniors,17,9,7,1,24,11,34,"printed note: (La Boca, C)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,3,river-plate-buenos-aires,15,9,2,4,32,14,29,"printed note: (Belgrano, C)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,4,estudiantes-la-plata,15,8,5,2,34,21,29,"printed note: (San Miguel de Tucumán, T)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,5,argentinos-juniors,16,7,6,3,23,18,27,"printed note: (La Paternal, C)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,6,defensa-y-justicia,15,7,4,4,26,21,25,"printed note: (San Miguel de Tucumán, T)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,7,gimnasia-y-esgrima-la-plata,14,7,3,4,24,20,24,"printed note: (La Plata, B)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,8,club-atletico-tigre,17,6,6,5,20,17,24,"printed note: (Victoria, B)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,9,newells-old-boys,14,7,2,5,17,15,23,"printed note: (Rosario, S)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,10,club-atletico-sarmiento-junin,14,6,3,5,17,24,21,"printed note: (Junín, B)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,11,aldosivi,15,6,2,7,17,21,20,"printed note: (Mar del Plata, B)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,12,banfield-athletic-club,14,5,4,5,18,15,19,"printed note: (Banfield, B)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,13,barracas-central,14,6,1,7,17,24,19,"printed note: (Barracas, C)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,14,velez-sarsfield,14,4,6,4,13,12,18,"printed note: (Liniers, C)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,15,club-atletico-huracan,14,5,3,6,17,19,18,"printed note: (Parque de los Patricios, C)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,16,arsenal-de-sarandi,14,3,8,3,20,19,17,"printed note: (Sarandí, B)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,17,club-atletico-union-santa-fe,14,5,2,7,11,13,17,"printed note: (Santa Fe, S)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,18,colon-santa-fe,14,3,7,4,18,19,16,"printed note: (Santa Fe, S)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,19,club-atletico-independiente,14,3,7,4,17,18,16,"printed note: (Avellaneda, B)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,20,godoy-cruz-antonio-tomba,14,3,7,4,21,24,16,"printed note: (Godoy Cruz, M)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,21,club-atletico-lanus,14,3,6,5,17,18,15,"printed note: (Lanús Este, B)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,22,san-lorenzo-de-almagro,14,3,6,5,15,17,15,"printed note: (Flores, C)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,23,club-atletico-central-cordoba-santiago-del-estero,14,3,6,5,17,23,15,"printed note: (Santiago del Estero, G)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,24,rosario-central,14,4,2,8,16,20,14,"printed note: (Rosario, S)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,25,club-atletico-tucuman,14,2,5,7,13,23,11,"printed note: (San Miguel de Tucumán, T)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,26,talleres-cordoba,14,3,2,9,9,21,11,"printed note: (Córdoba, X)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,27,platense,14,2,4,8,12,23,10,"printed note: (Florida, B)",SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,28,club-atletico-patronato,14,3,1,10,10,25,10,"printed note: (Paraná, E)",SRC:https://www.rsssf.org/tablesa/arg2022.html

@@ -1,0 +1,71 @@
+[
+  {
+    "club": "estudiantes-la-plata",
+    "players": [
+      "alberto-jose-poletti-1946",
+      "nestor-togneri-1942",
+      "jose-hugo-medina-1945",
+      "oscar-malbernat-1944",
+      "carlos-pachame-1944",
+      "raul-horacio-madero-1939",
+      "juan-echecopar-1946",
+      "carlos-bilardo-1865",
+      "marcos-conigliaro-1942",
+      "eduardo-flores-1944",
+      "juan-ramon-veron-1944"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Metropolitano 1968 final (4 Aug) (RSSSF argentina 1968 page https://www.rsssf.org/tablesa/arg68.html). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "players": [
+      "agustin-cejas-1945",
+      "roberto-perfumo-1942",
+      "ruben-oswaldo-diaz-1865",
+      "nelson-chabay-1865",
+      "miguel-mori-1943",
+      "alfio-basile-1943",
+      "jaime-donald-martinoli-1940",
+      "juan-carlos-rulli-1937",
+      "juan-carlos-cardenas-1945",
+      "roberto-salomone-1865",
+      "humberto-maschio-1937"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Nacional 1968 playoff decider (29 Dec) (RSSSF argentina 1968 page https://www.rsssf.org/tablesa/arg68.html). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "players": [
+      "carlos-adolfo-buttice-1942",
+      "oscar-calics-1939",
+      "antonio-rosl-1944",
+      "sergio-bismark-villar-1944",
+      "victorio-nicolas-cocco-1946",
+      "rafael-albrecht-1941",
+      "pedro-gonzalez-1865",
+      "alberto-rendo-1940",
+      "rodolfo-fischer-1944",
+      "roberto-telch-1943",
+      "carlos-veglio-1946"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Metropolitano 1968 final (4 Aug) (RSSSF argentina 1968 page https://www.rsssf.org/tablesa/arg68.html). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  },
+  {
+    "club": "velez-sarsfield",
+    "players": [
+      "jose-marin-1865",
+      "iselin-ovejero-1865",
+      "luis-atela-1865",
+      "luis-gallo-1865",
+      "jose-solorzano-1865",
+      "eduardo-enrique-zottola-1865",
+      "jose-luis-luna-1940",
+      "antonio-roberto-moreyra-1865",
+      "omar-wehbe-1944",
+      "daniel-alberto-willington-1942",
+      "mario-lorenzo-nogara-1865",
+      "carlos-bianchi-1949"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Nacional 1968 playoff decider (29 Dec) (RSSSF argentina 1968 page https://www.rsssf.org/tablesa/arg68.html). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  }
+]

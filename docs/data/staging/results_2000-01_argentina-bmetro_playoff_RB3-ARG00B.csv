@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2001-05-23,club-atletico-defensores-de-belgrano,argentino-de-quilmes,6,1,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,r1,printed in capitals (the side that went through): DEF. DE BELGRANO
+2001-05-23,club-almirante-brown,deportivo-espanol-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,r1,printed in capitals (the side that went through): DEPORTIVO ESPAÑOL
+2001-05-23,club-atletico-temperley,club-tristan-suarez,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,r1,printed in capitals (the side that went through): TEMPERLEY
+2001-05-23,brown-de-adrogue-1965,deportivo-italiano-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,r1,printed in capitals (the side that went through): SPORTIVO ITALIANO
+2001-05-26,club-atletico-defensores-de-belgrano,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,r2,printed: [Defensores de Belgrano qualified on better record]; printed in capitals (the side that went through): DEF. DE BELGRANO
+2001-05-26,club-atletico-temperley,deportivo-italiano-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,r2,printed: [Temperley qualified on better record]; printed in capitals (the side that went through): TEMPERLEY
+2001-05-29,club-atletico-temperley,club-atletico-sarmiento-junin,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,sf-leg1,
+2001-05-29,club-atletico-defensores-de-belgrano,club-atletico-san-telmo,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,sf-leg1,
+2001-06-02,club-atletico-sarmiento-junin,club-atletico-temperley,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,sf-leg2,printed in capitals (the side that went through): TEMPERLEY
+2001-06-02,club-atletico-san-telmo,club-atletico-defensores-de-belgrano,3,3,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,sf-leg2,printed in capitals (the side that went through): DEF. DE BELGRANO
+2001-06-09,club-atletico-temperley,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,final-leg1,"printed ""awd"" (no played score in the row); the abandoned score is stored; printed: [Abandoned 0-0 at 45' because of incidents]; [Awarded 0-1]"
+2001-06-30,club-atletico-defensores-de-belgrano,club-atletico-temperley,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-01.html,,promotion-playoff,final-leg2,printed in capitals (the side that went through): DEF. DE BELGRANO

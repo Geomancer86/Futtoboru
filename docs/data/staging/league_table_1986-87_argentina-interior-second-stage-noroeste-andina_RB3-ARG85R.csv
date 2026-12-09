@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1986-87,1,gimnasia-y-esgrima-de-mendoza,16,11,4,1,37,14,26,printed: [Qualified]; table of second-stage/noroeste/Andina,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,3,atletico-de-la-juventud-alianza-san-juan-ar-unresolved,16,7,7,2,23,14,21,table of second-stage/noroeste/Andina,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,4,san-lorenzo-de-alem-catamarca-ar-unresolved,16,7,1,8,24,27,15,table of second-stage/noroeste/Andina,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,5,club-atletico-san-martin-mendoza,16,5,4,7,25,23,14,"table of second-stage/noroeste/Andina; printed table differs from the results: Gf printed 25 results 27, Ga printed 23 results 24",SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,6,union-la-rioja-ar-unresolved,16,5,4,7,21,23,14,table of second-stage/noroeste/Andina,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,7,defensores-de-las-paredes-san-rafael-ar-unresolved,16,7,0,9,25,31,14,table of second-stage/noroeste/Andina,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,8,deportivo-aberastain-san-juan-ar-unresolved,16,4,3,9,19,30,11,table of second-stage/noroeste/Andina,SRC:https://www.rsssf.org/tablesa/argint87.html

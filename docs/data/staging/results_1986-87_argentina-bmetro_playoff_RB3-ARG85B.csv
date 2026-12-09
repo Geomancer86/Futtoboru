@@ -1,0 +1,29 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1987-05-10,club-atletico-san-martin-tucuman,arsenal-de-sarandi,2,2,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,qf-leg1,
+1987-05-10,sarmiento-resistencia,gimnasia-y-esgrima-de-mendoza,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,qf-leg1,
+1987-05-10,club-sportivo-independiente-rivadavia,sauce-colon,4,3,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,qf-leg1,
+1987-05-10,estudiantes-buenos-aires,club-atletico-tucuman,1,2,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,qf-leg1,
+1987-05-17,arsenal-de-sarandi,club-atletico-san-martin-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,qf-leg2,
+1987-05-17,gimnasia-y-esgrima-de-mendoza,sarmiento-resistencia,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,qf-leg2,penalties 6-7
+1987-05-17,sauce-colon,club-sportivo-independiente-rivadavia,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,qf-leg2,
+1987-05-17,club-atletico-tucuman,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,qf-leg2,
+1987-05-24,arsenal-de-sarandi,sarmiento-resistencia,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,sf-leg1,
+1987-05-24,sauce-colon,club-atletico-tucuman,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,sf-leg1,
+1987-05-31,sarmiento-resistencia,arsenal-de-sarandi,3,1,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,sf-leg2,
+1987-05-31,club-atletico-tucuman,sauce-colon,4,2,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,sf-leg2,
+1987-06-07,sarmiento-resistencia,club-atletico-tucuman,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,final-leg1,
+1987-06-14,club-atletico-tucuman,sarmiento-resistencia,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-noroeste,final-leg2,
+1987-05-10,villa-dalmine,estudiantes-de-rio-cuarto,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,qf-leg1,
+1987-05-10,deportivo-roca-general-roca,argentino-oeste-san-nicolas-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,qf-leg1,
+1987-05-10,club-almirante-brown,atletico-colegiales-san-luis-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,qf-leg1,
+1987-05-10,racing-trelew,universitario-tandil-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,qf-leg1,
+1987-05-17,estudiantes-de-rio-cuarto,villa-dalmine,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,qf-leg2,
+1987-05-17,argentino-oeste-san-nicolas-ar-unresolved,deportivo-roca-general-roca,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,qf-leg2,penalties 5-4
+1987-05-17,atletico-colegiales-san-luis-ar-unresolved,club-almirante-brown,2,1,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,qf-leg2,penalties 6-7
+1987-05-17,universitario-tandil-ar-unresolved,racing-trelew,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,qf-leg2,
+1987-05-24,villa-dalmine,argentino-oeste-san-nicolas-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,sf-leg1,
+1987-05-24,club-almirante-brown,universitario-tandil-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,sf-leg1,
+1987-05-31,argentino-oeste-san-nicolas-ar-unresolved,villa-dalmine,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,sf-leg2,penalties 5-6
+1987-05-31,universitario-tandil-ar-unresolved,club-almirante-brown,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,sf-leg2,
+1987-06-07,villa-dalmine,club-almirante-brown,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,final-leg1,
+1987-06-14,club-almirante-brown,villa-dalmine,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,,torneo-zonal-sureste,final-leg2,

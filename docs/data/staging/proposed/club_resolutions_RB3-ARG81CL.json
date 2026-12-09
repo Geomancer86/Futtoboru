@@ -1,0 +1,3579 @@
+{
+  "batch": "RB3-ARG81CL",
+  "note": "Maps each -ar-unresolved id used in RB3-ARG81R (Metropolitano/Nacional/Regional 1981-84) to a club id. Ids shared with RB3-ARG73CL / RB3-ARG77CL take their clubId (no second record here). uses = id uses in the 81R CSVs.",
+  "resolutions": [
+    {
+      "unresolvedId": "altos-hornos-zapla-jujuy-ar-unresolved",
+      "uses": 42,
+      "seasons": [
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "altos-hornos-zapla-palpala",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg78.html",
+        "https://www.rsssf.org/tablesa/arg79.html",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://www.rsssf.org/tablesa/arg81.html",
+        "https://www.rsssf.org/tablesa/arg82.html",
+        "https://www.rsssf.org/tablesa/arg83.html",
+        "https://www.rsssf.org/tablesa/arg84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1981, 1982, 1983, 1984."
+    },
+    {
+      "unresolvedId": "alvarado-mar-del-plata-ar-unresolved",
+      "uses": 22,
+      "seasons": [
+        1982,
+        1983
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "alvarado-mar-del-plata",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Alvarado",
+        "https://www.rsssf.org/tablesa/arg78.html",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1982, 1983."
+    },
+    {
+      "unresolvedId": "andino-la-rioja-ar-unresolved",
+      "uses": 17,
+      "seasons": [
+        1983
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "andino-la-rioja",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Andino_Sport_Club",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/arg83.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1983."
+    },
+    {
+      "unresolvedId": "argentino-de-quilmes-rafaela-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "argentino-de-quilmes-rafaela",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "atenas-rio-iv-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "atenas-rio-cuarto",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sportivo_y_Biblioteca_Atenas",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG73CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "atletico-concepcion-tucuman-ar-unresolved",
+      "uses": 41,
+      "seasons": [
+        1982,
+        1983
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "atletico-concepcion-tucuman",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Concepci%C3%B3n",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/arg82.html",
+        "https://www.rsssf.org/tablesa/arg83.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1982, 1983."
+    },
+    {
+      "unresolvedId": "atletico-ledesma-libertador-general-san-martin-ar-unresolved",
+      "uses": 45,
+      "seasons": [
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "atletico-ledesma-libertador-general-san-martin",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg77.html",
+        "https://www.rsssf.org/tablesa/arg78.html",
+        "https://www.rsssf.org/tablesa/arg79.html",
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Ledesma",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://www.rsssf.org/tablesa/arg81.html",
+        "https://www.rsssf.org/tablesa/arg82.html",
+        "https://www.rsssf.org/tablesa/arg83.html",
+        "https://www.rsssf.org/tablesa/arg84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1981, 1982, 1983, 1984."
+    },
+    {
+      "unresolvedId": "atletico-macachin-santa-rosa-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "atletico-macachin-santa-rosa",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Macach%C3%ADn",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "azul-athletic-azul-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "azul-athletic-azul",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Azul_Athletic_Club",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "bancruz-rio-gallegos-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981,
+        1982
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "bancruz-rio-gallegos",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Bancruz",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981, 1982."
+    },
+    {
+      "unresolvedId": "bartolome-mitre-corral-de-bustos-ar-unresolved",
+      "uses": 17,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "bartolome-mitre-corral-de-bustos",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "belgrano-zarate-ar-unresolved",
+      "uses": 29,
+      "seasons": [
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "belgrano-zarate",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1983, 1984."
+    },
+    {
+      "unresolvedId": "benjamin-matienzo-goya-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "benjamin-matienzo-goya",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1982."
+    },
+    {
+      "unresolvedId": "boca-unidos-corrientes-ar-unresolved",
+      "uses": 17,
+      "seasons": [
+        1982,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "boca-unidos-corrientes",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Boca_Unidos",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1982, 1984."
+    },
+    {
+      "unresolvedId": "central-entrerriano-gualeguaychu-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1982
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "central-entrerriano-gualeguaychu",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Central_Entrerriano",
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1982."
+    },
+    {
+      "unresolvedId": "defensores-de-belgrano-san-nicolas-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "defensores-de-belgrano-san-nicolas",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "deportivo-roca-rio-negro-ar-unresolved",
+      "uses": 41,
+      "seasons": [
+        1981,
+        1982
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "deportivo-roca-general-roca",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg78.html",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_General_Roca",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/arg81.html",
+        "https://www.rsssf.org/tablesa/arg82.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1981, 1982."
+    },
+    {
+      "unresolvedId": "el-ciclon-viedma-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "el-ciclon-carmen-de-patagones",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1982. Id taken from the sister lane RB3-ARG73CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json (that lane folds it into el-ciclon-carmen-de-patagones). 1977-80 uses added here."
+    },
+    {
+      "unresolvedId": "estacion-quequen-necochea-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "estacion-quequen",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Estaci%C3%B3n_Quequ%C3%A9n",
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1982."
+    },
+    {
+      "unresolvedId": "estudiantes-santiago-del-estero-ar-unresolved",
+      "uses": 33,
+      "seasons": [
+        1981,
+        1982
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "estudiantes-santiago-del-estero",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Estudiantes_(Santiago_del_Estero)",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/arg81.html",
+        "https://www.rsssf.org/tablesa/arg82.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1981, 1982."
+    },
+    {
+      "unresolvedId": "ferrocarril-concordia-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1982
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "ferrocarril-concordia",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_74",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_76",
+        "https://www.rsssf.org/tablesa/argint74.html",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint76.html",
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "Id taken over from RB3-ARG73CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1982."
+    },
+    {
+      "unresolvedId": "germinal-rawson-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "germinal-rawson",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Germinal",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG73CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1984."
+    },
+    {
+      "unresolvedId": "gimnasia-y-esgrima-concepcion-del-uruguay-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "gimnasia-y-esgrima-concepcion-del-uruguay",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://es.wikipedia.org/wiki/Club_Gimnasia_y_Esgrima_(Concepci%C3%B3n_del_Uruguay)",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "gimnasia-y-esgrima-santa-fe-ar-unresolved",
+      "uses": 7,
+      "seasons": [
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "gimnasia-y-esgrima-santa-fe",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Gimnasia_y_Esgrima_(Santa_Fe)",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1984."
+    },
+    {
+      "unresolvedId": "guarani-el-dorado-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "guarani-el-dorado",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "guarani-paso-de-los-libres-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "guarani-paso-de-los-libres",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1983, 1984."
+    },
+    {
+      "unresolvedId": "huahuel-niyeo-bariloche-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "huahuel-niyeo-bariloche",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1982."
+    },
+    {
+      "unresolvedId": "huracan-de-chabas-casilda-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "huracan-de-chabas-casilda",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1983, 1984."
+    },
+    {
+      "unresolvedId": "huracan-goya-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "huracan-goya",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1984."
+    },
+    {
+      "unresolvedId": "huracan-san-rafael-ar-unresolved",
+      "uses": 44,
+      "seasons": [
+        1981,
+        1982,
+        1983
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "huracan-san-rafael",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://es.wikipedia.org/wiki/Club_Hurac%C3%A1n_(San_Rafael)",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/arg81.html",
+        "https://www.rsssf.org/tablesa/arg82.html",
+        "https://www.rsssf.org/tablesa/arg83.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1981, 1982, 1983."
+    },
+    {
+      "unresolvedId": "huracan-tres-arroyos-ar-unresolved",
+      "uses": 31,
+      "seasons": [
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "huracan-tres-arroyos",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_(Tres_Arroyos)",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1981, 1982, 1983, 1984."
+    },
+    {
+      "unresolvedId": "independiente-bolivar-ar-unresolved",
+      "uses": 29,
+      "seasons": [
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "independiente-bolivar",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981, 1982, 1983, 1984."
+    },
+    {
+      "unresolvedId": "jorge-newbery-comodoro-rivadavia-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "jorge-newbery-comodoro-rivadavia",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Jorge_Newbery_(Comodoro_Rivadavia)",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_73",
+        "https://www.rsssf.org/tablesa/argint73.html",
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "Id taken over from RB3-ARG73CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1983."
+    },
+    {
+      "unresolvedId": "jorge-newbery-villa-mercedes-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "jorge-newbery-villa-mercedes",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Jorge_Newbery_(Villa_Mercedes)",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1983."
+    },
+    {
+      "unresolvedId": "juventud-agraria-cooperativista-las-brenas-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "juventud-agraria-cooperativista-las-brenas",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1983."
+    },
+    {
+      "unresolvedId": "juventud-unida-de-santa-rosa-catamarca-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "juventud-unida-de-santa-rosa-catamarca",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Juventud_Unida_de_Santa_Rosa",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1984."
+    },
+    {
+      "unresolvedId": "juventud-unida-gualeguaychu-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "juventud-unida-gualeguaychu",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Juventud_Unida",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "libertad-concordia-ar-unresolved",
+      "uses": 29,
+      "seasons": [
+        1981,
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "libertad-concordia",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981, 1983, 1984."
+    },
+    {
+      "unresolvedId": "loma-negra-olavarria-ar-unresolved",
+      "uses": 82,
+      "seasons": [
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "loma-negra-olavarria",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Loma_Negra",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://www.rsssf.org/tablesa/arg81.html",
+        "https://www.rsssf.org/tablesa/arg82.html",
+        "https://www.rsssf.org/tablesa/arg83.html",
+        "https://www.rsssf.org/tablesa/arg84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1981, 1982, 1983, 1984."
+    },
+    {
+      "unresolvedId": "napinda-colon-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1981,
+        1982
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "napinda-colon",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981, 1982."
+    },
+    {
+      "unresolvedId": "pacifico-general-alvear-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "pacifico-general-alvear",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1983, 1984."
+    },
+    {
+      "unresolvedId": "pucara-santa-fe-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "pucara-santa-fe",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "quilmes-mar-del-plata-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "quilmes-mar-del-plata",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Quilmes_(Mar_del_Plata)",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1984."
+    },
+    {
+      "unresolvedId": "racing-reconquista-ar-unresolved",
+      "uses": 31,
+      "seasons": [
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "racing-reconquista",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981, 1982, 1983, 1984."
+    },
+    {
+      "unresolvedId": "ramon-santamarina-tandil-ar-unresolved",
+      "uses": 16,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "ramon-santamarina-tandil",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://es.wikipedia.org/wiki/Club_y_Biblioteca_Ram%C3%B3n_Santamarina",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "renato-cesarini-rosario-ar-unresolved",
+      "uses": 85,
+      "seasons": [
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "renato-cesarini-rosario",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Renato_Cesarini",
+        "https://www.rsssf.org/tablesa/argint79.html",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://www.rsssf.org/tablesa/arg81.html",
+        "https://www.rsssf.org/tablesa/arg82.html",
+        "https://www.rsssf.org/tablesa/arg83.html",
+        "https://www.rsssf.org/tablesa/arg84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981, 1982, 1983, 1984."
+    },
+    {
+      "unresolvedId": "rivadavia-necochea-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "rivadavia-necochea",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Rivadavia",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1981."
+    },
+    {
+      "unresolvedId": "sarmiento-resistencia-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "sarmiento-resistencia",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg77.html",
+        "https://www.rsssf.org/tablesa/argint77.html",
+        "https://www.rsssf.org/tablesa/argint78.html",
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Resistencia)",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1984."
+    },
+    {
+      "unresolvedId": "sportivo-espanol-villa-angela-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1981,
+        1982
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "sportivo-espanol-villa-angela",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1981, 1982."
+    },
+    {
+      "unresolvedId": "sportivo-pedal-san-rafael-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG73CL clubs.json)",
+      "clubId": "sportivo-pedal-san-rafael",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_75",
+        "https://www.rsssf.org/tablesa/argint75.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG73CL (same club, one id); the club record is in incoming/RB3-ARG73CL/clubs.json. Used here in 1984."
+    },
+    {
+      "unresolvedId": "velez-sarsfield-mercedes-ar-unresolved",
+      "uses": 22,
+      "seasons": [
+        1983,
+        1984
+      ],
+      "resolution": "shared id (record in RB3-ARG77CL clubs.json)",
+      "clubId": "velez-sarsfield-mercedes",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint80.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Id taken over from RB3-ARG77CL (same club, one id); the club record is in incoming/RB3-ARG77CL/clubs.json. Used here in 1983, 1984."
+    },
+    {
+      "unresolvedId": "aeronautico-sarmiento-bell-ville-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "aeronautico-sarmiento-bell-ville",
+      "name": "Aeronáutico Sarmiento (Bell Ville)",
+      "town": "Leones",
+      "province": "Córdoba",
+      "founded": 1906,
+      "foundedText": "1 Oct 1906",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Aeron%C3%A1utico_Sarmiento",
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint82). Town: Leones, Córdoba. Es Wikipedia club article \"Club Atlético Aeronáutico Sarmiento\": founded 1 Oct 1906. The article places the club in Leones (Marcos Juárez department, Córdoba) and in the Liga de Bell Ville, which explains the RSSSF bracket; known as Sarmiento de Leones. Not assumed to be the 1981 \"Leones\" of the Regional (see unsure pairs)."
+    },
+    {
+      "unresolvedId": "alas-argentinas-bariloche-ar-unresolved",
+      "uses": 7,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "alas-argentinas-bariloche",
+      "name": "Alas Argentinas (Bariloche)",
+      "town": "San Carlos de Bariloche",
+      "province": "Río Negro",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: San Carlos de Bariloche, Río Negro. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Alas Argentinas\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "alianza-cutral-co-ar-unresolved",
+      "uses": 24,
+      "seasons": [
+        1981,
+        1982,
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "alianza-cutral-co",
+      "name": "Alianza (Cutral Có)",
+      "town": "Cutral Có",
+      "province": "Neuquén",
+      "founded": 1979,
+      "foundedText": "15 Apr 1979",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Alianza_(Cutral_Co)",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint81, argint82, argint83). Town: Cutral Có, Neuquén. Listed with its town in the es Wikipedia Torneo Regional 1981, 1982 participant/group tables. Es Wikipedia club article \"Club Social y Deportivo Alianza (Cutral Co)\": founded 15 Apr 1979. Formed by dissidents of Juventud Unida and Cutral-Có."
+    },
+    {
+      "unresolvedId": "alianza-futbolistica-villa-mercedes-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        1981,
+        1982,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "alianza-futbolistica-villa-mercedes",
+      "name": "Alianza Futbolística (Villa Mercedes)",
+      "town": "Villa Mercedes",
+      "province": "San Luis",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81, argint82, argint84). Town: Villa Mercedes, San Luis. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981, 1982, 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "alicopa-bariloche-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "alicopa-bariloche",
+      "name": "Alicopa (Bariloche)",
+      "town": "San Carlos de Bariloche",
+      "province": "Río Negro",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: San Carlos de Bariloche, Río Negro. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "alumni-azuleno-azul-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1982
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "alumni-azuleno-azul",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RSSSF 1982 prints \"Alumni Azuleño (Azul)\" = ARG73CL `alumni-azuleno-azul` (Alumni Azuleño, Azul; es Wikipedia 1981-82 tables name it \"Club Alumni Azuleño\")."
+    },
+    {
+      "unresolvedId": "alumni-casilda-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "alumni-casilda",
+      "name": "Alumni (Casilda)",
+      "town": "Casilda",
+      "province": "Santa Fe",
+      "founded": 1907,
+      "foundedText": "4 Aug 1907",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Alumni_(Casilda)",
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint82). Town: Casilda, Santa Fe. Es Wikipedia club article \"Club Atlético Alumni (Casilda)\": founded 4 Aug 1907. Founder of the Liga Casildense (1911)."
+    },
+    {
+      "unresolvedId": "alvear-villa-angela-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        1983,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "alvear-villa-angela",
+      "name": "Alvear (Villa Ángela)",
+      "town": "Villa Ángela",
+      "province": "Chaco",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83, argint84). Town: Villa Ángela, Chaco. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "americo-tesorieri-catamarca-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        1981
+      ],
+      "resolution": "already staged club (top-level staging/clubs.json)",
+      "clubId": "americo-tesorieri-catamarca",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981",
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Am%C3%A9rico_Tesorieri_(Catamarca)"
+      ],
+      "notes": "Already staged (top-level staging/clubs.json, ARG67-19, Copa Argentina 1969). RSSSF 1981 prints \"Américo Tesorieri (Catamarca)\", same club. New facts for its record (es Wikipedia \"Club Deportivo Américo Tesorieri (Catamarca)\", https://es.wikipedia.org/wiki/Club_Deportivo_Am%C3%A9rico_Tesorieri_(Catamarca)): full name Club Deportivo Américo Tesorieri, San Fernando del Valle de Catamarca, founded 13 Oct 1933, Liga Catamarqueña. Another es Wikipedia article, \"Club Atlético Américo Tesorieri\", is the club of La Rioja city (1926) and is what the 1981 Torneo Regional table links to: not this club."
+    },
+    {
+      "unresolvedId": "andes-talleres-mendoza-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "andes-talleres-mendoza",
+      "name": "Andes Talleres (Mendoza)",
+      "town": "Godoy Cruz",
+      "province": "Mendoza",
+      "founded": 1933,
+      "foundedText": "9 Jul 1933",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Andes_Talleres_Sport_Club",
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint83). Town: Godoy Cruz, Mendoza. Es Wikipedia club article \"Andes Talleres Sport Club\": founded 9 Jul 1933. The article places the club in Godoy Cruz (Greater Mendoza); RSSSF brackets Mendoza."
+    },
+    {
+      "unresolvedId": "anguinan-chilecito-ar-unresolved",
+      "uses": 7,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "anguinan-chilecito",
+      "name": "Anguiñán (Chilecito)",
+      "town": "Chilecito",
+      "province": "La Rioja",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Chilecito, La Rioja. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "argentino-firmat-ar-unresolved",
+      "uses": 7,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "argentino-firmat",
+      "name": "Argentino (Firmat)",
+      "town": "Firmat",
+      "province": "Santa Fe",
+      "founded": 1922,
+      "foundedText": "1 Aug 1922",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Argentino_(Firmat)",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint84). Town: Firmat, Santa Fe. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. Es Wikipedia club article \"Club Atlético Argentino (Firmat)\": founded 1 Aug 1922."
+    },
+    {
+      "unresolvedId": "aristobulo-del-valle-obera-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "aristobulo-del-valle-obera",
+      "name": "Aristóbulo del Valle (Oberá)",
+      "town": "Oberá",
+      "province": "Misiones",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Oberá, Misiones. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "asociacion-espanola-jorge-ross-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "asociacion-espanola-jorge-ross",
+      "name": "Asociación Española (Jorge Ross)",
+      "town": "Jorge W. Ross",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Jorge W. Ross, Córdoba. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-chabas-casilda-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-chabas-casilda",
+      "name": "Atlético Chabás (Casilda)",
+      "town": "Chabás",
+      "province": "Santa Fe",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Chabás, Santa Fe. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. RSSSF brackets Casilda (the Liga Casildense seat); es Wikipedia 1981 table lists \"Atlético Chabás\", Chabás, Liga Casildense. Kept apart from Huracán de Chabás."
+    },
+    {
+      "unresolvedId": "atletico-chilecito-la-rioja-ar-unresolved",
+      "uses": 7,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-chilecito-la-rioja",
+      "name": "Atlético Chilecito",
+      "town": "Chilecito",
+      "province": "La Rioja",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Chilecito, La Rioja. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-de-la-juventud-alianza-san-juan-ar-unresolved",
+      "uses": 14,
+      "seasons": [
+        1983,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-de-la-juventud-alianza-san-juan",
+      "name": "Atlético de la Juventud Alianza (San Juan)",
+      "town": "Santa Lucía",
+      "province": "San Juan",
+      "founded": 1905,
+      "foundedText": "14 Jun 1905",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_la_Juventud_Alianza",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint83, argint84). Town: Santa Lucía, San Juan. Es Wikipedia club article \"Club Atlético de la Juventud Alianza\": founded 14 Jun 1905. Infobox founding date; the article places the seat in Santa Lucía (San Juan); RSSSF brackets San Juan."
+    },
+    {
+      "unresolvedId": "atletico-obera-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-obera",
+      "name": "Atlético (Oberá)",
+      "town": "Oberá",
+      "province": "Misiones",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Oberá, Misiones. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-parana-zarate-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1981,
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-parana-zarate",
+      "name": "Atlético Paraná (Zárate)",
+      "town": "Zárate",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81, argint82). Town: Zárate, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981, 1982 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "atletico-rafaela-rafaela-ar-unresolved",
+      "uses": 26,
+      "seasons": [
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "already staged club (top-level staging/clubs.json)",
+      "clubId": "club-atletico-de-rafaela",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983",
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Mutual_Social_y_Deportiva_Atl%C3%A9tico_de_Rafaela"
+      ],
+      "notes": "Already staged as `club-atletico-de-rafaela` (Atlético de Rafaela, Rafaela, Santa Fe, founded 13 Jan 1907; es Wikipedia \"Asociación Mutual Social y Deportiva Atlético de Rafaela\"). RSSSF prints \"Atlético Rafaela (Rafaela)\" in the 1982-84 Regional. Same club, one id."
+    },
+    {
+      "unresolvedId": "atletico-santa-rosa-la-pampa-ar-unresolved",
+      "uses": 19,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "atletico-santa-rosa-la-pampa",
+      "name": "Atlético Santa Rosa (La Pampa)",
+      "town": "Santa Rosa",
+      "province": "La Pampa",
+      "founded": 1923,
+      "foundedText": "2 Jun 1923",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Santa_Rosa",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/arg83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint83). Town: Santa Rosa, La Pampa. Listed with its town in the es Wikipedia Torneo Regional 1983 participant/group tables. Es Wikipedia club article \"Club Atlético Santa Rosa\": founded 2 Jun 1923. Colours: white and black. Kept apart from Atlético Macachín (Santa Rosa) and from All Boys (Santa Rosa)."
+    },
+    {
+      "unresolvedId": "belgrano-esquel-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1982,
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "belgrano-esquel",
+      "name": "Belgrano (Esquel)",
+      "town": "Esquel",
+      "province": "Chubut",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82, argint83). Town: Esquel, Chubut. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1982 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "boca-juniors-bariloche-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "boca-juniors-bariloche",
+      "name": "Boca Juniors (Bariloche)",
+      "town": "San Carlos de Bariloche",
+      "province": "Río Negro",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: San Carlos de Bariloche, Río Negro. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "bowen-general-alvear-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "bowen-general-alvear",
+      "name": "Bowen (General Alvear)",
+      "town": "General Alvear",
+      "province": "Mendoza",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: General Alvear, Mendoza. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Atlético Bowen\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "c-a-anatuya-anatuya-ar-unresolved",
+      "uses": 7,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "c-a-anatuya-anatuya",
+      "name": "C.A. Añatuya (Añatuya)",
+      "town": "Añatuya",
+      "province": "Santiago del Estero",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Añatuya, Santiago del Estero. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "c-a-azul-azul-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "c-a-azul-azul",
+      "name": "C.A. Azul (Azul)",
+      "town": "Azul",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Azul, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "calaveras-pehuajo-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "calaveras-pehuajo",
+      "name": "Calaveras (Pehuajó)",
+      "town": "Pehuajó",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Pehuajó, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Atlético Calaveras\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "campito-colon-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "campito-colon",
+      "name": "Campito (Colón)",
+      "town": "Colón",
+      "province": null,
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Colón (province ambiguous, left open). RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Colón is ambiguous (Buenos Aires or Entre Ríos); no table for this entry names a league or province."
+    },
+    {
+      "unresolvedId": "campo-largo-roque-saenz-pena-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "campo-largo-roque-saenz-pena",
+      "name": "Campo Largo (Roque Sáenz Peña)",
+      "town": "Presidencia Roque Sáenz Peña",
+      "province": "Chaco",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Presidencia Roque Sáenz Peña, Chaco. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "canalense-canals-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "canalense-canals",
+      "name": "Canalense (Canals)",
+      "town": "Canals",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Canals, Córdoba. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "capitan-freyches-paso-de-los-libres-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "capitan-freyches-paso-de-los-libres",
+      "name": "Capitán Freyches (Paso de los Libres)",
+      "town": "Paso de los Libres",
+      "province": "Corrientes",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Paso de los Libres, Corrientes. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "centenario-chanar-ladeado-ar-unresolved",
+      "uses": 33,
+      "seasons": [
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "centenario-chanar-ladeado",
+      "name": "Centenario (Chañar Ladeado)",
+      "town": "Chañar Ladeado",
+      "province": "Santa Fe",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81, argint82, argint83, argint84). Town: Chañar Ladeado, Santa Fe. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "central-goya-goya-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "central-goya-goya",
+      "name": "Central Goya (Goya)",
+      "town": "Goya",
+      "province": "Corrientes",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Goya, Corrientes. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "chaquenos-unidos-roque-saenz-pena-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "chaquenos-unidos-roque-saenz-pena",
+      "name": "Chaqueños Unidos (Roque Sáenz Peña)",
+      "town": "Presidencia Roque Sáenz Peña",
+      "province": "Chaco",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Presidencia Roque Sáenz Peña, Chaco. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "circulo-italiano-campana-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "circulo-italiano-campana",
+      "name": "Círculo Italiano (Campana)",
+      "town": "Campana",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Campana, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1983 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "colon-chivilcoy-ar-unresolved",
+      "uses": 16,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "colon-chivilcoy",
+      "name": "Colón (Chivilcoy)",
+      "town": "Chivilcoy",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Chivilcoy, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Atlético Colón (Chivilcoy)\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "cultural-serrano-laboulaye-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "cultural-serrano-laboulaye",
+      "name": "Cultural Serrano (Laboulaye)",
+      "town": "Laboulaye",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Laboulaye, Córdoba. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "cuyaya-jujuy-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "cuyaya-jujuy",
+      "name": "Atlético Cuyaya (Jujuy)",
+      "town": "San Salvador de Jujuy",
+      "province": "Jujuy",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: San Salvador de Jujuy, Jujuy. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1983 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "defensores-de-la-boca-la-rioja-ar-unresolved",
+      "uses": 7,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "defensores-de-la-boca-la-rioja",
+      "name": "Defensores de La Boca (La Rioja)",
+      "town": "La Rioja",
+      "province": "La Rioja",
+      "founded": 1930,
+      "foundedText": "3 Nov 1930",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_de_La_Boca_(La_Rioja)",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint84). Town: La Rioja, La Rioja. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. Es Wikipedia club article \"Club Atlético Defensores de La Boca (La Rioja)\": founded 3 Nov 1930."
+    },
+    {
+      "unresolvedId": "defensores-de-la-plata-chilecito-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "defensores-de-la-plata-chilecito",
+      "name": "Defensores de La Plata (Chilecito)",
+      "town": "Chilecito",
+      "province": "La Rioja",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Chilecito, La Rioja. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Defensores de La Plata (Chilecito)\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "defensores-talleres-venado-tuerto-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        1983,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "defensores-talleres-venado-tuerto",
+      "name": "Defensores Talleres (Venado Tuerto)",
+      "town": "Venado Tuerto",
+      "province": "Santa Fe",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83, argint84). Town: Venado Tuerto, Santa Fe. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "defensores-unidos-san-pedro-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "defensores-unidos-san-pedro",
+      "name": "Defensores Unidos (San Pedro)",
+      "town": "San Pedro",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: San Pedro, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1982 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. The es Wikipedia Torneo Regional 1982 table links this entry to the article \"Club Atlético Defensores Unidos\", which is the club of Zárate (founded 14 Jul 1914), not San Pedro: link not taken."
+    },
+    {
+      "unresolvedId": "deportivo-la-plata-la-plata-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-la-plata-la-plata",
+      "name": "Deportivo La Plata (La Plata)",
+      "town": "La Plata",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: La Plata, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "deportivo-maderense-pehuajo-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        1983,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-maderense-pehuajo",
+      "name": "Deportivo Maderense (Pehuajó)",
+      "town": "Pehuajó",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83, argint84). Town: Pehuajó, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "deportivo-tabacal-el-bermejo-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-tabacal-el-bermejo",
+      "name": "Deportivo Tabacal (El Bermejo)",
+      "town": "Ingenio San Martín del Tabacal",
+      "province": "Salta",
+      "founded": 1970,
+      "foundedText": "29 Jun 1970",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Tabacal",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint81). Town: Ingenio San Martín del Tabacal, Salta. Es Wikipedia club article \"Club Deportivo Tabacal\": founded 29 Jun 1970. Seat: Ingenio San Martín del Tabacal, Orán department, Salta; league: Liga del Fútbol del Bermejo (RSSSF brackets El Bermejo). Also printed \"Tabacal (El Bermejo)\" (folded here)."
+    },
+    {
+      "unresolvedId": "deportivo-veronica-la-plata-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "deportivo-veronica-la-plata",
+      "name": "Deportivo Verónica (La Plata)",
+      "town": "La Plata",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: La Plata, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1982 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Social y Deportivo Verónica\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "don-orione-resistencia-ar-unresolved",
+      "uses": 14,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "don-orione-resistencia",
+      "name": "Don Orione (Resistencia)",
+      "town": "Barranqueras",
+      "province": "Chaco",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Don_Orione_Atletic_Club",
+        "https://www.rsssf.org/tablesa/argint81.html"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint81). Town: Barranqueras, Chaco. Es Wikipedia club article \"Don Orione Atletic Club\": no founding date printed in the lead. The article places the club in Barranqueras (Chaco), next to Resistencia; the es Wikipedia 1981 table also says Barranqueras."
+    },
+    {
+      "unresolvedId": "douglas-haig-pergamino-ar-unresolved",
+      "uses": 45,
+      "seasons": [
+        1981,
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "douglas-haig-pergamino",
+      "name": "Douglas Haig (Pergamino)",
+      "town": "Pergamino",
+      "province": "Buenos Aires",
+      "founded": 1918,
+      "foundedText": "18 Nov 1918",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Douglas_Haig",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint81, argint82, argint83, argint84). Town: Pergamino, Buenos Aires. Listed with its town in the es Wikipedia Torneo Regional 1981, 1982, 1983, 1984 participant/group tables. Es Wikipedia club article \"Club Atlético Douglas Haig\": founded 18 Nov 1918. Founded as Club Atlético Ferrocarril Central Argentino General Douglas Haig."
+    },
+    {
+      "unresolvedId": "el-linqueno-junin-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "el-linqueno-junin",
+      "name": "El Linqueño (Junín)",
+      "town": "Junín",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Junín, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1983 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. The es Wikipedia article \"Club Atlético El Linqueño\" places the club in Lincoln (founded 1915), while the 1983 table lists it with Junín: not taken, see unsure pairs."
+    },
+    {
+      "unresolvedId": "el-progreso-mercedes-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "el-progreso-mercedes",
+      "name": "El Progreso (Mercedes)",
+      "town": "Mercedes",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Mercedes, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1982 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. RSSSF prints \"El Progreso (Mercedes)\"; the es Wikipedia 1982 table lists \"Mercedes del Progreso\" (Liga Mercedina) and links it to \"Club Mercedes\" (Mercedes BA, founded 12 May 1875). Not taken, see unsure pairs. Mercedes is ambiguous by town alone; Liga Mercedina puts it in Buenos Aires."
+    },
+    {
+      "unresolvedId": "estrella-de-berisso-la-plata-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "estrella-de-berisso-la-plata",
+      "name": "Estrella de Berisso (La Plata)",
+      "town": "Berisso",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Berisso, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Atlético Estrella de Berisso\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "estrella-del-norte-caleta-olivia-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "estrella-del-norte-caleta-olivia",
+      "name": "Estrella del Norte (Caleta Olivia)",
+      "town": "Caleta Olivia",
+      "province": "Santa Cruz",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Caleta Olivia, Santa Cruz. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "estudiantes-la-rioja-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "estudiantes-la-rioja",
+      "name": "Estudiantes (La Rioja)",
+      "town": "La Rioja",
+      "province": "La Rioja",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: La Rioja, La Rioja. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "estudiantes-mercedes-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "estudiantes-mercedes",
+      "name": "Estudiantes (Mercedes)",
+      "town": "Mercedes",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Mercedes, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Mercedes is ambiguous by town alone; the Liga Mercedina de Fútbol (es Wikipedia 1981 table) puts it in Buenos Aires. Es Wikipedia names the club \"Club Atlético Estudiantes (Mercedes)\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "ex-alumnos-escuela-185-obera-ar-unresolved",
+      "uses": 17,
+      "seasons": [
+        1981,
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "ex-alumnos-escuela-185-obera",
+      "name": "Ex Alumnos Escuela 185 (Oberá)",
+      "town": "Oberá",
+      "province": "Misiones",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81, argint82). Town: Oberá, Misiones. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "ferro-carril-oeste-general-pico-ar-unresolved",
+      "uses": 36,
+      "seasons": [
+        1981,
+        1982,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "ferro-carril-oeste-general-pico",
+      "name": "Ferro Carril Oeste (General Pico)",
+      "town": "General Pico",
+      "province": "La Pampa",
+      "founded": 1934,
+      "foundedText": "24 Jun 1934",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste_(General_Pico)",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/arg81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/arg82.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://www.rsssf.org/tablesa/arg84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint81, argint82, argint84). Town: General Pico, La Pampa. Listed with its town in the es Wikipedia Torneo Regional 1981, 1982, 1984 participant/group tables. Es Wikipedia club article \"Club Ferro Carril Oeste (General Pico)\": founded 24 Jun 1934. Nacional guest 1984 (the article says it played the Campeonato Nacional 1984)."
+    },
+    {
+      "unresolvedId": "ferrocarriles-del-estado-las-brenas-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "ferrocarriles-del-estado-las-brenas",
+      "name": "Ferrocarriles del Estado (Las Breñas)",
+      "town": "Las Breñas",
+      "province": "Chaco",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Las Breñas, Chaco. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Ferrocarriles del Estado (Las Breñas)\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "ficoseco-el-carmen-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "ficoseco-el-carmen",
+      "name": "Deportivo Ficoseco (El Carmen)",
+      "town": "El Carmen",
+      "province": "Jujuy",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82, argint83, argint84). Town: El Carmen, Jujuy. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1983 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "florencio-varela-chivilcoy-ar-unresolved",
+      "uses": 26,
+      "seasons": [
+        1982,
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "florencio-varela-chivilcoy",
+      "name": "Florencio Varela (Chivilcoy)",
+      "town": "Chivilcoy",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82, argint83). Town: Chivilcoy, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1982, 1983 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Social, Atlético y Cultural Florencio Varela\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "gaiman-fc-trelew-ar-unresolved",
+      "uses": 7,
+      "seasons": [
+        1981
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "gaiman-futbol-club",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RSSSF 1981 prints \"Gaiman FC (Trelew)\" (Gaiman is in the Trelew area, Liga del Valle del Chubut); same club as ARG73CL `gaiman-futbol-club` (es Wikipedia 1981 table: \"Gaiman Fútbol Club\", Gaiman, Chubut)."
+    },
+    {
+      "unresolvedId": "general-saavedra-comodoro-rivadavia-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "general-saavedra-comodoro-rivadavia",
+      "name": "General Saavedra (Comodoro Rivadavia)",
+      "town": "Comodoro Rivadavia",
+      "province": "Chubut",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Comodoro Rivadavia, Chubut. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1982 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Atlético General Saavedra\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "general-san-martin-la-plata-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "general-san-martin-la-plata",
+      "name": "General San Martín (La Plata)",
+      "town": "La Plata",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: La Plata, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "independencia-san-pedro-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "independencia-san-pedro",
+      "name": "Independencia (San Pedro)",
+      "town": "San Pedro",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: San Pedro, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Independencia (San Pedro)\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "independiente-chilecito-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "independiente-chilecito",
+      "name": "Independiente (Chilecito)",
+      "town": "Chilecito",
+      "province": "La Rioja",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Chilecito, La Rioja. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "independiente-general-madariaga-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "independiente-general-madariaga",
+      "name": "Independiente (General Madariaga)",
+      "town": "General Madariaga",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: General Madariaga, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "independiente-hipolito-yrigoyen-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "independiente-el-bermejo",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RSSSF 1984 prints \"Independiente (Hipólito Yrigoyen)\", ARG77CL staged 1980 \"Independiente (El Bermejo)\" (province left as Mendoza there). The es Wikipedia article of Club Deportivo Tabacal names its rival as \"Club Atlético Independiente de Hipólito Irigoyen\" in the same Liga del Bermejo (Salta); El Bermejo is the league. Folded to the ARG77CL id as probable; its province (Mendoza) is probably wrong, Salta fits."
+    },
+    {
+      "unresolvedId": "independiente-necochea-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "independiente-necochea",
+      "name": "Independiente (Necochea)",
+      "town": "Necochea",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Necochea, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1983 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "independiente-rio-iii-ar-unresolved",
+      "uses": 7,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "independiente-rio-iii",
+      "name": "Independiente (Río Tercero)",
+      "town": "Río Tercero",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Río Tercero, Córdoba. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "independiente-tandil-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "independiente-tandil",
+      "name": "Independiente (Tandil)",
+      "town": "Tandil",
+      "province": "Buenos Aires",
+      "founded": 1918,
+      "foundedText": "9 Jul 1918",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Independiente_(Tandil)",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint83). Town: Tandil, Buenos Aires. Listed with its town in the es Wikipedia Torneo Regional 1983 participant/group tables. Es Wikipedia club article \"Club Independiente (Tandil)\": founded 9 Jul 1918."
+    },
+    {
+      "unresolvedId": "j-m-estrada-formosa-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "j-m-estrada-formosa",
+      "name": "J. M. Estrada (Formosa)",
+      "town": "Formosa",
+      "province": "Formosa",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Formosa, Formosa. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "jorge-newbery-anatuya-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "jorge-newbery-anatuya",
+      "name": "Jorge Newbery (Añatuya)",
+      "town": "Añatuya",
+      "province": "Santiago del Estero",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Añatuya, Santiago del Estero. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "jorge-newbery-carmen-de-patagones-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "jorge-newbery-carmen-de-patagones",
+      "name": "Jorge Newbery (Carmen de Patagones)",
+      "town": "Carmen de Patagones",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Carmen de Patagones, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Carmen de Patagones lies in Buenos Aires province but plays in the Liga Rionegrina (same as El Ciclón of ARG77CL)."
+    },
+    {
+      "unresolvedId": "juventud-hogar-y-selva-el-dorado-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "juventud-hogar-y-selva-el-dorado",
+      "name": "Juventud Hogar y Selva (Eldorado)",
+      "town": "Eldorado",
+      "province": "Misiones",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Eldorado, Misiones. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "juventud-unida-campana-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "juventud-unida-campana",
+      "name": "Juventud Unida (Campana)",
+      "town": "Campana",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Campana, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "juventud-unida-general-madariaga-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        1981,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "juventud-unida-general-madariaga",
+      "name": "Juventud Unida (General Madariaga)",
+      "town": "General Madariaga",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81, argint84). Town: General Madariaga, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981, 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "juventus-juniors-bragado-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "juventus-juniors-bragado",
+      "name": "Juventus Juniors (Bragado)",
+      "town": "Bragado",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Bragado, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "l-n-alem-villa-maria-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981,
+        1982
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "alem-villa-maria",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RSSSF 1981-82 prints \"L.N. Alem (Villa María)\" = Leandro N. Alem of Villa María (es Wikipedia table link \"Club Leandro N. Alem (Villa María)\"); ARG77CL staged \"Alem (Villa María)\". Folded to its id."
+    },
+    {
+      "unresolvedId": "la-movediza-tandil-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "la-movediza-tandil",
+      "name": "La Movediza (Tandil)",
+      "town": "Tandil",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Tandil, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1982 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "las-heras-caleta-olivia-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "las-heras-caleta-olivia",
+      "name": "Las Heras (Caleta Olivia)",
+      "town": "Caleta Olivia",
+      "province": "Santa Cruz",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Caleta Olivia, Santa Cruz. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1983 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "leones-bell-ville-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "leones-bell-ville",
+      "name": "Leones (Bell Ville)",
+      "town": "Leones",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Leones, Córdoba. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Atlético Biblioteca y Talleres (Leones)\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "mariano-moreno-junin-ar-unresolved",
+      "uses": 28,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "mariano-moreno-junin",
+      "name": "Mariano Moreno (Junín)",
+      "town": "Junín",
+      "province": "Buenos Aires",
+      "founded": 1916,
+      "foundedText": "20 Jun 1916",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Mariano_Moreno",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/arg82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint82). Town: Junín, Buenos Aires. Listed with its town in the es Wikipedia Torneo Regional 1982 participant/group tables. Es Wikipedia club article \"Club Atlético Mariano Moreno\": founded 20 Jun 1916. Nacional guest 1982 (the article says it played the Campeonato Nacional 1982)."
+    },
+    {
+      "unresolvedId": "melo-laboulaye-ar-unresolved",
+      "uses": 7,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "melo-laboulaye",
+      "name": "Melo (Laboulaye)",
+      "town": "Laboulaye",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Laboulaye, Córdoba. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "municipal-anatuya-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "municipal-anatuya",
+      "name": "Municipal (Añatuya)",
+      "town": "Añatuya",
+      "province": "Santiago del Estero",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Añatuya, Santiago del Estero. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "parana-san-nicolas-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "atletico-parana-san-nicolas",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RSSSF 1984 prints \"Paraná (San Nicolás)\"; es Wikipedia 1984 prints \"Atlético Paraná (San Nicolás)\". Same club as ARG73CL `atletico-parana-san-nicolas`."
+    },
+    {
+      "unresolvedId": "parana-san-pedro-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        1983,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "parana-san-pedro",
+      "name": "Paraná (San Pedro)",
+      "town": "San Pedro",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83, argint84). Town: San Pedro, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1983, 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "platense-campana-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1981,
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "platense-campana",
+      "name": "Platense (Campana)",
+      "town": "Campana",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81, argint82). Town: Campana, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981, 1982 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Atlético Platense (Campana)\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "policial-catamarca-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "atletico-policial-catamarca",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RSSSF 1983 prints \"Policial (Catamarca)\"; the sister lane took the same club as \"Atlético Policial\" of San Fernando del Valle de Catamarca (es Wikipedia \"Club Atlético Policial\"). Folded to its id."
+    },
+    {
+      "unresolvedId": "porteno-colon-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1982,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "porteno-colon",
+      "name": "Porteño (Colón)",
+      "town": "Colón",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82, argint84). Town: Colón, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1982, 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "pueblo-nuevo-gualeguaychu-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "pueblo-nuevo-gualeguaychu",
+      "name": "Pueblo Nuevo (Gualeguaychú)",
+      "town": "Gualeguaychú",
+      "province": "Entre Ríos",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Gualeguaychú, Entre Ríos. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "racing-club-eduardo-castex-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "racing-club-eduardo-castex",
+      "name": "Racing Club (Eduardo Castex)",
+      "town": "Eduardo Castex",
+      "province": "La Pampa",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Eduardo Castex, La Pampa. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "racing-club-gualeguaychu-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "racing-gualeguaychu",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Same name and town as ARG73CL `racing-gualeguaychu` (Racing Club, Gualeguaychú)."
+    },
+    {
+      "unresolvedId": "racing-de-gardey-tandil-ar-unresolved",
+      "uses": 16,
+      "seasons": [
+        1984
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "racing-gardey",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RSSSF 1984 prints \"Racing de Gardey (Tandil)\"; Gardey is in the Tandil partido; ARG73CL `racing-gardey` (Racing Club, Gardey)."
+    },
+    {
+      "unresolvedId": "regatas-san-nicolas-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "regatas-san-nicolas",
+      "name": "Regatas (San Nicolás)",
+      "town": "San Nicolás de los Arroyos",
+      "province": "Buenos Aires",
+      "founded": 1892,
+      "foundedText": "22 Oct 1892",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_de_Regatas_San_Nicol%C3%A1s",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint83). Town: San Nicolás de los Arroyos, Buenos Aires. Listed with its town in the es Wikipedia Torneo Regional 1983 participant/group tables. Es Wikipedia club article \"Club de Regatas San Nicolás\": founded 22 Oct 1892. Colours (infobox): blue and orange."
+    },
+    {
+      "unresolvedId": "rivadavia-lincoln-ar-unresolved",
+      "uses": 16,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "rivadavia-lincoln",
+      "name": "Rivadavia (Lincoln)",
+      "town": "Lincoln",
+      "province": "Buenos Aires",
+      "founded": 1915,
+      "foundedText": "22 Mar 1915",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Rivadavia",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint84). Town: Lincoln, Buenos Aires. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. Es Wikipedia club article \"Club Rivadavia\": founded 22 Mar 1915."
+    },
+    {
+      "unresolvedId": "rivera-paso-de-los-libres-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "rivera-paso-de-los-libres",
+      "name": "Rivera (Paso de los Libres)",
+      "town": "Paso de los Libres",
+      "province": "Corrientes",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Paso de los Libres, Corrientes. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-cristobal-santa-fe-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "san-cristobal-santa-fe",
+      "name": "San Cristóbal (Santa Fe)",
+      "town": "Santa Fe",
+      "province": "Santa Fe",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Santa Fe, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-jorge-anatuya-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "san-jorge-anatuya",
+      "name": "San Jorge (Añatuya)",
+      "town": "Añatuya",
+      "province": "Santiago del Estero",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Añatuya, Santiago del Estero. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-jose-colon-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "san-jose-colon",
+      "name": "San José (Colón)",
+      "town": "Colón",
+      "province": null,
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Colón (province ambiguous, left open). RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Colón is ambiguous (Buenos Aires or Entre Ríos); es Wikipedia 1984 prints \"San José (San José)\"."
+    },
+    {
+      "unresolvedId": "san-lorenzo-catamarca-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "san-lorenzo-de-alem-catamarca",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RSSSF 1982 prints \"San Lorenzo (Catamarca)\"; the es Wikipedia article \"Club Atlético San Lorenzo de Alem\" is the club of Catamarca (San Fernando del Valle de Catamarca) in the Liga Catamarqueña; ARG77CL id."
+    },
+    {
+      "unresolvedId": "san-lorenzo-de-varga-la-rioja-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "san-lorenzo-de-varga-la-rioja",
+      "name": "San Lorenzo de Vargas (La Rioja)",
+      "town": "La Rioja",
+      "province": "La Rioja",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Lorenzo_de_Vargas",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint81). Town: La Rioja, La Rioja. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. Es Wikipedia club article \"Club Atlético San Lorenzo de Vargas\": no founding date printed in the lead."
+    },
+    {
+      "unresolvedId": "san-lorenzo-general-madariaga-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "san-lorenzo-general-madariaga",
+      "name": "San Lorenzo (General Madariaga)",
+      "town": "General Madariaga",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: General Madariaga, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-lorenzo-rio-gallegos-ar-unresolved",
+      "uses": 20,
+      "seasons": [
+        1983,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "san-lorenzo-rio-gallegos",
+      "name": "San Lorenzo (Río Gallegos)",
+      "town": "Río Gallegos",
+      "province": "Santa Cruz",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83, argint84). Town: Río Gallegos, Santa Cruz. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1983, 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-martin-cipolletti-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "san-martin-cipolletti",
+      "name": "San Martín (Cipolletti)",
+      "town": "Cipolletti",
+      "province": "Río Negro",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Cipolletti, Río Negro. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1982 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-martin-de-valle-viejo-catamarca-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "san-martin-de-valle-viejo-catamarca",
+      "name": "San Martín de Valle Viejo (Catamarca)",
+      "town": "Valle Viejo",
+      "province": "Catamarca",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Valle Viejo, Catamarca. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-martin-esquel-ar-unresolved",
+      "uses": 7,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "san-martin-esquel",
+      "name": "San Martín (Esquel)",
+      "town": "Esquel",
+      "province": "Chubut",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Esquel, Chubut. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-martin-laboulaye-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "san-martin-laboulaye",
+      "name": "San Martín (Laboulaye)",
+      "town": "Laboulaye",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: Laboulaye, Córdoba. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "san-martin-pehuajo-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "san-martin-pehuajo",
+      "name": "San Martín (Pehuajó)",
+      "town": "Pehuajó",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Pehuajó, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1982 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Atlético General San Martín (Pehuajó)\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "santa-paula-gobernador-galvez-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "santa-paula-gobernador-galvez",
+      "name": "Santa Paula (Gobernador Gálvez)",
+      "town": "Gobernador Gálvez",
+      "province": "Santa Fe",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Gobernador Gálvez, Santa Fe. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "sarmiento-santiago-del-estero-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "already staged club (top-level staging/clubs.json)",
+      "clubId": "sarmiento-santiago-del-estero",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(La_Banda)"
+      ],
+      "notes": "Already staged (top-level staging/clubs.json, ARG67-19, \"not Sarmiento of Junín; city Santiago del Estero\"). RSSSF 1983 prints \"Sarmiento (Santiago del Estero)\", taken as the same club. Candidate article, not confirmed: es Wikipedia \"Club Atlético Sarmiento (La Banda)\" (founded 16 Apr 1909, Liga Santiagueña); see unsure pairs."
+    },
+    {
+      "unresolvedId": "social-club-ramallo-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "social-club-ramallo",
+      "name": "Social Club (Ramallo)",
+      "town": "Ramallo",
+      "province": "Buenos Aires",
+      "founded": 1911,
+      "foundedText": "11 May 1911",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_Ramallo",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint82). Town: Ramallo, Buenos Aires. Listed with its town in the es Wikipedia Torneo Regional 1982 participant/group tables. Es Wikipedia club article \"Club Social Ramallo\": founded 11 May 1911. RSSSF prints \"Social Club (Ramallo)\"; Liga Nicoleña since 1976."
+    },
+    {
+      "unresolvedId": "social-rojas-valle-viejo-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "social-rojas-valle-viejo",
+      "name": "Social Rojas (Valle Viejo)",
+      "town": "Valle Viejo",
+      "province": "Catamarca",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Valle Viejo, Catamarca. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "sport-pacifico-general-alvear-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "pacifico-general-alvear",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RSSSF 1982 prints \"Sport Pacífico (General Alvear)\" (es Wikipedia \"Sport Club Pacífico\", General Alvear, Mendoza, founded 24 Sep 1922); ARG73CL staged it as `pacifico-general-alvear`. One club, one id."
+    },
+    {
+      "unresolvedId": "sporting-club-corral-de-bustos-ar-unresolved",
+      "uses": 6,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "sporting-club-corral-de-bustos",
+      "name": "Sporting Club (Corral de Bustos)",
+      "town": "Corral de Bustos",
+      "province": "Córdoba",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Corral de Bustos, Córdoba. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Kept apart from Bartolomé Mitre (Corral de Bustos); es Wikipedia has an article \"Club Atlético Social Corralense\" for the town, not taken (name differs)."
+    },
+    {
+      "unresolvedId": "sportivo-barracas-colon-ar-unresolved",
+      "uses": 18,
+      "seasons": [
+        1981,
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "sportivo-barracas-colon",
+      "name": "Sportivo Barracas (Colón)",
+      "town": "Colón",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81, argint83). Town: Colón, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Sportivo Barracas (Colón)\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "sportivo-belgrano-rio-iii-ar-unresolved",
+      "uses": 4,
+      "seasons": [
+        1982
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "sportivo-belgrano-rio-tercero",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RSSSF prints Río III for Río Tercero; ARG77CL `sportivo-belgrano-rio-tercero` is the same town and name."
+    },
+    {
+      "unresolvedId": "sportivo-bragado-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "sportivo-bragado",
+      "name": "Sportivo (Bragado)",
+      "town": "Bragado",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Bragado, Buenos Aires. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "sportivo-el-dorado-el-dorado-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        1982,
+        1984
+      ],
+      "resolution": "same club as an existing id",
+      "clubId": "sportivo-el-dorado-misiones",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "Same name and town (El Dorado, Misiones) as ARG77CL `sportivo-el-dorado-misiones`."
+    },
+    {
+      "unresolvedId": "sportivo-pampa-roque-saenz-pena-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "sportivo-pampa-roque-saenz-pena",
+      "name": "Sportivo Pampa (Roque Sáenz Peña)",
+      "town": "Presidencia Roque Sáenz Peña",
+      "province": "Chaco",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Presidencia Roque Sáenz Peña, Chaco. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "tabacal-el-bermejo-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1982,
+        1983
+      ],
+      "resolution": "same club as another unresolved id of this batch",
+      "clubId": "deportivo-tabacal-el-bermejo",
+      "confidence": "probable",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RSSSF 1982-83 prints \"Tabacal (El Bermejo)\", 1981 \"Deportivo Tabacal (El Bermejo)\": Club Deportivo Tabacal of the Liga del Bermejo (es Wikipedia 1982-83 tables: \"Tabacal\", El Tabacal). One id."
+    },
+    {
+      "unresolvedId": "talleres-el-carmen-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "talleres-el-carmen",
+      "name": "Talleres (El Carmen)",
+      "town": "El Carmen",
+      "province": "Jujuy",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81). Town: El Carmen, Jujuy. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page. Es Wikipedia names the club \"Club Atlético Talleres (El Carmen)\" in its Torneo Regional table (no article behind the link)."
+    },
+    {
+      "unresolvedId": "talleres-parana-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "talleres-parana",
+      "name": "Talleres (Paraná)",
+      "town": "Paraná",
+      "province": "Entre Ríos",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint82.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint82). Town: Paraná, Entre Ríos. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "tapalque-azul-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "tapalque-azul",
+      "name": "Tapalqué (Azul)",
+      "town": "Tapalqué",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tapalqu%C3%A9",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1983"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint83). Town: Tapalqué, Buenos Aires. Listed with its town in the es Wikipedia Torneo Regional 1983 participant/group tables. Es Wikipedia club article \"Club Atlético Tapalqué\": no founding date printed in the lead. Plays in the Liga de Fútbol de Azul; RSSSF brackets Azul (the league seat)."
+    },
+    {
+      "unresolvedId": "tres-de-fierro-esquel-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "tres-de-fierro-esquel",
+      "name": "Tres de Fierro (Esquel)",
+      "town": "Esquel",
+      "province": "Chubut",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Esquel, Chubut. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "union-deportiva-roque-saenz-pena-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "union-deportiva-roque-saenz-pena",
+      "name": "Unión Deportiva (Roque Sáenz Peña)",
+      "town": "Presidencia Roque Sáenz Peña",
+      "province": "Chaco",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Presidencia Roque Sáenz Peña, Chaco. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "union-general-pinedo-ar-unresolved",
+      "uses": 23,
+      "seasons": [
+        1982,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "union-general-pinedo",
+      "name": "Unión (General Pinedo)",
+      "town": "General Pinedo",
+      "province": "Chaco",
+      "founded": 1921,
+      "foundedText": "15 Feb 1921",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_(General_Pinedo)",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/arg82.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://www.rsssf.org/tablesa/arg84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint82, argint84). Town: General Pinedo, Chaco. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. Es Wikipedia club article \"Club Atlético Unión (General Pinedo)\": founded 15 Feb 1921. Merger of Unión and Matienzo (first called Unión Matienzo). Nacional guest 1984 (the article says it played the 1984 Torneo Nacional)."
+    },
+    {
+      "unresolvedId": "union-san-vicente-cordoba-ar-unresolved",
+      "uses": 35,
+      "seasons": [
+        1982,
+        1983,
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "union-san-vicente-cordoba",
+      "name": "Unión San Vicente (Córdoba)",
+      "town": "Córdoba",
+      "province": "Córdoba",
+      "founded": 1980,
+      "foundedText": "24 Feb 1980",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Uni%C3%B3n_San_Vicente",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://www.rsssf.org/tablesa/arg82.html",
+        "https://www.rsssf.org/tablesa/argint83.html",
+        "https://www.rsssf.org/tablesa/arg83.html",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://www.rsssf.org/tablesa/arg84.html"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint82, argint83, argint84). Town: Córdoba, Córdoba. Es Wikipedia club article \"Club Unión San Vicente\": founded 24 Feb 1980. Merger of Palermo and Lavalle; stadium La Talquera (Barrio Acosta, Córdoba). Nacional guest 1982-84. Colours: orange and black."
+    },
+    {
+      "unresolvedId": "union-villa-krause-ar-unresolved",
+      "uses": 2,
+      "seasons": [
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "union-villa-krause",
+      "name": "Unión (Villa Krause)",
+      "town": "Villa Krause",
+      "province": "San Juan",
+      "founded": 1964,
+      "foundedText": "12 Oct 1964",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_(Villa_Krause)",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1982"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint82). Town: Villa Krause, San Juan. Listed with its town in the es Wikipedia Torneo Regional 1982 participant/group tables. Es Wikipedia club article \"Club Atlético Unión (Villa Krause)\": founded 12 Oct 1964. Nickname El Azul; seat Villa Krause, Rawson (San Juan)."
+    },
+    {
+      "unresolvedId": "union-y-cultura-venado-tuerto-ar-unresolved",
+      "uses": 13,
+      "seasons": [
+        1981,
+        1982
+      ],
+      "resolution": "new club",
+      "clubId": "union-y-cultura-venado-tuerto",
+      "name": "Unión y Cultura (Venado Tuerto)",
+      "town": "Venado Tuerto",
+      "province": "Santa Fe",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://www.rsssf.org/tablesa/argint82.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint81, argint82). Town: Venado Tuerto, Santa Fe. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "universitario-parana-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1983
+      ],
+      "resolution": "new club",
+      "clubId": "universitario-parana",
+      "name": "Universitario (Paraná)",
+      "town": "Paraná",
+      "province": "Entre Ríos",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint83.html"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint83). Town: Paraná, Entre Ríos. RSSSF prints only the name and the town in brackets. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    },
+    {
+      "unresolvedId": "villa-belgrano-junin-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1981
+      ],
+      "resolution": "new club",
+      "clubId": "villa-belgrano-junin",
+      "name": "Villa Belgrano (Junín)",
+      "town": "Junín",
+      "province": "Buenos Aires",
+      "founded": 1925,
+      "foundedText": "6 Oct 1925",
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Villa_Belgrano",
+        "https://www.rsssf.org/tablesa/argint81.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1981"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint81). Town: Junín, Buenos Aires. Listed with its town in the es Wikipedia Torneo Regional 1981 participant/group tables. Es Wikipedia club article \"Club Atlético Villa Belgrano\": founded 6 Oct 1925. Founded as Football Club Defensa; ground El Bosque."
+    },
+    {
+      "unresolvedId": "villa-del-parque-necochea-ar-unresolved",
+      "uses": 9,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "villa-del-parque-necochea",
+      "name": "Villa del Parque (Necochea)",
+      "town": "Necochea",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Villa_del_Parque",
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL: Argentine Regional/Nacional club (RSSSF argint84). Town: Necochea, Buenos Aires. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. Es Wikipedia club article \"Club Social y Deportivo Villa del Parque\": no founding date printed in the lead."
+    },
+    {
+      "unresolvedId": "villarino-chivilcoy-ar-unresolved",
+      "uses": 11,
+      "seasons": [
+        1984
+      ],
+      "resolution": "new club",
+      "clubId": "villarino-chivilcoy",
+      "name": "Villarino (Chivilcoy)",
+      "town": "Chivilcoy",
+      "province": "Buenos Aires",
+      "founded": null,
+      "foundedText": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint84.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1984"
+      ],
+      "notes": "RB3-ARG81CL stub (RSSSF argint84). Town: Chivilcoy, Buenos Aires. RSSSF prints only the name and the town in brackets. Listed with its town in the es Wikipedia Torneo Regional 1984 participant/group tables. No es Wikipedia club article found for it (MediaWiki search and title guesses such as Club Atlético / Club / Club Social y Deportivo / Club Sportivo ... + town); founding year, ground and colours unknown. Province taken from the town, not from a club page."
+    }
+  ]
+}

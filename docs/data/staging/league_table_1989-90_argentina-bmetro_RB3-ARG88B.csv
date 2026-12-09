@@ -1,0 +1,18 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1989-90,1,club-deportivo-moron,32,16,12,4,44,27,44,Promoted to Nacional B,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,2,club-atletico-atlanta,32,13,14,5,40,20,40,Qualified Torneo Zonal Sureste,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,3,all-boys,32,14,11,7,38,28,39,Qualified Torneo Zonal Noroeste,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,4,deportivo-laferrere-ar-unresolved,32,12,14,6,43,37,38,Qualified Torneo Zonal Noroeste,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,5,nueva-chicago,32,14,9,9,48,32,37,"Qualified Torneo Zonal Sureste; re-sum from printed results differs (G W D L GF GA P): 32-15-9-8-50-31-39; Nueva Chicago 3-0 Defensores de Belgrano suspended in 70, not continued; Ituzaingo 0-2 Nueva Chicago printed Later Nueva Chicago lost points, awarded 1-0 (explains the difference: the result row is as played 0-2)",SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,6,deportivo-merlo-ar-unresolved,32,12,12,8,44,33,36,,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,7,club-el-porvenir,32,12,12,8,39,38,36,,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,8,central-cordoba-rosario,32,14,6,12,42,31,34,,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,9,estudiantes-buenos-aires,32,8,16,8,27,28,32,,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,10,ituzaingo-1965,32,13,4,15,36,36,30,re-sum from printed results differs (G W D L GF GA P): 32-12-4-16-35-48-28; printed GA 36 vs results 48 (table sums to GF 608 / GA 578: a typo); the awarded 1-0 v Nueva Chicago also moves the points,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,11,arsenal-de-sarandi,32,8,13,11,32,34,29,,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,12,club-atletico-temperley,32,7,15,10,27,30,29,,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,13,chacarita-juniors,32,9,11,12,30,28,27,"printed footnote: Chacarita Juniors 2 points deducted.; re-sum from printed results differs (G W D L GF GA P): 32-9-12-11-31-28-30; explained: 2 points deducted (printed); Chacarita 1-1 San Miguel suspended in 83, printed later Chacarita lost a point, awarded 0-1",SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,14,club-almagro,32,8,10,14,39,49,26,,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,15,club-atletico-defensores-de-belgrano,32,6,14,12,33,43,26,Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,16,club-atletico-san-miguel,32,7,9,16,26,47,23,"re-sum from printed results differs (G W D L GF GA P): 32-6-10-16-26-48-22; explained: Chacarita 1-1 San Miguel suspended in 83, awarded 0-1 (row kept as played)",SRC:https://www.rsssf.org/tablesa/arg3-90.html
+1989-90,17,argentino-de-quilmes,32,4,8,20,20,37,16,"Relegated; worst average; re-sum from printed results differs (G W D L GF GA P): 32-4-8-20-20-57-16; printed GA 37 vs results 57: the printed table sums to GF 608 / GA 578, so a printed typo",SRC:https://www.rsssf.org/tablesa/arg3-90.html

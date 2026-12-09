@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2002-03,1,club-almirante-brown,14,9,5,0,20,8,32,,SRC:https://www.rsssf.org/tablesa/arg3-03.html
+2002-03,2,club-atletico-atlanta,14,7,6,1,24,12,27,,SRC:https://www.rsssf.org/tablesa/arg3-03.html
+2002-03,3,platense,14,5,7,2,19,13,22,,SRC:https://www.rsssf.org/tablesa/arg3-03.html
+2002-03,4,club-atletico-tigre,14,3,8,3,14,10,17,,SRC:https://www.rsssf.org/tablesa/arg3-03.html
+2002-03,5,defensores-de-cambaceres-1965,14,4,3,7,13,20,17,re-sum from printed results differs (G W D L GF GA P): 14-4-3-7-13-20-15; printed table differs from the printed results; kept as printed; printed points differ from 3W+D,SRC:https://www.rsssf.org/tablesa/arg3-03.html
+2002-03,6,argentino-de-quilmes,14,3,4,7,12,21,13,,SRC:https://www.rsssf.org/tablesa/arg3-03.html
+2002-03,7,club-atletico-sarmiento-junin,14,2,5,7,10,29,11,re-sum from printed results differs (G W D L GF GA P): 14-2-5-7-10-20-11; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg3-03.html
+2002-03,8,brown-de-adrogue-1965,14,2,4,8,10,18,10,,SRC:https://www.rsssf.org/tablesa/arg3-03.html

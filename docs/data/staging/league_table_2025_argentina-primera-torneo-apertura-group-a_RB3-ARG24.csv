@@ -1,0 +1,16 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2025,1,argentinos-juniors,16,9,6,1,24,9,33,printed note: (Round of 16),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,2,boca-juniors,16,10,3,3,24,11,33,printed note: (Round of 16),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,3,racing-club-avellaneda,16,9,1,6,26,16,28,printed note: (Round of 16),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,4,club-atletico-huracan,16,7,6,3,19,12,27,printed note: (Round of 16),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,5,club-atletico-tigre,16,8,3,5,18,12,27,printed note: (Round of 16),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,6,club-sportivo-independiente-rivadavia,16,7,6,3,20,17,27,printed note: (Round of 16),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,7,barracas-central,16,7,5,4,20,18,26,printed note: (Round of 16),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,8,estudiantes-la-plata,16,5,6,5,18,19,21,printed note: (Round of 16),SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,9,newells-old-boys,16,5,4,7,12,15,19,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,10,defensa-y-justicia,16,5,4,7,18,22,19,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,11,club-atletico-central-cordoba-santiago-del-estero,16,5,3,8,21,22,18,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,12,club-atletico-belgrano,16,3,8,5,13,23,17,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,13,aldosivi,16,4,3,9,18,28,15,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,14,banfield-athletic-club,16,3,5,8,14,19,14,,SRC:https://www.rsssf.org/tablesa/arg2025.html
+2025,15,club-atletico-union-santa-fe,16,3,5,8,11,17,14,,SRC:https://www.rsssf.org/tablesa/arg2025.html

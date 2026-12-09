@@ -1,0 +1,19 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2004-05-25,argentino-de-rosario-ar-unresolved,barracas-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,championship-playoff-apertura-clausura-winners,leg1,
+2004-05-30,barracas-central,argentino-de-rosario-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,championship-playoff-apertura-clausura-winners,leg2,as printed: 4-5 on Penalty Kicks; printed in capitals (the side that went through): ARGENTINO (R)
+2004-05-25,lujan-1965,sacachispas-1965,2,4,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,leg1,
+2004-05-25,argentino-de-merlo-ar-unresolved,villa-dalmine,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,leg1,
+2004-05-26,general-lamadrid-1965,comunicaciones-buenos-aires-1965,0,3,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,leg1,
+2004-05-30,villa-dalmine,argentino-de-merlo-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,leg2,as printed: Agg: 2-2 / Villa Dálmine qualified on better record; printed in capitals (the side that went through): VILLA DÁLMINE
+2004-05-30,sacachispas-1965,lujan-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,leg2,as printed: Agg: 5-5 / Sacachispas qualified on better record; printed in capitals (the side that went through): SACACHISPAS
+2004-05-30,comunicaciones-buenos-aires-1965,general-lamadrid-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,leg2,as printed: Agg: 3-1; printed in capitals (the side that went through): COMUNICACIONES
+2004-06-05,comunicaciones-buenos-aires-1965,sacachispas-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,semi-finals-leg1,
+2004-06-05,villa-dalmine,barracas-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,semi-finals-leg1,
+2004-06-12,sacachispas-1965,comunicaciones-buenos-aires-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,semi-finals-leg2,printed in capitals (the side that went through): SACACHISPAS
+2004-06-12,barracas-central,villa-dalmine,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,semi-finals-leg2,printed in capitals (the side that went through): BARRACAS CENTRAL
+2004-06-19,sacachispas-1965,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,final-leg1,
+2004-06-26,barracas-central,sacachispas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,final-leg2,as printed: Agg: 2-2 / Barracas Central qualified on better record; printed in capitals (the side that went through): BARRACAS CENTRAL
+2004-06-30,barracas-central,talleres-remedios-de-escalada,0,3,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,leg1,
+2004-07-04,talleres-remedios-de-escalada,barracas-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,promotion-playoff,leg2,printed in capitals (the side that went through): TALLERES (RE)
+2004-06-19,fenix-buenos-aires-1965,ituzaingo-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,relegation-playoff,leg1,
+2004-06-28,ituzaingo-1965,fenix-buenos-aires-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-04.html,,relegation-playoff,leg2,as printed: Agg: 1-1 / Ituzaingó qualified on better record; printed in capitals (the side that went through): ITUZAINGÓ

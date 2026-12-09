@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2002-03,1,villa-dalmine,17,9,6,2,27,11,33,[Apertura Winners],SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,2,club-atletico-colegiales-argentina,17,8,4,5,24,15,28,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,3,sportivo-dock-sud,17,8,3,6,24,15,27,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,4,excursionistas-buenos-aires,17,7,5,5,23,20,26,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,5,club-atletico-acassuso,17,6,8,3,20,19,26,re-sum from printed results differs (G W D L GF GA P): 17-6-8-3-21-19-26; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,6,comunicaciones-buenos-aires-1965,17,7,4,6,24,17,25,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,7,villa-san-carlos-ar-unresolved,17,7,4,6,22,19,25,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,8,barracas-central,17,7,4,6,29,29,25,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,9,ituzaingo-1965,17,7,4,6,21,21,25,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,10,argentino-de-merlo-ar-unresolved,17,6,6,5,25,21,24,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,11,canuelas-ar-unresolved,17,6,5,6,21,20,23,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,12,jj-urquiza-1965,17,5,6,6,14,14,21,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,13,general-lamadrid-1965,17,5,6,6,20,21,21,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,14,lujan-1965,17,5,5,7,28,29,20,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,15,san-martin-de-burzaco-ar-unresolved,17,5,5,7,23,24,20,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,16,deportivo-merlo-ar-unresolved,17,4,7,6,20,28,19,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,17,liniers-1965,17,3,5,9,11,32,14,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,18,berazategui-ar-unresolved,17,3,3,11,11,33,12,,SRC:https://www.rsssf.org/tablesa/arg4-03.html

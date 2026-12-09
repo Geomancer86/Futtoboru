@@ -1,0 +1,11 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2017-07-04,club-atletico-atlanta,deportivo-espanol-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"León Kolbowski, Villa Crespo, C",reducido,quarterfinals,
+2017-07-04,deportivo-riestra,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Guillermo Laza, Villa Soldati, C",reducido,quarterfinals,Riestra progressed due to better place in the championship
+2017-07-05,club-atletico-defensores-de-belgrano,estudiantes-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Juan Pasquale, Núñez, C",reducido,quarterfinals,
+2017-07-05,comunicaciones-buenos-aires-1965,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Alfredo Ramos, Agronomía, C",reducido,quarterfinals,Comunicaciones progressed due to better place in the championship
+2017-07-09,deportivo-espanol-buenos-aires,deportivo-riestra,0,2,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"España, Parque Avellaneda, C",reducido,semifinals-leg1,
+2017-07-10,estudiantes-buenos-aires,comunicaciones-buenos-aires-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Ciudad de Caseros, Caseros, B",reducido,semifinals-leg1,
+2017-07-15,comunicaciones-buenos-aires-1965,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Alfredo Ramos, Agronomía, C",reducido,semifinals-leg2,"abandoned at 2-1 in 89m, score stood on Jul 18"
+2017-07-15,deportivo-riestra,deportivo-espanol-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Guillermo Laza, Villa Soldati, C",reducido,semifinals-leg2,
+2017-07-23,comunicaciones-buenos-aires-1965,deportivo-riestra,1,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"España, Parque Avellaneda, C",reducido,final-leg1,
+2017-07-30,deportivo-riestra,comunicaciones-buenos-aires-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2017.html,"Guillermo Laza, Villa Soldati, C",reducido,final-leg2,"abandoned at 2-0 in 90m (90+5), remaining 5m on Aug 3 at Juan Pasquale, Riestra 20 points deducted in next season"

@@ -1,0 +1,21 @@
+season,pos,club_id,pts_1987-88,pts_1988-89,pts_1989-90,pts_total,seasons_played,average,status,source,printed_points,printed_matches,average_computed
+1989-90,1,river-plate-buenos-aires,46,45,53,144,3,1.263,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,46+45+53,114,1.2632
+1989-90,2,club-atletico-independiente,37,55,46,138,3,1.211,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,37+55+46,114,1.2105
+1989-90,3,boca-juniors,35,49,43,127,3,1.114,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,35+49+43,114,1.1140
+1989-90,4,racing-club-avellaneda,48,40,39,127,3,1.114,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,48+40+39,114,1.1140
+1989-90,5,san-lorenzo-de-almagro,49,42,35,126,3,1.106,printed average 1.106 differs from points/matches = 1.1053 (kept as printed); the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,49+42+35,114,1.1053
+1989-90,6,newells-old-boys,55,33,36,124,3,1.088,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,55+33+36,114,1.0877
+1989-90,7,argentinos-juniors,40,42,38,120,3,1.053,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,40+42+38,114,1.0526
+1989-90,8,gimnasia-y-esgrima-la-plata,43,36,39,118,3,1.035,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,43+36+39,114,1.0351
+1989-90,9,deportivo-espanol-buenos-aires,40,46,31,117,3,1.026,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,40+46+31,114,1.0263
+1989-90,10,rosario-central,40,34,43,117,3,1.026,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,40+34+43,114,1.0263
+1989-90,11,velez-sarsfield,41,33,42,116,3,1.018,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,41+33+42,114,1.0175
+1989-90,12,estudiantes-la-plata,32,42,34,108,3,0.947,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,32+42+34,114,0.9474
+1989-90,13,club-atletico-union-santa-fe,,,36,36,1,0.947,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,+36,38,0.9474
+1989-90,14,platense,38,33,36,107,3,0.939,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,38+33+36,114,0.9386
+1989-90,15,talleres-cordoba,27,44,36,107,3,0.939,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,27+44+36,114,0.9386
+1989-90,16,deportivo-mandiyu,,33,36,69,2,0.908,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,+33+36,76,0.9079
+1989-90,17,ferro-carril-oeste,33,30,39,102,3,0.895,the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,33+30+39,114,0.8947
+1989-90,18,chaco-for-ever,,,32,32,1,0.842,printed: Relegation Playoff; the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,+32,38,0.8421
+1989-90,19,racing-cordoba-1965,31,33,32,96,3,0.842,printed: Relegation Playoff; the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,31+33+32,114,0.8421
+1989-90,20,instituto-atletico-central-cordoba,33,23,26,82,3,0.719,printed: Relegated; the page prints 3 season columns (1987-88/1988-89/1989-90),SRC:https://www.rsssf.org/tablesa/arg90.html,33+23+26,114,0.7193

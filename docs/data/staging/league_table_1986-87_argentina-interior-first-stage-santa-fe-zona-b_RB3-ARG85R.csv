@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1986-87,1,el-expreso-el-trebol-ar-unresolved,6,2,4,0,7,3,8,"printed: [Playoff]; table of first-stage/Santa Fe/zona-b; printed table differs from the results: W printed 2 results 1, L printed 0 results 1, P printed 8 results 6",SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,2,argentino-san-carlos-centro-ar-unresolved,6,2,4,0,5,4,8,"printed: [Playoff]; table of first-stage/Santa Fe/zona-b; printed table differs from the results: W printed 2 results 1, D printed 4 results 5, P printed 8 results 7",SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,3,renato-cesarini-rosario-ar-unresolved,6,2,2,2,4,0,6,"table of first-stage/Santa Fe/zona-b; printed table differs from the results: W printed 2 results 3, D printed 2 results 3, L printed 2 results 0, P printed 6 results 9",SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,4,huracan-chabas-ar-unresolved,6,0,2,4,2,11,2,table of first-stage/Santa Fe/zona-b,SRC:https://www.rsssf.org/tablesa/argint87.html

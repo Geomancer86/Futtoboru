@@ -1,0 +1,191 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2005-02-11,club-atletico-olimpo,san-lorenzo-de-almagro,3,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,1,"scorers as printed: Diego Galvan 32, 64, Alejandro Delorte 50"
+2005-02-11,argentinos-juniors,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,1,scorers as printed: Gustavo Morinigo 76
+2005-02-12,velez-sarsfield,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,1,
+2005-02-12,gimnasia-y-esgrima-la-plata,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,1,"scorers as printed: Claudio M. Enría 6, Gonzalo Vargas 65; Osvaldo Miranda 45"
+2005-02-13,colon-santa-fe,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,1,"scorers as printed: Daniel Díaz 45, Juan Cominges 48; Ernesto Farías 17, Luis González 44, Federico Domínguez 59"
+2005-02-13,huracan-tres-arroyos-ar-unresolved,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,1,scorers as printed: Fernando Ortiz 24
+2005-02-13,rosario-central,arsenal-de-sarandi,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,1,"scorers as printed: Germán Rivarola 45, Andrés Díaz 81; Carlos Casteglione 87"
+2005-02-13,club-atletico-independiente,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,1,
+2005-02-13,boca-juniors,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,1,"scorers as printed: Diego Cagna 37, Guillermo Schelotto 42pen; Claudio Graf 73, Cristian Fabbiani 83"
+2005-03-22,banfield-athletic-club,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,1,"first part 2005-02-11 (printed as its own line): abandoned at 0-0 in 78' due to light failure; stored once under the date of the continuation, final score as printed there; printed: remaining 12'; scorers as printed: Martín Ezequiel Andrizzi 86"
+2005-02-18,racing-club-avellaneda,club-atletico-olimpo,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,2,"scorers as printed: Martin Cardetti 25, Sebastián Romero 35"
+2005-02-18,quilmes-cricket-club,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,2,"scorers as printed: Leandro Benítez 5, Iván Velazquez 64pen"
+2005-02-19,club-atletico-lanus,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,2,"scorers as printed: Cristian Fabbiani 54, Rodrigo Díaz 56, Santiago Biglieri 65"
+2005-02-19,club-almagro,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,2,"scorers as printed: Cristian Ríos 46, César González 73; José Flores 16, Silvio Duarte 68og"
+2005-02-20,arsenal-de-sarandi,huracan-tres-arroyos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,2,scorers as printed: Darío Espínola 8; Leonel Gancedo 2
+2005-02-20,estudiantes-la-plata,colon-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,2,"scorers as printed: Hugo Pavone 51, 76, Rodolfo Aquino 62; Juan Cáceres 79og"
+2005-02-20,instituto-atletico-central-cordoba,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,2,"scorers as printed: Josemir Lujambio 11, Daniel Jiménez 15, 66; Gustavo Morínigo 32, Carlos Galván 76"
+2005-02-20,newells-old-boys,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,2,
+2005-02-20,san-lorenzo-de-almagro,boca-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,2,"scorers as printed: Hernán Peirone 37, 65, 75"
+2005-02-20,river-plate-buenos-aires,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,2,scorers as printed: Luis González 84
+2005-02-25,velez-sarsfield,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,3,
+2005-02-25,club-atletico-independiente,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,3,scorers as printed: Román Díaz 25
+2005-02-26,instituto-atletico-central-cordoba,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,3,scorers as printed: Lisandro López 74
+2005-02-26,colon-santa-fe,arsenal-de-sarandi,0,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,3,"scorers as printed: Patricio González 33, Carlos Casteglione 81"
+2005-02-27,rosario-central,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,3,scorers as printed: Hernán Encina 13
+2005-02-27,banfield-athletic-club,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,3,
+2005-02-27,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,3,"scorers as printed: Gonzalo Vargas 32, Claudio Enría 55, 67; Ariel Pereyra 42"
+2005-02-27,huracan-tres-arroyos-ar-unresolved,newells-old-boys,0,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,3,"scorers as printed: Ariel Zapata 5, Juan Esnaider 78"
+2005-02-27,boca-juniors,club-atletico-olimpo,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,3,"scorers as printed: Martin Palermo 36, 52, Neri Cardozo 80; Diego Galván 38"
+2005-02-27,argentinos-juniors,river-plate-buenos-aires,3,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,3,"scorers as printed: Leandro Fleitas 8, Gustavo Morínigo 40, Javier Gandolfini 64og; Marcelo Salas 17, 29, Ernesto Farias 57"
+2005-03-04,club-atletico-lanus,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,4,"scorers as printed: Rodrigo Díaz 48; Rolando Zárate 60, Juan Martínez 63"
+2005-03-04,newells-old-boys,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,4,scorers as printed: Fernando Belluschi 16; Juan Esnaider 77og
+2005-03-05,arsenal-de-sarandi,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,4,"scorers as printed: José Calderón 47, Rodrigo Mannara 71; Javier Sanguinetti 67"
+2005-03-05,san-lorenzo-de-almagro,club-atletico-independiente,2,4,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,4,"scorers as printed: Jonathan Bottinelli 20, Walter Montillo 79; Nicolás Frutos 10, 36, Sebastián Carrizo 34, José Flores 58"
+2005-03-06,racing-club-avellaneda,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,4,scorers as printed: Marcelo Guerrero 28
+2005-03-06,club-almagro,rosario-central,1,4,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,4,"scorers as printed: Omar Gallardo 59; Pablo Vitti 22, 24, 57, Emanuel Villa 36"
+2005-03-06,estudiantes-la-plata,argentinos-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,4,"scorers as printed: Mariano Pavone 25; Silvio Carrario 1, 47, Gustavo Oberman 53"
+2005-03-06,club-atletico-olimpo,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,4,scorers as printed: Alejandro Delorte 54
+2005-03-06,quilmes-cricket-club,huracan-tres-arroyos-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,4,"scorers as printed: Raúl Saavedra 10, Iván Velazquez 39, 61"
+2005-03-06,river-plate-buenos-aires,instituto-atletico-central-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,4,"scorers as printed: Ernesto Farias 21, 33, Gaston Fernández 82; Daniel Jiménez 9"
+2005-03-11,argentinos-juniors,arsenal-de-sarandi,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,5,scorers as printed: Silvio Carrario 71; Germán Denis 89
+2005-03-12,club-atletico-independiente,club-atletico-olimpo,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,5,scorers as printed: Sebastián Carrizo 29; Alvaro Silvera 67
+2005-03-12,banfield-athletic-club,newells-old-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,5,scorers as printed: Fernando Belluschi 17
+2005-03-12,velez-sarsfield,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,5,"scorers as printed: Leandro Gracián 2, Rolando Zárate 36"
+2005-03-13,instituto-atletico-central-cordoba,estudiantes-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,5,"scorers as printed: Mariano Pavone 43, 74, Juan Krupoviesa 90+"
+2005-03-13,rosario-central,club-atletico-lanus,3,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,5,"scorers as printed: Emiliano Papa 1, Marco Rubén 56, Paulo Ferrari 65pen; Claudio Graf 21, 53, 72"
+2005-03-13,huracan-tres-arroyos-ar-unresolved,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,5,scorers as printed: Jeremías Caggiano 74; Silvio Duarte 90+
+2005-03-13,colon-santa-fe,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,5,"scorers as printed: Giovanni Hernández 3, Esteban Fuertes 5; Pablo Bastianini 82"
+2005-03-13,river-plate-buenos-aires,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,5,scorers as printed: Luis González 46
+2005-03-13,gimnasia-y-esgrima-la-plata,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,5,scorers as printed: Diego Cagna 37
+2005-03-18,san-lorenzo-de-almagro,rosario-central,1,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,6,"scorers as printed: Pablo Michelini 56; Pablo Vitti 17, 84, Mauro Monges 76"
+2005-03-19,newells-old-boys,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,6,scorers as printed: Nicolás Spolli 74; Claudio Marini 63
+2005-03-19,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,6,"scorers as printed: Marcelo Guerrero 36, 57; Claudio Enría 67"
+2005-03-20,arsenal-de-sarandi,instituto-atletico-central-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,6,"scorers as printed: José Luis Calderón 39, Leonel Ríos 48; Josemir Lujambio 52"
+2005-03-20,estudiantes-la-plata,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,6,"scorers as printed: Mariano Pavone 48, 66; Luis Gonzalez 18"
+2005-03-20,boca-juniors,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,6,"scorers as printed: Rolando Schiavi 37, Andres Guglielminpietro 56; Javier Muñoz Mustafá 84"
+2005-03-20,club-atletico-olimpo,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,6,scorers as printed: Alejandro Delorte 40; Rolando Zárate 37
+2005-03-20,club-atletico-lanus,huracan-tres-arroyos-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,6,"scorers as printed: Mauro Obolo 11, Claudio Graf 64, 71; Jeremías Caggiano 56"
+2005-03-20,club-almagro,colon-santa-fe,0,5,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,6,"scorers as printed: Alejandro Capurro 17, Juan Mayorga 30, 51, Juan Vargas 69, Esteban Fuertes 73"
+2005-03-20,quilmes-cricket-club,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,6,scorers as printed: Agustín Alayes 53
+2005-04-01,huracan-tres-arroyos-ar-unresolved,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,7,"scorers as printed: Jeremías Caggiano 44pen, Johnatan Vannieuwenhoven 70; Leonardo Moreno 10, Wálter García 13pen"
+2005-04-02,argentinos-juniors,quilmes-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,7,scorers as printed: Raúl Saavedra 45
+2005-04-02,club-atletico-independiente,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,7,"scorers as printed: Nicolás Frutos 52, Sergio Agüero 59"
+2005-04-03,estudiantes-la-plata,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,7,"scorers as printed: Ezequiel Maggiolo 7, Mariano Pavone 45+; Marcelo Guerrero 26, Sebastián Romero 35"
+2005-04-03,banfield-athletic-club,club-almagro,4,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,7,"scorers as printed: Darío Cvitanich 38, Diego Ceballos 44, Andrés San Martin 75, Federico Barrionuevo 81; Fabio Nieto 57"
+2005-04-03,colon-santa-fe,club-atletico-lanus,4,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,7,"scorers as printed: Walter Ribonetto 48og, Ivan Moreno-Fabianesi 55, Esteban Fuertes 76, Darío Gandín 90+"
+2005-04-03,instituto-atletico-central-cordoba,newells-old-boys,4,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,7,"scorers as printed: Santiago Raymonda 31, Josemir Lujambio 32, Daniel Jimenez 41, Juan Cobo Gálvez 75; Luciano Vella 21, Nicolás Spolli 37, Rubén Capria 64"
+2005-04-03,rosario-central,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,7,scorers as printed: Damián Ledesma 90
+2005-04-03,velez-sarsfield,boca-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,7,"scorers as printed: Fabián Cubero 59, Lucas Castromán 90+"
+2005-04-03,river-plate-buenos-aires,arsenal-de-sarandi,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,7,"scorers as printed: Federico Domínguez 34, Marcelo Gallardo 38"
+2005-04-08,arsenal-de-sarandi,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,8,
+2005-04-09,club-atletico-lanus,banfield-athletic-club,2,4,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,8,"scorers as printed: Damian Paletta 20og, Román Díaz 47; Marcos Galarza 23, Andrés San Martín 38, Diego Ceballos 67, 76"
+2005-04-09,quilmes-cricket-club,instituto-atletico-central-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,8,"scorers as printed: Pablo Bastianini 66; Nicolás Castro 27, 59"
+2005-04-09,gimnasia-y-esgrima-la-plata,velez-sarsfield,2,4,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,8,"scorers as printed: Lucas Licht 15, Sergio Valenti 27; Rolando Zárate 24, 89, Fabián Cubero 63, Leandro Gracián 71"
+2005-04-10,club-almagro,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,8,"scorers as printed: Cesar Gonzalez 27, Fabio Nieto 74"
+2005-04-10,newells-old-boys,river-plate-buenos-aires,4,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,8,"scorers as printed: Fernando Belluschi 5, 52, 90+, Arnaldo Ortega 66; Ernesto Farias 9, 12"
+2005-04-10,racing-club-avellaneda,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,8,"scorers as printed: Juan Carlos Falcon 11, Marcelo Guerrero 75, Lisandro Lopez 84; Nicolás Frutos 28"
+2005-04-10,boca-juniors,rosario-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,8,"scorers as printed: Martin Palermo 17, 42, Rodrigo Palacio 49, 59; Emanuel Villa 22"
+2005-04-10,club-atletico-olimpo,huracan-tres-arroyos-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,8,"scorers as printed: Maximiliano Estevez 21, Javier Paez 44, Alejandro Delorte 63; Jeremías Caggiano 33"
+2005-04-10,san-lorenzo-de-almagro,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,8,
+2005-04-15,rosario-central,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,9,"scorers as printed: Mauro Monges 14, Santiago Gentiletti 61og; Gonzalo Vargas 90+"
+2005-04-16,argentinos-juniors,club-atletico-lanus,0,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,9,"scorers as printed: Cristian Fabbiani 56, 64"
+2005-04-16,racing-club-avellaneda,arsenal-de-sarandi,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,9,scorers as printed: Lisandro López 84
+2005-04-17,banfield-athletic-club,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,9,scorers as printed: Jorge Cervara 41
+2005-04-17,colon-santa-fe,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,9,scorers as printed: Javier Villarreal 35
+2005-04-17,estudiantes-la-plata,newells-old-boys,3,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,9,"scorers as printed: Mariano Pavone 49, 72, Juan Cáceres 59; Ignacio Scocco 12, Julián Maidana 19"
+2005-04-17,instituto-atletico-central-cordoba,club-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,9,"scorers as printed: Deivis Barone 74, Josemir Lujambio 90, 90+; Fabio Nieto 56, 64"
+2005-04-17,velez-sarsfield,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,9,"scorers as printed: Leandro Gracián 20, Rolando Zárate 42, Marcelo Bravo 45+; Federico Insúa 68"
+2005-04-17,river-plate-buenos-aires,quilmes-cricket-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,9,"scorers as printed: Luis González 15, Marcelo Gallardo 29, 33, Ernesto Farías 61"
+2005-04-17,huracan-tres-arroyos-ar-unresolved,boca-juniors,2,4,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,9,"scorers as printed: Jeremías Caggiano 18, 88; Rodrigo Palacio 11, Diego Cagna 25, Andres Guglielminpietro 35, Martin Palermo 52"
+2005-04-22,san-lorenzo-de-almagro,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,10,"scorers as printed: Leonardo Pisculichi 36, Claudio Marini 86"
+2005-04-23,quilmes-cricket-club,estudiantes-la-plata,1,4,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,10,"scorers as printed: Aldo Osorio 67; José Chatruc 22, Mariano Pavone 49, 55, Juan Krupoviesa 75pen"
+2005-04-23,velez-sarsfield,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,10,"scorers as printed: Lucas Castromán 28pen, Leandro Gracián 88; Javier Pinola 52pen"
+2005-04-24,newells-old-boys,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,10,
+2005-04-24,gimnasia-y-esgrima-la-plata,huracan-tres-arroyos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,10,"scorers as printed: Marcelo Goux 25, Claudio Enría 59"
+2005-04-24,club-atletico-lanus,instituto-atletico-central-cordoba,4,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,10,"scorers as printed: Leandro Gioda 46, Román Díaz 50, Rodrigo Díaz 60pen, Walter Ribonetto 80; Luis Arrieta 53, Deivis Barone 74, Josemir Lujambio 85"
+2005-04-24,club-atletico-olimpo,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,10,"scorers as printed: Diego Galván 69, Alejandro Delorte 87"
+2005-04-24,club-atletico-independiente,rosario-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,10,"scorers as printed: Juan Eluchans 43, Nicolás Frutos 82"
+2005-04-24,boca-juniors,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,10,scorers as printed: Andrés Guglielminpietro 27; Juan Vargas 75
+2005-04-24,club-almagro,river-plate-buenos-aires,2,5,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,10,"scorers as printed: Fabio Nieto 19, Cristian Ríos 72; Marcelo Gallardo 1, 38, Federico Domínguez 45, Ernesto Farias 51, Omar Gallardo 77og"
+2005-04-29,argentinos-juniors,club-atletico-olimpo,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,11,
+2005-04-29,huracan-tres-arroyos-ar-unresolved,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,11,scorers as printed: Nicolás Frutos 41
+2005-04-29,racing-club-avellaneda,newells-old-boys,3,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,11,"scorers as printed: Gustavo Cabral 40, Sebastián Romero 64, 74; Rubén Capria 63, Ariel Zapata 71, Arnaldo Ortega 84"
+2005-04-30,arsenal-de-sarandi,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,11,"scorers as printed: José Calderón 35, Germán Denis 37; Leandro Desábato 42"
+2005-04-30,instituto-atletico-central-cordoba,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,11,scorers as printed: Nicolás Castro 62; Germán Herrera 75
+2005-04-30,colon-santa-fe,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,11,"scorers as printed: Raúl Estévez 63; Lucas Lobos 48, Sergio Valenti 86"
+2005-04-30,estudiantes-la-plata,club-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,11,"scorers as printed: Mariano Pavone 49, 53, Rodrigo Braña 84; Fabio Nieto 8, Omar Gallardo 75"
+2005-04-30,rosario-central,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,11,scorers as printed: Germán Alemanno 49; Lucas Castromán 90
+2005-04-30,river-plate-buenos-aires,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,11,scorers as printed: Marcelo Salas 73; Román Díaz 51
+2005-04-30,banfield-athletic-club,boca-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,11,"scorers as printed: Juan Azconzábal 6, Antonio Barijho 49, Esteban Buján 52; Rolando Schiavi 2, Andres Guglielminpietro 55"
+2005-05-06,club-atletico-independiente,colon-santa-fe,2,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,12,"scorers as printed: Nicolás Frutos 19, Juan Eluchans 25; Esteban Fuertes 15, 46, Juan Vargas 18"
+2005-05-07,quilmes-cricket-club,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,12,"scorers as printed: Agustín Alayes 6, Leandro Benítez 45"
+2005-05-07,velez-sarsfield,huracan-tres-arroyos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,12,"scorers as printed: Maximiliano Pellegrino 11, Marcelo Bravo 84"
+2005-05-08,boca-juniors,argentinos-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,12,"scorers as printed: Martin Palermo 50pen; Silvio Carrario 56, Gustavo Oberman 59"
+2005-05-08,club-atletico-olimpo,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,12,scorers as printed: Alejandro Delorte 24; Julio Moreyra 79
+2005-05-08,san-lorenzo-de-almagro,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,12,"scorers as printed: Germán Herrera 22, Pablo Zabaleta 81, Eduardo Coudet 89; Victor Zapata 8"
+2005-05-08,club-atletico-lanus,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,12,
+2005-05-08,rosario-central,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,12,"scorers as printed: Lisandro López 6, Diego Simeone 68"
+2005-05-08,club-almagro,arsenal-de-sarandi,1,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,12,"scorers as printed: César González 32pen; José Luis Calderón 8, 10"
+2005-05-08,gimnasia-y-esgrima-la-plata,banfield-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,12,"scorers as printed: Damián Paletta 30, 60"
+2005-05-13,estudiantes-la-plata,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,13,scorers as printed: Jonathan Santana 52
+2005-05-14,arsenal-de-sarandi,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,13,"scorers as printed: Jose Calderon 18, Mauricio Romero 39og; Mauricio Romero 52, Rodrigo Diaz 77"
+2005-05-14,instituto-atletico-central-cordoba,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,13,"scorers as printed: Josemir Lujambio 27, 40, Adrian Peralta 29; Neri Raul Cardozo 36"
+2005-05-14,river-plate-buenos-aires,club-atletico-olimpo,0,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,13,"scorers as printed: Diego Galvan 45+pen, 63"
+2005-05-14,banfield-athletic-club,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,13,scorers as printed: Nicolás Frutos 78og; Lucas Pusineri 65
+2005-05-15,argentinos-juniors,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,13,"scorers as printed: Gustavo Oberman 38; Lucas Licht 24, Jorge San Esteban 31"
+2005-05-15,colon-santa-fe,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,13,scorers as printed: Darío Gandín 19; Marcelo Bravo 8
+2005-05-15,huracan-tres-arroyos-ar-unresolved,rosario-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,13,"scorers as printed: Johnatan Vannieuwenhoven 47, Jeremías Caggiano 72; Andrés Díaz 45+, Emanuel Villa 46"
+2005-05-15,racing-club-avellaneda,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,13,"scorers as printed: Diego Barrado 25, Lisandro López 63; Miguel Caneo 71"
+2005-05-15,newells-old-boys,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,13,"scorers as printed: Iván Borghello 28, Lucio Ceresetto 84; Lucas Sparapani 17"
+2005-05-20,san-lorenzo-de-almagro,arsenal-de-sarandi,1,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,14,"scorers as printed: Germán Herrera 44; Gastón Esmerado 27, 90+"
+2005-05-20,club-atletico-lanus,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,14,
+2005-05-21,huracan-tres-arroyos-ar-unresolved,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,14,
+2005-05-21,velez-sarsfield,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,14,"scorers as printed: Lucas Castromán 68, Mauro Zárate 90+"
+2005-05-22,club-atletico-independiente,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,14,"scorers as printed: Sergio Agüero 48, 63, Federico Insúa 85; Silvio Carrario 31, 59"
+2005-05-22,gimnasia-y-esgrima-la-plata,instituto-atletico-central-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,14,
+2005-05-22,boca-juniors,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,14,"scorers as printed: Guillermo Schelotto 13, Marcelo Delgado 81; Luis González 46"
+2005-05-22,club-atletico-olimpo,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,14,"scorers as printed: Juan Krupoviesa 46, Fernando Ortiz 51"
+2005-05-22,club-almagro,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,14,"scorers as printed: Diego Figueroa 49, César González 78pen"
+2005-05-22,rosario-central,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,14,
+2005-05-27,instituto-atletico-central-cordoba,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,15,
+2005-05-28,newells-old-boys,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,15,scorers as printed: Luciano Vella 62; Pablo Barrientos 18
+2005-05-28,arsenal-de-sarandi,club-atletico-olimpo,3,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,15,"scorers as printed: Ezequiel Llama 10, 15, José Luis Calderón 25"
+2005-05-28,banfield-athletic-club,rosario-central,3,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,15,"scorers as printed: Víctor Alves 4, Juan Azconzábal 17, Emiliano Armenteros 27"
+2005-05-29,estudiantes-la-plata,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,15,
+2005-05-29,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,15,"scorers as printed: Federico Almerares 10; Jorge San Esteban 30, Gonzalo Vargas 72"
+2005-05-29,argentinos-juniors,velez-sarsfield,0,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,15,"scorers as printed: Lucas Castromán 1pen, Hernán Pellerano 65, Leandro Gracián 84"
+2005-05-29,colon-santa-fe,huracan-tres-arroyos-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,15,"scorers as printed: Esteban Fuertes 27, 32, 57"
+2005-05-29,racing-club-avellaneda,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,15,scorers as printed: Lisandro López 26; Maximiliano Castaño 62
+2005-05-29,quilmes-cricket-club,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,15,
+2005-06-10,rosario-central,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,16,scorers as printed: Germán Rivarola 41; Matias Cordoba 16
+2005-06-11,boca-juniors,arsenal-de-sarandi,1,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,16,"scorers as printed: Edgar Espíndola 31; José Luis Calderón 25, 63, Jorge Nuñez 86"
+2005-06-11,club-atletico-olimpo,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,16,scorers as printed: Diego Alberto Galván 11
+2005-06-11,san-lorenzo-de-almagro,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,16,"scorers as printed: Hernán Adrián González 16, Pablo Barrientos 90"
+2005-06-11,club-atletico-lanus,club-almagro,6,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,16,"scorers as printed: Leandro Gioda 10, 35, Cristian Fabbiani 31, 52, Claudio Graf 44, Luciano De Bruno 71"
+2005-06-12,huracan-tres-arroyos-ar-unresolved,banfield-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,16,"scorers as printed: Diego Ceballos 40pen, Darío Cvitanich 80"
+2005-06-12,velez-sarsfield,instituto-atletico-central-cordoba,2,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,16,"scorers as printed: Lucas Castromán 2pen, Leandro Gracián 60; Luis Arrieta 6, Josemir Lujambio 30, Fernando Clementz 38"
+2005-06-12,club-atletico-independiente,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,16,scorers as printed: Cristian Rodrigo Zurita 38; Lucas Armando Mareque 4
+2005-06-12,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,16,"scorers as printed: Claudio Enría 9, 50, Marcelo Goux 37, Gonzalo Vargas 90+; Rafael Maceratesi 68"
+2005-06-12,colon-santa-fe,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,16,"scorers as printed: Daniel Díaz 30, Esteban Fuertes 73; Diego Simeone 34, Diego Barrado 81"
+2005-06-17,club-almagro,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,17,"scorers as printed: Diego Figueroa 3, David Pérez 6, Maximiliano Castaño 10; Eduardo Coudet 68"
+2005-06-18,arsenal-de-sarandi,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,17,"scorers as printed: Jorge Núñez 25; Claudio Enría 19, Gustavo Savoia 88"
+2005-06-18,estudiantes-la-plata,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,17,"scorers as printed: Juan Krupoviesa 68, Mariano Pavone 82; Nicolás Frutos 66, Martín Fabro 90+"
+2005-06-19,quilmes-cricket-club,club-atletico-olimpo,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,17,scorers as printed: Iván José Velazquez 37; Javier Marcelo Páez 45+
+2005-06-19,newells-old-boys,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,17,scorers as printed: Iván Borghello 47
+2005-06-19,river-plate-buenos-aires,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,17,scorers as printed: Lucas Castromán 13pen
+2005-06-19,instituto-atletico-central-cordoba,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,17,"scorers as printed: Santiago Raymonda 46; Emanuel Villa 72, Paulo Ferrari 81pen"
+2005-06-19,argentinos-juniors,huracan-tres-arroyos-ar-unresolved,5,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,17,"scorers as printed: Gastón Machín 22, 57, Silvio Carrario 31, Leonardo Pisculichi 46, Gustavo Morínigo90+; Jeremías Caggiano 43pen"
+2005-06-19,banfield-athletic-club,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,17,
+2005-06-19,racing-club-avellaneda,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,17,"scorers as printed: Marcelo Guerrero 47, Martin Cardetti 87"
+2005-06-25,gimnasia-y-esgrima-la-plata,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,18,scorers as printed: Lucas Licht 89
+2005-06-25,san-lorenzo-de-almagro,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,18,"scorers as printed: Ezequiel Lavezzi 17, 38, Germán Herrera 64; Sebastian Leto 75"
+2005-06-26,huracan-tres-arroyos-ar-unresolved,instituto-atletico-central-cordoba,1,4,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,18,"scorers as printed: Johnatan Vannieuwenhoven 69; Ricardo Pagés 16, Santiago Raymonda 27, Daniel Jiménez 35, Gastón Caprari 90"
+2005-06-26,rosario-central,river-plate-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,18,"scorers as printed: Emanuel Villa 7, 20, 59"
+2005-06-26,velez-sarsfield,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,18,"scorers as printed: Fabián Cubero 18, Rolando Zárate 22, Lucas Castromán 26"
+2005-06-26,boca-juniors,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,18,
+2005-06-26,club-atletico-olimpo,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,18,scorers as printed: Gabriel Gonzalo Choy 12
+2005-06-26,colon-santa-fe,argentinos-juniors,3,3,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,18,"scorers as printed: Esteban Fuertes 20, 83, Giovanni Hernández 44; Leonardo Pisculichi 51, Silvio Carrario 65, Esteban Fuertes 82og"
+2005-06-26,banfield-athletic-club,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,18,scorers as printed: Javier Sanguinetti 24
+2005-06-28,club-atletico-independiente,arsenal-de-sarandi,4,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,18,"scorers as printed: Nicolás Frutos 51, Federico Insúa 71, 89, Andrés Pusineri 78; Germán Denis 64, 76"
+2005-07-02,racing-club-avellaneda,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,19,scorers as printed: Germán Gustavo Herrera 2
+2005-07-02,quilmes-cricket-club,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,19,scorers as printed: Diego Torres 16; Matías Escobar 41
+2005-07-02,newells-old-boys,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,19,scorers as printed: Lucio Cereseto 37; Nicolás Frutos 24
+2005-07-03,club-atletico-lanus,club-atletico-olimpo,5,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,19,"scorers as printed: Santiago Biglieri 6, Diego Lagos 17, Marcos Aguirre 20, Matías Fritzler 35, Claudio Graf 70"
+2005-07-03,club-almagro,boca-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,19,"printed: abandoned at 3-2 due to pitch invasion; awarded 2-3 loss to Boca and 0-2 loss to Almagro; scorers as printed: Lucas Sparapani 2, Fabio Nieto 58, 60; Oscar Trejo 12, Matías Cahais 28; double defeat: both clubs were awarded a defeat (Boca Juniors recorded 2-3, Almagro 0-2, as the printed Clausura table counts it); the row stores the score at abandonment (3-2 for the home side) and the table check applies the double defeat"
+2005-07-03,arsenal-de-sarandi,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,19,scorers as printed: Rodrigo Mannara 72; Rolando Zárate 84
+2005-07-03,estudiantes-la-plata,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,19,scorers as printed: Mariano Pavone 36; Paulo Ferrari 34pen
+2005-07-03,river-plate-buenos-aires,huracan-tres-arroyos-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,19,scorers as printed: Carlos Diogo 48
+2005-07-03,instituto-atletico-central-cordoba,colon-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,19,"scorers as printed: Pedro Montalvo 61, Gastón Caprari 63"
+2005-07-03,argentinos-juniors,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg05.html,,clausura,19,"scorers as printed: Matías Córdoba 58; Martin Andrizzi 48, Darío Cvitanich 89"

@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1982,1,estudiantes-la-plata,16,8,7,1,22,10,23,Qualified; Nacional 1982 Group C,SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,2,talleres-cordoba,16,8,6,2,36,22,22,Qualified; Nacional 1982 Group C,SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,3,rosario-central,16,8,3,5,35,16,19,Nacional 1982 Group C,SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,4,boca-juniors,16,6,7,3,26,18,19,Nacional 1982 Group C,SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,5,gimnasia-y-esgrima-de-mendoza,16,7,4,5,25,20,18,Nacional 1982 Group C,SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,6,club-atletico-central-norte-salta,16,5,3,8,17,27,13,Nacional 1982 Group C,SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,7,club-atletico-huracan,16,3,6,7,16,22,12,Nacional 1982 Group C,SRC:https://www.rsssf.org/tablesa/arg82.html
+1982,8,mariano-moreno-junin-ar-unresolved,16,0,2,14,11,53,2,Nacional 1982 Group C,SRC:https://www.rsssf.org/tablesa/arg82.html

@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1984-85,1,argentino-firmat-ar-unresolved,6,3,3,0,8,4,9,printed: [Qualified]; table of first-stage/group-6-c,SRC:https://www.rsssf.org/tablesa/argint85.html
+1984-85,2,atletico-chabas-casilda-ar-unresolved,6,3,2,1,12,5,8,table of first-stage/group-6-c,SRC:https://www.rsssf.org/tablesa/argint85.html
+1984-85,3,chanarense-chanar-ladeado-ar-unresolved,6,1,2,3,6,10,4,table of first-stage/group-6-c,SRC:https://www.rsssf.org/tablesa/argint85.html
+1984-85,4,el-ortondo-venado-tuerto-ar-unresolved,6,0,3,3,5,12,3,table of first-stage/group-6-c,SRC:https://www.rsssf.org/tablesa/argint85.html

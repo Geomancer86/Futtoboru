@@ -1,0 +1,15 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2022-10-10,centro-espanol-ar-unresolved,yupanqui-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Carlos Alberto Sacaan, Ituzaingó, B",closing-tournament-first-leg,,
+2022-10-16,yupanqui-ar-unresolved,centro-espanol-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Yupanqui, Ciudad Evita, B",closing-tournament-second-leg,,printed note: aet
+2022-10-09,central-ballester-ar-unresolved,defensores-de-cambaceres-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Central Ballester, José León Suárez, B",complement-tournament-first-leg,,
+2022-10-09,argentino-de-rosario-ar-unresolved,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"José Martín Olaeta, Rosario, S",complement-tournament-first-leg,,
+2022-10-09,muniz-ar-unresolved,lugano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Ricardo Puga, Las Malvinas, B",complement-tournament-first-leg,,
+2022-10-18,defensores-de-cambaceres-1965,central-ballester-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"12 de Octubre, Ensenada, B",complement-tournament-second-leg,,
+2022-10-15,sportivo-barracas,argentino-de-rosario-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Nuevo Francisco Urbano, Morón, B",complement-tournament-second-leg,,
+2022-10-15,lugano-ar-unresolved,muniz-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"José María Moraños, Tapiales, B",complement-tournament-second-leg,,
+2022-10-22,muniz-ar-unresolved,centro-espanol-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Ricardo Puga, Las Malvinas, B",complement-tournament-first-leg,,
+2022-10-22,sportivo-barracas,defensores-de-cambaceres-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Nuevo Francisco Urbano, Morón, B",complement-tournament-first-leg,,
+2022-10-29,centro-espanol-ar-unresolved,muniz-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Carlos Alberto Sacaan, Ituzaingó, B",complement-tournament-second-leg,,
+2022-10-29,defensores-de-cambaceres-1965,sportivo-barracas,1,2,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"12 de Octubre, Ensenada, B",complement-tournament-second-leg,,
+2022-11-05,defensores-de-cambaceres-1965,centro-espanol-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"12 de Octubre, Ensenada, B",complement-tournament-first-leg,,
+2022-11-11,centro-espanol-ar-unresolved,defensores-de-cambaceres-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2022.html,"Carlos Alberto Sacaan, Ituzaingó, B",complement-tournament-second-leg,,

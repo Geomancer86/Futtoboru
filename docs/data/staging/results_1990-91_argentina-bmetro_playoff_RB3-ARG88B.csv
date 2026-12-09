@@ -1,0 +1,33 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1991-06-08,lujan-1965,berazategui-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,relegation-tournament,sf-leg1,
+1991-06-08,comunicaciones-buenos-aires-1965,deportivo-armenio-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,relegation-tournament,sf-leg1,
+1991-06-15,berazategui-ar-unresolved,lujan-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,relegation-tournament,sf-leg2,
+1991-06-15,deportivo-armenio-ar-unresolved,comunicaciones-buenos-aires-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,relegation-tournament,sf-leg2,
+1991-04-20,gimnasia-y-esgrima-de-jujuy,sarmiento-catamarca-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,qf-leg1,
+1991-04-21,gimnasia-y-esgrima-concepcion-del-uruguay-ar-unresolved,arsenal-de-sarandi,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,qf-leg1,
+1991-04-21,sportivo-guzman-1965,estudiantes-de-rio-cuarto,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,qf-leg1,
+1991-04-21,deportivo-galaxia-puerto-iguazu-ar-unresolved,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,qf-leg1,Suspended in 45'; awarded 0-1
+1991-04-27,arsenal-de-sarandi,gimnasia-y-esgrima-concepcion-del-uruguay-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,qf-leg2,penalties 2-4 (home-away order as printed)
+1991-04-27,nueva-chicago,deportivo-galaxia-puerto-iguazu-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,qf-leg2,
+1991-04-28,sarmiento-catamarca-ar-unresolved,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,qf-leg2,penalties 2-3 (home-away order as printed)
+1991-04-28,estudiantes-de-rio-cuarto,sportivo-guzman-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,qf-leg2,
+1991-05-05,gimnasia-y-esgrima-concepcion-del-uruguay-ar-unresolved,estudiantes-de-rio-cuarto,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,sf-leg1,
+1991-05-05,gimnasia-y-esgrima-de-jujuy,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,sf-leg1,
+1991-05-12,estudiantes-de-rio-cuarto,gimnasia-y-esgrima-concepcion-del-uruguay-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,sf-leg2,
+1991-05-12,nueva-chicago,gimnasia-y-esgrima-de-jujuy,3,2,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,sf-leg2,
+1991-05-19,nueva-chicago,gimnasia-y-esgrima-concepcion-del-uruguay-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,final-leg1,
+1991-05-26,gimnasia-y-esgrima-concepcion-del-uruguay-ar-unresolved,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-noroeste,final-leg2,penalties 1-3 (home-away order as printed)
+1991-04-20,estudiantes-buenos-aires,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,qf-leg1,
+1991-04-20,gimnasia-y-esgrima-de-mendoza,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,qf-leg1,
+1991-04-21,club-atletico-alvarado,all-boys-santa-rosa,1,1,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,qf-leg1,
+1991-04-21,club-atletico-olimpo,petroquimica-comodoro-rivadavia-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,qf-leg1,
+1991-04-27,club-almagro,gimnasia-y-esgrima-de-mendoza,1,3,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,qf-leg2,after extra time
+1991-04-28,club-atletico-san-martin-san-juan,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,qf-leg2,
+1991-04-28,all-boys-santa-rosa,club-atletico-alvarado,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,qf-leg2,penalties 4-5 (home-away order as printed)
+1991-04-28,petroquimica-comodoro-rivadavia-ar-unresolved,club-atletico-olimpo,0,2,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,qf-leg2,
+1991-05-04,gimnasia-y-esgrima-de-mendoza,club-atletico-alvarado,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,sf-leg1,
+1991-05-05,club-atletico-san-martin-san-juan,club-atletico-olimpo,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,sf-leg1,
+1991-05-12,club-atletico-alvarado,gimnasia-y-esgrima-de-mendoza,0,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,sf-leg2,penalties 1-3 (home-away order as printed)
+1991-05-12,club-atletico-olimpo,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,sf-leg2,
+1991-05-18,gimnasia-y-esgrima-de-mendoza,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,final-leg1,
+1991-05-26,club-atletico-san-martin-san-juan,gimnasia-y-esgrima-de-mendoza,2,0,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,,torneo-zonal-sureste,final-leg2,

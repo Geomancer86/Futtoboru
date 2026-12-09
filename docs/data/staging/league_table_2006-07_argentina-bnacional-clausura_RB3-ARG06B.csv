@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2006-07,1,club-atletico-olimpo,19,11,5,3,29,14,38,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,2,defensa-y-justicia,19,11,5,3,28,16,38,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,3,club-atletico-huracan,19,10,6,3,33,20,36,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,4,club-atletico-de-rafaela,19,10,6,3,27,17,36,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,5,club-atletico-san-martin-san-juan,19,9,8,2,26,12,35,(San Juan),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,6,club-atletico-tigre,19,8,8,3,25,15,32,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,7,club-almagro,19,8,6,5,26,24,30,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,8,club-atletico-union-santa-fe,19,7,8,4,17,16,29,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,9,chacarita-juniors,19,8,4,7,21,16,28,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,10,platense,19,7,2,10,19,25,23,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,11,instituto-atletico-central-cordoba,19,7,2,10,16,23,23,(Córdoba),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,12,sportivo-ben-hur-ar-unresolved,19,7,2,10,19,28,23,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,13,comision-actividades-infantiles-ar-unresolved,19,5,7,7,17,16,22,(Chubut),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,14,huracan-tres-arroyos-ar-unresolved,19,6,4,9,19,23,22,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,15,aldosivi,19,6,3,10,19,25,21,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,16,tiro-federal-rosario,19,4,8,7,12,15,20,(Santa Fe),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,17,club-atletico-san-martin-tucuman,19,4,7,8,17,29,19,(Tucumán),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,18,ferro-carril-oeste,19,3,7,9,8,18,16,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,19,villa-mitre-ar-unresolved,19,4,4,11,18,30,16,(Buenos Aires),SRC:https://www.rsssf.org/tablesa/arg2-07.html
+2006-07,20,talleres-cordoba,19,1,6,12,15,29,9,(Córdoba),SRC:https://www.rsssf.org/tablesa/arg2-07.html

@@ -1,0 +1,1067 @@
+{
+ "batch": "RB3-ARG67F",
+ "note": "Maps each -ar-unresolved id used in RB3-ARG67R/RB3-ARG69R (and ARG66B) to a staged club id or to a new club of incoming clubs.json. uses = number of id uses in the sister CSVs.",
+ "resolutions": [
+  {
+   "unresolvedId": "1o-de-mayo-formosa-ar-unresolved",
+   "uses": 5,
+   "seasons": [
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "1-de-mayo-formosa",
+   "name": "1° de Mayo",
+   "town": "Formosa",
+   "province": "Formosa",
+   "founded": 1937,
+   "foundedText": "11 Nov 1937",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_1.%C2%BA_de_Mayo",
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "all-boys-la-pampa-ar-unresolved",
+   "uses": 29,
+   "seasons": [
+    1969,
+    1970,
+    1971,
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "all-boys-santa-rosa",
+   "name": "All Boys (La Pampa)",
+   "town": "Santa Rosa",
+   "province": "La Pampa",
+   "founded": 1923,
+   "foundedText": "23 Apr 1923",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_All_Boys_(Santa_Rosa)",
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint69.html",
+    "https://www.rsssf.org/tablesa/argint70.html",
+    "https://www.rsssf.org/tablesa/argint71.html",
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": "Not the Buenos Aires club staged as all-boys."
+  },
+  {
+   "unresolvedId": "atletico-de-la-juventud-ar-unresolved",
+   "uses": 15,
+   "seasons": [
+    1967
+   ],
+   "resolution": "new club",
+   "clubId": "atletico-de-la-juventud-alianza-san-juan",
+   "name": "Atlético de la Juventud Alianza",
+   "town": "Santa Lucía (San Juan)",
+   "province": "San Juan",
+   "founded": 1905,
+   "foundedText": "14 Jun 1905",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_de_la_Juventud_Alianza",
+    "https://www.rsssf.org/tablesa/arg67.html",
+    "https://www.rsssf.org/tablesa/argint67.html"
+   ],
+   "notes": "RSSSF argint67 prints 'Atletico de la Juventud Alianza (San Juan)' and 'Atl.Juventud Alianza (SJ)'. es Wikipedia: seat in the city of Santa Lucia, province of San Juan; nickname Decano de Cuyo."
+  },
+  {
+   "unresolvedId": "atletico-parana-entre-rios-ar-unresolved",
+   "uses": 6,
+   "seasons": [
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "atletico-parana",
+   "name": "Atlético Paraná",
+   "town": "Paraná",
+   "province": "Entre Ríos",
+   "founded": 1907,
+   "foundedText": "16 Jun 1907",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Paran%C3%A1",
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "atletico-uruguay-entre-rios-ar-unresolved",
+   "uses": 3,
+   "seasons": [
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "atletico-uruguay-concepcion-del-uruguay",
+   "name": "Atlético Uruguay",
+   "town": "Concepción del Uruguay",
+   "province": "Entre Ríos",
+   "founded": 1904,
+   "foundedText": "1 Sep 1904",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uruguay",
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "RSSSF prints \"Atletico Uruguay (Entre Rios)\": the es Wikipedia club of Concepcion del Uruguay is the only Club Atletico Uruguay found; match by name and province, not confirmed by a page naming the 1971 Regional."
+  },
+  {
+   "unresolvedId": "bartolome-mitre-posadas-ar-unresolved",
+   "uses": 22,
+   "seasons": [
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "bartolome-mitre-posadas",
+   "name": "Bartolomé Mitre",
+   "town": "Posadas",
+   "province": "Misiones",
+   "founded": 1926,
+   "foundedText": "7 Oct 1926",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Bartolom%C3%A9_Mitre_(Posadas)",
+    "https://www.rsssf.org/tablesa/arg72.html",
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "central-norte-argentino-chaco-ar-unresolved",
+   "uses": 4,
+   "seasons": [
+    1970
+   ],
+   "resolution": "new club",
+   "clubId": "central-norte-argentino-chaco",
+   "name": "Central Norte Argentino",
+   "town": "Resistencia",
+   "province": "Chaco",
+   "founded": 1926,
+   "foundedText": "17 Oct 1926",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_Norte_Argentino",
+    "https://www.rsssf.org/tablesa/argint70.html"
+   ],
+   "notes": "Not Central Norte of Salta (staged)."
+  },
+  {
+   "unresolvedId": "cipolletti-rio-negro-ar-unresolved",
+   "uses": 17,
+   "seasons": [
+    1971,
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "cipolletti",
+   "name": "Cipolletti",
+   "town": "Cipolletti",
+   "province": "Río Negro",
+   "founded": 1926,
+   "foundedText": "15 Oct 1926",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Cipolletti",
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html",
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "comunicaciones-paso-de-los-libres-ar-unresolved",
+   "uses": 4,
+   "seasons": [
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "comunicaciones-paso-de-los-libres",
+   "name": "Comunicaciones (Paso de los Libres)",
+   "town": "Paso de los Libres",
+   "province": "Corrientes",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "conferpet-chubut-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1970
+   ],
+   "resolution": "new club",
+   "clubId": "conferpet-chubut",
+   "name": "Comferpet / Conferpet",
+   "town": "Chubut",
+   "province": null,
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint70.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown. RSSSF 1968 prints Comferpet (Chubut); the id keeps the sister spelling Conferpet."
+  },
+  {
+   "unresolvedId": "coronel-aguirre-rosario-ar-unresolved",
+   "uses": 3,
+   "seasons": [
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "coronel-aguirre-rosario",
+   "name": "Coronel Aguirre",
+   "town": "Rosario",
+   "province": null,
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "defensores-del-oeste-san-luis-ar-unresolved",
+   "uses": 7,
+   "seasons": [
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "defensores-del-oeste-san-luis",
+   "name": "Defensores del Oeste",
+   "town": "San Luis (SL)",
+   "province": "San Luis",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown. RSSSF prints 'Defensores del Oeste (SL)' / '(San Luis)'."
+  },
+  {
+   "unresolvedId": "del-progreso-mercedes-ar-unresolved",
+   "uses": 7,
+   "seasons": [
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "del-progreso-mercedes",
+   "name": "Del Progreso",
+   "town": "Mercedes",
+   "province": null,
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "don-orione-chaco-ar-unresolved",
+   "uses": 20,
+   "seasons": [
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "don-orione-chaco",
+   "name": "Don Orione",
+   "town": "Barranqueras",
+   "province": "Chaco",
+   "founded": 1946,
+   "foundedText": "2 Jun 1946 (infobox); the history text dates the origin to 29 Aug 1942",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Don_Orione_Atletic_Club",
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "Two dates on one es Wikipedia page: infobox 2 June 1946, history text origin 29 August 1942."
+  },
+  {
+   "unresolvedId": "el-chocon-neuquen-ar-unresolved",
+   "uses": 4,
+   "seasons": [
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "el-chocon-neuquen",
+   "name": "El Chocón",
+   "town": "Neuquén (El Chocón)",
+   "province": "Neuquén",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "estrella-berisso-ar-unresolved",
+   "uses": 7,
+   "seasons": [
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "estrella-berisso",
+   "name": "Estrella (Berisso)",
+   "town": "Berisso",
+   "province": "Buenos Aires",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "estudiantes-la-rioja-ar-unresolved",
+   "uses": 6,
+   "seasons": [
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "estudiantes-la-rioja",
+   "name": "Estudiantes (La Rioja)",
+   "town": "La Rioja",
+   "province": "La Rioja",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "estudiantes-san-luis-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1970
+   ],
+   "resolution": "new club",
+   "clubId": "estudiantes-san-luis",
+   "name": "Estudiantes (San Luis)",
+   "town": "San Luis",
+   "province": "San Luis",
+   "founded": 1920,
+   "foundedText": "20 Jun 1920",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Sportivo_Estudiantes",
+    "https://www.rsssf.org/tablesa/argint70.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "ferrocarril-ycf-rio-gallegos-ar-unresolved",
+   "uses": 4,
+   "seasons": [
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "ferrocarril-ycf-rio-gallegos",
+   "name": "Ferrocarril Yacimientos Carboníferos Fiscales",
+   "town": "Río Gallegos",
+   "province": "Santa Cruz",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "guarani-antonio-franco-misiones-ar-unresolved",
+   "uses": 20,
+   "seasons": [
+    1969,
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "guarani-antonio-franco-posadas",
+   "name": "Guaraní Antonio Franco",
+   "town": "Posadas",
+   "province": "Misiones",
+   "founded": 1932,
+   "foundedText": "12 Jun 1932",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Guaran%C3%AD_Antonio_Franco",
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint69.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "huracan-bahia-blanca-ar-unresolved",
+   "uses": 22,
+   "seasons": [
+    1971
+   ],
+   "resolution": "staged club",
+   "clubId": "club-huracan-ingeniero-white",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_(Ingeniero_White)",
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "RSSSF prints 'Huracan (Bahia Blanca)' (1971 Nacional/Regional) and 'Huracan (IWh)' (1967-68 Metropolitano pages); es Wikipedia's Campeonato Nacional 1971 lists the Regional qualifier 'Huracan' of Ingeniero White (club article 'Club Atletico Huracan (Ingeniero White)', founded 25 May 1916, Ingeniero White, partido de Bahia Blanca) and its 1971 table row 'Huracan (IW)'."
+  },
+  {
+   "unresolvedId": "huracan-cnq-ar-unresolved",
+   "uses": 15,
+   "seasons": [
+    1968
+   ],
+   "resolution": "new club",
+   "clubId": "huracan-corrientes",
+   "name": "Huracan (Corrientes)",
+   "town": "Corrientes",
+   "province": "Corrientes",
+   "founded": 1918,
+   "foundedText": "28 May 1918",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_Corrientes",
+    "https://www.rsssf.org/tablesa/arg68.html",
+    "https://www.rsssf.org/tablesa/argint68.html"
+   ],
+   "notes": "RSSSF code CNQ is the IATA code of Corrientes airport; RSSSF argint67/argint68 print 'Huracan (Corrientes)' as the Regional side that is 'Huracan (CNQ)' in the 1967/1968 Metropolitano pages (Promocional). Same club as huracan-corrientes-ar-unresolved."
+  },
+  {
+   "unresolvedId": "huracan-comodoro-rivadavia-ar-unresolved",
+   "uses": 26,
+   "seasons": [
+    1971,
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "huracan-comodoro-rivadavia",
+   "name": "Huracán (Comodoro Rivadavia)",
+   "town": "Comodoro Rivadavia",
+   "province": "Chubut",
+   "founded": 1927,
+   "foundedText": "22 Dec 1927",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_(Comodoro_Rivadavia)",
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html",
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "independiente-jujuy-ar-unresolved",
+   "uses": 4,
+   "seasons": [
+    1969
+   ],
+   "resolution": "new club",
+   "clubId": "independiente-jujuy",
+   "name": "Independiente (Jujuy)",
+   "town": "Jujuy",
+   "province": "Jujuy",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint69.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "independiente-neuquen-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1970
+   ],
+   "resolution": "new club",
+   "clubId": "independiente-neuquen",
+   "name": "Independiente (Neuquén)",
+   "town": "Neuquén",
+   "province": "Neuquén",
+   "founded": 1921,
+   "foundedText": "27 Feb 1921",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente_(Neuqu%C3%A9n)",
+    "https://www.rsssf.org/tablesa/argint70.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "independiente-trelew-ar-unresolved",
+   "uses": 22,
+   "seasons": [
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "independiente-trelew",
+   "name": "Independiente (Trelew)",
+   "town": "Trelew",
+   "province": "Chubut",
+   "founded": 1916,
+   "foundedText": "30 Aug 1916",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente_(Trelew)",
+    "https://www.rsssf.org/tablesa/arg72.html",
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "j-m-estrada-formosa-ar-unresolved",
+   "uses": 12,
+   "seasons": [
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "j-m-estrada-formosa",
+   "name": "J. M. Estrada",
+   "town": "Formosa",
+   "province": "Formosa",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "juventud-antoniana-salta-ar-unresolved",
+   "uses": 32,
+   "seasons": [
+    1969,
+    1970,
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "juventud-antoniana-salta",
+   "name": "Juventud Antoniana",
+   "town": "Salta",
+   "province": "Salta",
+   "founded": 1916,
+   "foundedText": "12 Jan 1916",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Centro_Juventud_Antoniana",
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint69.html",
+    "https://www.rsssf.org/tablesa/argint70.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "Founded by a Franciscan order (es Wikipedia)."
+  },
+  {
+   "unresolvedId": "juventud-unida-concordia-ar-unresolved",
+   "uses": 8,
+   "seasons": [
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "juventud-unida-concordia",
+   "name": "Juventud Unida (Concordia)",
+   "town": "Concordia",
+   "province": "Entre Ríos",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown. Not the Juventud Unida of Gualeguaychu (founded 1907, Club Deportivo Juventud Unida), which es Wikipedia has."
+  },
+  {
+   "unresolvedId": "juventud-unida-universitario-san-luis-ar-unresolved",
+   "uses": 4,
+   "seasons": [
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "juventud-unida-universitario-san-luis",
+   "name": "Juventud Unida Universitario",
+   "town": "San Luis",
+   "province": "San Luis",
+   "founded": 1920,
+   "foundedText": "8 Nov 1920",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario",
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "lipton-corrientes-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1970
+   ],
+   "resolution": "new club",
+   "clubId": "lipton-corrientes",
+   "name": "Lipton",
+   "town": "Corrientes",
+   "province": "Corrientes",
+   "founded": 1923,
+   "foundedText": "11 Nov 1923",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Lipton_Football_Club",
+    "https://www.rsssf.org/tablesa/argint70.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "luis-jorge-fontana-formosa-ar-unresolved",
+   "uses": 4,
+   "seasons": [
+    1969
+   ],
+   "resolution": "new club",
+   "clubId": "luis-jorge-fontana-formosa",
+   "name": "Luis Jorge Fontana",
+   "town": "Formosa",
+   "province": "Formosa",
+   "founded": null,
+   "foundedText": "14 Jun 1914 in the infobox, 14 Jun 1916 in the text (es Wikipedia conflicts with itself): year left open",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Comandante_Luis_Jorge_Fontana",
+    "https://www.rsssf.org/tablesa/argint69.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "mandiyu-corrientes-ar-unresolved",
+   "uses": 4,
+   "seasons": [
+    1972
+   ],
+   "resolution": "staged club",
+   "clubId": "deportivo-mandiyu",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Deportivo_Mandiy%C3%BA",
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": "RSSSF 1972 Regional 'Mandiyu (Corrientes)'. The staged Deportivo Mandiyu is the original club founded 14 Dec 1952 (Corrientes); es Wikipedia says the 1998-2016 Textil Mandiyu is a different club, so a 1972 appearance belongs to the original. Not confirmed by a page that names the 1972 Regional."
+  },
+  {
+   "unresolvedId": "pacifico-neuquen-ar-unresolved",
+   "uses": 4,
+   "seasons": [
+    1969
+   ],
+   "resolution": "new club",
+   "clubId": "pacifico-neuquen",
+   "name": "Pacífico (Neuquén)",
+   "town": "Neuquén",
+   "province": "Neuquén",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint69.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "petroleros-de-huincul-neuquen-ar-unresolved",
+   "uses": 5,
+   "seasons": [
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "petroleros-de-huincul-neuquen",
+   "name": "Petroleros de Huincul",
+   "town": "Plaza Huincul (N)",
+   "province": "Neuquén",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "racing-trelew-ar-unresolved",
+   "uses": 8,
+   "seasons": [
+    1969,
+    1970
+   ],
+   "resolution": "new club",
+   "clubId": "racing-trelew",
+   "name": "Racing (Trelew)",
+   "town": "Trelew",
+   "province": "Chubut",
+   "founded": 1920,
+   "foundedText": "27 Oct 1920",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Civil_Racing_Club",
+    "https://www.rsssf.org/tablesa/argint69.html",
+    "https://www.rsssf.org/tablesa/argint70.html"
+   ],
+   "notes": "Not Racing Club of Avellaneda."
+  },
+  {
+   "unresolvedId": "rioja-juniors-la-rioja-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1969
+   ],
+   "resolution": "new club",
+   "clubId": "rioja-juniors-la-rioja",
+   "name": "Rioja Juniors",
+   "town": "La Rioja",
+   "province": "La Rioja",
+   "founded": 1928,
+   "foundedText": "4 Aug 1928",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Rioja_Juniors",
+    "https://www.rsssf.org/tablesa/argint69.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "rivadavia-estacion-america-ar-unresolved",
+   "uses": 7,
+   "seasons": [
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "rivadavia-estacion-america",
+   "name": "Rivadavia (Estación América)",
+   "town": "Estación América",
+   "province": null,
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "rosario-puerto-belgrano-punta-alta-ar-unresolved",
+   "uses": 8,
+   "seasons": [
+    1970,
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "rosario-puerto-belgrano-punta-alta",
+   "name": "Rosario Puerto Belgrano",
+   "town": "Punta Alta",
+   "province": "Buenos Aires",
+   "founded": 1920,
+   "foundedText": "3 Apr 1920",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Rosario_Puerto_Belgrano",
+    "https://www.rsssf.org/tablesa/argint70.html",
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "sarmiento-catamarca-ar-unresolved",
+   "uses": 7,
+   "seasons": [
+    1970,
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "sarmiento-catamarca",
+   "name": "Sarmiento (Catamarca)",
+   "town": "San Fernando del Valle de Catamarca",
+   "province": "Catamarca",
+   "founded": 1912,
+   "foundedText": "12 Jun 1912",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Catamarca)",
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint70.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "sol-de-mayo-viedma-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1970
+   ],
+   "resolution": "new club",
+   "clubId": "sol-de-mayo-viedma",
+   "name": "Sol de Mayo (Viedma)",
+   "town": "Viedma",
+   "province": "Río Negro",
+   "founded": 1920,
+   "foundedText": "2 Aug 1920",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo",
+    "https://www.rsssf.org/tablesa/argint70.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "sportivo-belgrano-san-francisco-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1969
+   ],
+   "resolution": "new club",
+   "clubId": "sportivo-belgrano-san-francisco",
+   "name": "Sportivo Belgrano",
+   "town": "San Francisco",
+   "province": "Córdoba",
+   "founded": 1914,
+   "foundedText": "15 Apr 1914",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Sportivo_Belgrano",
+    "https://www.rsssf.org/tablesa/argint69.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "sportivo-patria-formosa-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1970
+   ],
+   "resolution": "new club",
+   "clubId": "sportivo-patria-formosa",
+   "name": "Sportivo Patria",
+   "town": "Formosa",
+   "province": "Formosa",
+   "founded": 1911,
+   "foundedText": "14 Oct 1911",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Sportivo_Patria",
+    "https://www.rsssf.org/tablesa/argint70.html"
+   ],
+   "notes": ""
+  },
+  {
+   "unresolvedId": "talleres-canadon-seco-santa-cruz-ar-unresolved",
+   "uses": 5,
+   "seasons": [
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "talleres-canadon-seco-santa-cruz",
+   "name": "Talleres de Cañadón Seco",
+   "town": "Cañadón Seco",
+   "province": "Santa Cruz",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "talleres-juniors-comodoro-rivadavia-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1969
+   ],
+   "resolution": "new club",
+   "clubId": "talleres-juniors-comodoro-rivadavia",
+   "name": "Talleres Juniors",
+   "town": "Comodoro Rivadavia",
+   "province": "Chubut",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint69.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "tesorieri-la-rioja-ar-unresolved",
+   "uses": 6,
+   "seasons": [
+    1970
+   ],
+   "resolution": "new club",
+   "clubId": "tesorieri-la-rioja",
+   "name": "Tesorieri",
+   "town": "La Rioja",
+   "province": "La Rioja",
+   "founded": 1926,
+   "foundedText": "31 Oct 1926",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri",
+    "https://www.rsssf.org/tablesa/argint70.html"
+   ],
+   "notes": "RSSSF also prints the typo Tesorireri."
+  },
+  {
+   "unresolvedId": "union-la-rioja-ar-unresolved",
+   "uses": 7,
+   "seasons": [
+    1971
+   ],
+   "resolution": "new club",
+   "clubId": "union-la-rioja",
+   "name": "Unión (La Rioja)",
+   "town": "La Rioja",
+   "province": "La Rioja",
+   "founded": 1964,
+   "foundedText": "1964 (merger of Tiro Federal and another club, es Wikipedia)",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_(La_Rioja)",
+    "https://www.rsssf.org/tablesa/arg71.html",
+    "https://www.rsssf.org/tablesa/argint71.html"
+   ],
+   "notes": "Founded 1964 after a merger: a 1970-71 Regional appearance is possible; a name match only."
+  },
+  {
+   "unresolvedId": "velez-sarsfield-catamarca-ar-unresolved",
+   "uses": 4,
+   "seasons": [
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "velez-sarsfield-catamarca",
+   "name": "Vélez Sarsfield (Catamarca)",
+   "town": "San Fernando del Valle de Catamarca",
+   "province": "Catamarca",
+   "founded": 1928,
+   "foundedText": "12 Sep 1928",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_V%C3%A9lez_Sarsfield_(Catamarca)",
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": "Not the Buenos Aires club."
+  },
+  {
+   "unresolvedId": "villa-congreso-viedma-ar-unresolved",
+   "uses": 12,
+   "seasons": [
+    1969,
+    1972
+   ],
+   "resolution": "new club",
+   "clubId": "villa-congreso-viedma",
+   "name": "Villa Congreso",
+   "town": "Viedma",
+   "province": "Río Negro",
+   "founded": null,
+   "foundedText": null,
+   "confidence": "placeholder",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint69.html",
+    "https://www.rsssf.org/tablesa/argint72.html"
+   ],
+   "notes": "RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
+   "unresolvedId": "villa-cubas-catamarca-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1969
+   ],
+   "resolution": "new club",
+   "clubId": "villa-cubas-catamarca",
+   "name": "Villa Cubas",
+   "town": "San Fernando del Valle de Catamarca area (Villa Cubas)",
+   "province": "Catamarca",
+   "founded": 1932,
+   "foundedText": "25 Aug 1932",
+   "confidence": "unverified",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Club_Sportivo_Villa_Cubas",
+    "https://www.rsssf.org/tablesa/argint69.html"
+   ],
+   "notes": "Town taken as Catamarca valley; the page excerpt read does not print the barrio line."
+  },
+  {
+   "unresolvedId": "huracan-corrientes-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1969
+   ],
+   "resolution": "same club as another unresolved id",
+   "clubId": "huracan-corrientes",
+   "confidence": "unverified",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint69.html"
+   ],
+   "notes": "Same club as huracan-cnq-ar-unresolved (RSSSF argint67/68/69 print 'Huracan (Corrientes)')."
+  },
+  {
+   "unresolvedId": "juventud-unida-san-luis-ar-unresolved",
+   "uses": 2,
+   "seasons": [
+    1969
+   ],
+   "resolution": "same club as another unresolved id",
+   "clubId": "juventud-unida-universitario-san-luis",
+   "confidence": "probable",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint69.html"
+   ],
+   "notes": "RSSSF 1969 prints 'Juventud Unida (San Luis)', 1972 'Juventud Unida Universitario (San Luis)'. es Wikipedia has one Juventud Unida Universitario in San Luis city (founded 8 Nov 1920); a shorter name for the same club is likely but no page read says so."
+  },
+  {
+   "unresolvedId": "mitre-misiones-ar-unresolved",
+   "uses": 4,
+   "seasons": [
+    1970
+   ],
+   "resolution": "same club as another unresolved id",
+   "clubId": "bartolome-mitre-posadas",
+   "confidence": "probable",
+   "sources": [
+    "https://www.rsssf.org/tablesa/argint70.html"
+   ],
+   "notes": "RSSSF 1970 prints 'Mitre (Misiones)'; the only Mitre of Misiones in es Wikipedia is Bartolome Mitre of Posadas (classic rival of Guarani Antonio Franco). Not confirmed by a page naming the 1970 Regional."
+  }
+ ]
+}

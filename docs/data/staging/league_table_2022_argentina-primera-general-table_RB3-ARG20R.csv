@@ -1,0 +1,29 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2022,1,racing-club-avellaneda,41,22,14,5,66,34,80,printed note: (2023 Libertadores),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,2,boca-juniors,41,23,10,8,53,39,79,printed note: (2023 Libertadores as League Cup and Professional League champion),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,3,river-plate-buenos-aires,41,23,7,11,74,34,76,printed note: (2023 Libertadores),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,4,argentinos-juniors,41,19,10,12,54,40,67,printed note: (2023 Libertadores),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,5,club-atletico-huracan,41,17,14,10,52,40,65,printed note: (2023 Libertadores),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,6,gimnasia-y-esgrima-la-plata,41,18,11,12,50,38,65,printed note: (2023 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,7,defensa-y-justicia,41,17,14,10,55,46,65,printed note: (2023 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,8,club-atletico-tigre,41,16,15,10,58,44,63,printed note: (2023 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,9,newells-old-boys,41,18,9,14,43,37,63,printed note: (2023 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,10,estudiantes-la-plata,41,17,10,14,61,60,61,printed note: (2023 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,11,san-lorenzo-de-almagro,41,13,19,9,48,40,58,printed note: (2023 Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,12,club-atletico-tucuman,41,14,15,12,45,45,57,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,13,club-atletico-sarmiento-junin,41,14,11,16,44,56,53,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,14,barracas-central,41,14,11,16,48,61,53,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,15,club-atletico-independiente,41,12,15,14,48,49,51,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,16,godoy-cruz-antonio-tomba,41,12,15,14,46,53,51,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,17,club-atletico-patronato,41,14,8,19,41,52,50,printed note: (2023 Libertadores as Copa Argentina champion),SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,18,banfield-athletic-club,41,12,13,16,41,44,49,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,19,club-atletico-central-cordoba-santiago-del-estero,41,13,10,18,51,60,49,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,20,club-atletico-union-santa-fe,41,13,10,18,39,49,49,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,21,arsenal-de-sarandi,41,9,20,12,48,48,47,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,22,velez-sarsfield,41,10,16,15,43,45,46,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,23,rosario-central,41,11,13,17,40,48,46,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,24,talleres-cordoba,41,12,10,19,37,47,46,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,25,colon-santa-fe,41,10,15,16,42,55,45,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,26,platense,41,9,15,17,35,48,42,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,27,club-atletico-lanus,41,8,12,21,39,58,36,,SRC:https://www.rsssf.org/tablesa/arg2022.html
+2022,28,aldosivi,41,10,6,25,33,64,36,,SRC:https://www.rsssf.org/tablesa/arg2022.html

@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2008-06-25,club-atletico-belgrano,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-08.html,,promotion-relegation-playoffs-1st-2nd-level,leg1,as printed: Matías Gigli 76; Facundo Sava 14
+2008-06-25,club-atletico-union-santa-fe,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-08.html,,promotion-relegation-playoffs-1st-2nd-level,leg1,as printed: Juan José Serrizuela 44; César Carranza 34
+2008-06-29,racing-club-avellaneda,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-08.html,,promotion-relegation-playoffs-1st-2nd-level,leg2,as printed: Maximiliano Moralez 10
+2008-06-29,gimnasia-y-esgrima-de-jujuy,club-atletico-union-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-08.html,,promotion-relegation-playoffs-1st-2nd-level,leg2,as printed: Juan José Arraya 69
+2008-06-21,club-atletico-los-andes,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-08.html,,promotion-relegation-playoff,leg1,
+2008-06-22,racing-cordoba-1965,talleres-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-08.html,,promotion-relegation-playoff,leg1,
+2008-06-28,nueva-chicago,club-atletico-los-andes,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-08.html,Argentinos Jrs.,promotion-relegation-playoff,leg2,
+2008-06-28,talleres-cordoba,racing-cordoba-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-08.html,,promotion-relegation-playoff,leg2,

@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1976,1,boca-juniors,16,10,3,3,24,10,23,Qualified; Nacional 1976 Group A,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,2,quilmes-cricket-club,16,9,5,2,21,12,23,Qualified; Nacional 1976 Group A,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,3,club-atletico-independiente,16,8,5,3,24,17,21,Nacional 1976 Group A,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,4,club-atletico-tucuman,16,7,3,6,21,17,17,Nacional 1976 Group A,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,5,gimnasia-y-esgrima-de-jujuy,16,5,5,6,17,19,15,Nacional 1976 Group A,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,6,gimnasia-y-esgrima-la-plata,16,5,4,7,14,20,14,Nacional 1976 Group A,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,7,chacarita-juniors,16,2,5,9,17,27,9,Nacional 1976 Group A,SRC:https://www.rsssf.org/tablesa/arg76.html
+1976,8,club-atletico-temperley,16,3,3,10,17,28,9,Nacional 1976 Group A,SRC:https://www.rsssf.org/tablesa/arg76.html

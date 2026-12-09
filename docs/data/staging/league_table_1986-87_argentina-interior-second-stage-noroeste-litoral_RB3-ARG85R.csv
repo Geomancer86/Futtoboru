@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1986-87,1,sauce-colon-er-ar-unresolved,16,10,4,2,33,19,24,printed: [Qualified]; table of second-stage/noroeste/Litoral,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,2,sarmiento-resistencia-ar-unresolved,16,8,5,3,23,13,21,printed: [Qualified]; table of second-stage/noroeste/Litoral,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,3,belgrano-parana-ar-unresolved,16,8,4,4,32,14,20,table of second-stage/noroeste/Litoral,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,4,j-m-estrada-formosa-ar-unresolved,16,7,4,5,25,21,18,table of second-stage/noroeste/Litoral,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,5,atletico-posadas-misiones-ar-unresolved,16,7,4,5,25,21,18,table of second-stage/noroeste/Litoral,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,6,alem-obera-ar-unresolved,16,5,5,6,16,21,15,table of second-stage/noroeste/Litoral; printed table differs from the results: Ga printed 21 results 22,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,7,huracan-goya-ar-unresolved,16,4,3,9,17,34,11,table of second-stage/noroeste/Litoral; printed table differs from the results: Gf printed 17 results 18,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,8,boca-unidos-corrientes-ar-unresolved,16,3,3,10,22,30,9,table of second-stage/noroeste/Litoral,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,9,juventud-unida-charata-ar-unresolved,16,2,4,10,19,39,8,table of second-stage/noroeste/Litoral,SRC:https://www.rsssf.org/tablesa/argint87.html

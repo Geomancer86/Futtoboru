@@ -1,0 +1,29 @@
+season,pos,club_id,printed_matches,won,drawn,lost,gf,ga,pts_total,average,status,source,average_computed,note
+2024,1,river-plate-buenos-aires,123,67,30,26,212,101,231,1.8780,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.8780,printed with a decimal comma
+2024,2,racing-club-avellaneda,123,58,36,29,190,126,210,1.7073,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.7073,printed with a decimal comma
+2024,3,boca-juniors,123,59,31,33,153,114,208,1.6910,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.6911,printed with a decimal comma
+2024,4,estudiantes-la-plata,123,49,39,35,162,140,186,1.5121,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.5122,printed with a decimal comma
+2024,5,talleres-cordoba,123,49,38,36,152,128,185,1.5040,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.5041,printed with a decimal comma
+2024,6,defensa-y-justicia,123,46,43,34,147,131,181,1.4715,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.4715,printed with a decimal comma
+2024,7,club-atletico-huracan,123,47,37,39,129,110,178,1.4471,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.4472,printed with a decimal comma
+2024,8,godoy-cruz-antonio-tomba,123,45,43,35,144,128,178,1.4471,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.4472,printed with a decimal comma
+2024,9,argentinos-juniors,123,48,33,42,151,127,177,1.4390,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.4390,printed with a decimal comma
+2024,10,velez-sarsfield,123,42,45,36,136,115,171,1.3902,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.3902,printed with a decimal comma
+2024,11,san-lorenzo-de-almagro,123,38,53,32,112,104,167,1.3577,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.3577,printed with a decimal comma
+2024,12,club-atletico-independiente,123,39,48,36,125,119,165,1.3414,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.3415,printed with a decimal comma
+2024,13,newells-old-boys,123,44,33,46,116,121,165,1.3414,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.3415,printed with a decimal comma
+2024,14,club-atletico-tucuman,123,39,44,40,115,134,161,1.3089,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.3089,printed with a decimal comma
+2024,15,club-atletico-belgrano,82,26,28,28,92,97,106,1.2926,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.2927,printed with a decimal comma
+2024,16,rosario-central,123,39,41,43,130,138,158,1.2845,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.2846,printed with a decimal comma
+2024,17,gimnasia-y-esgrima-la-plata,123,42,32,49,126,143,158,1.2845,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.2846,printed with a decimal comma
+2024,18,instituto-atletico-central-cordoba,82,27,24,31,85,90,105,1.2804,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.2805,printed with a decimal comma
+2024,19,club-atletico-union-santa-fe,123,38,41,44,111,127,155,1.2601,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.2602,printed with a decimal comma
+2024,20,platense,123,37,42,44,104,125,153,1.2439,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.2439,printed with a decimal comma
+2024,21,club-atletico-lanus,123,37,41,45,134,145,152,1.2357,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.2358,"printed with a decimal comma; printed GA 145; the sum of the staged 2022, 2023 and 2024 general tables is 144 (printed as is)"
+2024,22,barracas-central,123,36,43,44,118,160,151,1.2276,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.2276,printed with a decimal comma
+2024,23,club-atletico-tigre,123,37,38,48,127,141,149,1.2113,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.2114,printed with a decimal comma
+2024,24,deportivo-riestra,41,11,15,15,34,43,48,1.1707,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.1707,printed with a decimal comma
+2024,25,banfield-athletic-club,123,34,41,48,109,133,143,1.1626,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.1626,printed with a decimal comma
+2024,26,club-atletico-central-cordoba-santiago-del-estero,123,35,34,54,121,160,139,1.1300,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.1301,printed with a decimal comma
+2024,27,club-sportivo-independiente-rivadavia,41,12,10,19,36,50,46,1.1219,,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.1220,printed with a decimal comma
+2024,28,club-atletico-sarmiento-junin,123,31,41,51,102,137,134,1.0894,Relegation was cancelled,SRC:https://www.rsssf.org/tablesa/arg2024.html,1.0894,printed with a decimal comma

@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1974,1,estudiantes-buenos-aires,3,1,2,0,3,2,3,both teams lost point by doping; to Championship Group,SRC:https://www.rsssf.org/tablesa/arg2-74.html
+1974,2,club-atletico-lanus,3,0,3,0,2,2,3,to Championship Group,SRC:https://www.rsssf.org/tablesa/arg2-74.html
+1974,3,club-almirante-brown,3,0,3,0,2,2,2,both teams lost point by doping,SRC:https://www.rsssf.org/tablesa/arg2-74.html
+1974,4,club-deportivo-moron,3,0,2,1,2,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-74.html

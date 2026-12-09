@@ -1,0 +1,17 @@
+season,pos,club_id,pts_1988-89,pts_1989-90,pts_1990-91,pts_total,matches_played,average,status,source,average_computed
+1990-91,1,central-cordoba-rosario,36,34,40,110,92,1.196,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,1.1957
+1990-91,2,nueva-chicago,26,37,39,102,92,1.109,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,1.1087
+1990-91,3,estudiantes-buenos-aires,34,32,33,99,92,1.076,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,1.0761
+1990-91,4,deportivo-merlo-ar-unresolved,29,36,25,90,92,0.978,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.9783
+1990-91,5,club-almagro,26,26,39,91,92,0.989,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.9891
+1990-91,6,argentino-de-rosario-ar-unresolved,,,29,29,30,0.967,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.9667
+1990-91,7,club-atletico-los-andes,,,29,29,30,0.967,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.9667
+1990-91,8,arsenal-de-sarandi,22,29,37,88,92,0.956,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.9565
+1990-91,9,club-atletico-temperley,,29,29,58,62,0.935,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.9355
+1990-91,10,all-boys,23,39,22,84,92,0.913,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.9130
+1990-91,11,ituzaingo-1965,,30,25,55,62,0.887,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.8871
+1990-91,12,club-atletico-san-miguel,28,23,30,81,92,0.880,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.8804
+1990-91,13,club-el-porvenir,17,36,28,81,92,0.880,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.8804
+1990-91,14,chacarita-juniors,,27,27,54,62,0.871,,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.8710
+1990-91,15,berazategui-ar-unresolved,,,25,25,30,0.833,Relegation Tournament,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.8333
+1990-91,16,deportivo-armenio-ar-unresolved,,,21,21,30,0.700,Relegation Tournament,SRC:https://www.rsssf.org/tablesa/arg3-91.html,0.7000

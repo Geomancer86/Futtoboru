@@ -1,0 +1,381 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1988-09-11,club-atletico-san-martin-tucuman,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,1,
+1988-09-11,ferro-carril-oeste,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,1,penalties 3-1 (home-away as printed)
+1988-09-11,racing-cordoba-1965,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,1,
+1988-09-11,san-lorenzo-de-almagro,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,1,
+1988-09-11,boca-juniors,deportivo-armenio-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,1,
+1988-09-11,platense,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Vélez Sarsfield,league,1,
+1988-09-11,club-atletico-independiente,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,1,
+1988-09-11,estudiantes-la-plata,deportivo-espanol-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,1,
+1988-09-11,rosario-central,argentinos-juniors,2,4,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,1,
+1988-09-11,talleres-cordoba,deportivo-mandiyu,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,1,penalties 4-2 (home-away as printed)
+1988-09-14,racing-club-avellaneda,racing-cordoba-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,2,
+1988-09-18,talleres-cordoba,club-atletico-san-martin-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,2,
+1988-09-18,deportivo-mandiyu,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,2,penalties 3-1 (home-away as printed)
+1988-09-18,argentinos-juniors,estudiantes-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,2,
+1988-09-18,deportivo-espanol-buenos-aires,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,2,penalties 11-12 (home-away as printed)
+1988-09-18,velez-sarsfield,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,2,
+1988-09-18,river-plate-buenos-aires,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,2,
+1988-09-18,deportivo-armenio-ar-unresolved,san-lorenzo-de-almagro,1,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,2,
+1988-09-18,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,2,
+1988-09-18,newells-old-boys,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,2,penalties 6-5 (home-away as printed)
+1988-09-25,club-atletico-san-martin-tucuman,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,3,
+1988-09-25,instituto-atletico-central-cordoba,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,3,penalties 4-5 (home-away as printed)
+1988-09-25,ferro-carril-oeste,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,3,penalties 2-4 (home-away as printed)
+1988-09-25,racing-cordoba-1965,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,3,penalties 2-3 (home-away as printed)
+1988-09-25,san-lorenzo-de-almagro,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,3,
+1988-09-25,boca-juniors,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,3,penalties 2-3 (home-away as printed)
+1988-09-25,platense,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,3,penalties 3-4 (home-away as printed)
+1988-09-25,club-atletico-independiente,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,3,penalties 5-6 (home-away as printed)
+1988-09-25,estudiantes-la-plata,deportivo-mandiyu,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,3,penalties 4-5 (home-away as printed)
+1988-09-25,rosario-central,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,3,penalties 2-1 (home-away as printed)
+1988-10-01,deportivo-espanol-buenos-aires,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Vélez Sarsfield,league,4,
+1988-10-01,river-plate-buenos-aires,racing-cordoba-1965,4,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,4,
+1988-10-02,rosario-central,club-atletico-san-martin-tucuman,5,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,4,
+1988-10-02,talleres-cordoba,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,4,penalties 5-4 (home-away as printed)
+1988-10-02,deportivo-mandiyu,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,4,
+1988-10-02,argentinos-juniors,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,4,
+1988-10-02,velez-sarsfield,san-lorenzo-de-almagro,3,6,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,4,
+1988-10-02,deportivo-armenio-ar-unresolved,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,4,penalties 1-2 (home-away as printed)
+1988-10-02,racing-club-avellaneda,instituto-atletico-central-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,4,
+1988-10-02,gimnasia-y-esgrima-la-plata,newells-old-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,4,
+1988-10-16,club-atletico-san-martin-tucuman,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,5,penalties 3-4 (home-away as printed)
+1988-10-16,newells-old-boys,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,5,penalties 3-4 (home-away as printed)
+1988-10-16,instituto-atletico-central-cordoba,deportivo-armenio-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,5,
+1988-10-16,ferro-carril-oeste,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,5,penalties 4-1 (home-away as printed)
+1988-10-16,racing-cordoba-1965,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,5,
+1988-10-16,san-lorenzo-de-almagro,deportivo-espanol-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,5,
+1988-10-16,boca-juniors,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,5,
+1988-10-16,platense,deportivo-mandiyu,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,5,
+1988-10-16,club-atletico-independiente,talleres-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,5,
+1988-10-16,estudiantes-la-plata,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,5,penalties 5-4 (home-away as printed)
+1988-10-23,estudiantes-la-plata,club-atletico-san-martin-tucuman,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,6,
+1988-10-23,rosario-central,club-atletico-independiente,3,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,6,
+1988-10-23,talleres-cordoba,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,6,
+1988-10-23,deportivo-mandiyu,boca-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,6,
+1988-10-23,argentinos-juniors,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,6,penalties 1-3 (home-away as printed)
+1988-10-23,deportivo-espanol-buenos-aires,racing-cordoba-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,6,
+1988-10-23,velez-sarsfield,ferro-carril-oeste,2,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,6,
+1988-10-23,river-plate-buenos-aires,instituto-atletico-central-cordoba,6,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,6,
+1988-10-23,deportivo-armenio-ar-unresolved,newells-old-boys,4,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,6,
+1988-10-23,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,6,
+1988-10-26,racing-cordoba-1965,argentinos-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,7,penalties 5-3 (home-away as printed)
+1988-10-30,club-atletico-san-martin-tucuman,racing-club-avellaneda,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,7,
+1988-10-30,instituto-atletico-central-cordoba,velez-sarsfield,4,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,7,
+1988-10-30,platense,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,7,
+1988-10-31,newells-old-boys,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,7,penalties 4-2 (home-away as printed)
+1988-10-31,gimnasia-y-esgrima-la-plata,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,7,penalties 3-4 (home-away as printed)
+1988-10-31,ferro-carril-oeste,deportivo-espanol-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,7,
+1988-10-31,san-lorenzo-de-almagro,deportivo-mandiyu,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,7,penalties 3-1 (home-away as printed)
+1988-10-31,boca-juniors,talleres-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,7,
+1988-10-31,club-atletico-independiente,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,7,
+1988-11-03,club-atletico-independiente,club-atletico-san-martin-tucuman,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,8,penalties 3-2 (home-away as printed)
+1988-11-03,estudiantes-la-plata,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,8,penalties 5-3 (home-away as printed)
+1988-11-03,rosario-central,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,8,
+1988-11-03,talleres-cordoba,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,8,penalties 3-5 (home-away as printed)
+1988-11-03,deportivo-mandiyu,racing-cordoba-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,8,
+1988-11-03,argentinos-juniors,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,8,
+1988-11-03,deportivo-espanol-buenos-aires,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Atlanta,league,8,
+1988-11-03,velez-sarsfield,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,8,
+1988-11-03,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,8,penalties 5-6 (home-away as printed)
+1988-11-03,deportivo-armenio-ar-unresolved,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,8,
+1988-11-06,club-atletico-san-martin-tucuman,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,9,penalties 5-6 (home-away as printed)
+1988-11-06,racing-club-avellaneda,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,9,
+1988-11-06,gimnasia-y-esgrima-la-plata,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,9,
+1988-11-06,newells-old-boys,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,9,penalties 3-1 (home-away as printed)
+1988-11-06,instituto-atletico-central-cordoba,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,9,
+1988-11-06,ferro-carril-oeste,deportivo-mandiyu,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,9,penalties 4-2 (home-away as printed)
+1988-11-06,racing-cordoba-1965,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,9,penalties 4-2 (home-away as printed)
+1988-11-06,san-lorenzo-de-almagro,rosario-central,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,9,
+1988-11-06,boca-juniors,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,9,
+1988-11-06,platense,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,9,penalties 4-2 (home-away as printed)
+1988-11-12,rosario-central,racing-cordoba-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,10,penalties 2-4 (home-away as printed)
+1988-11-12,deportivo-mandiyu,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,10,
+1988-11-13,platense,club-atletico-san-martin-tucuman,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,10,
+1988-11-13,club-atletico-independiente,boca-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,10,
+1988-11-13,estudiantes-la-plata,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,10,penalties 2-3 (home-away as printed)
+1988-11-13,talleres-cordoba,ferro-carril-oeste,4,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,10,
+1988-11-13,argentinos-juniors,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,10,penalties 4-3 (home-away as printed)
+1988-11-13,deportivo-espanol-buenos-aires,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,10,penalties 4-2 (home-away as printed)
+1988-11-13,velez-sarsfield,racing-club-avellaneda,1,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,10,
+1988-11-13,river-plate-buenos-aires,deportivo-armenio-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,10,
+1988-11-16,club-atletico-san-martin-tucuman,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,11,
+1988-11-16,newells-old-boys,deportivo-mandiyu,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,11,
+1988-11-16,instituto-atletico-central-cordoba,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,11,penalties 3-4 (home-away as printed)
+1988-11-16,racing-cordoba-1965,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,11,
+1988-11-17,ferro-carril-oeste,rosario-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,11,
+1988-11-23,deportivo-armenio-ar-unresolved,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,11,penalties 2-3 (home-away as printed)
+1988-11-23,racing-club-avellaneda,deportivo-espanol-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,11,
+1988-11-23,gimnasia-y-esgrima-la-plata,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,11,penalties 4-3 (home-away as printed)
+1988-11-23,san-lorenzo-de-almagro,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,11,penalties 6-5 (home-away as printed)
+1988-11-23,boca-juniors,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,11,
+1988-11-20,boca-juniors,club-atletico-san-martin-tucuman,1,6,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,12,
+1988-11-20,platense,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,12,
+1988-11-20,club-atletico-independiente,racing-cordoba-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,12,
+1988-11-20,estudiantes-la-plata,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,12,
+1988-11-20,rosario-central,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,12,"drawn match: no shoot-out score printed; the printed points and the Penalty Kicks table imply Rosario Central won the shoot-out (inferred, not printed)"
+1988-11-20,talleres-cordoba,newells-old-boys,1,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,12,
+1988-11-20,deportivo-mandiyu,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,12,penalties 2-4 (home-away as printed)
+1988-11-20,argentinos-juniors,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,12,penalties 20-19 (home-away as printed)
+1988-11-20,deportivo-espanol-buenos-aires,deportivo-armenio-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,12,
+1988-11-20,velez-sarsfield,river-plate-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,12,
+1988-11-27,club-atletico-san-martin-tucuman,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,13,penalties 1-3 (home-away as printed)
+1988-11-27,river-plate-buenos-aires,deportivo-espanol-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,13,
+1988-11-27,deportivo-armenio-ar-unresolved,argentinos-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,13,
+1988-11-27,racing-club-avellaneda,deportivo-mandiyu,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,13,
+1988-11-27,gimnasia-y-esgrima-la-plata,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,13,penalties 4-3 (home-away as printed)
+1988-11-27,newells-old-boys,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,13,"Suspended in 22'; later both teams lost the points (0-1); match not decided: printed as a 0-0 suspended in 22'; both teams lost the points (printed '0-1' against both: each side is charged a 0-1 defeat, no points; the printed tables agree)"
+1988-11-27,instituto-atletico-central-cordoba,estudiantes-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,13,
+1988-11-27,ferro-carril-oeste,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,13,
+1988-11-27,racing-cordoba-1965,platense,3,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,13,
+1988-11-27,san-lorenzo-de-almagro,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,13,penalties 5-6 (home-away as printed)
+1988-11-30,san-lorenzo-de-almagro,club-atletico-san-martin-tucuman,6,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,14,
+1988-11-30,boca-juniors,racing-cordoba-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,14,
+1988-11-30,platense,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,14,penalties 7-6 (home-away as printed)
+1988-11-30,club-atletico-independiente,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,14,penalties 4-3 (home-away as printed)
+1988-11-30,estudiantes-la-plata,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,14,
+1988-11-30,rosario-central,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,14,
+1988-11-30,talleres-cordoba,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,14,
+1988-11-30,deportivo-mandiyu,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,14,penalties 2-4 (home-away as printed)
+1988-11-30,argentinos-juniors,river-plate-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,14,
+1988-11-30,deportivo-espanol-buenos-aires,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,14,penalties 5-6 (home-away as printed)
+1988-12-05,deportivo-armenio-ar-unresolved,talleres-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,15,
+1988-12-05,instituto-atletico-central-cordoba,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,15,
+1988-12-05,racing-cordoba-1965,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,15,
+1988-12-05,club-atletico-san-martin-tucuman,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,15,penalties 2-4 (home-away as printed)
+1988-12-06,velez-sarsfield,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,15,penalties 4-3 (home-away as printed)
+1988-12-06,river-plate-buenos-aires,deportivo-mandiyu,4,4,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,15,penalties 4-2 (home-away as printed)
+1988-12-06,racing-club-avellaneda,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,15,penalties 3-4 (home-away as printed)
+1988-12-06,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,15,
+1988-12-06,newells-old-boys,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,15,penalties 5-3 (home-away as printed)
+1988-12-06,ferro-carril-oeste,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,15,penalties 5-6 (home-away as printed)
+1988-12-14,racing-cordoba-1965,club-atletico-san-martin-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,16,
+1988-12-14,san-lorenzo-de-almagro,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,16,
+1988-12-14,boca-juniors,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,16,penalties 3-2 (home-away as printed)
+1988-12-14,platense,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,16,penalties 5-4 (home-away as printed)
+1988-12-14,club-atletico-independiente,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,16,
+1988-12-14,estudiantes-la-plata,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,16,penalties 2-3 (home-away as printed)
+1988-12-14,rosario-central,deportivo-armenio-ar-unresolved,3,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,16,penalties 5-3 (home-away as printed)
+1988-12-14,talleres-cordoba,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,16,
+1988-12-14,deportivo-mandiyu,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,16,penalties 5-3 (home-away as printed)
+1988-12-14,argentinos-juniors,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,16,penalties 4-2 (home-away as printed)
+1988-12-11,club-atletico-san-martin-tucuman,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,17,penalties 2-4 (home-away as printed)
+1988-12-11,deportivo-espanol-buenos-aires,deportivo-mandiyu,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,17,penalties 3-5 (home-away as printed)
+1988-12-11,velez-sarsfield,talleres-cordoba,1,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,17,
+1988-12-11,river-plate-buenos-aires,rosario-central,3,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,17,
+1988-12-11,deportivo-armenio-ar-unresolved,estudiantes-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,17,
+1988-12-11,racing-club-avellaneda,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,17,
+1988-12-11,gimnasia-y-esgrima-la-plata,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,17,penalties 5-6 (home-away as printed)
+1988-12-11,newells-old-boys,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,17,penalties 4-5 (home-away as printed)
+1988-12-11,instituto-atletico-central-cordoba,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,17,
+1988-12-11,ferro-carril-oeste,racing-cordoba-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,17,
+1988-12-18,ferro-carril-oeste,club-atletico-san-martin-tucuman,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,18,penalties 4-5 (home-away as printed)
+1988-12-18,racing-cordoba-1965,instituto-atletico-central-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,18,
+1988-12-18,san-lorenzo-de-almagro,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,18,
+1988-12-18,boca-juniors,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,18,
+1988-12-18,platense,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,River Plate,league,18,penalties 6-5 (home-away as printed)
+1988-12-18,club-atletico-independiente,deportivo-armenio-ar-unresolved,5,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,18,
+1988-12-18,estudiantes-la-plata,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,18,penalties 6-5 (home-away as printed)
+1988-12-18,rosario-central,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,18,
+1988-12-18,talleres-cordoba,deportivo-espanol-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,18,
+1988-12-18,deportivo-mandiyu,argentinos-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,18,
+1988-12-22,club-atletico-san-martin-tucuman,deportivo-mandiyu,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,19,
+1988-12-22,argentinos-juniors,talleres-cordoba,3,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,19,
+1988-12-22,deportivo-espanol-buenos-aires,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,19,penalties 4-3 (home-away as printed)
+1988-12-22,velez-sarsfield,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,19,penalties 5-4 (home-away as printed)
+1988-12-22,river-plate-buenos-aires,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,19,
+1988-12-22,deportivo-armenio-ar-unresolved,platense,0,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,19,
+1988-12-22,racing-club-avellaneda,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,19,"played 0-0, suspended in 45'; Racing Club lost the points, awarded 0-1 (printed)"
+1988-12-22,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,19,
+1988-12-22,newells-old-boys,racing-cordoba-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,19,
+1988-12-22,instituto-atletico-central-cordoba,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,19,
+1989-01-28,instituto-atletico-central-cordoba,club-atletico-san-martin-tucuman,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,20,
+1989-01-28,newells-old-boys,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,20,
+1989-01-28,gimnasia-y-esgrima-la-plata,racing-cordoba-1965,4,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,20,
+1989-01-28,racing-club-avellaneda,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,20,
+1989-01-28,deportivo-armenio-ar-unresolved,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,20,
+1989-01-28,river-plate-buenos-aires,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,20,
+1989-01-28,velez-sarsfield,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,20,penalties 3-4 (home-away as printed)
+1989-01-28,deportivo-espanol-buenos-aires,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,20,
+1989-01-28,argentinos-juniors,rosario-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,20,
+1989-01-28,deportivo-mandiyu,talleres-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,20,
+1989-02-04,racing-cordoba-1965,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,21,penalties 4-1 (home-away as printed)
+1989-02-05,club-atletico-san-martin-tucuman,talleres-cordoba,1,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,21,
+1989-02-05,rosario-central,deportivo-mandiyu,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,21,
+1989-02-05,estudiantes-la-plata,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,21,
+1989-02-05,club-atletico-independiente,deportivo-espanol-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,21,
+1989-02-05,platense,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,21,
+1989-02-05,boca-juniors,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,21,penalties 3-4 (home-away as printed)
+1989-02-05,san-lorenzo-de-almagro,deportivo-armenio-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,21,penalties 3-2 (home-away as printed)
+1989-02-05,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,21,
+1989-02-05,instituto-atletico-central-cordoba,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,21,penalties 3-4 (home-away as printed)
+1989-02-11,talleres-cordoba,rosario-central,5,5,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,22,penalties 3-1 (home-away as printed)
+1989-02-12,newells-old-boys,club-atletico-san-martin-tucuman,4,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,22,
+1989-02-12,gimnasia-y-esgrima-la-plata,instituto-atletico-central-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,22,
+1989-02-12,racing-club-avellaneda,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,22,penalties 4-2 (home-away as printed)
+1989-02-12,deportivo-armenio-ar-unresolved,racing-cordoba-1965,1,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,22,
+1989-02-12,river-plate-buenos-aires,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,22,
+1989-02-12,velez-sarsfield,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,22,
+1989-02-12,deportivo-espanol-buenos-aires,platense,4,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,22,
+1989-02-12,argentinos-juniors,club-atletico-independiente,3,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,22,
+1989-02-12,deportivo-mandiyu,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,22,penalties 3-1 (home-away as printed)
+1989-02-19,club-atletico-san-martin-tucuman,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,23,penalties 1-3 (home-away as printed)
+1989-02-19,estudiantes-la-plata,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,23,penalties 3-2 (home-away as printed)
+1989-02-19,club-atletico-independiente,deportivo-mandiyu,4,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,23,
+1989-02-19,platense,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,23,
+1989-02-19,boca-juniors,deportivo-espanol-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,23,
+1989-02-19,san-lorenzo-de-almagro,velez-sarsfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,23,
+1989-02-19,racing-cordoba-1965,river-plate-buenos-aires,0,5,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,23,
+1989-02-19,ferro-carril-oeste,deportivo-armenio-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,23,penalties 5-4 (home-away as printed)
+1989-02-19,instituto-atletico-central-cordoba,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,23,
+1989-02-19,newells-old-boys,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,23,
+1989-02-26,gimnasia-y-esgrima-la-plata,club-atletico-san-martin-tucuman,3,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,24,
+1989-02-26,racing-club-avellaneda,newells-old-boys,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,24,
+1989-02-26,deportivo-armenio-ar-unresolved,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,24,
+1989-02-26,river-plate-buenos-aires,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,24,
+1989-02-26,velez-sarsfield,racing-cordoba-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,24,penalties 3-2 (home-away as printed)
+1989-02-26,deportivo-espanol-buenos-aires,san-lorenzo-de-almagro,0,4,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,24,
+1989-02-26,argentinos-juniors,boca-juniors,4,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,24,
+1989-02-26,deportivo-mandiyu,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,24,
+1989-02-26,talleres-cordoba,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,24,penalties 2-4 (home-away as printed)
+1989-02-26,rosario-central,estudiantes-la-plata,1,4,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,24,
+1989-03-05,club-atletico-san-martin-tucuman,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,25,
+1989-03-05,club-atletico-independiente,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,25,
+1989-03-05,platense,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,25,
+1989-03-05,boca-juniors,deportivo-mandiyu,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,25,
+1989-03-05,san-lorenzo-de-almagro,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,25,
+1989-03-05,racing-cordoba-1965,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,25,penalties 4-3 (home-away as printed)
+1989-03-05,ferro-carril-oeste,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,25,penalties 4-3 (home-away as printed)
+1989-03-05,instituto-atletico-central-cordoba,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,25,penalties 4-5 (home-away as printed)
+1989-03-05,newells-old-boys,deportivo-armenio-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,25,
+1989-03-05,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,25,penalties 4-2 (home-away as printed)
+1989-03-11,rosario-central,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,26,
+1989-03-12,racing-club-avellaneda,club-atletico-san-martin-tucuman,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,26,penalties 4-3 (home-away as printed)
+1989-03-12,deportivo-armenio-ar-unresolved,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,26,penalties 2-3 (home-away as printed)
+1989-03-12,river-plate-buenos-aires,newells-old-boys,4,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,26,
+1989-03-12,velez-sarsfield,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,26,
+1989-03-12,deportivo-espanol-buenos-aires,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,26,
+1989-03-12,argentinos-juniors,racing-cordoba-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,26,penalties 5-3 (home-away as printed)
+1989-03-12,deportivo-mandiyu,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,26,
+1989-03-12,talleres-cordoba,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,26,
+1989-03-12,estudiantes-la-plata,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,26,penalties 2-4 (home-away as printed)
+1989-03-18,boca-juniors,rosario-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,27,
+1989-03-19,club-atletico-san-martin-tucuman,club-atletico-independiente,0,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,27,
+1989-03-19,platense,estudiantes-la-plata,2,4,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,27,
+1989-03-19,san-lorenzo-de-almagro,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,27,
+1989-03-19,racing-cordoba-1965,deportivo-mandiyu,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,27,penalties 1-3 (home-away as printed)
+1989-03-19,ferro-carril-oeste,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,27,penalties 4-3 (home-away as printed)
+1989-03-19,instituto-atletico-central-cordoba,deportivo-espanol-buenos-aires,2,4,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,27,
+1989-03-19,newells-old-boys,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,27,penalties 3-4 (home-away as printed)
+1989-03-19,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,27,penalties 5-4 (home-away as printed)
+1989-03-19,racing-club-avellaneda,deportivo-armenio-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,27,penalties 3-5 (home-away as printed)
+1989-03-25,rosario-central,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,28,penalties 3-1 (home-away as printed)
+1989-03-26,deportivo-armenio-ar-unresolved,club-atletico-san-martin-tucuman,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,28,
+1989-03-26,river-plate-buenos-aires,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,28,
+1989-03-26,velez-sarsfield,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,28,
+1989-03-26,deportivo-espanol-buenos-aires,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,28,penalties 4-5 (home-away as printed)
+1989-03-26,argentinos-juniors,instituto-atletico-central-cordoba,1,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,28,
+1989-03-26,deportivo-mandiyu,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,28,penalties 3-1 (home-away as printed)
+1989-03-26,talleres-cordoba,racing-cordoba-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,28,
+1989-03-26,estudiantes-la-plata,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,28,
+1989-03-26,club-atletico-independiente,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,28,
+1989-04-02,club-atletico-san-martin-tucuman,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,29,
+1989-04-02,boca-juniors,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,29,
+1989-04-02,san-lorenzo-de-almagro,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,29,
+1989-04-02,racing-cordoba-1965,rosario-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,29,
+1989-04-02,ferro-carril-oeste,talleres-cordoba,2,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,29,
+1989-04-02,instituto-atletico-central-cordoba,deportivo-mandiyu,2,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,29,
+1989-04-02,newells-old-boys,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,29,penalties 3-2 (home-away as printed)
+1989-04-02,gimnasia-y-esgrima-la-plata,deportivo-espanol-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,29,
+1989-04-02,racing-club-avellaneda,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,29,penalties 3-4 (home-away as printed)
+1989-04-02,deportivo-armenio-ar-unresolved,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Vélez Sarsfield,league,29,penalties 4-2 (home-away as printed)
+1989-04-09,talleres-cordoba,instituto-atletico-central-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,30,
+1989-04-09,deportivo-mandiyu,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,30,
+1989-04-10,river-plate-buenos-aires,club-atletico-san-martin-tucuman,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,30,
+1989-04-10,velez-sarsfield,deportivo-armenio-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,30,penalties 3-2 (home-away as printed)
+1989-04-10,deportivo-espanol-buenos-aires,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,30,
+1989-04-10,argentinos-juniors,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Boca Juniors,league,30,
+1989-04-10,rosario-central,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,30,
+1989-04-10,estudiantes-la-plata,racing-cordoba-1965,4,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,30,
+1989-04-10,club-atletico-independiente,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,30,
+1989-04-10,platense,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,30,penalties 5-6 (home-away as printed)
+1989-04-16,gimnasia-y-esgrima-la-plata,deportivo-mandiyu,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,31,penalties 3-1 (home-away as printed)
+1989-04-16,instituto-atletico-central-cordoba,rosario-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,31,penalties 5-4 (home-away as printed)
+1989-04-16,newells-old-boys,talleres-cordoba,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,31,
+1989-04-16,club-atletico-san-martin-tucuman,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,31,printed 0-1 'suspended at 81'' and not continued; the score stands in the tables
+1989-04-16,racing-cordoba-1965,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,31,
+1989-04-17,san-lorenzo-de-almagro,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,31,penalties 3-1 (home-away as printed)
+1989-04-17,ferro-carril-oeste,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,31,
+1989-04-17,racing-club-avellaneda,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,31,
+1989-04-17,deportivo-armenio-ar-unresolved,deportivo-espanol-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,31,
+1989-04-17,river-plate-buenos-aires,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,31,
+1989-04-23,velez-sarsfield,club-atletico-san-martin-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,32,
+1989-04-23,deportivo-espanol-buenos-aires,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,32,penalties 3-4 (home-away as printed)
+1989-04-23,argentinos-juniors,deportivo-armenio-ar-unresolved,5,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Deportivo Español,league,32,
+1989-04-23,deportivo-mandiyu,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,32,penalties 5-4 (home-away as printed)
+1989-04-23,talleres-cordoba,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,32,
+1989-04-23,rosario-central,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,32,
+1989-04-23,estudiantes-la-plata,instituto-atletico-central-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,32,
+1989-04-23,club-atletico-independiente,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,32,
+1989-04-23,platense,racing-cordoba-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,32,penalties 2-4 (home-away as printed)
+1989-04-23,boca-juniors,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,32,
+1989-04-30,club-atletico-san-martin-tucuman,san-lorenzo-de-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,33,
+1989-04-30,racing-cordoba-1965,boca-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,33,
+1989-04-30,ferro-carril-oeste,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,33,
+1989-04-30,instituto-atletico-central-cordoba,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,33,
+1989-04-30,newells-old-boys,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,33,
+1989-04-30,gimnasia-y-esgrima-la-plata,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,33,penalties 3-4 (home-away as printed)
+1989-04-30,racing-club-avellaneda,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,33,
+1989-04-30,deportivo-armenio-ar-unresolved,deportivo-mandiyu,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,33,penalties 8-7 (home-away as printed)
+1989-04-30,river-plate-buenos-aires,argentinos-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,33,penalties 4-2 (home-away as printed)
+1989-04-30,velez-sarsfield,deportivo-espanol-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,33,penalties 3-5 (home-away as printed)
+1989-05-06,rosario-central,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,34,penalties 3-4 (home-away as printed)
+1989-05-07,deportivo-espanol-buenos-aires,club-atletico-san-martin-tucuman,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,34,
+1989-05-07,argentinos-juniors,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,34,penalties 2-4 (home-away as printed)
+1989-05-07,deportivo-mandiyu,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,34,penalties 4-2 (home-away as printed)
+1989-05-07,talleres-cordoba,deportivo-armenio-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,34,
+1989-05-07,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,34,penalties 0-2 (home-away as printed)
+1989-05-07,club-atletico-independiente,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,34,
+1989-05-07,platense,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,34,
+1989-05-07,boca-juniors,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,34,
+1989-05-07,san-lorenzo-de-almagro,racing-cordoba-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,34,
+1989-05-16,club-atletico-san-martin-tucuman,racing-cordoba-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,35,penalties 5-4 (home-away as printed)
+1989-05-16,ferro-carril-oeste,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,35,penalties 7-8 (home-away as printed)
+1989-05-16,instituto-atletico-central-cordoba,boca-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,35,
+1989-05-16,newells-old-boys,platense,3,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,35,
+1989-05-16,gimnasia-y-esgrima-la-plata,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,35,
+1989-05-16,racing-club-avellaneda,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,35,
+1989-05-16,deportivo-armenio-ar-unresolved,rosario-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Platense,league,35,
+1989-05-16,river-plate-buenos-aires,talleres-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,35,
+1989-05-16,velez-sarsfield,deportivo-mandiyu,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,35,penalties 2-4 (home-away as printed)
+1989-05-16,deportivo-espanol-buenos-aires,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,35,
+1989-05-21,argentinos-juniors,club-atletico-san-martin-tucuman,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,36,
+1989-05-21,deportivo-mandiyu,deportivo-espanol-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,36,
+1989-05-21,talleres-cordoba,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,36,penalties 4-5 (home-away as printed)
+1989-05-21,rosario-central,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,36,penalties 2-4 (home-away as printed)
+1989-05-21,estudiantes-la-plata,deportivo-armenio-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,36,
+1989-05-21,club-atletico-independiente,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,36,penalties 4-1 (home-away as printed)
+1989-05-21,platense,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,36,
+1989-05-21,boca-juniors,newells-old-boys,6,3,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,36,
+1989-05-21,san-lorenzo-de-almagro,instituto-atletico-central-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,36,
+1989-05-21,racing-cordoba-1965,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,36,
+1989-05-25,club-atletico-san-martin-tucuman,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,37,
+1989-05-25,instituto-atletico-central-cordoba,racing-cordoba-1965,2,4,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,37,
+1989-05-25,newells-old-boys,san-lorenzo-de-almagro,4,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,37,
+1989-05-25,gimnasia-y-esgrima-la-plata,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,37,penalties 2-4 (home-away as printed)
+1989-05-25,racing-club-avellaneda,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,37,
+1989-05-25,deportivo-armenio-ar-unresolved,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,Ferro Carril Oeste,league,37,
+1989-05-25,river-plate-buenos-aires,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,37,
+1989-05-25,velez-sarsfield,rosario-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,37,
+1989-05-25,deportivo-espanol-buenos-aires,talleres-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,37,
+1989-05-25,argentinos-juniors,deportivo-mandiyu,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,37,penalties 12-13 (home-away as printed)
+1989-05-28,deportivo-mandiyu,club-atletico-san-martin-tucuman,0,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán Corrientes,league,38,
+1989-05-28,talleres-cordoba,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Córdoba,league,38,penalties 10-9 (home-away as printed)
+1989-05-28,rosario-central,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,38,penalties 1-4 (home-away as printed)
+1989-05-28,estudiantes-la-plata,velez-sarsfield,7,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,38,
+1989-05-28,club-atletico-independiente,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,38,
+1989-05-28,platense,deportivo-armenio-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,38,penalties 3-2 (home-away as printed)
+1989-05-28,boca-juniors,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,38,penalties 4-3 (home-away as printed)
+1989-05-28,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,Huracán,league,38,
+1989-05-28,racing-cordoba-1965,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,38,
+1989-05-28,ferro-carril-oeste,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg89.html,,league,38,

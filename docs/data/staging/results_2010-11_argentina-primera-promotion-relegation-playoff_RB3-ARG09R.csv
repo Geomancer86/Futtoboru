@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2011-06-22,club-atletico-belgrano,river-plate-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg2011.html,,promotion-relegation-playoff,first-leg,
+2011-06-26,club-atletico-san-martin-san-juan,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg2011.html,,promotion-relegation-playoff,first-leg,
+2011-06-26,river-plate-buenos-aires,club-atletico-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg2011.html,,promotion-relegation-playoff,second-leg,"printed: awd (awarded) [awarded 0-1 on Aug 12; originally 1-1]; the award is stored (0-1 to the away side), not the 1-1 played; as the printed outcome counts it; printed outcome line: NB: Belgrano and San Martín (SJ) promoted; River Plate and Gimnasia Esgrima (LP) relegated"
+2011-06-30,gimnasia-y-esgrima-la-plata,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2011.html,,promotion-relegation-playoff,second-leg,printed outcome line: NB: Belgrano and San Martín (SJ) promoted; River Plate and Gimnasia Esgrima (LP) relegated

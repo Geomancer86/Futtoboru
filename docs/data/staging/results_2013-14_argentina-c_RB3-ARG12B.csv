@@ -1,0 +1,381 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2013-08-02,lujan-1965,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,1,printed note: [at Municipal de Luján]
+2013-08-02,talleres-remedios-de-escalada,sportivo-italiano-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,1,
+2013-08-03,club-atletico-defensores-unidos,argentino-de-merlo-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,1,
+2013-08-03,general-lamadrid-1965,ituzaingo-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,1,
+2013-08-03,sacachispas-1965,berazategui-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,1,printed note: [at Sacachispas]
+2013-08-04,club-atletico-ferrocarril-midland,central-cordoba-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,1,
+2013-08-05,argentino-de-quilmes,deportivo-espanol-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Defensa y Justicia,season,1,printed note: [at Defensa y Justicia]
+2013-08-05,jj-urquiza-1965,sportivo-dock-sud,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Estudiantes (Buenos Aires),season,1,printed note: [at Estudiantes (Buenos Aires)]
+2013-08-05,club-atletico-san-telmo,liniers-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,1,
+2013-08-06,deportivo-laferrere-ar-unresolved,defensores-de-cambaceres-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,1,
+2013-08-16,liniers-1965,club-atletico-ferrocarril-midland,0,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,2,
+2013-08-16,sportivo-italiano-ar-unresolved,ituzaingo-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,2,
+2013-08-17,argentino-de-merlo-ar-unresolved,jj-urquiza-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,2,
+2013-08-17,central-cordoba-rosario,sacachispas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,2,
+2013-08-17,excursionistas-buenos-aires,deportivo-laferrere-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,2,
+2013-08-17,lujan-1965,general-lamadrid-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,2,printed note: [at Municipal de Luján]
+2013-08-18,deportivo-espanol-buenos-aires,club-atletico-defensores-unidos,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,2,
+2013-08-18,sportivo-dock-sud,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,2,
+2013-08-19,defensores-de-cambaceres-1965,club-atletico-san-telmo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,2,
+2013-08-20,berazategui-ar-unresolved,argentino-de-quilmes,3,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Defensa y Justicia,season,2,printed note: [at Defensa y Justicia]
+2013-08-23,club-atletico-defensores-unidos,berazategui-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,3,
+2013-08-23,deportivo-laferrere-ar-unresolved,lujan-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,3,
+2013-08-23,club-atletico-ferrocarril-midland,defensores-de-cambaceres-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,3,
+2013-08-23,ituzaingo-1965,sportivo-dock-sud,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,3,
+2013-08-23,jj-urquiza-1965,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,3,
+2013-08-23,talleres-remedios-de-escalada,argentino-de-merlo-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,3,
+2013-08-24,argentino-de-quilmes,central-cordoba-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Defensa y Justicia,season,3,printed note: [at Defensa y Justicia]
+2013-08-24,general-lamadrid-1965,sportivo-italiano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,3,
+2013-08-24,sacachispas-1965,liniers-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,3,printed note: [at Sacachispas]
+2013-08-24,club-atletico-san-telmo,excursionistas-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,3,
+2013-08-27,argentino-de-merlo-ar-unresolved,ituzaingo-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,4,
+2013-08-27,berazategui-ar-unresolved,jj-urquiza-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Defensa y Justicia,season,4,printed note: [at Defensa y Justicia]
+2013-08-27,defensores-de-cambaceres-1965,sacachispas-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,4,
+2013-08-27,deportivo-espanol-buenos-aires,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,4,
+2013-08-27,excursionistas-buenos-aires,club-atletico-ferrocarril-midland,3,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,4,
+2013-08-27,liniers-1965,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,4,
+2013-08-27,lujan-1965,club-atletico-san-telmo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,4,printed note: [at Municipal de Luján]
+2013-08-27,sportivo-dock-sud,sportivo-italiano-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,4,
+2013-09-11,central-cordoba-rosario,club-atletico-defensores-unidos,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,4,
+2013-09-19,deportivo-laferrere-ar-unresolved,general-lamadrid-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,4,
+2013-08-31,general-lamadrid-1965,sportivo-dock-sud,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,5,
+2013-08-31,jj-urquiza-1965,central-cordoba-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,5,
+2013-08-31,sacachispas-1965,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,5,printed note: [at Sacachispas]
+2013-08-31,talleres-remedios-de-escalada,berazategui-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,5,
+2013-09-01,argentino-de-quilmes,defensores-de-cambaceres-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Defensa y Justicia,season,5,printed note: [at Defensa y Justicia]
+2013-09-01,club-atletico-ferrocarril-midland,lujan-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,5,
+2013-09-01,ituzaingo-1965,deportivo-espanol-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,5,
+2013-09-02,club-atletico-defensores-unidos,liniers-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,5,
+2013-09-02,sportivo-italiano-ar-unresolved,argentino-de-merlo-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,5,
+2013-10-02,club-atletico-san-telmo,deportivo-laferrere-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,5,
+2013-09-06,defensores-de-cambaceres-1965,club-atletico-defensores-unidos,1,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,6,
+2013-09-06,excursionistas-buenos-aires,argentino-de-quilmes,0,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,6,
+2013-09-06,club-atletico-san-telmo,general-lamadrid-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,6,
+2013-09-07,central-cordoba-rosario,talleres-remedios-de-escalada,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,6,
+2013-09-07,lujan-1965,sacachispas-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,6,printed note: [at Municipal de Luján]
+2013-09-08,deportivo-laferrere-ar-unresolved,club-atletico-ferrocarril-midland,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,6,
+2013-09-11,argentino-de-merlo-ar-unresolved,sportivo-dock-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,6,
+2013-09-11,berazategui-ar-unresolved,ituzaingo-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Defensores de Cambaceres,season,6,printed note: [at Defensores de Cambaceres]
+2013-09-11,deportivo-espanol-buenos-aires,sportivo-italiano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,6,
+2013-09-11,liniers-1965,jj-urquiza-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,6,
+2013-09-13,club-atletico-ferrocarril-midland,club-atletico-san-telmo,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,7,
+2013-09-14,general-lamadrid-1965,argentino-de-merlo-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,7,
+2013-09-14,talleres-remedios-de-escalada,liniers-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,7,
+2013-09-15,argentino-de-quilmes,lujan-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Quilmes,season,7,printed note: [at Quilmes]
+2013-09-15,ituzaingo-1965,central-cordoba-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,7,
+2013-09-15,sacachispas-1965,deportivo-laferrere-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,7,printed note: [at Sacachispas]
+2013-09-15,sportivo-dock-sud,deportivo-espanol-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,7,
+2013-09-18,jj-urquiza-1965,defensores-de-cambaceres-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,7,
+2013-09-18,sportivo-italiano-ar-unresolved,berazategui-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,7,
+2013-10-02,club-atletico-defensores-unidos,excursionistas-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Leandro N. Alem,season,7,printed note: [at Leandro N. Alem]
+2013-09-20,liniers-1965,ituzaingo-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,8,
+2013-09-21,deportivo-espanol-buenos-aires,argentino-de-merlo-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,8,
+2013-09-21,lujan-1965,club-atletico-defensores-unidos,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,8,printed note: [at Municipal de Luján]
+2013-09-21,club-atletico-san-telmo,sacachispas-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,8,
+2013-09-22,central-cordoba-rosario,sportivo-italiano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,8,
+2013-09-23,berazategui-ar-unresolved,sportivo-dock-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Liniers (San Justo),season,8,printed note: [at Liniers (San Justo)]
+2013-09-23,defensores-de-cambaceres-1965,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,8,
+2013-09-23,excursionistas-buenos-aires,jj-urquiza-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,8,
+2013-09-24,deportivo-laferrere-ar-unresolved,argentino-de-quilmes,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,8,
+2013-09-25,club-atletico-ferrocarril-midland,general-lamadrid-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,8,
+2013-09-27,club-atletico-defensores-unidos,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Leandro N. Alem,season,9,printed note: [at Leandro N. Alem]
+2013-09-28,argentino-de-merlo-ar-unresolved,berazategui-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,9,
+2013-09-28,ituzaingo-1965,defensores-de-cambaceres-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,9,
+2013-09-28,sportivo-italiano-ar-unresolved,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,9,
+2013-09-29,sacachispas-1965,club-atletico-ferrocarril-midland,2,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,9,printed note: [at Sacachispas]
+2013-09-30,general-lamadrid-1965,deportivo-espanol-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,9,
+2013-09-30,jj-urquiza-1965,lujan-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,9,
+2013-09-30,sportivo-dock-sud,central-cordoba-rosario,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,9,
+2013-10-25,argentino-de-quilmes,club-atletico-san-telmo,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,9,
+2013-11-20,talleres-remedios-de-escalada,excursionistas-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,9,
+2013-10-05,central-cordoba-rosario,argentino-de-merlo-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,10,
+2013-10-05,excursionistas-buenos-aires,ituzaingo-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,10,
+2013-10-05,liniers-1965,sportivo-dock-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,10,
+2013-10-06,sacachispas-1965,general-lamadrid-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,10,printed note: [at Sacachispas]
+2013-10-07,defensores-de-cambaceres-1965,sportivo-italiano-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,10,
+2013-10-07,deportivo-laferrere-ar-unresolved,jj-urquiza-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,10,
+2013-10-07,club-atletico-ferrocarril-midland,argentino-de-quilmes,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,10,
+2013-10-07,lujan-1965,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,10,printed note: [at Municipal de Luján]
+2013-10-07,club-atletico-san-telmo,club-atletico-defensores-unidos,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,10,
+2013-10-08,berazategui-ar-unresolved,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Defensores de Cambaceres,season,10,printed note: [at Defensores de Cambaceres]
+2013-10-12,argentino-de-merlo-ar-unresolved,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,11,
+2013-10-12,deportivo-espanol-buenos-aires,central-cordoba-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,11,
+2013-10-12,general-lamadrid-1965,berazategui-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,11,
+2013-10-12,sportivo-dock-sud,defensores-de-cambaceres-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,11,
+2013-10-13,sportivo-italiano-ar-unresolved,excursionistas-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,11,
+2013-10-14,ituzaingo-1965,lujan-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,11,
+2013-10-14,talleres-remedios-de-escalada,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,11,
+2013-10-15,argentino-de-quilmes,sacachispas-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,11,
+2013-10-15,jj-urquiza-1965,club-atletico-san-telmo,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,11,
+2013-11-20,club-atletico-defensores-unidos,club-atletico-ferrocarril-midland,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,11,
+2013-10-18,excursionistas-buenos-aires,sportivo-dock-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,12,
+2013-10-19,argentino-de-quilmes,general-lamadrid-1965,0,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,12,
+2013-10-19,central-cordoba-rosario,berazategui-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,12,
+2013-10-19,liniers-1965,deportivo-espanol-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,12,
+2013-10-21,defensores-de-cambaceres-1965,argentino-de-merlo-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,12,
+2013-10-21,deportivo-laferrere-ar-unresolved,ituzaingo-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,12,
+2013-10-21,club-atletico-ferrocarril-midland,jj-urquiza-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,12,
+2013-10-21,lujan-1965,sportivo-italiano-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,12,printed note: [at Municipal de Luján]
+2013-10-21,sacachispas-1965,club-atletico-defensores-unidos,1,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,12,printed note: [at Sacachispas]
+2013-10-21,club-atletico-san-telmo,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,12,
+2013-11-02,argentino-de-merlo-ar-unresolved,excursionistas-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,13,
+2013-11-02,general-lamadrid-1965,central-cordoba-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,13,
+2013-11-02,ituzaingo-1965,club-atletico-san-telmo,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,13,
+2013-11-02,jj-urquiza-1965,sacachispas-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,13,
+2013-11-02,sportivo-italiano-ar-unresolved,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,13,
+2013-11-02,talleres-remedios-de-escalada,club-atletico-ferrocarril-midland,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,13,
+2013-11-03,berazategui-ar-unresolved,liniers-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Talleres (Remedios de Escalada),season,13,printed note: [at Talleres (Remedios de Escalada)]
+2013-11-03,sportivo-dock-sud,lujan-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,13,
+2013-11-04,deportivo-espanol-buenos-aires,defensores-de-cambaceres-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,13,
+2013-11-05,club-atletico-defensores-unidos,argentino-de-quilmes,2,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Leandro N. Alem,season,13,printed note: [at Leandro N. Alem]
+2013-11-09,argentino-de-quilmes,jj-urquiza-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,14,
+2013-11-09,liniers-1965,central-cordoba-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,14,
+2013-11-09,lujan-1965,argentino-de-merlo-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,14,printed note: [at Municipal de Luján]
+2013-11-09,sacachispas-1965,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,14,printed note: [at Sacachispas]
+2013-11-10,defensores-de-cambaceres-1965,berazategui-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,14,
+2013-11-11,deportivo-laferrere-ar-unresolved,sportivo-dock-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,14,
+2013-11-11,excursionistas-buenos-aires,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,14,
+2013-11-11,club-atletico-ferrocarril-midland,ituzaingo-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,14,
+2013-11-12,club-atletico-defensores-unidos,general-lamadrid-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,14,
+2013-11-12,club-atletico-san-telmo,sportivo-italiano-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,14,
+2013-11-16,argentino-de-merlo-ar-unresolved,deportivo-laferrere-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,15,
+2013-11-16,general-lamadrid-1965,liniers-1965,4,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,15,
+2013-11-16,sportivo-italiano-ar-unresolved,club-atletico-ferrocarril-midland,3,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,15,
+2013-11-16,talleres-remedios-de-escalada,argentino-de-quilmes,3,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,15,
+2013-11-17,berazategui-ar-unresolved,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Talleres (Remedios de Escalada),season,15,printed note: [at Talleres (Remedios de Escalada)]
+2013-11-17,deportivo-espanol-buenos-aires,lujan-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,15,
+2013-11-17,jj-urquiza-1965,club-atletico-defensores-unidos,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,15,
+2013-11-18,central-cordoba-rosario,defensores-de-cambaceres-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,15,
+2013-11-19,ituzaingo-1965,sacachispas-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sportivo Italiano,season,15,printed note: [at Sportivo Italiano]
+2013-11-19,sportivo-dock-sud,club-atletico-san-telmo,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,15,
+2013-11-22,deportivo-laferrere-ar-unresolved,deportivo-espanol-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,16,
+2013-11-22,lujan-1965,berazategui-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,16,printed note: [at Municipal de Luján]
+2013-11-23,club-atletico-defensores-unidos,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,16,
+2013-11-23,excursionistas-buenos-aires,central-cordoba-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,16,
+2013-11-23,club-atletico-ferrocarril-midland,sportivo-dock-sud,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,16,
+2013-11-23,sacachispas-1965,sportivo-italiano-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,16,printed note: [at Sacachispas]
+2013-11-23,club-atletico-san-telmo,argentino-de-merlo-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,16,
+2013-11-26,argentino-de-quilmes,ituzaingo-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,16,
+2013-11-26,defensores-de-cambaceres-1965,liniers-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,16,
+2013-11-26,jj-urquiza-1965,general-lamadrid-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,16,
+2013-11-30,central-cordoba-rosario,lujan-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,17,
+2013-11-30,deportivo-espanol-buenos-aires,club-atletico-san-telmo,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,17,
+2013-11-30,general-lamadrid-1965,defensores-de-cambaceres-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,17,
+2013-11-30,ituzaingo-1965,club-atletico-defensores-unidos,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Liniers (San Justo),season,17,printed note: [at Liniers (San Justo)]
+2013-11-30,sportivo-italiano-ar-unresolved,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,17,
+2013-11-30,talleres-remedios-de-escalada,jj-urquiza-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,17,
+2013-12-01,argentino-de-merlo-ar-unresolved,club-atletico-ferrocarril-midland,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,17,
+2013-12-01,liniers-1965,excursionistas-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,17,
+2013-12-03,berazategui-ar-unresolved,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Talleres (Remedios de Escalada),season,17,printed note: [at Talleres (Remedios de Escalada)]
+2013-12-03,sportivo-dock-sud,sacachispas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,17,
+2013-12-07,excursionistas-buenos-aires,defensores-de-cambaceres-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,18,
+2013-12-07,sacachispas-1965,argentino-de-merlo-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,18,printed note: [at Sacachispas]
+2013-12-07,talleres-remedios-de-escalada,general-lamadrid-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,18,
+2013-12-09,argentino-de-quilmes,sportivo-dock-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,18,
+2013-12-09,club-atletico-ferrocarril-midland,deportivo-espanol-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,18,
+2013-12-09,lujan-1965,liniers-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,18,printed note: [at Municipal de Luján]
+2013-12-09,club-atletico-san-telmo,berazategui-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,18,
+2013-12-10,club-atletico-defensores-unidos,sportivo-italiano-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,18,
+2013-12-10,deportivo-laferrere-ar-unresolved,central-cordoba-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,18,
+2013-12-10,jj-urquiza-1965,ituzaingo-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,18,
+2013-12-14,argentino-de-merlo-ar-unresolved,argentino-de-quilmes,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,19,
+2013-12-14,central-cordoba-rosario,club-atletico-san-telmo,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,19,
+2013-12-14,defensores-de-cambaceres-1965,lujan-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,19,
+2013-12-14,deportivo-espanol-buenos-aires,sacachispas-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,19,
+2013-12-14,general-lamadrid-1965,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,19,
+2013-12-14,ituzaingo-1965,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Defensores de Cambaceres,season,19,printed note: [at Defensores de Cambaceres]
+2013-12-14,sportivo-italiano-ar-unresolved,jj-urquiza-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,19,
+2013-12-15,berazategui-ar-unresolved,club-atletico-ferrocarril-midland,1,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Talleres (Remedios de Escalada),season,19,printed note: [at Talleres (Remedios de Escalada)]
+2013-12-15,liniers-1965,deportivo-laferrere-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,19,
+2013-12-15,sportivo-dock-sud,club-atletico-defensores-unidos,2,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,19,
+2014-02-08,central-cordoba-rosario,club-atletico-ferrocarril-midland,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,20,
+2014-02-08,sportivo-italiano-ar-unresolved,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,20,
+2014-02-09,argentino-de-merlo-ar-unresolved,club-atletico-defensores-unidos,2,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,20,
+2014-02-09,defensores-de-cambaceres-1965,deportivo-laferrere-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,20,
+2014-02-09,deportivo-espanol-buenos-aires,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,20,
+2014-02-09,liniers-1965,club-atletico-san-telmo,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,20,
+2014-02-09,sportivo-dock-sud,jj-urquiza-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,20,
+2014-02-10,berazategui-ar-unresolved,sacachispas-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Talleres (Remedios de Escalada),season,20,printed note: [at Talleres (Remedios de Escalada)]
+2014-02-10,excursionistas-buenos-aires,lujan-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,20,
+2014-02-10,ituzaingo-1965,general-lamadrid-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Justo J. de Urquiza,season,20,printed note: [at Justo J. de Urquiza]
+2014-02-14,club-atletico-defensores-unidos,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,21,
+2014-02-14,jj-urquiza-1965,argentino-de-merlo-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,21,
+2014-02-15,argentino-de-quilmes,berazategui-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,21,
+2014-02-15,general-lamadrid-1965,lujan-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,21,
+2014-02-15,talleres-remedios-de-escalada,sportivo-dock-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,21,
+2014-02-16,deportivo-laferrere-ar-unresolved,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,21,
+2014-02-17,club-atletico-ferrocarril-midland,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,21,
+2014-02-17,ituzaingo-1965,sportivo-italiano-ar-unresolved,2,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Liniers (San Justo),season,21,printed note: [at Liniers (San Justo)]
+2014-02-17,club-atletico-san-telmo,defensores-de-cambaceres-1965,2,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,21,
+2014-02-18,sacachispas-1965,central-cordoba-rosario,3,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,21,printed note: [at Sacachispas]
+2014-02-20,deportivo-espanol-buenos-aires,jj-urquiza-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,22,
+2014-02-21,argentino-de-merlo-ar-unresolved,talleres-remedios-de-escalada,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,22,
+2014-02-21,berazategui-ar-unresolved,club-atletico-defensores-unidos,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Talleres (Remedios de Escalada),season,22,"printed note: [n/p, awd on Mar 14, at Talleres (Remedios de Escalada)]"
+2014-02-21,sportivo-dock-sud,ituzaingo-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,22,
+2014-02-21,sportivo-italiano-ar-unresolved,general-lamadrid-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,22,
+2014-02-22,central-cordoba-rosario,argentino-de-quilmes,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,22,
+2014-02-22,defensores-de-cambaceres-1965,club-atletico-ferrocarril-midland,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,22,
+2014-02-22,excursionistas-buenos-aires,club-atletico-san-telmo,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,22,
+2014-02-22,liniers-1965,sacachispas-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,22,
+2014-02-22,lujan-1965,deportivo-laferrere-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,22,printed note: [at Municipal de Luján]
+2014-02-25,argentino-de-quilmes,liniers-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,23,
+2014-02-25,general-lamadrid-1965,deportivo-laferrere-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,23,
+2014-02-25,sacachispas-1965,defensores-de-cambaceres-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,23,printed note: [at Sacachispas]
+2014-02-25,club-atletico-san-telmo,lujan-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,23,
+2014-02-25,talleres-remedios-de-escalada,deportivo-espanol-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,23,
+2014-02-26,club-atletico-defensores-unidos,central-cordoba-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,23,
+2014-02-26,club-atletico-ferrocarril-midland,excursionistas-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,23,
+2014-02-26,ituzaingo-1965,argentino-de-merlo-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Defensores de Cambaceres,season,23,printed note: [at Defensores de Cambaceres]
+2014-02-26,jj-urquiza-1965,berazategui-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,23,
+2014-02-26,sportivo-italiano-ar-unresolved,sportivo-dock-sud,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,23,
+2014-03-01,argentino-de-merlo-ar-unresolved,sportivo-italiano-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,24,
+2014-03-01,berazategui-ar-unresolved,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Justo J. de Urquiza,season,24,printed note: [at Justo J. de Urquiza]
+2014-03-01,defensores-de-cambaceres-1965,argentino-de-quilmes,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,24,
+2014-03-01,deportivo-laferrere-ar-unresolved,club-atletico-san-telmo,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,24,
+2014-03-01,excursionistas-buenos-aires,sacachispas-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,24,
+2014-03-01,sportivo-dock-sud,general-lamadrid-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,24,
+2014-03-02,central-cordoba-rosario,jj-urquiza-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,24,
+2014-03-02,deportivo-espanol-buenos-aires,ituzaingo-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,24,
+2014-03-02,liniers-1965,club-atletico-defensores-unidos,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,24,
+2014-03-03,lujan-1965,club-atletico-ferrocarril-midland,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,24,printed note: [at Municipal de Luján]
+2014-03-07,sportivo-dock-sud,argentino-de-merlo-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,25,
+2014-03-08,argentino-de-quilmes,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,25,
+2014-03-08,general-lamadrid-1965,club-atletico-san-telmo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,25,
+2014-03-08,sportivo-italiano-ar-unresolved,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,25,
+2014-03-09,club-atletico-defensores-unidos,defensores-de-cambaceres-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,25,
+2014-03-10,ituzaingo-1965,berazategui-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,25,
+2014-03-10,jj-urquiza-1965,liniers-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,25,
+2014-03-10,sacachispas-1965,lujan-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,25,printed note: [at Sacachispas]
+2014-03-10,talleres-remedios-de-escalada,central-cordoba-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,25,
+2014-03-11,club-atletico-ferrocarril-midland,deportivo-laferrere-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Defensores de Cambaceres,season,25,printed note: [at Defensores de Cambaceres]
+2014-03-14,argentino-de-merlo-ar-unresolved,general-lamadrid-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,26,
+2014-03-14,defensores-de-cambaceres-1965,jj-urquiza-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Cañuelas,season,26,printed note: [at Cañuelas]
+2014-03-15,berazategui-ar-unresolved,sportivo-italiano-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Justo J. de Urquiza,season,26,printed note: [at Justo J. de Urquiza]
+2014-03-15,central-cordoba-rosario,ituzaingo-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,26,
+2014-03-15,deportivo-laferrere-ar-unresolved,sacachispas-1965,3,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,26,
+2014-03-15,excursionistas-buenos-aires,club-atletico-defensores-unidos,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Atlanta,season,26,printed note: [at Atlanta]
+2014-03-15,liniers-1965,talleres-remedios-de-escalada,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,26,
+2014-03-15,lujan-1965,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,26,printed note: [at Municipal de Luján]
+2014-03-15,club-atletico-san-telmo,club-atletico-ferrocarril-midland,3,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,26,
+2014-03-16,deportivo-espanol-buenos-aires,sportivo-dock-sud,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,26,
+2014-03-18,argentino-de-quilmes,deportivo-laferrere-ar-unresolved,0,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,27,
+2014-03-18,general-lamadrid-1965,club-atletico-ferrocarril-midland,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,27,
+2014-03-18,ituzaingo-1965,liniers-1965,3,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,27,
+2014-03-18,jj-urquiza-1965,excursionistas-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,27,
+2014-03-18,sportivo-italiano-ar-unresolved,central-cordoba-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,27,
+2014-03-19,argentino-de-merlo-ar-unresolved,deportivo-espanol-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,27,
+2014-03-19,club-atletico-defensores-unidos,lujan-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,27,
+2014-03-19,sportivo-dock-sud,berazategui-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,27,
+2014-04-23,talleres-remedios-de-escalada,defensores-de-cambaceres-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,27,
+2014-05-07,sacachispas-1965,club-atletico-san-telmo,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,27,printed note: [at Sacachispas]
+2014-03-22,deportivo-espanol-buenos-aires,general-lamadrid-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,28,
+2014-03-22,liniers-1965,sportivo-italiano-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,28,
+2014-03-23,berazategui-ar-unresolved,argentino-de-merlo-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sportivo Italiano,season,28,printed note: [at Sportivo Italiano]
+2014-03-23,central-cordoba-rosario,sportivo-dock-sud,1,5,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,28,
+2014-03-23,deportivo-laferrere-ar-unresolved,club-atletico-defensores-unidos,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,28,
+2014-03-23,lujan-1965,jj-urquiza-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,28,printed note: [at Municipal de Luján]
+2014-03-23,club-atletico-san-telmo,argentino-de-quilmes,2,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,28,
+2014-03-24,excursionistas-buenos-aires,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Atlanta,season,28,printed note: [at Atlanta]
+2014-03-25,defensores-de-cambaceres-1965,ituzaingo-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Cañuelas,season,28,printed note: [at Cañuelas]
+2014-03-25,club-atletico-ferrocarril-midland,sacachispas-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,28,
+2014-03-28,argentino-de-merlo-ar-unresolved,central-cordoba-rosario,4,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,29,
+2014-03-28,club-atletico-defensores-unidos,club-atletico-san-telmo,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,29,
+2014-03-28,jj-urquiza-1965,deportivo-laferrere-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,29,
+2014-03-28,sportivo-dock-sud,liniers-1965,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,29,
+2014-03-28,talleres-remedios-de-escalada,lujan-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,29,
+2014-03-29,argentino-de-quilmes,club-atletico-ferrocarril-midland,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,29,
+2014-03-29,deportivo-espanol-buenos-aires,berazategui-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,29,
+2014-03-29,general-lamadrid-1965,sacachispas-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,29,
+2014-03-29,ituzaingo-1965,excursionistas-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,29,
+2014-03-30,sportivo-italiano-ar-unresolved,defensores-de-cambaceres-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,29,
+2014-04-02,berazategui-ar-unresolved,general-lamadrid-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sportivo Italiano,season,30,printed note: [at Sportivo Italiano]
+2014-04-02,defensores-de-cambaceres-1965,sportivo-dock-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,30,
+2014-04-02,deportivo-laferrere-ar-unresolved,talleres-remedios-de-escalada,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,30,
+2014-04-02,club-atletico-ferrocarril-midland,club-atletico-defensores-unidos,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,30,
+2014-04-02,liniers-1965,argentino-de-merlo-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,30,
+2014-04-02,lujan-1965,ituzaingo-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,30,printed note: [at Municipal de Luján]
+2014-04-02,sacachispas-1965,argentino-de-quilmes,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,30,printed note: [at Sacachispas]
+2014-04-02,club-atletico-san-telmo,jj-urquiza-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,30,
+2014-04-03,central-cordoba-rosario,deportivo-espanol-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,30,
+2014-04-03,excursionistas-buenos-aires,sportivo-italiano-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Nueva Chicago,season,30,printed note: [at Nueva Chicago]
+2014-04-05,argentino-de-merlo-ar-unresolved,defensores-de-cambaceres-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,31,
+2014-04-06,club-atletico-defensores-unidos,sacachispas-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,31,
+2014-04-06,deportivo-espanol-buenos-aires,liniers-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,31,
+2014-04-07,ituzaingo-1965,deportivo-laferrere-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,31,
+2014-04-07,jj-urquiza-1965,club-atletico-ferrocarril-midland,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,31,
+2014-04-07,sportivo-dock-sud,excursionistas-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,31,
+2014-04-07,sportivo-italiano-ar-unresolved,lujan-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,31,
+2014-04-07,talleres-remedios-de-escalada,club-atletico-san-telmo,3,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,31,
+2014-04-08,berazategui-ar-unresolved,central-cordoba-rosario,0,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sportivo Italiano,season,31,printed note: [at Sportivo Italiano]
+2014-04-09,general-lamadrid-1965,argentino-de-quilmes,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,31,
+2014-04-11,defensores-de-cambaceres-1965,deportivo-espanol-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,32,
+2014-04-11,club-atletico-ferrocarril-midland,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,32,
+2014-04-12,central-cordoba-rosario,general-lamadrid-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,32,
+2014-04-12,liniers-1965,berazategui-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,32,
+2014-04-13,argentino-de-quilmes,club-atletico-defensores-unidos,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,32,
+2014-04-13,club-atletico-san-telmo,ituzaingo-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,32,
+2014-04-14,deportivo-laferrere-ar-unresolved,sportivo-italiano-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,32,
+2014-04-14,lujan-1965,sportivo-dock-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,32,printed note: [at Municipal de Luján]
+2014-04-14,sacachispas-1965,jj-urquiza-1965,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,32,printed note: [at Sacachispas]
+2014-04-16,excursionistas-buenos-aires,argentino-de-merlo-ar-unresolved,1,4,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Deportivo Riestra,season,32,printed note: [at Deportivo Riestra]
+2014-04-18,ituzaingo-1965,club-atletico-ferrocarril-midland,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sportivo Italiano,season,33,printed note: [at Sportivo Italiano]
+2014-04-18,talleres-remedios-de-escalada,sacachispas-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,33,
+2014-04-19,berazategui-ar-unresolved,defensores-de-cambaceres-1965,0,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sportivo Italiano,season,33,printed note: [at Sportivo Italiano]
+2014-04-19,deportivo-espanol-buenos-aires,excursionistas-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,33,
+2014-04-19,general-lamadrid-1965,club-atletico-defensores-unidos,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,33,
+2014-04-20,argentino-de-merlo-ar-unresolved,lujan-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,33,
+2014-04-20,central-cordoba-rosario,liniers-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,33,
+2014-04-21,jj-urquiza-1965,argentino-de-quilmes,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,33,
+2014-04-21,sportivo-dock-sud,deportivo-laferrere-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,33,
+2014-04-21,sportivo-italiano-ar-unresolved,club-atletico-san-telmo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,33,
+2014-04-26,club-atletico-defensores-unidos,jj-urquiza-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,34,
+2014-04-26,excursionistas-buenos-aires,berazategui-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Nueva Chicago,season,34,printed note: [at Nueva Chicago]
+2014-04-26,liniers-1965,general-lamadrid-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,34,
+2014-04-26,sacachispas-1965,ituzaingo-1965,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,34,printed note: [at Sacachispas]
+2014-04-27,argentino-de-quilmes,talleres-remedios-de-escalada,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,34,
+2014-04-28,defensores-de-cambaceres-1965,central-cordoba-rosario,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,34,
+2014-04-28,deportivo-laferrere-ar-unresolved,argentino-de-merlo-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,34,
+2014-04-28,club-atletico-ferrocarril-midland,sportivo-italiano-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,34,
+2014-04-28,lujan-1965,deportivo-espanol-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,34,printed note: [at Municipal de Luján]
+2014-04-29,club-atletico-san-telmo,sportivo-dock-sud,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,34,
+2014-05-02,ituzaingo-1965,argentino-de-quilmes,1,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,35,
+2014-05-02,liniers-1965,defensores-de-cambaceres-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,35,
+2014-05-02,talleres-remedios-de-escalada,club-atletico-defensores-unidos,1,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,35,
+2014-05-03,argentino-de-merlo-ar-unresolved,club-atletico-san-telmo,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,35,
+2014-05-03,general-lamadrid-1965,jj-urquiza-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,35,
+2014-05-04,central-cordoba-rosario,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,35,
+2014-05-04,deportivo-espanol-buenos-aires,deportivo-laferrere-ar-unresolved,0,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,35,
+2014-05-04,sportivo-italiano-ar-unresolved,sacachispas-1965,3,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,35,
+2014-05-05,berazategui-ar-unresolved,lujan-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sportivo Italiano,season,35,printed note: [at Sportivo Italiano]
+2014-05-05,sportivo-dock-sud,club-atletico-ferrocarril-midland,3,4,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Justo J. de Urquiza,season,35,printed note: [at Justo J. de Urquiza]
+2014-05-10,argentino-de-quilmes,sportivo-italiano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,36,
+2014-05-10,sacachispas-1965,sportivo-dock-sud,2,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sacachispas,season,36,printed note: [at Sacachispas]
+2014-05-11,defensores-de-cambaceres-1965,general-lamadrid-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,36,
+2014-05-11,club-atletico-ferrocarril-midland,argentino-de-merlo-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,36,
+2014-05-12,club-atletico-defensores-unidos,ituzaingo-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,36,
+2014-05-12,deportivo-laferrere-ar-unresolved,berazategui-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,36,
+2014-05-12,excursionistas-buenos-aires,liniers-1965,3,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Atlanta,season,36,printed note: [at Atlanta]
+2014-05-12,jj-urquiza-1965,talleres-remedios-de-escalada,0,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,36,
+2014-05-12,lujan-1965,central-cordoba-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,36,printed note: [at Municipal de Luján]
+2014-05-12,club-atletico-san-telmo,deportivo-espanol-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,36,
+2014-05-16,argentino-de-merlo-ar-unresolved,sacachispas-1965,4,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,37,
+2014-05-16,defensores-de-cambaceres-1965,excursionistas-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,37,
+2014-05-16,general-lamadrid-1965,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,37,
+2014-05-16,ituzaingo-1965,jj-urquiza-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,37,
+2014-05-16,liniers-1965,lujan-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,37,
+2014-05-17,berazategui-ar-unresolved,club-atletico-san-telmo,1,3,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Talleres (Remedios de Escalada),season,37,printed note: [at Talleres (Remedios de Escalada)]
+2014-05-17,deportivo-espanol-buenos-aires,club-atletico-ferrocarril-midland,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,37,
+2014-05-17,sportivo-italiano-ar-unresolved,club-atletico-defensores-unidos,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,37,
+2014-05-18,central-cordoba-rosario,deportivo-laferrere-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,37,
+2014-05-19,sportivo-dock-sud,argentino-de-quilmes,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Sportivo Italiano,season,37,printed note: [at Sportivo Italiano]
+2014-05-23,argentino-de-quilmes,argentino-de-merlo-ar-unresolved,5,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,38,
+2014-05-23,club-atletico-defensores-unidos,sportivo-dock-sud,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,38,
+2014-05-23,deportivo-laferrere-ar-unresolved,liniers-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,38,
+2014-05-23,club-atletico-ferrocarril-midland,berazategui-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,38,
+2014-05-23,jj-urquiza-1965,sportivo-italiano-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,38,
+2014-05-23,lujan-1965,defensores-de-cambaceres-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Municipal de Luján,season,38,printed note: [at Municipal de Luján]
+2014-05-23,sacachispas-1965,deportivo-espanol-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,General Lamadrid,season,38,printed note: [at General Lamadrid]
+2014-05-23,club-atletico-san-telmo,central-cordoba-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Brown (Adrogué),season,38,printed note: [at Brown (Adrogué)]
+2014-05-23,talleres-remedios-de-escalada,ituzaingo-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,season,38,
+2014-05-25,excursionistas-buenos-aires,general-lamadrid-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,Nueva Chicago,season,38,printed note: [at Nueva Chicago]

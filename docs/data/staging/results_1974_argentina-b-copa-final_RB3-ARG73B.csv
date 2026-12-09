@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1974-10-26,club-atletico-lanus,club-deportivo-moron,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Racing Club,copa-final,1,
+1974-10-26,estudiantes-buenos-aires,club-almirante-brown,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Atlanta,copa-final,1,both teams lost point by doping
+1974-11-02,club-deportivo-moron,estudiantes-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Atlanta,copa-final,2,
+1974-11-02,club-almirante-brown,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,San Lorenzo,copa-final,2,
+1974-11-08,club-deportivo-moron,club-almirante-brown,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Vélez Sarsfield,copa-final,3,
+1974-11-08,estudiantes-buenos-aires,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-74.html,Atlanta,copa-final,3,

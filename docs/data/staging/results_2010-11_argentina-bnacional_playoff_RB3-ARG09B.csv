@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2011-06-22,club-atletico-defensores-de-belgrano,club-sportivo-independiente-rivadavia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2011.html,,promotion-relegation-playoffs-2nd-3rd-level,leg1,
+2011-06-22,club-sportivo-desamparados,club-atletico-san-martin-tucuman,1,0,,SRC:https://www.rsssf.org/tablesa/arg2011.html,,promotion-relegation-playoffs-2nd-3rd-level,leg1,
+2011-06-26,club-sportivo-independiente-rivadavia,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg2011.html,,promotion-relegation-playoffs-2nd-3rd-level,leg2,
+2011-06-26,club-atletico-san-martin-tucuman,club-sportivo-desamparados,1,1,,SRC:https://www.rsssf.org/tablesa/arg2011.html,,promotion-relegation-playoffs-2nd-3rd-level,leg2,

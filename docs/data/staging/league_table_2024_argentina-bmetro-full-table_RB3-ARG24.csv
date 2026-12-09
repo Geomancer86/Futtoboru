@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2024,1,argentino-de-quilmes,48,25,18,5,58,23,93,"headquarters printed: Quilmes, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,2,club-atletico-colegiales-argentina,44,27,9,8,61,25,90,"headquarters printed: Florida Oeste, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,3,deportivo-armenio-ar-unresolved,46,25,12,9,68,37,87,"headquarters printed: San Nicolás, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,4,club-atletico-los-andes,48,21,11,16,49,42,74,"headquarters printed: Lomas de Zamora, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,5,club-atletico-ferrocarril-midland,44,18,17,9,54,33,71,"headquarters printed: Libertad, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,6,excursionistas-buenos-aires,46,16,19,11,65,48,67,"headquarters printed: Belgrano, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,7,sportivo-dock-sud,44,17,11,16,51,47,62,"headquarters printed: Dock Sud, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,8,deportivo-merlo-ar-unresolved,42,16,14,12,36,34,62,"headquarters printed: Parque San Martín, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,9,argentino-de-merlo-ar-unresolved,44,17,11,16,48,48,62,"headquarters printed: Merlo, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,10,flandria-1965,42,16,12,14,37,37,60,"headquarters printed: José María Jáuregui, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,11,comunicaciones-buenos-aires-1965,42,14,15,13,47,38,57,"headquarters printed: Agronomía, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,12,uai-urquiza-ar-unresolved,42,12,14,16,43,56,50,"headquarters printed: Constitución, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,13,liniers-1965,42,12,13,17,32,34,49,"headquarters printed: San Justo, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,14,fenix-buenos-aires-1965,42,10,17,15,33,42,47,"headquarters printed: Chacarita, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,15,villa-dalmine,42,10,17,15,22,32,47,"headquarters printed: Campana, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,16,club-atletico-acassuso,42,11,13,18,31,49,46,"headquarters printed: San Isidro, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,17,san-martin-de-burzaco-ar-unresolved,42,11,12,19,29,43,45,"headquarters printed: Burzaco, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,18,sacachispas-1965,42,12,9,21,27,57,45,"headquarters printed: Villa Soldati, C",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,19,sportivo-italiano-ar-unresolved,42,8,19,15,38,48,43,"headquarters printed: Florida, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,20,deportivo-laferrere-ar-unresolved,42,8,19,15,37,55,43,"headquarters printed: Gregorio de Laferrere, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,21,villa-san-carlos-ar-unresolved,42,8,14,20,33,46,38,"headquarters printed: Berisso, B",SRC:https://www.rsssf.org/tablesa/arg2024.html
+2024,22,canuelas-ar-unresolved,42,9,10,23,30,55,37,"headquarters printed: Cañuelas, B",SRC:https://www.rsssf.org/tablesa/arg2024.html

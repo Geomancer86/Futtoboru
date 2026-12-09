@@ -1,0 +1,58 @@
+[
+  {
+    "club": "club-atletico-independiente",
+    "players": [
+      "miguel-angel-santoro-1942",
+      "idalino-monges-1940",
+      "ricardo-pavoni-1943",
+      "roberto-ferreiro-1935",
+      "jose-pastoriza-1942",
+      "david-acevedo-1937",
+      "raul-bernao-1941",
+      "osvaldo-mura-1942",
+      "luis-artime-1938",
+      "raul-savoy-1940",
+      "roberto-tarabini-1865"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Nacional 1967 last round v Racing (17 Dec) (RSSSF argentina 1967 page https://www.rsssf.org/tablesa/arg67.html). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "players": [
+      "alberto-jose-poletti-1946",
+      "ramon-aguirre-suarez-1944",
+      "hugo-spadaro-1865",
+      "oscar-malbernat-1944",
+      "raul-horacio-madero-1939",
+      "carlos-pachame-1944",
+      "felipe-ribaudo-1865",
+      "carlos-bilardo-1865",
+      "marcos-conigliaro-1942",
+      "juan-echecopar-1946",
+      "juan-ramon-veron-1944"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Metropolitano 1967 final (6 Aug) (RSSSF argentina 1967 page https://www.rsssf.org/tablesa/arg67.html). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "players": [
+      "antonino-rodolfo-spilinga-1865",
+      "oscar-pedro-gomez-1865",
+      "nelson-chabay-1865",
+      "oscar-raimundo-martin-1934",
+      "miguel-mori-1943",
+      "alfio-basile-1943",
+      "joao-cardoso-1865",
+      "fernando-parenti-1865",
+      "norberto-raffo-1939",
+      "juan-jose-rodriguez-1937",
+      "humberto-maschio-1937",
+      "agustin-cejas-1945",
+      "rodolfo-vilanoba-1865",
+      "antonio-manilo-1865",
+      "enrique-wolff-1949",
+      "juan-carlos-cardenas-1945"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Metropolitano 1967 final (6 Aug); Nacional 1967 last round v Racing (17 Dec) (RSSSF argentina 1967 page https://www.rsssf.org/tablesa/arg67.html). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  }
+]

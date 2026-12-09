@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2000-07-20,quilmes-cricket-club,club-atletico-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,promotion-relegation-playoff,first-leg,"scorers as printed: Giampietri, Luis Fernando (o.g), Domínguez - Medina"
+2000-07-20,club-almagro,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg00.html,,promotion-relegation-playoff,first-leg,scorers as printed: Maciel
+2000-07-23,club-atletico-belgrano,quilmes-cricket-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,promotion-relegation-playoff,second-leg,"printed: Belgrano qualified on better record; printed in capitals (the side that went through): BELGRANO CBA; scorers as printed: Artime, Lemos (o.g), Sosa - Milozzi"
+2000-07-23,instituto-atletico-central-cordoba,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg00.html,,promotion-relegation-playoff,second-leg,"printed in capitals (the side that went through): ALMAGRO; scorers as printed: Sarría - Villalba; printed after the playoff: Almagro promoted, Instituto (Córdoba) relegated"

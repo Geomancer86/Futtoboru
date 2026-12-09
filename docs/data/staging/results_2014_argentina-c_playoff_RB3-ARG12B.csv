@@ -1,0 +1,8 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2014-11-22,flandria-1965,club-atletico-san-telmo,3,1,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Libertador General don José de San Martín,promotion-playoff,match,
+2014-11-26,excursionistas-buenos-aires,deportivo-riestra,2,2,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Ramón Roque Martín,reducido,semi-finals,
+2014-11-26,sportivo-dock-sud,club-atletico-san-telmo,1,0,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Municipal de Pilar - Carlos Barraza,reducido,semi-finals,
+2014-11-30,club-atletico-san-telmo,sportivo-dock-sud,0,2,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Municipal de Pilar - Carlos Barraza,reducido,semi-finals,
+2014-11-30,deportivo-riestra,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Guillermo Laza,reducido,semi-finals,
+2014-12-03,sportivo-dock-sud,deportivo-riestra,0,2,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Lorenzo Arandilla,reducido,final,
+2014-12-08,deportivo-riestra,sportivo-dock-sud,2,1,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Guillermo Laza,reducido,final,

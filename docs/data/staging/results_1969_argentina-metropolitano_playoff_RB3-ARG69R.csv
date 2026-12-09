@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1969-07-02,chacarita-juniors,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg69.html,Boca Juniors,semifinal,,
+1969-07-03,boca-juniors,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg69.html,Racing Club,semifinal,,"aet; River Plate advanced on goals scored in the championship (35 v 34), per the RSSSF note"
+1969-07-06,chacarita-juniors,river-plate-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg69.html,Racing Club,final,,

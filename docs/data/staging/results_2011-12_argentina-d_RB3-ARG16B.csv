@@ -1,0 +1,307 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2011-08-20,lugano-ar-unresolved,argentino-de-rosario-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,1,kick-off as printed: 15:30
+2011-08-20,juventud-unida-san-miguel-1965,atlas-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,1,
+2011-08-20,fenix-buenos-aires-1965,sportivo-barracas,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,1,
+2011-08-20,argentino-de-quilmes,deportivo-paraguayo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,1,
+2011-08-20,canuelas-ar-unresolved,claypole-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,1,
+2011-08-20,ituzaingo-1965,central-ballester-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,1,
+2011-08-21,san-martin-de-burzaco-ar-unresolved,centro-espanol-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Armenia (Deportivo Armenio),season,1,kick-off as printed: 15:30
+2011-08-21,yupanqui-ar-unresolved,victoriano-arenas-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,1,
+2011-08-22,deportivo-riestra,muniz-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,1,kick-off as printed: 15:30
+2011-08-27,deportivo-paraguayo-1965,fenix-buenos-aires-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,2,kick-off as printed: 15:30
+2011-08-27,sportivo-barracas,yupanqui-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza (Fénix),season,2,
+2011-08-27,victoriano-arenas-1965,san-martin-de-burzaco-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,2,
+2011-08-27,centro-espanol-ar-unresolved,juventud-unida-san-miguel-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,2,
+2011-08-27,atlas-ar-unresolved,argentino-de-rosario-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,2,
+2011-08-28,deportivo-riestra,lugano-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,2,kick-off as printed: 15:30
+2011-08-28,muniz-ar-unresolved,ituzaingo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,2,
+2011-08-28,central-ballester-ar-unresolved,canuelas-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,2,
+2011-08-28,claypole-ar-unresolved,argentino-de-quilmes,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,2,
+2011-09-03,argentino-de-rosario-ar-unresolved,centro-espanol-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,3,kick-off as printed: 15:30
+2011-09-05,lugano-ar-unresolved,atlas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,3,kick-off as printed: 15:30
+2011-09-05,juventud-unida-san-miguel-1965,victoriano-arenas-1965,5,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,3,
+2011-09-05,san-martin-de-burzaco-ar-unresolved,sportivo-barracas,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Armenia (Deportivo Armenio),season,3,
+2011-09-05,yupanqui-ar-unresolved,deportivo-paraguayo-1965,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,3,
+2011-09-05,fenix-buenos-aires-1965,claypole-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,3,
+2011-09-05,argentino-de-quilmes,central-ballester-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,3,
+2011-09-05,canuelas-ar-unresolved,muniz-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,3,
+2011-09-05,ituzaingo-1965,deportivo-riestra,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,3,
+2011-09-10,central-ballester-ar-unresolved,fenix-buenos-aires-1965,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,4,kick-off as printed: 15:30
+2011-09-10,deportivo-paraguayo-1965,san-martin-de-burzaco-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,4,
+2011-09-10,sportivo-barracas,juventud-unida-san-miguel-1965,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza (Fénix),season,4,
+2011-09-10,centro-espanol-ar-unresolved,atlas-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,4,
+2011-09-10,victoriano-arenas-1965,argentino-de-rosario-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,4,
+2011-09-11,ituzaingo-1965,lugano-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,4,kick-off as printed: 14:00
+2011-09-11,muniz-ar-unresolved,argentino-de-quilmes,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,4,
+2011-09-11,claypole-ar-unresolved,yupanqui-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,4,
+2011-09-11,deportivo-riestra,canuelas-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,4,kick-off as printed: 15:30
+2011-09-17,lugano-ar-unresolved,centro-espanol-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,5,kick-off as printed: 15:30
+2011-09-17,atlas-ar-unresolved,victoriano-arenas-1965,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,5,
+2011-09-17,argentino-de-rosario-ar-unresolved,sportivo-barracas,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,5,
+2011-09-17,juventud-unida-san-miguel-1965,deportivo-paraguayo-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,5,
+2011-09-17,canuelas-ar-unresolved,ituzaingo-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,5,
+2011-09-18,argentino-de-quilmes,deportivo-riestra,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,5,kick-off as printed: 11:00
+2011-09-18,san-martin-de-burzaco-ar-unresolved,claypole-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Armenia (Deportivo Armenio),season,5,kick-off as printed: 14:00
+2011-09-18,yupanqui-ar-unresolved,central-ballester-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,5,kick-off as printed: 15:30
+2011-09-19,fenix-buenos-aires-1965,muniz-ar-unresolved,5,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,5,kick-off as printed: 15:30
+2011-09-24,claypole-ar-unresolved,juventud-unida-san-miguel-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,6,kick-off as printed: 15:30
+2011-09-24,sportivo-barracas,atlas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza (Fénix),season,6,
+2011-09-24,victoriano-arenas-1965,centro-espanol-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,6,
+2011-09-24,canuelas-ar-unresolved,lugano-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,6,
+2011-09-24,deportivo-paraguayo-1965,argentino-de-rosario-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,6,
+2011-09-25,central-ballester-ar-unresolved,san-martin-de-burzaco-ar-unresolved,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,6,kick-off as printed: 15:30
+2011-09-25,ituzaingo-1965,argentino-de-quilmes,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,6,
+2011-09-25,muniz-ar-unresolved,yupanqui-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,6,
+2011-09-26,deportivo-riestra,fenix-buenos-aires-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,6,kick-off as printed: 15:30
+2011-09-30,atlas-ar-unresolved,deportivo-paraguayo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,7,kick-off as printed: 15:30
+2011-09-30,san-martin-de-burzaco-ar-unresolved,muniz-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Armenia (Deportivo Armenio),season,7,
+2011-10-01,argentino-de-rosario-ar-unresolved,claypole-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,7,kick-off as printed: 15:30
+2011-10-01,argentino-de-quilmes,canuelas-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,7,
+2011-10-01,centro-espanol-ar-unresolved,sportivo-barracas,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,7,
+2011-10-01,fenix-buenos-aires-1965,ituzaingo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,7,
+2011-10-01,juventud-unida-san-miguel-1965,central-ballester-ar-unresolved,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,7,
+2011-10-02,lugano-ar-unresolved,victoriano-arenas-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,7,kick-off as printed: 15:30
+2011-10-02,yupanqui-ar-unresolved,deportivo-riestra,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,7,
+2011-10-08,ituzaingo-1965,yupanqui-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,8,kick-off as printed: 15:30
+2011-10-08,claypole-ar-unresolved,atlas-ar-unresolved,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,8,
+2011-10-08,deportivo-paraguayo-1965,centro-espanol-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,8,
+2011-10-08,sportivo-barracas,victoriano-arenas-1965,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza (Fénix),season,8,
+2011-10-09,deportivo-riestra,san-martin-de-burzaco-ar-unresolved,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,8,kick-off as printed: 15:30
+2011-10-09,muniz-ar-unresolved,juventud-unida-san-miguel-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,8,
+2011-10-10,argentino-de-quilmes,lugano-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,8,kick-off as printed: 15:30
+2011-10-10,canuelas-ar-unresolved,fenix-buenos-aires-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,8,
+2011-11-09,central-ballester-ar-unresolved,argentino-de-rosario-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,8,kick-off as printed: 16:00
+2011-10-14,victoriano-arenas-1965,deportivo-paraguayo-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,9,kick-off as printed: 15:30
+2011-10-14,san-martin-de-burzaco-ar-unresolved,ituzaingo-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,9,
+2011-10-15,lugano-ar-unresolved,sportivo-barracas,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,9,kick-off as printed: 15:30
+2011-10-15,centro-espanol-ar-unresolved,claypole-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,9,
+2011-10-15,atlas-ar-unresolved,central-ballester-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,9,
+2011-10-15,yupanqui-ar-unresolved,canuelas-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,9,
+2011-10-15,fenix-buenos-aires-1965,argentino-de-quilmes,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,9,
+2011-10-15,argentino-de-rosario-ar-unresolved,muniz-ar-unresolved,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,9,kick-off as printed: 15:50
+2011-10-17,juventud-unida-san-miguel-1965,deportivo-riestra,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,9,kick-off as printed: 15:30
+2011-10-28,deportivo-paraguayo-1965,sportivo-barracas,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,10,kick-off as printed: 15:30
+2011-10-28,muniz-ar-unresolved,atlas-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,10,
+2011-10-28,argentino-de-quilmes,yupanqui-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,10,
+2011-10-29,fenix-buenos-aires-1965,lugano-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,10,kick-off as printed: 15:30
+2011-10-29,canuelas-ar-unresolved,san-martin-de-burzaco-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,10,
+2011-10-29,central-ballester-ar-unresolved,centro-espanol-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,10,
+2011-10-29,ituzaingo-1965,juventud-unida-san-miguel-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,10,
+2011-10-29,claypole-ar-unresolved,victoriano-arenas-1965,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,10,
+2011-10-31,deportivo-riestra,argentino-de-rosario-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,10,kick-off as printed: 15:30
+2011-11-05,victoriano-arenas-1965,central-ballester-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,11,kick-off as printed: 14:00
+2011-11-05,lugano-ar-unresolved,deportivo-paraguayo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,11,kick-off as printed: 15:30
+2011-11-05,centro-espanol-ar-unresolved,muniz-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,11,
+2011-11-05,atlas-ar-unresolved,deportivo-riestra,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,11,
+2011-11-05,argentino-de-rosario-ar-unresolved,ituzaingo-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,11,
+2011-11-05,juventud-unida-san-miguel-1965,canuelas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,11,
+2011-11-05,san-martin-de-burzaco-ar-unresolved,argentino-de-quilmes,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,11,
+2011-11-05,yupanqui-ar-unresolved,fenix-buenos-aires-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,11,
+2011-11-05,sportivo-barracas,claypole-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza (Fénix),season,11,kick-off as printed: 15:50
+2011-11-12,muniz-ar-unresolved,victoriano-arenas-1965,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,12,kick-off as printed: 17:00
+2011-11-12,central-ballester-ar-unresolved,sportivo-barracas,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,12,
+2011-11-13,yupanqui-ar-unresolved,lugano-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,12,kick-off as printed: 17:00
+2011-11-13,fenix-buenos-aires-1965,san-martin-de-burzaco-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,12,
+2011-11-13,argentino-de-quilmes,juventud-unida-san-miguel-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,12,
+2011-11-13,ituzaingo-1965,atlas-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,12,
+2011-11-13,claypole-ar-unresolved,deportivo-paraguayo-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,12,
+2011-11-14,deportivo-riestra,centro-espanol-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,12,kick-off as printed: 17:00
+2011-11-14,canuelas-ar-unresolved,argentino-de-rosario-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,12,kick-off as printed: 17:15
+2011-11-19,deportivo-paraguayo-1965,central-ballester-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,13,kick-off as printed: 17:00
+2011-11-19,atlas-ar-unresolved,canuelas-ar-unresolved,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,13,
+2011-11-19,juventud-unida-san-miguel-1965,fenix-buenos-aires-1965,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,13,
+2011-11-19,san-martin-de-burzaco-ar-unresolved,yupanqui-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,13,
+2011-11-19,argentino-de-rosario-ar-unresolved,argentino-de-quilmes,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,13,
+2011-11-20,lugano-ar-unresolved,claypole-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,13,kick-off as printed: 17:00
+2011-11-20,sportivo-barracas,muniz-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza (Fénix),season,13,
+2011-11-20,victoriano-arenas-1965,deportivo-riestra,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,13,
+2011-11-20,centro-espanol-ar-unresolved,ituzaingo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,13,
+2011-11-26,san-martin-de-burzaco-ar-unresolved,lugano-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,14,kick-off as printed: 17:00
+2011-11-26,yupanqui-ar-unresolved,juventud-unida-san-miguel-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,14,
+2011-11-26,fenix-buenos-aires-1965,argentino-de-rosario-ar-unresolved,5,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,14,
+2011-11-26,argentino-de-quilmes,atlas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,14,
+2011-11-26,canuelas-ar-unresolved,centro-espanol-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,14,
+2011-11-26,ituzaingo-1965,victoriano-arenas-1965,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,14,
+2011-11-26,central-ballester-ar-unresolved,claypole-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,14,
+2011-11-27,deportivo-riestra,sportivo-barracas,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,14,kick-off as printed: 17:00
+2011-11-28,muniz-ar-unresolved,deportivo-paraguayo-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,14,kick-off as printed: 17:00
+2011-12-03,lugano-ar-unresolved,central-ballester-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,15,kick-off as printed: 17:00
+2011-12-03,claypole-ar-unresolved,muniz-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,15,
+2011-12-03,deportivo-paraguayo-1965,deportivo-riestra,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,15,
+2011-12-03,sportivo-barracas,ituzaingo-1965,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza (Fénix),season,15,
+2011-12-03,victoriano-arenas-1965,canuelas-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,15,
+2011-12-03,centro-espanol-ar-unresolved,argentino-de-quilmes,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,15,
+2011-12-03,atlas-ar-unresolved,fenix-buenos-aires-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,15,
+2011-12-03,argentino-de-rosario-ar-unresolved,yupanqui-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,15,
+2011-12-03,juventud-unida-san-miguel-1965,san-martin-de-burzaco-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,15,
+2011-12-09,juventud-unida-san-miguel-1965,lugano-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,16,kick-off as printed: 17:00
+2011-12-09,yupanqui-ar-unresolved,atlas-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,16,
+2011-12-09,argentino-de-quilmes,victoriano-arenas-1965,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,16,
+2011-12-10,san-martin-de-burzaco-ar-unresolved,argentino-de-rosario-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,16,kick-off as printed: 17:00
+2011-12-10,fenix-buenos-aires-1965,centro-espanol-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,16,
+2011-12-10,canuelas-ar-unresolved,sportivo-barracas,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,16,
+2011-12-10,ituzaingo-1965,deportivo-paraguayo-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,16,
+2011-12-10,muniz-ar-unresolved,central-ballester-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,16,
+2011-12-11,deportivo-riestra,claypole-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,16,kick-off as printed: 17:00
+2011-12-17,lugano-ar-unresolved,muniz-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,17,kick-off as printed: 17:00
+2011-12-17,central-ballester-ar-unresolved,deportivo-riestra,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,17,
+2011-12-17,claypole-ar-unresolved,ituzaingo-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,17,
+2011-12-17,deportivo-paraguayo-1965,canuelas-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,17,
+2011-12-17,victoriano-arenas-1965,fenix-buenos-aires-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,17,
+2011-12-17,centro-espanol-ar-unresolved,yupanqui-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,17,
+2011-12-17,atlas-ar-unresolved,san-martin-de-burzaco-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,17,
+2011-12-17,argentino-de-rosario-ar-unresolved,juventud-unida-san-miguel-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,17,
+2012-02-16,sportivo-barracas,argentino-de-quilmes,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza (Fénix),season,17,kick-off as printed: 17:00
+2012-01-28,argentino-de-rosario-ar-unresolved,lugano-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,18,kick-off as printed: 17:00
+2012-01-29,atlas-ar-unresolved,juventud-unida-san-miguel-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,18,kick-off as printed: 17:00
+2012-01-29,centro-espanol-ar-unresolved,san-martin-de-burzaco-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,18,
+2012-01-29,victoriano-arenas-1965,yupanqui-ar-unresolved,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,18,
+2012-01-29,deportivo-paraguayo-1965,argentino-de-quilmes,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,18,
+2012-01-29,claypole-ar-unresolved,canuelas-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,18,
+2012-01-29,central-ballester-ar-unresolved,ituzaingo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,18,
+2012-01-29,muniz-ar-unresolved,deportivo-riestra,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,18,
+2012-01-30,sportivo-barracas,fenix-buenos-aires-1965,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,18,kick-off as printed: 17:00
+2012-02-03,lugano-ar-unresolved,deportivo-riestra,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,19,kick-off as printed: 17:00
+2012-02-03,ituzaingo-1965,muniz-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,19,printed 0 - 1 (awarded to Muñiz); the article reference says the match ended 4-0 for Ituzaingó
+2012-02-03,juventud-unida-san-miguel-1965,centro-espanol-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,19,
+2012-02-04,yupanqui-ar-unresolved,sportivo-barracas,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,19,kick-off as printed: 17:00
+2012-02-04,canuelas-ar-unresolved,central-ballester-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,19,
+2012-02-04,argentino-de-rosario-ar-unresolved,atlas-ar-unresolved,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,19,
+2012-02-05,argentino-de-quilmes,claypole-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,19,kick-off as printed: 17:00
+2012-02-06,fenix-buenos-aires-1965,deportivo-paraguayo-1965,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,19,kick-off as printed: 17:00
+2012-02-06,san-martin-de-burzaco-ar-unresolved,victoriano-arenas-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,19,
+2012-02-10,centro-espanol-ar-unresolved,argentino-de-rosario-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,20,kick-off as printed: 17:00
+2012-02-10,atlas-ar-unresolved,lugano-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,20,
+2012-02-10,central-ballester-ar-unresolved,argentino-de-quilmes,3,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,20,
+2012-02-10,muniz-ar-unresolved,canuelas-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,20,
+2012-02-11,deportivo-riestra,ituzaingo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,20,kick-off as printed: 17:00
+2012-02-13,victoriano-arenas-1965,juventud-unida-san-miguel-1965,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,20,kick-off as printed: 17:00
+2012-02-13,sportivo-barracas,san-martin-de-burzaco-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza (Fénix),season,20,
+2012-02-13,deportivo-paraguayo-1965,yupanqui-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,20,
+2012-02-13,claypole-ar-unresolved,fenix-buenos-aires-1965,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,20,
+2012-02-18,atlas-ar-unresolved,centro-espanol-ar-unresolved,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,21,kick-off as printed: 17:00
+2012-02-18,lugano-ar-unresolved,ituzaingo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,21,
+2012-02-18,canuelas-ar-unresolved,deportivo-riestra,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,21,
+2012-02-18,fenix-buenos-aires-1965,central-ballester-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,21,
+2012-02-18,argentino-de-rosario-ar-unresolved,victoriano-arenas-1965,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,21,
+2012-02-20,yupanqui-ar-unresolved,claypole-ar-unresolved,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,21,kick-off as printed: 17:00
+2012-02-20,san-martin-de-burzaco-ar-unresolved,deportivo-paraguayo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,21,
+2012-02-20,juventud-unida-san-miguel-1965,sportivo-barracas,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,21,
+2012-02-20,argentino-de-quilmes,muniz-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,21,kick-off as printed: 17:15
+2012-02-25,centro-espanol-ar-unresolved,lugano-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,22,kick-off as printed: 17:00
+2012-02-25,victoriano-arenas-1965,atlas-ar-unresolved,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,22,
+2012-02-25,sportivo-barracas,argentino-de-rosario-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza (Fénix),season,22,
+2012-02-25,central-ballester-ar-unresolved,yupanqui-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,22,
+2012-02-25,muniz-ar-unresolved,fenix-buenos-aires-1965,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,22,
+2012-02-25,ituzaingo-1965,canuelas-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,22,
+2012-02-26,deportivo-riestra,argentino-de-quilmes,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,22,kick-off as printed: 17:00
+2012-02-27,deportivo-paraguayo-1965,juventud-unida-san-miguel-1965,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,22,kick-off as printed: 17:00
+2012-02-27,claypole-ar-unresolved,san-martin-de-burzaco-ar-unresolved,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,22,
+2012-03-03,lugano-ar-unresolved,canuelas-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,23,kick-off as printed: 17:00
+2012-03-03,atlas-ar-unresolved,sportivo-barracas,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,23,
+2012-03-03,argentino-de-rosario-ar-unresolved,deportivo-paraguayo-1965,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,23,kick-off as printed: 17:15
+2012-03-04,argentino-de-quilmes,ituzaingo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,23,kick-off as printed: 17:00
+2012-03-04,fenix-buenos-aires-1965,deportivo-riestra,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,23,
+2012-03-04,yupanqui-ar-unresolved,muniz-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,23,
+2012-03-05,san-martin-de-burzaco-ar-unresolved,central-ballester-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,23,kick-off as printed: 17:00
+2012-03-05,juventud-unida-san-miguel-1965,claypole-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,23,kick-off as printed: 17:20
+2012-04-04,centro-espanol-ar-unresolved,victoriano-arenas-1965,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,23,kick-off as printed: 15:30
+2012-03-10,victoriano-arenas-1965,lugano-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,24,kick-off as printed: 17:00
+2012-03-10,sportivo-barracas,centro-espanol-ar-unresolved,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza (Fénix),season,24,
+2012-03-10,muniz-ar-unresolved,san-martin-de-burzaco-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,24,
+2012-03-11,claypole-ar-unresolved,argentino-de-rosario-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,24,kick-off as printed: 17:00
+2012-03-11,central-ballester-ar-unresolved,juventud-unida-san-miguel-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños (Atlético Lugano),season,24,
+2012-03-11,deportivo-riestra,yupanqui-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,24,
+2012-03-11,canuelas-ar-unresolved,argentino-de-quilmes,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,24,
+2012-03-12,deportivo-paraguayo-1965,atlas-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,24,kick-off as printed: 17:00
+2012-03-12,ituzaingo-1965,fenix-buenos-aires-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,24,
+2012-03-17,fenix-buenos-aires-1965,canuelas-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,25,kick-off as printed: 16:00
+2012-03-17,argentino-de-rosario-ar-unresolved,central-ballester-ar-unresolved,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,25,kick-off as printed: 16:15
+2012-03-18,yupanqui-ar-unresolved,ituzaingo-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,25,kick-off as printed: 16:00
+2012-03-18,lugano-ar-unresolved,argentino-de-quilmes,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,25,
+2012-03-18,san-martin-de-burzaco-ar-unresolved,deportivo-riestra,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,25,
+2012-03-18,juventud-unida-san-miguel-1965,muniz-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,25,
+2012-03-18,atlas-ar-unresolved,claypole-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,25,
+2012-03-18,centro-espanol-ar-unresolved,deportivo-paraguayo-1965,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,25,
+2012-03-18,victoriano-arenas-1965,sportivo-barracas,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,25,
+2012-03-23,deportivo-paraguayo-1965,victoriano-arenas-1965,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,26,kick-off as printed: 16:00
+2012-03-23,ituzaingo-1965,san-martin-de-burzaco-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,26,kick-off as printed: 16:20
+2012-03-23,central-ballester-ar-unresolved,atlas-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,26,kick-off as printed: 16:45
+2012-03-24,muniz-ar-unresolved,argentino-de-rosario-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,26,kick-off as printed: 16:00
+2012-03-24,canuelas-ar-unresolved,yupanqui-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,26,
+2012-03-25,claypole-ar-unresolved,centro-espanol-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,26,kick-off as printed: 16:00
+2012-03-25,deportivo-riestra,juventud-unida-san-miguel-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,26,
+2012-03-25,argentino-de-quilmes,fenix-buenos-aires-1965,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,26,
+2012-03-26,sportivo-barracas,lugano-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,26,kick-off as printed: 16:15
+2012-03-30,yupanqui-ar-unresolved,argentino-de-quilmes,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,27,kick-off as printed: 15:30
+2012-03-30,juventud-unida-san-miguel-1965,ituzaingo-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,27,
+2012-03-30,centro-espanol-ar-unresolved,central-ballester-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,27,
+2012-03-30,victoriano-arenas-1965,claypole-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,27,"printed score cell (2 - 3)(2 - 0): stored the second pair, the one the table re-sum matches"
+2012-03-31,lugano-ar-unresolved,fenix-buenos-aires-1965,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,27,kick-off as printed: 15:30
+2012-03-31,atlas-ar-unresolved,muniz-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,27,
+2012-03-31,argentino-de-rosario-ar-unresolved,deportivo-riestra,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,27,
+2012-04-02,san-martin-de-burzaco-ar-unresolved,canuelas-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,27,kick-off as printed: 14:05
+2012-04-02,sportivo-barracas,deportivo-paraguayo-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,27,
+2012-04-08,argentino-de-quilmes,san-martin-de-burzaco-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,28,kick-off as printed: 13:00
+2012-04-09,deportivo-paraguayo-1965,lugano-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,28,kick-off as printed: 13:00
+2012-04-09,muniz-ar-unresolved,centro-espanol-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,28,
+2012-04-09,central-ballester-ar-unresolved,victoriano-arenas-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,28,kick-off as printed: 13:40
+2012-04-10,canuelas-ar-unresolved,juventud-unida-san-miguel-1965,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,28,kick-off as printed: 13:00
+2012-04-10,fenix-buenos-aires-1965,yupanqui-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,28,
+2012-04-10,claypole-ar-unresolved,sportivo-barracas,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,28,kick-off as printed: 13:10
+2012-04-10,deportivo-riestra,atlas-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,28,kick-off as printed: 15:30
+2012-05-02,ituzaingo-1965,argentino-de-rosario-ar-unresolved,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,28,kick-off as printed: 15:30
+2012-04-14,argentino-de-rosario-ar-unresolved,canuelas-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,29,kick-off as printed: 15:30
+2012-04-15,lugano-ar-unresolved,yupanqui-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,29,kick-off as printed: 11:00
+2012-04-15,juventud-unida-san-miguel-1965,argentino-de-quilmes,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,29,
+2012-04-15,victoriano-arenas-1965,muniz-ar-unresolved,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,29,
+2012-04-16,deportivo-paraguayo-1965,claypole-ar-unresolved,0,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,29,kick-off as printed: 14:00
+2012-04-16,atlas-ar-unresolved,ituzaingo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,29,kick-off as printed: 15:00
+2012-04-16,centro-espanol-ar-unresolved,deportivo-riestra,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín (Cañuelas),season,29,
+2012-04-16,sportivo-barracas,central-ballester-ar-unresolved,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,29,
+2012-04-17,san-martin-de-burzaco-ar-unresolved,fenix-buenos-aires-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,29,kick-off as printed: 15:30
+2012-04-21,muniz-ar-unresolved,sportivo-barracas,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,30,kick-off as printed: 15:45
+2012-04-22,argentino-de-quilmes,argentino-de-rosario-ar-unresolved,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,30,kick-off as printed: 11:00
+2012-04-22,claypole-ar-unresolved,lugano-ar-unresolved,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,30,kick-off as printed: 15:30
+2012-04-22,central-ballester-ar-unresolved,deportivo-paraguayo-1965,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,30,
+2012-04-22,deportivo-riestra,victoriano-arenas-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,30,
+2012-04-22,canuelas-ar-unresolved,atlas-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,30,
+2012-04-22,fenix-buenos-aires-1965,juventud-unida-san-miguel-1965,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,30,
+2012-04-22,yupanqui-ar-unresolved,san-martin-de-burzaco-ar-unresolved,4,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,30,
+2012-04-23,ituzaingo-1965,centro-espanol-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,30,kick-off as printed: 14:00
+2012-04-27,deportivo-paraguayo-1965,muniz-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,31,kick-off as printed: 15:35
+2012-04-27,sportivo-barracas,deportivo-riestra,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,31,kick-off as printed: 15:55
+2012-04-28,lugano-ar-unresolved,san-martin-de-burzaco-ar-unresolved,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,31,kick-off as printed: 14:00
+2012-04-28,atlas-ar-unresolved,argentino-de-quilmes,2,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,31,
+2012-04-28,victoriano-arenas-1965,ituzaingo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,31,
+2012-04-28,argentino-de-rosario-ar-unresolved,fenix-buenos-aires-1965,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,31,kick-off as printed: 15:35
+2012-04-30,juventud-unida-san-miguel-1965,yupanqui-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,31,kick-off as printed: 14:00
+2012-04-30,centro-espanol-ar-unresolved,canuelas-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,31,
+2012-04-30,claypole-ar-unresolved,central-ballester-ar-unresolved,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,31,
+2012-05-04,fenix-buenos-aires-1965,atlas-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,32,kick-off as printed: 15:30
+2012-05-05,yupanqui-ar-unresolved,argentino-de-rosario-ar-unresolved,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,32,kick-off as printed: 15:30
+2012-05-05,argentino-de-quilmes,centro-espanol-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,32,
+2012-05-05,canuelas-ar-unresolved,victoriano-arenas-1965,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,32,kick-off as printed: 15:35
+2012-05-05,central-ballester-ar-unresolved,lugano-ar-unresolved,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,32,
+2012-05-06,deportivo-riestra,deportivo-paraguayo-1965,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,32,kick-off as printed: 15:30
+2012-05-07,san-martin-de-burzaco-ar-unresolved,juventud-unida-san-miguel-1965,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,32,kick-off as printed: 15:30
+2012-05-07,ituzaingo-1965,sportivo-barracas,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,32,
+2012-05-08,muniz-ar-unresolved,claypole-ar-unresolved,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,32,kick-off as printed: 15:30
+2012-05-12,lugano-ar-unresolved,juventud-unida-san-miguel-1965,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Moraños,season,33,kick-off as printed: 15:30
+2012-05-12,argentino-de-rosario-ar-unresolved,san-martin-de-burzaco-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,José Martín Olaeta,season,33,
+2012-05-13,atlas-ar-unresolved,yupanqui-ar-unresolved,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ricardo Puga,season,33,kick-off as printed: 15:30
+2012-05-13,central-ballester-ar-unresolved,muniz-ar-unresolved,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri (Juventud Unida),season,33,
+2012-05-13,deportivo-paraguayo-1965,ituzaingo-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,33,kick-off as printed: 15:35
+2012-05-13,sportivo-barracas,canuelas-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,33,kick-off as printed: 15:40
+2012-05-14,victoriano-arenas-1965,argentino-de-quilmes,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Saturnino Moure,season,33,kick-off as printed: 15:30
+2012-05-14,claypole-ar-unresolved,deportivo-riestra,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Rodolfo Vicente Capocasa,season,33,
+2012-05-14,centro-espanol-ar-unresolved,fenix-buenos-aires-1965,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,33,
+2012-05-18,san-martin-de-burzaco-ar-unresolved,atlas-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Francisco Boga,season,34,kick-off as printed: 15:15
+2012-05-19,deportivo-riestra,central-ballester-ar-unresolved,5,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Guillermo Laza,season,34,kick-off as printed: 15:30
+2012-05-19,canuelas-ar-unresolved,deportivo-paraguayo-1965,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Jorge Alfredo Arín,season,34,
+2012-05-19,argentino-de-quilmes,sportivo-barracas,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Argentino de Quilmes,season,34,
+2012-05-19,yupanqui-ar-unresolved,centro-espanol-ar-unresolved,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Juan Antonio Arias (Liniers),season,34,
+2012-05-19,muniz-ar-unresolved,lugano-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Malvinas Argentinas (San Miguel),season,34,kick-off as printed: 15:35
+2012-05-19,fenix-buenos-aires-1965,victoriano-arenas-1965,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Carlos Barraza,season,34,kick-off as printed: 15:50
+2012-05-21,ituzaingo-1965,claypole-ar-unresolved,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Ituzaingó,season,34,kick-off as printed: 15:30
+2012-06-03,juventud-unida-san-miguel-1965,argentino-de-rosario-ar-unresolved,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2011-12,Franco Muggeri,season,34,kick-off as printed: 15:20

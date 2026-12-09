@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2023,1,centro-espanol-ar-unresolved,30,16,8,6,47,29,56,"headquarters printed: Villa Sarmiento, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,2,club-el-porvenir,30,15,8,7,37,23,53,"headquarters printed: Gerli, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,3,argentino-de-rosario-ar-unresolved,30,14,6,10,42,30,48,"headquarters printed: Rosario, S",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,4,defensores-de-cambaceres-1965,30,13,9,8,38,34,48,"headquarters printed: Ensenada, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,5,muniz-ar-unresolved,30,12,7,11,32,34,43,"headquarters printed: Muñiz, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,6,sportivo-barracas,30,11,8,11,24,28,41,"headquarters printed: Barracas, C",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,7,mercedes-buenos-aires-ar-unresolved,30,9,10,11,31,39,37,"headquarters printed: Mercedes, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,8,juventud-unida-san-miguel-1965,30,9,9,12,33,35,36,"headquarters printed: San Miguel, B",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,9,lugano-ar-unresolved,30,9,8,13,34,41,35,"headquarters printed: Villa Lugano, C",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,10,deportivo-paraguayo-1965,30,6,12,12,22,29,30,"headquarters printed: Barracas, C",SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,11,central-ballester-ar-unresolved,30,4,9,17,14,32,21,"headquarters printed: Boulogne, B",SRC:https://www.rsssf.org/tablesa/arg2023.html

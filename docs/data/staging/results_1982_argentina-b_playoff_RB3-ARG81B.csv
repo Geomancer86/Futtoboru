@@ -1,0 +1,16 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1982-11-27,all-boys,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,Huracán,relegation-playoff,playoff,penalties 3-2 as printed [3]0-0[2]
+1982-11-27,gimnasia-y-esgrima-la-plata,deportivo-italiano-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,qf-leg1,
+1982-11-27,banfield-athletic-club,club-almirante-brown,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,qf-leg1,
+1982-11-27,club-atletico-temperley,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,qf-leg1,
+1982-11-27,club-atletico-atlanta,deportivo-espanol-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,qf-leg1,
+1982-12-04,deportivo-italiano-buenos-aires,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,qf-leg2,
+1982-12-04,club-almirante-brown,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,qf-leg2,
+1982-12-04,chacarita-juniors,club-atletico-temperley,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,qf-leg2,
+1982-12-04,deportivo-espanol-buenos-aires,club-atletico-atlanta,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,qf-leg2,
+1982-12-11,club-atletico-temperley,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,sf-leg1,
+1982-12-11,banfield-athletic-club,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,sf-leg1,
+1982-12-14,gimnasia-y-esgrima-la-plata,club-atletico-temperley,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,sf-leg2,penalties 3-4 as printed [3]1-0[4]
+1982-12-14,club-atletico-atlanta,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,sf-leg2,
+1982-12-18,club-atletico-temperley,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,final-leg1,
+1982-12-21,club-atletico-atlanta,club-atletico-temperley,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-82.html,,second-promotion-playoff,final-leg2,penalties 12-13 as printed [12]1-0[13]

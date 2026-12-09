@@ -1,0 +1,426 @@
+[
+  {
+    "id": "nat-eng-001",
+    "country": "England",
+    "field": "selector",
+    "value": "FA selection committee picked the squad under manager Walter Winterbottom",
+    "date_or_span": "1946-1962",
+    "quote": "The England squad was selected by an FA committee during his tenure.",
+    "source": "https://en.wikipedia.org/wiki/England_national_football_team_managers",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-002",
+    "country": "England",
+    "field": "selector",
+    "value": "Ramsey agreed to take charge 25 Oct 1962, formally from 1 May 1963; demanded complete control of squad selection (previously committees)",
+    "date_or_span": "1962-10-25 agreed; 1963-05-01 started",
+    "quote": "When Ramsey took over as manager, he demanded complete control over squad selections",
+    "source": "https://en.wikipedia.org/wiki/Alf_Ramsey",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-003",
+    "country": "England",
+    "field": "selector",
+    "value": "Ramsey picked the team himself; the word 'sole' is not printed in either article (gap kept: Alf Ramsey says 'complete control', managers list says Ramsey 'took control of the team in 1962')",
+    "date_or_span": "1963-1972",
+    "quote": "Ramsey insisted that he pick the team himself.",
+    "source": "https://en.wikipedia.org/wiki/Alf_Ramsey; https://en.wikipedia.org/wiki/England_national_football_team_managers",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-004",
+    "country": "Scotland",
+    "field": "selector",
+    "value": "SFA committee chose the team until 1954; first manager Beattie 1954 part-time at Huddersfield; committee kept picking after",
+    "date_or_span": "to 1954; 1954-1958",
+    "quote": "The team was chosen by an SFA committee (tool paraphrase of list article)",
+    "source": "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-005",
+    "country": "Scotland",
+    "field": "manager",
+    "value": "Jock Stein, appointed part-time while managing Celtic, for the 1966 World Cup qualifiers",
+    "date_or_span": "spring 1965 - 1966",
+    "quote": "on a part-time basis in the spring of 1965",
+    "source": "https://en.wikipedia.org/wiki/Jock_Stein; https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers",
+    "verified": true
+  },
+  {
+    "id": "nat-sco-006",
+    "country": "Scotland",
+    "field": "manager",
+    "value": "Stein record in charge: 7 matches, 3 wins, 1 draw, 3 losses; left to focus on Celtic",
+    "date_or_span": "1965-1966",
+    "quote": "Stein's record in charge was 7 matches, 3 wins, 1 draw, and 3 losses (tool restatement)",
+    "source": "https://en.wikipedia.org/wiki/Jock_Stein",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-007",
+    "country": "Scotland",
+    "field": "manager",
+    "value": "John Prentice, 1966, 'full-time', left for Dundee after four games (list article). His own page could not be read (404). DISAGREEMENT: Brown article calls Brown 'the first full-time Scotland manager'",
+    "date_or_span": "1966",
+    "quote": "took the job on a full-time basis but left for Dundee after four games",
+    "source": "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers; https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1923)",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-008",
+    "country": "Scotland",
+    "field": "manager",
+    "value": "Malky MacDonald caretaker, two 1966-67 Home Championship games (1-1 Wales, 2-1 Northern Ireland)",
+    "date_or_span": "late 1966",
+    "quote": "MacDonald briefly managed the Scotland team on a caretaker basis in late 1966",
+    "source": "https://en.wikipedia.org/wiki/Malky_MacDonald; https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers",
+    "verified": true
+  },
+  {
+    "id": "nat-sco-009",
+    "country": "Scotland",
+    "field": "manager",
+    "value": "Bobby Brown, full-time, first manager with full authority to pick the team (SFA committee before); first match 3-2 win at Wembley 15 Apr 1967",
+    "date_or_span": "1967-1971",
+    "quote": "the first manager to be given full authority to pick the team",
+    "source": "https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1923); https://en.wikipedia.org/wiki/Scotland_national_football_team",
+    "verified": true
+  },
+  {
+    "id": "nat-sco-010",
+    "country": "Scotland",
+    "field": "manager",
+    "value": "Tommy Docherty caretaker 12 Sep 1971, permanent Nov 1971; part/full-time not stated; last game Nov 1972, left about a month later",
+    "date_or_span": "1971-09-12 - 1972-12",
+    "quote": "with that position becoming permanent in November 1971",
+    "source": "https://en.wikipedia.org/wiki/Tommy_Docherty; https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers",
+    "verified": true
+  },
+  {
+    "id": "nat-sco-011",
+    "country": "Scotland",
+    "field": "dualRole",
+    "value": "Stein held the Celtic job at once (part-time national post); Beattie 1954 and 1959-60 also combined with a club; Prentice and Brown full-time",
+    "date_or_span": "1965-1966",
+    "quote": "Appointed on a part-time basis while managing Celtic",
+    "source": "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers; https://en.wikipedia.org/wiki/Jock_Stein",
+    "verified": true
+  },
+  {
+    "id": "nat-eng-012",
+    "country": "England",
+    "field": "competition",
+    "value": "1966 World Cup finals: Jules Rimet trophy; 16 finalists; England 22-man numbered squad; the title 'World Championship - Jules Rimet Cup' is NOT printed in the pages read",
+    "date_or_span": "1966-07-11 to 1966-07-30",
+    "quote": "The following 16 teams qualified for the final tournament.",
+    "source": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup; https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-013",
+    "country": "England",
+    "field": "competition",
+    "value": "1970 finals squad limit 22; first substitute used at a World Cup (Puzach); number of substitutes allowed not printed",
+    "date_or_span": "1970",
+    "quote": "A tournament squad was limited to no more than 22 players.",
+    "source": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-014",
+    "country": "England",
+    "field": "competition",
+    "value": "1970 UEFA qualifying: 29 teams in 8 groups (5 of four, 3 of three), 8 group winners qualified; 8 UEFA places plus England as holders",
+    "date_or_span": "1968-1969",
+    "quote": "All eight group-winners qualified automatically.",
+    "source": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_(UEFA); https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+    "verified": true
+  },
+  {
+    "id": "nat-eng-015",
+    "country": "England",
+    "field": "competition",
+    "value": "1968 European Nations' Cup qualifying: Group 8 = results of the 1966-67 and 1967-68 British Home Championships; 31 teams in 8 groups; named European Nations' Cup until renamed European Championship in 1968",
+    "date_or_span": "1966-1968",
+    "quote": "Group 8's results were formed by combining the results of the 1966-67 and 1967-68 editions of the British Home Championship.",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying; https://en.wikipedia.org/wiki/UEFA_Euro_1968; https://en.wikipedia.org/wiki/British_Home_Championship",
+    "verified": true
+  },
+  {
+    "id": "nat-sco-016",
+    "country": "Scotland",
+    "field": "competition",
+    "value": "1966 World Cup finals: Jules Rimet trophy; 16 finalists; England 22-man numbered squad; the title 'World Championship - Jules Rimet Cup' is NOT printed in the pages read",
+    "date_or_span": "1966-07-11 to 1966-07-30",
+    "quote": "The following 16 teams qualified for the final tournament.",
+    "source": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup; https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_squads",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-017",
+    "country": "Scotland",
+    "field": "competition",
+    "value": "1970 finals squad limit 22; first substitute used at a World Cup (Puzach); number of substitutes allowed not printed",
+    "date_or_span": "1970",
+    "quote": "A tournament squad was limited to no more than 22 players.",
+    "source": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-018",
+    "country": "Scotland",
+    "field": "competition",
+    "value": "1970 UEFA qualifying: 29 teams in 8 groups (5 of four, 3 of three), 8 group winners qualified; 8 UEFA places plus England as holders",
+    "date_or_span": "1968-1969",
+    "quote": "All eight group-winners qualified automatically.",
+    "source": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_(UEFA); https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+    "verified": true
+  },
+  {
+    "id": "nat-sco-019",
+    "country": "Scotland",
+    "field": "competition",
+    "value": "1968 European Nations' Cup qualifying: Group 8 = results of the 1966-67 and 1967-68 British Home Championships; 31 teams in 8 groups; named European Nations' Cup until renamed European Championship in 1968",
+    "date_or_span": "1966-1968",
+    "quote": "Group 8's results were formed by combining the results of the 1966-67 and 1967-68 editions of the British Home Championship.",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying; https://en.wikipedia.org/wiki/UEFA_Euro_1968; https://en.wikipedia.org/wiki/British_Home_Championship",
+    "verified": true
+  },
+  {
+    "id": "nat-eng-020",
+    "country": "England",
+    "field": "competition",
+    "value": "England Group 8: 1st, P6 W4 D1 L1 GF15 GA5, 9 pts, beat Spain in quarter-final 1968, third place Euro 1968",
+    "date_or_span": "1966-1968",
+    "quote": "England (1st, Group 8): 6 played, 4 won, 1 drawn, 1 lost, 15 goals for, 5 against, 9 points",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-021",
+    "country": "Scotland",
+    "field": "competition",
+    "value": "Scotland Group 8: 2nd, P6 W3 D2 L1 GF10 GA8, 8 pts; 1970 qualifying Group 7: second, 7 pts from 6 (3W 1D 2L, 18-7), West Germany won it",
+    "date_or_span": "1966-1969",
+    "quote": "Scotland (2nd, Group 8): 6 played, 3 won, 2 drawn, 1 lost, 10 goals for, 8 against, 8 points",
+    "source": "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying; https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_(UEFA)",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-022",
+    "country": "England",
+    "field": "competition",
+    "value": "Home Championship: each team plays the others once, fixtures bunched at end of season, sometimes inside a few days",
+    "date_or_span": "1960s",
+    "quote": "The fixtures tended to bunch towards the end of the season",
+    "source": "https://en.wikipedia.org/wiki/British_Home_Championship",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-023",
+    "country": "England",
+    "field": "camp",
+    "value": "1966: provisional list of 40 named 7 Apr 1966; FIFA wanted 40 by end May and 22 by 3 Jul; Lilleshall camp from 6 Jun (27-28 reported), cuts 17/18 Jun (sources differ)",
+    "date_or_span": "1966-04-07 to 1966-07-03",
+    "quote": "Alf Ramsey named his provisional list of forty players on April 7, almost two months earlier than required.",
+    "source": "search snippet only (englandfootballonline.com CmpWC1966Squad; fetch failed)",
+    "verified": false,
+    "note_only": true,
+    "pm_fold_note": "search snippet only (page fetch failed): note only, never a data row"
+  },
+  {
+    "id": "nat-eng-024",
+    "country": "England",
+    "field": "friendly",
+    "value": "Pre-1966 tour: Finland 26 Jun, Norway 29 Jun, Denmark 3 Jul, Poland 5 Jul 1966; Yugoslavia at Wembley 4 May 1966",
+    "date_or_span": "1966-05 to 1966-07",
+    "quote": "26 June Finland Helsinki Friendly 3-0 ... 5 July Poland Chorzow Friendly 1-0 (tool restatement of table)",
+    "source": "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960–1979)",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-025",
+    "country": "England",
+    "field": "friendly",
+    "value": "May 1965 continental tour: Hungary (home 5 May), Yugoslavia 9 May, West Germany 12 May, Sweden 16 May",
+    "date_or_span": "1965-05",
+    "quote": "9 May Yugoslavia Belgrade Friendly 1-1 (tool restatement)",
+    "source": "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960–1979)",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-026",
+    "country": "England",
+    "field": "friendly",
+    "value": "1969 tour of Mexico (1 Jun), Uruguay (8 Jun), Brazil (12 Jun); 1970 Colombia (21 May) and Ecuador tour",
+    "date_or_span": "1969-06; 1970-05",
+    "quote": "1 Jun Mexico Azteca Stadium Tour friendly 0-0",
+    "source": "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960–1979)",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-027",
+    "country": "England",
+    "field": "friendly",
+    "value": "Other friendlies: 1967 Spain 24 May, Austria 27 May; 1968 Sweden 22 May, West Germany 1 Jun, Romania 6 Nov, Bulgaria 11 Dec; 1969 Romania, France, Netherlands, Portugal, South Vietnam; 1970 Netherlands, Belgium",
+    "date_or_span": "1967-1970",
+    "quote": "(table rows as restated by the tool; not verbatim)",
+    "source": "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960–1979)",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-028",
+    "country": "Scotland",
+    "field": "friendly",
+    "value": "1967 tour: Israel 16 May, Australia 28 May/31 May/3 Jun, Canada Olympic Team 13 Jun (Winnipeg)",
+    "date_or_span": "1967-05 to 1967-06",
+    "quote": "16 May 1967 Israel Ramat Gan Stadium (A) Friendly (tour) 2-1",
+    "source": "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-029",
+    "country": "Scotland",
+    "field": "friendly",
+    "value": "Home friendlies 1966: Netherlands 11 May, Portugal 18 Jun, Brazil 25 Jun (Hampden); 1967 USSR 10 May; away 1968 Netherlands 30 May, Denmark 16 Oct; 1969 Republic of Ireland 21 Sep",
+    "date_or_span": "1966-1969",
+    "quote": "317 | 11 May 1966 | Netherlands | Hampden Park (H) | Friendly | 0-3",
+    "source": "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-030",
+    "country": "Scotland",
+    "field": "competition",
+    "value": "Home Championship windows: 3-10 May 1969; 18-25 Apr 1970 (NI away, Wales, England at Hampden)",
+    "date_or_span": "1969-1970",
+    "quote": "344 | 18 Apr 1970 | Northern Ireland | Windsor Park, Belfast (A) | British Home Championship | 1-0",
+    "source": "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-031",
+    "country": "England",
+    "field": "matchFee",
+    "value": "Announced June 1966: minimum 1,000 pounds each if England win, 22,000 pound bonus pool, 60 pounds match fee if they lose the final. Reports differ on whether all 22 or only the final XI shared it. Search snippet only (page fetches failed)",
+    "date_or_span": "1966-06",
+    "quote": "Each member of the England World Cup team will receive a minimum of £1,000 if they win the Jules Rimet Trophy at Wembley next month. They will share a bonus of £22,000. If they lose the final, each man would receive a match fee of £60.",
+    "source": "search snippet citing historyanswers.co.uk (fetch timed out)",
+    "verified": false,
+    "note_only": true,
+    "pm_fold_note": "search snippet only (page fetch failed): note only, never a data row"
+  },
+  {
+    "id": "nat-eng-032",
+    "country": "England",
+    "field": "clubRelease",
+    "value": "NOT FOUND: no source read in this batch states it; left open, not inferred",
+    "date_or_span": "1965-1972",
+    "quote": "",
+    "source": "none",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-033",
+    "country": "Scotland",
+    "field": "clubRelease",
+    "value": "NOT FOUND: no source read in this batch states it; left open, not inferred",
+    "date_or_span": "1965-1972",
+    "quote": "",
+    "source": "none",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-034",
+    "country": "England",
+    "field": "leagueStop",
+    "value": "NOT FOUND: no source read in this batch states it; left open, not inferred",
+    "date_or_span": "1965-1972",
+    "quote": "",
+    "source": "none",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-035",
+    "country": "Scotland",
+    "field": "leagueStop",
+    "value": "NOT FOUND: no source read in this batch states it; left open, not inferred",
+    "date_or_span": "1965-1972",
+    "quote": "",
+    "source": "none",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-036",
+    "country": "England",
+    "field": "staff",
+    "value": "NOT FOUND: no source read in this batch states it; left open, not inferred",
+    "date_or_span": "1965-1972",
+    "quote": "",
+    "source": "none",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-037",
+    "country": "Scotland",
+    "field": "staff",
+    "value": "NOT FOUND: no source read in this batch states it; left open, not inferred",
+    "date_or_span": "1965-1972",
+    "quote": "",
+    "source": "none",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-038",
+    "country": "England",
+    "field": "budget",
+    "value": "NOT FOUND: no source read in this batch states it; left open, not inferred",
+    "date_or_span": "1965-1972",
+    "quote": "",
+    "source": "none",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-039",
+    "country": "Scotland",
+    "field": "budget",
+    "value": "NOT FOUND: no source read in this batch states it; left open, not inferred",
+    "date_or_span": "1965-1972",
+    "quote": "",
+    "source": "none",
+    "verified": false
+  },
+  {
+    "id": "nat-eng-040",
+    "country": "England",
+    "field": "eligibility",
+    "value": "NOT FOUND: no source read in this batch states it; left open, not inferred",
+    "date_or_span": "1965-1972",
+    "quote": "",
+    "source": "none",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-041",
+    "country": "Scotland",
+    "field": "eligibility",
+    "value": "NOT FOUND: no source read in this batch states it; left open, not inferred",
+    "date_or_span": "1965-1972",
+    "quote": "",
+    "source": "none",
+    "verified": false
+  },
+  {
+    "id": "nat-sco-042",
+    "country": "Scotland",
+    "field": "angloScots",
+    "value": "NOT FOUND: no source read in this batch states it; left open, not inferred",
+    "date_or_span": "1965-1972",
+    "quote": "",
+    "source": "none",
+    "verified": false
+  }
+]

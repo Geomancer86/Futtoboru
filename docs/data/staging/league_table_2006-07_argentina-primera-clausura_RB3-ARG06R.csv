@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2006-07,1,san-lorenzo-de-almagro,19,14,3,2,34,17,45,printed note: Clausura Champions; printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,2,boca-juniors,19,11,6,2,38,20,39,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,3,estudiantes-la-plata,19,10,7,2,28,17,37,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,4,river-plate-buenos-aires,19,9,6,4,26,16,33,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,5,arsenal-de-sarandi,19,8,6,5,31,24,30,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,6,club-atletico-lanus,19,7,7,5,24,19,28,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,7,colon-santa-fe,19,7,7,5,28,24,28,printed region: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,8,argentinos-juniors,19,6,8,5,21,17,26,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,9,velez-sarsfield,19,7,5,7,22,26,26,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,10,godoy-cruz-antonio-tomba,19,7,4,8,24,22,25,printed region: Mendoza,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,11,club-atletico-independiente,19,6,7,6,23,24,25,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,12,rosario-central,19,7,3,9,17,21,24,printed region: Santa Fe,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,13,racing-club-avellaneda,19,5,8,6,28,30,23,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,14,newells-old-boys,19,6,4,9,21,30,22,printed region: Santa Fe; printed NB under the table: Newell's Old Boys to have 3 points subtracted from their aggregate record over 2006/07 at end of Clausura (not applied in this half table),SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,15,nueva-chicago,19,5,6,8,19,28,21,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,16,banfield-athletic-club,19,5,4,10,22,30,19,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,17,club-atletico-belgrano,19,4,6,9,24,27,18,printed region: Córdoba,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,18,gimnasia-y-esgrima-la-plata,19,4,5,10,19,28,17,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,19,gimnasia-y-esgrima-de-jujuy,19,4,5,10,11,22,17,printed region: Jujuy,SRC:https://www.rsssf.org/tablesa/arg07.html
+2006-07,20,quilmes-cricket-club,19,3,3,13,18,36,12,printed region: Buenos Aires,SRC:https://www.rsssf.org/tablesa/arg07.html

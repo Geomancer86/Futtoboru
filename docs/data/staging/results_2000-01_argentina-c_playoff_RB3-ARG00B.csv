@@ -1,0 +1,15 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2001-05-05,argentino-de-merlo-ar-unresolved,sportivo-dock-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,r1,printed: [Argentino de Merlo qualified on better record]; printed in capitals (the side that went through): ARG. DE MERLO
+2001-05-05,san-martin-de-burzaco-ar-unresolved,villa-dalmine,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,r1,printed in capitals (the side that went through): VILLA DÁLMINE
+2001-05-05,ituzaingo-1965,general-lamadrid-1965,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,r1,printed in capitals (the side that went through): ITUZAINGÓ
+2001-05-05,jj-urquiza-1965,deportivo-laferrere-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,r1,printed in capitals (the side that went through): DEPORTIVO LAFERRERE
+2001-05-12,deportivo-laferrere-ar-unresolved,argentino-de-merlo-ar-unresolved,4,0,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,r2-leg1,
+2001-05-12,villa-dalmine,ituzaingo-1965,0,1,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,r2-leg1,
+2001-05-19,ituzaingo-1965,villa-dalmine,4,2,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,r2-leg2,printed in capitals (the side that went through): ITUZAINGÓ
+2001-05-20,argentino-de-merlo-ar-unresolved,deportivo-laferrere-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,r2-leg2,printed: [Agg: 1-4]; printed in capitals (the side that went through): DEPORTIVO LAFERRERE
+2001-05-26,ituzaingo-1965,canuelas-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,sf-leg1,
+2001-05-26,deportivo-laferrere-ar-unresolved,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,sf-leg1,
+2001-06-02,canuelas-ar-unresolved,ituzaingo-1965,1,1,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,sf-leg2,printed in capitals (the side that went through): ITUZAINGÓ
+2001-06-02,excursionistas-buenos-aires,deportivo-laferrere-ar-unresolved,3,2,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,sf-leg2,printed: [Agg: 3-4]; printed in capitals (the side that went through): DEPORTIVO LAFERRERE
+2001-06-09,deportivo-laferrere-ar-unresolved,ituzaingo-1965,2,1,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,final-leg1,
+2001-06-16,ituzaingo-1965,deportivo-laferrere-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg4-01.html,,promotion-playoff,final-leg2,printed: [Agg: 4-2]; printed in capitals (the side that went through): ITUZAINGÓ

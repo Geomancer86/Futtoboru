@@ -84,3 +84,8 @@ Method: the man's OWN en Wikipedia article (career table span covering 1965-66 a
 ## Not reached (no claim made; ~45 minutes)
 
 Div 2: carlisle-united (searched: season page has no table, list page 404, category page 1 read A-Con with no candidate confirmed; not exhausted), clapton-orient, portsmouth (season page 404 only), bury, ipswich-town, rotherham-united, charlton-athletic, crystal-palace, preston-north-end, wolverhampton-wanderers, cardiff-city, middlesbrough, plymouth-argyle, coventry-city, norwich-city, bolton-wanderers, bristol-city. Scottish: stirling-albion-fc, hamilton-academical, st-johnstone, falkirk. Clyde category pages from McCluskey on not read. Clyde, Partick, Morton, St Mirren are not at 16: most lower-league men have no article, so the ceiling is low.
+
+## Fold (RP-ENG65D2, 2026-12-08)
+- `incoming/RP-ENG65D2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/squads_1965-66_RP-ENG65D2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

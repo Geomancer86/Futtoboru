@@ -1,0 +1,23 @@
+season,pos,club_id,pts_1992-93,pts_1993-94,pts_1994-95,pts_total,matches_played,average,status,source,average_computed
+1994-95,1,estudiantes-la-plata,,,65,65,42,1.548,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,1.5476
+1994-95,2,colon-santa-fe,56,47,52,155,126,1.230,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,1.2302
+1994-95,3,godoy-cruz-antonio-tomba,,,50,50,42,1.190,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,1.1905
+1994-95,4,club-de-gimnasia-y-tiro,51,,48,99,84,1.179,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,1.1786
+1994-95,5,quilmes-cricket-club,45,55,45,145,126,1.151,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,1.1508
+1994-95,6,club-atletico-san-martin-tucuman,,47,48,95,84,1.131,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,1.1310
+1994-95,7,club-atletico-de-rafaela,43,42,54,139,126,1.103,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,1.1032
+1994-95,8,all-boys,,45,45,90,84,1.071,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,1.0714
+1994-95,9,nueva-chicago,44,46,41,131,126,1.040,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,1.0397
+1994-95,10,instituto-atletico-central-cordoba,41,46,43,130,126,1.032,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,1.0317
+1994-95,11,club-atletico-union-santa-fe,43,43,44,130,126,1.032,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,1.0317
+1994-95,12,arsenal-de-sarandi,45,43,36,124,126,0.984,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,0.9841
+1994-95,13,club-almirante-brown,45,38,39,122,126,0.968,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,0.9683
+1994-95,14,club-deportivo-moron,35,45,41,121,126,0.963,"printed average 0,963, total/matches = 0.9603",SRC:https://www.rsssf.org/tablesa/arg2-95.html,0.9603
+1994-95,15,chacarita-juniors,,,40,40,42,0.952,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,0.9524
+1994-95,16,douglas-haig-ar-unresolved,34,41,45,120,126,0.952,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,0.9524
+1994-95,17,club-atletico-tucuman,42,45,32,119,126,0.944,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,0.9444
+1994-95,18,central-cordoba-rosario,46,34,39,119,126,0.944,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,0.9444
+1994-95,19,club-atletico-los-andes,,,39,39,42,0.929,,SRC:https://www.rsssf.org/tablesa/arg2-95.html,0.9286
+1994-95,20,deportivo-italiano-buenos-aires,48,36,32,116,126,0.921,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-95.html,0.9206
+1994-95,21,deportivo-laferrere-ar-unresolved,40,39,23,102,126,0.810,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-95.html,0.8095
+1994-95,22,talleres-remedios-de-escalada,41,32,21,94,126,0.746,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-95.html,0.7460

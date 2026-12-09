@@ -1,0 +1,69 @@
+{
+  "batch": "RES-ARG-CLUBRES",
+  "checks": [
+    {
+      "unresolvedId": "huracan-bahia-blanca-ar-unresolved",
+      "clubId": "club-huracan-ingeniero-white",
+      "verdict": "confirmed",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_(Ingeniero_White)",
+          "quote": "En Primera División disputó el Campeonato Nacional 1968 y el Campeonato Nacional 1971."
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+          "quote": "Regional qualifiers row: Huracán | Ingeniero White; Zona B 14th: Huracán (IW)"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+          "quote": "Vélez Sarsfield 11 - 0 Huracán de Ingeniero White (16th of 16, Huracán (IW))"
+        }
+      ],
+      "notes": "All three pages are es Wikipedia (different pages). The RSSSF label 'Huracan (Bahia Blanca)' is not itself checked here; Ingeniero White is a port district of the Bahia Blanca partido (club article)."
+    },
+    {
+      "unresolvedId": "huracan-cnq-ar-unresolved",
+      "clubId": "huracan-corrientes",
+      "verdict": "confirmed (Regional identity); CNQ=Corrientes not printed on any page",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_Corrientes",
+          "quote": "cuando intervino en el Torneo Regional, clasificatorio para los viejos torneos Nacionales (first AFA participation 1968); Torneo Regional seasons listed 1967-1969"
+        },
+        {
+          "url": "https://www.rsssf.org/tablesa/argint68.html",
+          "quote": "Huracán (Corrientes) 1-0 Sarmiento (Chaco); listed under QUALIFIED TO PROMOCIONAL 1968"
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+          "quote": "Under 'Al Promocional': Huracán (Corrientes); lost to Belgrano (Córdoba) 0-2 / 0-1 in final stage Group B"
+        },
+        {
+          "url": "https://www.rsssf.org/tablesa/arg68.html",
+          "quote": "Huracán (CNQ) 14 1 3 10 8 30 5 (Promocional table; no legend, no mention of Corrientes)"
+        }
+      ],
+      "notes": "Huracán (Corrientes) qualified to the 1968 Promocional (never reached the Nacional); the Promocional page prints 'Huracán (CNQ)'. The CNQ=Corrientes link rests on that match of participants; no page states it, and no airport-code inference is used."
+    },
+    {
+      "unresolvedId": "mitre-misiones-ar-unresolved",
+      "clubId": "bartolome-mitre-posadas",
+      "verdict": "confirmed for 1972 identity (Bartolome Mitre of Posadas); one source (partial) for 1970 'Mitre (Misiones)'",
+      "evidence": [
+        {
+          "url": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Bartolom%C3%A9_Mitre_(Posadas)",
+          "quote": "donde fue campeón en 1972 y promovido al Campeonato Nacional.; Participó por primera vez en 1972 y después en 1975.; una entidad deportiva de la ciudad de Posadas, provincia de Misiones, Argentina. Page lists a Torneo Regional 1970 appearance, no detail."
+        },
+        {
+          "url": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+          "quote": "Regional qualifiers row: Bartolomé Mitre, Posadas, 'Posadeña' league; Zona A 12th: Bartolomé Mitre (P)"
+        },
+        {
+          "url": "https://www.rsssf.org/tablesa/argint70.html",
+          "quote": "Lipton (Corrientes) 0-1 Mitre (Misiones); Mitre (Misiones) 0-0 Patronato (Entre Ríos)"
+        }
+      ],
+      "notes": "1970 link: RSSSF prints only 'Mitre (Misiones)'; the club article lists a 1970 Regional appearance without detail. No page states they are the same entry. es Wikipedia Torneo Regional 1970 URL returned 404 (dead, not retried)."
+    }
+  ]
+}

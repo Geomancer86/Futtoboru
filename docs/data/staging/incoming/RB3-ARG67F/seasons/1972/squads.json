@@ -1,0 +1,61 @@
+[
+  {
+    "club": "club-atletico-atlanta",
+    "players": [
+      "hugo-raul-carballo-1865",
+      "miguel-angel-pecoraro-1865",
+      "hector-osvaldo-lopez-1865",
+      "osvaldo-roberto-cortes-1950",
+      "julio-antonio-correa-1945",
+      "santiago-rico-1865",
+      "osvaldo-cerqueiro-1865",
+      "miguel-jesus-1865",
+      "ruben-cano-1951",
+      "alejandro-juan-onnis-1865",
+      "horacio-rene-ibanez-1865",
+      "aldo-fernando-rodriguez-1865",
+      "angel-roberto-ferreyra-1865"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Metropolitano 1972 last round (1 Sep) (RSSSF argentina 1972 page https://www.rsssf.org/tablesa/arg72.html). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "players": [
+      "jose-alberto-perez-1947",
+      "jorge-eduardo-dominichi-1947",
+      "raul-alberto-giustozzi-1865",
+      "osvaldo-perez-1942",
+      "jorge-vazquez-1865",
+      "rene-martin-daulte-1865",
+      "ernesto-mastrangelo-1948",
+      "juan-jose-lopez-1950",
+      "carlos-manuel-morete-1952",
+      "norberto-alonso-1953",
+      "oscar-mas-1946",
+      "carlos-angel-lopez-1952",
+      "nestor-scotta-1948"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Nacional 1972 final (17 Dec) (RSSSF argentina 1972 page https://www.rsssf.org/tablesa/arg72.html). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "players": [
+      "roberto-jorge-dalessandro-1865",
+      "ricardo-nestor-rezza-1865",
+      "antonio-rosl-1944",
+      "ruben-glaria-1948",
+      "roberto-telch-1943",
+      "ramon-heredia-1951",
+      "enrique-chazarreta-1947",
+      "roberto-mario-esposito-1865",
+      "ruben-ayala-1950",
+      "victorio-nicolas-cocco-1946",
+      "jose-sanfilippo-1935",
+      "luciano-figueroa-1865",
+      "agustin-enrique-irusta-1942",
+      "sergio-bismark-villar-1944",
+      "oscar-ortiz-1953"
+    ],
+    "notes": "RB3-ARG67F: men printed in the line-ups of Metropolitano 1972 last round (1 Sep); Nacional 1972 final (17 Dec) (RSSSF argentina 1972 page https://www.rsssf.org/tablesa/arg72.html). Not a full club squad: only the men of these matches (starters and the substitutes named). Slot order is not a position."
+  }
+]

@@ -1,0 +1,380 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2003-08-09,ferro-carril-oeste,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,1,as printed: Cabrera
+2003-08-09,club-atletico-belgrano,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,1,as printed: Torres
+2003-08-09,tiro-federal-rosario,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,1,
+2003-08-09,club-atletico-defensores-de-belgrano,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,1,as printed: Sand
+2003-08-10,club-atletico-union-santa-fe,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,1,"as printed: Brown, Zapata"
+2003-08-10,juventud-antoniana-salta,instituto-atletico-central-cordoba,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,1,"as printed: Silva, Montagna"
+2003-08-11,defensa-y-justicia,gimnasia-y-esgrima-concepcion-del-uruguay,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,1,"as printed: Sánchez, Maldonado"
+2003-10-01,huracan-tres-arroyos-ar-unresolved,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,1,"as printed: Aguirre, García"
+2003-10-01,club-atletico-san-martin-mendoza,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,1,as printed: Abaurre - Pisculichi
+2003-10-08,comision-actividades-infantiles-ar-unresolved,club-el-porvenir,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,1,"as printed: Bustos, López, Bevacqua - Del Río (2)"
+2003-08-14,gimnasia-y-esgrima-de-jujuy,club-atletico-los-andes,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,2,as printed: Gil - González
+2003-08-16,comision-actividades-infantiles-ar-unresolved,club-atletico-union-santa-fe,4,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,2,"as printed: Bevacqua, Cabrera, Cáceres - González (2)"
+2003-08-16,club-almagro,huracan-tres-arroyos-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,2,as printed: Guevara
+2003-08-16,instituto-atletico-central-cordoba,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,2,as printed: Riggio - Salmerón
+2003-08-16,godoy-cruz-antonio-tomba,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,2,
+2003-08-16,club-atletico-huracan,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,2,as printed: Jesús (pen) - Abaurre
+2003-08-17,club-atletico-san-martin-san-juan,defensa-y-justicia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,2,
+2003-08-17,gimnasia-y-esgrima-concepcion-del-uruguay,tiro-federal-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,2,
+2003-08-18,argentinos-juniors,club-atletico-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,2,"as printed: Quinteros (2, 1 pen) - Bezombe (2)"
+2003-10-21,club-el-porvenir,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,2,"as printed: Mellado, Del Río"
+2003-08-21,club-atletico-defensores-de-belgrano,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,3,as printed: Pereyra (pen) - Godoy
+2003-08-21,juventud-antoniana-salta,comision-actividades-infantiles-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,3,"as printed: Medina, Iuvalé"
+2003-08-22,ferro-carril-oeste,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,3,as printed: Grecco - García
+2003-08-23,defensa-y-justicia,godoy-cruz-antonio-tomba,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,3,"as printed: Gigli, Torres"
+2003-08-23,tiro-federal-rosario,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,3,as printed: Guerra (pen) - Schiaparelli
+2003-08-23,club-atletico-union-santa-fe,gimnasia-y-esgrima-de-jujuy,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,3,as printed: Campodónico
+2003-08-24,club-atletico-san-martin-mendoza,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,3,as printed: Sartori (o.g)
+2003-08-24,huracan-tres-arroyos-ar-unresolved,gimnasia-y-esgrima-concepcion-del-uruguay,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,3,as printed: Palacio - Grelak
+2003-08-24,club-atletico-belgrano,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,3,"as printed: Zárate (2), Torres"
+2003-08-25,club-atletico-los-andes,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,3,
+2003-08-28,juventud-antoniana-salta,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,4,as printed: Contreras - Brown
+2003-08-30,comision-actividades-infantiles-ar-unresolved,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,4,"as printed: Asencio, Bevacqua, Ávila"
+2003-08-30,club-el-porvenir,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,4,as printed: Salomone
+2003-08-30,argentinos-juniors,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,4,
+2003-08-30,club-atletico-huracan,club-atletico-los-andes,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,4,
+2003-08-30,godoy-cruz-antonio-tomba,tiro-federal-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,4,"as printed: Gigli - Dueña, Guerra"
+2003-08-30,instituto-atletico-central-cordoba,defensa-y-justicia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,4,as printed: Bustamante
+2003-08-31,club-atletico-san-martin-san-juan,huracan-tres-arroyos-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,4,"as printed: Pérez - García, Malagueño, González"
+2003-08-31,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-san-martin-mendoza,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,4,
+2003-09-01,club-almagro,club-atletico-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,4,as printed: Torres
+2003-09-04,club-atletico-union-santa-fe,argentinos-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,5,"as printed: Bueno, Pereyra - Quinteros, Pisculichi"
+2003-09-06,tiro-federal-rosario,instituto-atletico-central-cordoba,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,5,"as printed: Chávez, Guerra - Raymonda (2), Silva"
+2003-09-07,gimnasia-y-esgrima-de-jujuy,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,5,"as printed: Campodónico (2, 1 pen) - Mantilla"
+2003-09-07,club-atletico-defensores-de-belgrano,comision-actividades-infantiles-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,5,as printed: Asencio
+2003-09-07,ferro-carril-oeste,juventud-antoniana-salta,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,5,
+2003-09-07,defensa-y-justicia,club-el-porvenir,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,5,"as printed: Benítez, Checchia (o.g), Maldonado"
+2003-09-07,club-atletico-los-andes,club-almagro,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,5,"as printed: Gianfelice (3, 1 pen)"
+2003-09-07,club-atletico-san-martin-mendoza,club-atletico-san-martin-san-juan,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,5,"as printed: Iglesias (3), Alaniz - Ochoaizpur"
+2003-09-07,huracan-tres-arroyos-ar-unresolved,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,5,"as printed: Izquierdo, González"
+2003-09-08,club-atletico-belgrano,gimnasia-y-esgrima-concepcion-del-uruguay,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,5,as printed: Llinás (o.g)
+2003-09-26,instituto-atletico-central-cordoba,huracan-tres-arroyos-ar-unresolved,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,6,"as printed: Rodríguez, Moreyra, Raymonda - García (2), Guevara"
+2003-09-27,club-almagro,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,6,as printed: Demus - Demaría
+2003-09-27,ferro-carril-oeste,club-atletico-union-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,6,as printed: Salmerón (pen)
+2003-09-27,comision-actividades-infantiles-ar-unresolved,defensa-y-justicia,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,6,"as printed: Bevacqua, López, Flores Coronel - Sánchez, Sever"
+2003-09-27,club-atletico-huracan,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,6,"as printed: Calabrese, Machín"
+2003-09-28,godoy-cruz-antonio-tomba,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,6,as printed: Martínez - Iglesias
+2003-09-28,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-los-andes,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,6,as printed: Graieb - Godoy
+2003-09-28,club-atletico-san-martin-san-juan,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,6,
+2003-09-29,club-el-porvenir,tiro-federal-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,6,as printed: Mellado - Castella
+2003-09-29,juventud-antoniana-salta,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,6,"as printed: Medina, Cerutti - Pereyra (pen), Mosquera"
+2003-10-02,club-atletico-belgrano,godoy-cruz-antonio-tomba,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,7,as printed: Artime (pen) - Torres (2)
+2003-10-03,club-atletico-defensores-de-belgrano,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,7,
+2003-10-04,tiro-federal-rosario,comision-actividades-infantiles-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,7,"as printed: Paz, Marinelli - López, Bustos"
+2003-10-04,club-atletico-los-andes,club-atletico-san-martin-san-juan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,7,
+2003-10-04,defensa-y-justicia,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,7,"as printed: Villalba, Sánchez"
+2003-10-04,huracan-tres-arroyos-ar-unresolved,club-el-porvenir,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,7,"as printed: González (2), Palacio"
+2003-10-05,club-atletico-union-santa-fe,club-atletico-huracan,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,7,"as printed: Alves (2), Weisheim - Guerra"
+2003-10-05,gimnasia-y-esgrima-de-jujuy,gimnasia-y-esgrima-concepcion-del-uruguay,4,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,7,"as printed: Frangipane, Berza, Castilla, Gómez - Grelak (2), Soler"
+2003-10-05,club-atletico-san-martin-mendoza,instituto-atletico-central-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,7,as printed: Sanchiricco
+2003-10-06,argentinos-juniors,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,7,"as printed: Quinteros, Aguírrez"
+2003-10-09,godoy-cruz-antonio-tomba,club-atletico-los-andes,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,8,
+2003-10-11,club-el-porvenir,club-atletico-san-martin-mendoza,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,8,as printed: Checchia
+2003-10-11,club-atletico-defensores-de-belgrano,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,8,as printed: Sand (2)
+2003-10-11,club-almagro,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,8,as printed: Castano - Yaqué
+2003-10-12,instituto-atletico-central-cordoba,club-atletico-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,8,"as printed: Peralta, Silva, Boyero - Zárate"
+2003-10-12,gimnasia-y-esgrima-concepcion-del-uruguay,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,8,
+2003-10-12,comision-actividades-infantiles-ar-unresolved,huracan-tres-arroyos-ar-unresolved,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,8,"as printed: Cáceres, López, Cabrera, Ávila - García"
+2003-10-12,club-atletico-san-martin-san-juan,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,8,as printed: Ochoaizpur
+2003-10-12,juventud-antoniana-salta,tiro-federal-rosario,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,8,"as printed: Medina, Cerutti - Vacaría, Marinelli"
+2003-10-06,ferro-carril-oeste,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,8,"as printed: Martínez, Salmerón"
+2003-10-16,club-atletico-belgrano,club-el-porvenir,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,9,"as printed: Cobelli, Brusco (pen) - Fernández, Tosi"
+2003-10-18,huracan-tres-arroyos-ar-unresolved,juventud-antoniana-salta,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,9,"as printed: Galván - Cerutti, Gómez"
+2003-10-18,argentinos-juniors,club-atletico-san-martin-san-juan,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,9,"as printed: Gianni, Arce, Bonvín, Núñez, Calabrese"
+2003-10-18,club-atletico-huracan,gimnasia-y-esgrima-concepcion-del-uruguay,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,9,as printed: Yaqué - Graieb
+2003-10-18,tiro-federal-rosario,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,9,as printed: Vaccaría - González
+2003-10-18,club-atletico-los-andes,instituto-atletico-central-cordoba,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,9,"as printed: Godoy, Gianfelice, Carca - Bustamante, Raymonda (2)"
+2003-10-18,club-atletico-union-santa-fe,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,9,"as printed: Desvaux, Cuder, Alves - Castano"
+2003-10-19,club-atletico-san-martin-mendoza,comision-actividades-infantiles-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,9,"as printed: Delfino, Iglesias - Bevacqua (2)"
+2003-10-19,gimnasia-y-esgrima-de-jujuy,godoy-cruz-antonio-tomba,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,9,"as printed: Campodónico, Castilla (2), Frangipane - Torres"
+2003-10-20,defensa-y-justicia,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,9,as printed: Maldonado (2) - Sand
+2003-10-23,club-atletico-san-martin-san-juan,club-atletico-huracan,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,10,"as printed: Ábalos, Villar - Hernández (2), Mina"
+2003-10-24,instituto-atletico-central-cordoba,gimnasia-y-esgrima-de-jujuy,3,4,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,10,"as printed: Silva (2, 1 pen), Montagna - Frangipane (2), Demaría, Campodónico"
+2003-10-25,godoy-cruz-antonio-tomba,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,10,as printed: Gigli - Bonvín
+2003-10-25,comision-actividades-infantiles-ar-unresolved,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,10,as printed: Bevacqua - Desagastizábal
+2003-10-25,defensa-y-justicia,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,10,"as printed: Czornomaz, Villalba"
+2003-10-25,club-atletico-defensores-de-belgrano,tiro-federal-rosario,6,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,10,"as printed: Sánchez (3), Sand (2), Bocchio - Sánchez (o.g), Chitzoff"
+2003-10-25,ferro-carril-oeste,huracan-tres-arroyos-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,10,"as printed: Salmerón, Sekagya"
+2003-10-25,gimnasia-y-esgrima-concepcion-del-uruguay,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,10,as printed: Graieb
+2003-10-26,juventud-antoniana-salta,club-atletico-san-martin-mendoza,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,10,as printed: Bustos
+2003-10-27,club-el-porvenir,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,10,as printed: Zunino (o.g)
+2003-10-30,club-atletico-huracan,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,11,"as printed: Yaqué, Duarte (o.g)"
+2003-10-31,argentinos-juniors,instituto-atletico-central-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,11,"as printed: Machín - Montagna, Riggio"
+2003-10-31,club-atletico-belgrano,juventud-antoniana-salta,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,11,"as printed: Cobelli (2), Bustos, Albornoz"
+2003-11-01,tiro-federal-rosario,defensa-y-justicia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,11,"as printed: García, Marinelli (pen) - Nardi"
+2003-11-01,club-almagro,club-atletico-san-martin-san-juan,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,11,"as printed: Díaz (o.g), Demus, Tonelotto"
+2003-11-01,club-atletico-union-santa-fe,gimnasia-y-esgrima-concepcion-del-uruguay,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,11,"as printed: Pereyra, Yacuzzi"
+2003-11-02,gimnasia-y-esgrima-de-jujuy,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,11,
+2003-11-02,club-atletico-san-martin-mendoza,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,11,"as printed: Abaurre (pen), Alaniz - Décima (pen)"
+2003-11-02,huracan-tres-arroyos-ar-unresolved,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,11,"as printed: Izquierdo, Ledesma"
+2003-11-03,club-atletico-los-andes,comision-actividades-infantiles-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,11,"as printed: Gianfelice (pen), Godoy - López"
+2003-11-06,tiro-federal-rosario,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,12,as printed: Vacaría - Weisheim
+2003-11-07,godoy-cruz-antonio-tomba,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,12,as printed: Miranda - Demus
+2003-11-07,instituto-atletico-central-cordoba,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,12,
+2003-11-07,juventud-antoniana-salta,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,12,as printed: Agotegaray
+2003-11-07,club-atletico-san-martin-san-juan,gimnasia-y-esgrima-concepcion-del-uruguay,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,12,
+2003-11-08,comision-actividades-infantiles-ar-unresolved,gimnasia-y-esgrima-de-jujuy,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,12,"as printed: Bevacqua (2), López, Bustos - Frangipane (pen)"
+2003-11-08,defensa-y-justicia,huracan-tres-arroyos-ar-unresolved,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,12,"as printed: Sánchez, Villalba - Miralles"
+2003-11-08,club-atletico-defensores-de-belgrano,club-atletico-san-martin-mendoza,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,12,"as printed: Sand, Pereyra (2, 1 pen) - Acosta (o.g), Morán, Alaniz"
+2003-11-08,club-el-porvenir,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,12,as printed: Gottardi - Arce
+2003-11-09,ferro-carril-oeste,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,12,"as printed: Grecco, Ramírez - Torres"
+2003-11-11,club-almagro,instituto-atletico-central-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,13,"as printed: Demus, Carrera - Raymonda"
+2003-11-11,argentinos-juniors,comision-actividades-infantiles-ar-unresolved,5,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,13,"as printed: Quinteros (pen), Pisculichi (2), Bonvín, Guaymas (o.g) - López"
+2003-11-11,club-atletico-union-santa-fe,club-atletico-san-martin-san-juan,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,13,"as printed: Alves - Ábalos, Molina, Brignani (pen)"
+2003-11-11,gimnasia-y-esgrima-concepcion-del-uruguay,godoy-cruz-antonio-tomba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,13,as printed: Boujón - López
+2003-11-11,huracan-tres-arroyos-ar-unresolved,tiro-federal-rosario,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,13,"as printed: García (2), Galván (pen) - Morales (2), Vacaría"
+2003-11-11,club-atletico-san-martin-mendoza,defensa-y-justicia,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,13,
+2003-11-12,gimnasia-y-esgrima-de-jujuy,juventud-antoniana-salta,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,13,"as printed: Cerutti (2), Agotegaray"
+2003-11-12,club-atletico-los-andes,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,13,as printed: Fioretto
+2003-11-12,club-atletico-huracan,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,13,as printed: Díaz (o.g)
+2003-11-12,club-atletico-belgrano,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,13,"as printed: Castro, Cobelli - Sand"
+2003-11-16,comision-actividades-infantiles-ar-unresolved,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,14,
+2003-11-16,defensa-y-justicia,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,14,"as printed: Carraro, Sánchez (pen) - Cobelli"
+2003-11-16,club-atletico-defensores-de-belgrano,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,14,"as printed: Sand, Fontana"
+2003-11-16,club-el-porvenir,club-almagro,1,4,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,14,"as printed: Fernández (pen) - Checchia (o.g), Castano (2), Fontana"
+2003-11-16,tiro-federal-rosario,club-atletico-san-martin-mendoza,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,14,as printed: Morán
+2003-11-16,instituto-atletico-central-cordoba,gimnasia-y-esgrima-concepcion-del-uruguay,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,14,"as printed: Silva, Riggio"
+2003-11-16,godoy-cruz-antonio-tomba,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,14,as printed: Torres
+2003-11-16,ferro-carril-oeste,gimnasia-y-esgrima-de-jujuy,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,14,"as printed: Campodónico, Roth"
+2003-11-16,huracan-tres-arroyos-ar-unresolved,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,14,
+2003-11-17,juventud-antoniana-salta,argentinos-juniors,5,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,14,"as printed: Gómez (2), Cerutti (2), Velarde - Bonvin"
+2003-11-20,gimnasia-y-esgrima-concepcion-del-uruguay,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,15,"as printed: Grelak, Saboredo"
+2003-11-22,club-atletico-huracan,juventud-antoniana-salta,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,15,"as printed: Yaqué, Mantilla - Paz (o.g)"
+2003-11-22,club-atletico-union-santa-fe,godoy-cruz-antonio-tomba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,15,
+2003-11-22,club-almagro,comision-actividades-infantiles-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,15,
+2003-11-22,club-atletico-san-martin-mendoza,huracan-tres-arroyos-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,15,as printed: Caiafa
+2003-11-23,club-atletico-los-andes,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,15,"as printed: Gianfelice, Godoy"
+2003-11-23,gimnasia-y-esgrima-de-jujuy,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,15,as printed: Sand
+2003-11-23,club-atletico-belgrano,tiro-federal-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,15,as printed: Pierani
+2003-11-23,club-atletico-san-martin-san-juan,instituto-atletico-central-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,15,"as printed: Ábalos (2), Brignani - Biasotto"
+2003-11-24,argentinos-juniors,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,15,as printed: Calabrese - Salmerón
+2003-11-28,instituto-atletico-central-cordoba,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,16,"as printed: Silva , Montagna"
+2003-11-28,huracan-tres-arroyos-ar-unresolved,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,16,"as printed: García, Palacio"
+2003-11-28,club-atletico-san-martin-mendoza,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,16,as printed: Alaniz - Zapata
+2003-11-28,juventud-antoniana-salta,club-almagro,4,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,16,"as printed: Lovera (pen), J. Gómez, Agotegaray, Silva - Bilbao, Tonelotto (pen), Baigorria"
+2003-11-29,club-atletico-defensores-de-belgrano,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,16,as printed: Sand - Bonvin
+2003-11-29,comision-actividades-infantiles-ar-unresolved,gimnasia-y-esgrima-concepcion-del-uruguay,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,16,as printed: Bevacqua - Grelak
+2003-11-29,club-el-porvenir,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,16,as printed: Sardi - Ábalos (pen)
+2003-11-29,defensa-y-justicia,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,16,as printed: Palavecino - Frangipane
+2003-11-29,ferro-carril-oeste,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,16,as printed: Hernández
+2003-11-29,tiro-federal-rosario,club-atletico-los-andes,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,16,"as printed: Chitzoff, Pierani - Gianfelice, Maisterra"
+2003-12-02,club-almagro,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,17,as printed: Tonelotto (2) - Fioretto
+2003-12-02,club-atletico-los-andes,huracan-tres-arroyos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,17,as printed: Godoy - Palacio
+2003-12-02,club-atletico-huracan,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,17,"as printed: Hernández, Yaqué - Martín, Rivadeneira"
+2003-12-02,club-atletico-san-martin-san-juan,comision-actividades-infantiles-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,17,"as printed: Pérez, Ábalos (pen)"
+2003-12-02,argentinos-juniors,defensa-y-justicia,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,17,"as printed: Calabrese (pen) - Ciavarelli, Nardi"
+2003-12-02,club-atletico-union-santa-fe,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,17,as printed: Díaz - Riggio (pen)
+2003-12-02,gimnasia-y-esgrima-concepcion-del-uruguay,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,17,"as printed: Boujón, Fiorotto"
+2003-12-02,godoy-cruz-antonio-tomba,club-el-porvenir,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,17,"as printed: Díaz, Tosi"
+2003-12-03,club-atletico-belgrano,club-atletico-san-martin-mendoza,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,17,"as printed: Ríos, Cobelli"
+2003-12-06,comision-actividades-infantiles-ar-unresolved,godoy-cruz-antonio-tomba,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,18,"as printed: Bevacqua (2, 1 pen) - Torres, Martínez (2)"
+2003-12-06,club-el-porvenir,instituto-atletico-central-cordoba,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,18,as printed: Silva (2)
+2003-12-06,club-atletico-belgrano,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,18,
+2003-12-06,defensa-y-justicia,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,18,"as printed: Yaqué, Vespa"
+2003-12-06,huracan-tres-arroyos-ar-unresolved,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,18,as printed: García - Frangipane
+2003-12-06,club-atletico-san-martin-mendoza,club-atletico-los-andes,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,18,as printed: Puertas
+2003-12-06,ferro-carril-oeste,gimnasia-y-esgrima-concepcion-del-uruguay,8,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,18,"as printed: Lagorio (4), Grecco, Ramírez (pen), Sekagya"
+2003-12-06,tiro-federal-rosario,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,18,"as printed: Pierani, González"
+2003-12-07,juventud-antoniana-salta,club-atletico-san-martin-san-juan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,18,"as printed: Agotegaray, J. Gómez - Pedrol"
+2003-12-08,club-atletico-defensores-de-belgrano,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,18,as printed: Sand (pen) - Castano
+2003-12-11,club-atletico-huracan,tiro-federal-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,19,as printed: Yaqué - González
+2003-12-13,club-atletico-los-andes,club-atletico-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,19,as printed: Cobelli
+2003-12-13,club-almagro,defensa-y-justicia,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,19,"as printed: Tonelotto (2), Demus - Carraro"
+2003-12-13,club-atletico-union-santa-fe,club-el-porvenir,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,19,"as printed: González, Alves - Gottardi"
+2003-12-13,godoy-cruz-antonio-tomba,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,19,"as printed: López, Torres"
+2003-12-13,instituto-atletico-central-cordoba,comision-actividades-infantiles-ar-unresolved,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,19,"as printed: Raymonda (pen), Riggio (pen)"
+2003-12-13,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-defensores-de-belgrano,0,4,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,19,"as printed: Oyola, Sand, Martín, Vilariño"
+2003-12-13,gimnasia-y-esgrima-de-jujuy,club-atletico-san-martin-mendoza,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,19,as printed: Félix Morán
+2003-12-14,club-atletico-san-martin-san-juan,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,19,"as printed: Pérez, González (o.g) - Barrionuevo"
+2003-12-15,argentinos-juniors,huracan-tres-arroyos-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,apertura,19,"as printed: Bonvín (2) - Palacio, García"
+2004-01-29,instituto-atletico-central-cordoba,juventud-antoniana-salta,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,1,as printed: Cerutti
+2004-01-30,gimnasia-y-esgrima-de-jujuy,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,1,"as printed: Balvorín - Meta, Torres (pen)"
+2004-01-31,club-atletico-los-andes,club-atletico-union-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,1,as printed: Cabrera
+2004-01-31,club-el-porvenir,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,1,as printed: Bustos
+2004-01-31,godoy-cruz-antonio-tomba,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,1,"as printed: Martínez (2), Pozo (pen) - Fioretto"
+2004-01-31,argentinos-juniors,club-atletico-san-martin-mendoza,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,1,"as printed: Bonvín, Quinteros - Biaggio"
+2004-02-01,club-almagro,tiro-federal-rosario,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,1,"as printed: Gallardo, Filosa, Tonelotto"
+2004-02-01,club-atletico-san-martin-san-juan,club-atletico-defensores-de-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,1,as printed: Pérez - Martín
+2004-02-01,gimnasia-y-esgrima-concepcion-del-uruguay,defensa-y-justicia,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,1,"as printed: González (pen), Marczuk - Villalba"
+2004-02-02,club-atletico-huracan,huracan-tres-arroyos-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,1,"as printed: Alonso, Hernández, Fernández - Gómez"
+2004-02-05,ferro-carril-oeste,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,2,as printed: Lagorio
+2004-02-07,tiro-federal-rosario,gimnasia-y-esgrima-concepcion-del-uruguay,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,2,"as printed: Pierani (2), Vacaría - Saboredo"
+2004-02-07,club-atletico-defensores-de-belgrano,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,2,"as printed: Aquino, Gómez Barroche"
+2004-02-07,defensa-y-justicia,club-atletico-san-martin-san-juan,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,2,as printed: Saccone (2)
+2004-02-07,club-atletico-los-andes,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,2,as printed: Cabrera - Castilla
+2004-02-07,club-atletico-union-santa-fe,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,2,as printed: Antuña
+2004-02-07,club-atletico-belgrano,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,2,
+2004-02-08,juventud-antoniana-salta,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,2,as printed: Galleguillo
+2004-02-08,huracan-tres-arroyos-ar-unresolved,club-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,2,as printed: González (2) - Tonelotto
+2004-02-09,club-atletico-san-martin-mendoza,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,2,as printed: Fernández - Juárez
+2004-02-12,godoy-cruz-antonio-tomba,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,3,as printed: Martínez - Czornomaz
+2004-02-13,instituto-atletico-central-cordoba,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,3,"as printed: Boyero, Riggio - Martín"
+2004-02-13,gimnasia-y-esgrima-de-jujuy,club-atletico-union-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,3,"as printed: Balvorín, Castilla - Pereyra, Zapata"
+2004-02-13,club-atletico-san-martin-san-juan,tiro-federal-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,3,as printed: Casado
+2004-02-14,club-atletico-huracan,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,3,
+2004-02-14,argentinos-juniors,club-atletico-los-andes,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,3,as printed: Goznález
+2004-02-14,comision-actividades-infantiles-ar-unresolved,juventud-antoniana-salta,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,3,"as printed: Villegas, Bevacqua (2), Cácerez, Cabrera"
+2004-02-14,club-el-porvenir,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,3,"as printed: Zunino, Torres, Bustos"
+2004-02-15,gimnasia-y-esgrima-concepcion-del-uruguay,huracan-tres-arroyos-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,3,
+2004-02-16,club-almagro,club-atletico-san-martin-mendoza,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,3,"as printed: Carrera, Filosa, Tonelotto"
+2004-02-19,gimnasia-y-esgrima-de-jujuy,argentinos-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,4,"as printed: Castilla - Quinteros (pen), Bonvin"
+2004-02-21,club-atletico-los-andes,club-atletico-huracan,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,4,"as printed: Gianfelice, Bressán, Caballero - Fernández, Hernández, Manrique"
+2004-02-21,tiro-federal-rosario,godoy-cruz-antonio-tomba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,4,
+2004-02-21,club-atletico-defensores-de-belgrano,club-el-porvenir,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,4,as printed: Santo
+2004-02-21,ferro-carril-oeste,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,4,as printed: Lagorio
+2004-02-21,club-atletico-union-santa-fe,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,4,as printed: Weisheim
+2004-02-22,club-atletico-belgrano,club-almagro,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,4,"as printed: Cobelli (2), Torres, Ríos"
+2004-02-22,club-atletico-san-martin-mendoza,gimnasia-y-esgrima-concepcion-del-uruguay,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,4,"as printed: Iglesias, Alaniz"
+2004-02-22,huracan-tres-arroyos-ar-unresolved,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,4,as printed: Izquierdo - Brignani
+2004-02-23,defensa-y-justicia,instituto-atletico-central-cordoba,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,4,"as printed: Boyero, Leva"
+2004-02-26,juventud-antoniana-salta,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,5,"as printed: Ramírez, Lagorio"
+2004-02-27,club-atletico-san-martin-san-juan,club-atletico-san-martin-mendoza,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,5,as printed: Pérez
+2004-02-27,godoy-cruz-antonio-tomba,huracan-tres-arroyos-ar-unresolved,1,4,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,5,as printed: Duarte - González (4)
+2004-02-28,club-el-porvenir,defensa-y-justicia,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,5,"as printed: Gottardi, Tosi, Bustos, Martens"
+2004-02-28,club-almagro,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,5,"as printed: Castano, Figueroa"
+2004-02-28,club-atletico-huracan,gimnasia-y-esgrima-de-jujuy,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,5,"as printed: Alonso, Hernández, Argüello (pen)"
+2004-02-28,argentinos-juniors,club-atletico-union-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,5,"as printed: Quinteros, Calabrese, Gianni - Valli"
+2004-02-28,instituto-atletico-central-cordoba,tiro-federal-rosario,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,5,"as printed: Peralta, Leva"
+2004-03-01,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,5,"as printed: Saboredo (pen) - Cobelli, Cravero"
+2004-03-02,comision-actividades-infantiles-ar-unresolved,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,5,"as printed: Cáceres, Rodríguez"
+2004-03-04,club-atletico-union-santa-fe,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,6,as printed: Valli
+2004-03-04,huracan-tres-arroyos-ar-unresolved,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,6,[García (2)
+2004-03-05,gimnasia-y-esgrima-de-jujuy,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,6,
+2004-03-06,club-atletico-los-andes,gimnasia-y-esgrima-concepcion-del-uruguay,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,6,"as printed: González, Paruolo - Jeandet, Marczuk"
+2004-03-06,defensa-y-justicia,comision-actividades-infantiles-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,6,"as printed: Zuleta - Severini, Villegas"
+2004-03-06,argentinos-juniors,club-atletico-huracan,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,6,"as printed: Bonvin, Pisculichi (2), De Muner"
+2004-03-06,tiro-federal-rosario,club-el-porvenir,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,6,"as printed: Gareca, Vacaría - Fernández"
+2004-03-07,club-atletico-belgrano,club-atletico-san-martin-san-juan,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,6,"as printed: Zárate, Ávalos - Brignani (2)"
+2004-03-07,club-atletico-san-martin-mendoza,godoy-cruz-antonio-tomba,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,6,"as printed: Gigli, Giarrizo"
+2004-03-08,club-atletico-defensores-de-belgrano,juventud-antoniana-salta,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,6,"as printed: Martini, Contreras (o.g) - Gómez"
+2004-03-11,club-el-porvenir,huracan-tres-arroyos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,7,as printed: Gottardi - García
+2004-03-12,club-atletico-san-martin-san-juan,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,7,as printed: Fullana (2)
+2004-03-13,comision-actividades-infantiles-ar-unresolved,tiro-federal-rosario,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,7,"as printed: Bevacqua (pen), Asencio - Gareca (2)"
+2004-03-13,club-atletico-huracan,club-atletico-union-santa-fe,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,7,"as printed: Monsalvo - Weisheim, Pereyra (2)"
+2004-03-13,ferro-carril-oeste,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,7,"as printed: Barrionuevo, Lagorio - Sánchez"
+2004-03-13,club-almagro,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,7,as printed: Pisculichi
+2004-03-13,godoy-cruz-antonio-tomba,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,7,as printed: Huertas - Cobelli
+2004-03-14,juventud-antoniana-salta,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,7,as printed: Rodríguez - Saccone
+2004-03-14,gimnasia-y-esgrima-concepcion-del-uruguay,gimnasia-y-esgrima-de-jujuy,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,7,"as printed: L. González, R. González (pen), Jeandet. Fonseca"
+2004-03-15,instituto-atletico-central-cordoba,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,7,as printed: Boyero - Iglesias
+2004-03-18,club-atletico-huracan,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,8,as printed: Juárez - Castano
+2004-03-19,huracan-tres-arroyos-ar-unresolved,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,8,as printed: I. Dragojevich
+2004-03-20,tiro-federal-rosario,juventud-antoniana-salta,5,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,8,"as printed: García, Vacaría, Gareca, González, Marinelli"
+2004-03-20,club-atletico-los-andes,godoy-cruz-antonio-tomba,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,8,"as printed: Caballero (3) - Torres (2, 2 pen), Miranda"
+2004-03-20,defensa-y-justicia,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,8,as printed: Zuleta - Barrionuevo
+2004-03-20,argentinos-juniors,gimnasia-y-esgrima-concepcion-del-uruguay,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,8,as printed: Bonvin (2)
+2004-03-20,club-atletico-belgrano,instituto-atletico-central-cordoba,0,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,8,"as printed: Peralta, Raymonda, Riggio (pen)"
+2004-03-21,gimnasia-y-esgrima-de-jujuy,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,8,as printed: Frangipane
+2004-03-21,club-atletico-san-martin-mendoza,club-el-porvenir,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,8,"as printed: Abaurre (pen) - Bustos, Tosi, Zunino"
+2004-03-22,club-atletico-union-santa-fe,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,8,"as printed: Guerra, Antuña - Martín (2)"
+2004-03-25,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-huracan,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,9,"as printed: González - Juárez, Vespa, Yaqué"
+2004-03-27,comision-actividades-infantiles-ar-unresolved,club-atletico-san-martin-mendoza,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,9,"as printed: Bustos, Villegas"
+2004-03-27,club-almagro,club-atletico-union-santa-fe,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,9,"as printed: Carrera, Tonelotto (2), Figueroa - Pereyra"
+2004-03-27,godoy-cruz-antonio-tomba,gimnasia-y-esgrima-de-jujuy,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,9,"as printed: Torres (2, 1 pen), Miranda - Villalba"
+2004-03-28,ferro-carril-oeste,tiro-federal-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,9,as printed: Paz
+2004-03-28,club-atletico-defensores-de-belgrano,defensa-y-justicia,3,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,9,"as printed: Martín, Fontana, Cochas - Arébalo, Saccone, Palavecino (pen)"
+2004-03-28,instituto-atletico-central-cordoba,club-atletico-los-andes,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,9,as printed: Peralta - Puertas
+2004-03-28,juventud-antoniana-salta,huracan-tres-arroyos-ar-unresolved,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,9,"as printed: Gómez, Cerutti - Izquierdo (2)"
+2004-03-28,club-atletico-san-martin-san-juan,argentinos-juniors,2,4,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,9,"as printed: Brignani, U. Pérez - Quinteros (2, 1 pen), Bonvin, D. Pérez"
+2004-03-29,club-el-porvenir,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,9,"as printed: Zunino, Checchia - Cobelli"
+2004-04-01,huracan-tres-arroyos-ar-unresolved,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,10,as printed: Juárez - Castano
+2004-04-02,club-atletico-san-martin-mendoza,juventud-antoniana-salta,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,10,as printed: Abaurre - Agotegaray
+2004-04-03,tiro-federal-rosario,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,10,"as printed: Vacaría, Gareca"
+2004-04-03,argentinos-juniors,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,10,as printed: Duarte
+2004-04-03,club-atletico-huracan,club-atletico-san-martin-san-juan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,10,as printed: Milano - Ábalos
+2004-04-03,club-almagro,gimnasia-y-esgrima-concepcion-del-uruguay,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,10,"as printed: Tonelotto (2), Demus - González"
+2004-04-04,club-atletico-los-andes,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,10,as printed: Gianfelice - Zalazar
+2004-04-04,gimnasia-y-esgrima-de-jujuy,instituto-atletico-central-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,10,"as printed: Gil, Roth, Castilla - Silva"
+2004-04-04,club-atletico-belgrano,comision-actividades-infantiles-ar-unresolved,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,10,as printed: Torres
+2004-04-05,club-atletico-union-santa-fe,defensa-y-justicia,4,5,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,10,"as printed: Alves (2), Weisheim (2) - Nardi, Ciavarelli, Saccone, Zuleta, Sánchez (pen)"
+2004-04-08,instituto-atletico-central-cordoba,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,11,"as printed: Arce, Bonvin"
+2004-04-10,comision-actividades-infantiles-ar-unresolved,club-atletico-los-andes,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,11,"as printed: Galarza, Bevacqua, Rodríguez - Gianfelice"
+2004-04-10,club-el-porvenir,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,11,"as printed: Sardi (pen), Díaz"
+2004-04-10,defensa-y-justicia,tiro-federal-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,11,as printed: Vacaría
+2004-04-10,club-atletico-defensores-de-belgrano,huracan-tres-arroyos-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,11,as printed: Martín - Miralles
+2004-04-10,ferro-carril-oeste,club-atletico-san-martin-mendoza,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,11,"as printed: Décima (pen), Grecco - Giampietri"
+2004-04-11,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,11,"as printed: Yacuzzi, Graieb"
+2004-04-11,juventud-antoniana-salta,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,11,as printed: Velarde - Cravero
+2004-04-11,club-atletico-san-martin-san-juan,club-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,11,"as printed: Baigorria, Tonelotto"
+2004-03-29,godoy-cruz-antonio-tomba,club-atletico-huracan,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,11,"as printed: Giarrizo, Miranda, Duarte - Yaqué (2)"
+2004-04-15,huracan-tres-arroyos-ar-unresolved,defensa-y-justicia,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,12,as printed: García - Villalba
+2004-04-17,club-atletico-los-andes,juventud-antoniana-salta,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,12,as printed: Pieters (pen)
+2004-04-17,club-atletico-union-santa-fe,tiro-federal-rosario,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,12,"as printed: Vacaría, Gareca"
+2004-04-17,argentinos-juniors,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,12,as printed: Bonvin
+2004-04-17,club-atletico-huracan,instituto-atletico-central-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,12,"as printed: Argüello (pen), Hernández"
+2004-04-18,club-atletico-san-martin-mendoza,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,12,as printed: Abaurre
+2004-04-18,gimnasia-y-esgrima-de-jujuy,comision-actividades-infantiles-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,12,"as printed: Gil, Balvorín (2)"
+2004-04-18,club-atletico-belgrano,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,12,as printed: Ramírez
+2004-04-18,gimnasia-y-esgrima-concepcion-del-uruguay,club-atletico-san-martin-san-juan,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,12,"as printed: Yacuzzi - Brignani, Pérez"
+2004-04-19,club-almagro,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,12,"as printed: Tonelotto (2, 1 pen)"
+2004-04-22,club-el-porvenir,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,13,"as printed: Sardi (pen), Argüello (o.g) - Argüello (pen)"
+2004-04-23,club-atletico-san-martin-san-juan,club-atletico-union-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,13,"as printed: Pérez (2) - Pereyra, García"
+2004-04-24,comision-actividades-infantiles-ar-unresolved,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,13,"as printed: Arce, Quinteros"
+2004-04-24,defensa-y-justicia,club-atletico-san-martin-mendoza,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,13,as printed: Sánchez
+2004-04-24,tiro-federal-rosario,huracan-tres-arroyos-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,13,as printed: Natalicchio
+2004-04-24,ferro-carril-oeste,club-atletico-los-andes,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,13,
+2004-04-24,godoy-cruz-antonio-tomba,gimnasia-y-esgrima-concepcion-del-uruguay,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,13,"as printed: Azoge (o.g), Miranda - Azoge"
+2004-04-25,juventud-antoniana-salta,gimnasia-y-esgrima-de-jujuy,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,13,as printed: Velázquez (2) - Frangipane (2)
+2004-04-25,instituto-atletico-central-cordoba,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,13,"as printed: Riggio (2), Raymonda - Demus"
+2004-04-26,club-atletico-defensores-de-belgrano,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,13,as printed: Bocchio
+2004-04-30,club-atletico-huracan,comision-actividades-infantiles-ar-unresolved,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,14,"as printed: Milano - Severini, Cabrera (2)"
+2004-04-30,club-atletico-union-santa-fe,huracan-tres-arroyos-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,14,"as printed: Zapata - García, Izquierdo"
+2004-04-30,argentinos-juniors,juventud-antoniana-salta,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,14,as printed: L. Biglia - Lovera
+2004-04-30,club-almagro,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,14,as printed: Tonelotto - Mellado
+2004-04-30,club-atletico-belgrano,defensa-y-justicia,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,14,"as printed: Brusco (pen), Cravero, Artime - Zuleta"
+2004-04-30,gimnasia-y-esgrima-concepcion-del-uruguay,instituto-atletico-central-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,14,as printed: González (2) - Leva
+2004-05-02,club-atletico-san-martin-san-juan,godoy-cruz-antonio-tomba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,14,as printed: Casado
+2004-05-02,gimnasia-y-esgrima-de-jujuy,ferro-carril-oeste,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,14,"as printed: Frangipane (pen), Balvorín, Villalba, Gil"
+2004-05-02,club-atletico-san-martin-mendoza,tiro-federal-rosario,2,4,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,14,"as printed: Giampietri, Negri - González, Gareca (2), Chitzoff"
+2004-05-03,club-atletico-los-andes,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,14,"as printed: Bressán, Gianfelice"
+2004-05-06,club-el-porvenir,gimnasia-y-esgrima-concepcion-del-uruguay,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,15,"[Martens, Zalazar, Gottardi - Jeandet"
+2004-05-08,godoy-cruz-antonio-tomba,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,15,as printed: Torres - Pereyra
+2004-05-08,instituto-atletico-central-cordoba,club-atletico-san-martin-san-juan,1,3,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,15,"as printed: Raymonda - Pérez (2, 2 pen), Casado"
+2004-05-08,comision-actividades-infantiles-ar-unresolved,club-almagro,1,4,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,15,"as printed: Bevacqua - Sparapani, Carrera (2), Filosa"
+2004-05-08,juventud-antoniana-salta,club-atletico-huracan,2,4,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,15,"as printed: Biagioni, Marín - Milano, Juárez, Padra (2)"
+2004-05-08,defensa-y-justicia,club-atletico-los-andes,4,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,15,"as printed: Saccone (2), Nardi, Zuleta - Gianfelice"
+2004-05-08,huracan-tres-arroyos-ar-unresolved,club-atletico-san-martin-mendoza,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,15,as printed: Miralles - Giampietri
+2004-05-08,club-atletico-defensores-de-belgrano,gimnasia-y-esgrima-de-jujuy,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,15,"as printed: Oyola, Valderrama, Martín"
+2004-05-08,ferro-carril-oeste,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,15,"as printed: Lagorio, Ramírez (2)"
+2004-05-03,tiro-federal-rosario,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,15,as printed: Gareca
+2004-05-13,godoy-cruz-antonio-tomba,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,16,as printed: Miranda
+2004-05-15,gimnasia-y-esgrima-de-jujuy,defensa-y-justicia,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,16,"as printed: Gil, Frangipane"
+2004-05-15,club-atletico-los-andes,tiro-federal-rosario,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,16,"as printed: Gianfelice (2), Pieters (pen) - Pierani"
+2004-05-15,club-atletico-union-santa-fe,club-atletico-san-martin-mendoza,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,16,"as printed: Mosset, Peirotti, Pereyra (pen) - Giampietri (pen)"
+2004-05-15,club-almagro,juventud-antoniana-salta,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,16,"as printed: Sparapani, Carrera"
+2004-05-15,club-atletico-san-martin-san-juan,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,16,"as printed: Pacheco, Ábalos"
+2004-05-15,gimnasia-y-esgrima-concepcion-del-uruguay,comision-actividades-infantiles-ar-unresolved,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,16,as printed: González - Cabrera
+2004-05-15,club-atletico-huracan,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,16,as printed: Argüello (pen)
+2004-05-15,argentinos-juniors,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,16,as printed: Quinteros
+2004-05-16,club-atletico-belgrano,huracan-tres-arroyos-ar-unresolved,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,16,
+2004-05-20,club-el-porvenir,godoy-cruz-antonio-tomba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,17,as printed: Giménez
+2004-05-22,instituto-atletico-central-cordoba,club-atletico-union-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,17,as printed: Silva (3) - Real
+2004-05-22,juventud-antoniana-salta,gimnasia-y-esgrima-concepcion-del-uruguay,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,17,"as printed: Medina (2) - Saboredo, Verón"
+2004-05-22,comision-actividades-infantiles-ar-unresolved,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,17,as printed: Peña
+2004-05-22,huracan-tres-arroyos-ar-unresolved,club-atletico-los-andes,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,17,as printed: García
+2004-05-22,tiro-federal-rosario,gimnasia-y-esgrima-de-jujuy,3,4,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,17,"as printed: Chitzoff (2, 1 pen), Gareca - Villalba (2), Gil, Matana"
+2004-05-22,club-atletico-defensores-de-belgrano,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,17,as printed: Vilariño - Hernández
+2004-05-22,defensa-y-justicia,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,17,"as printed: Benítez (pen), Dorrego - Barroso"
+2004-05-22,ferro-carril-oeste,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,17,"as printed: Caffa, Lagorio - Castano"
+2004-05-24,club-atletico-san-martin-mendoza,club-atletico-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,17,as printed: Cravero
+2004-05-27,club-atletico-huracan,defensa-y-justicia,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,18,"as printed: Hernández, Milano - Sánchez, Zuleta"
+2004-05-30,club-almagro,club-atletico-defensores-de-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,18,"as printed: Castano, Tonelotto, Carrera - Molina"
+2004-05-30,club-atletico-los-andes,club-atletico-san-martin-mendoza,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,18,"as printed: Caballero, Carca - Alaniz"
+2004-05-30,club-atletico-union-santa-fe,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,18,
+2004-05-30,club-atletico-san-martin-san-juan,juventud-antoniana-salta,0,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,18,"as printed: Agotegaray, Gómez"
+2004-05-30,instituto-atletico-central-cordoba,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,18,as printed: Riggio - Zalazar
+2004-05-30,godoy-cruz-antonio-tomba,comision-actividades-infantiles-ar-unresolved,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,18,"as printed: Vezzani, Miranda, Giménez - Villegas"
+2004-05-30,gimnasia-y-esgrima-concepcion-del-uruguay,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,18,as printed: Fiorotto (2) - Doelvers
+2004-05-30,argentinos-juniors,tiro-federal-rosario,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,18,"as printed: Oberman, L. Biglia - Gareca, Romano"
+2004-05-31,gimnasia-y-esgrima-de-jujuy,huracan-tres-arroyos-ar-unresolved,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,18,"as printed: Frangipane - Galván, González"
+2004-06-05,huracan-tres-arroyos-ar-unresolved,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,19,"as printed: García (2), Izquierdo"
+2004-06-05,club-atletico-defensores-de-belgrano,gimnasia-y-esgrima-concepcion-del-uruguay,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,19,"as printed: Valderrama, Martín - Rodríguez"
+2004-06-05,club-atletico-san-martin-mendoza,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,19,"as printed: Pizarro, Arce"
+2004-06-05,club-atletico-belgrano,club-atletico-los-andes,4,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,19,"as printed: Ríos, Artime, Meta, Arriola"
+2004-06-05,juventud-antoniana-salta,godoy-cruz-antonio-tomba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,19,
+2004-06-05,club-el-porvenir,club-atletico-union-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,19,as printed: Torres
+2004-06-05,comision-actividades-infantiles-ar-unresolved,instituto-atletico-central-cordoba,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,19,as printed: Bustamante
+2004-06-05,tiro-federal-rosario,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,19,as printed: Hernández
+2004-06-05,defensa-y-justicia,club-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,19,as printed: Sánchez - Demus (2)
+2004-06-07,ferro-carril-oeste,club-atletico-san-martin-san-juan,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,,clausura,19,"as printed: Lagorio (2), Verón"

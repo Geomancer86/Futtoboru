@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1990-91,1,newells-old-boys,19,11,6,2,30,13,28,printed note: Championship Playoff,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,2,river-plate-buenos-aires,19,11,4,4,29,13,26,printed note: to Liguilla Pre-Libertadores,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,3,velez-sarsfield,19,8,8,3,27,18,24,printed note: to Liguilla Pre-Libertadores,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,4,argentinos-juniors,19,9,5,5,25,17,23,printed note: to Liguilla Pre-Libertadores,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,5,rosario-central,19,9,5,5,26,21,23,,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,6,ferro-carril-oeste,19,7,9,3,19,16,23,,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,7,estudiantes-la-plata,19,6,8,5,17,17,20,,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,8,boca-juniors,19,6,7,6,18,16,19,the 19/18 points marked * include the 0-1 charged to both teams in Boca Juniors 0-1 San Lorenzo (round 18),SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,9,club-atletico-huracan,19,5,9,5,20,19,19,,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,10,club-atletico-independiente,19,6,6,7,21,22,18,page inconsistency kept as printed: re-sum from the printed results gives aD 1 (printed 2),SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,11,san-lorenzo-de-almagro,19,4,10,5,15,18,18,the 19/18 points marked * include the 0-1 charged to both teams in Boca Juniors 0-1 San Lorenzo (round 18),SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,12,talleres-cordoba,19,7,4,9,23,27,18,page inconsistency kept as printed: re-sum from the printed results gives L 8 (printed 9),SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,13,racing-club-avellaneda,19,2,13,4,19,21,17,,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,14,gimnasia-y-esgrima-la-plata,19,2,12,5,15,20,16,,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,15,platense,19,5,6,8,16,22,16,,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,16,chaco-for-ever,19,6,4,9,19,28,16,,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,17,deportivo-mandiyu,19,4,7,8,17,21,15,,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,18,deportivo-espanol-buenos-aires,19,4,6,9,18,24,14,,SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,19,club-atletico-union-santa-fe,19,4,5,9,21,28,13,"page inconsistency kept as printed: re-sum from the printed results gives D 6 (printed 5), P 14 (printed 13)",SRC:https://www.rsssf.org/tablesa/arg91.html
+1990-91,20,club-atletico-lanus,19,3,5,11,11,27,11,,SRC:https://www.rsssf.org/tablesa/arg91.html

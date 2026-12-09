@@ -1,0 +1,18 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2021,1,club-atletico-tigre,32,17,9,6,50,25,60,Championship final,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,2,quilmes-club,32,17,8,7,45,31,59,Reducido tournament,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,3,club-almirante-brown,32,17,8,7,41,33,59,Reducido tournament,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,4,club-atletico-san-martin-tucuman,32,15,12,5,34,18,57,Reducido tournament,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,5,club-agropecuario-argentino,32,15,8,9,36,26,53,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,6,club-atletico-belgrano,32,15,7,10,35,24,52,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,7,gimnasia-y-esgrima-de-mendoza,32,11,11,10,34,35,44,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,8,club-atletico-alvarado,32,12,6,14,32,30,42,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,9,club-atletico-temperley,32,10,11,11,29,34,41,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,10,club-atletico-atlanta,32,9,12,11,27,34,39,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,11,estudiantes-buenos-aires,32,8,14,10,29,28,38,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,12,club-atletico-mitre-santiago-del-estero,32,9,10,13,38,45,37,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,13,club-deportivo-maipu,32,10,6,16,27,38,36,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,14,estudiantes-de-rio-cuarto,32,5,19,8,23,26,34,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,15,deportivo-riestra,32,9,7,16,30,36,34,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,16,chacarita-juniors,32,6,9,17,29,50,27,,SRC:https://www.rsssf.org/tablesa/arg2021.html
+2021,17,nueva-chicago,32,4,9,19,23,49,21,,SRC:https://www.rsssf.org/tablesa/arg2021.html

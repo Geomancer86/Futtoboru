@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1993-94,1,river-plate-buenos-aires,19,9,6,4,29,17,24,printed note: Champion,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,2,velez-sarsfield,19,8,7,4,19,14,23,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,3,racing-club-avellaneda,19,8,7,4,23,20,23,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,4,boca-juniors,19,8,6,5,25,12,22,"printed home/away split (home 7-1-1, away 1-5-4) does not re-sum from the results (home 7-2-1, away 1-4-4); totals agree; kept as printed",SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,5,club-atletico-independiente,19,7,8,4,27,20,22,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,6,club-atletico-lanus,19,6,10,3,23,18,22,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,7,gimnasia-y-esgrima-la-plata,19,6,9,4,21,15,21,"printed home/away split (home 5-4-1, away 1-5-3) does not re-sum from the results (home 5-3-1, away 1-6-3; the Boca Juniors 1-1 Gimnasia match of round 19 is listed with Boca as home); totals agree; kept as printed",SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,8,san-lorenzo-de-almagro,19,8,5,6,23,20,21,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,9,banfield-athletic-club,19,6,8,5,20,17,20,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,10,ferro-carril-oeste,19,4,11,4,17,20,19,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,11,argentinos-juniors,19,4,10,5,23,20,18,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,12,club-atletico-huracan,19,5,8,6,22,23,18,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,13,deportivo-mandiyu,19,5,7,7,25,24,17,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,14,platense,19,4,9,6,22,24,17,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,15,newells-old-boys,19,4,9,6,16,22,17,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,16,club-de-gimnasia-y-tiro,19,5,6,8,16,25,16,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,17,club-atletico-belgrano,19,4,8,7,18,30,16,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,18,rosario-central,19,2,11,6,15,24,15,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,19,deportivo-espanol-buenos-aires,19,3,9,7,8,20,15,,SRC:https://www.rsssf.org/tablesa/arg94.html
+1993-94,20,estudiantes-la-plata,19,3,8,8,16,23,14,,SRC:https://www.rsssf.org/tablesa/arg94.html

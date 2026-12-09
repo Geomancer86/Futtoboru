@@ -1,0 +1,17 @@
+season,pos,club_id,pts_1991-92,pts_1992-93,pts_1993-94,pts_total,matches_played,average,status,source,average_computed
+1993-94,1,deportivo-riestra,47,34,44,125,98,1.276,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,1.2755
+1993-94,2,san-martin-de-burzaco-ar-unresolved,47,38,40,125,98,1.276,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,1.2755
+1993-94,3,puerto-nuevo-ar-unresolved,43,34,44,121,98,1.235,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,1.2347
+1993-94,4,victoriano-arenas-1965,,,36,36,30,1.200,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,1.2000
+1993-94,5,canuelas-ar-unresolved,31,32,48,111,98,1.133,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,1.1327
+1993-94,6,central-ballester-ar-unresolved,43,39,26,108,98,1.102,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,1.1020
+1993-94,7,club-atletico-acassuso,29,42,33,104,98,1.061,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,1.0612
+1993-94,8,centro-espanol-villa-sarmiento-1965,35,25,29,89,98,0.908,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,0.9082
+1993-94,9,yupanqui-ar-unresolved,34,28,23,85,98,0.878,"printed average 0,878, 85/98 = 0.8673",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,0.8673
+1993-94,10,muniz-ar-unresolved,,34,17,51,60,0.850,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,0.8500
+1993-94,11,general-lamadrid-1965,21,31,31,83,98,0.847,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,0.8469
+1993-94,12,fenix-buenos-aires-1965,,,23,23,30,0.767,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,0.7667
+1993-94,13,jj-urquiza-1965,27,21,26,74,98,0.755,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,0.7551
+1993-94,14,sacachispas-1965,29,16,28,73,98,0.745,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,0.7449
+1993-94,15,lugano-ar-unresolved,,,21,21,30,0.700,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,0.7000
+1993-94,16,ferrocarril-urquiza-ar-unresolved,,,11,11,30,0.367,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_1993-94,0.3667

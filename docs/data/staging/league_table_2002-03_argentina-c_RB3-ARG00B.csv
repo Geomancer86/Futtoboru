@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2002-03,1,club-atletico-colegiales-argentina,34,18,8,8,56,26,62,Championship Playoff; re-sum from printed results differs (G W D L GF GA P): 34-18-8-8-55-26-62; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,2,villa-dalmine,34,18,8,8,51,35,62,Championship Playoff,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,3,argentino-de-merlo-ar-unresolved,34,14,11,9,45,38,53,Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,4,villa-san-carlos-ar-unresolved,34,14,8,12,47,42,50,Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,5,sportivo-dock-sud,34,14,7,13,45,38,49,Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,6,barracas-central,34,13,10,11,47,41,49,Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,7,club-atletico-acassuso,34,12,13,9,48,44,49,Promotion Playoff; re-sum from printed results differs (G W D L GF GA P): 34-12-13-9-49-44-49; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,8,comunicaciones-buenos-aires-1965,34,11,15,8,45,34,48,Promotion Playoff,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,9,general-lamadrid-1965,34,12,11,11,44,45,47,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,10,excursionistas-buenos-aires,34,11,13,10,41,45,46,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,11,ituzaingo-1965,34,13,9,12,45,46,45,[*]; 3 points deducted ([*]) applied to the re-sum; re-sum from printed results differs (G W D L GF GA P): 34-13-9-12-45-47-45; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,12,lujan-1965,34,11,11,12,55,49,44,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,13,deportivo-merlo-ar-unresolved,34,9,13,12,44,47,40,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,14,canuelas-ar-unresolved,34,9,12,13,41,47,39,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,15,san-martin-de-burzaco-ar-unresolved,34,9,10,15,44,52,37,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,16,jj-urquiza-1965,34,9,9,16,25,34,36,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,17,berazategui-ar-unresolved,34,9,7,18,34,57,34,,SRC:https://www.rsssf.org/tablesa/arg4-03.html
+2002-03,18,liniers-1965,34,7,11,16,24,60,32,,SRC:https://www.rsssf.org/tablesa/arg4-03.html

@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2023,1,club-el-porvenir,10,6,2,2,12,5,20,Copa Argentina 2024,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,2,muniz-ar-unresolved,10,6,2,2,13,7,20,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,3,sportivo-barracas,10,5,1,4,10,10,16,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,4,lugano-ar-unresolved,10,5,1,4,11,12,16,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,5,juventud-unida-san-miguel-1965,10,4,3,3,14,11,15,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,6,defensores-de-cambaceres-1965,10,4,3,3,9,10,15,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,7,centro-espanol-ar-unresolved,10,3,5,2,10,7,14,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,8,mercedes-buenos-aires-ar-unresolved,10,3,3,4,13,15,12,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,9,deportivo-paraguayo-1965,10,2,5,3,7,7,11,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,10,argentino-de-rosario-ar-unresolved,10,3,2,5,11,14,11,,SRC:https://www.rsssf.org/tablesa/arg2023.html
+2023,11,central-ballester-ar-unresolved,10,0,1,9,2,14,1,,SRC:https://www.rsssf.org/tablesa/arg2023.html

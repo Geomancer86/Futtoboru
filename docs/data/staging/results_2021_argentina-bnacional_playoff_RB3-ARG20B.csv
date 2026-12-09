@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2021-11-22,club-atletico-tigre,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Florencio Sola, Banfield, B",final,,
+2021-11-21,club-deportivo-moron,quilmes-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Nuevo Francisco Urbano, Morón, B",reducido-second-promotion-first-phase,,
+2021-11-22,club-atletico-san-martin-tucuman,ferro-carril-oeste,1,3,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"La Ciudadela, San Miguel de Tucumán, T",reducido-second-promotion-first-phase,,
+2021-11-22,club-sportivo-independiente-rivadavia,club-almirante-brown,1,1,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Bautista Gargantini, Mendoza, M",reducido-second-promotion-first-phase,,
+2021-11-27,quilmes-club,club-deportivo-moron,1,1,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Centenario Ciudad de Quilmes, Quilmes, B",reducido-second-promotion-first-phase,,printed note: pso; decided on penalties 5-4 (home-away)
+2021-11-28,club-almirante-brown,club-sportivo-independiente-rivadavia,1,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Fragata Presidente Sarmiento, San Justo, B",reducido-second-promotion-first-phase,,
+2021-11-29,ferro-carril-oeste,club-atletico-san-martin-tucuman,0,1,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Arquitecto Ricardo Etcheverri, Caballito, C",reducido-second-promotion-first-phase,,
+2021-12-06,club-almirante-brown,barracas-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Fragata Presidente Sarmiento, San Justo, B",reducido-second-promotion-semi-finals,,
+2021-12-06,ferro-carril-oeste,quilmes-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Arquitecto Ricardo Etcheverri, Caballito, C",reducido-second-promotion-semi-finals,,
+2021-12-13,barracas-central,club-almirante-brown,3,2,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Claudio ""Chiqui"" Tapia, Barracas, C",reducido-second-promotion-semi-finals,,
+2021-12-13,quilmes-club,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Centenario Ciudad de Quilmes, Quilmes, B",reducido-second-promotion-semi-finals,,
+2021-12-21,barracas-central,quilmes-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg2021.html,"Presidente Perón, Avellaneda, B",reducido-second-promotion-final,,printed note: pso; decided on penalties 5-4 (home-away)

@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1970,1,deportivo-riestra,12,5,5,2,21,13,15,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1970_(Argentina)
+1970,2,brown-de-adrogue-1965,12,5,5,2,23,16,15,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1970_(Argentina)
+1970,3,luz-y-fuerza-villa-udaondo-1965,12,6,2,4,19,13,14,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1970_(Argentina)
+1970,4,club-atletico-ferrocarril-midland,12,5,3,4,14,14,13,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1970_(Argentina)
+1970,5,fenix-buenos-aires-1965,12,2,6,4,13,18,10,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1970_(Argentina)
+1970,6,club-el-porvenir,13,2,6,5,11,18,10,printed table differs from re-sum of printed scores (printed P13 W2 D6 L5 GF11 GA18 Pts10; re-sum P12 W1 D6 L5 GF11 GA18 Pts8); kept as printed,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1970_(Argentina)
+1970,7,barracas-central,11,1,5,5,12,21,7,Descendió a la Primera Aficionados; printed table differs from re-sum of printed scores (printed P11 W1 D5 L5 GF12 GA21 Pts7; re-sum P12 W2 D5 L5 GF12 GA21 Pts9); kept as printed,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1970_(Argentina)

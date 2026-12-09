@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2019-20,1,club-atletico-san-martin-tucuman,15,10,4,1,27,9,34,(2019/2020 Copa Argentina Round of 64),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,2,club-atletico-sarmiento-junin,15,8,6,1,28,15,30,(2019/2020 Copa Argentina Round of 64),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,3,club-atletico-defensores-de-belgrano,15,6,8,1,17,10,26,(2019/2020 Copa Argentina Round of 64),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,4,club-atletico-tigre,15,6,4,5,17,13,22,(2019/2020 Copa Argentina Round of 64),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,5,deportivo-riestra,15,5,7,3,10,12,22,(2019/2020 Copa Argentina Round of 64),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,6,club-atletico-de-rafaela,15,5,6,4,19,17,21,(2019/2020 Copa Argentina Round of 64),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,7,instituto-atletico-central-cordoba,15,5,5,5,20,18,20,(2019/2020 Copa Argentina Round of 64),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,8,villa-dalmine,15,5,3,7,13,11,18,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,9,gimnasia-y-esgrima-de-jujuy,15,4,5,6,11,15,17,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,10,gimnasia-y-esgrima-de-mendoza,15,4,5,6,9,15,17,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,11,quilmes-cricket-club,15,3,7,5,13,17,16,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,12,chacarita-juniors,15,4,4,7,10,21,16,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,13,ramon-santamarina-tandil,15,3,6,6,12,15,15,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,14,brown-de-adrogue-1965,15,3,6,6,13,17,15,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,15,club-almagro,15,3,6,6,9,15,15,,SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,16,all-boys,15,2,6,7,8,16,12,,SRC:https://www.rsssf.org/tablesa/arg2020.html

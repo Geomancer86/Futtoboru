@@ -1,0 +1,21 @@
+season,pos,club_id,pts_2003-04,pts_2004-05,pts_2005-06,pts_total,matches_played,average,status,source,average_computed,note
+2005-06,1,argentino-de-rosario-ar-unresolved,74,,43,117,64,1.83,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.8281,
+2005-06,2,sacachispas-1965,67,49,42,158,102,1.55,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.5490,
+2005-06,3,deportivo-merlo-ar-unresolved,32,64,61,157,102,1.54,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.5392,
+2005-06,4,barracas-central,76,46,18,154,102,1.51,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.5098,printed total 154 != column sum 140
+2005-06,5,fenix-buenos-aires-1965,,,42,42,28,1.50,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.5000,
+2005-06,6,argentino-de-merlo-ar-unresolved,53,60,39,152,102,1.49,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.4902,
+2005-06,7,villa-dalmine,58,62,32,152,102,1.49,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.4902,
+2005-06,8,excursionistas-buenos-aires,40,66,43,149,102,1.46,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.4608,
+2005-06,9,general-lamadrid-1965,53,58,30,141,102,1.38,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.3824,
+2005-06,10,barracas-bolivar-ar-unresolved,,44,46,90,66,1.36,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.3636,
+2005-06,11,lujan-1965,50,35,53,138,102,1.353,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.3529,
+2005-06,12,club-atletico-colegiales-argentina,,50,39,89,66,1.349,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.3485,
+2005-06,13,club-atletico-acassuso,41,52,38,131,102,1.28,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.2843,
+2005-06,14,canuelas-ar-unresolved,43,52,33,128,102,1.25,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.2549,
+2005-06,15,jj-urquiza-1965,49,46,30,125,102,1.23,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.2255,
+2005-06,16,san-martin-de-burzaco-ar-unresolved,46,42,34,122,102,1.20,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.1961,
+2005-06,17,sportivo-dock-sud,49,34,36,119,102,1.17,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.1667,
+2005-06,18,club-atletico-san-miguel,47,36,36,117,102,1.15,,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.1471,printed total 117 != column sum 119
+2005-06,19,villa-san-carlos-ar-unresolved,33,57,25,112,102,1.10,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.0980,printed total 112 != column sum 115
+2005-06,20,argentino-de-quilmes,,47,19,66,66,1.00,Relegated,SRC:https://www.rsssf.org/tablesa/arg4-06.html,1.0000,

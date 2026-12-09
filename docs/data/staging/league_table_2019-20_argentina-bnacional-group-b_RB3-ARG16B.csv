@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2019-20,1,club-atletico-san-martin-tucuman,21,13,5,3,33,13,44,(2020 First promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,2,club-atletico-defensores-de-belgrano,21,11,8,2,25,13,41,(2020 First promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,3,club-atletico-sarmiento-junin,20,9,7,4,31,21,34,(2020 First promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,4,deportivo-riestra,21,8,9,4,15,14,33,(2020 First promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,5,club-atletico-tigre,20,8,4,8,24,21,28,(2020 First promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,6,club-atletico-de-rafaela,21,7,7,7,27,30,28,(2020 First promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,7,gimnasia-y-esgrima-de-mendoza,20,7,6,7,20,20,27,(2020 First promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,8,villa-dalmine,21,7,5,9,19,18,26,(2020 First promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,9,instituto-atletico-central-cordoba,21,6,7,8,26,24,25,(2020 Second promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,10,brown-de-adrogue-1965,21,5,9,7,18,22,24,(2020 Second promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,11,quilmes-cricket-club,21,5,9,7,19,24,24,(2020 Second promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,12,chacarita-juniors,21,6,6,9,15,26,24,(2020 Second promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,13,club-almagro,21,5,8,8,13,20,23,(2020 Second promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,14,all-boys,21,5,7,9,17,23,22,(2020 Second promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,15,ramon-santamarina-tandil,20,4,8,8,15,19,20,(2020 Second promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html
+2019-20,16,gimnasia-y-esgrima-de-jujuy,21,4,7,10,13,22,19,(2020 Second promotion phase),SRC:https://www.rsssf.org/tablesa/arg2020.html

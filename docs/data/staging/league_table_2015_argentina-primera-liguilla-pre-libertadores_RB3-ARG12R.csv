@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2015,1,racing-club-avellaneda,3,2,0,1,5,3,6,printed note: (Libertadores 2016),SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,2,club-atletico-independiente,3,2,0,1,6,4,6,printed note: (Sudamericana 2016),SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,3,estudiantes-la-plata,1,0,0,1,1,2,0,printed note: (Pre Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2015a.html
+2015,4,club-atletico-belgrano,1,0,0,1,1,4,0,printed note: (Pre Sudamericana),SRC:https://www.rsssf.org/tablesa/arg2015a.html

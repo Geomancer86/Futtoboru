@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1992-93,1,all-boys,34,19,11,4,49,24,49,Promoted to First Division,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,2,club-atletico-sarmiento-junin,34,20,7,7,67,32,47,Qualified Torneo Zonal Sureste,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,3,chacarita-juniors,34,18,11,5,56,24,47,Qualified Torneo Zonal Noroeste,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,4,sportivo-dock-sud,34,15,10,9,52,36,40,Qualified Torneo Zonal Noroeste,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,5,club-atletico-san-miguel,34,16,8,10,46,34,40,Qualified Torneo Zonal Sureste,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,6,club-atletico-atlanta,34,14,11,9,47,31,39,,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,7,defensores-de-cambaceres-1965,34,13,13,8,39,31,39,,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,8,club-almagro,34,11,13,10,49,45,35,,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,9,club-el-porvenir,34,11,12,11,44,42,34,,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,10,club-atletico-tigre,34,12,9,13,28,35,33,,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,11,deportivo-merlo-ar-unresolved,34,12,9,13,29,42,33,,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,12,argentino-de-rosario-ar-unresolved,34,11,10,13,44,46,32,,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,13,club-atletico-defensores-de-belgrano,34,11,7,16,38,47,29,,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,14,estudiantes-buenos-aires,34,8,13,13,48,61,29,,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,15,club-atletico-los-andes,34,10,8,16,27,39,28,,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,16,deportivo-armenio-ar-unresolved,34,7,12,15,28,45,26,,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,17,comunicaciones-buenos-aires-1965,34,4,14,16,23,44,22,Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg3-93.html
+1992-93,18,lujan-1965,34,3,4,27,23,80,10,Relegated; worst average; re-sum from printed results differs (G W D L GF GA P): 34-3-4-27-24-80-10; printed table typo: GF 23 vs results 24 (the printed table sums to GF 737 / GA 738),SRC:https://www.rsssf.org/tablesa/arg3-93.html

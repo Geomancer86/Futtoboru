@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2008-12-17,club-atletico-tigre,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg09.html,Vélez Sarsfield,apertura-championship-playoff,triangular-1,"printed venue note: [at Vélez Sarsfield]; scorers as printed: Leandro Lázzaro 76; Pablo Barrientos 18, Gonzalo Bergessio 20"
+2008-12-20,san-lorenzo-de-almagro,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg09.html,Racing Club,apertura-championship-playoff,triangular-2,"printed venue note: [at Racing Club]; scorers as printed: Santiago Solari 60; Lucas Viatri 48, Rodrigo Palacio 76, Crístian Chávez 90+2"
+2008-12-23,boca-juniors,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg09.html,Racing Club,apertura-championship-playoff,triangular-3,printed venue note: [at Racing Club]; scorers as printed: Leandro Lázzaro 67

@@ -1,0 +1,2353 @@
+[
+ {
+  "season": 1975,
+  "club": "rosario-central",
+  "printed": "Carlos Alberto VIDAL",
+  "id": "(new man)",
+  "kind": "same-name-at-two-clubs-in-1975",
+  "keptFor": "ferro-carril-oeste",
+  "keptId": "carlos-alberto-vidal-1951",
+  "note": "the same existing id matched this printed name at two 1975 clubs; the weaker match is staged as a new man"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Rubén Ángel GUIBAUDO",
+  "id": "(new man)",
+  "kind": "same-name-at-two-clubs-in-1975",
+  "keptFor": "club-atletico-temperley",
+  "keptId": "ruben-angel-guibaudo-1865",
+  "note": "the same existing id matched this printed name at two 1975 clubs; the weaker match is staged as a new man"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "José Orlando SANABRIA",
+  "id": "jose-orlando-sanabria-1865",
+  "kind": "new-man-at-two-clubs",
+  "keptFor": "club-atletico-san-martin-tucuman",
+  "note": "same new man printed at a Metropolitano club and a Nacional-only club: one id"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Osvaldo Simón GONZALEZ",
+  "id": "osvaldo-simon-gonzalez-1865",
+  "kind": "new-man-at-two-clubs",
+  "keptFor": "ferro-carril-oeste",
+  "note": "same new man printed at a Metropolitano club and a Nacional-only club: one id"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Ramón Orlando GOMEZ",
+  "id": "ramon-orlando-gomez-1865",
+  "kind": "new-man-at-two-clubs",
+  "keptFor": "all-boys",
+  "note": "same new man printed at a Metropolitano club and a Nacional-only club: one id"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Renée Castillo",
+  "id": "renee-castillo-1865",
+  "kind": "new-man-at-two-clubs",
+  "keptFor": "aldosivi",
+  "note": "same new man printed at a Metropolitano club and a Nacional-only club: one id"
+ },
+ {
+  "season": 1975,
+  "club": "cipolletti",
+  "printed": "Ricardo Enrique SALVADOR",
+  "id": "ricardo-enrique-salvador-1865",
+  "kind": "new-man-at-two-clubs",
+  "keptFor": "club-atletico-temperley",
+  "note": "same new man printed at a Metropolitano club and a Nacional-only club: one id"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-san-martin-tucuman",
+  "printed": "Victor Hugo D'MARI",
+  "id": "victor-hugo-d-mari-1865",
+  "kind": "new-man-at-two-clubs",
+  "keptFor": "club-atletico-san-martin-tucuman",
+  "note": "same new man printed at a Metropolitano club and a Nacional-only club: one id"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "Walter Mario TRUEBA",
+  "id": "walter-mario-trueba-1865",
+  "kind": "new-man-at-two-clubs",
+  "keptFor": "racing-club-avellaneda",
+  "note": "same new man printed at a Metropolitano club and a Nacional-only club: one id"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-la-plata",
+  "printed": "Carlos José BARISIO",
+  "id": "carlos-jose-barisio-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-la-plata",
+  "printed": "Rubén Oscar PERACCA",
+  "id": "ruben-oscar-peracca-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-la-plata",
+  "printed": "Carlos Alberto DELLA SAVIA",
+  "id": "carlos-alberto-della-savia-1865-2",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-la-plata",
+  "printed": "Ramón Héctor PONCE",
+  "id": "ramon-hector-ponce-1948",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-la-plata",
+  "printed": "Edgardo Roberto DI MEOLA",
+  "id": "edgardo-roberto-di-meola-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-la-plata",
+  "printed": "Raúl Alberto GIUSTOZZI",
+  "id": "raul-alberto-giustozzi-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-la-plata",
+  "printed": "Alfredo Rubén FRANCO",
+  "id": "alfredo-ruben-franco-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-la-plata",
+  "printed": "Miguel Ángel TORRES",
+  "id": "miguel-angel-torres-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-la-plata",
+  "printed": "Humberto ZUCCARELLI",
+  "id": "humberto-zuccarelli-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-la-plata",
+  "printed": "Luis Alberto LOBO",
+  "id": "luis-alberto-lobo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Vicente Alberto PERNIA",
+  "id": "vicente-pernia-1949",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Alberto César TARANTINI",
+  "id": "alberto-tarantini-1955",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Juan Carlos NANI",
+  "id": "juan-carlos-nani-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Jorge José BENITEZ",
+  "id": "jorge-benitez-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Carlos María GARCIA CAMBON",
+  "id": "carlos-maria-garcia-cambon-chacarita-juniors-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Darío Luis FELMAN",
+  "id": "dario-felman-1951",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Hugo Paulino SANCHEZ",
+  "id": "hugo-paulino-sanchez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Mario Sebastián FRANCESCHINI",
+  "id": "mario-sebastian-franceschini-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Oscar Alfredo LOPEZ",
+  "id": "oscar-lopez-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Carlos Alfredo TEJEDA",
+  "id": "carlos-alfredo-tejeda-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Aníbal Omar BORDOLI",
+  "id": "anibal-omar-bordoli-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Carlos Ángel BIASUTTO",
+  "id": "carlos-angel-biasutto-1946",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "boca-juniors",
+  "printed": "Miguel Osvaldo GONZALEZ",
+  "id": "miguel-osvaldo-gonzalez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "rosario-central",
+  "printed": "Aurelio José PASCUTTINI",
+  "id": "aurelio-pascuttini-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "rosario-central",
+  "printed": "Mario Estanislao KILLER",
+  "id": "mario-killer-1951",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "rosario-central",
+  "printed": "Carlos Daniel AIMAR",
+  "id": "carlos-aimar-1950",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "rosario-central",
+  "printed": "Mario Alberto KEMPES",
+  "id": "mario-kempes-1954",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "rosario-central",
+  "printed": "Eduardo GARCIA",
+  "id": "eduardo-garcia-1944",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "rosario-central",
+  "printed": "Carlos Alberto Salina",
+  "id": "carlos-alberto-salina-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "rosario-central",
+  "printed": "Miguel Ángel JUAREZ",
+  "id": "miguel-juarez-1931",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "rosario-central",
+  "printed": "Jorge Carlos PELLEGRINI",
+  "id": "jorge-carlos-pellegrini-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "velez-sarsfield",
+  "printed": "Osvaldo Miguel CERQUEIRO",
+  "id": "osvaldo-miguel-cerqueiro-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "velez-sarsfield",
+  "printed": "Manuel Rosendo MAGAN",
+  "id": "manuel-rosendo-magan-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "velez-sarsfield",
+  "printed": "Rubén Baltasar ASTIGARRAGA",
+  "id": "ruben-baltasar-astigarraga-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "velez-sarsfield",
+  "printed": "Marcelino Eduardo BRITAPAJA",
+  "id": "marcelino-eduardo-britapaja-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "velez-sarsfield",
+  "printed": "Alberto Pompeo TARDIVO",
+  "id": "alberto-pompeo-tardivo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "velez-sarsfield",
+  "printed": "Juan Rogelio GUILLERMO",
+  "id": "juan-rogelio-guillermo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "velez-sarsfield",
+  "printed": "Ángel Antonio DEL FABRO",
+  "id": "angel-antonio-del-fabro-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "velez-sarsfield",
+  "printed": "Luis Alberto ROSELLI",
+  "id": "luis-alberto-roselli-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "velez-sarsfield",
+  "printed": "Mario FINAROLLI",
+  "id": "mario-finarolli-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "velez-sarsfield",
+  "printed": "Walter Horacio DURSO",
+  "id": "walter-horacio-durso-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "velez-sarsfield",
+  "printed": "Rubén Ramón PAIRA",
+  "id": "ruben-ramon-paira-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "all-boys",
+  "printed": "Francisco LAVORATO",
+  "id": "francisco-lavorato-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "all-boys",
+  "printed": "Héctor Luis RANDO",
+  "id": "hector-luis-rando-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "all-boys",
+  "printed": "ZEZINHO",
+  "id": "jose-carlos-andrade-zezinho-1865",
+  "kind": "exact-mononym"
+ },
+ {
+  "season": 1975,
+  "club": "all-boys",
+  "printed": "Walter Horacio DURSO",
+  "id": "walter-horacio-durso-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "all-boys",
+  "printed": "Horacio Oscar BONGIOVANNI",
+  "id": "horacio-oscar-bongiovanni-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "all-boys",
+  "printed": "Daniel Osvaldo ACEVEDO",
+  "id": "daniel-osvaldo-acevedo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "all-boys",
+  "printed": "Oscar Andrés CANDIA",
+  "id": "oscar-andres-candia-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "all-boys",
+  "printed": "Oscar Domingo BLANCO",
+  "id": "oscar-domingo-blanco-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Alfredo Ricardo ANHIELO",
+  "id": "alfredo-ricardo-anhielo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Jorge Mario OLGUIN",
+  "id": "jorge-olguin-1952",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Héctor Horacio SCOTTA",
+  "id": "hector-scotta-1950",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Alberto BELTRAN",
+  "id": "alberto-beltran-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Oscar Alberto ORTIZ",
+  "id": "oscar-ortiz-1953",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Arturo Ángel VILAR",
+  "id": "arturo-angel-vilar-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Carlos Alberto PINASCO",
+  "id": "carlos-alberto-pinasco-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Eliseo Jorge PETROCELLI",
+  "id": "eliseo-jorge-petrocelli-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Carlos José VEGLIO",
+  "id": "carlos-veglio-1946",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Carlos Antonio CARRIZO",
+  "id": "carlos-antonio-carrizo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Armando Miguel OLMEDO",
+  "id": "armando-miguel-olmedo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Ricardo Antonio LAVOLPE",
+  "id": "ricardo-la-volpe-1952",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "Eduardo Daniel UZIN",
+  "id": "eduardo-daniel-uzin-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "san-lorenzo-de-almagro",
+  "printed": "José Luis CEBALLOS",
+  "id": "jose-luis-ceballos-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "José Bautista ROMERO",
+  "id": "jose-bautista-romero-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "José Luis TERZAGHI",
+  "id": "jose-luis-terzaghi-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "Luis Alberto ROSELLI",
+  "id": "luis-alberto-roselli-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "Roberto Luis ASTUDILLO",
+  "id": "roberto-luis-astudillo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "Luis Gustavo SOLER",
+  "id": "luis-gustavo-soler-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "Nicolás NOVELLO",
+  "id": "nicolas-novello-1946",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "Norberto Rubén MADURGA",
+  "id": "norberto-ruben-madurga-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "Eduardo Daniel MONTILLA",
+  "id": "eduardo-daniel-montilla-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "Marcelino Eduardo BRITAPAJA",
+  "id": "marcelino-eduardo-britapaja-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "Héctor Osvaldo PITARCH",
+  "id": "hector-osvaldo-pitarch-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "banfield-athletic-club",
+  "printed": "Miguel Ángel VIDAL",
+  "id": "miguel-angel-vidal-1934",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Juan Carlos MARENDA",
+  "id": "juan-carlos-marenda-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Jorge Alberto BUZZO",
+  "id": "jorge-alberto-buzzo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Atilano GONZALEZ",
+  "id": "atilano-gonzalez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Carlos Vicente SQUEO",
+  "id": "carlos-squeo-1948",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Norberto Horacio D'ANGELO",
+  "id": "norberto-horacio-d-angelo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Luis Alberto BARBIERI",
+  "id": "luis-alberto-barbieri-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Eduardo Enrique QUIROGA",
+  "id": "eduardo-enrique-quiroga-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Rubén Alcides GIORDANO",
+  "id": "ruben-alcides-giordano-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Manuel Benjamín PEREYRA",
+  "id": "manuel-benjamin-pereyra-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Sergio Elio Ángel FORTUNATO",
+  "id": "sergio-elio-angel-fortunato-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Héctor Jorge ROGANTI",
+  "id": "hector-jorge-roganti-1948",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Carlos Alejandro LEONE",
+  "id": "carlos-alejandro-leone-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Heriberto Luis CORREA",
+  "id": "heriberto-luis-correa-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Roberto Mario ESPOSITO",
+  "id": "roberto-mario-esposito-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "racing-club-avellaneda",
+  "printed": "Osvaldo Pastor BARREIRO",
+  "id": "osvaldo-pastor-barreiro-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "chacarita-juniors",
+  "printed": "Osvaldo Pastor BARREIRO",
+  "id": "osvaldo-pastor-barreiro-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "chacarita-juniors",
+  "printed": "Claudio Oscar MARANGONI",
+  "id": "claudio-oscar-marangoni-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "chacarita-juniors",
+  "printed": "Pedro CHAZARRETA",
+  "id": "pedro-chazarreta-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "chacarita-juniors",
+  "printed": "Horacio Héctor BIANCHINI",
+  "id": "horacio-hector-bianchini-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "chacarita-juniors",
+  "printed": "Omar Alfredo GALVAN",
+  "id": "omar-alfredo-galvan-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "chacarita-juniors",
+  "printed": "Rodolfo César RODRIGUEZ",
+  "id": "rodolfo-cesar-rodriguez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "chacarita-juniors",
+  "printed": "Toribio Ramón ADORNO",
+  "id": "toribio-ramon-adorno-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "chacarita-juniors",
+  "printed": "Pablo Antonio Florencio ZUCCARINI",
+  "id": "pablo-antonio-florencio-zuccarini-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "chacarita-juniors",
+  "printed": "Salvador Aurelio Antonio PASINI",
+  "id": "salvador-aurelio-antonio-pasini-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "chacarita-juniors",
+  "printed": "Carlos Alberto RODRIGUEZ",
+  "id": "carlos-rodriguez-2-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "chacarita-juniors",
+  "printed": "Horacio Eduardo RUIZ",
+  "id": "horacio-eduardo-ruiz-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "colon-santa-fe",
+  "printed": "Carlos Ángel LOPEZ",
+  "id": "carlos-angel-lopez-1952",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "colon-santa-fe",
+  "printed": "José Luis SALDAÑO",
+  "id": "jose-luis-saldano-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "colon-santa-fe",
+  "printed": "José Antonio SALINAS",
+  "id": "jose-antonio-salinas-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "colon-santa-fe",
+  "printed": "Hugo Oscar COSCIA",
+  "id": "hugo-oscar-coscia-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "colon-santa-fe",
+  "printed": "Raúl Alberto PONCIO",
+  "id": "raul-alberto-poncio-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "colon-santa-fe",
+  "printed": "Jorge Alberto FUNES",
+  "id": "jorge-alberto-funes-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "colon-santa-fe",
+  "printed": "Tomás Vicente ROSSI",
+  "id": "tomas-vicente-rossi-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "colon-santa-fe",
+  "printed": "Camilo Abelardo AGUILAR",
+  "id": "camilo-abelardo-aguilar-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "ferro-carril-oeste",
+  "printed": "Héctor Ángel ARREGUI",
+  "id": "hector-arregui-1950",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "ferro-carril-oeste",
+  "printed": "Horacio René IBAÑEZ",
+  "id": "horacio-ibanez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "ferro-carril-oeste",
+  "printed": "Eduardo Daniel CICCARELLO",
+  "id": "eduardo-daniel-ciccarello-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "ferro-carril-oeste",
+  "printed": "Juan Carlos GARCIA SANGENIS",
+  "id": "juan-carlos-garcia-sangenis-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "newells-old-boys",
+  "printed": "Jorge Rodolfo SALAS",
+  "id": "jorge-rodolfo-salas-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "newells-old-boys",
+  "printed": "Miguel Ángel GIACHELLO",
+  "id": "miguel-angel-giachello-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "newells-old-boys",
+  "printed": "Ricardo Enrique TRONCONE",
+  "id": "ricardo-enrique-troncone-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "newells-old-boys",
+  "printed": "Américo Rubén GALLEGO",
+  "id": "americo-gallego-1955",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "newells-old-boys",
+  "printed": "Rubens CASTAÑEDA",
+  "id": "rubens-castaneda-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "newells-old-boys",
+  "printed": "Norberto Héctor DIAZ",
+  "id": "norberto-hector-diaz-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Ubaldo Matildo FILLOL",
+  "id": "ubaldo-fillol-1950",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Pablo Agustín COMELLES",
+  "id": "pablo-comelles-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Roberto Alfredo PERFUMO",
+  "id": "roberto-perfumo-1942",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Héctor Oscar ARTICO",
+  "id": "hector-artico-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Héctor Osvaldo LOPEZ",
+  "id": "hector-lopez-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Miguel Ángel RAIMONDO",
+  "id": "miguel-angel-raimondo-1943",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Norberto Osvaldo ALONSO",
+  "id": "norberto-alonso-1953",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Daniel Alberto PASSARELLA",
+  "id": "daniel-passarella-1953",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Reinaldo Carlos MERLO",
+  "id": "reinaldo-merlo-1950",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "José Omar REINALDI",
+  "id": "jose-omar-reinaldi-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Carlos Horacio SALINAS",
+  "id": "carlos-horacio-salinas-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Alberto Pedro VIVALDA",
+  "id": "alberto-pedro-vivalda-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Fernando ZAPPIA",
+  "id": "fernando-zappia-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Leopoldo Jacinto LUQUE",
+  "id": "leopoldo-luque-1949",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Daniel Mario CRESPO",
+  "id": "daniel-crespo-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "river-plate-buenos-aires",
+  "printed": "Luis Alberto Landaburu",
+  "id": "luis-landaburu-1953",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "estudiantes-la-plata",
+  "printed": "Carlos Oscar PACHAME",
+  "id": "carlos-pachame-1944",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "estudiantes-la-plata",
+  "printed": "Antonio GARCIA AMEIJENDA",
+  "id": "antonio-garcia-ameijenda-1948",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "estudiantes-la-plata",
+  "printed": "Miguel Ángel Alfredo BENITO",
+  "id": "miguel-angel-alfredo-benito-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "estudiantes-la-plata",
+  "printed": "Horacio Oscar SALINAS",
+  "id": "horacio-oscar-salinas-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "estudiantes-la-plata",
+  "printed": "Nelson AGRESTA DEL CERRO",
+  "id": "nelson-agresta-del-cerro-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "estudiantes-la-plata",
+  "printed": "Héctor PETIT",
+  "id": "hector-petit-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "estudiantes-la-plata",
+  "printed": "Carlos Alberto TORRES",
+  "id": "carlos-alberto-torres-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "estudiantes-la-plata",
+  "printed": "Patricio José HERNANDEZ",
+  "id": "patricio-hernandez-1956",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "estudiantes-la-plata",
+  "printed": "Daniel José TAGLIANI",
+  "id": "daniel-jose-tagliani-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "José Luis BURTOVOY",
+  "id": "jose-luis-burtovoy-1946",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Rubén José SUÑE",
+  "id": "ruben-jose-sune-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Horacio Daniel ROJAS",
+  "id": "horacio-daniel-rojas-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Baudilio JAUREGUI",
+  "id": "baudilio-jauregui-1945",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Victor Rodolfo MARCHETTI",
+  "id": "victor-rodolfo-marchetti-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Roberto Mario ESPOSITO",
+  "id": "roberto-mario-esposito-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Victorio Nicolás COCCO",
+  "id": "victorio-cocco-1946",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Miguel Ángel TOJO",
+  "id": "miguel-angel-tojo-1943",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Leopoldo Jacinto LUQUE",
+  "id": "leopoldo-jacinto-luque-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Rubén Antonio SACCONI",
+  "id": "ruben-sacconi-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Hugo Orlando GATTI",
+  "id": "hugo-orlando-gatti-1944",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Horacio Edgardo COLL",
+  "id": "horacio-edgardo-coll-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Hilario Armando BRAVI",
+  "id": "hilario-armando-bravi-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Jorge Alberto GARELLO",
+  "id": "jorge-alberto-garello-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Luciano Martín FIGUEROA",
+  "id": "luciano-martin-figueroa-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-union-santa-fe",
+  "printed": "Pablo Antonio Florencio ZUCCARINI",
+  "id": "pablo-antonio-florencio-zuccarini-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-atlanta",
+  "printed": "Carlos Adolfo BUTTICE",
+  "id": "carlos-adolfo-buttice-1942",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-atlanta",
+  "printed": "Claudio Darío CASARES",
+  "id": "claudio-dario-casares-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-atlanta",
+  "printed": "Mario FINAROLLI",
+  "id": "mario-finarolli-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-atlanta",
+  "printed": "Rafael Ricardo ALMEIDA",
+  "id": "rafael-ricardo-almeida-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-atlanta",
+  "printed": "Juan Carlos VERON",
+  "id": "juan-carlos-veron-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-atlanta",
+  "printed": "Darío César TESSORI",
+  "id": "dario-cesar-tessori-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-atlanta",
+  "printed": "Horacio Norberto PALMIERI",
+  "id": "horacio-norberto-palmieri-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-atlanta",
+  "printed": "Aníbal Francisco CIBEYRA",
+  "id": "anibal-francisco-cibeyra-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-atlanta",
+  "printed": "Aldo Ramón GONZALEZ",
+  "id": "aldo-ramon-gonzalez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-atlanta",
+  "printed": "Eduardo GARCIA",
+  "id": "eduardo-garcia-1944",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-huracan",
+  "printed": "Jorge PAOLINO",
+  "id": "jorge-paolino-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-huracan",
+  "printed": "René Orlando HOUSEMAN",
+  "id": "rene-houseman-1953",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-huracan",
+  "printed": "Roberto Artemio GRAMAJO",
+  "id": "roberto-artemio-gramajo-1947",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-huracan",
+  "printed": "Atilio Raúl HERRERA",
+  "id": "atilio-raul-herrera-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-huracan",
+  "printed": "Martín Enrique RICO",
+  "id": "martin-enrique-rico-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-huracan",
+  "printed": "Eduardo Isidro SANCHEZ",
+  "id": "eduardo-isidro-sanchez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-huracan",
+  "printed": "Osvaldo Omar PEREZ",
+  "id": "osvaldo-omar-perez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-huracan",
+  "printed": "Aldo Roque ESPINOZA",
+  "id": "aldo-roque-espinoza-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-huracan",
+  "printed": "Miguel Ángel CANDEDO",
+  "id": "miguel-angel-candedo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-huracan",
+  "printed": "Osvaldo César ARDILES",
+  "id": "osvaldo-ardiles-1952",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Ricardo Osvaldo PELLERANO",
+  "id": "ricardo-osvaldo-pellerano-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Juan Domingo GIMENEZ",
+  "id": "juan-domingo-gimenez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Juan José IRIGOYEN",
+  "id": "juan-jose-irigoyen-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Daniel Vicente ARICO",
+  "id": "daniel-vicente-arico-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Rolando Domingo NIRO",
+  "id": "rolando-domingo-niro-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Roberto Aldo SALVATIERRA",
+  "id": "roberto-aldo-salvatierra-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Miguel Ángel BUSTOS",
+  "id": "miguel-angel-bustos-1946",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Oscar Alberto CUESTA",
+  "id": "oscar-alberto-cuesta-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Pedro Luis ZEBALLOS",
+  "id": "pedro-luis-zeballos-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Oscar Santos MAY",
+  "id": "oscar-santos-may-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Miguel Ángel CARRIZO",
+  "id": "miguel-angel-carrizo-1945",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "argentinos-juniors",
+  "printed": "Juan Carlos NANI",
+  "id": "juan-carlos-nani-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Eduardo Antonio COMMISSO",
+  "id": "eduardo-commisso-1948",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Francisco Pedro Manuel SA",
+  "id": "francisco-sa-1945",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Ricardo Elbio PAVONI",
+  "id": "ricardo-pavoni-1943",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Hugo José SAGGIORATTO",
+  "id": "hugo-saggioratto-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Ricardo Enrique BOCHINI",
+  "id": "ricardo-bochini-1954",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Agustín Alberto BALBUENA",
+  "id": "agustin-balbuena-1945",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Osvaldo Miguel CARRICA",
+  "id": "osvaldo-carrica-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Alejandro Estanislao SEMENEWICZ",
+  "id": "alejandro-semenewicz-1949",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Aldo Fernando RODRIGUEZ",
+  "id": "aldo-rodriguez-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Ricardo César RUIZ MORENO",
+  "id": "ricardo-ruiz-moreno-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Luis Alberto GIRIBET",
+  "id": "luis-giribet-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Carlos Alfredo GAY",
+  "id": "carlos-gay-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Juan Domingo LOPEZ",
+  "id": "juan-domingo-lopez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-independiente",
+  "printed": "Enzo Héctor TROSSERO",
+  "id": "enzo-trossero-1953",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Ramón Gerardo LEDESMA",
+  "id": "ramon-gerardo-ledesma-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Rubén Oscar DI BASTIANO",
+  "id": "ruben-oscar-di-bastiano-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Horacio Arturo MAGALHAES",
+  "id": "horacio-arturo-magalhaes-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Rodolfo Alfredo JUAREZ",
+  "id": "rodolfo-alfredo-juarez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Juan Carlos MERLO",
+  "id": "juan-carlos-merlo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Esteban Horacio CORBALAN",
+  "id": "esteban-horacio-corbalan-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Pedro Vicente PATTI",
+  "id": "pedro-vicente-patti-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Carlos Enrique RASCHIA",
+  "id": "carlos-enrique-raschia-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Carlos Alberto FERNANDEZ",
+  "id": "carlos-alberto-fernandez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Luciano Martín FIGUEROA",
+  "id": "luciano-martin-figueroa-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Benito Emilio VALENCIA",
+  "id": "benito-emilio-valencia-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Omar Jorge LIGUORI",
+  "id": "omar-jorge-liguori-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Oscar Jorge SUAREZ",
+  "id": "oscar-jorge-suarez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Heriberto Oscar RECAVARREN",
+  "id": "heriberto-oscar-recavarren-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Pedro CHAZARRETA",
+  "id": "pedro-chazarreta-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Salvador Aurelio Antonio PASINI",
+  "id": "salvador-aurelio-antonio-pasini-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-temperley",
+  "printed": "Juan Carlos ROJAS",
+  "id": "juan-carlos-rojas-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "cipolletti",
+  "printed": "Juan Manuel SANZ",
+  "id": "juan-manuel-sanz-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "cipolletti",
+  "printed": "Roberto Roque del Valle CARRIZO",
+  "id": "roberto-carrizo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "cipolletti",
+  "printed": "Carlos Alberto AVANZI",
+  "id": "carlos-alberto-avanzi-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "cipolletti",
+  "printed": "Pastor MEAURIO",
+  "id": "pastor-meaurio-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Jorge Alberto VIDELA",
+  "id": "jorge-alberto-videla-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Miguel Ángel SERNIA",
+  "id": "miguel-angel-sernia-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Miguel Ángel DIAZ",
+  "id": "miguel-angel-diaz-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Mateo DI DONATO",
+  "id": "mateo-di-donato-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Ricardo Ovidio FERLICH",
+  "id": "ricardo-ovidio-ferlich-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Jorge Oscar SANTECCHIA",
+  "id": "jorge-oscar-santecchia-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Francisco Pablo GALAY",
+  "id": "francisco-pablo-galay-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Miguel Ángel LENCINA",
+  "id": "miguel-angel-lencina-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Alejandro Edelmiro MASCAREÑO",
+  "id": "alejandro-edelmiro-mascareno-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Norberto Omar ERESUMA",
+  "id": "norberto-omar-eresuma-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Rubén Alberto LUCANGIOLI",
+  "id": "ruben-alberto-lucangioli-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Luis Domingo RAIMONDI",
+  "id": "luis-domingo-raimondi-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Luis José FORTUNATO",
+  "id": "luis-jose-fortunato-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Pedro Raúl GOMEZ",
+  "id": "pedro-raul-gomez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "aldosivi",
+  "printed": "Alfredo VEIRA",
+  "id": "alfredo-veira-1941",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Raúl TAMAGNONE",
+  "id": "raul-tamagnone-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Juan Manuel CHACON",
+  "id": "juan-manuel-chacon-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Juan Carlos PEREYRA",
+  "id": "juan-carlos-pereyra-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Julio GONZALEZ",
+  "id": "julio-gonzalez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Eduardo MARYLLACK",
+  "id": "eduardo-maryllack-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Miguel Ángel ASTRADA",
+  "id": "miguel-angel-astrada-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Ricardo Oscar LIZZI",
+  "id": "ricardo-oscar-lizzi-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Alberto Antonio CORIA",
+  "id": "alberto-antonio-coria-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Salvador Ángel SPADANO",
+  "id": "salvador-angel-spadano-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Miguel Arístides RODRIGUEZ",
+  "id": "miguel-aristides-rodriguez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Gregorio Domingo DUBROWSZCYK",
+  "id": "gregorio-dubrowszcyk-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Alberto Fidel RODRIGUEZ",
+  "id": "alberto-fidel-rodriguez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Pedro HIDALGO",
+  "id": "pedro-hidalgo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Raúl PAZ",
+  "id": "raul-paz-1938",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Miguel Rito ACHAVAL",
+  "id": "miguel-rito-achaval-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "atletico-de-la-juventud-alianza-san-juan",
+  "printed": "Carlos Eduardo CAMARGO",
+  "id": "carlos-eduardo-camargo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-mendoza",
+  "printed": "Enrique Juan REGGI",
+  "id": "enrique-juan-reggi-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-mendoza",
+  "printed": "Oscar Enrique HAACK",
+  "id": "oscar-enrique-haack-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-mendoza",
+  "printed": "Martín Enrique RICO",
+  "id": "martin-enrique-rico-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-mendoza",
+  "printed": "Oscar Ángel PALAVECINO",
+  "id": "oscar-angel-palavecino-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-mendoza",
+  "printed": "Alfredo Raúl LETANU",
+  "id": "alfredo-raul-letanu-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-mendoza",
+  "printed": "Juan Carlos GUTIERREZ",
+  "id": "juan-carlos-gutierrez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-mendoza",
+  "printed": "Eduardo Felipe VELAZQUEZ",
+  "id": "eduardo-felipe-velazquez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-mendoza",
+  "printed": "Rafael GIARDINI",
+  "id": "rafael-giardini-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-mendoza",
+  "printed": "Ibrahim HALLAR",
+  "id": "ibrahim-hallar-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-mendoza",
+  "printed": "Orlando Enrique GENOLET",
+  "id": "orlando-enrique-genolet-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-mendoza",
+  "printed": "Ángel Mauricio BADIA",
+  "id": "angel-mauricio-badia-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "talleres-cordoba",
+  "printed": "Francisco Amancio RIVADERO",
+  "id": "francisco-amancio-rivadero-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "talleres-cordoba",
+  "printed": "Oscar FACHETTI",
+  "id": "oscar-fachetti-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "talleres-cordoba",
+  "printed": "Gualberto Vidal MUGIONE",
+  "id": "gualberto-vidal-mugione-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "talleres-cordoba",
+  "printed": "Daniel Alberto WILLINGTON",
+  "id": "daniel-alberto-willington-1942",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "talleres-cordoba",
+  "printed": "Miguel Ángel OVIEDO",
+  "id": "miguel-oviedo-1950",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "talleres-cordoba",
+  "printed": "Osvaldo Andrés SALAS",
+  "id": "osvaldo-andres-salas-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-belgrano",
+  "printed": "Esteban Ernesto POGANY",
+  "id": "esteban-ernesto-pogany-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-belgrano",
+  "printed": "Eduardo Enrique ZOTTOLA",
+  "id": "eduardo-enrique-zottola-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-belgrano",
+  "printed": "Raúl Alberto SILVA",
+  "id": "raul-alberto-silva-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-belgrano",
+  "printed": "Mario Roberto CARBALLO",
+  "id": "mario-roberto-carballo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-belgrano",
+  "printed": "Hugo José SAGGIORATTO",
+  "id": "hugo-jose-saggioratto-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-belgrano",
+  "printed": "Manuel Rosendo MAGAN",
+  "id": "manuel-rosendo-magan-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-belgrano",
+  "printed": "Domingo Antonio D'ANDREA",
+  "id": "domingo-antonio-d-andrea-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-belgrano",
+  "printed": "Ángel Osvaldo PEREYRA",
+  "id": "angel-osvaldo-pereyra-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-belgrano",
+  "printed": "Omar Pedro ROLDAN",
+  "id": "omar-pedro-roldan-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-jujuy",
+  "printed": "Antonio ALVAREZ",
+  "id": "antonio-alvarez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-jujuy",
+  "printed": "Juan Carlos GARCIA",
+  "id": "juan-carlos-garcia-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-jujuy",
+  "printed": "Antonio SYEYYGUIL",
+  "id": "antonio-syeyyguil-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-jujuy",
+  "printed": "Isidoro Oscar VERA",
+  "id": "isidoro-oscar-vera-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-jujuy",
+  "printed": "Juan Carlos LOPEZ",
+  "id": "juan-carlos-lopez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-jujuy",
+  "printed": "Nicolás ROSELLI",
+  "id": "nicolas-roselli-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-jujuy",
+  "printed": "Esteban Horacio CORBALAN",
+  "id": "esteban-horacio-corbalan-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "gimnasia-y-esgrima-de-jujuy",
+  "printed": "Mario ACASTELLO",
+  "id": "mario-acastello-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "juventud-antoniana-salta",
+  "printed": "Roberto Oscar GONZALO",
+  "id": "roberto-oscar-gonzalo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "juventud-antoniana-salta",
+  "printed": "Pedro Oscar ALBORNOZ",
+  "id": "pedro-albornoz-1865",
+  "kind": "prefix"
+ },
+ {
+  "season": 1975,
+  "club": "juventud-antoniana-salta",
+  "printed": "Benito Florencio RODRIGUEZ",
+  "id": "benito-florencio-rodriguez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "juventud-antoniana-salta",
+  "printed": "René Domingo TARITOLAY",
+  "id": "rene-domingo-taritolay-1943",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "juventud-antoniana-salta",
+  "printed": "Héctor Raúl PIGNANI",
+  "id": "hector-raul-pignani-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "juventud-antoniana-salta",
+  "printed": "Jorge Néstor BALLEJOS",
+  "id": "jorge-nestor-ballejos-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "juventud-antoniana-salta",
+  "printed": "Juan Carlos CASTILLO",
+  "id": "juan-carlos-castillo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "juventud-antoniana-salta",
+  "printed": "Hugo CASTILLO",
+  "id": "hugo-castillo-1944",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "juventud-antoniana-salta",
+  "printed": "Eduardo PORCARI",
+  "id": "eduardo-porcari-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "juventud-antoniana-salta",
+  "printed": "José Luis MIRANDA",
+  "id": "jose-luis-miranda-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-san-martin-tucuman",
+  "printed": "Antonio SANSEVERINO",
+  "id": "antonio-sanseverino-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-san-martin-tucuman",
+  "printed": "Miguel Ángel Salvador PAPPALARDO",
+  "id": "miguel-angel-salvador-pappalardo-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-san-martin-tucuman",
+  "printed": "Carlos Alberto FERNANDEZ",
+  "id": "carlos-alberto-fernandez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-tucuman",
+  "printed": "Daniel Osvaldo SERRANO",
+  "id": "daniel-osvaldo-serrano-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-tucuman",
+  "printed": "Ángel Antonio GUERRERO",
+  "id": "angel-antonio-guerrero-1941",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-tucuman",
+  "printed": "Ricardo Julio VILLA",
+  "id": "ricardo-julio-villa-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-tucuman",
+  "printed": "Jorge Luis GHISO",
+  "id": "jorge-luis-ghiso-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-tucuman",
+  "printed": "Gabriel ARIAS",
+  "id": "gabriel-arias-1865-2",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-tucuman",
+  "printed": "Victoriano Gerardo DOMINE",
+  "id": "victoriano-gerardo-domine-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-tucuman",
+  "printed": "Eduardo Miguel MENDEZ",
+  "id": "eduardo-miguel-mendez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-tucuman",
+  "printed": "Victor Hugo PALOMBA",
+  "id": "victor-hugo-palomba-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "club-atletico-tucuman",
+  "printed": "Raúl Francisco AGÜERO",
+  "id": "raul-francisco-aguero-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "bartolome-mitre-posadas",
+  "printed": "Abel FONTANA",
+  "id": "abel-fontana-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "bartolome-mitre-posadas",
+  "printed": "Hugo Luis ALVAREZ",
+  "id": "hugo-luis-alvarez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "jorge-newbery-junin-ar-unresolved",
+  "printed": "Alfredo Mariano GIRONACCI",
+  "id": "alfredo-mariano-gironacci-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "jorge-newbery-junin-ar-unresolved",
+  "printed": "Domingo Ángel SOLIA",
+  "id": "domingo-angel-solia-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "jorge-newbery-junin-ar-unresolved",
+  "printed": "Rodolfo Juan ZUVIALDE",
+  "id": "rodolfo-juan-zuvialde-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "jorge-newbery-junin-ar-unresolved",
+  "printed": "Hugo SPADARO",
+  "id": "hugo-spadaro-u",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "jorge-newbery-junin-ar-unresolved",
+  "printed": "René Enrique MANCEDA",
+  "id": "rene-enrique-manceda-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "jorge-newbery-junin-ar-unresolved",
+  "printed": "Oscar Alfredo AVILES",
+  "id": "oscar-alfredo-aviles-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "jorge-newbery-junin-ar-unresolved",
+  "printed": "Héctor LOPEZ",
+  "id": "hector-lopez-1865",
+  "kind": "probable"
+ },
+ {
+  "season": 1975,
+  "club": "jorge-newbery-junin-ar-unresolved",
+  "printed": "Horacio Jorge RODRIGUEZ",
+  "id": "horacio-jorge-rodriguez-1865",
+  "kind": "probable"
+ }
+]

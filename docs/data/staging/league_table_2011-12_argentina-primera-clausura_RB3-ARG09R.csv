@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2011-12,1,arsenal-de-sarandi,19,11,5,3,30,15,38,printed note: Champions,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,2,club-atletico-tigre,19,10,6,3,29,15,36,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,3,velez-sarsfield,19,9,6,4,26,15,33,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,4,boca-juniors,19,9,6,4,30,20,33,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,5,all-boys,19,9,6,4,21,13,33,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,6,newells-old-boys,19,9,5,5,26,19,32,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,7,colon-santa-fe,19,7,8,4,24,18,29,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,8,argentinos-juniors,19,7,6,6,17,15,27,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,9,estudiantes-la-plata,19,7,6,6,23,24,27,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,10,club-atletico-lanus,19,7,5,7,19,18,26,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,11,club-atletico-union-santa-fe,19,5,10,4,21,20,25,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,12,san-lorenzo-de-almagro,19,6,7,6,22,23,25,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,13,club-atletico-de-rafaela,19,6,6,7,26,24,24,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,14,club-atletico-belgrano,19,6,6,7,17,20,24,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,15,club-atletico-san-martin-san-juan,19,6,4,9,21,29,22,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,16,club-atletico-independiente,19,5,5,9,22,28,20,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,17,racing-club-avellaneda,19,5,4,10,19,27,19,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,18,godoy-cruz-antonio-tomba,19,2,8,9,11,25,14,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,19,club-atletico-olimpo,19,3,4,12,20,34,13,,SRC:https://www.rsssf.org/tablesa/arg2012.html
+2011-12,20,banfield-athletic-club,19,2,5,12,15,37,11,,SRC:https://www.rsssf.org/tablesa/arg2012.html

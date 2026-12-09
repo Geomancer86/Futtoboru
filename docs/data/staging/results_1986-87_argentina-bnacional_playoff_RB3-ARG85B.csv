@@ -1,0 +1,18 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1987-05-09,deportivo-mandiyu,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,qf-leg1,printed: Suspended at 85'; not continued
+1987-05-10,colon-santa-fe,club-deportivo-maipu,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,qf-leg1,
+1987-05-13,banfield-athletic-club,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,qf-leg1,
+1987-05-13,club-atletico-belgrano,chaco-for-ever,2,1,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,qf-leg1,
+1987-05-16,club-atletico-huracan,deportivo-mandiyu,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,qf-leg2,
+1987-05-17,club-deportivo-maipu,colon-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,qf-leg2,
+1987-05-20,club-atletico-lanus,banfield-athletic-club,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,qf-leg2,
+1987-05-21,chaco-for-ever,club-atletico-belgrano,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,qf-leg2,
+1987-05-23,banfield-athletic-club,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,sf-leg1,
+1987-05-23,club-atletico-belgrano,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,sf-leg1,
+1987-05-30,club-atletico-huracan,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,sf-leg2,
+1987-05-31,colon-santa-fe,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,sf-leg2,
+1987-06-06,club-atletico-belgrano,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,final-leg1,
+1987-06-13,banfield-athletic-club,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,,second-promotion-playoff,final-leg2,
+1987-05-09,club-atletico-central-norte-salta,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,San Martín (Tucumán),relegation-playoff,playoff,
+1987-05-16,chacarita-juniors,club-atletico-central-norte-salta,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Unión (Sta. Fe),relegation-playoff,playoff,
+1987-05-23,chacarita-juniors,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,Chaco For Ever,relegation-playoff,playoff,

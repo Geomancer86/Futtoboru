@@ -1,0 +1,18 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2007-06-09,club-atletico-huracan,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,second-promotion-playoff,leg1,
+2007-06-16,club-atletico-san-martin-san-juan,club-atletico-huracan,3,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,second-promotion-playoff,leg2,
+2007-06-06,platense,club-atletico-de-rafaela,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,reducido-promotion-playoff-qualifying,first-round-leg1,
+2007-06-06,chacarita-juniors,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,Lanús,reducido-promotion-playoff-qualifying,first-round-leg1,as printed: away fans banned
+2007-06-09,club-atletico-de-rafaela,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,reducido-promotion-playoff-qualifying,first-round-leg2,
+2007-06-09,club-atletico-tigre,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,reducido-promotion-playoff-qualifying,first-round-leg2,as printed: away fans banned
+2007-06-13,platense,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,reducido-promotion-playoff-qualifying,final-leg1,as printed: away fans banned
+2007-06-16,club-atletico-tigre,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,reducido-promotion-playoff-qualifying,final-leg2,as printed: away fans banned
+2007-06-20,club-atletico-huracan,godoy-cruz-antonio-tomba,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,promotion-relegation-playoff,leg1,
+2007-06-21,club-atletico-tigre,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,promotion-relegation-playoff,leg1,
+2007-06-24,godoy-cruz-antonio-tomba,club-atletico-huracan,2,3,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,promotion-relegation-playoff,leg2,
+2007-06-25,nueva-chicago,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,promotion-relegation-playoff,leg2,"as printed: abandoned at 1-2 in 94', result stood"
+2007-06-05,sportivo-ben-hur-ar-unresolved,instituto-atletico-central-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,playoff-against-18th-place,,as printed: 3-4 pen
+2007-07-07,estudiantes-buenos-aires,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,promotion-relegation-playoff,leg1,
+2007-07-09,guillermo-brown-ar-unresolved,sportivo-ben-hur-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,promotion-relegation-playoff,leg1,
+2007-07-11,ferro-carril-oeste,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,promotion-relegation-playoff,leg2,
+2007-07-13,sportivo-ben-hur-ar-unresolved,guillermo-brown-ar-unresolved,3,0,,SRC:https://www.rsssf.org/tablesa/arg2-07.html,,promotion-relegation-playoff,leg2,

@@ -11,3 +11,23 @@ Verified 12; "differs" 2: Banfield-Lanus (no origin date; "modern derby", intens
 Temperley-Los Andes: heading not confirmable on read 2.
 Gaps: Atletico Tucuman has no club id in the 1965 pack (clubs[1] null). Argentino de Quilmes-Quilmes not a row (pack's quilmes-cricket-club is a different club).
 Chacarita-Tigre and Palmira-San Martin (Mendoza) are listed without a name: not rows. Not done: second source for intensity; time-boxed.
+
+## Fold (RES-ARG-CLASICOS, 2026-12-09)
+- `incoming/RES-ARG-CLASICOS/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_rivalries_RES-ARG-CLASICOS.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)
+  - proposed/arg_rivalries_RES-ARG-CLASICOS.json: an incoming record has no id (appended unchanged)

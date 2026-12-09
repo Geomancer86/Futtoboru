@@ -1,0 +1,131 @@
+{
+  "batch": "RB3-ARG85CL",
+  "pairs": [
+    {
+      "a": "general-belgrano-tapiales",
+      "b": "Club Atlético Lugano (es Wikipedia)",
+      "question": "Is the Primera D 1986-88 \"Lugano\" the club RSSSF/85CD carry as General Belgrano (Tapiales)?",
+      "evidence": "Same ground (José María Moraños, Tapiales), same Primera D 1987/88 title in the Lugano article, and the 1986 Apertura points match (85CD). The article never prints the name General Belgrano: record filled from the Lugano article, kept `unverified`."
+    },
+    {
+      "a": "puerto-italiano-ar-unresolved",
+      "b": "puerto-nuevo-campana (Club Atlético Puerto Nuevo, Campana)",
+      "question": "Are Puerto Nuevo (D 1981-83) and Puerto Italiano (D 1984-88) one club?",
+      "evidence": "81CD footnote: Puerto Nuevo renamed itself Puerto Italiano in 1984; 85CD D 1985 geography table and the 1987-88 infobox still print Puerto Nuevo. The es Wikipedia article (Campana, founded 12 Oct 1939) does not print the rename. Folded, probable."
+    },
+    {
+      "a": "almirante-brown-tucuman",
+      "b": "Club Atlético Almirante Brown (Lules), es Wikipedia",
+      "question": "Is \"Almirante Brown (Tucumán)\" the Lules club?",
+      "evidence": "RSSSF prints only Tucumán; the article is the one Tucumán Almirante Brown with an es Wikipedia page (founded 7 Feb 1919, Lules, Liga Tucumana)."
+    },
+    {
+      "a": "almirante-brown",
+      "b": "club-almirante-brown (Isidro Casanova) / the bare 85R Zonal Sureste Almirante Brown",
+      "question": "Which Almirante Brown is the bare 'Almirante Brown' of the 1987 Interior Sureste quarter-finals?",
+      "evidence": "No town printed; it plays the Sureste zone with Colegiales (San Luis). Left a stub with no town, not folded."
+    },
+    {
+      "a": "central-argentino-santiago-del-estero",
+      "b": "Club Atlético Central Argentino (La Banda)",
+      "question": "Is the bare 'Central Argentino' in the Santiago del Estero section the La Banda club?",
+      "evidence": "Only the province section gives the place; La Banda is the neighbouring city of the Liga Santiagueña. Taken as unverified."
+    },
+    {
+      "a": "argentino-pehuajo",
+      "b": "deportivo-argentino-pehuajo",
+      "question": "Are \"Argentino (Pehuajó)\" and \"Deportivo Argentino (Pehuajó)\" one club?",
+      "evidence": "es Wikipedia lists one Club Deportivo Argentino of Pehuajó (disambiguation page only, no club article). Folded, probable."
+    },
+    {
+      "a": "argentinos-del-sud-trelew",
+      "b": "argentino-del-sur-trelew",
+      "question": "Is 'Argentino del Sur (Trelew)' (Primera B Zonal Sureste 1988) the Argentinos del Sud of Trelew?",
+      "evidence": "Same city, near-identical names; es Wikipedia has Club Social y Deportivo Argentinos del Sud (Trelew). Folded, probable."
+    },
+    {
+      "a": "atletico-mercedes",
+      "b": "atletico-mercedes-mercedes; el-progreso-mercedes; mercedes-del-progreso-mercedes",
+      "question": "One or several Mercedes clubs (Buenos Aires)?",
+      "evidence": "85R ids 'Atlético Mercedes' (Región Bonaerense 1988) and 'Atlético Mercedes (Mercedes)' folded as one; 'Mercedes del Progreso (Mercedes)' kept a stub apart from ARG81CL `el-progreso-mercedes` and ARG67F `del-progreso-mercedes`, whose es Wikipedia link is Club Mercedes (1875) (see 81CL)."
+    },
+    {
+      "a": "atletico-colegiales-san-luis",
+      "b": "colegiales-villa-mercedes (RB3-ARG73CL)",
+      "question": "Is 'Atlético Colegiales (San Luis)' the Colegiales of Villa Mercedes?",
+      "evidence": "Same province, same name; the es Wikipedia Colegiales page is a disambiguation. Folded, probable."
+    },
+    {
+      "a": "grupo-universitario-tandil",
+      "b": "universitario-tandil",
+      "question": "Is 'Universitario (Tandil)' Grupo Universitario?",
+      "evidence": "es Wikipedia: Club Grupo Universitario (Tandil), the only Universitario of Tandil. Folded, probable."
+    },
+    {
+      "a": "huracan-de-chabas-casilda",
+      "b": "huracan-chabas",
+      "question": "Same Chabás Huracán as ARG77CL `huracan-de-chabas-casilda`?",
+      "evidence": "Same name and locality (81CL kept two Chabás clubs apart). Folded, probable."
+    },
+    {
+      "a": "huahuel-niyeo-bariloche",
+      "b": "huahuel-niyeo-ing-jacobacci",
+      "question": "One Huahuel Niyeo or two (Bariloche vs Ingeniero Jacobacci)?",
+      "evidence": "Printed towns differ (Ing.Jacobacci here, Bariloche in ARG77CL). Kept apart as two stubs."
+    },
+    {
+      "a": "el-linqueno-junin",
+      "b": "el-linqueno-lincoln",
+      "question": "Is the 85R El Linqueño (Lincoln) the club 81CL read as El Linqueño (Junín)?",
+      "evidence": "es Wikipedia Club Atlético El Linqueño is of Lincoln (founded 1915); the 1983 Junín bracket looks like an RSSSF slip, but is not merged here."
+    },
+    {
+      "a": "atletico-ceres-union-ceres",
+      "b": "union-ceres",
+      "question": "Are 'Atlético Ceres (Unión Ceres)' and 'Unión (Ceres)' the same club?",
+      "evidence": "Both Ceres (Santa Fe); names differ; kept apart."
+    },
+    {
+      "a": "germinal-rawson",
+      "b": "germinal-trelew",
+      "question": "Is 'Germinal (Trelew)' the club of Rawson?",
+      "evidence": "Same Trelew-Rawson conurbation; the es Wikipedia article places Germinal in Rawson (also ARG73CL). Folded, probable."
+    },
+    {
+      "a": "jorge-newbery-aguilares",
+      "b": "jorge-newbery-tucuman",
+      "question": "Is 'Jorge Newbery (Tucumán)' the Aguilares club?",
+      "evidence": "The only Jorge Newbery of Tucumán on es Wikipedia (Aguilares, 1917). Folded, probable."
+    },
+    {
+      "a": "concepcion-futbol-club-tucuman",
+      "b": "atletico-concepcion-tucuman",
+      "question": "Are Concepción FC (Liguilla 1986) and Atlético Concepción (Banda del Río Salí) the same club?",
+      "evidence": "Different towns (Concepción vs Banda del Río Salí) and founding dates in their articles (1927 vs 1909): not the same club; the 85R pair is answered as two clubs."
+    },
+    {
+      "a": "el-porvenir",
+      "b": "Club El Porvenir (Gerli)",
+      "question": "Is the 1988 Primera B 'El Porvenir' the Gerli club?",
+      "evidence": "Bare name in a Primera B Metropolitana context (5th place note); the Gerli club is the Primera B/C El Porvenir. Unverified."
+    },
+    {
+      "a": "penarol-mar-del-plata",
+      "b": "Club Atlético Peñarol (Mar del Plata)",
+      "question": "Football Peñarol (MdP) vs the basketball article.",
+      "evidence": "The es Wikipedia page describes the basketball club; the football section is not described. Kept a stub."
+    },
+    {
+      "a": "douglas-haig-pergamino",
+      "b": "douglas-haig",
+      "question": "Is the bare 'Douglas Haig' of the Primera B Nacional pages the Pergamino club?",
+      "evidence": "85B/88B print only 'Douglas Haig'; the Pergamino club played Primera B Nacional 1986-90. Folded, probable."
+    },
+    {
+      "a": "deportivo-tabacal-el-bermejo",
+      "b": "deportivo-tabacal-salta",
+      "question": "Is 'Deportivo Tabacal (Salta)' the El Bermejo (Orán) club of ARG81CL?",
+      "evidence": "Same es Wikipedia article (Ingenio San Martín del Tabacal, Orán, Salta). Folded, probable."
+    }
+  ]
+}

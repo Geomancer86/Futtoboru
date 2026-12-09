@@ -1,0 +1,191 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2008-02-08,estudiantes-la-plata,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,1,"scorers as printed: Ezequiel Maggiolo 1, Pablo Piatti 8; Darío Cvitanich 58"
+2008-02-08,san-lorenzo-de-almagro,newells-old-boys,0,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,1,"scorers as printed: Nicolás Spolli 52, Santiago Salcedo 73"
+2008-02-09,velez-sarsfield,colon-santa-fe,4,3,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,1,"scorers as printed: Gustavo Balvorín 17, 54, Santiago Silva 22, Mariano Uglessich 28; Pablo Aguilar 34, Darío Gandín 83, Alejandro Capurro 90+4"
+2008-02-09,club-atletico-tigre,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,1,"scorers as printed: Martín Morel 83, Guillermo Suárez 87; Ignacio Piatti 3"
+2008-02-09,club-atletico-san-martin-san-juan,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,1,"scorers as printed: Martín Bravo 48, Mario Pacheco 62"
+2008-02-09,racing-club-avellaneda,club-atletico-olimpo,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,1,scorers as printed: Facundo Sava 84; Javier Paez 34
+2008-02-10,club-atletico-lanus,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,1,scorers as printed: Leandro Gioda 50og
+2008-02-10,arsenal-de-sarandi,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,1,"scorers as printed: Luciano Leguizamón 7, José Luis Calderón 15"
+2008-02-10,rosario-central,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,1,scorers as printed: Cristian González 84; Rodrigo Palaci0 72
+2008-02-10,river-plate-buenos-aires,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,1,"scorers as printed: Matías Abelairas 48, Paulo Ferrari 56"
+2008-02-15,banfield-athletic-club,racing-club-avellaneda,3,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,2,"scorers as printed: Darío Cvitanich 40, Cristian Lucchetti 67, Nicolás Pavlovich 90; Facundo Sava 12"
+2008-02-15,colon-santa-fe,arsenal-de-sarandi,3,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,2,"scorers as printed: Martín Cardetti 60, César González 77, 90+1"
+2008-02-16,gimnasia-y-esgrima-la-plata,rosario-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,2,"scorers as printed: Renato Civelli 2, Juan Cuevas 73"
+2008-02-16,gimnasia-y-esgrima-de-jujuy,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,2,"scorers as printed: Enzo Pérez 11, Pablo Luguercio 50"
+2008-02-16,san-lorenzo-de-almagro,club-atletico-san-martin-san-juan,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,2,scorers as printed: Sebastián Brusco 90
+2008-02-16,club-atletico-olimpo,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,2,"scorers as printed: Gustavo Balvorín 40, Santiago Silva 59"
+2008-02-16,club-atletico-independiente,club-atletico-tigre,4,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,Racing Club,clausura,2,"printed venue note: [at Racing Club]; scorers as printed: Santiago Morero 22og, Daniel Montenegro 37, 87, Gastón Machín 49; Néstor Ayala 70"
+2008-02-17,club-atletico-huracan,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Argentinos Jrs.,clausura,2,printed venue note: [at Argentinos Jrs.]; scorers as printed: Alan Sánchez 84
+2008-02-17,boca-juniors,argentinos-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,2,"scorers as printed: Martín Palermo 21, Rodrigo Palacio 49, Jesús Dátolo 83, Leandro Gracián 90+3"
+2008-02-17,newells-old-boys,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,2,
+2008-02-22,club-atletico-lanus,colon-santa-fe,5,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,3,"scorers as printed: Diego Valeri 15, 26, José Sand 19, Agustín Pelletieri 51, Santiago Biglieri 82; Martín Cardetti 70"
+2008-02-22,estudiantes-la-plata,newells-old-boys,5,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,3,"scorers as printed: Iván Moreno y Fabianesi 2, Ezequiel Maggiolo 37, Juan Salgueiro 53, Pablo Piatti 74, 81; Santiago Salcedo 20, Matías Donnet 76"
+2008-02-23,racing-club-avellaneda,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,3,
+2008-02-23,argentinos-juniors,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,3,"scorers as printed: Milovan Mirosevic 60, Alvaro Pereira 85"
+2008-02-23,rosario-central,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,3,"scorers as printed: Martín Arzuaga 10, 48"
+2008-02-23,club-atletico-tigre,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,3,"scorers as printed: Diego Castaño 70; Andrés Franzoia 53, 86"
+2008-02-23,velez-sarsfield,banfield-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,3,"scorers as printed: Sergio Sena 44, Santiago Silva 49, Gustavo Balvorín 76"
+2008-02-24,arsenal-de-sarandi,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,3,scorers as printed: Leonardo Biaggini 56
+2008-02-24,river-plate-buenos-aires,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,3,"scorers as printed: Radamel Falcao 27, Matías Abelairas 53"
+2008-02-24,club-atletico-san-martin-san-juan,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,3,"scorers as printed: Martín Palermo 4, 80"
+2008-02-29,banfield-athletic-club,arsenal-de-sarandi,1,3,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,4,"scorers as printed: Maximiliano Laso 16; Aníbal Matellán 22, Leonardo Biagini 36, Sebastián Carrera 61"
+2008-02-29,club-atletico-huracan,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,Argentinos Juniors,clausura,4,printed venue note: [at Argentinos Juniors]; scorers as printed: Hugo Barrientos 8; José Vizcarra 1
+2008-03-01,colon-santa-fe,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,4,"scorers as printed: Darío Gandín 54; Román Martínez 39, Damián Leyes 80"
+2008-03-01,club-atletico-olimpo,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,4,"scorers as printed: Leonardo Ulloa 49, 73, Gustavo Pinto 64; Daniel González 27, 54"
+2008-03-01,club-atletico-independiente,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Racing,clausura,4,"printed venue note: [at Racing]; scorers as printed: Germán Denis 35, Daniel Montenegro 80"
+2008-03-01,san-lorenzo-de-almagro,estudiantes-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,4,"scorers as printed: Adrián González 12, 63, Santiago Hirsig 68; Mauricio Carrasco 59"
+2008-03-01,gimnasia-y-esgrima-de-jujuy,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,4,
+2008-03-02,gimnasia-y-esgrima-la-plata,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,4,scorers as printed: Martín Palermo 41
+2008-03-02,newells-old-boys,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,4,scorers as printed: Santiago Salcedo 64
+2008-03-19,river-plate-buenos-aires,club-atletico-san-martin-san-juan,3,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,4,"first part 2008-03-02 (printed as its own line): abandoned at 3-2 in 82' due to rain; first part scorers as printed: Sebastián Abreu 17, Diego Buonanotte 27, Cristian Nasuti 57; Sebastián Brusco 26, Martín Bravo 62; stored once under the date of the continuation, final score as printed there; printed: remaining 8'; scorers as printed: Sebastián Abreu 17, Diego Buonanotte 27, Cristian Nasuti 57; Sebastián Brusco 26, Martín Bravo 62"
+2008-03-07,racing-club-avellaneda,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,5,scorers as printed: Gonzalo Bergessio 72
+2008-03-07,rosario-central,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,5,
+2008-03-08,club-atletico-lanus,banfield-athletic-club,0,5,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,5,"scorers as printed: Maximiliano Laso 21, Darío Cvitanich 37, 83, Luciano Civelli 46, Fabián Santana 79"
+2008-03-08,club-atletico-san-martin-san-juan,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,5,scorers as printed: Martín Bravo 60; Ignacio Piatti 77
+2008-03-08,argentinos-juniors,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,5,scorers as printed: Gabriel Hauche 5; Federico Nieto 6
+2008-03-08,club-atletico-tigre,club-atletico-olimpo,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,5,"scorers as printed: Matías Giménez 35, Guillermo Suárez 89"
+2008-03-08,velez-sarsfield,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,5,scorers as printed: Leonel Ríos 15
+2008-03-09,boca-juniors,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,5,scorers as printed: Juan Román Riquelme 54; Julio Cáceres 7og
+2008-03-09,arsenal-de-sarandi,gimnasia-y-esgrima-de-jujuy,3,3,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,5,"scorers as printed: Luciano Leguizamón 1, Alejandro Gómez 58, Mario Cuenca 90+3pen; Diego Miranda 15, César Carranza 45pen, Diego Mateo 80"
+2008-03-09,estudiantes-la-plata,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,5,
+2008-03-14,club-atletico-olimpo,rosario-central,1,3,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,6,"scorers as printed: Josemir Lujambio 70; Emiliano Zelaya 35, 63, Cristian González 86"
+2008-03-14,estudiantes-la-plata,club-atletico-san-martin-san-juan,3,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,6,"scorers as printed: Iván Moreno y Fabianesi 34, Leandro Lázzaro 41, 43; Félix Décima 20, Martín Bravo 58"
+2008-03-15,banfield-athletic-club,club-atletico-tigre,3,3,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,6,"scorers as printed: Cristian Lucchetti 18, Darío Cvitanich 85, Luciano Civelli 90; Santiago Morero 6, Matías Giménez 46, Román Martínez 80"
+2008-03-15,colon-santa-fe,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,6,scorers as printed: Gabriel Hauche 15
+2008-03-15,club-atletico-independiente,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,Racing Club,clausura,6,"printed venue note: [at Racing Club]; scorers as printed: Daniel Montenegro 49, Matías Di Gregorio 54, Germán Denis 57; Matías Escobar 62"
+2008-03-16,river-plate-buenos-aires,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,6,
+2008-03-16,newells-old-boys,arsenal-de-sarandi,4,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,6,"scorers as printed: Alejandro Da Silva 7, 46, Juan Ferreyra 44, 89; José Luis Calderón 80"
+2008-03-16,club-atletico-huracan,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Argentinos Jrs.,clausura,6,printed venue note: [at Argentinos Jrs.]
+2008-04-23,gimnasia-y-esgrima-de-jujuy,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,6,"scorers as printed: César Carranza 56, Facundo Pérez Castro 83"
+2008-04-23,san-lorenzo-de-almagro,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,6,scorers as printed: Jonathan Bottinelli 14
+2008-03-21,arsenal-de-sarandi,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,7,scorers as printed: Gonzalo Bergessio 84
+2008-03-21,club-atletico-tigre,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,7,"scorers as printed: Román Martínez 39, Matías Giménez 85"
+2008-03-22,rosario-central,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,7,"scorers as printed: Emilio Zelaya 56, José Vizcarra 84; Nicolás Pavlovich 33"
+2008-03-22,argentinos-juniors,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,7,scorers as printed: Juan Mercier 11
+2008-03-22,racing-club-avellaneda,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,7,"printed: awarded 0-2; abandoned at 1-2 in 77' due to crowd trouble; awarded result (printed `awd`); the printed table counts the award; scorers as printed: Claudio Fileppi 41; Diego Galván 58, Leandro Lázzaro 61"
+2008-03-23,velez-sarsfield,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,7,"scorers as printed: Alexis Sánchez 8, Radamel Falcao 11"
+2008-03-23,boca-juniors,colon-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,7,"scorers as printed: Jesús Dátolo 6, Leandro Gracián 38; César González 90+3"
+2008-03-23,club-atletico-san-martin-san-juan,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,7,"scorers as printed: Martín Bravo 1, Luis Tonelotto 35"
+2008-03-23,gimnasia-y-esgrima-la-plata,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,7,
+2008-03-24,club-atletico-lanus,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,7,scorers as printed: Ignacio Fideleff 24; Roberto Dovetta 53
+2008-03-28,racing-club-avellaneda,club-atletico-san-martin-san-juan,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,Lanús,clausura,8,"printed venue note: [at Lanús]; scorers as printed: José Chatruc 54; Sebastián Brusco 33pen, Martín Bravo 38"
+2008-03-28,colon-santa-fe,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,8,
+2008-03-29,estudiantes-la-plata,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,8,scorers as printed: Iván Moreno y Fabianesi 89
+2008-03-29,gimnasia-y-esgrima-de-jujuy,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,8,scorers as printed: Silvio Iuvalé 39; Emilio Zelaya 68
+2008-03-29,banfield-athletic-club,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,8,"scorers as printed: Darío Cvitanich 11, Jairo Patiño 61, 85; Gabriel Hauche 12, Andrés Scotti 90+2"
+2008-03-29,san-lorenzo-de-almagro,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,Boca Juniors,clausura,8,"printed venue note: [at Boca Juniors]; scorers as printed: Andrés Silvera 2, Andrés D'Alessandro 46, 82; Sebastián Blanco 65"
+2008-03-30,club-atletico-olimpo,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,8,scorers as printed: Josemir Lujambio 80; Leandro Gracián 36
+2008-03-30,club-atletico-huracan,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Argentinos Jrs.,clausura,8,printed venue note: [at Argentinos Jrs.]
+2008-03-30,newells-old-boys,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,8,scorers as printed: Rolando Schiavi 22pen; Sebastiàn Rusculleda 33
+2008-03-30,river-plate-buenos-aires,arsenal-de-sarandi,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Vélez Sarsfield,clausura,8,printed venue note: [at Vélez Sarsfield]; scorers as printed: Rodrigo Archubi 34
+2008-04-04,velez-sarsfield,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,9,scorers as printed: Facundo Coria 74; Erwin Avalos 57
+2008-04-04,club-atletico-san-martin-san-juan,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,9,"scorers as printed: Mario Pacheco 3, Martín Bravo 86"
+2008-04-05,arsenal-de-sarandi,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,9,
+2008-04-05,rosario-central,newells-old-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,9,scorers as printed: Santiago Salcedo 42
+2008-04-05,boca-juniors,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,9,scorers as printed: Martín Palermo 58; Luciano Civelli 16
+2008-04-05,club-atletico-independiente,colon-santa-fe,1,3,,SRC:https://www.rsssf.org/tablesa/arg08.html,Racing Club,clausura,9,"printed venue note: [at Racing Club]; scorers as printed: Germán Denis 80; Diego Chitzoff 24, Sebastián Romero 26, Darío Gandín 46"
+2008-04-06,gimnasia-y-esgrima-la-plata,club-atletico-olimpo,4,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,9,"scorers as printed: Diego Alonso 35, 69, Federico Domínguez 90+2, Hernán Salvatierra 90+5; Leonardo Ulloa 42, Diego Barrado 90+1pen"
+2008-04-06,argentinos-juniors,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,9,scorers as printed: Gabriel Hauche 63; Jorge Luna 73
+2008-04-06,club-atletico-tigre,san-lorenzo-de-almagro,1,5,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,9,"scorers as printed: Matías Giménez 21; Juan Carlos Menseguez 3, 10, 47, Aureliano Torres 40pen, Daniel Bilos 61"
+2008-04-06,club-atletico-lanus,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,9,scorers as printed: Diego Buonanotte 68
+2008-04-11,estudiantes-la-plata,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,10,scorers as printed: Juan Sebastián Verón 86
+2008-04-11,newells-old-boys,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,10,"scorers as printed: Germán Re 44, Alejandro Da Silva 49"
+2008-04-12,colon-santa-fe,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,10,scorers as printed: Rubén Ramírez 90+2
+2008-04-12,banfield-athletic-club,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,10,
+2008-04-12,club-atletico-olimpo,club-atletico-independiente,1,3,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,10,"scorers as printed: Josemir Lujambio 86; Germán Denis 20, 37, Daniel Montenegro 32"
+2008-04-12,san-lorenzo-de-almagro,rosario-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,10,"scorers as printed: Gonzalo Bergessio 8, Bernardo Romeo 24, Adrián González 58pen; Leonardo Borzani 29"
+2008-04-13,velez-sarsfield,club-atletico-san-martin-san-juan,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,10,"scorers as printed: Santiago Silva 19, 51"
+2008-04-13,gimnasia-y-esgrima-de-jujuy,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,10,"scorers as printed: Luis Escalada 84; Jesús Dátolo 59, 82"
+2008-04-13,river-plate-buenos-aires,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,10,scorers as printed: Radamel Falcao 50
+2008-04-13,racing-club-avellaneda,arsenal-de-sarandi,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,10,scorers as printed: Franco Sosa 62
+2008-04-18,club-atletico-independiente,banfield-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Racing Club,clausura,11,"printed venue note: [at Racing Club]; scorers as printed: Daniel Montenegro 4, Germán Denis 55pen, Mariano Herrón 90pen"
+2008-04-18,club-atletico-huracan,club-atletico-olimpo,3,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Argentinos Jrs.,clausura,11,"printed venue note: [at Argentinos Jrs.]; scorers as printed: Andrés Franzoia 3, 43, Eduardo Domínguez 79"
+2008-04-19,gimnasia-y-esgrima-la-plata,gimnasia-y-esgrima-de-jujuy,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,11,"scorers as printed: Diego Alonso 26, Federico Domínguez 47; Juan Arroyo 15"
+2008-04-19,boca-juniors,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,11,"scorers as printed: Rodrigo Palacio 55, Martín Palermo 80; Santiago Salcedo 74"
+2008-04-19,club-atletico-lanus,racing-club-avellaneda,3,3,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,11,"scorers as printed: José Sand 45, 48, Nicolás Ramírez 89; Maximiliano Moralez 13, 44, Emir Faccioli 39og"
+2008-04-20,arsenal-de-sarandi,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,11,
+2008-04-20,club-atletico-san-martin-san-juan,colon-santa-fe,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,11,"scorers as printed: Pablo Frontini 54; Martín Cardetti 44, Rubén Ramírez 49"
+2008-04-20,rosario-central,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,11,"scorers as printed: Emilio Zelaya 29, Martín Arzuaga 43; Diego Buonanotte 19"
+2008-04-20,argentinos-juniors,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,11,"scorers as printed: Pablo Barzola 70, Gabriel Pérez 90; Aureliano Torres 45pen"
+2008-04-20,club-atletico-tigre,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,11,scorers as printed: Martín Galmarini 31; José Basanta 53
+2008-04-25,estudiantes-la-plata,rosario-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,12,"scorers as printed: Juan Salgueiro 56, Juan Manuel Díaz 67, Pablo Piatti 71; José Vizcarra 65pen"
+2008-04-25,banfield-athletic-club,club-atletico-huracan,4,3,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,12,"scorers as printed: Jerónimo Barrales 18, 85, Iván Pavlovich 32, Javier Villarreal 79; Andrés Franzoia 3, Federico Nieto 51, Paolo Goltz 90"
+2008-04-26,racing-club-avellaneda,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,12,
+2008-04-26,gimnasia-y-esgrima-de-jujuy,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,12,"scorers as printed: Juan Arraya 62; Hernán Fredes 12, Daniel Montenegro 56"
+2008-04-26,club-atletico-olimpo,colon-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,12,"scorers as printed: Leandro González 10, Josemir Lujambio 38; Rubén Ramírez 75"
+2008-04-26,velez-sarsfield,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,12,"scorers as printed: Leonel Ríos 14, Santiago Silva 43, Pablo Lima 90; Nicolás Ramírez 5, Germán Cano 13"
+2008-04-27,river-plate-buenos-aires,argentinos-juniors,4,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,12,"scorers as printed: Diego Buonanotte 32, 49, Sebastián Abreu 61, Radamel Falcao García 90+4; Alejandro Delorte 41, Pablo Barzola 57"
+2008-04-27,san-lorenzo-de-almagro,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,12,scorers as printed: Juan Carlos Menseguez 2
+2008-04-27,newells-old-boys,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,12,scorers as printed: Carlos Kletnicki 6og
+2008-04-27,arsenal-de-sarandi,club-atletico-san-martin-san-juan,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,12,"scorers as printed: Luciano Leguizamón 60pen, 85; Martín Bravo 24"
+2008-05-02,club-atletico-huracan,gimnasia-y-esgrima-de-jujuy,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Argentinos Jrs.,clausura,13,printed venue note: [at Argentinos Jrs.]; scorers as printed: Andrés Franzoia 8
+2008-05-02,club-atletico-lanus,arsenal-de-sarandi,2,6,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,13,"scorers as printed: Leonardo Sigali 52, Nicolás Ramírez 54; Luciano Leguizamón 5, 44, Pablo Garnier 10, 25, Leonardo Biagini 63, Mario Cuenca 71pen"
+2008-05-03,club-atletico-independiente,newells-old-boys,3,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Racing Club,clausura,13,"printed venue note: [at Racing Club]; scorers as printed: Germán Denis 32, 37, Guillermo Rodríguez 45"
+2008-05-03,colon-santa-fe,banfield-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,13,"scorers as printed: Leonardo Prediger 1, Rubén Ramírez 49, 72; Sebastián Blazquez 23og, Darío Cvitanich 88"
+2008-05-03,club-atletico-san-martin-san-juan,club-atletico-olimpo,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,13,scorers as printed: Leandro González 45
+2008-05-03,argentinos-juniors,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,13,"scorers as printed: Gabriel Hauche 25, Alejandro Delorte 50; Mauricio Carrasco 73"
+2008-05-04,boca-juniors,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,13,scorers as printed: Sebastián Battaglia 14
+2008-05-04,rosario-central,racing-club-avellaneda,3,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,13,"scorers as printed: José Vizcarra 77, Damián Díaz 83, Cristian González 90; Ronald Raldes 43og, Facundo Sava 87"
+2008-05-04,club-atletico-tigre,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,13,"scorers as printed: Damián Escudero 65, Santiago Silva 80"
+2008-05-04,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,13,"scorers as printed: Federico Domínguez 30pen; Andrés D'Alessandro 61, Bernardo Romeo 84"
+2008-05-09,arsenal-de-sarandi,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,14,scorers as printed: Pablo Garnier 51
+2008-05-09,gimnasia-y-esgrima-de-jujuy,colon-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,14,"scorers as printed: Luciano De Bruno 26, César Carranza 27; Rubén Ramírez 13, 53"
+2008-05-10,banfield-athletic-club,club-atletico-olimpo,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,14,"scorers as printed: Luciano Civelli 4, Jerónimo Barrales 44; Josemir Lujambio 32"
+2008-05-10,club-atletico-san-martin-san-juan,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,14,"scorers as printed: Martín Bravo 12; Emir Faccioli 90+1, José Sand 90+4"
+2008-05-10,velez-sarsfield,rosario-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,14,"scorers as printed: Jonathan Cristaldo 61, Damián Escudero 83; Mario Paglialunga 86"
+2008-05-10,racing-club-avellaneda,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,14,scorers as printed: Franco Sosa 41; Néstor Ortigoza 2
+2008-05-11,estudiantes-la-plata,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,14,scorers as printed: Ezequiel Maggiolo 75
+2008-05-11,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,4,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,14,"scorers as printed: Matías Abelairas 37, 53, Diego Buonanotte 50, Ariel Ortega 74; Ignacio Piatti 26, Juan Neira 40"
+2008-05-11,san-lorenzo-de-almagro,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,14,scorers as printed: Guillermo Rodríguez 46
+2008-05-11,newells-old-boys,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,14,scorers as printed: Federico Nieto 43
+2008-05-16,banfield-athletic-club,club-atletico-san-martin-san-juan,5,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,15,"scorers as printed: Darío Cvitanich 8, 64, José Devaca 19, Jerónimo Barrales 49, Jairo Patiño 58; Luis Tonelotto 89"
+2008-05-16,colon-santa-fe,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,15,scorers as printed: Marcelo Goux 53; Santiago Salcedo 54
+2008-05-17,argentinos-juniors,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,15,"scorers as printed: Sergio Escudero 58, Alvaro Pereira 86"
+2008-05-17,boca-juniors,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,15,"scorers as printed: Gabriel Paletta 73, Ricardo Noir 90+4; Reinaldo Navia 14"
+2008-05-17,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,15,"scorers as printed: Federico Domínguez 65; Ezequiel Maggiolo 22, 70"
+2008-05-17,rosario-central,arsenal-de-sarandi,3,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,15,"scorers as printed: Leonardo Borzani 12, Cristian González 22pen, José Vizcarra 83"
+2008-05-18,club-atletico-olimpo,gimnasia-y-esgrima-de-jujuy,2,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,15,"scorers as printed: Héctor Desvaux 88og, Mauro Olivi 90+6"
+2008-05-18,club-atletico-tigre,club-atletico-lanus,1,4,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,15,"scorers as printed: Sebastián Ereros 40; José Sand 13, 45, Matías Fritzler 23, Sebastián Salomón 54"
+2008-05-18,club-atletico-huracan,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Argentinos Jrs.,clausura,15,printed venue note: [at Argentinos Jrs.]
+2008-05-18,club-atletico-independiente,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Racing Club,clausura,15,printed venue note: [at Racing Club]
+2008-05-23,club-atletico-san-martin-san-juan,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,16,"scorers as printed: Carlos Recalde 11; Lucas Pratto 43, Diego Castaño 90"
+2008-05-23,arsenal-de-sarandi,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,16,scorers as printed: Gabriel Peñalba 11
+2008-05-24,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,16,scorers as printed: Federico Domínguez 3og; Néstor Martirena 86
+2008-05-24,river-plate-buenos-aires,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,16,scorers as printed: Diego Buonanotte 81
+2008-05-24,gimnasia-y-esgrima-de-jujuy,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,16,scorers as printed: César Carranza 27; Darío Cvitanich 45
+2008-05-25,estudiantes-la-plata,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,16,scorers as printed: Juan Sebastián Verón 51; Germán Denis 86
+2008-05-25,san-lorenzo-de-almagro,colon-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,16,"scorers as printed: Aureleano Torres 39, 49pen; Rubén Ramírez 8"
+2008-05-25,club-atletico-lanus,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,16,
+2008-05-25,velez-sarsfield,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,16,scorers as printed: Damián Escudero 55; Lucas Viatri 85
+2008-05-26,newells-old-boys,club-atletico-olimpo,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,16,scorers as printed: Mauro Olivi 59
+2008-05-30,rosario-central,club-atletico-tigre,4,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,17,"scorers as printed: Alexis Danelón 34, José Vizcarra 48, Tomás Costa 64, Martín Arzuaga 76; Damián Leyes 37, Román Martínez 50"
+2008-05-30,argentinos-juniors,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,17,"scorers as printed: Alvaro Pereira 20, 76, Gabriel Hauche 23"
+2008-05-31,banfield-athletic-club,newells-old-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,17,scorers as printed: Santiago Salcedo 45
+2008-05-31,gimnasia-y-esgrima-de-jujuy,club-atletico-san-martin-san-juan,3,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,17,"scorers as printed: César Carranza 7, 70, Héctor Desvaux 65; Pablo Frontini 32"
+2008-05-31,club-atletico-independiente,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,Vélez Sarsfield,clausura,17,printed venue note: [at Vélez Sarsfield]
+2008-06-01,gimnasia-y-esgrima-la-plata,velez-sarsfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,17,"scorers as printed: Juan Cuevas 17, Néstor Martirena 90+2; Waldo Ponce 4"
+2008-06-01,club-atletico-olimpo,san-lorenzo-de-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,17,"scorers as printed: Diego Barrado 48, 50, Federico Mancinelli 90+4; Andrés Silvera 45, 67"
+2008-06-01,boca-juniors,arsenal-de-sarandi,3,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,17,"scorers as printed: Mauro Boselli 58, 74, 80; Luciano Leguizamón 46"
+2008-06-01,colon-santa-fe,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,17,"scorers as printed: Darío Gandín 80; Cristian Villagra 57, Alexis Sánchez 77"
+2008-06-01,club-atletico-huracan,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,Argentinos Jrs.,clausura,17,printed venue note: [at Argentinos Jrs.]; scorers as printed: Federico Nieto 26; Juan Sebastián Verón 5pen
+2008-06-06,arsenal-de-sarandi,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,18,scorers as printed: Luciano Leguizamón 46
+2008-06-06,newells-old-boys,gimnasia-y-esgrima-de-jujuy,2,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,18,"scorers as printed: Santiago Salcedo 57, 71; Marcelo Quinteros 38, César Carranza 64"
+2008-06-07,racing-club-avellaneda,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,18,scorers as printed: Facundo Sava 35
+2008-06-07,club-atletico-san-martin-san-juan,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,18,
+2008-06-07,club-atletico-tigre,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,18,scorers as printed: Martín Galmarini 12
+2008-06-07,san-lorenzo-de-almagro,banfield-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,18,"scorers as printed: Gonzalo Bergessio 17, 24, 73; Luciano Civelli 33, Darío Cvitanich 53"
+2008-06-08,estudiantes-la-plata,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,18,
+2008-06-08,river-plate-buenos-aires,club-atletico-olimpo,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,18,"scorers as printed: Diego Buonanotte 17, 78; Josemir Lujambio 65"
+2008-06-08,velez-sarsfield,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,18,
+2008-06-08,club-atletico-lanus,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,18,"scorers as printed: Sebastián Salomón 14; Martín Palermo 45, 56pen, Rodrigo Palacio 75"
+2008-06-20,argentinos-juniors,rosario-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,19,"scorers as printed: Alejandro Delorte 44, 82; Damián Díaz 15"
+2008-06-21,club-atletico-huracan,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,Argentinos Jrs.,clausura,19,"printed venue note: [at Argentinos Jrs.]; scorers as printed: Eduardo Domínguez 90+2; Jonathan Cristaldo 2, Darío Ocampo 83"
+2008-06-21,club-atletico-independiente,arsenal-de-sarandi,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,Racing Club,clausura,19,printed venue note: [at Racing Club]; scorers as printed: Carlos Matheu 82; José Luis Calderón 33
+2008-06-21,newells-old-boys,club-atletico-san-martin-san-juan,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,19,scorers as printed: Nicolás Spolli 78
+2008-06-21,gimnasia-y-esgrima-la-plata,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,19,"scorers as printed: Ignacio Piatti 79; Sebastián Blanco 32, José Sand 49"
+2008-06-22,club-atletico-olimpo,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,19,"scorers as printed: Javier Paez 51; Pablo Luguercio 2, Ezequiel Maggiolo 63"
+2008-06-22,colon-santa-fe,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,19,scorers as printed: Germán Rivarola 90+2
+2008-06-22,boca-juniors,club-atletico-tigre,6,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,19,"scorers as printed: Rodrigo Palacio 6, 53, Martín Palermo 30, 60, Gabriel Paletta 40, Hugo Chávez 83; Román Martínez 28, 55"
+2008-06-22,gimnasia-y-esgrima-de-jujuy,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,19,"scorers as printed: Luis Escalada 13, Jorge Luna 87; Gonzalo Bergessio 9, Bernardo Romeo 57"
+2008-06-22,banfield-athletic-club,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg08.html,,clausura,19,"scorers as printed: Darío Cvitanich 42, 51pen; Radamel Falcao 70, 86, Matías Abelairas 83"
