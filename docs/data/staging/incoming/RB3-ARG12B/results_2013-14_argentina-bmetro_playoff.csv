@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2014-05-28,fenix-buenos-aires-1965,club-atletico-temperley,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,reducido,semifinals-first-leg,
+2014-05-28,platense,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,reducido,semifinals-first-leg,
+2014-06-01,club-atletico-atlanta,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,reducido,semifinals-second-leg,printed note: [pso]
+2014-06-01,club-atletico-temperley,fenix-buenos-aires-1965,2,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,reducido,semifinals-second-leg,
+2014-06-05,platense,club-atletico-temperley,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,reducido,final-first-leg,
+2014-06-08,club-atletico-temperley,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg2014.html,,reducido,final-second-leg,printed note: [pso]

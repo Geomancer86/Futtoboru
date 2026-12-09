@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2015-11-24,central-cordoba-rosario,deportivo-laferrere-ar-unresolved,0,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Gabino Sosa, Rosario",reducido,semi-finals-first-leg,
+2015-11-24,sportivo-dock-sud,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"De los Inmigrantes, Dock Sud",reducido,semi-finals-first-leg,
+2015-11-30,talleres-remedios-de-escalada,sportivo-dock-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Talleres de Remedios de Escalada, Remedios de Escalada",reducido,semifinals-second-leg,
+2015-11-30,deportivo-laferrere-ar-unresolved,central-cordoba-rosario,0,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Ciudad de Laferrere, Gregorio de Laferrere",reducido,semifinals-second-leg,"printed note: [pso, Ciudad de Laferrere, Gregorio de Laferrere]"
+2015-12-04,central-cordoba-rosario,talleres-remedios-de-escalada,0,1,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Gabino Sosa, Rosario",reducido,final-first-leg,
+2015-12-08,talleres-remedios-de-escalada,central-cordoba-rosario,0,0,,SRC:https://www.rsssf.org/tablesa/arg2015a.html,"Talleres de Remedios de Escalada, Remedios de Escalada",reducido,final-second-leg,

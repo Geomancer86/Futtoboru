@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2012-13,1,argentino-de-quilmes,34,27,2,5,65,19,83,"points computed 3W+D (the template prints no points column); printed table differs from the printed results: GA printed 19, re-summed 20; kept as printed",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,2,deportivo-riestra,34,21,6,7,48,20,69,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,3,san-martin-de-burzaco-ar-unresolved,34,20,6,8,62,34,66,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,4,ituzaingo-1965,34,15,12,7,32,18,57,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,5,juventud-unida-san-miguel-1965,34,14,13,7,35,20,55,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,6,leandro-n-alem-1965,34,16,7,11,37,30,55,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,7,centro-espanol-ar-unresolved,34,15,9,10,43,24,54,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,8,muniz-ar-unresolved,34,15,8,11,33,30,53,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,9,victoriano-arenas-1965,34,13,9,12,37,30,48,"points computed 3W+D (the template prints no points column); printed table differs from the printed results: GF printed 37, re-summed 38; kept as printed",SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,10,lugano-ar-unresolved,34,12,8,14,39,38,44,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,11,atlas-ar-unresolved,34,10,14,10,34,33,44,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,12,claypole-ar-unresolved,34,9,11,14,25,47,38,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,13,canuelas-ar-unresolved,34,8,10,16,21,37,34,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,14,central-ballester-ar-unresolved,34,8,8,18,34,58,32,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,15,argentino-de-rosario-ar-unresolved,34,7,10,17,28,43,31,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,16,deportivo-paraguayo-1965,34,6,9,19,22,55,27,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,17,yupanqui-ar-unresolved,34,4,13,17,22,47,25,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13
+2012-13,18,puerto-nuevo-ar-unresolved,34,5,7,22,19,53,22,points computed 3W+D (the template prints no points column),SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_D_2012-13

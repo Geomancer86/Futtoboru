@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2014-11-25,barracas-central,villa-dalmine,1,1,,SRC:https://www.rsssf.org/tablesa/arg2015.html,"Claudio ""Chiqui"" Tapia",reducido,quarter-finals,
+2014-11-25,club-tristan-suarez,club-deportivo-moron,0,0,,SRC:https://www.rsssf.org/tablesa/arg2015.html,20 de Octubre,reducido,quarter-finals,
+2014-11-29,club-atletico-acassuso,club-tristan-suarez,1,3,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Ciudad de Vicente López,reducido,semi-finals,
+2014-11-29,estudiantes-buenos-aires,villa-dalmine,0,0,,SRC:https://www.rsssf.org/tablesa/arg2015.html,Ciudad de Caseros,reducido,semi-finals,
+2014-12-03,villa-dalmine,club-tristan-suarez,0,1,,SRC:https://www.rsssf.org/tablesa/arg2015.html,El Coliseo de Mitre y Puccini,reducido,final,
+2014-12-08,club-tristan-suarez,villa-dalmine,0,2,,SRC:https://www.rsssf.org/tablesa/arg2015.html,20 de Octubre,reducido,final,
