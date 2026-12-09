@@ -852,8 +852,10 @@ public class GameData {
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
-                "network", "strs!", "weight", "int!", "confidence", "enum:data_confidence!", "sources", "strs!",
-                "notes", "str");
+                "network", "strs!", "weight", "int!",
+                // REV65-05: era gate (rung secretary|manager, dated, optional country, default of its rung), as validate.py
+                "rung", "str", "from", "date", "until", "date", "country", "refs:country", "default", "bool",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
         spec("charity_cup", "id", "str!", "name", "str!", "region", "str!", "charity", "str!", "founded", "int",
                 "clubs", "refs:club!", "startMonth", "int!", "from", "int!", "to", "int", "confidence",
