@@ -1266,8 +1266,7 @@ public class JobManager {
             message.setTitle(LanguageModLoader.format("approach_title", club.getName()));
             message.setPlainTextMessage(LanguageModLoader.format("approach_letter", club.getName(),
                     Money.format(offer.getSalary()), offer.getContractLengthMonths(), approachWhy(offer),
-                    offer.getExpirationDate().toLocalDate().format(
-                            java.time.format.DateTimeFormatter.ofPattern("d MMMM yyyy", java.util.Locale.ENGLISH))));
+                    com.rndmodgames.localization.GameFormat.mediumDate(offer.getExpirationDate().toLocalDate())));
         } else {
             message.setTitle(LanguageModLoader.getValue("jobs_msg_offer_title"));
             message.setPlainTextMessage(LanguageModLoader.format("msg_job_offer_text",
