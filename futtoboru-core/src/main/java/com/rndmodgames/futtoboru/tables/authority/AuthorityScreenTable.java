@@ -59,6 +59,9 @@ public class AuthorityScreenTable extends VisTable {
     public static final String MEETING_CARD_NAME = "authority-meeting-card";
     /** GB-2: the offices card */
     public static final String OFFICES_CARD_NAME = "authority-offices-card";
+    /** ASM-13: the president's desk (the vision's five indicators) of a body he chairs */
+    public static final String DESK_NAME = "authority-desk-";
+    public static final String REVIEW_NAME = "authority-format-review-";
     /** FIX-ARG-WORLD: the prefix of a body's row (its data id follows), for the headless tests */
     public static final String BODY_ROW_PREFIX = "authority-body-";
     /** W-11: the name of the Sandbox rule book (headless tests find it). */
@@ -142,6 +145,24 @@ public class AuthorityScreenTable extends VisTable {
             VisTable offices = officesCard(today);
             offices.setName(OFFICES_CARD_NAME);
             content.add(offices).growX().padLeft(pad()).row();
+        }
+
+        for (com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body chaired : bodies.bodies()) { // ASM-13
+            if (com.rndmodgames.futtoboru.engine.era.Presidency.holds(currentGame, chaired)) {
+                section(LanguageModLoader.format("asm13_desk_title", bodyText(BODY_KEY, chaired.id(), today)));
+                VisTable desk = presidentDesk(chaired);
+                desk.setName(DESK_NAME + chaired.id());
+                content.add(desk).growX().padLeft(pad()).row();
+            }
+        }
+
+        // ASM-15: the advisors of each body whose chair the player holds
+        for (com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body b : bodies.bodies()) {
+            if (com.rndmodgames.futtoboru.engine.era.Presidency.holds(currentGame, b)) {
+                section(com.rndmodgames.localization.LanguageModLoader.format("asm15_section", b.name()));
+                content.add(new AdvisorsPanel(currentGame, bodies, b, today,
+                        Futtoboru.randomOf((Futtoboru) game), this::updateDynamicComponents)).growX().padLeft(pad()).row();
+            }
         }
 
         if (com.rndmodgames.futtoboru.engine.era.SandboxRules.sandbox(currentGame)) { // W-11: the rule book
@@ -388,6 +409,55 @@ public class AuthorityScreenTable extends VisTable {
             VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_council_members", councilYear,
                     names.toString())));
             t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padTop(UiTheme.space("xs")).row();
+        }
+        return t;
+    }
+
+    /** ASM-13: the five vision axes as the world reads them: words + stars, the trend and the why; his stated ones marked */
+    private VisTable presidentDesk(com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body) {
+        VisTable t = new VisTable();
+        t.defaults().left();
+        java.util.List<String> stated = com.rndmodgames.futtoboru.engine.era.VisionQuiz.stated(currentGame, body.id());
+        t.add(new WrapLabel(stated.isEmpty() ? text("asm13_desk_no_vision")
+                : LanguageModLoader.format("vision_done", com.rndmodgames.futtoboru.engine.era.VisionQuiz.words(stated))))
+            .width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padBottom(UiTheme.space("xs")).row();
+        // ASM-14: the mandate, in words + stars, with the latest decision that moved it
+        int mandateStars = com.rndmodgames.futtoboru.engine.era.Mandate.stars(currentGame, body.id(),
+                com.rndmodgames.futtoboru.engine.era.Presidency.CAST_PLAYER);
+        VisTable mandate = new VisTable();
+        mandate.add(wrapped(new WrapLabel(text("mandate_desk_label")))).width(UiTheme.size("col.wide")).left().top().padRight(pad());
+        mandate.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(text(com.rndmodgames.futtoboru.engine.era.Mandate.levelKey(mandateStars)),
+                com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(mandateStars), null, false)).left().top();
+        t.add(mandate).left().row();
+        com.rndmodgames.futtoboru.engine.era.Mandate.Judgement lastDecision = com.rndmodgames.futtoboru.engine.era.Mandate
+                .last(currentGame, body.id(), com.rndmodgames.futtoboru.engine.era.Presidency.CAST_PLAYER);
+        VisLabel mandateWhy = wrapped(new WrapLabel(lastDecision == null ? text("mandate_desk_none") : lastDecision.why()));
+        mandateWhy.setColor(UiTheme.color("text.secondary"));
+        t.add(mandateWhy).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padBottom(UiTheme.space("xs")).row();
+        for (com.rndmodgames.futtoboru.engine.era.VisionIndicators.Reading r
+                : com.rndmodgames.futtoboru.engine.era.VisionIndicators.all(currentGame)) {
+            VisTable row = new VisTable();
+            String axis = text(r.axisKey());
+            VisLabel name = wrapped(new WrapLabel(stated.contains(r.axis()) ? LanguageModLoader.format("asm13_desk_stated", axis) : axis));
+            row.add(name).width(UiTheme.size("col.wide")).left().top().padRight(pad());
+            row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(text(r.levelKey()), r.rating(),
+                    null, false)).left().top().padRight(pad());
+            row.add(CompetitionUi.dim(text(r.trendKey()))).left().top();
+            t.add(row).left().row();
+            VisLabel why = wrapped(new WrapLabel(r.why()));
+            why.setColor(UiTheme.color("text.secondary"));
+            t.add(why).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padBottom(UiTheme.space("xs")).row();
+        }
+        // ASM-18: the formats a season has been played on, the forecast against what came out
+        java.util.List<com.rndmodgames.futtoboru.engine.era.FormatForecast.Review> reviews = com.rndmodgames.futtoboru.engine.era.FormatForecast
+                .reviews(currentGame, body.id(), currentGame.getGameDate().toLocalDate());
+        if (!reviews.isEmpty()) {
+            t.add(CompetitionUi.dim(text("fc_desk_title"))).left().padTop(UiTheme.space("xs")).row();
+            for (com.rndmodgames.futtoboru.engine.era.FormatForecast.Review r : reviews) {
+                VisLabel line = wrapped(new WrapLabel(r.line()));
+                line.setName(REVIEW_NAME + body.id());
+                t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().row();
+            }
         }
         return t;
     }

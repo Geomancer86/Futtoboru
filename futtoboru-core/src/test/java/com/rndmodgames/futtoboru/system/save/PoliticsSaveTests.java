@@ -93,6 +93,8 @@ class PoliticsSaveTests {
         s.casts().put("afa/executive/1968/referees", "yes");
         s.outcomes().put("afa/executive/1968/referees", "yes|1|1|1|player");
         s.sent().put("agenda/afa/executive/1968/0", "1969-02-03");
+        s.advisors().put("player/afa/treasurer", "7|Test Man|14|lawful|good|120|1969-02-03"); // ASM-15
+        s.advisorPaid().put("player/afa", "10");
         s.visionAnswers().put("afa/wages", "a");
         s.visions().put("afa/player", "lower,fair");
         s.visions().put("afa/ai:Don Pedro", "earning");
@@ -108,6 +110,8 @@ class PoliticsSaveTests {
         assertEquals(s.casts(), back.casts());
         assertEquals(s.outcomes(), back.outcomes());
         assertEquals(s.sent(), back.sent());
+        assertEquals(s.advisors(), back.advisors());
+        assertEquals(s.advisorPaid(), back.advisorPaid());
         assertEquals(s.visionAnswers(), back.visionAnswers());
         assertEquals(s.visions(), back.visions());
         assertEquals(once, SaveCodec.encode(again.getGame(), "ASM-10", AT), "byte for byte");

@@ -45,6 +45,7 @@ public final class Presidency {
     public static final String MSG_CASTING = "PRES_CASTING";
     public static final String MSG_OUTCOME = "PRES_OUTCOME";
     /** ASM-12: the vision questionnaire's letter, sent once a term to the player-president */
+    public static final String MSG_MANDATE = "PRES_MANDATE";
     public static final String MSG_VISION = "PRES_VISION";
 
     static final int LETTER_DAYS = 14;
@@ -58,7 +59,7 @@ public final class Presidency {
     static final String NO = "no";
     static final String ABSTAIN = "abstain";
     /** who decided a tie */
-    static final String CAST_PLAYER = "player";
+    public static final String CAST_PLAYER = "player";
     static final String CAST_AI = "president";
     static final String CAST_NONE = "none";
     /** no tie: the members decided */
@@ -187,6 +188,9 @@ public final class Presidency {
         Map<String, Double> offer = new LinkedHashMap<>();
         for (String d : Needs.DIMS) {
             offer.put(d, d.equals(focus) ? ClubBoardElection.FOCUS_OFFER : ClubBoardElection.OTHER_OFFER);
+        }
+        if (holds(game, bodyId, officeId)) { // ASM-14: the sitting president's mandate lifts or lowers his offer
+            offer = Mandate.lift(offer, Mandate.factor(game, bodyId, CAST_PLAYER));
         }
         return new BlocVote.Option("player", name, offer, BlocVote.Backer.CHAIR);
     }
@@ -344,7 +348,9 @@ public final class Presidency {
             votes.add(d < P_ABSTAIN ? ABSTAIN : d < (1 + P_ABSTAIN) / 2 ? YES : NO);
         }
         String aiCast = president == null || CAST_PLAYER.equals(president) ? ""
-                : rng.fork("pol:" + body.id() + ":" + exec.id() + ":cast:" + season + ":" + q.id()).nextBoolean() ? YES : NO;
+                : Counsel.follow(game, body.id(), president, q.id(), season, rng,
+                        rng.fork("pol:" + body.id() + ":" + exec.id() + ":cast:" + season + ":" + q.id()).nextBoolean())
+                                ? YES : NO; // ASM-16: his advisor's advice, by the man's skill
         s.motions().put(motionKey(body.id(), exec.id(), season, q.id()),
                 today + "|" + String.join(",", votes) + "|" + aiCast + "|" + slot);
         if (member) {
@@ -497,6 +503,14 @@ public final class Presidency {
                 }
             }
         }
+        String chair = president(game, data, body, today == null ? put : today, null);
+        if (chair != null) { // ASM-14: the chair's decision is judged against his stated vision (D31: an AI chair too)
+            Mandate.Judgement j = Mandate.decide(game, body.id(), chair, season, questionId, questionId + "." + result,
+                    today == null ? put : today);
+            if (j != null && CAST_PLAYER.equals(chair)) {
+                sent.add(Mandate.reaction(body, j, today == null ? put : today, messages));
+            }
+        }
         if (member || holds(game, body)) {
             Message letter = outcomeLetter(game, data, body, questionId, result, yes, no, abstain, caster,
                     today == null ? put : today);
@@ -534,6 +548,9 @@ public final class Presidency {
                 continue;
             }
             boolean chair = holds(game, body.id(), pres.id());
+            if (chair || president(game, data, body, today, rng) != null) { // ASM-15: the advisors hire and are paid
+                Advisors.daily(game, data, body, chair, today, rng);
+            }
             if (!chair && ExecSeat.seated(game, body, exec)) {
                 LocalDate election = nextElection(game, data, body, pres, today, rng);
                 String sentKey = "invite/" + candidacyKey(body.id(), pres.id(), String.valueOf(election));
@@ -694,7 +711,7 @@ public final class Presidency {
         }
     }
 
-    private static Message letter(String type, String bodyId, String title, String text, String data, LocalDate today) {
+    static Message letter(String type, String bodyId, String title, String text, String data, LocalDate today) {
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(type);

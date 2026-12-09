@@ -18,7 +18,11 @@ import java.util.TreeMap;
  * <li>{@code casts}: {@code body/office/season/question} = the player-president's casting vote</li>
  * <li>{@code visionAnswers}: {@code body/question} = the player-president's answer (a or b) to the vision questionnaire (ASM-12)</li>
  * <li>{@code visions}: {@code body/player} or {@code body/ai:name} = the stated vision's axes, comma separated (ASM-12)</li>
+ * <li>{@code formats}: ASM-17 {@code competition/fromYear} = a passed format row ({@link FormatProposal.Proposal#encode})</li>
+ * <li>{@code proposals}: ASM-17 {@code body/competition/fromYear} = {@code passed|failed|day|yes|no|row} (the minutes)</li>
  * <li>{@code sent}: the letters sent once ({@code invite/...}, {@code agenda/...}, {@code casting/...})</li>
+ * <li>ASM-15 {@code advisors}: {@code side/body/portfolio} = {@code personId|name|skill|law|ethic|wage|since} (side
+ * {@code player} or {@code ai}); {@code advisorPaid}: {@code side/body} = the wages paid so far (null in older saves)</li>
  * </ul>
  */
 public final class PoliticsState implements Serializable {
@@ -39,9 +43,18 @@ public final class PoliticsState implements Serializable {
     private TreeMap<String, String> outcomes = new TreeMap<>();
     private TreeMap<String, String> casts = new TreeMap<>();
     private TreeMap<String, String> sent = new TreeMap<>();
+    private TreeMap<String, String> advisors = new TreeMap<>();
+    private TreeMap<String, String> advisorPaid = new TreeMap<>();
     /** ASM-12: null in a save written before it; read through the accessors */
     private TreeMap<String, String> visionAnswers = new TreeMap<>();
     private TreeMap<String, String> visions = new TreeMap<>();
+    /** ASM-14: {@code body/who} = mandate points 0..100; {@code body/who/season/question} = {@code day|delta|axis|decision}; null in an older save */
+    private TreeMap<String, String> mandates = new TreeMap<>();
+    /** ASM-17: absent in an older save (loads null, the accessors make it) */
+    private TreeMap<String, String> formats = new TreeMap<>();
+    private TreeMap<String, String> proposals = new TreeMap<>();
+    /** ASM-18: {@code body/competition/fromYear} = {@code measure=forecast:before:actual;...} (actual empty until the season is played); null in an older save */
+    private TreeMap<String, String> forecasts = new TreeMap<>();
 
     /** For the save codec. */
     public PoliticsState() {
@@ -95,11 +108,37 @@ public final class PoliticsState implements Serializable {
         return sent = safe(sent);
     }
 
+    /** ASM-15: the advisors hired, {@code side/body/portfolio} = the man as {@link Advisors.Advisor#encode} */
+    public Map<String, String> advisors() {
+        return advisors = safe(advisors);
+    }
+
+    /** ASM-15: the wages paid so far, {@code side/body} = the amount (whole money) */
+    public Map<String, String> advisorPaid() {
+        return advisorPaid = safe(advisorPaid);
+    }
+
     public Map<String, String> visionAnswers() {
         return visionAnswers = safe(visionAnswers);
     }
 
     public Map<String, String> visions() {
         return visions = safe(visions);
+    }
+
+    public TreeMap<String, String> mandates() {
+        return mandates = safe(mandates);
+    }
+
+    public Map<String, String> formats() {
+        return formats = safe(formats);
+    }
+
+    public Map<String, String> forecasts() {
+        return forecasts = safe(forecasts);
+    }
+
+    public Map<String, String> proposals() {
+        return proposals = safe(proposals);
     }
 }

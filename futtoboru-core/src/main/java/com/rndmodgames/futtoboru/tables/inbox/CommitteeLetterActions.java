@@ -118,7 +118,10 @@ public final class CommitteeLetterActions {
                                 LanguageModLoader.getValue(ExecSeat.PREFIX + "_q_" + chosen + "_title")));
                 return t;
             }
-            for (String qid : Presidency.pendingIds(game, ag[0], ag[1], season)) {
+            List<String> pending = Presidency.pendingIds(game, ag[0], ag[1], season);
+            counsel(t, CounselPanel.agenda(game, ag[0], season, pending,
+                    q -> LanguageModLoader.getValue(ExecSeat.PREFIX + "_q_" + q + "_title"))); // ASM-16
+            for (String qid : pending) {
                 button(t, AGENDA_NAME + qid, ExecSeat.PREFIX + "_q_" + qid + "_title", null, () -> {
                     if (Presidency.pickAgenda(game, ag[0], ag[1], season, slot, qid)) {
                         letter.setIsRead(true);
@@ -150,6 +153,8 @@ public final class CommitteeLetterActions {
         if (q == null) {
             return null;
         }
+        counsel(t, CounselPanel.question(game, c[0], c[3], Integer.parseInt(c[2]),
+                id -> LanguageModLoader.getValue(seat.prefix() + "_q_" + c[3] + "_" + id))); // ASM-16
         for (Committee.Option o : q.options()) {
             if ("abstain".equals(o.id())) {
                 continue; // a casting vote decides: yes or no
@@ -324,6 +329,10 @@ public final class CommitteeLetterActions {
             return t;
         }
         float w = UiTheme.size("col.wide") * 2;
+        if (ExecSeat.PREFIX.equals(seat.prefix())) { // ASM-16: the president's advisors speak before the vote
+            counsel(t, CounselPanel.question(game, seat.bodyId(), qid, asked.season(),
+                    id -> LanguageModLoader.getValue(seat.prefix() + "_q_" + qid + "_" + id)));
+        }
         for (Committee.Option o : asked.question().options()) {
             VisTable row = new VisTable(true);
             VisTextButton b = new VisTextButton(LanguageModLoader.getValue(seat.labelKey(qid, o)));
@@ -346,6 +355,13 @@ public final class CommitteeLetterActions {
             t.add(row).left().row();
         }
         return t;
+    }
+
+    /** ASM-16: the advisors' panel above the buttons (nothing when the player has hired no one) */
+    private static void counsel(VisTable t, VisTable panel) {
+        if (panel != null) {
+            t.add(panel).left().row();
+        }
     }
 
     private static void done(VisTable t, String text) {

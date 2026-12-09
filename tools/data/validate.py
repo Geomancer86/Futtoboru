@@ -983,6 +983,11 @@ SPECS = {
                   "op": ("str", False), "value": ("num", False), "disposition": ("num", False), "body": ("str", False),
                   "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ASM-15 (D89): the advisors' portfolios (yearly base wage), alignment cells (price factor), skill range and the yearly budget
+    "advisor_rule": {"id": ("str", True), "type": ("str", True), "key": ("str", True), "law": ("str", False),
+                     "ethic": ("str", False), "wage": ("num", False), "factor": ("num", False), "lo": ("int", False),
+                     "hi": ("int", False), "from": ("int", True), "to": ("int", False),
+                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
@@ -1501,6 +1506,7 @@ PACK_FILES = {
     "career/succession.json": ("succession_rule", None),
     "people/family.json": ("succession_rule", None),
     "politics/blocs.json": ("bloc_rule", None),
+    "politics/advisors.json": ("advisor_rule", None),
     "club/stature.json": ("stature_tuning", None),
     "club/board_traits.json": ("stature_tuning", None),
     "detail/presets.json": ("detail_preset", None),
