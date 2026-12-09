@@ -514,6 +514,16 @@ with no overlap per country, `mode` committee/committee-manager/manager/technica
 `tier` 1-4, `strength` 0-1, `colours`, `homeGrounds`, `standingSquad` person ids for T4). Validator: `check_international_competitions`,
 `check_national_selection`, `check_national_sides`; tests `NationalDataTests`, `tools/data/test_internationals.py`.
 
+NAT-02 (NATIONAL_SIDES 2, schema only, no shipped rows yet, no behaviour): `international_competition` gains `body` (authorities.json id)
+and dated `format` / `entry` blocks (`from`/`until`, oldest first, no overlap; `entry.slots` = `{body, count, teams?}`); new pack
+files `internationals/editions.json` (`tournament_edition`: a sourced draw in `finals`, or `qualifying` slots + `seeded`/`seed`),
+`windows.json` (`national_window`: `body`, dated, `kind` friendly/tour/qualifier/finals, `months` or `dates`, `assembleDays`,
+`releaseDays`, `maxMatches`) and `posts.json` (`national_posts`: `body`, dated, `posts[]` role/count/appointedBy/contractMonths,
+`budget{currency, perYear, covers}`, `dualRole`, `friendlyRule`). `national_selection` gains optional `leagueStopKinds`, `perClub`,
+`squads[]`, `quota`, `eligibility`, `playerMayRefuse`, `matchFee` + `matchFeeCurrency`, `amateurOnly`. `NationalData` reads all of
+them; validators `check_tournament_editions`, `check_national_windows`, `check_national_posts`, `check_national_refs`; tests
+`NationalSchemaTests`, `tools/data/test_national_schema.py`.
+
 H-14d (D80): a tournament is data. Any `internationals/tournament_*.json` (listed in `pack.json`) holds `tournament_fixture`
 records (`competition` = the id in `competitions.json`; group matches name `home`/`away`, knockouts `homeSlot`/`awaySlot`
 such as `1:A`, `W:sf1`); `Tournament` plays every competition that has fixtures and `TournamentCallUps` calls men up.

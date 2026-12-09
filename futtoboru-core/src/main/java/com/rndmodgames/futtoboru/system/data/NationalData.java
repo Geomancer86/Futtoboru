@@ -7,6 +7,8 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
+import com.badlogic.gdx.utils.JsonValue;
+
 /**
  * NAT-01 (docs/design/NATIONAL_SIDES.md §6): the national-side data of {@code internationals/}: the tournaments
  * ({@code competitions.json}), who selects a country's side by date ({@code selection.json}) and the sides themselves
@@ -17,7 +19,8 @@ public final class NationalData {
 
     /** A tournament shape: {@code kind} round-robin, tournament or knockout; {@code until} 0 = still running. */
     public record Competition(String id, String name, String kind, int from, int until, int sides, int groups,
-            int pointsForWin, List<String> tieBreaks, List<CountryName> nameHistory, Rules rules) {
+            int pointsForWin, List<String> tieBreaks, List<CountryName> nameHistory, Rules rules, String body,
+            List<Block> format, List<Block> entry) {
 
         /** H-14d: the name the competition bore on a day (the period name; {@code name} when no dated name covers it). */
         public String nameOn(LocalDate day) {
@@ -37,9 +40,55 @@ public final class NationalData {
                 false);
     }
 
+    /**
+     * NAT-02: a dated {@code format} or {@code entry} block of a tournament ({@code from} inclusive, {@code until}
+     * exclusive, null = open); {@code fields} holds the block as written (sides, groups, slots, ...), read by NAT-11.
+     */
+    public record Block(LocalDate from, LocalDate until, JsonValue fields) {
+    }
+
+    /** NAT-02: one edition: a sourced draw ({@code finals}: group to sides) or slots by body + a seeded draw. */
+    public record Edition(String id, String tournament, List<String> hosts, LocalDate opens, LocalDate closes,
+            Map<String, Integer> qualifying, Map<String, List<String>> finals, boolean seeded, Integer seed) {
+    }
+
+    /** NAT-02: a dated slot in which a body may play friendlies or tour; empty {@code months} = {@code dates} apply. */
+    public record Window(String id, String body, LocalDate from, LocalDate until, String kind, List<Integer> months,
+            List<String> dates, int assembleDays, int releaseDays, int maxMatches) {
+
+        boolean covers(LocalDate day) {
+            return !day.isBefore(from) && (until == null || day.isBefore(until));
+        }
+    }
+
+    /** NAT-02: one national post of a body: role, how many, who appoints, contract length (0 = none given). */
+    public record Post(String role, int count, String appointedBy, int contractMonths) {
+    }
+
+    /** NAT-02: a body's national job from a day: posts, budget per year ({@code currency} null = none), the rules. */
+    public record Posts(String id, String body, LocalDate from, LocalDate until, List<Post> posts, String currency,
+            double perYear, List<String> covers, String dualRole, String friendlyRule) {
+
+        boolean covers(LocalDate day) {
+            return !day.isBefore(from) && (until == null || day.isBefore(until));
+        }
+    }
+
+    /**
+     * NAT-02: the selection rule fields: league stops by match kind, per-club cap (0 = none), squad size by kind,
+     * quota by line (null = none), eligibility, may-refuse, match fee ({@code feeCurrency} null = none), amateurs only.
+     */
+    public record SelectionRules(List<String> leagueStopKinds, int perClub, Map<String, Integer> squads, int[] quota,
+            List<String> eligibility, boolean playerMayRefuse, double matchFee, String feeCurrency,
+            boolean amateurOnly) {
+
+        public static final SelectionRules NONE = new SelectionRules(List.of(), 0, Map.of(), null, List.of(), false,
+                0, null, false);
+    }
+
     /** Who selects a country's side from {@code from} (inclusive) to {@code until} (exclusive, null = open). */
     public record Selection(String id, String country, LocalDate from, LocalDate until, String mode, String person,
-            boolean clubMustRelease, boolean leagueStops, boolean picksAbroad) {
+            boolean clubMustRelease, boolean leagueStops, boolean picksAbroad, SelectionRules rules) {
 
         boolean covers(LocalDate day) {
             return !day.isBefore(from) && (until == null || day.isBefore(until));
@@ -54,6 +103,9 @@ public final class NationalData {
     private final Map<String, Competition> competitions = new LinkedHashMap<>();
     private final Map<String, List<Selection>> selections = new LinkedHashMap<>();
     private final Map<String, Side> sides = new LinkedHashMap<>();
+    private final Map<String, Edition> editions = new LinkedHashMap<>();
+    private final Map<String, List<Window>> windows = new LinkedHashMap<>();
+    private final Map<String, List<Posts>> posts = new LinkedHashMap<>();
 
     private NationalData() {
     }
@@ -68,14 +120,61 @@ public final class NationalData {
                     r.integer("sides") == null ? 0 : r.integer("sides"),
                     r.integer("groups") == null ? 1 : r.integer("groups"),
                     r.integer("pointsForWin") == null ? 2 : r.integer("pointsForWin"), r.strs("tieBreaks"),
-                    data.countryNames(r), rules(r)));
+                    data.countryNames(r), rules(r), r.str("body"), blocks(r.raw("format")), blocks(r.raw("entry"))));
         }
         for (DataRecord r : data.records("national_selection", null)) {
             String until = r.str("until");
             out.selections.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Selection(r.str("id"),
                     r.str("country"), day(r.str("from")), until == null ? null : day(until), r.str("mode", ""),
                     r.str("person"), r.bool("clubMustRelease", false), r.bool("leagueStops", false),
-                    r.bool("picksAbroad", true)));
+                    r.bool("picksAbroad", true), selectionRules(r)));
+        }
+        for (DataRecord r : data.records("tournament_edition", null)) {
+            Map<String, Integer> qualifying = new LinkedHashMap<>();
+            for (JsonValue x = child(r.raw("qualifying")); x != null; x = x.next) {
+                qualifying.put(x.getString("body"), x.getInt("count", 0));
+            }
+            Map<String, List<String>> finals = new LinkedHashMap<>();
+            for (JsonValue x = child(r.raw("finals")); x != null; x = x.next) {
+                List<String> teams = new ArrayList<>();
+                for (JsonValue t = child(x.get("teams")); t != null; t = t.next) {
+                    teams.add(t.asString());
+                }
+                finals.put(x.getString("group"), teams);
+            }
+            out.editions.put(r.str("id"), new Edition(r.str("id"), r.str("tournament"), r.strs("hosts"),
+                    day(r.str("opens")), day(r.str("closes")), qualifying, finals, r.bool("seeded", false),
+                    r.integer("seed")));
+        }
+        for (DataRecord r : data.records("national_window", null)) {
+            List<Integer> months = new ArrayList<>();
+            for (JsonValue m = child(r.raw("months")); m != null; m = m.next) {
+                months.add(m.asInt());
+            }
+            String until = r.str("until");
+            out.windows.computeIfAbsent(r.str("body"), k -> new ArrayList<>()).add(new Window(r.str("id"),
+                    r.str("body"), day(r.str("from")), until == null ? null : day(until), r.str("kind"), months,
+                    r.strs("dates"), r.integer("assembleDays"), r.integer("releaseDays"),
+                    r.integer("maxMatches") == null ? 0 : r.integer("maxMatches")));
+        }
+        for (DataRecord r : data.records("national_posts", null)) {
+            List<Post> list = new ArrayList<>();
+            for (JsonValue x = child(r.raw("posts")); x != null; x = x.next) {
+                list.add(new Post(x.getString("id"), x.getInt("count", 1), x.getString("appointedBy"),
+                        x.getInt("contractMonths", 0)));
+            }
+            JsonValue b = r.raw("budget");
+            List<String> covers = new ArrayList<>();
+            if (b != null) {
+                for (JsonValue c = child(b.get("covers")); c != null; c = c.next) {
+                    covers.add(c.asString());
+                }
+            }
+            String until = r.str("until");
+            out.posts.computeIfAbsent(r.str("body"), k -> new ArrayList<>()).add(new Posts(r.str("id"),
+                    r.str("body"), day(r.str("from")), until == null ? null : day(until), list,
+                    b == null ? null : b.getString("currency"), b == null ? 0 : b.getDouble("perYear", 0), covers,
+                    r.str("dualRole"), r.str("friendlyRule")));
         }
         for (DataRecord r : data.records("national_side", null)) {
             out.sides.put(r.str("country"), new Side(r.str("id"), r.str("country"),
@@ -84,6 +183,39 @@ public final class NationalData {
                     r.strs("homeGrounds"), r.strs("standingSquad")));
         }
         return out;
+    }
+
+    private static JsonValue child(JsonValue array) {
+        return array == null || !array.isArray() ? null : array.child;
+    }
+
+    private static List<Block> blocks(JsonValue array) {
+        List<Block> out = new ArrayList<>();
+        for (JsonValue b = child(array); b != null; b = b.next) {
+            String until = b.getString("until", null);
+            out.add(new Block(day(b.getString("from")), until == null ? null : day(until), b));
+        }
+        return Collections.unmodifiableList(out);
+    }
+
+    private static SelectionRules selectionRules(DataRecord r) {
+        Map<String, Integer> squads = new LinkedHashMap<>();
+        for (JsonValue x = child(r.raw("squads")); x != null; x = x.next) {
+            squads.put(x.getString("kind"), x.getInt("size", 0));
+        }
+        JsonValue q = r.raw("quota");
+        int[] quota = null;
+        if (q != null && q.isArray()) {
+            quota = new int[q.size];
+            int i = 0;
+            for (JsonValue x = q.child; x != null; x = x.next) {
+                quota[i++] = x.asInt();
+            }
+        }
+        return new SelectionRules(r.strs("leagueStopKinds"), r.integer("perClub") == null ? 0 : r.integer("perClub"),
+                squads, quota, r.strs("eligibility"), r.bool("playerMayRefuse", false),
+                r.decimal("matchFee") == null ? 0 : r.decimal("matchFee").doubleValue(), r.str("matchFeeCurrency"),
+                r.bool("amateurOnly", false));
     }
 
     private static Rules rules(DataRecord r) {
@@ -128,6 +260,43 @@ public final class NationalData {
         for (Selection s : selections.getOrDefault(country, Collections.emptyList())) {
             if (s.covers(day)) {
                 return s;
+            }
+        }
+        return null;
+    }
+
+    /** @return the edition with this id, or null (NAT-02) */
+    public Edition edition(String id) {
+        return editions.get(id);
+    }
+
+    /** @return the editions of a tournament, in file order (NAT-02) */
+    public List<Edition> editions(String tournament) {
+        List<Edition> out = new ArrayList<>();
+        for (Edition e : editions.values()) {
+            if (e.tournament().equals(tournament)) {
+                out.add(e);
+            }
+        }
+        return out;
+    }
+
+    /** @return the windows of a body that cover the day (NAT-02) */
+    public List<Window> windows(String body, LocalDate day) {
+        List<Window> out = new ArrayList<>();
+        for (Window w : windows.getOrDefault(body, Collections.emptyList())) {
+            if (w.covers(day)) {
+                out.add(w);
+            }
+        }
+        return out;
+    }
+
+    /** @return the body's national job row that covers the day, or null (NAT-02) */
+    public Posts posts(String body, LocalDate day) {
+        for (Posts p : posts.getOrDefault(body, Collections.emptyList())) {
+            if (p.covers(day)) {
+                return p;
             }
         }
         return null;

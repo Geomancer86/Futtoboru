@@ -251,6 +251,14 @@ def detail_word(value):
 # shares:<kind> (an object: id of that kind -> a share 0..1)
 # W65-01: AM Aug-May, SJ Sep-Jun, CY calendar year (WORLD_1965 calendar codes)
 COUNTRY_CALENDARS = {"AM", "SJ", "CY"}
+# NAT-02: the enums of the new national files (GameData.ENUMS holds the same lists)
+WINDOW_KINDS = {"friendly", "tour", "qualifier", "finals"}
+NATIONAL_MATCH_KINDS = {"home-championship", "qualifier", "finals", "friendly"}
+ELIGIBILITY_RULES = {"birth", "parentage", "residence", "one-country"}
+NATIONAL_POST_ROLES = {"manager", "coach", "selector", "assistant", "trainer", "physio", "doctor", "scout"}
+POST_APPOINTERS = {"committee", "council", "president"}
+DUAL_ROLES = {"allowed", "forbidden", "part-time"}
+FRIENDLY_RULES = {"body-arranges", "manager-proposes", "committee-approves"}
 ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS, "data_confidence": DATA_CONFIDENCE,
          "era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidence": ERA_CONFIDENCE, "era_activation": ERA_ACTIVATIONS,
          "era_certainty": ERA_CERTAINTY, "era_op": ERA_OPS, "era_club_op": ERA_CLUB_OPS, "era_category": ERA_CATEGORIES,
@@ -259,6 +267,9 @@ ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS,
          "rule_kind": RULE_KINDS, "rule_body": RULE_BODIES, "applies_to": APPLIES_TO, "wage_type": WAGE_TYPES,
          "standing": STANDINGS, "source_kind": SOURCE_KINDS, "origin_club_kind": ORIGIN_CLUB_KINDS,
          "cup_exempt_rule": CUP_EXEMPT_RULES, "season_history_kind": SEASON_HISTORY_KINDS,
+         "window_kind": WINDOW_KINDS, "national_match_kind": NATIONAL_MATCH_KINDS, "eligibility_rule": ELIGIBILITY_RULES,
+         "national_post_role": NATIONAL_POST_ROLES, "post_appointer": POST_APPOINTERS, "dual_role": DUAL_ROLES,
+         "friendly_rule": FRIENDLY_RULES,
          "weekday": WEEKDAYS, "cup_round": CUP_ROUNDS, "neutral_gate": NEUTRAL_GATES, "later_draws": LATER_DRAWS,
          "club_origin": CLUB_ORIGINS, "rating_role": RATING_ROLES, "injury_kind": INJURY_KINDS, "fan_rule_kind": FAN_RULES,
          "club_standing": CLUB_STANDINGS, "training_group": TRAINING_GROUPS,
@@ -984,14 +995,57 @@ SPECS = {
                                   "nameHistory": ("list:competition_name", False), "noticeDays": ("int", False),
                                   "squad": ("int", False), "players": ("int", False), "quota": ("nums", False),
                                   "gain": ("nums", False), "finalReplay": ("bool", False),
+                                  # NAT-02 (NATIONAL_SIDES 2.1): the selecting/organising body (authorities.json id) and
+                                  # the dated format and entry blocks (one record covers every edition)
+                                  "body": ("str", False), "format": ("list:tournament_format", False),
+                                  "entry": ("list:tournament_entry", False),
                                   "sources": ("strs", True), "notes": ("str", False)},
+    "tournament_format": {"from": ("date", True), "until": ("date", False), "sides": ("int", False),
+                          "groups": ("int", False), "pointsForWin": ("int", False), "tieBreaks": ("strs", False),
+                          "stages": ("strs", False), "finalReplay": ("bool", False), "sources": ("strs", True)},
+    "tournament_entry": {"from": ("date", True), "until": ("date", False), "slots": ("list:tournament_slot", False),
+                         "hostQualifies": ("bool", False), "holderQualifies": ("bool", False),
+                         "seeded": ("bool", False), "sources": ("strs", True)},
+    "tournament_slot": {"body": ("str", True), "count": ("int", True), "teams": ("refs:country", False)},
+    # NAT-02 (NATIONAL_SIDES 2.2): one edition: a sourced draw, or slots + a seeded draw
+    "tournament_edition": {"id": ("str", True), "tournament": ("str", True), "hosts": ("refs:country", True),
+                           "opens": ("date", True), "closes": ("date", True),
+                           "qualifying": ("list:tournament_slot", False), "finals": ("list:edition_group", False),
+                           "seeded": ("bool", False), "seed": ("int", False),
+                           "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                           "notes": ("str", False)},
+    "edition_group": {"group": ("str", True), "teams": ("refs:country", True)},
+    # NAT-02 (NATIONAL_SIDES 2.3): the dated slots in which a body may play friendlies or tour
+    "national_window": {"id": ("str", True), "body": ("str", True), "from": ("date", True), "until": ("date", False),
+                        "kind": ("enum:window_kind", True), "months": ("nums", False), "dates": ("strs", False),
+                        "assembleDays": ("int", True), "releaseDays": ("int", True), "maxMatches": ("int", False),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                        "notes": ("str", False)},
+    # NAT-02 (NATIONAL_SIDES 2.5): the national job of a body from a day
+    "national_posts": {"id": ("str", True), "body": ("str", True), "from": ("date", True), "until": ("date", False),
+                       "posts": ("list:national_post", True), "budget": ("obj:national_budget", False),
+                       "dualRole": ("enum:dual_role", True), "friendlyRule": ("enum:friendly_rule", True),
+                       "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                       "notes": ("str", False)},
+    "national_post": {"id": ("enum:national_post_role", True), "count": ("int", True),
+                      "appointedBy": ("enum:post_appointer", True), "contractMonths": ("int", False)},
+    "national_budget": {"currency": ("ref:currency", True), "perYear": ("num", True),
+                        "covers": ("enums:national_post_role", False)},
+    "selection_squad": {"kind": ("enum:national_match_kind", True), "size": ("int", True)},
     "competition_name": {"from": ("date", True), "until": ("date", False), "name": ("str", True),
                          "sources": ("strs", True)},
     "national_selection": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", True),
                            "until": ("date", False), "mode": ("str", True), "person": ("str", False),
                            "clubMustRelease": ("bool", True), "leagueStops": ("bool", True),
                            "picksAbroad": ("bool", True), "confidence": ("enum:data_confidence", True),
-                           "sources": ("strs", True), "notes": ("str", False)},
+                           "sources": ("strs", True), "notes": ("str", False),
+                           # NAT-02 (NATIONAL_SIDES 2.4): league stops by kind, per-club cap, squad by kind, quota by
+                           # line (goal, back, half, forward), eligibility, may-refuse, match fee, amateurs only
+                           "leagueStopKinds": ("enums:national_match_kind", False), "perClub": ("int", False),
+                           "squads": ("list:selection_squad", False), "quota": ("nums", False),
+                           "eligibility": ("enums:eligibility_rule", False), "playerMayRefuse": ("bool", False),
+                           "matchFee": ("num", False), "matchFeeCurrency": ("ref:currency", False),
+                           "amateurOnly": ("bool", False)},
     # H-14a: a World Cup match (group: home/away; knockout: homeSlot/awaySlot)
     "tournament_fixture": {"id": ("str", True), "competition": ("str", True), "stage": ("str", True),
                            "group": ("str", False), "date": ("date", True), "home": ("ref:country", False),
@@ -1384,6 +1438,9 @@ PACK_FILES = {
     "internationals/competitions.json": ("international_competition", None),
     "internationals/selection.json": ("national_selection", None),
     "internationals/sides.json": ("national_side", None),
+    "internationals/editions.json": ("tournament_edition", None),
+    "internationals/windows.json": ("national_window", None),
+    "internationals/posts.json": ("national_posts", None),
     "recruitment/pools.json": ("pool_region", "pool-region"),
     "recruitment/newspapers.json": ("newspaper", "newspaper"), "recruitment/agents.json": ("agent", "agent"),
     "press/papers.json": ("press_paper", "press-paper"),
@@ -2740,6 +2797,7 @@ def check_international_competitions(data, where: str, rep: Report):
             last = n["from"]
             if _dated(n.get("until")) and n["from"] > n["until"]:
                 rep.error(nw, f"`from` {n['from']} is after `until` {n['until']}")
+        check_tournament_blocks(r, w, rep)
         if isinstance(r.get("quota"), list) and len(r["quota"]) != 4:
             rep.error(f"{w}.quota", "four numbers: goal, back, half, forward")
         if isinstance(r.get("gain"), list) and len(r["gain"]) != 5:
@@ -2756,6 +2814,22 @@ def check_national_selection(data, where: str, rep: Report):
         seen.add(r.get("id"))
         if r.get("mode") not in SELECTION_MODES:
             rep.error(f"{w}.mode", "must be one of " + ", ".join(SELECTION_MODES))
+        # NAT-02: the selection rule fields
+        if isinstance(r.get("quota"), list) and len(r["quota"]) != 4:
+            rep.error(f"{w}.quota", "four numbers: goal, back, half, forward")
+        if isinstance(r.get("perClub"), int) and r["perClub"] < 1:
+            rep.error(f"{w}.perClub", "one or more")
+        kinds = [q.get("kind") for q in r.get("squads") or [] if isinstance(q, dict)]
+        for x, n in Counter(kinds).items():
+            if n > 1:
+                rep.error(f"{w}.squads", f"`{x}` is listed {n} times")
+        for q in r.get("squads") or []:
+            if isinstance(q, dict) and isinstance(q.get("size"), int) and q["size"] < 11:
+                rep.error(f"{w}.squads", "a squad has eleven men or more")
+        if is_num(r.get("matchFee")) and r["matchFee"] < 0:
+            rep.error(f"{w}.matchFee", "not negative")
+        if "matchFee" in r and "matchFeeCurrency" not in r:
+            rep.error(w, "`matchFee` needs `matchFeeCurrency`")
         if isinstance(r.get("until"), str) and date_key(r["until"]) <= date_key(r.get("from")):
             rep.error(w, f"`until` {r['until']} is not after `from` {r.get('from')}")
         spans.setdefault(r.get("country"), []).append((r, w))
@@ -2764,6 +2838,172 @@ def check_national_selection(data, where: str, rep: Report):
         for (a, _), (b, wb) in zip(rows, rows[1:]):
             if not isinstance(a.get("until"), str) or date_key(a["until"]) > date_key(b.get("from")):
                 rep.error(wb, f"overlaps `{a.get('id')}` (give it an `until` on or before {b.get('from')})")
+
+
+def _dated_blocks(rows, where: str, rep: Report, label: str):
+    """NAT-02: dated blocks (`from`/`until`) run oldest first, never overlap, and `until` is after `from`."""
+    last_until, last_from = None, None
+    for i, b in enumerate(rows or []):
+        if not isinstance(b, dict) or not _dated(b.get("from")):
+            continue
+        w = f"{where}.{label}[{i}]"
+        if _dated(b.get("until")) and date_key(b["until"]) <= date_key(b["from"]):
+            rep.error(w, f"`until` {b['until']} is not after `from` {b['from']}")
+        if last_from is not None:
+            if date_key(b["from"]) <= date_key(last_from):
+                rep.error(f"{w}.from", f"{b['from']} is not after the block before ({last_from}): oldest first")
+            elif last_until is None or date_key(last_until) > date_key(b["from"]):
+                rep.error(w, f"overlaps the block before (give it an `until` on or before {b['from']})")
+        last_from, last_until = b["from"], b.get("until") if _dated(b.get("until")) else None
+
+
+def check_tournament_blocks(r: dict, w: str, rep: Report):
+    """NAT-02: a tournament's dated `format` and `entry` blocks; slot counts above zero, a body named once."""
+    _dated_blocks(r.get("format"), w, rep, "format")
+    _dated_blocks(r.get("entry"), w, rep, "entry")
+    for i, f in enumerate(r.get("format") or []):
+        if isinstance(f, dict):
+            for k in ("sides", "groups"):
+                if isinstance(f.get(k), int) and f[k] < 1:
+                    rep.error(f"{w}.format[{i}].{k}", "one or more")
+    for i, e in enumerate(r.get("entry") or []):
+        if isinstance(e, dict):
+            check_slots(e.get("slots"), f"{w}.entry[{i}].slots", rep)
+
+
+def check_slots(slots, w: str, rep: Report):
+    seen = set()
+    for j, sl in enumerate(slots or []):
+        if not isinstance(sl, dict):
+            continue
+        if isinstance(sl.get("count"), int) and sl["count"] < 1:
+            rep.error(f"{w}[{j}].count", "one or more")
+        if sl.get("body") in seen:
+            rep.error(f"{w}[{j}].body", f"`{sl.get('body')}` has two slot rows")
+        seen.add(sl.get("body"))
+        if isinstance(sl.get("teams"), list) and isinstance(sl.get("count"), int) and len(sl["teams"]) > sl["count"]:
+            rep.error(f"{w}[{j}].teams", "more teams than slots")
+
+
+def check_tournament_editions(data, where: str, rep: Report):
+    """NAT-02: ids once; `closes` not before `opens`; a sourced draw (`finals` groups) or slots + a seeded draw;
+    a side drawn once; the tournament id is checked across files (`check_national_refs`)."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"edition `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if _dated(r.get("opens")) and _dated(r.get("closes")) and date_key(r["closes"]) < date_key(r["opens"]):
+            rep.error(w, f"`closes` {r['closes']} is before `opens` {r['opens']}")
+        check_slots(r.get("qualifying"), f"{w}.qualifying", rep)
+        drawn = [t for g in r.get("finals") or [] if isinstance(g, dict) for t in (g.get("teams") or [])]
+        if not drawn and not (r.get("qualifying") and r.get("seeded") is True):
+            rep.error(w, "give the draw (`finals` groups) or `qualifying` slots with `seeded`: true")
+        for t, n in Counter(drawn).items():
+            if n > 1:
+                rep.error(f"{w}.finals", f"`{t}` is drawn {n} times")
+        if "seed" in r and r.get("seeded") is not True:
+            rep.error(f"{w}.seed", "a seed needs `seeded`: true")
+
+
+def _body_rows(data, where: str, rep: Report, key):
+    """one body's rows (grouped by `key(row)`) never overlap and run forwards"""
+    rows = {}
+    for r, w in recs(data, where):
+        if _dated(r.get("from")):
+            rows.setdefault(key(r), []).append((r, w))
+    for group in rows.values():
+        group.sort(key=lambda x: date_key(x[0]["from"]))
+        for (a, _), (b, wb) in zip(group, group[1:]):
+            if not _dated(a.get("until")) or date_key(a["until"]) > date_key(b["from"]):
+                rep.error(wb, f"overlaps `{a.get('id')}` (give it an `until` on or before {b['from']})")
+
+
+def check_national_windows(data, where: str, rep: Report):
+    """NAT-02: ids once; dates run forwards; `months` 1-12 or `dates`, one of them; days and matches not negative;
+    a body's windows of one kind never overlap."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"window `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if _dated(r.get("until")) and _dated(r.get("from")) and date_key(r["until"]) <= date_key(r["from"]):
+            rep.error(w, f"`until` {r['until']} is not after `from` {r['from']}")
+        months, days = r.get("months"), r.get("dates")
+        if bool(months) == bool(days):
+            rep.error(w, "give `months` or `dates`, one of them")
+        for m in months if isinstance(months, list) else []:
+            if is_num(m) and not 1 <= m <= 12:
+                rep.error(f"{w}.months", f"month {m} is not 1 to 12")
+        for d in days if isinstance(days, list) else []:
+            if not _dated(d):
+                rep.error(f"{w}.dates", f"`{d}` is not a date yyyy, yyyy-mm or yyyy-mm-dd")
+        for k in ("assembleDays", "releaseDays"):
+            if isinstance(r.get(k), int) and r[k] < 0:
+                rep.error(f"{w}.{k}", "not negative")
+        if isinstance(r.get("maxMatches"), int) and r["maxMatches"] < 1:
+            rep.error(f"{w}.maxMatches", "one or more")
+    _body_rows(data, where, rep, lambda r: (r.get("body"), r.get("kind")))
+
+
+def check_national_posts(data, where: str, rep: Report):
+    """NAT-02: ids once; dates run forwards; a post once per row with a count of one or more; the budget is not
+    negative and covers posts the row has; a body's rows never overlap."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"posts row `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if _dated(r.get("until")) and _dated(r.get("from")) and date_key(r["until"]) <= date_key(r["from"]):
+            rep.error(w, f"`until` {r['until']} is not after `from` {r['from']}")
+        roles = [p.get("id") for p in r.get("posts") or [] if isinstance(p, dict)]
+        for x, n in Counter(roles).items():
+            if n > 1:
+                rep.error(f"{w}.posts", f"`{x}` is listed {n} times")
+        for i, p in enumerate(r.get("posts") or []):
+            if isinstance(p, dict):
+                if isinstance(p.get("count"), int) and p["count"] < 1:
+                    rep.error(f"{w}.posts[{i}].count", "one or more")
+                if isinstance(p.get("contractMonths"), int) and p["contractMonths"] < 1:
+                    rep.error(f"{w}.posts[{i}].contractMonths", "one or more")
+        b = r.get("budget")
+        if isinstance(b, dict):
+            if is_num(b.get("perYear")) and b["perYear"] < 0:
+                rep.error(f"{w}.budget.perYear", "not negative")
+            for c in b.get("covers") or []:
+                if c not in roles:
+                    rep.error(f"{w}.budget.covers", f"`{c}` is not a post of this row")
+    _body_rows(data, where, rep, lambda r: r.get("body"))
+
+
+def check_national_refs(bodies, comps, editions, authority_ids: set, rep: Report):
+    """NAT-02: a window's, post row's and tournament's `body` (and a slot's) is an authorities.json id; an edition's
+    `tournament` is a competitions.json id (cross-file)."""
+    comp_ids = {r.get("id") for rows, _ in comps for r in rows if isinstance(r, dict)}
+    for rows, where in bodies:
+        for i, r in enumerate(rows):
+            if isinstance(r, dict) and isinstance(r.get("body"), str) and r["body"] not in authority_ids:
+                rep.error(f"{where}[{i}].body", f"`{r['body']}` is not in authorities.json")
+    for rows, where in comps:
+        for i, r in enumerate(rows):
+            if not isinstance(r, dict):
+                continue
+            for e in r.get("entry") or []:
+                for sl in (e.get("slots") or []) if isinstance(e, dict) else []:
+                    if isinstance(sl, dict) and isinstance(sl.get("body"), str) and sl["body"] not in authority_ids:
+                        rep.error(f"{where}[{i}].entry", f"slot body `{sl['body']}` is not in authorities.json")
+    for rows, where in editions:
+        for i, r in enumerate(rows):
+            if not isinstance(r, dict):
+                continue
+            if r.get("tournament") not in comp_ids:
+                rep.error(f"{where}[{i}].tournament", f"`{r.get('tournament')}` is not in competitions.json")
+            for sl in r.get("qualifying") or []:
+                if isinstance(sl, dict) and isinstance(sl.get("body"), str) and sl["body"] not in authority_ids:
+                    rep.error(f"{where}[{i}].qualifying", f"slot body `{sl['body']}` is not in authorities.json")
 
 
 def check_national_sides(data, where: str, rep: Report):
@@ -3368,6 +3608,9 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "internationals/competitions.json": check_international_competitions,
                "internationals/selection.json": check_national_selection,
                "internationals/sides.json": check_national_sides,
+               "internationals/editions.json": check_tournament_editions,
+               "internationals/windows.json": check_national_windows,
+               "internationals/posts.json": check_national_posts,
                "finances/bank_rate.json": check_bank_rate,
                "transfers/anchors.json": check_transfer_anchors,
                "staff/anchors.json": check_staff_anchors,
@@ -6038,6 +6281,9 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     era_bodies: list[tuple[object, str]] = []
     authority_ids: set = set()
     authority_rows: list = []
+    nat_bodies: list = []  # NAT-02: windows and posts rows (a `body` each), competitions, editions
+    nat_comps: list = []
+    nat_editions: list = []
     country_files: list[tuple[list, str]] = []
     pyramid_files: list[tuple[list, str]] = []
     era_atmo: list[tuple[object, str]] = []
@@ -6254,6 +6500,13 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
             if spec_name == "authority":
                 authority_ids.update(r["id"] for r in data if isinstance(r, dict) and isinstance(r.get("id"), str))
                 authority_rows.extend(data)
+            if spec_name in ("national_window", "national_posts"):
+                nat_bodies.append((data, where))
+            if spec_name == "international_competition":
+                nat_comps.append((data, where))
+                nat_bodies.append(([r for r in data if isinstance(r, dict) and "body" in r], where))
+            if spec_name == "tournament_edition":
+                nat_editions.append((data, where))
             if spec_name == "country":  # W65-03: memberships name authorities (cross-file)
                 country_files.append((data, where))
             if spec_name == "contract_band":
@@ -6281,6 +6534,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_body_links(era_bodies, authority_ids, rep)
     check_continental_organisers(continental, era_bodies, rep)
     check_pyramid_bodies(pyramid_files, authority_ids, rep)
+    check_national_refs(nat_bodies, nat_comps, nat_editions, authority_ids, rep)
     check_membership_bodies(country_files, authority_rows, rep)
     check_club_state_countries(s.clubs, country_files, rep)
     season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events,
