@@ -7,6 +7,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.lang.reflect.Proxy;
 import java.time.LocalDateTime;
+import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
@@ -280,16 +281,31 @@ class NewGame1965ScreenFlowTest extends BaseTest {
         assertNotNull(overflow, where);
         assertEquals(0f, overflow.getMaxX(), EPS, where + ": the screen scrolls sideways");
         Actor scroll = stage.getRoot().findActor("step-scroll");
-        Group grid = stage.getRoot().findActor("card-grid");
         assertNotNull(scroll, where);
-        assertNotNull(grid, where);
+        // ARG67-09: a grouped start step has one grid per league ("card-grid:<league>"), the flat one is "card-grid"
+        List<Group> grids = new ArrayList<>();
+        grids(stage.getRoot(), grids);
+        assertFalse(grids.isEmpty(), where);
         float columnLeft = left(scroll);
         float columnRight = columnLeft + scroll.getWidth();
-        for (Actor card : grid.getChildren()) {
-            float cardLeft = left(card);
-            assertTrue(card.getWidth() > 0f, where + ": card without width");
-            assertTrue(cardLeft >= columnLeft - EPS && cardLeft + card.getWidth() <= columnRight + EPS,
-                    where + ": card outside the step column");
+        for (Group grid : grids) {
+            for (Actor card : grid.getChildren()) {
+                float cardLeft = left(card);
+                assertTrue(card.getWidth() > 0f, where + ": card without width");
+                assertTrue(cardLeft >= columnLeft - EPS && cardLeft + card.getWidth() <= columnRight + EPS,
+                        where + ": card outside the step column");
+            }
+        }
+    }
+
+    private static void grids(Actor actor, List<Group> out) {
+        if (actor instanceof Group) {
+            if (actor.getName() != null && (actor.getName().equals("card-grid") || actor.getName().startsWith("card-grid:"))) {
+                out.add((Group) actor);
+            }
+            for (Actor child : ((Group) actor).getChildren()) {
+                grids(child, out);
+            }
         }
     }
 

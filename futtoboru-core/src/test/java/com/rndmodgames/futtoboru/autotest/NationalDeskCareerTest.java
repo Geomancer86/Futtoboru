@@ -108,6 +108,10 @@ class NationalDeskCareerTest extends BaseTest {
             }
             if (engine.getNextGameAction() == FuttoboruGameEngine.MATCH_PREVIEW_ACTION) {
                 engine.playMatchAndContinue();
+            } else if (engine.getNextGameAction() == FuttoboruGameEngine.NATIONAL_MATCH_ACTION) {
+                // NAT-19: the player's own international is a match day; he plays it from the national screen
+                engine.playNational();
+                engine.continueGame();
             } else {
                 engine.continueGame();
             }
