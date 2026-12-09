@@ -19,6 +19,7 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
 
 import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.Assumptions;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 
@@ -44,7 +45,8 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
  * on a crash or missing data, never on a number, and changes no engine number. Seeded; the instant side plays every
  * real fixture {@link #INSTANT_REPEATS} times, the ECS side a stride sample of {@link #ECS_CAP} fixtures per league on
  * the watched-tick path ({@code EcsMatchEngineAdapter.watch}, as the watch screen plays it; {@code
- * -Dcal65.ecsPath=unwatched} plays the unwatched path instead).
+ * -Dcal65.ecsPath=unwatched} plays the unwatched path instead; with {@code screen} this test is skipped and
+ * {@link #screenPathOnThe1965Leagues} runs; unset (the nightly) both run, TAC66-15).
  */
 @Tag("slow")
 class Cal65AdvisoryTest extends BaseTest {
@@ -93,8 +95,76 @@ class Cal65AdvisoryTest extends BaseTest {
         DatabaseLoader.resetDatabaseLoaderInstance();
     }
 
+    /** TAC66-15: {@code -Dcal65.ecsPath=screen} (also the nightly default, when the property is not set). */
+    private static boolean screenPath() {
+        String p = System.getProperty("cal65.ecsPath");
+        return p == null || "screen".equals(p);
+    }
+
+    /**
+     * TAC66-15 (CAL-WATCH advisory): the path the watch screen takes ({@code startWatch}, the session ticked,
+     * {@code finishWatch}) on a club's League fixtures of each league ({@code -Dcal65.fixtures}, 120 by default,
+     * capped by the club's season): the matches whose record differs from the unwatched day loop (expected 0), then goals
+     * per game, H/D/A and the score-line histogram with a scripted manager (chase from the 60th minute when behind, keep
+     * the ball from the 75th when ahead). Writes {@code target/cal65-screen.txt}; fails only if the path crashes.
+     */
+    @Test
+    void screenPathOnThe1965Leagues() throws Exception {
+        Assumptions.assumeTrue(screenPath(), "cal65.ecsPath is not screen");
+        int fixtures = Integer.getInteger("cal65.fixtures", 120);
+        StringBuilder out = new StringBuilder();
+        out.append(NL).append("CAL-WATCH advisory (TAC66-15): the watch screen's path, ").append(fixtures)
+                .append(" League fixtures of one club per league; scripted manager = chase from 60' when behind, keep ")
+                .append("the ball from 75' when ahead").append(NL);
+        out.append(String.format(Locale.ROOT, "%-17s %-9s %6s %9s %7s %7s %7s %7s", "league", "run", "games",
+                "mismatch", "g/game", "home%", "draw%", "away%"));
+        for (String l : LINES) {
+            out.append(String.format(Locale.ROOT, " %5s", l));
+        }
+        out.append(NL);
+        StringBuilder detail = new StringBuilder();
+        for (Map.Entry<String, Map<String, String>> phase : PHASES.entrySet()) {
+            List<String> countries = "1965".equals(phase.getKey()) ? List.of("argentina") : List.of("england", "scotland");
+            for (Map.Entry<String, String> e : phase.getValue().entrySet()) {
+                if (!e.getKey().contains(ONLY)) {
+                    continue;
+                }
+                String club = read(e.getValue(), COMPETITIONS.get(e.getKey())).get(0).home();
+                Cal65ScreenPath.Result r = Cal65ScreenPath.league(e.getKey(), phase.getKey(), countries, club, fixtures);
+                screenRow(out, e.getKey(), "unscripted", r.fixtures(), r.mismatches().size(), r.plain());
+                screenRow(out, e.getKey(), "scripted", r.fixtures(), -1, r.scripted());
+                r.mismatches().forEach(m -> detail.append("MISMATCH ").append(m).append(NL));
+            }
+        }
+        String report = out.toString() + detail;
+        System.out.println(report);
+        Path target = Path.of("target");
+        Files.createDirectories(target);
+        Files.writeString(target.resolve("cal65-screen.txt"), report, StandardCharsets.UTF_8);
+    }
+
+    private static void screenRow(StringBuilder b, String league, String run, int games, int mismatches,
+            List<int[]> scores) {
+        double[] s = stats(scores);
+        b.append(String.format(Locale.ROOT, "%-17s %-9s %6d %9s %7.2f %7.1f %7.1f %7.1f", league, run, games,
+                mismatches < 0 ? "-" : String.valueOf(mismatches), s[0], s[1], s[2], s[3]));
+        int[] counts = new int[LINES.length];
+        for (int[] x : scores) {
+            int hi = Math.max(x[0], x[1]);
+            int lo = Math.min(x[0], x[1]);
+            counts[hi >= 5 ? LINES.length - 1 : hi == 4 ? LINES.length - 2 : hi * (hi + 1) / 2 + lo]++;
+        }
+        double n = Math.max(1, scores.size());
+        for (int c : counts) {
+            b.append(String.format(Locale.ROOT, " %5.1f", 100 * c / n));
+        }
+        b.append(NL);
+    }
+
     @Test
     void realInstantAndEcsOnThe1965Leagues() throws Exception {
+        Assumptions.assumeFalse("screen".equals(System.getProperty("cal65.ecsPath")),
+                "cal65.ecsPath=screen runs screenPathOnThe1965Leagues");
         StringBuilder out = new StringBuilder();
         StringBuilder hist = new StringBuilder();
         out.append(NL).append("CAL-65 advisory (TAC65-12, CAL-65c): 1965 leagues, real vs instant vs ECS; seed ")
