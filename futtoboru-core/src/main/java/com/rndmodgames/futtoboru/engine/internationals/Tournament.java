@@ -14,18 +14,20 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.data.NationalData;
 
 /**
- * H-14a (D82 Q-10): the 1966 World Cup played in the background of a 1965-66 career. The fixtures (the sixteen sides, the
- * four groups as drawn, venues and days) are data ({@code internationals/world_cup_1966.json}); the results are a
+ * H-14a (D82 Q-10), generalised by H-14d (D80): an international tournament (the 1966 World Cup, any other by data)
+ * played in the background of a career. The fixtures (the sides, the groups as drawn, venues and days) are data
+ * ({@code internationals/tournament_*.json}, one competition id on each fixture); the competition record
+ * ({@code internationals/competitions.json}) holds its period name, call-up rules and final replay; the results are a
  * seeded model from the sides' strengths (placeholder, D30), a pure function of the career seed, so it needs no saved
  * state and the same career always gets the same winner. Real results are never read (D17). No squads yet: H-14b
  * (call-ups from the player's clubs, fame on return) reads {@link Result#finalist} / {@link Result#sides} and
  * {@link Result#opens()} to know the day the men leave.
  */
-public final class WorldCup1966 {
+public final class Tournament {
 
     private static GameData cachedData;
     private static long cachedSeed;
-    private static Result cached;
+    private static List<Result> cached;
 
     /** Placeholder (D30): mean goals of a match, both sides together. */
     static final double MEAN_GOALS = 2.6;
@@ -35,8 +37,8 @@ public final class WorldCup1966 {
     static final double HOST_EDGE = 0.06;
 
     /** A fixture of the data. {@code home}/{@code away} are countries (group) or null with slots (knockout). */
-    public record Fixture(String id, String stage, String group, LocalDate date, String home, String away,
-            String homeSlot, String awaySlot, String venue) {
+    public record Fixture(String id, String competition, String stage, String group, LocalDate date, String home,
+            String away, String homeSlot, String awaySlot, String venue) {
     }
 
     /**
@@ -57,7 +59,17 @@ public final class WorldCup1966 {
 
     /** Everything the tournament decided. */
     public record Result(Map<String, List<Row>> tables, List<Played> matches, String winner, String runnerUp,
-            String host) {
+            String host, String competition, NationalData.Competition meta) {
+        /** The competition's call-up and format rules (the placeholder defaults when its record is missing). */
+        public NationalData.Rules rules() {
+            return meta == null ? NationalData.Rules.DEFAULT : meta.rules();
+        }
+
+        /** The name the tournament bore on {@code day}: the period name (nameHistory), else its record's name. */
+        public String name(LocalDate day) {
+            return meta == null ? competition : meta.nameOn(day);
+        }
+
         /** H-14b hook: the first day of the tournament. */
         public LocalDate opens() {
             return matches.get(0).fixture().date();
@@ -87,47 +99,91 @@ public final class WorldCup1966 {
         }
     }
 
-    private WorldCup1966() {
+    private Tournament() {
     }
 
-    /** The fixtures of the loaded data, by day then id (none when no data). */
-    public static List<Fixture> fixtures(GameData data) {
+    /** The fixtures of one competition of the loaded data (null: all), by day then id (none when no data). */
+    public static List<Fixture> fixtures(GameData data, String competition) {
         List<Fixture> out = new ArrayList<>();
         if (data == null) {
             return out;
         }
         for (DataRecord r : data.records("tournament_fixture", null)) {
-            {
-                out.add(new Fixture(r.str("id"), r.str("stage"), r.str("group"), LocalDate.parse(r.str("date")),
-                        r.str("home"), r.str("away"), r.str("homeSlot"), r.str("awaySlot"), r.str("venue", "")));
+            if (competition == null || competition.equals(r.str("competition"))) {
+                out.add(new Fixture(r.str("id"), r.str("competition"), r.str("stage"), r.str("group"),
+                        LocalDate.parse(r.str("date")), r.str("home"), r.str("away"), r.str("homeSlot"),
+                        r.str("awaySlot"), r.str("venue", "")));
             }
         }
         out.sort(Comparator.comparing(Fixture::date).thenComparing(Fixture::id));
         return out;
     }
 
-    /** The tournament of the loaded game (null when no 1966 data). */
-    public static synchronized Result of(long seed) {
+    /** Every tournament of the loaded game, in the order the data lists them (empty when none). */
+    public static synchronized List<Result> all(long seed) {
         DatabaseLoader db = DatabaseLoader.getInstance();
         GameData data = db != null ? db.getGameData() : null;
         if (data == null) {
-            return null;
+            return new ArrayList<>();
         }
-        if (data != cachedData || seed != cachedSeed) {
-            cached = play(data, seed);
+        if (cached == null || data != cachedData || seed != cachedSeed) {
+            cached = playAll(data, seed);
             cachedData = data;
             cachedSeed = seed;
         }
         return cached;
     }
 
-    /** Plays the whole tournament; null when the data holds no World Cup. */
+    /** The first tournament of the loaded game (null when none). */
+    public static Result of(long seed) {
+        List<Result> all = all(seed);
+        return all.isEmpty() ? null : all.get(0);
+    }
+
+    /** The tournament the career is near on {@code today} (its screen is offered), else the first; null when none. */
+    public static Result featured(long seed, LocalDate today) {
+        List<Result> all = all(seed);
+        for (Result r : all) {
+            if (WorldCupView.offered(r, today)) {
+                return r;
+            }
+        }
+        return all.isEmpty() ? null : all.get(0);
+    }
+
+    /** Plays every tournament the data holds fixtures for. */
+    public static List<Result> playAll(GameData data, long seed) {
+        List<String> ids = new ArrayList<>();
+        for (Fixture f : fixtures(data, null)) {
+            if (!ids.contains(f.competition())) {
+                ids.add(f.competition());
+            }
+        }
+        List<Result> out = new ArrayList<>();
+        for (String id : ids) {
+            Result r = play(data, id, seed);
+            if (r != null) {
+                out.add(r);
+            }
+        }
+        return out;
+    }
+
+    /** Plays the first tournament of the data; null when it holds none. */
     public static Result play(GameData data, long seed) {
-        List<Fixture> fixtures = fixtures(data);
+        List<Fixture> all = fixtures(data, null);
+        return all.isEmpty() ? null : play(data, all.get(0).competition(), seed);
+    }
+
+    /** Plays the whole tournament of one competition; null when the data holds no fixture of it. */
+    public static Result play(GameData data, String competition, long seed) {
+        List<Fixture> fixtures = fixtures(data, competition);
         NationalData national = NationalData.of(data);
         if (fixtures.isEmpty()) {
             return null;
         }
+        NationalData.Competition meta = national.competition(competition);
+        boolean finalReplay = meta != null && meta.rules().finalReplay();
         Map<String, Double> strength = new LinkedHashMap<>();
         for (NationalData.Side s : national.sides()) {
             strength.put(s.country(), s.strength());
@@ -166,13 +222,14 @@ public final class WorldCup1966 {
             }
             String home = slot(f.homeSlot(), tables, winners, losers);
             String away = slot(f.awaySlot(), tables, winners, losers);
-            Played p = knockout(host, f, home, away, strength, seed);
+            Played p = knockout(host, f, home, away, strength, seed, finalReplay);
             played.add(p);
             winners.put(f.id().substring(f.id().lastIndexOf('-') + 1), p.winner());
             losers.put(f.id().substring(f.id().lastIndexOf('-') + 1), p.winner().equals(home) ? away : home);
         }
         // the host is the side of the opening match's first named country (the data's first fixture)
-        return new Result(tables, played, winners.get("final"), losers.get("final"), fixtures.get(0).home());
+        return new Result(tables, played, winners.get("final"), losers.get("final"), fixtures.get(0).home(), competition,
+                meta);
     }
 
     private static void tally(Map<String, int[]> acc, String c, int gf, int ga) {
@@ -199,8 +256,9 @@ public final class WorldCup1966 {
         }
     }
 
-    /** 1966: 90 minutes, then 30 of extra time; a level final is replayed, any other match goes to the lots. */
-    private static Played knockout(String host, Fixture f, String home, String away, Map<String, Double> strength, long seed) {
+    /** 90 minutes, then 30 of extra time; a level final is replayed when the rules say so (1966), any other goes to the lots. */
+    private static Played knockout(String host, Fixture f, String home, String away, Map<String, Double> strength, long seed,
+            boolean finalReplay) {
         int[] s = goals(host, strength, home, away, MEAN_GOALS, seed, f.id());
         int hg = s[0];
         int ag = s[1];
@@ -217,7 +275,7 @@ public final class WorldCup1966 {
             aEt += x[1];
             winner = hEt > aEt ? home : aEt > hEt ? away : null;
         }
-        if (winner == null && "final".equals(f.stage())) {
+        if (winner == null && finalReplay && "final".equals(f.stage())) {
             replay = true; // the final alone is replayed; the replay's result decides (lots only if level again)
             int[] r = goals(host, strength, home, away, MEAN_GOALS, seed, f.id() + ":replay");
             winner = r[0] > r[1] ? home : r[1] > r[0] ? away : null;
@@ -286,14 +344,12 @@ public final class WorldCup1966 {
 
     /** True when a round of the tournament ended in [from, to): the paper prints a number that week. */
     public static boolean roundEndedIn(long seed, LocalDate from, LocalDate to) {
-        Result r = of(seed);
-        if (r == null) {
-            return false;
-        }
-        for (String round : ROUNDS) {
-            LocalDate end = roundEnd(r, round);
-            if (end != null && !end.isBefore(from) && end.isBefore(to)) {
-                return true;
+        for (Result r : all(seed)) {
+            for (String round : ROUNDS) {
+                LocalDate end = roundEnd(r, round);
+                if (end != null && !end.isBefore(from) && end.isBefore(to)) {
+                    return true;
+                }
             }
         }
         return false;

@@ -212,12 +212,59 @@ public final class WeeklyPaper {
         return game != null && monday != null && monday.getDayOfWeek() == DayOfWeek.MONDAY
                 && game.getCurrentClub() != null
                 && (!ContractCalendar.isCloseSeason(monday) || trialPlayedIn(game, monday.minusDays(7), monday)
-                        || worldCupRound(game, monday.minusDays(7), monday));
+                        || worldCupRound(game, monday.minusDays(7), monday)
+                        || internationalsIn(game, monday.minusDays(7), monday));
+    }
+
+    /** NAT-07: true when an international was played in [from, monday): the summer paper prints it. */
+    private static boolean internationalsIn(SaveGame game, LocalDate from, LocalDate monday) {
+        return !com.rndmodgames.futtoboru.engine.internationals.NationalRecord.between(game, from, monday).isEmpty()
+                || !com.rndmodgames.futtoboru.engine.internationals.NationalManagers.newsBetween(game, from, monday)
+                        .isEmpty();
+    }
+
+    /** NAT-07 (D88): the week's internationals, score and scorers (from the national record). */
+    private void internationals(StringBuilder out, LocalDate from) {
+        List<com.rndmodgames.futtoboru.engine.internationals.NationalRecord.Entry> week =
+                com.rndmodgames.futtoboru.engine.internationals.NationalRecord.between(game, from, monday);
+        if (week.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_intl");
+        for (com.rndmodgames.futtoboru.engine.internationals.NationalRecord.Entry e : week) {
+            String scorers = scorers(e.homeScorers(), e.homeMinutes());
+            String away = scorers(e.awayScorers(), e.awayMinutes());
+            if (!away.isEmpty()) {
+                scorers = scorers.isEmpty() ? away : scorers + "; " + away;
+            }
+            String line = t("paper_intl_line", com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(e.home()),
+                    e.homeGoals(), com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(e.away()),
+                    e.awayGoals());
+            out.append(scorers.isEmpty() ? line : line + " " + t("paper_intl_scorers", scorers)).append('\n');
+        }
+    }
+
+    /** NAT-13: "X appointed manager of Wales" / "X dismissed as manager of Wales". */
+    String managerLine(com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News n) {
+        return t("appointed".equals(n.kind()) ? "paper_intl_manager_in" : "paper_intl_manager_out", n.name(),
+                com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(n.country()));
+    }
+
+    private static String scorers(List<String> names, List<Integer> minutes) {
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < names.size(); i++) {
+            sb.append(i == 0 ? "" : ", ").append(names.get(i));
+            if (minutes != null && i < minutes.size()) {
+                sb.append(" ").append(minutes.get(i)).append('\'');
+            }
+        }
+        return sb.toString();
     }
 
     /** H-14a: true when a round of the 1966 World Cup ended in [from, monday): the summer paper prints it. */
     private static boolean worldCupRound(SaveGame game, LocalDate from, LocalDate monday) {
-        return com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.roundEndedIn(
+        return com.rndmodgames.futtoboru.engine.internationals.Tournament.roundEndedIn(
                 game.getSeed() == null ? 0L : game.getSeed(), from, monday);
     }
 
@@ -256,6 +303,7 @@ public final class WeeklyPaper {
                 "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere", "paper_meetings", "paper_meeting_one",
                 "paper_meeting_two", "paper_meeting_nobody", "paper_meeting_excused", "paper_testmatches",
                 "paper_test_arranged", "paper_test_result", "paper_test_decided",
+                "paper_intl", "paper_intl_line", "paper_intl_scorers", "paper_intl_manager_in", "paper_intl_manager_out",
                 "paper_else_signing", "paper_else_tactic_change", "paper_game_combination", "paper_game_longShort",
                 "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "secretary_poach_line", "succession_ai_line", "career06_paper_line", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "paper_new_clubs", "paper_abroad", "paper_abroad_row",
@@ -292,13 +340,14 @@ public final class WeeklyPaper {
         List<String> trial = trialLines(from);
         if (ContractCalendar.isCloseSeason(monday)) { // TS-02b: the August trials are the whole of a summer number
             boolean cup = worldCupRound(game, from, monday);
-            if (trial.isEmpty() && !cup) {
+            if (trial.isEmpty() && !cup && !internationalsIn(game, from, monday)) {
                 return null;
             }
             StringBuilder summer = new StringBuilder();
             if (!trial.isEmpty()) {
                 trialSection(summer, trial);
             }
+            internationals(summer, from);
             worldCup(summer, from);
             return issue(summer.toString());
         }
@@ -310,6 +359,7 @@ public final class WeeklyPaper {
         StringBuilder news = new StringBuilder(); // LG-1892g: the meeting and the test matches, two sections
         meetings(news, from);
         testMatches(news, from);
+        internationals(news, from);
         qualifying(news, from);
         routes(news, from);
         if (week.isEmpty() && news.length() == 0 && trial.isEmpty()) {
@@ -1607,14 +1657,16 @@ public final class WeeklyPaper {
 
     /** H-14a: the 1966 World Cup's round news (group tables, quarter-finals, semi-finals, the final). */
     private void worldCup(StringBuilder out, LocalDate from) {
-        com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.Result cup =
-                com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.of(game.getSeed() == null ? 0L : game.getSeed());
-        List<String> lines = com.rndmodgames.futtoboru.engine.internationals.WorldCup1966.weekLines(cup, from, monday,
+        List<String> lines = new java.util.ArrayList<>();
+        for (com.rndmodgames.futtoboru.engine.internationals.Tournament.Result cup :
+                com.rndmodgames.futtoboru.engine.internationals.Tournament.all(game.getSeed() == null ? 0L : game.getSeed())) {
+            lines.addAll(com.rndmodgames.futtoboru.engine.internationals.Tournament.weekLines(cup, from, monday,
                 id -> {
                     com.rndmodgames.futtoboru.data.Country c = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance()
                             .getCountryByDataId(id);
                     return c != null && c.getCommonName() != null ? c.getCommonName() : id;
-                }, text);
+                }, text));
+        }
         if (lines.isEmpty()) {
             return;
         }

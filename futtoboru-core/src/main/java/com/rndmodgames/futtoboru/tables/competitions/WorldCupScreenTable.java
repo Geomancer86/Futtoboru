@@ -12,8 +12,8 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.internationals.CallUps;
-import com.rndmodgames.futtoboru.engine.internationals.WorldCup1966;
-import com.rndmodgames.futtoboru.engine.internationals.WorldCupCallUps;
+import com.rndmodgames.futtoboru.engine.internationals.Tournament;
+import com.rndmodgames.futtoboru.engine.internationals.TournamentCallUps;
 import com.rndmodgames.futtoboru.engine.internationals.WorldCupView;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -41,7 +41,7 @@ public class WorldCupScreenTable extends VisTable {
     private final Game game;
     private final VisTable content = new VisTable(false);
     /** a test's own tournament in place of the loaded data's */
-    private WorldCup1966.Result override;
+    private Tournament.Result override;
 
     public WorldCupScreenTable(Game parent) {
         super(true);
@@ -53,7 +53,7 @@ public class WorldCupScreenTable extends VisTable {
     }
 
     /** headless tests: show this tournament instead of the loaded data's */
-    public void setTournament(WorldCup1966.Result result) {
+    public void setTournament(Tournament.Result result) {
         this.override = result;
     }
 
@@ -64,9 +64,12 @@ public class WorldCupScreenTable extends VisTable {
         content.top().left();
         content.defaults().left();
         float pad = UiTheme.space("sm");
-        content.add(CompetitionUi.title(LanguageModLoader.getValue("wc_title"))).padLeft(pad).padTop(pad).row();
-        WorldCup1966.Result cup = override != null ? override
-                : save == null ? null : WorldCup1966.of(save.getSeed() == null ? 0L : save.getSeed());
+        LocalDate day = save == null || save.getGameDate() == null ? null : save.getGameDate().toLocalDate();
+        Tournament.Result cup = override != null ? override
+                : save == null ? null : Tournament.featured(save.getSeed() == null ? 0L : save.getSeed(), day);
+        // H-14d: the period name of the tournament (dated data), the bundle's words when the data has none
+        content.add(CompetitionUi.title(cup == null ? LanguageModLoader.getValue("wc_title") : cup.name(day))).padLeft(pad)
+                .padTop(pad).row();
         if (save == null || cup == null || save.getGameDate() == null) {
             content.add(prose(LanguageModLoader.getValue("wc_none"), "text.secondary")).padLeft(pad).row();
             return;
@@ -118,7 +121,7 @@ public class WorldCupScreenTable extends VisTable {
             for (Player p : club.getPlayers()) {
                 if (p != null && p.getWorldCupSide() != null) {
                     lines.add(LanguageModLoader.format(p.isWorldCupPlayed() ? "wc_man_played" : "wc_man_squad",
-                            WorldCupCallUps.full(p), CallUps.countryName(p.getWorldCupSide())));
+                            TournamentCallUps.full(p), CallUps.countryName(p.getWorldCupSide())));
                 }
             }
         }
@@ -144,7 +147,7 @@ public class WorldCupScreenTable extends VisTable {
             t.add(CompetitionUi.header(LanguageModLoader.getValue(h), Align.right)).width(UiTheme.size("col.short")).right();
         }
         t.row();
-        for (WorldCup1966.Row r : g.table()) {
+        for (Tournament.Row r : g.table()) {
             t.add(new WrapLabel(CallUps.countryName(r.country()))).width(UiTheme.size("col.label")).left();
             for (int v : new int[] { r.played(), r.won(), r.drawn(), r.lost(), r.goalsFor(), r.goalsAgainst(), r.points() }) {
                 t.add(new WrapLabel(String.valueOf(v), Align.right)).width(UiTheme.size("col.short")).right();

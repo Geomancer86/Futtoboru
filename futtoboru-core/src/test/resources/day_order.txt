@@ -39,6 +39,7 @@ injuries.recover
 injuries.influenza
 internationals.callups
 internationals.worldcup
+internationals.play
 scripts
 authority.schedule
 continental.cups

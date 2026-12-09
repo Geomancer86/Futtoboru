@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
+import com.rndmodgames.futtoboru.system.data.NationalData;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -35,8 +36,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  * ({@code gamedata/core/internationals/home_championship.json}) each country's selectors call up the best men of its
  * nationality playing for the game's clubs, every club alike (D31). {@link #NOTICE_DAYS} before the match the man is
  * chosen and his club's secretary gets a letter naming the match, the day and a why line ("Ross is wanted for
- * Scotland against England at Kennington Oval, London"); on the day itself he is away ({@link Availability.Reason#CALLED_UP})
- * and gains {@link #REPUTATION_GAIN}; the day after, the call-up is cleared. The choice draws no random numbers:
+ * Scotland against England at Kennington Oval, London"); from the assemble to the release day of his away window
+ * (NAT-05, {@link AwayWindows}; the match day alone by default) he is away ({@link Availability.Reason#CALLED_UP}),
+ * gaining {@link #REPUTATION_GAIN} as he leaves; the day after, the call-up is cleared. The choice draws no random numbers:
  * the same world gives the same men.
  */
 public final class CallUps {
@@ -47,17 +49,15 @@ public final class CallUps {
     static final int NOTICE_DAYS = 7;
     /** Placeholder (D30): the score a man needs to be chosen (ability 0..1 plus his standing, see {@link #score}). */
     static final double SCORE_MIN = 0.55;
-    /** Placeholder (D30): what a reputation of 100 (0) adds to (takes off) the score; 50 is neutral. */
-    static final double REPUTATION_WEIGHT = 0.15;
     /**
-     * Placeholder (D30): England's sides of 1888-92 were mostly amateurs and gentlemen (the Corinthians gave 38 caps,
-     * R-11), so the English selectors favour a gentleman amateur ({@code Player.isGentlemanAmateur}) by this much.
+     * NAT-03: the side size, the per-club cap, the amateur favour (England's sides of 1888-92 were mostly gentlemen,
+     * R-11) and the SFA ban are dated {@code national_selection} rows ({@code selection.json}); these two are only the
+     * answer for a country that has no row for the day.
      */
-    static final double ENGLISH_AMATEUR_BONUS = 0.05;
-    /** Men on an international side. */
     static final int SIDE = 11;
-    /** Placeholder (D30): at most this many men of one club are called away on one day, all matches of the day. */
     static final int PER_CLUB = 3;
+    /** The match kind whose squad size the row names for these days. */
+    static final String KIND = "home-championship";
     /** Placeholder (D30): reputation (0..100) a man gains on the day he plays for his country. */
     static final int REPUTATION_GAIN = 3;
 
@@ -73,6 +73,27 @@ public final class CallUps {
     private static List<Fixture> cached = List.of();
 
     private CallUps() {
+    }
+
+    private static GameData nationalFor;
+    private static NationalData national;
+
+    /** NAT-03: the selection rows of the loaded game data (null when nothing is loaded). */
+    static synchronized NationalData national() {
+        GameData data = DatabaseLoader.getInstance().getGameData();
+        if (data == null) {
+            return null;
+        }
+        if (data != nationalFor) {
+            national = NationalData.of(data);
+            nationalFor = data;
+        }
+        return national;
+    }
+
+    /** The selection row of {@code country} that covers {@code day}, or null. */
+    static NationalData.Selection rule(NationalData data, String country, LocalDate day) {
+        return data == null || country == null ? null : data.selection(country, day);
     }
 
     /** The fixtures of the loaded game data (none when nothing is loaded). */
@@ -122,6 +143,17 @@ public final class CallUps {
      */
     public static List<Pick> daily(SaveGame game, LocalDateTime today, MessageManager messages, List<Fixture> fixtures,
             Function<String, String> countryName) {
+        return daily(game, today, messages, fixtures, countryName, AwayWindows.current());
+    }
+
+    /**
+     * NAT-05 (D88): as above, each man away from his window's assemble day to its release day ({@link AwayWindows}):
+     * the letter goes {@link #NOTICE_DAYS} before the assemble day, he is away (and gains his standing) from the
+     * assemble day, and back the day after the release day.
+     */
+    public static List<Pick> daily(SaveGame game, LocalDateTime today, MessageManager messages, List<Fixture> fixtures,
+            Function<String, String> countryName, AwayWindows windows) {
+        AwayWindows w = windows != null ? windows : AwayWindows.NONE;
         List<Pick> picked = new ArrayList<>();
         if (game == null || today == null || fixtures == null || fixtures.isEmpty()) {
             return picked;
@@ -131,7 +163,7 @@ public final class CallUps {
         Set<String> chosen = new HashSet<>();
         for (Club club : clubs) {
             for (Player p : squad(club)) {
-                if (p.getCallUpDate() != null && p.getCallUpDate().toLocalDate().isBefore(day)) {
+                if (p.getCallUpDate() != null && p.callUpAwayUntil().isBefore(day)) {
                     p.setCallUp(null, null);
                 }
                 if (p.getCallUpMatch() != null) {
@@ -141,14 +173,22 @@ public final class CallUps {
         }
         List<Club> pool = null;
         for (Fixture f : fixtures) {
-            if (f.date().isBefore(day) || f.date().isAfter(day.plusDays(NOTICE_DAYS)) || chosen.contains(f.id())) {
+            AwayWindows.Span home = w.span(f, f.home());
+            AwayWindows.Span away = w.span(f, f.away());
+            LocalDate assemble = home.assemble().isBefore(away.assemble()) ? home.assemble() : away.assemble();
+            if (f.date().isBefore(day) || assemble.isAfter(day.plusDays(NOTICE_DAYS)) || chosen.contains(f.id())) {
                 continue;
             }
             pool = pool != null ? pool : withMen(game, clubs);
-            List<Pick> picks = new ArrayList<>(choose(pool, f, f.home()));
-            picks.addAll(choose(pool, f, f.away()));
+            NationalData nat = national();
+            List<Pick> picks = new ArrayList<>(choose(pool, f, f.home(), nat, managerNudge(game, nat, f, f.home())));
+            picks.addAll(choose(pool, f, f.away(), nat, managerNudge(game, nat, f, f.away())));
             for (Pick pick : picks) {
                 pick.player().setCallUp(f.date().atStartOfDay(), f.id());
+                AwayWindows.Span span = pick.country().equals(f.home()) ? home : away;
+                boolean matchDayOnly = span.assemble().equals(f.date()) && span.release().equals(f.date());
+                pick.player().setCallUpWindow(matchDayOnly ? null : span.assemble().atStartOfDay(),
+                        matchDayOnly ? null : span.release().atStartOfDay()); // NAT-05: null = the old one-day save
                 if (messages != null && pick.club() == game.getCurrentClub()) {
                     messages.deliverMessage(letter(pick, countryName));
                 }
@@ -157,7 +197,8 @@ public final class CallUps {
         }
         for (Club club : clubs) {
             for (Player p : squad(club)) {
-                if (p.getCallUpDate() != null && p.getCallUpDate().toLocalDate().equals(day) && !p.isCallUpActive()) {
+                if (p.getCallUpDate() != null && !day.isBefore(p.callUpAwayFrom()) && !day.isAfter(p.callUpAwayUntil())
+                        && !p.isCallUpActive()) {
                     p.setCallUpActive(true);
                     Person person = p.getPerson();
                     if (person != null && p.getInjury() == null) { // a man hurt since the letter does not play
@@ -187,73 +228,49 @@ public final class CallUps {
     /**
      * The men {@code country}'s selectors choose for {@code fixture}: men of that nationality, available on the day
      * and not chosen for another match of it, whose {@link #score} reaches {@link #SCORE_MIN}; best first (ties by
-     * id), at most {@link #SIDE}, at most {@link #PER_CLUB} of one club that day.
+     * id), at most the row's side size, at most its per-club cap of one club that day.
      */
     static List<Pick> choose(List<Club> clubs, Fixture fixture, String country) {
-        LocalDateTime when = fixture.date().atStartOfDay();
-        List<Pick> candidates = new ArrayList<>();
-        Map<Club, Integer> away = new IdentityHashMap<>();
-        Map<Player, Double> scores = new IdentityHashMap<>();
-        Set<Player> seen = Collections.newSetFromMap(new IdentityHashMap<>());
-        for (Club club : clubs) {
-            for (Player p : squad(club)) {
-                if (!seen.add(p)) {
-                    continue;
-                }
-                if (p.getCallUpDate() != null && p.getCallUpDate().toLocalDate().equals(fixture.date())) {
-                    away.merge(club, 1, Integer::sum);
-                    continue;
-                }
-                if (!country.equals(nationality(p)) || !Availability.of(p, when).isAvailable()) {
-                    continue;
-                }
-                if ("scotland".equals(country) && com.rndmodgames.futtoboru.engine.recruitment.Bars.sfaBarred(p, fixture.date())
-                        && com.rndmodgames.futtoboru.engine.recruitment.Registrations.scottishBan(fixture.date())) {
-                    continue; // SCOT-PRO: a man the SFA barred for going south is never capped while barred
-                }
-                if (com.rndmodgames.futtoboru.engine.recruitment.StateFootball.lostTo(p, country)) {
-                    continue; // TRF-15: a strict amateur who turned professional abroad is lost to his side
-                }
-                double s = score(p, country);
-                if (s >= SCORE_MIN) {
-                    scores.put(p, s);
-                    candidates.add(new Pick(p, club, fixture, country));
-                }
-            }
-        }
-        candidates.sort(Comparator.comparingDouble((Pick c) -> -scores.get(c.player()))
-                .thenComparing(c -> c.player().getId() != null ? c.player().getId() : Long.MAX_VALUE));
+        return choose(clubs, fixture, country, national());
+    }
+
+    static List<Pick> choose(List<Club> clubs, Fixture fixture, String country, NationalData national) {
+        return choose(clubs, fixture, country, national, null);
+    }
+
+    /** NAT-13: the trait nudge of the manager of {@code country} on the fixture's day (null: a committee picks). */
+    static java.util.function.ToDoubleFunction<NationalSelection.Chosen> managerNudge(SaveGame game, NationalData national,
+            Fixture f, String country) {
+        return NationalManagers.nudge(NationalManagers.ensure(game, national, country, f.date()), country);
+    }
+
+    static List<Pick> choose(List<Club> clubs, Fixture fixture, String country, NationalData national,
+            java.util.function.ToDoubleFunction<NationalSelection.Chosen> nudge) {
+        NationalData.Selection row = rule(national, country, fixture.date());
+        NationalSelection.Params params = NationalSelection.Params.of(row == null ? null : row.rules(), KIND, SIDE,
+                PER_CLUB, null, SCORE_MIN);
+        NationalSelection.Squad squad = NationalSelection.choose(clubs, country, fixture.date(), params,
+                p -> p.getCallUpDate() != null && p.getCallUpDate().toLocalDate().equals(fixture.date()), nudge);
         List<Pick> out = new ArrayList<>();
-        for (Pick c : candidates) {
-            if (out.size() >= SIDE) {
-                break;
-            }
-            if (away.getOrDefault(c.club(), 0) >= PER_CLUB) {
-                continue;
-            }
-            away.merge(c.club(), 1, Integer::sum);
-            out.add(c);
+        for (NationalSelection.Chosen c : squad.xi(params.size())) {
+            out.add(new Pick(c.player(), c.club(), fixture, country));
         }
         return out;
     }
 
     /** The country he can play for: his birth country's id (null when unknown). */
     static String nationality(Player p) {
-        Person person = p.getPerson();
-        return person != null && person.getCountry() != null ? person.getCountry().getDataId() : null;
+        return NationalSelection.nationality(p);
     }
 
-    /**
-     * The selectors' score: his ability (0..1, {@link ContractTerms#ability}), his standing ({@code (reputation - 50)
-     * / 50 * REPUTATION_WEIGHT}) and, for England, the gentleman amateur's favour.
-     */
-    static double score(Player p, String country) {
-        Integer rep = p.getPerson() != null ? p.getPerson().getReputation() : null;
-        double s = ContractTerms.ability(p) + ((rep != null ? rep : 50) - 50) / 50.0 * REPUTATION_WEIGHT;
-        if ("england".equals(country) && p.isGentlemanAmateur()) {
-            s += ENGLISH_AMATEUR_BONUS;
-        }
-        return s;
+    /** The selectors' score, see {@link NationalSelection#score}. */
+    static double score(Player p, String country, LocalDate day) {
+        NationalData.Selection row = rule(national(), country, day);
+        return score(p, country, row == null ? null : row.rules());
+    }
+
+    static double score(Player p, String country, NationalData.SelectionRules rules) {
+        return NationalSelection.score(p, rules);
     }
 
     private static List<Player> squad(Club club) {
@@ -288,6 +305,28 @@ public final class CallUps {
         return (first + " " + last).trim();
     }
 
+    /**
+     * NAT-03: the letter's wording follows the row's {@code mode}: a committee (or a technical commission) "has chosen",
+     * a manager "has named" (Mr Surname from the row's {@code person}); both when the committee keeps the final say.
+     */
+    static String body(Pick pick, String country, String date, NationalData.Selection row) {
+        String mode = row == null ? "committee" : row.mode();
+        String person = row == null ? null : row.person();
+        String man = fullName(pick.player());
+        if (person != null && !person.isBlank()) {
+            String mr = "Mr " + person.substring(person.lastIndexOf(' ') + 1);
+            if ("manager".equals(mode)) {
+                return LanguageModLoader.format("msg_callup_text_manager", country, pick.fixture().competition(), man,
+                        date, mr);
+            }
+            if ("committee-manager".equals(mode)) {
+                return LanguageModLoader.format("msg_callup_text_both", country, pick.fixture().competition(), man,
+                        date, mr);
+            }
+        }
+        return LanguageModLoader.format("msg_callup_text_committee", country, pick.fixture().competition(), man, date);
+    }
+
     /** The why line: "Ross is wanted for Scotland against England at Kennington Oval, London." */
     public static String why(Pick pick, Function<String, String> countryName) {
         Fixture f = pick.fixture();
@@ -300,8 +339,8 @@ public final class CallUps {
         Fixture f = pick.fixture();
         String date = GameFormat.mediumDate(f.date());
         String country = countryName.apply(pick.country());
-        String text = LanguageModLoader.format("msg_callup_text", country, f.competition(), fullName(pick.player()),
-                date) + "\n\n" + why(pick, countryName);
+        String text = body(pick, country, date, rule(national(), pick.country(), f.date())) + "\n\n"
+                + why(pick, countryName);
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(MSG_CALL_UP);
