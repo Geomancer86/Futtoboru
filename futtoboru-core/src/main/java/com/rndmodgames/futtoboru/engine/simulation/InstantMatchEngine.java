@@ -436,6 +436,8 @@ public final class InstantMatchEngine implements MatchEngine {
         final int men;
         final double condition;
         final double spirits;
+        /** TAC66-12 (INST-PAR): the named dead-ball men's attack factor (exactly 1 with none named). */
+        final double setPieces;
         /** TAC-02: the side's compiled tactic (TAC-08: with its familiarity and cohesion readings). */
         final TacticEffect tactic;
         /** SUB-03: the side's substitutions in minute order (empty: none), and the sheet and strength after each. */
@@ -462,6 +464,7 @@ public final class InstantMatchEngine implements MatchEngine {
                             kickOff != null ? kickOff.toLocalDate() : null);
             // MOR-03: the eleven's mean spirits move it a little too (exactly 1 at level); no draw
             this.spirits = Spirits.sideFactor(onField);
+            this.setPieces = SetPieceSkill.factor(sheet, TeamSheets.squadById(club));
             TacticContext context = TacticContext.of(kickOff).withAnachronism(anachronism).withCountryOf(club); // TAC65-04
             // TAC-08: the side's familiarity and cohesion move its multipliers and form range (none: as before)
             this.tactic = TacticCompiler.compile(sheet.getTactic(),
@@ -479,6 +482,7 @@ public final class InstantMatchEngine implements MatchEngine {
             this.men = first.men;
             this.condition = first.condition;
             this.spirits = first.spirits;
+            this.setPieces = first.setPieces;
             this.tactic = first.tactic;
             this.form = first.form;
             this.subs = subs;
@@ -681,9 +685,10 @@ public final class InstantMatchEngine implements MatchEngine {
                 * home.condition * home.spirits;
         double awayFactor = away.form * away.hurtFactor(fixture.injuryRules(), from, to)
                 * away.condition * away.spirits;
-        double homeAttack = home.attack(from, to) * homeFactor * homeTactic.attack();
+        // TAC66-12: the named takers' skill (times exactly 1 with none named)
+        double homeAttack = home.attack(from, to) * homeFactor * homeTactic.attack() * home.setPieces;
         double homeDefence = home.defence(from, to) * homeFactor * homeTactic.defence();
-        double awayAttack = away.attack(from, to) * awayFactor * awayTactic.attack();
+        double awayAttack = away.attack(from, to) * awayFactor * awayTactic.attack() * away.setPieces;
         double awayDefence = away.defence(from, to) * awayFactor * awayTactic.defence();
 
         // CAL65-FIX: the post-war strength exponent (CAL-00's before 1946)

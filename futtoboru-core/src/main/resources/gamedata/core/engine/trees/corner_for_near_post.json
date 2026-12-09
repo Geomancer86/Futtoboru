@@ -1,0 +1,16 @@
+{
+  "id": "corner_for_near_post",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TAC66-12 (TACTICS_MODERN.md 1): the corners routine `nearPost`: as corner_for (the best corner kicker among forwards and halves, the best header to the near post, the best jumper to the far post, the best long shot to the edge), but every ball goes to the near post.",
+  "when": {"restart": "CORNER_KICK", "side": "for", "routine": "nearPost"},
+  "taker": {"rating": "cornerKicks", "pool": ["FORWARD", "HALF"], "nearM": 150},
+  "positions": {"near-post": [5.5, 2.0], "far-post": [6.0, -3.0], "edge": [16.0, 0.0]},
+  "assign": {"near-post": "best:heading", "far-post": "best:jumping", "edge": "best:longShots"},
+  "taker_tree": {"seq": [
+    {"act": "goToBall"},
+    {"wait": {"until": "restartReady", "maxS": 6.0}},
+    {"act": "cornerTo:near-post"}
+  ]},
+  "others_tree": {"act": "holdPosition"}
+}

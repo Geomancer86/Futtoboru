@@ -5764,7 +5764,11 @@ TREE_CONDITIONS = {"restartReady": None, "rules.penalties": None, "rules.keeperH
 TREE_ACTIONS = {"take": ["kickOff", "throwIn"], "goToBall": None,
                 "kick": ["goalKick", "shot", "clear", "cross", "pass", "penalty"], "cornerTo": "position",
                 "crossTo": "position", "holdPosition": None, "keeperStand": None, "penaltyStand": None,
-                "release": None, "releaseNow": None, "bounce": None, "holdShape": None}
+                "release": None, "releaseNow": None, "bounce": None, "holdShape": None,
+                "passTo": "position", "throwTo": "position"}  # TAC66-12
+# TAC66-12: the set-piece routines a restart side's tree may play (`when.routine`; BtLeaves.java *_ROUTINES)
+TREE_ROUTINES = {"CORNER_KICK": ["nearPost", "farPost", "short"], "FREE_KICK": ["shoot", "cross", "workIt"],
+                 "THROW_IN": ["long"]}
 TREE_RATINGS = {"kicking", "technique", "heading", "handling", "dribbling", "tackling", "concentration", "jumping",
                 "courage", "determination", "leadership", "perception", "positioning", "teamwork", "longShots",
                 "trickShots", "oneTwos", "freeKicks", "cornerKicks", "penaltyKicks", "throwIns", "marking",
@@ -5807,6 +5811,15 @@ def check_engine_tree(data, where: str, rep: Report, file_id: str, slots: dict):
         if side not in ("for", "against"):
             rep.error(where, "`when.side` must be `for` or `against`")
         moment = (when.get("restart"), side)
+        routine = when.get("routine")
+        if routine is not None:
+            allowed = TREE_ROUTINES.get(when.get("restart"), [])
+            if side != "for" or routine not in allowed:
+                rep.error(where, f"`when.routine` `{routine}` must be one of {allowed} on the restart side")
+            moment = (when.get("restart"), side, routine)
+    for k in when:
+        if k not in ("keeper", "restart", "side", "routine"):
+            rep.error(where, f"unknown field `when.{k}`")
     if moment in slots:
         rep.error(where, f"runs at the same moment as `{slots[moment]}`")
     slots[moment] = file_id

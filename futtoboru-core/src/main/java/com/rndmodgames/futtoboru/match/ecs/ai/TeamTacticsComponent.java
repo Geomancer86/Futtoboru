@@ -63,6 +63,13 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
      */
     public int[] penaltyOrder = new int[0];
     /**
+     * TAC66-12: the corner, free-kick and long-throw men and the named man-marker the sheet names (original slots);
+     * {@link NamedTakers#NONE}: the best by attribute, as before. Fixed before kick-off; hashed only when set.
+     */
+    public NamedTakers takers = NamedTakers.NONE;
+    /** TAC66-12: original slots a substitute has taken over (bit per slot): the man named there has gone. */
+    public int replacedMask;
+    /**
      * TAC-03: the side's tactic as the engine plays it, by {@link TeamInstruction} ordinal: entry 0 is the tactic
      * picked before the match; entry k the same tactic with order k's setting handed to the order (the order sets
      * that setting's step and plays it through its own B-17 numbers), so an order changes the active step. Fixed
@@ -501,6 +508,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
      */
     public void substituted(int k, int keeperPick) {
         int bit = 1 << k;
+        replacedMask |= bit; // TAC66-12: a named taker of this slot has left the field
         if (keeperPick >= 0 && keeperPick != k && keeperPick < size && (offMask & (1 << keeperPick)) == 0
                 && keeperSlot(k)) {
             gloves = keeperPick;
@@ -670,6 +678,10 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             understanding.hashInto(h);
             h.mix("und.confusedUntil", confusedUntil);
             h.mix("und.confusedFrom", confusedFrom);
+        }
+        if (!takers.none()) { // TAC66-12: a side naming nobody hashes as before
+            takers.hashInto(h);
+            h.mix("take.replaced", replacedMask);
         }
         TacticKnobs tk = knobs();
         if (!tk.neutral()) { // TAC-03: the default tactic hashes as before

@@ -60,7 +60,10 @@
     "tempo",
     "counterS",
     "keepBall",
-    "restartDelayS"
+    "restartDelayS",
+    "cornerRoutine",
+    "freeKickRoutine",
+    "throwRoutine"
   ],
   "groups": [
     {
@@ -1706,16 +1709,17 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_corners_nearpost",
-          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "note": "TAC66-12: placeholder (D30); ECS knob cornerRoutine picks the restart side's tree (engine/trees/*_nearPost); effect: SetPieceTakersTest.",
           "instant": {
             "attack": 1.01,
             "defence": 1.0,
             "variance": 0.01
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "cornerRoutine": 1
+            }
           }
         },
         {
@@ -1728,16 +1732,17 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_corners_farpost",
-          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "note": "TAC66-12: placeholder (D30); ECS knob cornerRoutine picks the restart side's tree (engine/trees/*_farPost); effect: SetPieceTakersTest.",
           "instant": {
             "attack": 1.01,
             "defence": 1.0,
             "variance": 0.01
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "cornerRoutine": 2
+            }
           }
         },
         {
@@ -1750,16 +1755,17 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_corners_short",
-          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "note": "TAC66-12: placeholder (D30); ECS knob cornerRoutine picks the restart side's tree (engine/trees/*_short); effect: SetPieceTakersTest.",
           "instant": {
             "attack": 1.0,
             "defence": 1.0,
             "variance": 0.01
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "cornerRoutine": 3
+            }
           }
         }
       ]
@@ -1800,16 +1806,17 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_freekicks_shoot",
-          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "note": "TAC66-12: placeholder (D30); ECS knob freeKickRoutine picks the restart side's tree (engine/trees/*_shoot); effect: SetPieceTakersTest.",
           "instant": {
             "attack": 1.01,
             "defence": 1.0,
             "variance": 0.01
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "freeKickRoutine": 1
+            }
           }
         },
         {
@@ -1822,16 +1829,17 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_freekicks_cross",
-          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "note": "TAC66-12: placeholder (D30); ECS knob freeKickRoutine picks the restart side's tree (engine/trees/*_cross); effect: SetPieceTakersTest.",
           "instant": {
             "attack": 1.01,
             "defence": 1.0,
             "variance": 0.01
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "freeKickRoutine": 2
+            }
           }
         },
         {
@@ -1844,16 +1852,17 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_freekicks_workit",
-          "note": "TAC66-04: placeholder (D30); the routine picks the ECS tree (TAC66-12).",
+          "note": "TAC66-12: placeholder (D30); ECS knob freeKickRoutine picks the restart side's tree (engine/trees/*_workIt); effect: SetPieceTakersTest.",
           "instant": {
             "attack": 1.0,
             "defence": 1.0,
             "variance": 0.01
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "freeKickRoutine": 3
+            }
           }
         }
       ]
@@ -1894,16 +1903,17 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_throwins_long",
-          "note": "TAC66-04: placeholder (D30); needs a named thrower (TAC66-12).",
+          "note": "TAC66-12: placeholder (D30); ECS knob throwRoutine picks the restart side's tree (engine/trees/*_long); effect: SetPieceTakersTest.",
           "instant": {
             "attack": 1.01,
             "defence": 1.0,
             "variance": 0.01
           },
           "ecs": {
-            "knobs": {}
+            "knobs": {
+              "throwRoutine": 1
+            }
           }
         }
       ]

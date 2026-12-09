@@ -66,7 +66,11 @@ public final class TacticKnobs {
         RESTART_DELAY_S("restartDelayS"),
         // TAC66-10 (appended likewise): per slot only (a role of the tactic, TacticKnobs#withSlots): the slot's duty on an
         // anchored shape, a code (0: the shape's own; else Shape.Duty#ofCode), and its width in attack, a factor 1 + v
-        ROLE_DUTY("roleDuty"), ROLE_WIDTH("roleWidth");
+        ROLE_DUTY("roleDuty"), ROLE_WIDTH("roleWidth"),
+        // TAC66-12 (appended likewise): the set-piece routines, codes picking the side's restart tree (0: the base
+        // tree; BtLeaves#CORNER_ROUTINES etc. by index + 1): corners (near post, far post, short), free kicks near
+        // goal (shoot, cross, work it), throw-ins (long throw)
+        CORNER_ROUTINE("cornerRoutine"), FREE_KICK_ROUTINE("freeKickRoutine"), THROW_ROUTINE("throwRoutine");
 
         public final String id;
 
@@ -321,6 +325,23 @@ public final class TacticKnobs {
      */
     public int fullBackDuty() {
         return neutral ? 0 : (int) Math.round(team[Knob.FULL_BACK_DUTY.ordinal()]);
+    }
+
+    /**
+     * TAC66-12: the routine code for a restart's tree (0: the base tree): {@code restart} a {@code RestartType}
+     * ordinal; corners, free kicks and throw-ins have routines, other restarts 0.
+     */
+    public int routine(int restart) {
+        if (neutral) {
+            return 0;
+        }
+        Knob k = restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.CORNER_KICK.ordinal()
+                ? Knob.CORNER_ROUTINE
+                : restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.FREE_KICK.ordinal()
+                        ? Knob.FREE_KICK_ROUTINE
+                        : restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.THROW_IN.ordinal()
+                                ? Knob.THROW_ROUTINE : null;
+        return k == null ? 0 : (int) Math.round(team[k.ordinal()]);
     }
 
     /** ERA-25: the side's best free kicker takes every free kick it is given. */

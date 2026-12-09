@@ -24,6 +24,8 @@ class ModernCatalogueRowsTest {
             List.of("tempo", "transition", "leadPlay", "corners", "freeKicks", "throwIns");
     /** TAC66-05: the new rows the ECS engine plays (no longer needsEngine). */
     private static final List<String> PLAYED = List.of("tempo", "transition");
+    /** TAC66-12: the routines play on ECS now (their knob picks the restart tree): no longer needsEngine. */
+    private static final List<String> ROUTINES = List.of("corners", "freeKicks", "throwIns");
 
     @Test
     void anOldSheetNeverSeesTheNewRowsAndPlaysAsBefore() {
@@ -56,8 +58,8 @@ class ModernCatalogueRowsTest {
                 if (step != s.defaultStep()) {
                     TacticEra.Check c = TacticEra.checkStep(s, step.id(), step, 1965, null, false);
                     assertNotNull(step.gateKey());
-                    if (PLAYED.contains(id)) {
-                        // TAC66-05: the ECS engine plays tempo and transition, so a 1965 sheet may pick them
+                    if (PLAYED.contains(id) || ROUTINES.contains(id)) {
+                        // TAC66-05/12: the ECS engine plays tempo, transition and the set-piece routines, so a 1965 sheet may pick them
                         assertTrue(!step.needsEngine(), step.ref() + " is played");
                         assertEquals(TacticEra.Verdict.ALLOWED, c.verdict(), step.ref());
                         continue;

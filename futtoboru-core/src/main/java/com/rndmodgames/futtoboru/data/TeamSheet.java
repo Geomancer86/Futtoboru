@@ -58,6 +58,8 @@ public class TeamSheet implements Serializable {
     private Long penaltyTakerId;
     /** ER66-09: the secretary's shoot-out order (optional; null: the trainer's list) */
     private List<Long> shootoutTakerIds;
+    /** TAC66-12: corner, free-kick and long-throw takers and a named man-marker (optional; null: none named) */
+    private SetPieceTakers setPieceTakers;
     /** XI-ROTATE: the mode the eleven was last filled by (optional; null: Best XI, as an old save). */
     private SelectionMode selectionMode;
     /**
@@ -108,6 +110,7 @@ public class TeamSheet implements Serializable {
         c.murkOrder = murkOrder;
         c.penaltyTakerId = penaltyTakerId;
         c.shootoutTakerIds = shootoutTakerIds != null ? new ArrayList<>(shootoutTakerIds) : null;
+        c.setPieceTakers = setPieceTakers != null ? setPieceTakers.copy() : null;
         c.selectionMode = selectionMode;
         c.tactic = tactic != null ? tactic.copy() : null;
         c.captainsBook = captainsBook != null ? captainsBook.copy() : null;
@@ -477,6 +480,19 @@ public class TeamSheet implements Serializable {
 
     public void setPenaltyTakerId(Long penaltyTakerId) {
         this.penaltyTakerId = penaltyTakerId;
+    }
+
+    /**
+     * TAC66-12: the named corner, free-kick and long-throw takers and man-marker, or null when none is named (the
+     * side's best by attribute takes every dead ball, as before).
+     */
+    public SetPieceTakers getSetPieceTakers() {
+        return setPieceTakers;
+    }
+
+    /** TAC66-12: puts a copy on the sheet; null or one naming nobody clears it (the save writes nothing new). */
+    public void setSetPieceTakers(SetPieceTakers takers) {
+        this.setPieceTakers = takers == null || takers.none() ? null : takers.copy();
     }
 
     /**

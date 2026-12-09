@@ -150,7 +150,7 @@ class BtRunnerTest {
     @Test
     void theCorePackHasOneTreePerRoutine() {
         BtLibrary lib = BtLibrary.loadDefault();
-        assertEquals(10, lib.trees().size());
+        assertEquals(17, lib.trees().size()); // TAC66-12: 10 base trees + 7 set-piece routines
         assertEquals("corner_for", lib.tree(lib.find(RestartType.CORNER_KICK.ordinal(), BtTree.SIDE_FOR)).id);
         assertEquals("corner_against", lib.tree(lib.find(RestartType.CORNER_KICK.ordinal(), BtTree.SIDE_AGAINST)).id);
         assertEquals("penalty_against", lib.tree(lib.find(RestartType.PENALTY_KICK.ordinal(), BtTree.SIDE_AGAINST)).id);
