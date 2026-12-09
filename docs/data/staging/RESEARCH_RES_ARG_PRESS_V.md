@@ -18,3 +18,8 @@ Per-fact value, quote, source1, source2 and status are in `proposed/arg_press_ve
 
 ## Gaps
 No 1965-72 sports section names or frequencies for any daily; no en page carries them.
+
+## Fold (RES-ARG-PRESS-V, 2026-12-09)
+- `incoming/RES-ARG-PRESS-V/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_press_verify_RES-ARG-PRESS-V.json`: 39 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
