@@ -219,6 +219,10 @@ public class TacticSheetScreenTable extends VisTable {
         title.setColor(UiTheme.color("text.heading"));
         add(title).left().colspan(2).row();
         add(libraryBar(t)).left().colspan(2).row();
+        // TB-01 (D90): the eleven on a pitch in the shape being edited (read-only), above the controls
+        add(CompetitionUi.dim(LanguageModLoader.getValue("tac_board_title"))).left().colspan(2).row();
+        add(new com.rndmodgames.futtoboru.ui.TacticBoard(TacticBoardModel.of(t, sheet(), club,
+                today() != null ? today().toLocalDate() : null))).left().colspan(2).padBottom(UiTheme.space("xs")).row();
         // FIX-SPILL: the side column goes under the settings when the panel is too narrow for both (960x540)
         add(new SideBySide(settings(t), side(t), UiTheme.space("sm"), 0f, false)).top().left().colspan(2);
         row();

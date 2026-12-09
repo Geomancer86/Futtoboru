@@ -294,7 +294,11 @@
     "schedule.form.w": 340,
     "tactics.label.w": 130,
     "tactics.notches.w": 380,
-    "tactics.side.w": 260
+    "tactics.side.w": 260,
+    "tactics.board.w": 520,
+    "tactics.board.h": 380,
+    "tactics.board.min.w": 300,
+    "tactics.board.disc.min": 56
   },
   "styles": {
     "button.primary": "blue",
