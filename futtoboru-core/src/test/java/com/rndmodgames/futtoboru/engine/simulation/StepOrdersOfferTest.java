@@ -78,7 +78,7 @@ class StepOrdersOfferTest {
         assertTrue(settings.containsAll(Set.of("backs", "fullBacks", "wings", "closing", "effort")), "" + settings);
         assertFalse(settings.contains("shape") || settings.contains("passing") || settings.contains("toss"),
                 "those have their own orders or none in play: " + settings);
-        assertFalse(settings.contains("tempo"), "only its neutral step is playable yet: " + settings);
+        assertTrue(settings.contains("tempo"), "TAC66-05 plays tempo on ECS: " + settings);
 
         StepOrders table = EcsMatchEngineAdapter.stepsOf(compiled(t, 1965), 1965, null, false);
         StepOrders.Entry up = table.get(TacticSteps.code("backs:playUp"));
@@ -87,7 +87,8 @@ class StepOrdersOfferTest {
         assertEquals(14.0, up.delta()[TacticKnobs.Knob.LINE_BIAS_M.ordinal()], 1e-9, "8 m up from 6 m back");
         assertEquals(0.0, table.get(TacticSteps.code("backs:stayHome")).delta()[TacticKnobs.Knob.LINE_BIAS_M
                 .ordinal()], 1e-9, "the step it holds: no change");
-        assertNull(table.get(TacticSteps.code("closing:pressHigh")), "needsEngine: not offered");
+        assertNotNull(table.get(TacticSteps.code("closing:pressHigh")), "TAC66-06 plays the press zone on ECS");
+        assertNull(table.get(TacticSteps.code("defence:mixed")), "needsEngine: not offered");
         StepOrders.Entry overlap = table.get(TacticSteps.code("fullBacks:overlap"));
         assertEquals(3.0, overlap.delta()[TacticKnobs.Knob.FULL_BACK_DUTY.ordinal()], 1e-9);
     }

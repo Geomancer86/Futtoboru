@@ -64,7 +64,7 @@ class NewRolesKnobsTest {
 
     @Test
     void theNewKnobsComeAfterTheOldOnes() {
-        assertEquals(Knob.ROLE_WIDTH.ordinal() + 1, Knob.CHASER.ordinal());
+        assertEquals(Knob.TRAP_STEP.ordinal() + 1, Knob.CHASER.ordinal()); // appended after TAC66-12/07's knobs
         List<Knob> fresh = List.of(Knob.CHASER, Knob.OUTLET_WEIGHT, Knob.TARGET_WEIGHT, Knob.FREEDOM, Knob.W_SHOT,
                 Knob.CUT_INSIDE);
         for (int k = 0; k < fresh.size(); k++) {
