@@ -125,6 +125,47 @@ class TacticBoardTest extends ScreenHarness {
         assertEquals("2-3-5", board.model().shape());
     }
 
+    @Test
+    void marksShowCaptainAndTakersAndStayInsideTheDisc() {
+        for (LocalDate day : new LocalDate[] { LocalDate.of(1888, 9, 8), LocalDate.of(1965, 9, 4) }) {
+            Club club = game(day).getCurrentClub();
+            com.rndmodgames.futtoboru.data.TeamSheet sheet = TeamSheets.standing(club);
+            Long a = sheet.getPlayerId(1), b = sheet.getPlayerId(2);
+            sheet.setCaptainId(a);
+            sheet.setPenaltyTakerId(a);
+            sheet.setSetPieceTakers(new com.rndmodgames.futtoboru.data.SetPieceTakers(b, a, b, null, null));
+            Tactic t = new Tactic("t", null, sheet.getShape(), null);
+            TacticBoard.Model model = TacticBoardModel.of(t, sheet, club, day);
+            List<String> first = model.slots().get(1).marks().stream().map(TacticBoard.Mark::id).toList();
+            boolean kick = day.getYear() > 1900;
+            assertEquals(kick ? List.of("captain", "penalty", "freekick") : List.of("captain", "freekick"), first,
+                    "marks of the first man " + day);
+            assertEquals(List.of("corner", "longthrow"),
+                    model.slots().get(2).marks().stream().map(TacticBoard.Mark::id).toList());
+            assertTrue(model.slots().get(0).marks().isEmpty() || sheet.getPlayerId(0).equals(a));
+            Stage stage = stage();
+            try {
+                TacticBoard board = new TacticBoard(model);
+                VisTable screen = new VisTable();
+                screen.top().left();
+                screen.add(board).left().top();
+                place(stage, new float[] { 960, 540, 1 }, screen);
+                for (int i = 1; i <= 2; i++) {
+                    Actor disc = board.findActor(TacticBoard.DISC + i);
+                    for (TacticBoard.Mark m : model.slots().get(i).marks()) {
+                        Actor g = board.findActor(TacticBoard.MARK + i + "-" + m.id());
+                        assertNotNull(g, m.id());
+                        Vector2 p = g.localToActorCoordinates(disc, new Vector2(0, 0));
+                        assertTrue(p.x >= -EPS && p.x + g.getWidth() <= disc.getWidth() + EPS,
+                                m.id() + " leaves disc " + i);
+                    }
+                }
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
     private static boolean overlap(Actor a, Actor b) {
         Vector2 pa = a.localToStageCoordinates(new Vector2(0, 0));
         Vector2 pb = b.localToStageCoordinates(new Vector2(0, 0));
