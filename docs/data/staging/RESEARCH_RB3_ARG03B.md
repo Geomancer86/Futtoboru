@@ -53,3 +53,7 @@ Unsure pairs for the PM:
 1. es Wikipedia season articles for 2004-05 Primera B Metropolitana, C and D (like RB3-ARG97B2) for the missing round-by-round results.
 2. Torneo Argentino A/B 2003-06 (interior clubs of the argall third-level list) and their ids.
 3. Resolve the unresolved ids above with club pages (es Wikipedia), starting with Barracas Bolívar, Social Español, Huracán (OYO).
+
+## Fold (RB3-ARG03B, 2026-12-09)
+- `incoming/RB3-ARG03B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
