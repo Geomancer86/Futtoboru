@@ -16,6 +16,8 @@ import java.util.TreeMap;
  * <li>{@code motions}: {@code body/office/season/question} = {@code putDay|member votes|AI president's cast|slot}</li>
  * <li>{@code outcomes}: {@code body/office/season/question} = {@code option|yes|no|abstain|caster}</li>
  * <li>{@code casts}: {@code body/office/season/question} = the player-president's casting vote</li>
+ * <li>{@code formats}: ASM-17 {@code competition/fromYear} = a passed format row ({@link FormatProposal.Proposal#encode})</li>
+ * <li>{@code proposals}: ASM-17 {@code body/competition/fromYear} = {@code passed|failed|day|yes|no|row} (the minutes)</li>
  * <li>{@code sent}: the letters sent once ({@code invite/...}, {@code agenda/...}, {@code casting/...})</li>
  * </ul>
  */
@@ -33,6 +35,9 @@ public final class PoliticsState implements Serializable {
     private TreeMap<String, String> outcomes = new TreeMap<>();
     private TreeMap<String, String> casts = new TreeMap<>();
     private TreeMap<String, String> sent = new TreeMap<>();
+    /** ASM-17: absent in an older save (loads null, the accessors make it) */
+    private TreeMap<String, String> formats = new TreeMap<>();
+    private TreeMap<String, String> proposals = new TreeMap<>();
 
     /** For the save codec. */
     public PoliticsState() {
@@ -84,5 +89,13 @@ public final class PoliticsState implements Serializable {
 
     public Map<String, String> sent() {
         return sent = safe(sent);
+    }
+
+    public Map<String, String> formats() {
+        return formats = safe(formats);
+    }
+
+    public Map<String, String> proposals() {
+        return proposals = safe(proposals);
     }
 }
