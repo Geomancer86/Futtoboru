@@ -85,6 +85,10 @@ final class UnitDefence {
                 if (ms.position().ordinal() != pos) {
                     continue;
                 }
+                Shape.Anchors an = mine.anchors();
+                if (an != null && an.duty(slot) != null && an.duty(slot).sweeps()) {
+                    continue; // TAC66-10: a centre half given the libero's role takes no man (one marker fewer)
+                }
                 int i = man(t, mine, slot);
                 if (i < 0) {
                     continue;

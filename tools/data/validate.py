@@ -5433,7 +5433,7 @@ ROLE_DUTIES = {"HOLD", "STAY", "PUSH", "OVERLAP", "LINK", "WIDE", "LEAD", "SWEEP
 def check_tactics_roles(data, where: str, rep: Report, root: Path | None = None):
     """TAC66-09 (D84 Q-2): tactics/roles.json, the dated roles per place kind. Each role: a unique kebab-case `id`,
     non-empty `places` (place ids of era/positions.json), `labelKey`/`doesKey`/`whyKey` text keys `tac_...` in the
-    language bundles, an optional `duty` (a Shape.Duty name; absent = the shape's own), optional numeric `knobs`, a
+    language bundles, an optional `duty` (a Shape.Duty name; absent = the shape's own), optional numeric `knobs`, an optional `instant` {attack, defence} (TAC66-10), a
     source {tag H|M|L, ref}, and an optional era gate as the steps of options.json (`fromSeason`/`untilSeason`,
     `countryFrom`, `eraFrom`/`eraUntil` naming an era event whose season the bound must equal). Same reading as
     RoleCatalogue.java."""
@@ -5479,8 +5479,14 @@ def check_tactics_roles(data, where: str, rep: Report, root: Path | None = None)
             w = f"{w} `{rid}`"
         for k in r:
             if k not in ("id", "places", "labelKey", "doesKey", "whyKey", "duty", "knobs", "source", "fromSeason",
-                         "untilSeason", "countryFrom", "eraFrom", "eraUntil", "note"):
+                         "untilSeason", "countryFrom", "eraFrom", "eraUntil", "note", "instant"):
                 rep.error(w, f"unknown field `{k}`")
+        ins = r.get("instant")
+        if ins is not None:
+            # TAC66-10: the instant result's multipliers for one man in the role, near 1 (within options' instantCap)
+            if not isinstance(ins, dict) or any(k not in ("attack", "defence") for k in ins) \
+                    or not all(is_num(v) and 0.9 <= v <= 1.1 for v in ins.values()):
+                rep.error(w, "`instant` must be {attack, defence} numbers within 0.9..1.1")
         pl = r.get("places")
         if not isinstance(pl, list) or not pl or not all(isinstance(x, str) for x in pl):
             rep.error(w, "`places` must be a non-empty list of place ids")

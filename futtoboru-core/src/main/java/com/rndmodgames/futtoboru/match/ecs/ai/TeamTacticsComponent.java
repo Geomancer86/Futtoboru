@@ -159,8 +159,30 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         if (small != null) {
             return null;
         }
-        return shape.anchors(Shape.Duty.fullBack(orderedKnobs().fullBackDuty()));
+        TacticKnobs ordered = orderedKnobs();
+        Shape.Anchors base = shape.anchors(Shape.Duty.fullBack(ordered.fullBackDuty()));
+        if (base == null || !ordered.hasSlotRoles() || ordered.rolesShape() != shape) {
+            return base;
+        }
+        // TAC66-10: the roles of the tactic's slots (a duty and a width each), on top of the full backs' setting
+        if (rolesFor != ordered || rolesBase != base) {
+            Shape.Duty[] duties = new Shape.Duty[TacticKnobs.SLOTS];
+            double[] widths = new double[TacticKnobs.SLOTS];
+            for (int s = 0; s < TacticKnobs.SLOTS; s++) {
+                duties[s] = Shape.Duty.ofCode(ordered.slotDuty(s));
+                widths[s] = ordered.slotWidth(s);
+            }
+            rolesFor = ordered;
+            rolesBase = base;
+            rolesBuilt = base.withRoles(duties, widths);
+        }
+        return rolesBuilt;
     }
+
+    /** TAC66-10: the anchors last built with the slot roles, and what from (derived, not hashed). */
+    private TacticKnobs rolesFor;
+    private Shape.Anchors rolesBase;
+    private Shape.Anchors rolesBuilt;
 
     /** TAC66-01: the tactic in force before the murk adaptation (which never touches the full backs' duty). */
     private TacticKnobs orderedKnobs() {

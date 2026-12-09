@@ -45,7 +45,8 @@ def test_bad_row_is_rejected(pack):
         d["roles"][4]["whyKey"] = "tac_role_why_missing"
         d["roles"][5]["fromSeason"] = 1700
         d["roles"][6]["eraFrom"] = "no-such-event"
+        d["roles"][7]["instant"] = {"attack": 2.0}
     errors = " ".join(str(e) for e in edit(pack, change))
     for needle in ("not a place", "duplicate role", "`duty`", "not in the language bundles", "`fromSeason`",
-                   "not an era event"):
+                   "not an era event", "`instant`"):
         assert needle in errors, (needle, errors)

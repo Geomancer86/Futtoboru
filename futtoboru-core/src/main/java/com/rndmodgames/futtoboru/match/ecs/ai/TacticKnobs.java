@@ -8,6 +8,7 @@ import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.match.ecs.StateHash;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.BrainProfiles;
 import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhase;
+import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 
 /**
  * TAC-03 (Tactics Core, ECS mapping): one side's tactic as the ECS engine plays it: the named knob deltas of the
@@ -26,7 +27,9 @@ import com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhase;
  *       height, full when defending, half when attacking);</li>
  *   <li>utility multipliers ({@code 1 + delta}): passFactor (ground and through passes), dribbleFactor, loftUtility,
  *       clearUtility, crossEarly (cross weight and the depth crosses start from);</li>
- *   <li>per man (place notes add to the side's value for his position): every knob through {@link #of}.</li>
+ *   <li>per man (place notes add to the side's value for his position): every knob through {@link #of};</li>
+ *   <li>per slot (TAC66-10, the roles of the tactic's slots, {@link #withSlots}): roleDuty and roleWidth, read by
+ *       {@code TeamTacticsComponent#anchors} as the slot's duty and width; two full backs may differ.</li>
  * </ul>
  * The toss knobs (tossWindFirst, tossKickOff) are read by the game before kick-off, not here.
  */
@@ -60,7 +63,10 @@ public final class TacticKnobs {
         // each ECS card TAC66-05..08 reads them): closing down starts past this depth (m), time on the ball before the
         // pass (-1 patient, 1 quick), the counter-attack window, keeping the ball when ahead, slower dead balls (s)
         PRESS_FROM_M("pressFromM"), TEMPO("tempo"), COUNTER_S("counterS"), KEEP_BALL("keepBall"),
-        RESTART_DELAY_S("restartDelayS");
+        RESTART_DELAY_S("restartDelayS"),
+        // TAC66-10 (appended likewise): per slot only (a role of the tactic, TacticKnobs#withSlots): the slot's duty on an
+        // anchored shape, a code (0: the shape's own; else Shape.Duty#ofCode), and its width in attack, a factor 1 + v
+        ROLE_DUTY("roleDuty"), ROLE_WIDTH("roleWidth");
 
         public final String id;
 
@@ -81,6 +87,8 @@ public final class TacticKnobs {
 
     private static final int KNOBS = Knob.values().length;
     private static final int POSITIONS = Position.values().length;
+    /** TAC66-10: the slots of a shape (keeper first). */
+    public static final int SLOTS = 11;
     private static final int PHASES = TeamPhase.values().length;
     private static final int BRAIN_KNOBS = BrainProfiles.KNOBS.size();
 
@@ -88,11 +96,18 @@ public final class TacticKnobs {
     static final double LINE_ATTACK_SHARE = 0.5;
 
     /** The neutral tactic: every delta 0, the style's own brain profiles, every plan allowed. */
-    public static final TacticKnobs NEUTRAL = new TacticKnobs(new double[KNOBS], null, null, null);
+    public static final TacticKnobs NEUTRAL = new TacticKnobs(new double[KNOBS], null, null, null, null, null);
 
     private final double[] team;
     /** [position][knob]: the side's value plus that position's place note; null when there are no notes. */
     private final double[][] byPosition;
+    /**
+     * TAC66-10: [slot][knob] the roles' per-slot deltas (on top of the side's and the place note's values); null when
+     * no slot has a role, so a tactic without roles plays and hashes as before.
+     */
+    private final double[][] bySlot;
+    /** TAC66-10: the shape whose slots {@link #bySlot} is for (another shape played: no role holds); null with it. */
+    private final Shape rolesShape;
     private final String passing;
     private final List<String> plans;
     private final boolean neutral;
@@ -101,12 +116,15 @@ public final class TacticKnobs {
     private final double[] lineByPhase = new double[PHASES];
     private final int extraChasers;
 
-    private TacticKnobs(double[] team, double[][] byPosition, String passing, List<String> plans) {
+    private TacticKnobs(double[] team, double[][] byPosition, double[][] bySlot, Shape rolesShape, String passing,
+            List<String> plans) {
         this.team = team;
         this.byPosition = byPosition;
+        this.bySlot = bySlot;
+        this.rolesShape = bySlot == null ? null : rolesShape;
         this.passing = passing;
         this.plans = plans == null ? null : List.copyOf(plans);
-        boolean zero = byPosition == null && passing == null && plans == null;
+        boolean zero = byPosition == null && bySlot == null && passing == null && plans == null;
         for (double v : team) {
             zero &= v == 0;
         }
@@ -171,8 +189,48 @@ public final class TacticKnobs {
                 }
             }
         }
-        TacticKnobs t = new TacticKnobs(team, byPos, passing, plans);
+        TacticKnobs t = new TacticKnobs(team, byPos, null, null, passing, plans);
         return t.neutral ? NEUTRAL : t;
+    }
+
+    /**
+     * TAC66-10: this tactic with the roles of the slots of {@code shape} (the tactic's own): slot -> (knob name ->
+     * delta), e.g. {@code roleDuty} (a {@code Shape.Duty} code) or {@code roleWidth}. Unknown names, slots out of range
+     * and 0 deltas add nothing; this tactic itself when nothing is left, so a tactic without roles plays and hashes as
+     * before. The roles hold only while that shape is played.
+     */
+    public TacticKnobs withSlots(Shape shape, Map<Integer, Map<String, Double>> slots) {
+        if (shape == null || (bySlot != null && shape != rolesShape)) {
+            return this;
+        }
+        double[][] s = null;
+        if (slots != null) {
+            for (Map.Entry<Integer, Map<String, Double>> e : slots.entrySet()) {
+                Integer slot = e.getKey();
+                if (slot == null || slot < 0 || slot >= SLOTS || e.getValue() == null) {
+                    continue;
+                }
+                for (Map.Entry<String, Double> k : e.getValue().entrySet()) {
+                    Knob knob = Knob.of(k.getKey());
+                    if (knob == null || k.getValue() == null || k.getValue() == 0) {
+                        continue;
+                    }
+                    if (s == null) {
+                        s = bySlot != null ? deepClone(bySlot) : new double[SLOTS][KNOBS];
+                    }
+                    s[slot][knob.ordinal()] += k.getValue();
+                }
+            }
+        }
+        return s == null ? this : new TacticKnobs(team, byPosition, s, shape, passing, plans);
+    }
+
+    private static double[][] deepClone(double[][] a) {
+        double[][] c = new double[a.length][];
+        for (int i = 0; i < a.length; i++) {
+            c[i] = a[i].clone();
+        }
+        return c;
     }
 
     /**
@@ -209,7 +267,7 @@ public final class TacticKnobs {
                 }
             }
         }
-        return new TacticKnobs(t, byPos, passing, plans);
+        return new TacticKnobs(t, byPos, bySlot, rolesShape, passing, plans);
     }
 
     /** True when nothing differs from the default tactic (every delta 0, no note, no style, no plan list). */
@@ -225,6 +283,31 @@ public final class TacticKnobs {
     /** The delta of {@code k} for a man playing at {@code at}: the side's plus his place's note. */
     public double of(Knob k, Position at) {
         return byPosition == null || at == null ? team[k.ordinal()] : byPosition[at.ordinal()][k.ordinal()];
+    }
+
+    /** TAC66-10: true when a role sets a value on some slot ({@link #ofSlot}). */
+    public boolean hasSlotRoles() {
+        return bySlot != null;
+    }
+
+    /** TAC66-10: the shape the slot roles are for, or null when there are none. */
+    public Shape rolesShape() {
+        return rolesShape;
+    }
+
+    /** TAC66-10: the role's delta of {@code k} on slot {@code slot} of the shape (0: none). */
+    public double ofSlot(Knob k, int slot) {
+        return bySlot == null || slot < 0 || slot >= SLOTS ? 0 : bySlot[slot][k.ordinal()];
+    }
+
+    /** TAC66-10: the duty code a role gives slot {@code slot} (0: the shape's own; {@code Shape.Duty.ofCode}). */
+    public int slotDuty(int slot) {
+        return (int) Math.round(ofSlot(Knob.ROLE_DUTY, slot));
+    }
+
+    /** TAC66-10: the attack width factor a role gives slot {@code slot} (1: none). */
+    public double slotWidth(int slot) {
+        return 1 + ofSlot(Knob.ROLE_WIDTH, slot);
     }
 
     /** ERA-25: the centre-half plays as a third back (the 1925 stopper; the W-M's centre-back). */
@@ -288,6 +371,17 @@ public final class TacticKnobs {
                 }
             }
         }
+        if (bySlot != null) { // TAC66-10: under a key of its own, only for a tactic with roles
+            h.mix("tac.roleShape", rolesShape == null ? -1 : rolesShape.ordinal());
+            for (int s = 0; s < SLOTS; s++) {
+                for (int k = 0; k < KNOBS; k++) {
+                    if (bySlot[s][k] != 0) {
+                        h.mix("tac.role", s * KNOBS + k);
+                        h.mix("tac.roleValue", bySlot[s][k]);
+                    }
+                }
+            }
+        }
         if (passing != null) {
             h.mix("tac.passing", passing.hashCode());
         }
@@ -305,6 +399,7 @@ public final class TacticKnobs {
             return false;
         }
         return Arrays.equals(team, t.team) && Arrays.deepEquals(byPosition, t.byPosition)
+                && Arrays.deepEquals(bySlot, t.bySlot) && rolesShape == t.rolesShape
                 && java.util.Objects.equals(passing, t.passing) && java.util.Objects.equals(plans, t.plans);
     }
 

@@ -98,7 +98,13 @@ public final class TacticCompiler {
                 knobs.merge(k.getKey(), k.getValue(), Double::sum);
             }
         }
-        List<TacticEffect.SlotRole> roles = compileRoles(t, ctx, fallbacks);
+        double[] roleFactors = {1.0, 1.0};
+        List<TacticEffect.SlotRole> roles = compileRoles(t, ctx, fallbacks, roleFactors);
+        if (!roles.isEmpty()) {
+            // TAC66-10 (INST-PAR): the same compiled roles the ECS side plays, as the instant multipliers of each role
+            attack *= scaled(roleFactors[0], adherence);
+            defence *= scaled(roleFactors[1], adherence);
+        }
         double cap = catalogue.instantCap();
         Map<String, Factors> conds = new TreeMap<>();
         for (Map.Entry<String, double[]> c : conditions.entrySet()) {
@@ -120,10 +126,11 @@ public final class TacticCompiler {
     /**
      * TAC66-09: the role of each slot of the shape, in slot order. A role the catalogue does not know, that the slot
      * does not fit, or that the season's laws do not allow (the anachronism option lifts the dates) is dropped: the slot
-     * plays its shape's own duty, and the fallback says why ({@code setting} "role:slot"). No knob is consumed yet.
+     * plays its shape's own duty, and the fallback says why ({@code setting} "role:slot"). TAC66-10: the ECS adapter
+     * reads the list per slot; {@code factors} (attack, defence) take the product of the kept roles' instant multipliers.
      */
     private static List<TacticEffect.SlotRole> compileRoles(Tactic t, TacticContext ctx,
-            List<TacticEffect.Fallback> fallbacks) {
+            List<TacticEffect.Fallback> fallbacks, double[] factors) {
         List<TacticEffect.SlotRole> out = new ArrayList<>();
         if (t.getRoles().isEmpty()) {
             return out;
@@ -143,6 +150,8 @@ public final class TacticCompiler {
                         role.whyKey()));
             } else {
                 out.add(new TacticEffect.SlotRole(slot, role.id(), role.duty(), role.knobs()));
+                factors[0] *= role.instantAttack();
+                factors[1] *= role.instantDefence();
             }
         }
         return out;

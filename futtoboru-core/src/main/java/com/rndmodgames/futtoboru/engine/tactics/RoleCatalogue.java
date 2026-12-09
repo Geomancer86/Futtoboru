@@ -29,11 +29,12 @@ public final class RoleCatalogue {
 
     /**
      * One role. {@code duty} is a {@code match.ecs.body.Shape.Duty} name (null: the shape's own); {@code knobs} are
-     * per-man deltas for the engine (not read yet).
+     * per-man deltas for the engine (TAC66-10: {@code width} and the duty are read per slot by the ECS anchors);
+     * {@code instantAttack}/{@code instantDefence} the instant result's multipliers for one man in the role (1: none).
      */
     public record Role(String id, List<String> places, String labelKey, String doesKey, String whyKey, String duty,
             Map<String, Double> knobs, Integer fromSeason, Integer untilSeason, Map<String, Integer> countryFrom,
-            String eraFrom, String eraUntil) {
+            String eraFrom, String eraUntil, double instantAttack, double instantDefence) {
 
         public Role {
             places = List.copyOf(places);
@@ -126,11 +127,17 @@ public final class RoleCatalogue {
                     r.getString("whyKey", null), r.getString("duty", null), knobs,
                     r.has("fromSeason") ? r.getInt("fromSeason") : null,
                     r.has("untilSeason") ? r.getInt("untilSeason") : null, countryFrom, r.getString("eraFrom", null),
-                    r.getString("eraUntil", null))) != null) {
+                    r.getString("eraUntil", null), instant(r, "attack"), instant(r, "defence"))) != null) {
                 throw new IllegalArgumentException("tactics/roles.json: role " + id + " twice");
             }
         }
         return new RoleCatalogue(out);
+    }
+
+    /** TAC66-10: a role's instant multiplier ({@code instant.attack} / {@code instant.defence}); 1 when absent. */
+    private static double instant(JsonValue role, String key) {
+        JsonValue in = role.get("instant");
+        return in == null ? 1.0 : in.getDouble(key, 1.0);
     }
 
     private static String readResource(String path) {

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "confidence": "placeholder",
-  "notes": "TAC66-09 (D84 Q-2): dated roles per place kind (TACTICS_MODERN.md section 2). A role is set on a slot of a tactic's shape, not on a man; a slot with no role plays its shape's own duty. `places` are place ids of era/positions.json (a slot admits a role when one of those places reads the slot's stored position). `duty` is a match.ecs.body.Shape.Duty name (absent: the shape's own); `knobs` are per-man deltas the engine will read later (TAC66-10+). Gates: fromSeason/untilSeason/countryFrom and eraFrom/eraUntil (an event of era/events.json) as the steps of options.json. All dates and numbers are placeholders (D30).",
+  "notes": "TAC66-09 (D84 Q-2): dated roles per place kind (TACTICS_MODERN.md section 2). A role is set on a slot of a tactic's shape, not on a man; a slot with no role plays its shape's own duty. `places` are place ids of era/positions.json (a slot admits a role when one of those places reads the slot's stored position). `duty` is a match.ecs.body.Shape.Duty name (absent: the shape's own); `knobs` are per-man deltas (TAC66-10: the ECS anchors read `duty` and `width` per slot; the rest TAC66-11 on); `instant` (attack, defence) is the instant result's multiplier for one man in the role (absent: 1; TAC66-10). Gates: fromSeason/untilSeason/countryFrom and eraFrom/eraUntil (an event of era/events.json) as the steps of options.json. All dates and numbers are placeholders (D30).",
   "roles": [
     {
       "id": "stay-back",
@@ -33,7 +33,11 @@
         "tag": "M",
         "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
       },
-      "duty": "PUSH"
+      "duty": "PUSH",
+      "instant": {
+        "attack": 1.005,
+        "defence": 0.995
+      }
     },
     {
       "id": "overlap",
@@ -49,7 +53,11 @@
         "tag": "M",
         "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
       },
-      "duty": "OVERLAP"
+      "duty": "OVERLAP",
+      "instant": {
+        "attack": 1.01,
+        "defence": 0.99
+      }
     },
     {
       "id": "stopper",
@@ -94,7 +102,11 @@
         "tag": "M",
         "ref": "Wilson, Inverting the Pyramid (2008), chapters 9-11: the 4-2-4, 4-3-3 and the sweeper; placeholder dates until RP-40"
       },
-      "duty": "SWEEP"
+      "duty": "SWEEP",
+      "instant": {
+        "attack": 0.995,
+        "defence": 1.005
+      }
     },
     {
       "id": "ball-winner",
