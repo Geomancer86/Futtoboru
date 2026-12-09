@@ -92,12 +92,24 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
      * @param book         TAC-05: the captain's book ({@code CaptainBook.NONE}: his own B-17 reading, as before)
      * @param understanding TAC-08: the side's familiarity and cohesion ({@code TeamUnderstanding.NEUTRAL}: as before)
      * @param murk         ORD-FOG: the secretary's order for a murky day ({@code MurkOrder.CAPTAIN}: as before)
+     * @param takers       TAC66-12: the named corner, free-kick and long-throw men and man-marker ({@code NONE}: as
+     *                     before)
      */
     public record Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder,
             java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics,
             com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook book,
             com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding,
-            com.rndmodgames.futtoboru.data.MurkOrder murk) {
+            com.rndmodgames.futtoboru.data.MurkOrder murk,
+            com.rndmodgames.futtoboru.match.ecs.ai.NamedTakers takers) {
+
+        /** ORD-FOG: a side naming nobody for the dead balls (TAC66-12). */
+        public Side(TeamSheet sheet, TeamStyle style, java.util.List<Integer> penaltyOrder,
+                java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics,
+                com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook book,
+                com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding,
+                com.rndmodgames.futtoboru.data.MurkOrder murk) {
+            this(sheet, style, penaltyOrder, tactics, book, understanding, murk, null);
+        }
 
         public Side {
             if (sheet == null || style == null) {
@@ -114,6 +126,7 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
                 }
             }
             murk = com.rndmodgames.futtoboru.data.MurkOrder.orCaptain(murk);
+            takers = takers == null ? com.rndmodgames.futtoboru.match.ecs.ai.NamedTakers.NONE : takers;
         }
 
         /** TAC-08: a side with its understanding, the murk left to the captain (ORD-FOG). */
@@ -147,22 +160,27 @@ public record EcsMatchInput(String matchKey, PitchConditions pitch, double ballC
          * tactic, entry k with order k in force; a shorter list repeats entry 0).
          */
         public Side withTactics(java.util.List<com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs> tactics) {
-            return new Side(sheet, style, penaltyOrder, tactics, book, understanding, murk);
+            return new Side(sheet, style, penaltyOrder, tactics, book, understanding, murk, takers);
         }
 
         /** TAC-05: the same side with its captain's book. */
         public Side withBook(com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook book) {
-            return new Side(sheet, style, penaltyOrder, tactics, book, understanding, murk);
+            return new Side(sheet, style, penaltyOrder, tactics, book, understanding, murk, takers);
         }
 
         /** TAC-08: the same side with its understanding (familiarity and cohesion readings; null: neutral). */
         public Side withUnderstanding(com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding u) {
-            return new Side(sheet, style, penaltyOrder, tactics, book, u, murk);
+            return new Side(sheet, style, penaltyOrder, tactics, book, u, murk, takers);
+        }
+
+        /** TAC66-12: the same side with its named dead-ball men (null: nobody named). */
+        public Side withTakers(com.rndmodgames.futtoboru.match.ecs.ai.NamedTakers t) {
+            return new Side(sheet, style, penaltyOrder, tactics, book, understanding, murk, t);
         }
 
         /** ORD-FOG: the same side under the secretary's order for a murky day (null: left to the captain). */
         public Side withMurk(com.rndmodgames.futtoboru.data.MurkOrder order) {
-            return new Side(sheet, style, penaltyOrder, tactics, book, understanding, order);
+            return new Side(sheet, style, penaltyOrder, tactics, book, understanding, order, takers);
         }
 
         /** A side with no penalty order (the nearest outfielder takes a penalty kick). */

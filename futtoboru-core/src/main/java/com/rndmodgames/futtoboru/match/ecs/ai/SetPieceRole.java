@@ -29,6 +29,11 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  * leaves the man to the built-in routine for that think; one that succeeds starts over at his next think while the
  * ball is dead (an armed kick is kept). The keeper holding the ball plays the keeper's tree each tick
  * ({@link #keeperHolding}, B-12).
+ *
+ * <p><b>TAC66-12.</b> The sheet's named corner, free-kick and long-throw men ({@link NamedTakers}) take those dead balls
+ * (free kicks and throw-ins near the goal attacked); a named man no longer on the field leaves it to the best by
+ * attribute. The tactic's routine ({@link TacticKnobs#routine}) picks the restart side's tree
+ * ({@code engine/trees/*_<routine>.json}); with no names and no routine every pick is as before.
  */
 final class SetPieceRole implements BtLeaves.Host {
 
@@ -42,6 +47,11 @@ final class SetPieceRole implements BtLeaves.Host {
     static final double SHOT_RANGE_M = 25;
     /** ERA-25 (placeholder D30): the free-kick specialist's range for a direct shot. */
     static final double SPECIALIST_SHOT_RANGE_M = 32;
+    /**
+     * TAC66-12 (placeholder D30): a named free-kick or long-throw man takes the dead ball when it is this near the goal
+     * line his side attacks (the trees' "near" zone).
+     */
+    static final double NAMED_NEAR_GOAL_M = 35;
 
     private final AiContext c;
     private final AiReading r;
@@ -100,7 +110,11 @@ final class SetPieceRole implements BtLeaves.Host {
                 }
             }
         }
-        int forTree = trees.find(play.restartType, BtTree.SIDE_FOR);
+        // TAC66-12: the tactic's routine picks the restart side's tree (no routine: the base tree, as before)
+        int forTree = trees.find(play.restartType, BtTree.SIDE_FOR, tc.knobs().routine(play.restartType));
+        if (pick < 0) {
+            pick = named(team, tc); // TAC66-12: the sheet's corner, free-kick or long-throw man
+        }
         if (pick < 0 && play.restartType() == RestartType.FREE_KICK && tc.knobs().freeKickSpecialist()) {
             pick = specialist(team, tc); // ERA-25: the side's free-kick man walks over to take it, wherever it is
         }
@@ -165,6 +179,76 @@ final class SetPieceRole implements BtLeaves.Host {
                 continue;
             }
             double u = c.skill[j].freeKicks;
+            if (u > best) {
+                best = u;
+                pick = k;
+            }
+        }
+        return pick;
+    }
+
+    /**
+     * TAC66-12: the man the sheet names for this restart (corner; free kick or throw-in within
+     * {@link #NAMED_NEAR_GOAL_M} of the goal attacked), or, when he is not on the field (injured, substituted, sent
+     * off), the outfielder on it with the best rating for the kick; -1 when nobody is named for it (the rules before
+     * TAC66-12 pick).
+     */
+    private int named(int team, TeamTacticsComponent tc) {
+        NamedTakers nt = tc.takers;
+        if (nt.none()) {
+            return -1;
+        }
+        PlayStateComponent play = c.play;
+        boolean near = tc.attackSign * play.restartX > c.hl - NAMED_NEAR_GOAL_M;
+        int slot;
+        String rating;
+        switch (play.restartType()) {
+            case CORNER_KICK:
+                slot = nt.corner();
+                rating = "cornerKicks";
+                break;
+            case FREE_KICK:
+                slot = near ? nt.freeKick() : -1;
+                rating = "freeKicks";
+                break;
+            case THROW_IN:
+                slot = near ? nt.longThrow() : -1;
+                rating = "throwIns";
+                break;
+            default:
+                return -1;
+        }
+        if (slot < 0) {
+            return -1;
+        }
+        return present(team, tc, slot) ? slot : bestBy(team, tc, rating);
+    }
+
+    /** TAC66-12: the man named at original slot {@code k} still plays outfield (not off, hurt, replaced, in goal). */
+    private boolean present(int team, TeamTacticsComponent tc, int k) {
+        int j = k < 11 ? c.member[team][k] : -1;
+        if (j < 0 || !c.onField(j) || (tc.replacedMask & (1 << k)) != 0
+                || c.injury[j] != null && c.injury[j].state == com.rndmodgames.futtoboru.match.ecs.body.InjuryComponent.PASSENGER) {
+            return false;
+        }
+        int slot = tc.slotOf[k];
+        return slot != TeamTacticsComponent.NO_SLOT && !tc.keeperSlot(slot);
+    }
+
+    /** TAC66-12: the outfielder on the field with the best {@code rating} (ties: the lower sheet place), -1 none. */
+    private int bestBy(int team, TeamTacticsComponent tc, String rating) {
+        int pick = -1;
+        double best = -1;
+        for (int k = 0; k < 11; k++) {
+            int j = c.member[team][k];
+            if (j < 0 || !c.onField(j)) {
+                continue;
+            }
+            int slot = tc.slotOf[k];
+            if (slot == TeamTacticsComponent.NO_SLOT || tc.keeperSlot(slot)) {
+                continue;
+            }
+            double u = rating(c.skill[j], rating);
             if (u > best) {
                 best = u;
                 pick = k;
@@ -314,7 +398,9 @@ final class SetPieceRole implements BtLeaves.Host {
     void deadBall(int i, int slot, long tick) {
         PlayStateComponent play = c.play;
         boolean ours = play.restartTeam == c.side[i];
-        int t = trees.find(play.restartType, ours ? BtTree.SIDE_FOR : BtTree.SIDE_AGAINST);
+        // TAC66-12: the restart side plays its routine's tree (the same pick as pickTaker)
+        int t = ours ? trees.find(play.restartType, BtTree.SIDE_FOR, c.tactics[c.side[i]].knobs().routine(play.restartType))
+                : trees.find(play.restartType, BtTree.SIDE_AGAINST);
         if (t >= 0) {
             BtTree tree = trees.tree(t);
             int root = isTaker(i) ? tree.takerRoot : tree.othersRoot;
@@ -608,6 +694,14 @@ final class SetPieceRole implements BtLeaves.Host {
             case BtLeaves.A_CROSS_TO:
                 spot(arg, true, curSign);
                 aim(ActionIntent.CROSS, spotX, spotY, c.crossZ(c.side[i], spotX, spotY), 0.5); // B-11
+                return strike(i, curTick);
+            case BtLeaves.A_PASS_TO: // TAC66-12: the short corner, along the ground to the man there
+                spot(arg, true, curSign);
+                aim(ActionIntent.PASS, spotX, spotY, 0, 0.5);
+                return strike(i, curTick);
+            case BtLeaves.A_THROW_TO: // TAC66-12: the long throw, lifted into the goalmouth
+                spot(arg, true, curSign);
+                aim(ActionIntent.THROW_IN, spotX, spotY, c.crossZ(c.side[i], spotX, spotY), 1.0);
                 return strike(i, curTick);
             case BtLeaves.A_HOLD_POSITION:
                 holdPosition(i);

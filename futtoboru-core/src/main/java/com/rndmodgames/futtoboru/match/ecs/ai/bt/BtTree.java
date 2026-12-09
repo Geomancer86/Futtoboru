@@ -21,6 +21,12 @@ public final class BtTree {
     public final String id;
     public final int restart;
     public final int side;
+    /**
+     * TAC66-12: the set-piece routine this tree plays (0: the restart's base tree; else the index + 1 of
+     * {@link BtLeaves#routines(int)} for its restart). A routine tree runs instead of the base tree for a side whose
+     * tactic picks that routine.
+     */
+    public final int routine;
     /** Taker: rating name ({@code BtRatings}) or null for the engine's rule; pool of slot lines; search radius, m. */
     public final String takerRating;
     public final List<String> takerPool;
@@ -50,10 +56,11 @@ public final class BtTree {
     BtTree(String id, int restart, int side, String takerRating, List<String> takerPool, double takerNearM,
             List<String> positions, double[] posOut, double[] posAcross, List<String> assign, int[] kind,
             int[] parent, int[] firstChild, int[] childCount, int[] nth, int[] leaf, int[] arg, double[] num,
-            double[] num2, int[] children, int takerRoot, int othersRoot) {
+            double[] num2, int[] children, int takerRoot, int othersRoot, int routine) {
         this.id = id;
         this.restart = restart;
         this.side = side;
+        this.routine = routine;
         this.takerRating = takerRating;
         this.takerPool = List.copyOf(takerPool);
         this.takerNearM = takerNearM;

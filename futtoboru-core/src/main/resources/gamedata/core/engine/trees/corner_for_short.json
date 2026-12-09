@@ -1,0 +1,19 @@
+{
+  "id": "corner_for_short",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TAC66-12 (TACTICS_MODERN.md 1): the corners routine `short`: the best on the ball stands a few yards along the goal line from the flag and the corner is played to him along the ground when he is free; marked, it goes to the near post. The best header and jumper still go into the goalmouth. A short corner can give the other side a counter.",
+  "when": {"restart": "CORNER_KICK", "side": "for", "routine": "short"},
+  "taker": {"rating": "cornerKicks", "pool": ["FORWARD", "HALF"], "nearM": 150},
+  "positions": {"short": [4.0, 22.0], "near-post": [5.5, 2.0], "far-post": [6.0, -3.0]},
+  "assign": {"short": "best:technique", "near-post": "best:heading", "far-post": "best:jumping"},
+  "taker_tree": {"seq": [
+    {"act": "goToBall"},
+    {"wait": {"until": "restartReady", "maxS": 6.0}},
+    {"sel": [
+      {"seq": [{"cond": "mateFree:short"}, {"act": "passTo:short"}]},
+      {"act": "cornerTo:near-post"}
+    ]}
+  ]},
+  "others_tree": {"act": "holdPosition"}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "free_kick_for_work_it",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TAC66-12 (TACTICS_MODERN.md 1): the free kicks routine `workIt`: near goal the free kick is played short to the open mate to work an opening, never shot or crossed; from the own third it is cleared.",
+  "when": {"restart": "FREE_KICK", "side": "for", "routine": "workIt"},
+  "taker": {"rating": "freeKicks", "pool": ["BACK", "HALF", "FORWARD"], "nearM": 25},
+  "positions": {"goalmouth-near": [6.0, 2.0], "goalmouth-far": [7.0, -2.5]},
+  "assign": {"goalmouth-near": "best:heading", "goalmouth-far": "best:jumping"},
+  "taker_tree": {"sel": [
+    {"seq": [{"cond": "zone:own"}, {"act": "kick:clear"}]},
+    {"act": "kick:pass"}
+  ]},
+  "others_tree": {"sel": [
+    {"seq": [{"cond": "zone:near"}, {"act": "holdPosition"}]},
+    {"act": "holdShape"}
+  ]}
+}

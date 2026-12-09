@@ -23,7 +23,9 @@ public final class BtLeaves {
             "opponentClose", "spaceAhead", "holdDue", "bouncesBelow");
     /** Actions (may run over several thinks), in id order after the conditions. */
     public static final List<String> ACTIONS = List.of("take", "goToBall", "kick", "cornerTo", "crossTo",
-            "holdPosition", "keeperStand", "penaltyStand", "release", "releaseNow", "bounce", "holdShape");
+            "holdPosition", "keeperStand", "penaltyStand", "release", "releaseNow", "bounce", "holdShape",
+            // TAC66-12: a ground pass to a named position (the short corner), a throw-in to one (the long throw)
+            "passTo", "throwTo");
 
     public static final int C_RESTART_READY = 0, C_PENALTIES = 1, C_HANDS_OWN_HALF = 2, C_CHARGE_PROTECTED = 3,
             C_DIRECT_FREE_KICK = 4, C_MATE_FREE = 5, C_ZONE = 6, C_GOAL_DIRECT = 7, C_IS_KEEPER = 8,
@@ -31,13 +33,14 @@ public final class BtLeaves {
     private static final int A0 = 13;
     public static final int A_TAKE = A0, A_GO_TO_BALL = A0 + 1, A_KICK = A0 + 2, A_CORNER_TO = A0 + 3,
             A_CROSS_TO = A0 + 4, A_HOLD_POSITION = A0 + 5, A_KEEPER_STAND = A0 + 6, A_PENALTY_STAND = A0 + 7,
-            A_RELEASE = A0 + 8, A_RELEASE_NOW = A0 + 9, A_BOUNCE = A0 + 10, A_HOLD_SHAPE = A0 + 11;
+            A_RELEASE = A0 + 8, A_RELEASE_NOW = A0 + 9, A_BOUNCE = A0 + 10, A_HOLD_SHAPE = A0 + 11,
+            A_PASS_TO = A0 + 12, A_THROW_TO = A0 + 13;
 
     /** Argument kind of each leaf id. */
     private static final int[] ARG = {ARG_NONE, ARG_NONE, ARG_NONE, ARG_NONE, ARG_NONE, ARG_POSITION, ARG_ZONE,
             ARG_NONE, ARG_NONE, ARG_NONE, ARG_NONE, ARG_NONE, ARG_COUNT,
             ARG_ROUTINE, ARG_NONE, ARG_AIM, ARG_POSITION, ARG_POSITION, ARG_NONE, ARG_NONE, ARG_NONE, ARG_NONE,
-            ARG_NONE, ARG_NONE, ARG_NONE};
+            ARG_NONE, ARG_NONE, ARG_NONE, ARG_POSITION, ARG_POSITION};
 
     /** {@code zone:} where a free kick is, in the kicking side's frame. */
     public static final List<String> ZONES = List.of("near", "mid", "own");
@@ -49,6 +52,30 @@ public final class BtLeaves {
     public static final List<String> AIMS = List.of("goalKick", "shot", "clear", "cross", "pass", "penalty");
     public static final int AIM_GOAL_KICK = 0, AIM_SHOT = 1, AIM_CLEAR = 2, AIM_CROSS = 3, AIM_PASS = 4,
             AIM_PENALTY = 5;
+    /**
+     * TAC66-12: the set-piece routines a tree's {@code when.routine} may name, per restart (the catalogue's step ids of
+     * {@code corners}, {@code freeKicks}, {@code throwIns}); a tactic's routine knob is the index + 1 (0: base tree).
+     */
+    public static final List<String> CORNER_ROUTINES = List.of("nearPost", "farPost", "short");
+    public static final List<String> FREE_KICK_ROUTINES = List.of("shoot", "cross", "workIt");
+    public static final List<String> THROW_ROUTINES = List.of("long");
+    /** The most routines any restart has. */
+    public static final int MAX_ROUTINES = 3;
+
+    /** TAC66-12: the routines of a restart ({@code RestartType} ordinal); empty for one without routines. */
+    public static List<String> routines(int restart) {
+        if (restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.CORNER_KICK.ordinal()) {
+            return CORNER_ROUTINES;
+        }
+        if (restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.FREE_KICK.ordinal()) {
+            return FREE_KICK_ROUTINES;
+        }
+        if (restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.THROW_IN.ordinal()) {
+            return THROW_ROUTINES;
+        }
+        return List.of();
+    }
+
     /** {@code bouncesBelow:} a small count. */
     public static final List<String> COUNTS = List.of("0", "1", "2", "3", "4");
 

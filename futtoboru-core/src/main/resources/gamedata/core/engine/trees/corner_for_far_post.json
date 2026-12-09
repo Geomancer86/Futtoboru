@@ -1,0 +1,16 @@
+{
+  "id": "corner_for_far_post",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TAC66-12 (TACTICS_MODERN.md 1): the corners routine `farPost`: as corner_for, but every ball goes to the far post, where the best jumper stands.",
+  "when": {"restart": "CORNER_KICK", "side": "for", "routine": "farPost"},
+  "taker": {"rating": "cornerKicks", "pool": ["FORWARD", "HALF"], "nearM": 150},
+  "positions": {"near-post": [5.5, 2.0], "far-post": [6.0, -3.0], "edge": [16.0, 0.0]},
+  "assign": {"near-post": "best:heading", "far-post": "best:jumping", "edge": "best:longShots"},
+  "taker_tree": {"seq": [
+    {"act": "goToBall"},
+    {"wait": {"until": "restartReady", "maxS": 6.0}},
+    {"act": "cornerTo:far-post"}
+  ]},
+  "others_tree": {"act": "holdPosition"}
+}

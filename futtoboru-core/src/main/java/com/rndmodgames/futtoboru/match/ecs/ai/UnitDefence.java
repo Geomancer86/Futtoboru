@@ -74,6 +74,7 @@ final class UnitDefence {
                 table = sweeperTable; // TAC65-06: the stoppers on the strikers, the libero free
             }
         }
+        namedMark(t, mine, theirs); // TAC66-12: the sheet's man-marker first (none named: nothing changes)
         if (thirdBack) {
             stopperDuty(t, mine, theirs);
         }
@@ -117,6 +118,35 @@ final class UnitDefence {
                 }
             }
         }
+    }
+
+    /**
+     * TAC66-12: the man the sheet names to mark takes their named man before any table, while both are on the field
+     * (neither off, a passenger, nor replaced by a substitute) and neither keeps goal.
+     */
+    private void namedMark(int t, TeamTacticsComponent mine, TeamTacticsComponent theirs) {
+        NamedTakers nt = mine.takers;
+        if (!nt.marks()) {
+            return;
+        }
+        int i = named(t, mine, nt.marker());
+        int j = named(1 - t, theirs, nt.markTarget());
+        if (i >= 0 && j >= 0) {
+            c.duty[i] = j;
+            taken[j] = true;
+        }
+    }
+
+    /** TAC66-12: the AI player order of the man of original slot {@code k} if he plays outfield now, else -1. */
+    private int named(int t, TeamTacticsComponent tc, int k) {
+        if (k < 0 || k >= tc.size || (tc.replacedMask & (1 << k)) != 0) {
+            return -1;
+        }
+        int slot = tc.slotOf[k];
+        if (slot == TeamTacticsComponent.NO_SLOT || tc.keeperSlot(slot)) {
+            return -1;
+        }
+        return man(t, tc, slot);
     }
 
     /** ERA-25: the third back (the centre-half slot) takes the opposing centre forward nearest the middle. */
@@ -177,6 +207,7 @@ final class UnitDefence {
             k = k * 31 + (tc.knobs().thirdBack() ? 1 : 0); // ERA-25: the third back's duties
             k = k * 31 + tc.offMask;
             k = k * 31 + tc.passengerMask;
+            k = k * 31 + tc.replacedMask; // TAC66-12: a named marker or his man replaced
             for (int s = 0; s < tc.size; s++) {
                 k = k * 31 + tc.slotOf[s];
             }

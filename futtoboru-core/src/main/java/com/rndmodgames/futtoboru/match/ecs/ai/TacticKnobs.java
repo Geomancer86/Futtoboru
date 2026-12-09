@@ -60,7 +60,11 @@ public final class TacticKnobs {
         // each ECS card TAC66-05..08 reads them): closing down starts past this depth (m), time on the ball before the
         // pass (-1 patient, 1 quick), the counter-attack window, keeping the ball when ahead, slower dead balls (s)
         PRESS_FROM_M("pressFromM"), TEMPO("tempo"), COUNTER_S("counterS"), KEEP_BALL("keepBall"),
-        RESTART_DELAY_S("restartDelayS");
+        RESTART_DELAY_S("restartDelayS"),
+        // TAC66-12 (appended likewise): the set-piece routines, codes picking the side's restart tree (0: the base
+        // tree; BtLeaves#CORNER_ROUTINES etc. by index + 1): corners (near post, far post, short), free kicks near
+        // goal (shoot, cross, work it), throw-ins (long throw)
+        CORNER_ROUTINE("cornerRoutine"), FREE_KICK_ROUTINE("freeKickRoutine"), THROW_ROUTINE("throwRoutine");
 
         public final String id;
 
@@ -238,6 +242,23 @@ public final class TacticKnobs {
      */
     public int fullBackDuty() {
         return neutral ? 0 : (int) Math.round(team[Knob.FULL_BACK_DUTY.ordinal()]);
+    }
+
+    /**
+     * TAC66-12: the routine code for a restart's tree (0: the base tree): {@code restart} a {@code RestartType}
+     * ordinal; corners, free kicks and throw-ins have routines, other restarts 0.
+     */
+    public int routine(int restart) {
+        if (neutral) {
+            return 0;
+        }
+        Knob k = restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.CORNER_KICK.ordinal()
+                ? Knob.CORNER_ROUTINE
+                : restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.FREE_KICK.ordinal()
+                        ? Knob.FREE_KICK_ROUTINE
+                        : restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.THROW_IN.ordinal()
+                                ? Knob.THROW_ROUTINE : null;
+        return k == null ? 0 : (int) Math.round(team[k.ordinal()]);
     }
 
     /** ERA-25: the side's best free kicker takes every free kick it is given. */

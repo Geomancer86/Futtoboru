@@ -22,6 +22,8 @@ class ModernCatalogueRowsTest {
     private static final TacticCatalogue CAT = TacticCatalogue.loadDefault();
     private static final List<String> NEW_SETTINGS =
             List.of("tempo", "transition", "leadPlay", "corners", "freeKicks", "throwIns");
+    /** TAC66-12: the routines play on ECS now (their knob picks the restart tree): no longer needsEngine. */
+    private static final List<String> ROUTINES = List.of("corners", "freeKicks", "throwIns");
 
     @Test
     void anOldSheetNeverSeesTheNewRowsAndPlaysAsBefore() {
@@ -51,7 +53,7 @@ class ModernCatalogueRowsTest {
             assertTrue(TacticWords.shown(s, 1965, false, false), id);
             assertTrue(s.defaultStep().instant().conditions().isEmpty() && !s.defaultStep().needsEngine());
             for (var step : s.steps()) {
-                if (step != s.defaultStep()) {
+                if (step != s.defaultStep() && !ROUTINES.contains(id)) {
                     assertTrue(step.needsEngine(), step.ref() + " waits for its ECS card");
                     TacticEra.Check c = TacticEra.checkStep(s, step.id(), step, 1965, null, false);
                     assertEquals(TacticEra.Verdict.NEEDS_ENGINE, c.verdict(), step.ref());
