@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1986,1,club-atletico-mitre-santiago-del-estero,18,9,6,3,31,14,24,printed: [Championship Playoff]; table of Santiago del Estero,SRC:https://www.rsssf.org/tablesa/argint86.html
+1986,1,club-atletico-central-cordoba-santiago-del-estero,18,10,4,4,35,21,24,printed: [Championship Playoff]; position number not printed (shares the row above); table of Santiago del Estero,SRC:https://www.rsssf.org/tablesa/argint86.html
+1986,3,union-santiago-santiago-del-estero-ar-unresolved,18,7,7,4,23,15,21,table of Santiago del Estero,SRC:https://www.rsssf.org/tablesa/argint86.html
+1986,4,comercio-central-unidos-santiago-del-estero-ar-unresolved,18,7,6,5,25,23,20,table of Santiago del Estero,SRC:https://www.rsssf.org/tablesa/argint86.html
+1986,5,clodomira-santiago-del-estero-ar-unresolved,18,6,7,5,29,35,19,table of Santiago del Estero,SRC:https://www.rsssf.org/tablesa/argint86.html
+1986,6,estudiantes-santiago-del-estero-ar-unresolved,18,6,5,7,15,16,17,table of Santiago del Estero,SRC:https://www.rsssf.org/tablesa/argint86.html
+1986,7,club-atletico-guemes,18,6,5,7,21,28,17,table of Santiago del Estero,SRC:https://www.rsssf.org/tablesa/argint86.html
+1986,8,villa-union-santiago-del-estero-ar-unresolved,18,4,6,8,22,28,14,table of Santiago del Estero,SRC:https://www.rsssf.org/tablesa/argint86.html
+1986,9,central-argentino-santiago-del-estero-ar-unresolved,18,2,8,8,13,20,12,table of Santiago del Estero,SRC:https://www.rsssf.org/tablesa/argint86.html
+1986,10,sarmiento-santiago-del-estero,18,3,6,9,20,34,12,table of Santiago del Estero,SRC:https://www.rsssf.org/tablesa/argint86.html

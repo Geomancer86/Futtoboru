@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1988,1,club-atletico-san-martin-tucuman,6,4,1,1,12,4,9,printed: [Qualified]; table of second-stage/noroeste/Norte,SRC:https://www.rsssf.org/tablesa/argint88.html
+1988,2,talleres-de-perico-jujuy-ar-unresolved,6,4,0,2,10,8,8,printed: [Qualified]; table of second-stage/noroeste/Norte,SRC:https://www.rsssf.org/tablesa/argint88.html
+1988,3,club-atletico-central-norte-salta,6,1,2,3,7,12,4,table of second-stage/noroeste/Norte,SRC:https://www.rsssf.org/tablesa/argint88.html
+1988,4,atletico-ledesma-libertador-general-san-martin-ar-unresolved,6,1,1,4,3,8,3,table of second-stage/noroeste/Norte,SRC:https://www.rsssf.org/tablesa/argint88.html

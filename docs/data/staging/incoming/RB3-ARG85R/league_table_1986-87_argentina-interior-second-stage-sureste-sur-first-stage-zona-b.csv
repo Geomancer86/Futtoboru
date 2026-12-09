@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1986-87,1,alianza-cutral-co-ar-unresolved,6,2,3,1,11,6,7,printed: [Playoff]; table of second-stage/sureste/Sur/first-stage/zona-b,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,1,huahuel-niyeo-ing-jacobacci-ar-unresolved,6,3,1,2,11,10,7,printed: [Playoff]; position number not printed (shares the row above); table of second-stage/sureste/Sur/first-stage/zona-b,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,1,deportivo-roca-rio-negro-ar-unresolved,6,2,3,1,8,7,7,printed: [Playoff]; position number not printed (shares the row above); table of second-stage/sureste/Sur/first-stage/zona-b,SRC:https://www.rsssf.org/tablesa/argint87.html
+1986-87,4,independiente-neuquen,6,1,1,4,5,12,3,table of second-stage/sureste/Sur/first-stage/zona-b,SRC:https://www.rsssf.org/tablesa/argint87.html

@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1984-85,1,club-atletico-central-norte-salta,10,5,4,1,23,15,14,printed: [Playoff]; table of first-stage/group-4-b,SRC:https://www.rsssf.org/tablesa/argint85.html
+1984-85,1,atletico-ledesma-libertador-gral-san-martin-ar-unresolved,10,6,2,2,26,18,14,printed: [Playoff]; position number not printed (shares the row above); table of first-stage/group-4-b,SRC:https://www.rsssf.org/tablesa/argint85.html
+1984-85,3,gimnasia-y-esgrima-de-jujuy,10,5,3,2,13,6,13,table of first-stage/group-4-b,SRC:https://www.rsssf.org/tablesa/argint85.html
+1984-85,4,deportivo-tabacal-el-bermejo-ar-unresolved,10,2,5,3,24,17,9,table of first-stage/group-4-b,SRC:https://www.rsssf.org/tablesa/argint85.html
+1984-85,5,general-guemes-rosario-de-la-frontera-ar-unresolved,10,2,2,6,19,24,6,table of first-stage/group-4-b,SRC:https://www.rsssf.org/tablesa/argint85.html
+1984-85,6,atletico-el-carmen-jujuy-ar-unresolved,10,1,2,7,9,34,4,table of first-stage/group-4-b,SRC:https://www.rsssf.org/tablesa/argint85.html
