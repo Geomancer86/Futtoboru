@@ -107,5 +107,5 @@ tours
 gate.ai
 gate.committee
 clubs.matches
-autosave
 ui.refresh?
+autosave

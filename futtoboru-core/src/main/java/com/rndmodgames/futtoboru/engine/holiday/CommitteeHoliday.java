@@ -228,6 +228,10 @@ public final class CommitteeHoliday {
      * a draw opened, then the engine's day started. Null when the holiday is over ({@link #end()}).
      */
     public Press begin() {
+        // FIX-SAVE-RACE (D31): the desk's letters and sheet change the game: never while a save (the month's autosave
+        // of the day before) is still reading it on the save worker (the window's loop skips the frame instead)
+        com.rndmodgames.futtoboru.system.save.SaveJob.awaitIdle(
+                com.rndmodgames.futtoboru.system.save.SaveJob.DAY_WAIT_MILLIS);
         while (true) {
             if (end != null) {
                 return null;

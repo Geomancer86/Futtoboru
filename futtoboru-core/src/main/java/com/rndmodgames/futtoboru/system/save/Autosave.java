@@ -186,6 +186,11 @@ public class Autosave {
         this.encoder = encoder;
     }
 
+    /** the last autosave started on the save worker, or null (tests) */
+    SaveJob getLastJob() {
+        return lastJob;
+    }
+
     /** @return the game date of the last autosave started, or null */
     public LocalDate getLastDate() {
         return lastDate;
