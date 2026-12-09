@@ -171,6 +171,11 @@ public final class CompetitionUi {
         return new RimDrawable(fill, rim, false);
     }
 
+    /** TB-11: a card of the given fill and rim (a board skin's disc) */
+    public static Drawable card(Color fill, Color rim, boolean rounded) {
+        return new RimDrawable(fill, rim, rounded);
+    }
+
     /** a card with the rim in the faint divider colour */
     public static Drawable card() {
         Color rim = UiTheme.color("text.secondary");
