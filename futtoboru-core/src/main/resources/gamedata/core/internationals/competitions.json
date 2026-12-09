@@ -301,5 +301,120 @@
       "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
     "notes": "NAT-D-ARG-FIX (D88, D30): Jun-Jul 1972 in Brazil; Argentina plays six matches, 22 Jun-9 Jul (staged rows). Sides and groups are placeholders: the field is not researched."
+  },
+  {
+    "id": "world-cup-1966-qualifying-uefa",
+    "name": "FIFA World Cup 1966 qualifying (UEFA)",
+    "nameHistory": [
+      {
+        "from": "1965-01-01",
+        "until": "1967-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1965,
+    "until": 1965,
+    "sides": 3,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 9: Spain, the Republic of Ireland and Syria (Syria withdrew; the Spain play-off of 10 Nov 1965 in Paris decided it). One group of the qualifying only; sides and groups are placeholders. The label is the Jules Rimet Cup period name already used for Argentina's qualifiers."
+  },
+  {
+    "id": "european-nations-cup-1968-qualifying",
+    "name": "UEFA Euro 1968 qualifying",
+    "nameHistory": [
+      {
+        "from": "1966-01-01",
+        "until": "1968-12-31",
+        "name": "European Nations' Cup 1968 qualifying",
+        "sources": [
+          "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1966,
+    "until": 1967,
+    "sides": 4,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 1: Spain, Czechoslovakia, Turkey and the Republic of Ireland (the four sides the research lists); the other groups are not stored. The period name (the finals are the 'European Nations' Cup 1968', competitions.json) is a placeholder for the qualifying."
+  },
+  {
+    "id": "world-cup-1970-qualifying-uefa",
+    "name": "FIFA World Cup 1970 qualifying (UEFA)",
+    "nameHistory": [
+      {
+        "from": "1968-01-01",
+        "until": "1970-12-31",
+        "name": "1970 World Cup qualifying",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1968,
+    "until": 1969,
+    "sides": 4,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 2: Czechoslovakia, Hungary, Denmark and the Republic of Ireland. The 4 Dec 1968 tie v Denmark in Dublin was abandoned (fog; 51' on the results list, 50th minute on the group page) and replayed on 15 Oct 1969: the replay is the fixture."
+  },
+  {
+    "id": "european-nations-cup-1972-qualifying",
+    "name": "UEFA Euro 1972 qualifying",
+    "kind": "round-robin",
+    "from": 1970,
+    "until": 1971,
+    "sides": 4,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 6: Italy, Austria, Sweden and the Republic of Ireland. The 1972 period name is not read."
+  },
+  {
+    "id": "world-cup-1974-qualifying-uefa",
+    "name": "FIFA World Cup 1974 qualifying (UEFA)",
+    "nameHistory": [
+      {
+        "from": "1972-01-01",
+        "until": "1974-12-31",
+        "name": "1974 World Cup qualifying",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1972,
+    "until": 1973,
+    "sides": 3,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 9: the Soviet Union, France and the Republic of Ireland (the two games of 1972 are stored; the 1973 ones are later research)."
   }
 ]

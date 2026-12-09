@@ -1310,5 +1310,597 @@
       "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
     "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-roi-1965-03-24-belgium",
+    "date": "1965-03-24",
+    "home": "republic-of-ireland",
+    "away": "belgium",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-001); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1965-05-05-spain",
+    "date": "1965-05-05",
+    "home": "republic-of-ireland",
+    "away": "spain",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 9",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-002); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: own goal Iribar 61'."
+  },
+  {
+    "id": "intl-roi-1965-10-27-spain",
+    "date": "1965-10-27",
+    "home": "spain",
+    "away": "republic-of-ireland",
+    "venue": "Sánchez Pizjuán, Seville",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 9",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-003); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: Estadio Ramón Sánchez Pizjuán."
+  },
+  {
+    "id": "intl-roi-1965-11-10-spain",
+    "date": "1965-11-10",
+    "home": "republic-of-ireland",
+    "away": "spain",
+    "venue": "Stade Colombes, Paris",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 9",
+    "stage": "play-off",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-004); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: VENUE DISAGREEMENT: results list prints Stade Colombes, Paris; group page prints Parc des Princes, Paris; play-off. Neutral ground in Paris (the play-off); the results list prints Stade Colombes, the group page the Parc des Princes: the list is kept."
+  },
+  {
+    "id": "intl-roi-1966-05-04-west-germany",
+    "date": "1966-05-04",
+    "home": "republic-of-ireland",
+    "away": "west-germany",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-005); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1966-05-22-austria",
+    "date": "1966-05-22",
+    "home": "austria",
+    "away": "republic-of-ireland",
+    "venue": "Praterstadion, Vienna",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-006); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1966-05-25-belgium",
+    "date": "1966-05-25",
+    "home": "belgium",
+    "away": "republic-of-ireland",
+    "venue": "Stade Maurice Dufrasne, Liège",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-007); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1966-10-23-spain",
+    "date": "1966-10-23",
+    "home": "republic-of-ireland",
+    "away": "spain",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-008); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1966-11-26-turkey",
+    "date": "1966-11-26",
+    "home": "republic-of-ireland",
+    "away": "turkey",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-009); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: DATE DISAGREEMENT: results list prints 26 Nov 1966; group page prints 16 November 1966; row keeps the results-list date."
+  },
+  {
+    "id": "intl-roi-1966-12-07-spain",
+    "date": "1966-12-07",
+    "home": "spain",
+    "away": "republic-of-ireland",
+    "venue": "Mestalla Stadium, Valencia",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-010); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: Estadio Mestalla."
+  },
+  {
+    "id": "intl-roi-1967-02-22-turkey",
+    "date": "1967-02-22",
+    "home": "turkey",
+    "away": "republic-of-ireland",
+    "venue": "Ankara 19 Mayıs Stadium, Ankara",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-011); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1967-05-21-czechoslovakia",
+    "date": "1967-05-21",
+    "home": "republic-of-ireland",
+    "away": "czechoslovakia",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-012); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1967-11-22-czechoslovakia",
+    "date": "1967-11-22",
+    "home": "czechoslovakia",
+    "away": "republic-of-ireland",
+    "venue": "Stadion Eden, Prague",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-013); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: Stadión dr. Vacka Eden (Slavia)."
+  },
+  {
+    "id": "intl-roi-1968-05-15-poland",
+    "date": "1968-05-15",
+    "home": "republic-of-ireland",
+    "away": "poland",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-014); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1968-10-30-poland",
+    "date": "1968-10-30",
+    "home": "poland",
+    "away": "republic-of-ireland",
+    "venue": "Stadion Śląski, Chorzów",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-015); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1968-11-10-austria",
+    "date": "1968-11-10",
+    "home": "republic-of-ireland",
+    "away": "austria",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-016); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page. Research note: single read; the results-list text began mid-row at this entry."
+  },
+  {
+    "id": "intl-roi-1969-05-04-czechoslovakia",
+    "date": "1969-05-04",
+    "home": "republic-of-ireland",
+    "away": "czechoslovakia",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-018); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1969-05-27-denmark",
+    "date": "1969-05-27",
+    "home": "denmark",
+    "away": "republic-of-ireland",
+    "venue": "Idrætsparken, Copenhagen",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-019); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: results list prints '2-0 (Denmark)'; group page '0-2' away."
+  },
+  {
+    "id": "intl-roi-1969-06-08-hungary",
+    "date": "1969-06-08",
+    "home": "republic-of-ireland",
+    "away": "hungary",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-020); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1969-09-21-scotland",
+    "date": "1969-09-21",
+    "home": "republic-of-ireland",
+    "away": "scotland",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-021); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1969-10-07-czechoslovakia",
+    "date": "1969-10-07",
+    "home": "czechoslovakia",
+    "away": "republic-of-ireland",
+    "venue": "Stadion Letná, Prague",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-022); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: results list '3-0 (Czechoslovakia)'; group page '0-3' away."
+  },
+  {
+    "id": "intl-roi-1969-10-15-denmark",
+    "date": "1969-10-15",
+    "home": "republic-of-ireland",
+    "away": "denmark",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-023); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). The replay of the tie abandoned in fog on 4 Dec 1968 (not a fixture here)."
+  },
+  {
+    "id": "intl-roi-1969-11-05-hungary",
+    "date": "1969-11-05",
+    "home": "hungary",
+    "away": "republic-of-ireland",
+    "venue": "Népstadion, Budapest",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-024); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: results list '4-0 (Hungary)'; group page '0-4' away."
+  },
+  {
+    "id": "intl-roi-1970-05-06-poland",
+    "date": "1970-05-06",
+    "home": "poland",
+    "away": "republic-of-ireland",
+    "venue": "Warta Stadium, Poznań",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-025); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page. Research note: results list '2-1 (Poland)'; single read."
+  },
+  {
+    "id": "intl-roi-1970-05-09-west-germany",
+    "date": "1970-05-09",
+    "home": "west-germany",
+    "away": "republic-of-ireland",
+    "venue": "Olympiastadion, West Berlin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-026); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page. Research note: results list '2-1 (West Germany)'; single read."
+  },
+  {
+    "id": "intl-roi-1970-09-23-poland",
+    "date": "1970-09-23",
+    "home": "republic-of-ireland",
+    "away": "poland",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-027); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page. Research note: results list '0-2 (Poland)'; single read."
+  },
+  {
+    "id": "intl-roi-1970-10-14-sweden",
+    "date": "1970-10-14",
+    "home": "republic-of-ireland",
+    "away": "sweden",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-028); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1970-10-28-sweden",
+    "date": "1970-10-28",
+    "home": "sweden",
+    "away": "republic-of-ireland",
+    "venue": "Råsunda, Solna",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-029); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: Råsunda Stadion, Solna (Stockholm)."
+  },
+  {
+    "id": "intl-roi-1970-12-08-italy",
+    "date": "1970-12-08",
+    "home": "italy",
+    "away": "republic-of-ireland",
+    "venue": "Stadio Artemio Franchi, Florence",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-030); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: Stadio Comunale, Florence."
+  },
+  {
+    "id": "intl-roi-1971-05-10-italy",
+    "date": "1971-05-10",
+    "home": "republic-of-ireland",
+    "away": "italy",
+    "venue": "Lansdowne Road, Dublin",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-031); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1971-05-30-austria",
+    "date": "1971-05-30",
+    "home": "republic-of-ireland",
+    "away": "austria",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-032); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1971-10-10-austria",
+    "date": "1971-10-10",
+    "home": "austria",
+    "away": "republic-of-ireland",
+    "venue": "Linzer Stadion, Linz",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-033); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: also Liam Tuohy (footballer): first game in charge, 6-0 away to Austria."
+  },
+  {
+    "id": "intl-roi-1972-06-11-iran",
+    "date": "1972-06-11",
+    "home": "republic-of-ireland",
+    "away": "iran",
+    "venue": "Santa Crux Stadium, Recife",
+    "competition": "Brazil Independence Cup 1972",
+    "group": "Group B",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Brazil_Independence_Cup",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-035); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: VENUE DISAGREEMENT: results list 'Santa Crux Stadium, Recife'; tournament page 'Estádio do Arruda, Recife'. Neutral ground (Brazil, 1972)."
+  },
+  {
+    "id": "intl-roi-1972-06-18-ecuador",
+    "date": "1972-06-18",
+    "home": "republic-of-ireland",
+    "away": "ecuador",
+    "venue": "New Lake Stadium, Natal",
+    "competition": "Brazil Independence Cup 1972",
+    "group": "Group B",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Brazil_Independence_Cup",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-036); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: results list '2-3 (Ireland won)'; venue: tournament page 'Machadão, Natal'. Neutral ground (Brazil, 1972)."
+  },
+  {
+    "id": "intl-roi-1972-06-21-chile",
+    "date": "1972-06-21",
+    "home": "republic-of-ireland",
+    "away": "chile",
+    "venue": "Isle of Retiro Stadium, Recife",
+    "competition": "Brazil Independence Cup 1972",
+    "group": "Group B",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Brazil_Independence_Cup",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-037); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: tournament page: Estádio do Arruda, Recife. Neutral ground (Brazil, 1972)."
+  },
+  {
+    "id": "intl-roi-1972-06-25-portugal",
+    "date": "1972-06-25",
+    "home": "republic-of-ireland",
+    "away": "portugal",
+    "venue": "Isle of Retiro Stadium, Recife",
+    "competition": "Brazil Independence Cup 1972",
+    "group": "Group B",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Brazil_Independence_Cup",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-038); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: tournament page: Estádio do Arruda, Recife. Neutral ground (Brazil, 1972)."
+  },
+  {
+    "id": "intl-roi-1972-10-18-soviet-union",
+    "date": "1972-10-18",
+    "home": "republic-of-ireland",
+    "away": "soviet-union",
+    "venue": "Lansdowne Road, Dublin",
+    "competition": "1974 World Cup qualifying",
+    "group": "Group 9",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-039); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1972-11-15-france",
+    "date": "1972-11-15",
+    "home": "republic-of-ireland",
+    "away": "france",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "1974 World Cup qualifying",
+    "group": "Group 9",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-040); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
   }
 ]

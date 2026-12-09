@@ -1088,5 +1088,130 @@
         "size": 11
       }
     ]
+  },
+  {
+    "id": "selection-republic-of-ireland-1924",
+    "country": "republic-of-ireland",
+    "from": "1924-01-01",
+    "until": "1969-01-01",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "https://en.wikipedia.org/wiki/Mick_Meagan",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): 'Between 1924 and 1969, a committee of selectors chose the team, on occasions a coach or team manager was appointed' (two pages: the team page and Mick Meagan's). 1 Jan 1924 is the printed first year (the first match year); the end 1969 is the printed year, day a placeholder. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-republic-of-ireland-1969-meagan",
+    "country": "republic-of-ireland",
+    "from": "1969-01-01",
+    "until": "1971-10-10",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "https://en.wikipedia.org/wiki/Mick_Meagan",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): Mick Meagan, 'the first permanent manager' appointed by the FAI in 1969 and 'the first manager to actually select the team' (two pages: verified); 'total control over selecting players' rests on his own article alone. The day is not printed (1 Jan placeholder); the row runs to Tuohy's first game, 10 Oct 1971. Meagan's part/full-time status is not printed. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Mick Meagan"
+  },
+  {
+    "id": "selection-republic-of-ireland-1971-tuohy",
+    "country": "republic-of-ireland",
+    "from": "1971-10-10",
+    "until": "1973-10-01",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liam_Tuohy_(footballer)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): Liam Tuohy, appointed in 1971; first game 10 Oct 1971 (away to Austria), last 19 May 1973, eleven games (single read). The post paid 500 pounds a year and he worked as an area sales manager for HB Ice Cream while managing Ireland: part-time as printed. The row runs to Giles's start (Oct 1973, day a placeholder). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Liam Tuohy"
+  },
+  {
+    "id": "selection-republic-of-ireland-1973-giles",
+    "country": "republic-of-ireland",
+    "from": "1973-10-01",
+    "until": "1980-03-01",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnny_Giles",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): Johnny Giles, player-manager from October 1973 to March 1980 (two pages: verified); his article prints no selection powers, so the manager mode is kept from the manager before him. Month-level dates; the days are placeholders (1st). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Johnny Giles"
+  },
+  {
+    "id": "selection-republic-of-ireland-1980-after",
+    "country": "republic-of-ireland",
+    "from": "1980-03-01",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): After Giles: not researched, placeholder open row. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). ",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
   }
 ]
