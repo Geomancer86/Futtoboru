@@ -2527,19 +2527,6 @@
     "generated": true
   },
   {
-    "id": "andy-combe-1927",
-    "firstName": "Andy",
-    "lastName": "Combe",
-    "born": "1927",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated secretary (the club had no manager until 1966; run by secretary and committee) of east-stirlingshire 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "andy-crawford-1945",
     "firstName": "Andy",
     "lastName": "Crawford",
@@ -9674,19 +9661,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for middlesbrough 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 47.7 (START65-02)."
-  },
-  {
-    "id": "david-buchanan-1924",
-    "firstName": "David",
-    "lastName": "Buchanan",
-    "born": "1924",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-    ],
-    "notes": "Generated manager of queens-park 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
-    "generated": true
   },
   {
     "id": "david-burkett-1942",

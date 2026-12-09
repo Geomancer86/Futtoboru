@@ -1229,7 +1229,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         need = follow_on_needs(squads, season_rec, sdir)
     need["person"] = {keep.get(r, r) for r in need["person"]}
     for row in setup.values():  # ARG65-04: the director tecnico and the comision president are people of the pack
-        need["person"].update(row[k] for k in ("manager", "president", "chairman") if row.get(k))
+        # CLUB-NOMGR: a secretary-run club (`managerPost` "secretary") has no manager man in the pack
+        need["person"].update(row[k] for k in ("manager", "president", "chairman")
+                              if row.get(k) and not (k == "manager" and row.get("managerPost") == "secretary"))
     # VERIFY-STAFF65: the men of the pack's hand-added dated staff changes (staff/anchors.json, STAFF-ANCHOR, carried over
     # byte for byte) stay people of the pack
     for a in json.loads(carried.get("staff/anchors.json", b"[]").decode("utf-8")):
@@ -1413,6 +1415,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             for f in SETUP_FIELDS + ("manager", "president"):
                 if row.get(f) is not None:
                     sq[f] = row[f]
+            if row.get("managerPost") == "secretary":  # CLUB-NOMGR: run by secretary and committee, no manager man
+                sq.pop("manager", None)
+                sq["managerPost"] = "secretary"
             if row.get("chairman"):  # START65-07: an English or Scottish chairman is the squad row's `president`
                 sq["president"] = row["chairman"]
             sq["notes"] = (str(sq.get("notes", "")) + " " + setup_money_note(row)).strip()

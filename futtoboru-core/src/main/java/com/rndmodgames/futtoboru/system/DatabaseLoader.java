@@ -2172,7 +2172,13 @@ public class DatabaseLoader {
      * START65-09: a squad's own posts in the data: the man in its top post, its chairman (both people.json records,
      * sourced or labelled placeholders) and its yearly wage bill in its own money; any of them may be null.
      */
-    public record SquadPosts(Person manager, Person president, java.math.BigDecimal wageBill) {
+    public record SquadPosts(Person manager, Person president, java.math.BigDecimal wageBill, boolean secretaryRun) {
+    }
+
+    /** CLUB-NOMGR: true when the start squad of this club (data id) says it is run by a secretary and committee */
+    public boolean isSecretaryRun(String clubDataId) {
+        SquadPosts p = getSquadPosts(clubDataId);
+        return p != null && p.secretaryRun();
     }
 
     /** START65-09: the posts the start season's squad of this club (data id) names, or null when it names none */
@@ -2230,10 +2236,11 @@ public class DatabaseLoader {
                 club.setForeignGuarantee(sq.decimal("foreignGuarantee"));
             }
             // START65-09: the squad's own top post and chairman (people.json), for the start (PackPosts)
-            if (sq.ref("manager") != null || sq.ref("president") != null) {
+            boolean secretaryRun = "secretary".equals(sq.str("managerPost", null));
+            if (sq.ref("manager") != null || sq.ref("president") != null || secretaryRun) {
                 squadPosts.put(club.getDataId(), new SquadPosts(personsByDataId.get(sq.ref("manager")),
                         personsByDataId.get(sq.ref("president")),
-                        sq.has("wageBill") ? sq.decimal("wageBill") : null));
+                        sq.has("wageBill") ? sq.decimal("wageBill") : null, secretaryRun));
             }
             if (sq.ref("currency") != null && sq.has("balance")) { // ARG65-08: books stated in the pack's own money
                 packBooks.put(club.getDataId(), new com.rndmodgames.futtoboru.engine.finances.PackBooks.Row(

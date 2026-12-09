@@ -592,6 +592,7 @@ SPECS = {
     "squad": {"club": ("ref:club", True), "ground": ("ref:ground", False), "balance": ("num", False),
               # ARG65-04: the money of `balance`/`wageBill` (default gbp), the director tecnico, the comision president
               "currency": ("ref:currency", False), "manager": ("ref:person", False), "president": ("ref:person", False),
+              "managerPost": ("str", False),  # CLUB-NOMGR: "secretary" = a secretary-run club, no manager
               "wageBill": ("num", False), "subscriptions": ("num", False), "foreignGuarantee": ("num", False), "socios": ("int", False),
               "players": ("refs:person", True), "notes": ("str", False),
               # VAL-03: sourced moves of men between squads of this season (the exception to "one squad per man")
