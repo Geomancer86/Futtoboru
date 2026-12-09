@@ -1763,6 +1763,22 @@ def test_office_politics_rules_reject(extra, text):  # ASM-01
     assert text in _body_errors(_office(**extra))
 
 
+def test_office_holders_good_row_validates():  # ASM-02
+    rows = [{"name": "A Sourced", "from": "1960-01-01", "until": "1967-01-01", "person": "a-sourced"},
+            {"name": "B Sourced", "from": "1967-01-01", "until": "1990-01-01"}]
+    assert _body_errors(_office(holders=rows)) == ""
+
+
+@pytest.mark.parametrize("extra, text", [
+    ({"holders": [{"name": "Late", "from": "1980-01-01", "until": "1995-01-01"}]}, "generatedHolderFrom"),
+    ({"holders": [{"name": "Open", "from": "1980-01-01"}]}, "generatedHolderFrom"),
+    ({"holders": [{"name": "", "from": "1960-01-01", "until": "1962-01-01"}]}, "name"),
+    ({"holders": [{"name": "X", "from": "1960-01-01", "until": "1962-01-01", "age": 5}]}, "unknown field"),
+])
+def test_office_holders_rules_reject(extra, text):  # ASM-02
+    assert text in _body_errors(_office(**extra))
+
+
 def test_a_moved_record_keeps_its_pack_number_and_a_real_duplicate_is_an_error(pack):
     """PACK-89: a record moved from a season pack into core keeps the pack's number through core's `moved` (core-only
     and with every pack loaded alike); an id registered twice in core, or a moved number another record holds, is an

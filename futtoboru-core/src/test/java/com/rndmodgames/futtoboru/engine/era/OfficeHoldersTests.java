@@ -76,8 +76,26 @@ class OfficeHoldersTests {
         assertEquals(second, OfficeHolders.holderOf(g2, d, b, president(d), LocalDate.of(1962, 1, 2), RandomSource.seeded(7)));
         List<Message> next = OfficeHolders.daily(g, LocalDate.of(1964, 1, 1), rng, null, d);
         assertEquals(1, next.size());
+        Person elected = second.person(g);
+        assertNotNull(elected, "the holder is a Person in the save");
+        assertNotNull(elected.getId());
+        assertEquals(second.name(), (elected.getName() + " " + elected.getLastname()).trim());
+        assertNotNull(elected.getBirthDate());
         assertEquals(LocalDate.of(1966, 1, 1),
                 OfficeHolders.holderOf(g, d, b, president(d), LocalDate.of(1964, 6, 1), rng).termEnd());
+    }
+
+    @Test
+    void anOlderSaveStringMigratesToAPerson() {
+        LivingHistoryData d = LivingHistoryData.parse(List.of(BODY), null);
+        SaveGame g = game();
+        g.getOfficeHolders().put("t/president", "Juan Perez|1964-01-01|1966-01-01|G");
+        OfficeHolders.Holder h = OfficeHolders.holderOf(g, d, d.body("t"), president(d), LocalDate.of(1965, 1, 1),
+                RandomSource.seeded(1));
+        assertEquals("Juan Perez", h.name());
+        assertNotNull(h.person(g));
+        assertEquals("Perez", h.person(g).getLastname());
+        assertTrue(g.getOfficeHolders().get("t/president").startsWith(h.personId() + "|"));
     }
 
     @Test
@@ -86,7 +104,7 @@ class OfficeHoldersTests {
         SaveGame g = game();
         OfficeHolders.holderOf(g, d, d.body("t"), president(d), LocalDate.of(1965, 1, 1), RandomSource.seeded(1));
         assertTrue(g.getOfficeHolders().containsKey("t/president"));
-        assertEquals(OfficeHolders.Holder.decode(g.getOfficeHolders().get("t/president")),
+        assertEquals(OfficeHolders.Holder.decode(g, g.getOfficeHolders().get("t/president")),
                 OfficeHolders.holderOf(g, d, d.body("t"), president(d), LocalDate.of(1965, 2, 1), RandomSource.seeded(1)));
     }
 }

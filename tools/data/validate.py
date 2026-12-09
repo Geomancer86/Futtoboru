@@ -4467,8 +4467,8 @@ def check_office_politics(o: dict, w: str, siblings: set, rep: Report):
             if not isinstance(r, dict) or not isinstance(r.get("name"), str) or not r["name"].strip():
                 rep.error(hw, "expected {name, from, until}")
                 continue
-            if set(r) - {"name", "from", "until"}:
-                rep.error(hw, f"unknown field(s) {sorted(set(r) - {'name', 'from', 'until'})}")
+            if set(r) - {"name", "from", "until", "person"}:
+                rep.error(hw, f"unknown field(s) {sorted(set(r) - {'name', 'from', 'until', 'person'})}")
             check_body_span(r, hw, rep)
             if gen is not None and (_body_date(r.get("until")) is None or _body_date(r["until"]) > gen):
                 rep.error(hw, "a sourced holder must end by the generatedHolderFrom date (Q5: modern holders are generated)")

@@ -111,7 +111,7 @@ public final class LivingHistoryData {
     }
 
     /** ASM-02: a sourced office-holder (a historical figure, older eras only) between two dates; never tied to corruption. */
-    public record Holder(String name, LocalDate from, LocalDate until) {
+    public record Holder(String name, LocalDate from, LocalDate until, String person) {
     }
 
     /** ASM-01: a term length in years between two dates (null until = still). */
@@ -415,7 +415,8 @@ public final class LivingHistoryData {
         List<Holder> holders = new ArrayList<>();
         if (o.has("holders")) {
             for (JsonValue h = o.get("holders").child; h != null; h = h.next) {
-                holders.add(new Holder(h.getString("name"), date(h, "from"), date(h, "until")));
+                holders.add(new Holder(h.getString("name"), date(h, "from"), date(h, "until"),
+                        h.getString("person", null)));
             }
         }
         return new Office(o.getString("id"), o.getInt("seats", 0), electorate, terms, with,

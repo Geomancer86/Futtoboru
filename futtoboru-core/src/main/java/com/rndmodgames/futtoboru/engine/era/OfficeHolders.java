@@ -8,6 +8,7 @@ import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
@@ -25,15 +26,17 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * ASM-02 (D89, AUTHORITY_POLITICS 10): every single-seat office of a body that has dated {@code terms} has a holder on
- * each day. The holder is the sourced historical figure where the office's {@code holders} rows name one (older eras
- * only), else a generated man (a name from the body's country pool, seeded stream
+ * each day, a real {@link Person} in the save's people (id, name, birth date, the body's country). The holder is the
+ * sourced historical figure where the office's {@code holders} rows name one (older eras only; a row's {@code person}
+ * is his data person), else a generated man (a name from the body's country pool, seeded stream
  * {@code cand:<body>:<office>:<date>:<n>}); from the office's {@code generatedHolderFrom} every holder is generated
  * (Q5, no living person is named). A term runs for the office's {@code years} from its start; when it ends the office's
  * dated {@code electorate} votes (AI only in this card): each voter group casts {@link #BALLOTS} ballots by a
  * placeholder preference (D30), half for the incumbent and the rest for two generated challengers, weighted by the
  * group's weight, drawn from the seeded stream {@code pol:<body>:<office>:<date>}. The result is a news line and the
- * holder changes. A sourced holder whose row covers the next term carries on without a vote (D17). An office with no
- * electorate keeps its holder.
+ * holder changes (only the winner becomes a Person). A sourced holder whose row covers the next term carries on without
+ * a vote (D17). An office with no electorate keeps its holder. The office state (since, term end) is the saved string
+ * {@code personId|name|since|termEnd|G or H}; the older {@code name|since|termEnd|G} form migrates on first read.
  */
 public final class OfficeHolders {
 
@@ -43,19 +46,47 @@ public final class OfficeHolders {
     private static final int CHALLENGERS = 2;
     private static final int MAX_CATCH_UP = 40;
 
-    /** A holder as saved. */
-    public record Holder(String name, LocalDate since, LocalDate termEnd, boolean generated) {
+    /** A holder as saved: his Person's id, his name for display and the office state. */
+    public record Holder(Long personId, String name, LocalDate since, LocalDate termEnd, boolean generated) {
 
         String encode() {
-            return name + "|" + since + "|" + termEnd + "|" + (generated ? "G" : "H");
+            return personId + "|" + name + "|" + since + "|" + termEnd + "|" + (generated ? "G" : "H");
         }
 
-        static Holder decode(String s) {
+        /** The saved string, or null; the older {@code name|since|termEnd|G} form gets a Person made from the name. */
+        static Holder decode(SaveGame game, String s) {
             String[] p = s == null ? new String[0] : s.split("\\|");
-            if (p.length != 4) {
-                return null;
+            if (p.length == 5) {
+                return new Holder(Long.valueOf(p[0]), p[1], LocalDate.parse(p[2]), LocalDate.parse(p[3]), "G".equals(p[4]));
             }
-            return new Holder(p[0], LocalDate.parse(p[1]), LocalDate.parse(p[2]), "G".equals(p[3]));
+            if (p.length == 4) {
+                LocalDate since = LocalDate.parse(p[1]);
+                int sp = p[0].lastIndexOf(' ');
+                Person person = makePerson(game, sp < 0 ? p[0] : p[0].substring(0, sp), sp < 0 ? "" : p[0].substring(sp + 1),
+                        since.getYear() - 55, null);
+                return new Holder(person.getId(), p[0], since, LocalDate.parse(p[2]), "G".equals(p[3]));
+            }
+            return null;
+        }
+
+        /** @return the holder's Person in the save (null if the save lost him) */
+        public Person person(SaveGame game) {
+            if (game != null && personId != null) {
+                for (Person x : game.getAllPersons()) {
+                    if (x != null && personId.equals(x.getId())) {
+                        return x;
+                    }
+                }
+            }
+            return null;
+        }
+    }
+
+    /** A man standing in an election: an existing Person (the incumbent) or a name only until he wins. */
+    private record Candidate(Holder incumbent, String first, String last, int birthYear) {
+
+        String name() {
+            return incumbent != null ? incumbent.name() : (first + " " + last).trim();
         }
     }
 
@@ -114,7 +145,7 @@ public final class OfficeHolders {
             RandomSource rng, List<Message> news) {
         Term term = office.termOn(today);
         String key = key(body, office);
-        Holder h = Holder.decode(game.getOfficeHolders().get(key));
+        Holder h = Holder.decode(game, game.getOfficeHolders().get(key));
         if (h == null) {
             if (term == null || term.from() == null || term.years() <= 0 || office.seats() > 1) {
                 return null;
@@ -122,11 +153,11 @@ public final class OfficeHolders {
             LocalDate start = termStart(term, today);
             LocalDate end = start.plusYears(term.years());
             LivingHistoryData.Holder sourced = office.holderOn(start);
-            h = sourced != null ? new Holder(sourced.name(), start, end, false)
-                    : new Holder(generated(data, body, office, start, 0, rng), start, end, true);
+            h = sourced != null ? sourcedHolder(game, sourced, start, end)
+                    : crown(game, data, body, generated(data, body, office, start, 0, rng), start, end);
         }
         for (int i = 0; i < MAX_CATCH_UP && !today.isBefore(h.termEnd()); i++) {
-            h = elect(data, body, office, h, rng, news);
+            h = elect(game, data, body, office, h, rng, news);
         }
         game.getOfficeHolders().put(key, h.encode());
         return h;
@@ -141,38 +172,86 @@ public final class OfficeHolders {
         return start;
     }
 
-    private static String generated(LivingHistoryData data, Body body, Office office, LocalDate day, int slot,
-            RandomSource rng) {
-        Country country = null;
-        String id = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
-        if (id != null) {
-            country = DatabaseLoader.getInstance().getCountryByDataId(id);
+    /** A sourced row's man: his data person when the row names one the data has, else a Person made from the name. */
+    private static Holder sourcedHolder(SaveGame game, LivingHistoryData.Holder row, LocalDate start, LocalDate end) {
+        Person person = null;
+        if (row.person() != null) {
+            person = DatabaseLoader.getInstance().getPersonByDataId(row.person());
+            if (person != null) {
+                game.assignId(person);
+                boolean known = false;
+                for (Person x : game.getAllPersons()) {
+                    known |= x == person || person.getId().equals(x.getId());
+                }
+                if (!known) {
+                    game.getAllPersons().add(person);
+                }
+            }
         }
-        String[] n = NameGenerator.generateName(country, day.getYear() - 55,
-                rng.fork("cand:" + body.id() + ":" + office.id() + ":" + day + ":" + slot));
-        return n[0] + " " + n[1];
+        if (person == null) {
+            int sp = row.name().lastIndexOf(' ');
+            person = makePerson(game, sp < 0 ? row.name() : row.name().substring(0, sp),
+                    sp < 0 ? "" : row.name().substring(sp + 1), start.getYear() - 55, null);
+        }
+        return new Holder(person.getId(), row.name(), start, end, false);
+    }
+
+    private static Candidate generated(LivingHistoryData data, Body body, Office office, LocalDate day, int slot,
+            RandomSource rng) {
+        RandomSource r = rng.fork("cand:" + body.id() + ":" + office.id() + ":" + day + ":" + slot);
+        String[] n = NameGenerator.generateName(countryOf(data, body, day), day.getYear() - 55, r);
+        return new Candidate(null, n[0], n[1], day.getYear() - 42 - r.nextInt(20));
+    }
+
+    private static Country countryOf(LivingHistoryData data, Body body, LocalDate day) {
+        String id = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
+        return id == null ? null : DatabaseLoader.getInstance().getCountryByDataId(id);
+    }
+
+    /** The winner becomes a Person in the save (name, birth date, the body's country) holding the office from {@code start}. */
+    private static Holder crown(SaveGame game, LivingHistoryData data, Body body, Candidate c, LocalDate start,
+            LocalDate end) {
+        if (c.incumbent() != null) {
+            return new Holder(c.incumbent().personId(), c.incumbent().name(), start, end, c.incumbent().generated());
+        }
+        Person p = makePerson(game, c.first(), c.last(), c.birthYear(), countryOf(data, body, start));
+        return new Holder(p.getId(), c.name(), start, end, true);
+    }
+
+    private static Person makePerson(SaveGame game, String first, String last, int birthYear, Country country) {
+        Person p = new Person();
+        p.setName(first);
+        p.setLastname(last);
+        p.setBirthDate(LocalDate.of(birthYear, 7, 1).atStartOfDay());
+        p.setCountry(country);
+        game.assignId(p);
+        game.getAllPersons().add(p);
+        return p;
     }
 
     /** One election at the end of {@code h}'s term. */
-    private static Holder elect(LivingHistoryData data, Body body, Office office, Holder h, RandomSource rng,
-            List<Message> news) {
+    private static Holder elect(SaveGame game, LivingHistoryData data, Body body, Office office, Holder h,
+            RandomSource rng, List<Message> news) {
         LocalDate day = h.termEnd();
         Term term = office.termOn(day);
         if (term == null || term.from() == null || term.years() <= 0) { // the dated terms ended: he stays
-            return new Holder(h.name(), h.since(), LocalDate.MAX.minusYears(1), h.generated());
+            return new Holder(h.personId(), h.name(), h.since(), LocalDate.MAX.minusYears(1), h.generated());
         }
         LocalDate end = day.plusYears(term.years());
         LivingHistoryData.Holder sourced = office.holderOn(day);
         if (sourced != null) { // a sourced holder's row covers the new term: no vote (D17)
-            return new Holder(sourced.name(), day, end, false);
+            if (!h.generated() && sourced.name().equals(h.name())) {
+                return new Holder(h.personId(), h.name(), day, end, false);
+            }
+            return sourcedHolder(game, sourced, day, end);
         }
         Electorate electorate = office.electorateOn(day);
         if (electorate == null || electorate.voters().isEmpty()) {
-            return new Holder(h.name(), day, end, h.generated());
+            return new Holder(h.personId(), h.name(), day, end, h.generated());
         }
-        List<String> candidates = new ArrayList<>();
+        List<Candidate> candidates = new ArrayList<>();
         // a sourced man whose row ended does not stand again (history says he left): a generated man takes his place
-        candidates.add(h.generated() ? h.name() : generated(data, body, office, day, 0, rng));
+        candidates.add(h.generated() ? new Candidate(h, null, null, 0) : generated(data, body, office, day, 0, rng));
         for (int i = 1; i <= CHALLENGERS; i++) {
             candidates.add(generated(data, body, office, day, i, rng));
         }
@@ -190,9 +269,9 @@ public final class OfficeHolders {
                 win = i;
             }
         }
-        String winner = candidates.get(win);
-        news.add(newsLine(body, office, day, winner, h.name(), candidates.get(win).equals(h.name()), term.years()));
-        return new Holder(winner, day, end, true);
+        Candidate winner = candidates.get(win);
+        news.add(newsLine(body, office, day, winner.name(), h.name(), winner.name().equals(h.name()), term.years()));
+        return crown(game, data, body, winner, day, end);
     }
 
     private static Message newsLine(Body body, Office office, LocalDate day, String winner, String old, boolean kept,
