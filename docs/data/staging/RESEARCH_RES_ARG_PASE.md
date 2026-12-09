@@ -11,3 +11,9 @@ Files: `proposed/arg_pase_rules_1965_72_RES-ARG-PASE.json` (10 rows), `proposed/
 
 ## Method and limits
 WebFetch only, one request per URL: argentina.gob.ar Ley 20.160, justia, tiempoar, 90min, cronista, en Wikipedia Babington, es Wikipedia Menotti (first 100k chars read; last 88k not read), es Wikipedia FAA, cihf Boletin10, AFA PDFs 1965-72 except 1964 (1965, 1966, 1967, 1968, 1969, 1970, 1971, 1972; text searched with PyMuPDF for pase, transfer, prestamo, contrata, millon, vend, compra, adquir, libro de, cedid, incorpor, refuerz, mercado). "Verified" for PDF rows = two PyMuPDF extractions of the same text layer. Web answers from WebFetch are model-condensed; quotes are short. Not reached: AFA reglamento, Rivello/Pandolfi book, press archives that load. Dead per brief: elgrafico.com.ar (not fetched).
+
+## Fold (RES-ARG-PASE, 2026-12-09)
+- `incoming/RES-ARG-PASE/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_pase_rules_1965_72_RES-ARG-PASE.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/arg_transfer_fees_1965_72_RES-ARG-PASE.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
