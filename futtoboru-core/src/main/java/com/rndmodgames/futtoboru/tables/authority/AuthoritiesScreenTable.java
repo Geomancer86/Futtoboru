@@ -91,8 +91,13 @@ public class AuthoritiesScreenTable extends VisTable {
         for (String bloc : com.rndmodgames.futtoboru.engine.era.Blocs.kinds(country, day)) {
             int n = com.rndmodgames.futtoboru.engine.era.Blocs.members(save, country, bloc, day).size();
             if (n > 0) {
-                out.add(bloc + "|" + LanguageModLoader.format("asm_bloc_line",
-                        com.rndmodgames.futtoboru.engine.era.OfficeHolders.word("asm_bloc_", bloc), n));
+                String name = com.rndmodgames.futtoboru.engine.era.OfficeHolders.word("asm_bloc_", bloc);
+                java.util.Map<String, Double> needs = com.rndmodgames.futtoboru.engine.era.Needs.of(save, country, bloc, day);
+                String top = com.rndmodgames.futtoboru.engine.era.Needs.top(needs); // ASM-04: its top need, words + stars
+                out.add(bloc + "|" + (top == null ? LanguageModLoader.format("asm_bloc_line", name, n)
+                        : LanguageModLoader.format("asm_bloc_line_needs", name, n,
+                                com.rndmodgames.futtoboru.engine.era.Needs.words(top, needs.get(top),
+                                        com.rndmodgames.futtoboru.engine.era.Needs.knowledge(save, bloc, day)))));
             }
         }
         return out;
