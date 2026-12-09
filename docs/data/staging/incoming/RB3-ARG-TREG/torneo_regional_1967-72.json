@@ -1,0 +1,225 @@
+{
+  "competition": "argentina-torneo-regional",
+  "note": "Per-year format, entrants and Nacional qualifiers of the Torneo Regional 1967-72 (the interior clubs' route to the Nacional). Tie-by-tie results: 1967-68 in results_torneo_regional_1967-72.csv (this folder); 1969-72 ties are already staged as docs/data/staging/results_<year>_argentina-regional_RB3-ARG69R.csv (RSSSF argint69-72) and are not repeated. Club ids ending -ar-unresolved have no staged club. Place names are as printed.",
+  "sources": {
+    "rsssf": "https://www.rsssf.org/tablesa/argint67.html, argint68.html (read); argint69-72 via staged RB3-ARG69R files",
+    "ascensodelinterior": "https://ascensodelinterior.com.ar/noticias/13398 (1967), 13508 (1968), 13675 (1969), 13754 (1970), 13884 (1971), 14109 (1972)"
+  },
+  "years": [
+    {
+      "year": 1967,
+      "format": {
+        "zones": ["A", "B", "C", "D"],
+        "clubs": 21,
+        "zoneSizes": {"A": 4, "B": 5, "C": 6, "D": 6},
+        "rounds": "Primera, Segunda and Final round per zone (RSSSF: First, Second, Final stage), knock-out ties",
+        "legs": "two legs, home and away; one single match (Racing v Instituto, group C, 30 Jul)",
+        "tieBreaks": "extra time in the second leg (printed for several ties), then penalties (A final: Central Cordoba 2-0 on penalties), then a coin toss (B first round, Policial v Tesorieri)",
+        "prize": "zone winner to the Nacional, zone runner-up (final loser) to the Promocional",
+        "dates": "16 Jul to 20 Aug 1967"
+      },
+      "entrants": [
+        {"zone": "A", "name": "Central Cordoba (Santiago del Estero)", "league": "Santiago del Estero", "id": "club-atletico-central-cordoba-santiago-del-estero"},
+        {"zone": "A", "name": "Gimnasia y Esgrima (Jujuy)", "league": "Jujuy", "id": "gimnasia-y-esgrima-de-jujuy"},
+        {"zone": "A", "name": "Central Norte (Salta)", "league": "Salta", "id": "club-atletico-central-norte-salta"},
+        {"zone": "A", "name": "Sportivo Guzman (Tucuman)", "league": "Tucuman", "id": "sportivo-guzman-1965"},
+        {"zone": "B", "name": "Atletico Policial (Catamarca)", "league": "Catamarca", "id": "atletico-policial-catamarca"},
+        {"zone": "B", "name": "Americo Tesorieri (La Rioja)", "league": "La Rioja (RSSSF); another staged id americo-tesorieri-catamarca exists, unsure", "id": "tesorieri-la-rioja"},
+        {"zone": "B", "name": "Estudiantes (San Luis)", "league": "San Luis", "id": "estudiantes-san-luis"},
+        {"zone": "B", "name": "San Martin (Mendoza)", "league": "Mendoza", "id": "club-atletico-san-martin-mendoza"},
+        {"zone": "B", "name": "Atletico de la Juventud Alianza (San Juan)", "league": "San Juan", "id": "atletico-de-la-juventud-alianza-san-juan"},
+        {"zone": "C", "name": "Sportivo Patria (Formosa)", "league": "Formosa", "id": "sportivo-patria-formosa"},
+        {"zone": "C", "name": "Huracan (Corrientes)", "league": "Corrientes", "id": "huracan-corrientes"},
+        {"zone": "C", "name": "Racing (Cordoba)", "league": "Cordoba", "id": "racing-cordoba-1965"},
+        {"zone": "C", "name": "Instituto (Cordoba)", "league": "Cordoba", "id": "instituto-atletico-central-cordoba"},
+        {"zone": "C", "name": "Guarani Antonio Franco (Misiones)", "league": "Misiones", "id": "guarani-antonio-franco-posadas"},
+        {"zone": "C", "name": "Chaco For Ever", "league": "Chaco", "id": "chaco-for-ever"},
+        {"zone": "D", "name": "Independiente (Neuquen)", "league": "Neuquen", "id": "independiente-neuquen"},
+        {"zone": "D", "name": "All Boys (La Pampa)", "league": "La Pampa", "id": "all-boys-santa-rosa"},
+        {"zone": "D", "name": "Germinal (Rawson)", "league": "Chubut", "id": "germinal-rawson"},
+        {"zone": "D", "name": "Villa Congreso (Viedma)", "league": "Rio Negro", "id": "villa-congreso-viedma"},
+        {"zone": "D", "name": "San Lorenzo (Mar del Plata)", "league": "Mar del Plata", "id": "san-lorenzo-mar-del-plata-1965"},
+        {"zone": "D", "name": "Olimpo (Bahia Blanca)", "league": "Bahia Blanca", "id": "club-atletico-olimpo"}
+      ],
+      "nacionalQualifiers": [
+        {"id": "club-atletico-central-cordoba-santiago-del-estero", "route": "zone A winner (final 1-1, 0-0 aet or 1-1 aet, penalties 2-0 v Sportivo Guzman)"},
+        {"id": "club-atletico-san-martin-mendoza", "route": "zone B winner (3-1 agg v Alianza San Juan)"},
+        {"id": "chaco-for-ever", "route": "zone C winner (2-1 agg v Racing Cordoba)"},
+        {"id": "san-lorenzo-mar-del-plata-1965", "route": "zone D winner (3-0 agg v Olimpo)"}
+      ],
+      "promocionalQualifiers": ["sportivo-guzman-1965", "atletico-de-la-juventud-alianza-san-juan", "racing-cordoba-1965", "club-atletico-olimpo"],
+      "confidence": "sourced",
+      "flags": "A final second leg differs (RSSSF 0-0 aet vs AdI 1-1 aet); B first round winner unclear (see CSV note)"
+    },
+    {
+      "year": 1968,
+      "format": {
+        "zones": ["A", "B", "C", "D"],
+        "clubs": 21,
+        "zoneSizes": {"A": 5, "B": 6, "C": 5, "D": 5, "note": "plus Guillermo Brown (Puerto Madryn) in a Chubut preliminary v Comferpet before zone D"},
+        "rounds": "first, second and final round per zone, knock-out",
+        "legs": "two legs, home and away",
+        "tieBreaks": "penalties (D second round San Lorenzo v All Boys, 3-2 after 3-3 agg); the A second round Sarmiento v San Martin ended 0-0 agg on AdI with no tie-break printed (RSSSF 0-3, 0-0)",
+        "prize": "zone winner to the Nacional, final loser to the Promocional",
+        "dates": "14 Jul to 18 Aug 1968"
+      },
+      "entrants": [
+        {"zone": "A", "name": "Gimnasia y Esgrima (Jujuy)", "league": "Jujuy", "id": "gimnasia-y-esgrima-de-jujuy"},
+        {"zone": "A", "name": "Juventud Antoniana (Salta)", "league": "Salta", "id": "juventud-antoniana-salta"},
+        {"zone": "A", "name": "Central Cordoba (Santiago del Estero)", "league": "Santiago del Estero", "id": "club-atletico-central-cordoba-santiago-del-estero"},
+        {"zone": "A", "name": "Sarmiento (Catamarca)", "league": "Catamarca", "id": "sarmiento-catamarca"},
+        {"zone": "A", "name": "San Martin (Tucuman)", "league": "Tucuman", "id": "club-atletico-san-martin-tucuman"},
+        {"zone": "B", "name": "1 de Mayo (Formosa)", "league": "Formosa", "id": "1-de-mayo-formosa"},
+        {"zone": "B", "name": "Huracan (Corrientes)", "league": "Corrientes", "id": "huracan-corrientes"},
+        {"zone": "B", "name": "Guarani A. Franco (Misiones)", "league": "Misiones", "id": "guarani-antonio-franco-posadas"},
+        {"zone": "B", "name": "Urquiza (Entre Rios)", "league": "Entre Rios", "id": "sportivo-urquiza-parana-ar-unresolved"},
+        {"zone": "B", "name": "Sarmiento (Chaco)", "league": "Chaco", "id": "sarmiento-resistencia"},
+        {"zone": "B", "name": "Belgrano (Cordoba)", "league": "Cordoba", "id": "club-atletico-belgrano"},
+        {"zone": "C", "name": "Union (La Rioja)", "league": "La Rioja", "id": "union-la-rioja"},
+        {"zone": "C", "name": "Lafinur (San Luis)", "league": "San Luis", "id": "lafinur-san-luis-ar-unresolved"},
+        {"zone": "C", "name": "San Martin (San Juan)", "league": "San Juan", "id": "club-atletico-san-martin-san-juan"},
+        {"zone": "C", "name": "Tiro y Gimnasia (Neuquen)", "league": "Neuquen", "id": "tiro-y-gimnasia-centenario-ar-unresolved"},
+        {"zone": "C", "name": "Independiente Rivadavia (Mendoza)", "league": "Mendoza", "id": "club-sportivo-independiente-rivadavia"},
+        {"zone": "D", "name": "El Ciclon (Rio Negro / Carmen de Patagones)", "league": "Rio Negro (page also lists Buenos Aires)", "id": "el-ciclon-carmen-de-patagones"},
+        {"zone": "D", "name": "Comferpet (Chubut)", "league": "Chubut, via a preliminary v Guillermo Brown", "id": "petroquimica-comodoro-rivadavia"},
+        {"zone": "D", "name": "Huracan (Bahia Blanca)", "league": "Bahia Blanca (Ingeniero White)", "id": "club-huracan-ingeniero-white"},
+        {"zone": "D", "name": "San Lorenzo (Mar del Plata)", "league": "Mar del Plata", "id": "san-lorenzo-mar-del-plata-1965"},
+        {"zone": "D", "name": "All Boys (La Pampa)", "league": "La Pampa", "id": "all-boys-santa-rosa"},
+        {"zone": "D-prelim", "name": "Guillermo Brown (Puerto Madryn)", "league": "Chubut", "id": "guillermo-brown-puerto-madryn"}
+      ],
+      "nacionalQualifiers": [
+        {"id": "club-atletico-san-martin-tucuman", "route": "zone A winner (final 0-0, 3-0 v Central Cordoba)"},
+        {"id": "club-atletico-belgrano", "route": "zone B winner (2-0, 1-0 v Huracan Corrientes)"},
+        {"id": "club-sportivo-independiente-rivadavia", "route": "zone C winner (4-1, 0-1 v San Martin San Juan)"},
+        {"id": "club-huracan-ingeniero-white", "route": "zone D winner (2-0, 0-1 v San Lorenzo MdP)"}
+      ],
+      "promocionalQualifiers": ["club-atletico-central-cordoba-santiago-del-estero", "huracan-corrientes", "club-atletico-san-martin-san-juan", "san-lorenzo-mar-del-plata-1965"],
+      "confidence": "sourced",
+      "flags": "A second round Sarmiento v San Martin differs (RSSSF 0-3/0-0 vs AdI 0-0/0-0); Chubut preliminary return leg score not printed"
+    },
+    {
+      "year": 1969,
+      "format": {
+        "zones": ["A", "B", "C", "D"],
+        "clubs": 23,
+        "zoneSizes": {"A": 5, "B": 7, "C": 5, "D": 6},
+        "rounds": "Primera, Segunda, Tercera (B and D) and Ronda Final per zone",
+        "legs": "two legs",
+        "tieBreaks": "penalties, one taker per side shooting them all; coin toss for some ties (Desamparados in the Repechaje)",
+        "prize": "zone winner to the Nacional; the four zone runners-up play a Repechaje for a fifth Nacional place; the Promocional was dropped"
+      },
+      "entrantsPrinted": {
+        "A": ["Independiente (San Pedro, Jujuy)", "Juventud Antoniana (Salta)", "Mitre (Santiago del Estero)", "San Martin (Tucuman)", "Villa Cubas (Catamarca)"],
+        "B": ["Chaco For Ever", "Guarani Antonio Franco (Posadas)", "Huracan (Corrientes)", "Luis Jorge Fontana (Formosa)", "Patronato (Parana)", "Sportivo Belgrano (San Francisco)", "Talleres (Cordoba)"],
+        "C": ["Juventud Unida (San Luis)", "Pacifico (Neuquen)", "Rioja Juniors (La Rioja)", "San Martin (Mendoza)", "Sportivo Desamparados (San Juan)"],
+        "D": ["All Boys (Santa Rosa)", "Olimpo (Bahia Blanca)", "Racing Club (Trelew)", "San Lorenzo (Mar del Plata)", "Talleres Juniors (Comodoro Rivadavia)", "Villa Congreso (Viedma)"]
+      },
+      "tiesStagedIn": "docs/data/staging/results_1969_argentina-regional_RB3-ARG69R.csv (46 rows)",
+      "nacionalQualifiers": [
+        {"id": "club-atletico-san-martin-tucuman", "route": "zone A winner"},
+        {"id": "talleres-cordoba", "route": "zone B winner"},
+        {"id": "club-atletico-san-martin-mendoza", "route": "zone C winner"},
+        {"id": "san-lorenzo-mar-del-plata-1965", "route": "zone D winner"},
+        {"id": "club-sportivo-desamparados", "route": "Repechaje winner over Olimpo (coin toss) and Chaco For Ever (0-0, 2-3); Repechaje clubs Juventud Antoniana, Chaco For Ever, Olimpo, Desamparados"}
+      ],
+      "promocionalQualifiers": [],
+      "confidence": "sourced",
+      "flags": "entrant lists one read (AdI); ties and qualifiers two reads (RSSSF staged + AdI)"
+    },
+    {
+      "year": 1970,
+      "format": {
+        "zones": ["Cordoba", "Mendoza", "Resto del Pais"],
+        "clubs": 22,
+        "zoneSizes": {"Cordoba": 2, "Mendoza": 2, "Resto del Pais": 18},
+        "rounds": "Zona Cordoba and Zona Mendoza (one tie each); Resto del Pais in Primera Etapa (8 clubs, 4 ties), Segunda Etapa (12 clubs, 6 ties), Tercera Etapa (8, 4 ties), Etapa Final (4 clubs, 2 ties)",
+        "legs": "two legs",
+        "tieBreaks": "penalties, then a coin toss (Central Norte v Sportivo Patria)",
+        "prize": "direct places (San Martin Tucuman, Kimberley), the two zone winners, and the two Etapa Final winners: six Nacional places"
+      },
+      "entrantsPrinted": ["Belgrano", "Talleres", "Gimnasia y Esgrima (Mendoza)", "San Martin (Mendoza)", "All Boys", "Americo Tesorieri", "Bartolome Mitre", "Central Cordoba", "Central Norte Argentino", "Conferpet", "Gimnasia y Esgrima (Jujuy)", "Independiente (Neuquen)", "Juventud Antoniana", "Lipton", "Patronato", "Racing Club (Trelew)", "Rosario Puerto Belgrano", "San Martin (San Juan)", "Sarmiento", "Sol de Mayo", "Sportivo Estudiantes", "Sportivo Patria"],
+      "tiesStagedIn": "docs/data/staging/results_1970_argentina-regional_RB3-ARG69R.csv (36 rows)",
+      "nacionalQualifiers": [
+        {"id": "gimnasia-y-esgrima-de-mendoza", "route": "Zona Mendoza winner over San Martin (0-0, 1-0)"},
+        {"id": "talleres-cordoba", "route": "Zona Cordoba winner over Belgrano (2-0, 1-0)"},
+        {"id": "kimberley", "route": "plaza directa"},
+        {"id": "club-atletico-san-martin-tucuman", "route": "plaza directa"},
+        {"id": "gimnasia-y-esgrima-de-jujuy", "route": "Etapa Final over Patronato (1-1, 3-1)"},
+        {"id": "club-atletico-san-martin-san-juan", "route": "Etapa Final over All Boys (1-1, 1-1, penalties 1-0)"}
+      ],
+      "promocionalQualifiers": [],
+      "confidence": "sourced",
+      "flags": "the Mendoza and Cordoba zones involved the provincial champions; the page does not detail how the 22 entered"
+    },
+    {
+      "year": 1971,
+      "format": {
+        "zones": ["Grupo 1 to Grupo 7"],
+        "clubs": "33 printed entrants plus 4 plazas directas (37)",
+        "rounds": "groups 1-5 league mini-tournaments (group 1 a single round because the start was late, penalty shoot-out only if level on points and goals; groups 2-5 six-matchday round robins); groups 6 and 7 provincial preliminaries (Chubut, Rio Negro, Buenos Aires) then a Fase Torneo group",
+        "legs": "home and away within groups",
+        "tieBreaks": "goal difference (group 5: Juventud Antoniana over Gimnasia Jujuy); penalties in Buenos Aires preliminary (Huracan Tres Arroyos 2-1 v Sports Pergamino)",
+        "prize": "each group winner to the Nacional (7) plus 4 plazas directas = 11"
+      },
+      "entrantsPrinted": {
+        "1": ["Atletico Uruguay (Concepcion del Uruguay)", "Coronel Aguirre (Rosario)", "Guarani Antonio Franco (Posadas)"],
+        "2": ["1 de Mayo (Formosa)", "Don Orione (Barranqueras)", "Union (Santa Fe)"],
+        "3": ["All Boys (Santa Rosa)", "Petroleros de Huincul (Plaza Huincul)", "San Martin (Mendoza)"],
+        "4": ["Central Cordoba (Santiago del Estero)", "Defensores del Oeste (San Luis)", "Sportivo Desamparados (San Juan)", "Union (La Rioja)"],
+        "5": ["Gimnasia y Esgrima (Jujuy)", "Juventud Antoniana (Salta)", "Sarmiento (Catamarca)"],
+        "6": ["Huracan (Comodoro Rivadavia)", "Racing Club (Trelew)", "San Martin (Esquel)", "Atletico Cipolletti", "Sportsman (Choele Choel)", "Talleres (Canadon Seco)"],
+        "7": ["Del Progreso (Mercedes)", "Estrella (Berisso)", "Huracan (Ingeniero White)", "Rivadavia (Estacion America)", "plus the Buenos Aires preliminary clubs, 8 in all (Huracan Tres Arroyos, Sports Pergamino ...)"],
+        "direct": ["Gimnasia y Esgrima (Mendoza)", "San Martin (Tucuman)", "Belgrano (Cordoba)", "Kimberley (Mar del Plata)"]
+      },
+      "tiesStagedIn": "docs/data/staging/results_1971_argentina-regional_RB3-ARG69R.csv (51 rows) and 7 group tables",
+      "nacionalQualifiers": [
+        {"id": "guarani-antonio-franco-posadas", "route": "group 1 winner"},
+        {"id": "don-orione-chaco-ar-unresolved", "route": "group 2 winner"},
+        {"id": "club-atletico-san-martin-mendoza", "route": "group 3 winner"},
+        {"id": "club-atletico-central-cordoba-santiago-del-estero", "route": "group 4 winner"},
+        {"id": "juventud-antoniana-salta", "route": "group 5 winner on goal difference"},
+        {"id": "huracan-comodoro-rivadavia", "route": "group 6 winner via Chubut preliminary"},
+        {"id": "club-huracan-ingeniero-white", "route": "group 7 winner (10 pts)"},
+        {"id": "gimnasia-y-esgrima-de-mendoza", "route": "plaza directa"},
+        {"id": "club-atletico-san-martin-tucuman", "route": "plaza directa"},
+        {"id": "club-atletico-belgrano", "route": "plaza directa"},
+        {"id": "kimberley", "route": "plaza directa"}
+      ],
+      "promocionalQualifiers": [],
+      "confidence": "sourced",
+      "flags": "group 7 printed entrants are 8 preliminary clubs plus the 4 of the Fase Torneo; only some names printed"
+    },
+    {
+      "year": 1972,
+      "format": {
+        "zones": ["Group 1", "Group 2", "Group 3", "Repechaje"],
+        "clubs": "24 in three groups of 8, plus 4 direct entries",
+        "rounds": "each group: first round, winners' round and losers' round (group winners, second stage, winners v losers, semifinals, finals); then a Repechaje of the three losing finalists plus Gimnasia y Esgrima (Mendoza), semifinals and final",
+        "legs": "home and away",
+        "tieBreaks": "penalties on aggregate (Gimnasia Jujuy over Central Norte in group 1; Mitre over Juventud Unida in group 2)",
+        "prize": "three group winners and the Repechaje winner to the Nacional, with the four direct entries: 8 places"
+      },
+      "entrantsPrinted": {
+        "1": ["Central Cordoba (Santiago del Estero)", "Central Norte (Salta)", "Estudiantes (La Rioja)", "Estudiantes (Rio Cuarto)", "Gimnasia y Esgrima (Jujuy)", "Juventud Unida Universitario (San Luis)", "Sportivo Desamparados (San Juan)", "Velez Sarsfield (Catamarca)"],
+        "2": ["Atletico Parana", "Bartolome Mitre (Posadas)", "Chaco For Ever", "Comunicaciones (Paso de los Libres)", "Deportivo Mandiyu (Corrientes)", "Jose Manuel Estrada (Formosa)", "Juventud Unida (Concordia)", "Union (Santa Fe)"],
+        "3": ["All Boys (Santa Rosa)", "Chocon Lauquen", "Cipolletti", "Ferrocarril YCF (Rio Gallegos)", "Huracan (Comodoro Rivadavia)", "Independiente (Trelew)", "Rosario Puerto Belgrano", "Villa Congreso (Viedma)"],
+        "direct": ["San Lorenzo (Mar del Plata)", "San Martin (Mendoza)", "San Martin (Tucuman)", "Belgrano (Cordoba)"],
+        "repechajeExtra": "Gimnasia y Esgrima (Mendoza), best interior side at the 1971 Nacional"
+      },
+      "tiesStagedIn": "docs/data/staging/results_1972_argentina-regional_RB3-ARG69R.csv (96 rows)",
+      "nacionalQualifiers": [
+        {"id": "club-atletico-belgrano", "route": "direct entry"},
+        {"id": "san-lorenzo-mar-del-plata-1965", "route": "direct entry"},
+        {"id": "club-atletico-san-martin-mendoza", "route": "direct entry"},
+        {"id": "club-atletico-san-martin-tucuman", "route": "direct entry"},
+        {"id": "club-sportivo-desamparados", "route": "group 1 winner"},
+        {"id": "bartolome-mitre-posadas", "route": "group 2 winner"},
+        {"id": "independiente-trelew", "route": "group 3 winner"},
+        {"id": "gimnasia-y-esgrima-de-mendoza", "route": "Repechaje winner over Union (Santa Fe) and All Boys (final losers of groups 2 and 3 with Central Norte)"}
+      ],
+      "promocionalQualifiers": [],
+      "confidence": "sourced",
+      "flags": "REG67C notes the page caption calls Gimnasia Mendoza Group 3 winner while the text says Repechaje; the text is used"
+    }
+  ]
+}
