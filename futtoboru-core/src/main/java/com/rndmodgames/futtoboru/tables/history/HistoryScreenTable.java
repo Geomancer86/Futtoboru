@@ -71,9 +71,30 @@ public class HistoryScreenTable extends VisTable {
         entries = HistoryProvider.forGame(game.getSession().getGame(), game.getSession().database().getGameData());
         tiers = ConfederationGroups.tiers(game.getSession().database().getGameData());
         if (selected == null || !entries.contains(selected)) {
-            selected = firstWithDetail(entries);
+            selected = defaultSelection(entries, homeCountry());
         }
         render();
+    }
+
+    /**
+     * FIX-ARGREV-02: the table the screen opens on: the career country's newest league table (else its newest cup
+     * detail), never another country's; none when that country has none yet (the neutral empty state). With no
+     * career country the newest entry with a detail.
+     */
+    public static HistoryEntry defaultSelection(List<HistoryEntry> list, String home) {
+        if (home == null) {
+            return firstWithDetail(list);
+        }
+        HistoryEntry cup = null;
+        for (HistoryEntry e : list) { // newest first
+            if (home.equals(e.country) && (!e.table.isEmpty() || !e.ties.isEmpty())) {
+                if (!e.cup) {
+                    return e;
+                }
+                cup = cup == null ? e : cup;
+            }
+        }
+        return cup;
     }
 
     private static HistoryEntry firstWithDetail(List<HistoryEntry> list) {
@@ -112,7 +133,7 @@ public class HistoryScreenTable extends VisTable {
         addFilters();
         shown = HistoryProvider.filter(entries, countryFilter, kindFilter, tierFilter);
         if (selected == null || !shown.contains(selected)) {
-            selected = firstWithDetail(shown);
+            selected = defaultSelection(shown, homeCountry());
         }
         // FIX-HISTORY: the detail of the selected row sits above the list, so View shows it without hunting for it
         if (selected != null) {

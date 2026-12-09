@@ -50,8 +50,9 @@ import com.rndmodgames.localization.LanguageModLoader;
 public class AuthorityScreenTable extends VisTable {
 
     /** bundle key prefixes (the key is the prefix + the body, rule kind or audience id) */
-    private static final String BODY_KEY = "authority_body_";
-    private static final String ROLE_KEY = "authority_role_";
+    static final String BODY_KEY = "authority_body_";
+    static final String ROLE_KEY = "authority_role_";
+    private static final String ROLE_OPEN = "_open";
     private static final String RULE_KEY = "authority_rule_";
     private static final String APPLIES_KEY = "authority_applies_";
     /** W-06: the name of the Meeting card (headless tests find it). */
@@ -119,7 +120,7 @@ public class AuthorityScreenTable extends VisTable {
         com.rndmodgames.futtoboru.system.data.LivingHistoryData bodies = com.rndmodgames.futtoboru.engine.era.Meetings.data();
         String country = clubCountry(currentGame);
         for (String body : AuthorityOverview.bodiesFor(bodies, country, today)) {
-            content.add(bodyRow(body, AuthorityOverview.circularCount(era, currentGame, today, body))).growX()
+            content.add(bodyRow(body, today, AuthorityOverview.circularCount(era, currentGame, today, body))).growX()
                 .padLeft(pad()).padBottom(UiTheme.space("xs")).row();
         }
 
@@ -209,14 +210,14 @@ public class AuthorityScreenTable extends VisTable {
     }
 
     /** one body: its name, what it does, how many circulars it has sent. */
-    private VisTable bodyRow(String body, int circulars) {
+    private VisTable bodyRow(String body, LocalDate today, int circulars) {
         VisTable t = new VisTable();
         t.setName(BODY_ROW_PREFIX + body);
-        VisLabel name = wrapped(new WrapLabel(bodyText(BODY_KEY, body)));
+        VisLabel name = wrapped(new WrapLabel(bodyText(BODY_KEY, body, today)));
         name.setColor(UiTheme.color("text.heading"));
         name.setAlignment(com.badlogic.gdx.utils.Align.topLeft); // ARG-PLAYTEST: a long name (the AAFL) wraps flush left
         t.add(name).width(UiTheme.size("col.wide")).left().top().padRight(UiTheme.space("md"));
-        VisLabel role = new WrapLabel(bodyText(ROLE_KEY, body));
+        VisLabel role = new WrapLabel(bodyText(ROLE_KEY, body, today));
         role.setWrap(true);
         t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().top();
         t.add(CompetitionUi.dim(LanguageModLoader.format("authority_circulars_count", circulars))).left().top()
@@ -228,7 +229,21 @@ public class AuthorityScreenTable extends VisTable {
      * FIX-ARG-WORLD: a body's name or role from the bundle, else from {@code era/bodies.json} (its name; "Founded
      * on ..." for its role), so a body with no text of its own still reads
      */
-    private static String bodyText(String prefix, String body) {
+    static String bodyText(String prefix, String body, LocalDate today) {
+        com.rndmodgames.futtoboru.system.data.LivingHistoryData data = com.rndmodgames.futtoboru.engine.era.Meetings
+                .data();
+        com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body dated = data.body(body);
+        if (dated != null && today != null) {
+            if (BODY_KEY.equals(prefix) && !dated.name().equals(data.nameOn(body, today))) {
+                return data.nameOn(body, today); // FIX-ARGREV-02: the name of the day (the AAFL is the AFA from 1934)
+            }
+            // once its authority's amateur rule has lapsed, the body's open-era role text (when it has one)
+            String open = text(prefix + body + ROLE_OPEN);
+            if (ROLE_KEY.equals(prefix) && dated.authority() != null && !open.equals(prefix + body + ROLE_OPEN)
+                    && !com.rndmodgames.futtoboru.engine.era.Amateurism.strictBody(dated.authority(), today)) {
+                return open;
+            }
+        }
         String value = text(prefix + body);
         if (!value.equals(prefix + body)) {
             return value;

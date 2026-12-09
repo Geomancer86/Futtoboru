@@ -115,7 +115,11 @@ public final class RulesOfGame {
         WorldMode mode = WorldOptions.worldMode(game);
         Map<String, LocalDate> dates = EraSchedule.dates(game);
         Map<String, EraSchedule.Entry> ledger = EraSchedule.ledger(game);
+        String country = com.rndmodgames.futtoboru.engine.country.CountryContext.home(game);
         for (EraProfile.Event e : era.events()) {
+            if (!appliesTo(e, country)) {
+                continue;
+            }
             String a = e.activation();
             boolean rule = "V".equals(a) || "T".equals(a) || "S".equals(a);
             if (!rule || ("S".equals(a) && !dates.containsKey(e.id()))) {
@@ -131,6 +135,26 @@ public final class RulesOfGame {
         out.sort(Comparator.comparing((Row r) -> r.state() == State.PENDING || r.state() == State.NEVER)
                 .thenComparing(r -> r.date() == null ? LocalDate.MAX : r.date()).thenComparing(Row::eventId));
         return out;
+    }
+
+    /**
+     * FIX-ARGREV-02: whether {@code e} belongs to the career country's rule book. An event scoped to countries must
+     * name it; one scoped only to competitions needs a competition of that country; an unscoped event (the
+     * International Board's laws) is global. An unknown country (null) filters nothing.
+     */
+    public static boolean appliesTo(EraProfile.Event e, String country) {
+        if (country == null) {
+            return true;
+        }
+        if (!e.countries().isEmpty()) {
+            return e.countries().contains(country);
+        }
+        for (String c : e.competitions()) {
+            if (country.equals(EraRules.competitionScope(c)[0])) {
+                return true;
+            }
+        }
+        return e.competitions().isEmpty();
     }
 
     /** a rule the schedule does not hold: its sourced date (Historical, and any rule before the career) */
