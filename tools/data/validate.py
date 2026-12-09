@@ -1136,7 +1136,9 @@ SPECS.update({
                            "date": ("date", False),
                            # CONT-06: a REGIONAL edge's country; an INVITATION edge's city list (the Fairs Cup)
                            "country": ("ref:country", False), "cities": ("list:qualification_city", False),
-                           "league": ("ref:competition", False)},
+                           "league": ("ref:competition", False),
+                           # ARG67-01b: a LEAGUE_PLACE edge's places taken in each section (zone) of the table
+                           "perSection": ("bool", False)},
     "qualification_city": {"id": ("str", True), "name": ("str", False), "clubs": ("refs?:club", True),
                            "notes": ("str", False)},
 })
@@ -1789,6 +1791,8 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(f"{where}.round", f"`{rnd}` is not a round (Q1.., 1.., QF, SF, F)")
         if rec.get("fill") and src != "LEAGUE_PLACE":
             rep.error(f"{where}.fill", "`fill` is a `LEAGUE_PLACE` edge's")
+        if rec.get("perSection") and (src != "LEAGUE_PLACE" or rec.get("fill")):
+            rep.error(f"{where}.perSection", "`perSection` is a `LEAGUE_PLACE` edge's, without `fill`")
 
 
 def check_pyramid_bodies(pyramids, authority_ids: set, rep: Report):

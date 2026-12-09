@@ -771,7 +771,9 @@ public final class ForeignLeagues {
      * Metropolitano's next four (placeholder: no interior club is in the game yet).
      */
     public record Split(int from, String first, String second, int secondClubs, Opening firstOpening,
-            Opening secondOpening) {
+            Opening secondOpening, int firstZones, String finalGroundClub) {
+        // ARG67-01b: firstZones = the first tournament's zones (1: one table); finalGroundClub = the club data id whose
+        // ground hosts its final (null: the best non-finalist's)
 
         /**
          * One tournament's printed opening: its default day and the dated days of the years that print one.

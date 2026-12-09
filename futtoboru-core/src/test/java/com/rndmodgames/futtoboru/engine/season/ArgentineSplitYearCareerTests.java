@@ -257,7 +257,8 @@ class ArgentineSplitYearCareerTests extends BaseTest {
         for (int year : years.keySet()) {
             List<Long> clubs = ArgentineSplitYear.nacionalOf(game, year).getParticipantClubsIds();
             List<Long> primera = new ArrayList<>();
-            for (String dataId : ArgentineSplitYear.INTERIOR.get(year)) {
+            for (String dataId : ArgentineSplitYear.nacionalRule(ArgentineSplitYear.nacionalId(year), year)
+                    .edges(com.rndmodgames.futtoboru.engine.cup.Qualification.INVITATION).get(0).clubs()) {
                 Club c = db.getClubByDataId(dataId);
                 assertNotNull(c, dataId + " is in the world");
                 assertNotNull(game.getClubById(c.getId()), dataId + " is in the save");

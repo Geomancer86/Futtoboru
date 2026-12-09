@@ -399,5 +399,8 @@ final class CompetitionsV2Checks {
         if (nonEmpty(v, "fill") && !"LEAGUE_PLACE".equals(src)) {
             report.error(where + ".fill", "`fill` is a `LEAGUE_PLACE` edge's");
         }
+        if (nonEmpty(v, "perSection") && (!"LEAGUE_PLACE".equals(src) || nonEmpty(v, "fill"))) {
+            report.error(where + ".perSection", "`perSection` is a `LEAGUE_PLACE` edge's, without `fill`");
+        }
     }
 }

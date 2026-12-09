@@ -31,5 +31,328 @@
     ],
     "confidence": "medium",
     "notes": "CONT-16a (CONTINENTAL_CUPS 3.1): the holders and Argentina's two places, read in the feeding season (ContinentalSeasonKeys: Argentina 1965 into the Libertadores 1966). The other countries' entrants are the edition's staged `entries` until their leagues are competitions of the game (WORLD_1965)."
+  },
+  {
+    "to": "argentine-nacional",
+    "from": "1967",
+    "until": "1967",
+    "count": 16,
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "perSection": true,
+        "places": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fallback": "NONE",
+        "notes": "the first six of each Metropolitano zone, zone 1 first (12 places)"
+      },
+      {
+        "source": "INVITATION",
+        "clubs": [
+          "club-atletico-central-cordoba-santiago-del-estero",
+          "chaco-for-ever",
+          "san-lorenzo-mar-del-plata-1965",
+          "club-atletico-san-martin-mendoza"
+        ],
+        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the interior clubs the year's page prints, in its order"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "an interior club missing from the world gives its place to the Metropolitano's next best (merged zone tables; placeholder, D30)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "confidence": "medium",
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1967's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 12 directly affiliated clubs via the Metropolitano 1967 + 4 'que clasificaron por medio del Torneo Regional 1967' (RP-ARG65REG, two reads agree): Central Cordoba (Santiago del Estero), Chaco For Ever, San Lorenzo (Mar del Plata), San Martin (Mendoza)."
+  },
+  {
+    "to": "argentine-nacional",
+    "from": "1968",
+    "until": "1968",
+    "count": 16,
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "perSection": true,
+        "places": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fallback": "NONE",
+        "notes": "the first six of each Metropolitano zone, zone 1 first (12 places)"
+      },
+      {
+        "source": "INVITATION",
+        "clubs": [
+          "club-atletico-belgrano",
+          "club-huracan-ingeniero-white",
+          "club-sportivo-independiente-rivadavia",
+          "club-atletico-san-martin-tucuman"
+        ],
+        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the interior clubs the year's page prints, in its order"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "an interior club missing from the world gives its place to the Metropolitano's next best (merged zone tables; placeholder, D30)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "confidence": "low",
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1968's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 12 of the Metropolitano + 4 from the Torneo Regional 1968 (es Wikipedia; RP-ARG65REG one read, matches)."
+  },
+  {
+    "to": "argentine-nacional",
+    "from": "1969",
+    "until": "1969",
+    "count": 18,
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "perSection": true,
+        "places": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fallback": "NONE",
+        "notes": "the first six of each Metropolitano zone, zone 1 first (12 places)"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "places": [
+          1
+        ],
+        "fallback": "NEXT_PLACE",
+        "notes": "1969: a 13th Metropolitano place, the best club of the merged zone tables not yet in"
+      },
+      {
+        "source": "INVITATION",
+        "clubs": [
+          "club-sportivo-desamparados",
+          "san-lorenzo-mar-del-plata-1965",
+          "club-atletico-san-martin-tucuman",
+          "club-atletico-san-martin-mendoza",
+          "talleres-cordoba"
+        ],
+        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the interior clubs the year's page prints, in its order"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "an interior club missing from the world gives its place to the Metropolitano's next best (merged zone tables; placeholder, D30)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+    ],
+    "confidence": "low",
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1969's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. '13 clasificados en el Metropolitano y 5 a traves del Torneo Regional 1969' (es Wikipedia; RP-ARG65REG one read, matches)."
+  },
+  {
+    "to": "argentine-nacional",
+    "from": "1970",
+    "until": "1970",
+    "count": 16,
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "perSection": true,
+        "places": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fallback": "NONE",
+        "notes": "the first six of each Metropolitano zone, zone 1 first (12 places)"
+      },
+      {
+        "source": "INVITATION",
+        "clubs": [
+          "gimnasia-y-esgrima-de-mendoza",
+          "kimberley-mar-del-plata",
+          "club-atletico-san-martin-tucuman",
+          "talleres-cordoba"
+        ],
+        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the interior clubs the year's page prints, in its order"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "an interior club missing from the world gives its place to the Metropolitano's next best (merged zone tables; placeholder, D30)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+    ],
+    "confidence": "placeholder",
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1970's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code (the 4 plazas fijas). Research candidates (one read): Torneo Regional 1970 qualifiers Gimnasia y Esgrima (Jujuy), San Martin (San Juan); plazas fijas Gimnasia y Esgrima (Mendoza), Kimberley (Mar del Plata), San Martin (Tucuman), Talleres (Cordoba). The 1970 format (zones of 10-14, knock-out) is not modelled."
+  },
+  {
+    "to": "argentine-nacional",
+    "from": "1971",
+    "until": "1971",
+    "count": 16,
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "perSection": true,
+        "places": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fallback": "NONE",
+        "notes": "the first six of each Metropolitano zone, zone 1 first (12 places)"
+      },
+      {
+        "source": "INVITATION",
+        "clubs": [
+          "club-atletico-belgrano",
+          "gimnasia-y-esgrima-de-mendoza",
+          "kimberley-mar-del-plata",
+          "club-atletico-san-martin-tucuman"
+        ],
+        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the interior clubs the year's page prints, in its order"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "an interior club missing from the world gives its place to the Metropolitano's next best (merged zone tables; placeholder, D30)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+    ],
+    "confidence": "placeholder",
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1971's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code (the 4 plazas fijas). Research candidates (one read): plazas fijas Belgrano, Gimnasia y Esgrima (Mendoza), Kimberley, San Martin (Tucuman); Torneo Regional 1971 group winners Guarani Antonio Franco, Don Orione, San Martin (Mendoza), Central Cordoba (Santiago del Estero), Juventud Antoniana, Huracan (Comodoro Rivadavia), Huracan (Ingeniero White)."
+  },
+  {
+    "to": "argentine-nacional",
+    "from": "1972",
+    "until": "1972",
+    "count": 16,
+    "closed": true,
+    "edges": [
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "perSection": true,
+        "places": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fallback": "NONE",
+        "notes": "the first six of each Metropolitano zone, zone 1 first (12 places)"
+      },
+      {
+        "source": "INVITATION",
+        "clubs": [
+          "club-atletico-belgrano",
+          "san-lorenzo-mar-del-plata-1965",
+          "club-atletico-san-martin-tucuman",
+          "club-atletico-san-martin-mendoza"
+        ],
+        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the interior clubs the year's page prints, in its order"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "places": [
+          1
+        ],
+        "fill": true,
+        "notes": "an interior club missing from the world gives its place to the Metropolitano's next best (merged zone tables; placeholder, D30)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "confidence": "placeholder",
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1972's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code; research disagrees with this list. Research candidates (one read): Torneo Regional 1972 qualifiers Desamparados (San Juan), Bartolome Mitre (Posadas), Independiente (Trelew), Gimnasia y Esgrima (Mendoza, via the repechaje); plazas fijas not printed for 1972."
   }
 ]

@@ -163,6 +163,21 @@ def test_qualification_graph_fields(pack):
     assert "`fill` is a `LEAGUE_PLACE` edge's" in out
 
 
+def test_per_section_league_place_edge(pack):
+    """ARG67-01b: `perSection` (places in each zone) validates on a LEAGUE_PLACE edge; elsewhere, or with `fill`,
+    it is refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q["edges"] = [{"source": "LEAGUE_PLACE", "pyramid": "england-fl", "level": 1, "places": [1, 2, 3],
+                   "perSection": True}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "HOLDER", "perSection": True},
+                  {"source": "LEAGUE_PLACE", "pyramid": "england-fl", "level": 1, "places": [1], "fill": True,
+                   "perSection": True}]
+    write(pack, qualification=q)
+    assert errors(pack).count("`perSection` is a `LEAGUE_PLACE` edge's, without `fill`") == 2
+
+
 def test_continental_entry_edges(pack):
     """CONT-05: CHAMPION / RUNNER_UP / WINNER_OF / WITHDRAWAL edges validate, a continental id is a valid `to` and
     `excludeIfIn`; each malformed edge is refused."""

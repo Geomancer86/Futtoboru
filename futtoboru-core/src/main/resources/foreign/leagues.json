@@ -24,6 +24,12 @@
       "from": 1967,
       "first": {
         "id": "argentine-metropolitano",
+        "zones": 2,
+        "finalGroundClub": "san-lorenzo-de-almagro",
+        "formatSources": [
+          "RSSSF arg67 (two zones of 11, interzonal round)",
+          "es.wikipedia.org Campeonato Metropolitano 1967 (Argentina): final 6 August 1967 at El Gasometro (San Lorenzo)"
+        ],
         "opening": "03-03",
         "openings": [
           {

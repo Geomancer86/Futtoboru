@@ -261,7 +261,8 @@ public final class ForeignLeagueManifest {
         JsonValue f = b.get("first");
         JsonValue s = b.get("second");
         return new ForeignLeagues.Split(b.getInt("from"), f.getString("id"), s.getString("id"),
-                b.getInt("secondClubs", 0), opening(f), opening(s));
+                b.getInt("secondClubs", 0), opening(f), opening(s), f.getInt("zones", 1),
+                f.getString("finalGroundClub", null));
     }
 
     private static ForeignLeagues.Split.Opening opening(JsonValue t) {

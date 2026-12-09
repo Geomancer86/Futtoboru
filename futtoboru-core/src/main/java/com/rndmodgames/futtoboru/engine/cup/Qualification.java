@@ -96,10 +96,21 @@ public final class Qualification {
      * edge's own day (null: the record's). ER66-03: {@code league} on a {@code CUP_WINNER} edge is the league whose
      * clubs may take the place (the League Cup's Fairs place is for a Division 1 club): a winner outside its table
      * passes the place to the best free club of that table, and the pick carries {@link #PASSED_ON} as its fallback.
+     * ARG67-01b: {@code perSection} on a {@code LEAGUE_PLACE} edge takes its places in each section (zone) of the
+     * table in turn ({@link Outcomes#sections}), the first section first (the Metropolitano's six of each zone).
      */
     public record Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
             List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
-            String fallback, MonthDay qualificationDay, String country, List<City> cities, String league) {
+            String fallback, MonthDay qualificationDay, String country, List<City> cities, String league,
+            boolean perSection) {
+
+        /** An edge read in one table (every source before ARG67-01b). */
+        public Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
+                List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
+                String fallback, MonthDay qualificationDay, String country, List<City> cities, String league) {
+            this(source, competition, pyramid, level, topFlights, places, fill, stage, count, clubs, round, fallback,
+                    qualificationDay, country, cities, league, false);
+        }
 
         /** An edge with no country and no city list (every source before CONT-06). */
         public Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
@@ -191,6 +202,14 @@ public final class Qualification {
          */
         default List<Long> topFlight(String country, LocalDate by) {
             return List.of();
+        }
+
+        /**
+         * ARG67-01b: a league's last table by section (its zones), each top first, in section order ({@code perSection}
+         * edges); by default one section, the whole {@link #table}.
+         */
+        default List<List<Long>> sections(String competition, LocalDate by) {
+            return List.of(table(competition, by));
         }
     }
 
@@ -378,7 +397,7 @@ public final class Qualification {
     private static Edge passedOnCopy(Edge e) {
         return new Edge(e.source(), e.competition(), e.pyramid(), e.level(), e.topFlights(), e.places(), e.fill(),
                 e.stage(), e.count(), e.clubs(), e.round(), PASSED_ON, e.qualificationDay(), e.country(), e.cities(),
-                e.league());
+                e.league(), e.perSection());
     }
 
     /**
@@ -450,8 +469,25 @@ public final class Qualification {
         if (e.topFlights() || places == null || places.isEmpty()) {
             return List.of();
         }
+        if (e.perSection() && e.pyramid() == null && !e.fill()) { // ARG67-01b: the places of each zone in turn
+            List<Long> out = new ArrayList<>();
+            for (List<Long> section : world.sections(e.competition(), by)) {
+                for (Long c : places(e, places, section, free, withdrawn, walk, room)) {
+                    if (!out.contains(c)) {
+                        out.add(c);
+                    }
+                }
+            }
+            return out;
+        }
         List<Long> table = e.pyramid() != null ? world.table(e.pyramid(), e.level() != null ? e.level() : 1, by)
                 : world.table(e.competition(), by);
+        return places(e, places, table, free, withdrawn, walk, room);
+    }
+
+    /** One table's clubs at a {@code LEAGUE_PLACE} edge's places, as the method above describes. */
+    private static List<Long> places(Edge e, List<Integer> places, List<Long> table, Predicate<Long> free,
+            Set<Long> withdrawn, boolean walk, int room) {
         List<Long> out = new ArrayList<>();
         int first = Integer.MAX_VALUE;
         for (Integer p : places) {
@@ -509,6 +545,20 @@ public final class Qualification {
         return found;
     }
 
+    /**
+     * ARG67-01b: the target's earliest record (the first season its graph covers), or null; a season with no record
+     * of its own reads it.
+     */
+    public static Rule first(String to) {
+        Rule found = null;
+        for (Rule r : to != null ? rules() : List.<Rule>of()) {
+            if (to.equals(r.to()) && (found == null || r.from() < found.from())) {
+                found = r;
+            }
+        }
+        return found;
+    }
+
     /** Parses one record. */
     public static Rule parse(JsonValue v) {
         return parse(v::get);
@@ -543,7 +593,8 @@ public final class Qualification {
                 e.getBoolean("fill", false), e.getString("stage", null),
                 count != null && count.isNumber() ? count.asInt() : null, strings(e.get("clubs")),
                 e.getString("round", null), e.getString("fallback", null),
-                monthDay(e.getString("qualificationDay", null)), e.getString("country", null), cities(e.get("cities")), e.getString("league", null));
+                monthDay(e.getString("qualificationDay", null)), e.getString("country", null), cities(e.get("cities")),
+                e.getString("league", null), e.getBoolean("perSection", false));
     }
 
     /** CONT-06: an edge's city list ({@code [{id, clubs}]}), empty when absent. */
