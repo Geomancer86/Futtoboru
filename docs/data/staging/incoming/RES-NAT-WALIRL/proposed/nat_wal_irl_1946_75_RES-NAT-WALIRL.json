@@ -83,7 +83,7 @@
     "id": "nat-wal-009",
     "country": "Wales",
     "field": "body name",
-    "value": "Football Association of Wales (FAW); Welsh Cymdeithas Bêl-droed Cymru. Name by date not found",
+    "value": "Football Association of Wales (FAW); Welsh Cymdeithas BÃªl-droed Cymru. Name by date not found",
     "date_or_span": "as printed, undated",
     "quote": "Football Association of Wales, abbreviated as FAW",
     "source": "https://en.wikipedia.org/wiki/Wales_national_football_team",
@@ -215,7 +215,7 @@
     "field": "manager",
     "value": "Liam Tuohy; first game 10 Oct 1971, last 19 May 1973, eleven games; job paid 500 pounds a year",
     "date_or_span": "1971-10-10 to 1973-05-19",
-    "quote": "financial pressures forced him to give up the Ireland job which only paid £500 a year",
+    "quote": "financial pressures forced him to give up the Ireland job which only paid Â£500 a year",
     "source": "https://en.wikipedia.org/wiki/Liam_Tuohy_(footballer)",
     "verified": false
   },
