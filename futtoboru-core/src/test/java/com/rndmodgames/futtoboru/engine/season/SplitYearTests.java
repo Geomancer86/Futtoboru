@@ -257,12 +257,16 @@ class SplitYearTests {
                     "club-sportivo-independiente-rivadavia", "club-atletico-san-martin-tucuman"),
             1969, List.of("club-sportivo-desamparados", "san-lorenzo-mar-del-plata-1965",
                     "club-atletico-san-martin-tucuman", "club-atletico-san-martin-mendoza", "talleres-cordoba"),
+            // ARG67-NAC-DATA: 1970-72 are the verified entrants (plazas fijas, then the Torneo Regional's), RP-ARG65REG2
             1970, List.of("gimnasia-y-esgrima-de-mendoza", "kimberley-mar-del-plata", "club-atletico-san-martin-tucuman",
-                    "talleres-cordoba"),
+                    "talleres-cordoba", "gimnasia-y-esgrima-de-jujuy", "club-atletico-san-martin-san-juan"),
             1971, List.of("club-atletico-belgrano", "gimnasia-y-esgrima-de-mendoza", "kimberley-mar-del-plata",
-                    "club-atletico-san-martin-tucuman"),
+                    "club-atletico-san-martin-tucuman", "guarani-antonio-franco-posadas", "don-orione-barranqueras",
+                    "club-atletico-san-martin-mendoza", "club-atletico-central-cordoba-santiago-del-estero",
+                    "juventud-antoniana-salta", "huracan-comodoro-rivadavia", "club-huracan-ingeniero-white"),
             1972, List.of("club-atletico-belgrano", "san-lorenzo-mar-del-plata-1965", "club-atletico-san-martin-tucuman",
-                    "club-atletico-san-martin-mendoza"));
+                    "club-atletico-san-martin-mendoza", "club-sportivo-desamparados", "bartolome-mitre-posadas",
+                    "independiente-trelew", "gimnasia-y-esgrima-de-mendoza"));
 
     /** ARG67-01b: each shipped row gives the same clubs in the same order as the old Java (seeded runs keep their order) */
     @Test
@@ -290,7 +294,8 @@ class SplitYearTests {
             Qualification.Rule row = rows.get(year);
             assertTrue(row != null, "a row for " + year);
             assertEquals(old, row.edges(Qualification.INVITATION).get(0).clubs(), year + " interior clubs");
-            int metroPlaces = year == 1969 ? 13 : 12;
+            // ARG67-NAC-DATA: 1969 13, 1970 12 + the Petit's two, 1971 17, 1972 18 (placeholder stand-ins until ARG67-14)
+            int metroPlaces = Map.of(1969, 13, 1970, 14, 1971, 17, 1972, 18).getOrDefault(year, 12);
             // every interior club in the world, then one missing (its place to the Metropolitano's next best)
             for (int missing = -1; missing < old.size(); missing += old.size()) {
                 Map<String, Long> world = new HashMap<>();
@@ -308,6 +313,28 @@ class SplitYearTests {
         }
         assertEquals(18, SplitYear.nacionalClubs(metro, METRO, rows.get(1969), 1969, 16, d -> 1L + d.length())
                 .size(), "1969: 13 of the Metropolitano and 5 of the interior");
+    }
+
+    /** ARG67-NAC-DATA: an odd Nacional (23 clubs in 1971-style, 7 small) is a full single round robin with byes */
+    @Test
+    void anOddNacionalIsAFullSingleRoundRobinWithByes() {
+        for (int n : new int[] { 7, 23, 28, 26 }) {
+            List<Long> ids = new ArrayList<>();
+            for (int i = 0; i < n; i++) {
+                ids.add(1000L + i);
+            }
+            List<List<long[]>> days = CupGroups.matchdays(new CupSection(1, ids, 1, 1));
+            java.util.Set<String> pairs = new java.util.HashSet<>();
+            for (List<long[]> day : days) {
+                java.util.Set<Long> today = new java.util.HashSet<>();
+                for (long[] f : day) {
+                    assertTrue(today.add(f[0]) && today.add(f[1]), n + " clubs: a club twice on one day");
+                    assertTrue(pairs.add(Math.min(f[0], f[1]) + "-" + Math.max(f[0], f[1])), n + " clubs: a pair twice");
+                }
+            }
+            assertEquals(n * (n - 1) / 2, pairs.size(), n + " clubs: every pair meets once");
+            assertEquals(n % 2 == 1 ? n : n - 1, days.size(), n + " clubs: rounds");
+        }
     }
 
     /** ARG67-01b: with no rule at all the Nacional is the merged table's top (QualificationTests: no row, first row) */
