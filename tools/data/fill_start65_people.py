@@ -55,7 +55,9 @@ NO_MANAGER = {"east-stirlingshire": "the club had no manager until 1966",
               "queens-park": "the club appointed no head coach until 1975-76"}
 # SCOT65-DATA: two different men printed in post around the start, none decided (MGR-DECIDED): the post stays a generated
 # placeholder and every row is recorded on it (`heldBackRows`)
-UNSET_MANAGERS = {"albion-rovers": "Willie Telfer 1962-65 and Bobby Flavell 1965-66 are both printed at 1965"}
+UNSET_MANAGERS = {"albion-rovers": "Willie Telfer 1962-65 and Bobby Flavell 1965-66 are both printed at 1965",
+                  "third-lanark": "Bobby Evans 1964-65 does not cover 1965-66 and Bill Hiddleston 1965-66 has no printed start day",
+                  "queen-of-the-south": "Bobby Shearer 1965-66 (part-year): no start month printed, so not shown in post on 21 Aug 1965"}
 # SCOT65-DATA: a chairman row kept as a NOTE only (no term printed, he is also the manager): club -> why
 NOTE_ONLY_CHAIRMEN = {"third-lanark": "Bill Hiddleston is called club chairman in the 1960s but no term is printed (RP-SCOT65)"}
 MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_name) if m}

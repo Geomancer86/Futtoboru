@@ -3322,15 +3322,32 @@
   {
     "club": "queen-of-the-south",
     "country": "scotland",
-    "manager": "bobby-shearer-1909",
+    "manager": "bob-murdoch-1909",
     "managerSource": {
-      "kind": "sourced",
-      "from": "1965",
-      "to": "1966",
+      "kind": "generated",
+      "confidence": "placeholder",
       "sources": [
-        "https://en.wikipedia.org/wiki/Queen_of_the_South_F.C."
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
       ],
-      "confidence": "single-source"
+      "heldBackRows": [
+        {
+          "name": "Bobby Shearer (P/C)",
+          "from": "1965",
+          "to": "1966",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Queen_of_the_South_F.C."
+          ]
+        },
+        {
+          "name": "Bobby Shearer",
+          "from": "1965",
+          "to": "1966",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Queen_of_the_South_F.C."
+          ]
+        }
+      ],
+      "unset": "Bobby Shearer 1965-66 (part-year): no start month printed, so not shown in post on 21 Aug 1965"
     },
     "chairman": "jimmy-mackenzie-1907",
     "chairmanSource": {
@@ -3655,16 +3672,32 @@
   {
     "club": "third-lanark",
     "country": "scotland",
-    "manager": "bobby-evans-1913",
+    "manager": "george-baird-1913",
     "managerSource": {
-      "kind": "sourced",
-      "from": "1964",
-      "to": "1965",
+      "kind": "generated",
+      "confidence": "placeholder",
       "sources": [
-        "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
       ],
-      "confidence": "single-source",
-      "ambiguity": "printed dates do not decide who was in post on 21 Aug 1965 (Bobby Evans (1964 to 1965), Bill Hiddleston (1965 to 1966)); first row kept"
+      "heldBackRows": [
+        {
+          "name": "Bill Hiddleston",
+          "from": "1965",
+          "to": "1966",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
+          ]
+        },
+        {
+          "name": "Bobby Evans",
+          "from": "1964",
+          "to": "1965",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
+          ]
+        }
+      ],
+      "unset": "Bobby Evans 1964-65 does not cover 1965-66 and Bill Hiddleston 1965-66 has no printed start day"
     },
     "chairman": "willie-nibloe-1908",
     "chairmanSource": {

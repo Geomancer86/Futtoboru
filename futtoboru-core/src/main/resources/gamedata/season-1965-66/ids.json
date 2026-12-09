@@ -9,7 +9,7 @@
       739999
     ]
   ],
-  "next": 868975,
+  "next": 868977,
   "ids": {
     "continent": {},
     "country": {},
@@ -8938,7 +8938,9 @@
       "ted-buller-1899": 868962,
       "clifford-coombs-1905": 868965,
       "norman-smith-1899": 868966,
-      "archie-liddell-1927": 868974
+      "archie-liddell-1927": 868974,
+      "bob-murdoch-1909": 868975,
+      "george-baird-1913": 868976
     },
     "region": {},
     "season": {
@@ -9352,6 +9354,7 @@
       "bobby-darling-1946",
       "bobby-duncan-1943",
       "bobby-evans-1910",
+      "bobby-evans-1913",
       "bobby-evans-1944",
       "bobby-ewing-1938",
       "bobby-fowler-1939",
@@ -9382,6 +9385,7 @@
       "bobby-quinn-1947",
       "bobby-robb-1942",
       "bobby-sewell-1933",
+      "bobby-shearer-1909",
       "bobby-shearer-1928",
       "bobby-sjoberg-1945",
       "bobby-trollope-1941",

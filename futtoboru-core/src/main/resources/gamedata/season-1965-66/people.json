@@ -5128,6 +5128,19 @@
     "notes": "Generated filler for berwick-rangers 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's scotland pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 5.5 (START65-02)."
   },
   {
+    "id": "bob-murdoch-1909",
+    "firstName": "Bob",
+    "lastName": "Murdoch",
+    "born": "1909",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of queen-of-the-south 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "bob-shankly-1918",
     "firstName": "Bob",
     "lastName": "Shankly",
@@ -5519,18 +5532,6 @@
       "docs/data/staging/proposed/squads_1965-66_RP-H08.json"
     ],
     "notes": "SQ6566-DATA (RP-H08): 'Bobby Duncan' named for stirling-albion-fc in 1965-66. Evidence: named in the stirling-albion-fc line-up on londonhearts in: 1966-04-23. no birth printed on the line-up pages: year 1865 is the staging placeholder (the pack build renames the id and generates a placeholder date, FOLD65, D30). {SQ6566 stirling-albion-fc Bobby Duncan} FOLD65: no source prints his birth; date generated for 1965-66 (placeholder, D30), id renamed from the staging placeholder bobby-duncan-1865."
-  },
-  {
-    "id": "bobby-evans-1913",
-    "firstName": "Bobby",
-    "lastName": "Evans",
-    "born": "1913",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
-    ],
-    "notes": "Manager of third-lanark at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Third_Lanark_A.C. ('Bobby Evans', 1964 to 1965); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1913: placeholder (D30)."
   },
   {
     "id": "bobby-fairfax-1947",
@@ -6205,18 +6206,6 @@
       "tools/data/fill_start65_squads.py (generated placeholder, D30)"
     ],
     "notes": "Generated filler for southport-central 1965-66 (START65-03, tools/data/fill_start65_squads.py, D73 Q2 B): not a real man; name from the game's england pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 25.8 (START65-02)."
-  },
-  {
-    "id": "bobby-shearer-1909",
-    "firstName": "Bobby",
-    "lastName": "Shearer",
-    "born": "1909",
-    "country": "scotland",
-    "confidence": "placeholder",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Queen_of_the_South_F.C."
-    ],
-    "notes": "Manager of queen-of-the-south at the 1965-66 start as printed by https://en.wikipedia.org/wiki/Queen_of_the_South_F.C. ('Bobby Shearer', 1965 to 1966); new person by name as printed, never matched to an existing man on name + year (START65-04). Birth year estimated 1909: placeholder (D30)."
   },
   {
     "id": "bobby-sillett-1933",
@@ -14537,6 +14526,19 @@
       "https://www.wikidata.org/wiki/Q721895"
     ],
     "notes": "R-182: birth 1944-08-09, birthplace Belfast from Wikidata Q721895 (exact English label, footballer, a club of the match in his Wikidata club list). Country is the nation of his club or national side (nationality not read)."
+  },
+  {
+    "id": "george-baird-1913",
+    "firstName": "George",
+    "lastName": "Baird",
+    "born": "1913",
+    "country": "scotland",
+    "confidence": "placeholder",
+    "sources": [
+      "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
+    ],
+    "notes": "Generated manager of third-lanark 1965-66 (START65-04, D30): not a real man; no sourced row covers the 1965 start. Name from the scotland pool; birth year estimated.",
+    "generated": true
   },
   {
     "id": "george-best-1946",
