@@ -99,6 +99,13 @@ class ManagerWeekTests extends ScreenHarness {
         world();
         List<ManagerWeek.Line> lines = new ArrayList<>(ManagerWeek.of(game, mine, NOW.toLocalDate(),
                 "Wolverhampton Wanderers and Hornets", 3));
+        // REV65-10: the new lines, long
+        lines.add(new ManagerWeek.Line("engagements", "Engagements ending on 30 Apr 1966 (14): Smith, Jones, Brown, and 11 more",
+                GameScreenId.RETAINED_LIST, false));
+        lines.add(new ManagerWeek.Line("deadline", "Transfer deadline 17 Mar 1966: 7 days left.", GameScreenId.SHORTLIST,
+                false));
+        lines.add(new ManagerWeek.Line("table", "Place 12 of 22 in the Football League First Division. Last five: W D L L W",
+                GameScreenId.LEAGUE_DETAIL, false));
         for (float[] size : new float[][] { { 960, 540, 1 }, { 1280, 720, 1 } }) {
             Stage stage = stage();
             try {

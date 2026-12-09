@@ -3,10 +3,18 @@ package com.rndmodgames.futtoboru.tables.main;
 import java.time.LocalDate;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
+import java.util.Comparator;
 import java.util.List;
+import java.util.Objects;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.PlayerContract;
+import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
+import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.PlayerInjury;
 import com.rndmodgames.futtoboru.data.recruitment.Approach;
@@ -73,7 +81,8 @@ public final class ManagerWeek {
         for (Player p : club.getPlayers()) {
             PlayerInjury i = p != null ? p.getInjury() : null;
             if (i != null && i.getUntil() != null && i.getUntil().toLocalDate().isAfter(today)) {
-                hurt.add(TeamSheets.nameOf(p));
+                long back = ChronoUnit.DAYS.between(today, i.getUntil().toLocalDate());
+                hurt.add(LanguageModLoader.format(KEY + "back", TeamSheets.nameOf(p), String.valueOf(back)));
             }
         }
         if (!hurt.isEmpty()) {
@@ -82,6 +91,9 @@ public final class ManagerWeek {
                     String.join(", ", hurt.subList(0, Math.min(3, hurt.size()))), more), GameScreenId.MAIN_SQUAD,
                     false));
         }
+        addEngagements(out, game, club, today);
+        addDeadline(out, game, club, today);
+        addTable(out, game, club);
         int requests = UnrestRequests.open(game, club).size();
         if (requests > 0) {
             out.add(new Line("request", LanguageModLoader.format(KEY + (requests == 1 ? "request_one" : "request_many"),
@@ -103,6 +115,77 @@ public final class ManagerWeek {
                     board.getAskReplyBy() != null && !board.getAskReplyBy().isAfter(today)));
         }
         return out;
+    }
+
+    /** REV65-10: placeholder (D30) length of the notice window before the season's end, in days */
+    static final int NOTICE_DAYS = 42;
+
+    /** REV65-10: men whose engagement ends with this season, once the season's end is within the notice window */
+    private static void addEngagements(List<Line> out, SaveGame game, Club club, LocalDate today) {
+        int season = ContractCalendar.seasonOf(club, today);
+        LocalDate end = ContractCalendar.seasonEnd(club, season).toLocalDate();
+        long left = ChronoUnit.DAYS.between(today, end);
+        if (left < 0 || left > NOTICE_DAYS) {
+            return;
+        }
+        List<String> names = new ArrayList<>();
+        for (PlayerContract c : ContractManager.endingOf(club, season)) {
+            Player p = c.getPlayerId() != null ? Registrations.findMan(game, c.getPlayerId()) : null;
+            if (p != null) {
+                names.add(TeamSheets.nameOf(p));
+            }
+        }
+        if (!names.isEmpty()) {
+            String more = names.size() > 3 ? LanguageModLoader.format(KEY + "and_more", String.valueOf(names.size() - 3)) : "";
+            out.add(new Line("engagements", LanguageModLoader.format(KEY + "engagements", String.valueOf(names.size()),
+                    GameFormat.mediumDate(end), String.join(", ", names.subList(0, Math.min(3, names.size()))), more),
+                    GameScreenId.RETAINED_LIST, left <= 7));
+        }
+    }
+
+    /** REV65-10: the league's transfer deadline while it lies ahead (no line where the data has none) */
+    private static void addDeadline(List<Line> out, SaveGame game, Club club, LocalDate today) {
+        LocalDate d = TransferDeadline.deadlineFor(game, club, today);
+        if (d == null || today.isAfter(d)) {
+            return;
+        }
+        long days = ChronoUnit.DAYS.between(today, d);
+        out.add(new Line("deadline", LanguageModLoader.format(KEY + (days == 0 ? "deadline_today" : "deadline"),
+                GameFormat.mediumDate(d), String.valueOf(days)), GameScreenId.SHORTLIST, days <= 1));
+    }
+
+    /** REV65-10: the table place and the last five results as W/D/L */
+    private static void addTable(List<Line> out, SaveGame game, Club club) {
+        HomeDashboard.LeaguePosition pos = HomeDashboard.leaguePosition(game, club);
+        if (pos == null) {
+            return;
+        }
+        String form = form(club, 5);
+        out.add(new Line("table", LanguageModLoader.format(KEY + (form.isEmpty() ? "table" : "table_form"),
+                String.valueOf(pos.position()), String.valueOf(pos.clubs()), pos.league(), form),
+                GameScreenId.LEAGUE_DETAIL, false));
+    }
+
+    /** the club's last {@code n} played results, oldest first, as "W D L" */
+    static String form(Club club, int n) {
+        List<Match> played = new ArrayList<>();
+        for (List<Match> list : List.of(club.getPlayedMatches() != null ? club.getPlayedMatches() : List.<Match>of(),
+                club.getScheduledMatches() != null ? club.getScheduledMatches() : List.<Match>of())) {
+            for (Match m : list) {
+                if (m != null && Boolean.TRUE.equals(m.getIsPlayed()) && m.getMatchDateTime() != null
+                        && m.getHomeGoals() != null && m.getAwayGoals() != null && !played.contains(m)) {
+                    played.add(m);
+                }
+            }
+        }
+        played.sort(Comparator.comparing(Match::getMatchDateTime));
+        StringBuilder sb = new StringBuilder();
+        for (Match m : played.subList(Math.max(0, played.size() - n), played.size())) {
+            boolean home = Objects.equals(club.getId(), m.getHomeClubId());
+            int d = home ? m.getHomeGoals() - m.getAwayGoals() : m.getAwayGoals() - m.getHomeGoals();
+            sb.append(sb.length() > 0 ? " " : "").append(d > 0 ? "W" : d == 0 ? "D" : "L");
+        }
+        return sb.toString();
     }
 
     /** the newest chief-scout report the club has not deleted, or null */
