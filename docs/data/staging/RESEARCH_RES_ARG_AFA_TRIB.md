@@ -32,3 +32,8 @@ Not printed in any year PDF (no presidente/secretario/tesorero/interventor/Ongan
 - Dates of decisions are not printed (only match fecha dates). Page headers give a fecha date that may cover only the first match listed on the page (1969 p.79, 1970 p.75): kept as page header.
 - Tournament names are not printed on several case pages; given as printed.
 - Not tried: es Wikipedia season pages, RSSSF, Spanish press (no URL known to be live; earlier guessed season pages were dead).
+
+## Fold (RES-ARG-AFA-TRIB, 2026-12-09)
+- `incoming/RES-ARG-AFA-TRIB/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/afa_tribunal_1965_72_RES-ARG-AFA-TRIB.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
