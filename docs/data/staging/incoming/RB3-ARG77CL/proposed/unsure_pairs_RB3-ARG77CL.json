@@ -1,0 +1,14 @@
+{
+ "batch": "RB3-ARG77CL",
+ "pairs": [
+  {"a": "atletico-concepcion-tucuman", "b": "concepcion-futbol-club-tucuman (RB3-ARG73CL)", "question": "Is the 1980 Nacional guest 'Concepcion (Tucuman)' Atletico Concepcion (Banda del Rio Sali) or Concepcion F.C. (Concepcion city, 1927)?", "evidence": "argint80 prints Atletico Concepcion (Tucuman) as Regional group 5 winner (Qualified) and in the qualifiers to the Nacional; arg80 prints only 'Concepcion (Tucuman)' in Nacional group C. Folded to Atletico Concepcion, probable."},
+  {"a": "alianza-juventud-unida-pringles-san-luis", "b": "juventud-unida-universitario-san-luis (RB3-ARG67F)", "question": "Same club? Both are Juventud Unida of San Luis.", "evidence": "RB3-ARG77R printed 'Alianza Juventud Unida-Pringles (San Luis)'; es Wikipedia article 'Club Atletico Juventud Unida Universitario' came up in the search but no page links the 'Alianza' / 'Pringles' form to it. Kept apart."},
+  {"a": "plaza-huincul-neuquen", "b": "petroleros-de-huincul-neuquen (RB3-ARG67F)", "question": "Same club (Plaza Huincul, Neuquen)?", "evidence": "Different printed names, same town; no page read links them."},
+  {"a": "atletico-corrientes", "b": "huracan-corrientes (RB3-ARG67F)", "question": "es Wikipedia (Huracan Corrientes article) says old Huracan merged with Club Atletico Corrientes; is the 1979 Regional 'Atletico Corrientes' that merged club or the pre-merger club?", "evidence": "Merger date not read."},
+  {"a": "union-pampa-alegria-roque-saenz-pena", "b": "defensores-unidos-pampa-alegria (RB3-ARG73CL)", "question": "Same club (Pampa Alegria, Liga Saenzpenense)?", "evidence": "73CL's own pair 1 (Union / Defensores Unidos de Pampa Alegria); unverified."},
+  {"a": "argentino-de-quilmes-rafaela", "b": "argentino-de-quilmes (core 1965 pack)", "question": "A club called Argentino de Quilmes in Rafaela, or an RSSSF error for the Quilmes (Buenos Aires) club?", "evidence": "RSSSF argint80 brackets Rafaela; es Wikipedia 'Club Atletico Argentino de Quilmes' is the Quilmes (Buenos Aires province) club, founded 1 Dec 1899. Kept as its own stub."},
+  {"a": "la-emilia-san-nicolas", "b": "Club Social y Deportivo La Emilia (article)", "question": "1978 Regional entry vs the club article that gives 2 Oct 1981 as the founding of the present institution.", "evidence": "The article also prints a Club Atletico La Emilia founded in 1919 and a 1930 category; the 1978 club may be the earlier one. Founding year left open."},
+  {"a": "huracan-san-rafael", "b": "(RB3-ARG73CL same id)", "question": "Founding 1925 (infobox, category) or 25 Nov 1990 (article lead).", "evidence": "Taken from 73CL as is (1925); a refounding is possible, not stated."},
+  {"a": "los-andes-san-juan", "b": "club-atletico-san-martin-san-juan (1965 pack)", "question": "Los Andes (San Juan), Nacional 1977 guest via Regional: no article found; es Wikipedia search returned only unrelated Los Andes clubs.", "evidence": "Stub."}
+ ]
+}
