@@ -195,6 +195,27 @@ public final class SaveCodec {
      * @param saveName the name the player gave the save (shown in the load list)
      */
     public static void encodeTo(SaveGame game, String saveName, LocalDateTime savedAt, Writer out) {
+        prepare(game);
+        encodePreparedTo(game, saveName, savedAt, out, key -> { });
+    }
+
+    /** FIX-SAVE-HANG-a: the step keys {@link #encodePreparedTo} reports, in order (the progress bar's steps) */
+    public static List<String> encodeStepKeys() {
+        List<String> keys = new ArrayList<>();
+        keys.add("save_step_gathering");
+        keys.add("save_step_game");
+        for (Kind<?> kind : KINDS) {
+            keys.add("save_step_" + kind.table);
+        }
+        return keys;
+    }
+
+    /**
+     * FIX-SAVE-HANG-a: the first part of {@link #encodeTo}, the only one that changes the live game (the fill-ups and
+     * the pruning that make save -> load -> save identical). Run on the thread that owns the game (the render thread)
+     * before {@link #encodePreparedTo} goes to a worker, so a screen drawn meanwhile never sees a list change.
+     */
+    public static void prepare(SaveGame game) {
         // FIX-06: the same current-country fill-up the load does (PT-E01), so save -> load -> save is identical
         SaveDefaults.fillCurrentCountry(game.getAllPersons());
         // SAVE-02: old report letters, old replays and thinned attribute snapshots go, on the live game too
@@ -203,6 +224,15 @@ public final class SaveCodec {
         com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(game.getAllClubs(), game.getGameDate());
         // MGR-03b: the same latch and titles the load gives, so save -> load -> save is identical
         com.rndmodgames.futtoboru.engine.club.TopPost.ensure(game);
+    }
+
+    /**
+     * FIX-SAVE-HANG-a: the second part of {@link #encodeTo}, after {@link #prepare}: it reads the game, so it may run on
+     * a save worker while the world is frozen. {@code step} hears each of {@link #encodeStepKeys()} as it begins.
+     */
+    public static void encodePreparedTo(SaveGame game, String saveName, LocalDateTime savedAt, Writer out,
+            java.util.function.Consumer<String> step) {
+        step.accept("save_step_gathering");
         Writing w = collect(game);
         Json json = w.json;
 
@@ -226,10 +256,12 @@ public final class SaveCodec {
         json.writeArrayEnd();
         json.writeValue("savedAt", savedAt.withNano(0).toString());
         writeSummary(json, game, saveName);
+        step.accept("save_step_game");
         json.writeObjectStart("game");
         json.writeFields(game);
         json.writeObjectEnd();
         for (Kind<?> kind : KINDS) {
+            step.accept("save_step_" + kind.table);
             json.writeArrayStart(kind.table);
             for (Object o : w.tables.get(kind).values()) {
                 json.writeObjectStart();
