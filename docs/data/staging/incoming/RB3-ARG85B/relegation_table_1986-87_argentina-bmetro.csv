@@ -1,0 +1,19 @@
+season,pos,club_id,pts_1984,pts_1985,pts_ap1986,pts_1986-87,pts_total,matches_played,average,status,source,average_computed
+1986-87,1,arsenal-de-sarandi,,,,44,44,34,1.294,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,1.2941
+1986-87,2,club-almagro,,,,41,41,34,1.206,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,1.2059
+1986-87,3,club-atletico-san-miguel,,49,16,40,105,94,1.117,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,1.1170
+1986-87,4,estudiantes-buenos-aires,40,45,18,44,147,136,1.081,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,1.0809
+1986-87,5,club-atletico-defensores-de-belgrano,55,46,14,30,145,136,1.066,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,1.0662
+1986-87,6,quilmes-cricket-club,38,47,11,48,144,136,1.056,"check: printed average 1.056, computed 1.0588",SRC:https://www.rsssf.org/tablesa/arg3-87.html,1.0588
+1986-87,7,villa-dalmine,,42,14,43,99,94,1.053,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,1.0532
+1986-87,8,nueva-chicago,46,41,16,40,143,136,1.051,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,1.0515
+1986-87,9,club-deportivo-moron,44,37,19,41,141,136,1.037,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,1.0368
+1986-87,10,club-atletico-atlanta,,47,19,30,96,94,1.021,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,1.0213
+1986-87,11,club-almirante-brown,39,30,17,45,131,136,0.963,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,0.9632
+1986-87,12,deportivo-merlo-ar-unresolved,,,,32,32,34,0.941,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,0.9412
+1986-87,13,all-boys,34,40,15,31,120,136,0.882,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,0.8824
+1986-87,14,club-el-porvenir,35,35,17,31,118,136,0.868,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,0.8676
+1986-87,15,argentino-de-rosario-ar-unresolved,47,34,8,22,111,136,0.816,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,0.8162
+1986-87,16,berazategui-ar-unresolved,,,,26,26,34,0.765,,SRC:https://www.rsssf.org/tablesa/arg3-87.html,0.7647
+1986-87,17,comunicaciones-buenos-aires-1965,,,,12,12,34,0.353,Relegated,SRC:https://www.rsssf.org/tablesa/arg3-87.html,0.3529
+1986-87,18,sportivo-dock-sud,,,,12,12,34,0.353,Relegated,SRC:https://www.rsssf.org/tablesa/arg3-87.html,0.3529

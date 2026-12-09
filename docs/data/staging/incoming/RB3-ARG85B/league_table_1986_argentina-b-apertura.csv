@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1986,1,club-atletico-los-andes,18,10,3,5,32,24,23,Group A; Qualified to Nacional B,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,2,deportivo-italiano-buenos-aires,18,6,10,2,32,18,22,Group A; Qualified to Nacional B,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,3,defensa-y-justicia,18,6,9,3,21,13,21,Group A; Qualified to Nacional B,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,4,club-atletico-lanus,18,7,7,4,28,21,21,Group A; Qualified to Nacional B,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,5,club-deportivo-moron,18,7,5,6,28,25,19,Group A; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,6,club-atletico-atlanta,18,7,5,6,22,21,19,Group A; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,7,club-almirante-brown,18,6,5,7,23,33,17,Group A; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,8,nueva-chicago,18,5,6,7,31,28,16,Group A; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,9,club-atletico-defensores-de-belgrano,18,5,4,9,22,29,14,Group A; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,10,argentino-de-rosario-ar-unresolved,18,2,4,12,8,35,8,Group A; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,1,banfield-athletic-club,18,9,5,4,24,15,23,Group B; Qualified to Nacional B,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,2,club-atletico-tigre,18,8,7,3,19,13,23,Group B; Qualified to Nacional B,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,3,deportivo-armenio-ar-unresolved,18,9,4,5,29,16,22,Group B; Qualified to Nacional B,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,4,colon-santa-fe,18,8,5,5,26,19,21,Group B; Qualified to Nacional B,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,5,estudiantes-buenos-aires,18,6,6,6,21,25,18,Group B; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,6,club-el-porvenir,18,5,7,6,17,18,17,Group B; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,7,club-atletico-san-miguel,18,5,6,7,18,21,16,Group B; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,8,all-boys,18,4,7,7,17,21,15,Group B; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,9,villa-dalmine,18,4,6,8,13,24,14,Group B; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html
+1986,10,quilmes-cricket-club,18,3,5,10,16,28,11,Group B; Qualified to B Metropolitana,SRC:https://www.rsssf.org/tablesa/arg2-87.html

@@ -1,0 +1,23 @@
+season,pos,club_id,pts_1984,pts_1985,pts_ap1986,pts_1986-87,pts_total,matches_played,average,status,source,average_computed
+1986-87,1,deportivo-armenio-ar-unresolved,,,22,62,84,60,1.400,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,1.4000
+1986-87,2,club-atletico-belgrano,,,,54,54,42,1.286,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,1.2857
+1986-87,3,club-atletico-huracan,,,,54,54,42,1.286,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,1.2857
+1986-87,4,club-deportivo-maipu,,,,49,49,42,1.167,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,1.1667
+1986-87,5,banfield-athletic-club,43,46,23,54,166,144,1.152,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,1.1528
+1986-87,6,chaco-for-ever,,,,48,48,42,1.143,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,1.1429
+1986-87,7,deportivo-mandiyu,,,,48,48,42,1.143,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,1.1429
+1986-87,8,club-atletico-lanus,49,47,21,47,164,144,1.139,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,1.1389
+1986-87,9,colon-santa-fe,37,43,21,54,155,144,1.076,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,1.0764
+1986-87,10,club-atletico-los-andes,44,47,23,40,154,144,1.069,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,1.0694
+1986-87,11,defensa-y-justicia,,,21,43,64,60,1.067,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,1.0667
+1986-87,12,club-atletico-tigre,44,36,23,38,141,144,0.979,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,0.9792
+1986-87,13,douglas-haig-ar-unresolved,,,,41,41,42,0.976,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,0.9762
+1986-87,14,club-atletico-central-cordoba-santiago-del-estero,,,,37,37,42,0.880,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,0.8810
+1986-87,15,ferro-carril-oeste-general-pico-ar-unresolved,,,,36,36,42,0.857,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,0.8571
+1986-87,16,guarani-antonio-franco-posadas,,,,35,35,42,0.833,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,0.8333
+1986-87,17,cipolletti,,,,35,35,42,0.833,,SRC:https://www.rsssf.org/tablesa/arg2-87.html,0.8333
+1986-87,18,club-atletico-central-norte-salta,,,,34,34,42,0.809,Relegation playoff,SRC:https://www.rsssf.org/tablesa/arg2-87.html,0.8095
+1986-87,19,chacarita-juniors,,,,34,34,42,0.809,Relegation playoff,SRC:https://www.rsssf.org/tablesa/arg2-87.html,0.8095
+1986-87,20,gimnasia-y-esgrima-de-jujuy,,,,34,34,42,0.809,Relegation playoff,SRC:https://www.rsssf.org/tablesa/arg2-87.html,0.8095
+1986-87,21,atletico-concepcion-tucuman,,,,32,32,42,0.761,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-87.html,0.7619
+1986-87,22,union-villa-krause-ar-unresolved,,,,15,15,42,0.357,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-87.html,0.3571
