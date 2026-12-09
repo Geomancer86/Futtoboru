@@ -77,6 +77,16 @@ public final class Tournament {
             return meta == null ? competition : meta.nameOn(day);
         }
 
+        /** NAT-10: a round-robin of the data (the Home Championship): a table and a title, no World Cup rounds or call-ups. */
+        public boolean roundRobin() {
+            return meta != null && ("round-robin".equals(meta.kind()) || qualifying());
+        }
+
+        /** NAT-11: the qualifying of an edition (generated): played and kept, no finals squad, no screen of its own yet. */
+        public boolean qualifying() {
+            return meta != null && "qualifying".equals(meta.kind());
+        }
+
         /** H-14b hook: the first day of the tournament. */
         public LocalDate opens() {
             return schedule.get(0).date();
@@ -230,6 +240,38 @@ public final class Tournament {
 
     /** The fixtures of one competition of the loaded data (null: all), by day then id (none when no data). */
     public static List<Fixture> fixtures(GameData data, String competition) {
+        List<Fixture> out = new ArrayList<>(sourced(data, competition));
+        if (data == null || (competition != null && !out.isEmpty())) {
+            return out; // NAT-11: a sourced file always wins over a generated edition
+        }
+        out.addAll(TournamentGen.fixtures(data, competition));
+        out.sort(Comparator.comparing(Fixture::date).thenComparing(Fixture::id));
+        return out;
+    }
+
+    /**
+     * NAT-11b: the fixtures of an edition as the career has it: a generated finals whose field was drawn from the
+     * qualifying ({@link TournamentState#getField()}) is built from that field and the career's seed; every other
+     * edition is the data's.
+     */
+    public static List<Fixture> fixtures(GameData data, String competition, TournamentState state, long seed) {
+        if (state != null && state.getField() != null && competition != null && sourced(data, competition).isEmpty()) {
+            List<Fixture> drawn = TournamentGen.fixtures(data, competition, state.getField(), seed);
+            if (!drawn.isEmpty()) {
+                return drawn;
+            }
+        }
+        return fixtures(data, competition);
+    }
+
+    /** NAT-11: the competition record of an id: the data's, else a generated edition's (null when neither). */
+    static NationalData.Competition meta(GameData data, String competition) {
+        NationalData.Competition c = NationalData.of(data).competition(competition);
+        return c != null ? c : TournamentGen.meta(data, competition);
+    }
+
+    /** The fixtures the data holds as files (the sourced editions), by day then id. */
+    static List<Fixture> sourced(GameData data, String competition) {
         List<Fixture> out = new ArrayList<>();
         if (data == null) {
             return out;
@@ -262,15 +304,24 @@ public final class Tournament {
 
     /** The first tournament of the loaded game (null when none). */
     public static Result of(long seed) {
-        List<Result> all = all(seed);
-        return all.isEmpty() ? null : all.get(0);
+        return firstTournament(all(seed));
     }
 
     /** The tournament the career is near on {@code today} (its screen is offered), else the first; null when none. */
     public static Result featured(long seed, LocalDate today) {
         List<Result> all = all(seed);
         for (Result r : all) {
-            if (WorldCupView.offered(r, today)) {
+            if (!r.roundRobin() && WorldCupView.offered(r, today)) {
+                return r;
+            }
+        }
+        return firstTournament(all);
+    }
+
+    /** NAT-10: the first tournament that is not a round-robin (its table has its own card), else the first. */
+    static Result firstTournament(List<Result> all) {
+        for (Result r : all) {
+            if (!r.roundRobin()) {
                 return r;
             }
         }
@@ -291,6 +342,12 @@ public final class Tournament {
 
     /** Plays the first tournament of the data; null when it holds none. */
     public static Result play(GameData data, long seed) {
+        for (String id : competitions(data)) {
+            NationalData.Competition meta = meta(data, id);
+            if (meta == null || !("round-robin".equals(meta.kind()) || "qualifying".equals(meta.kind()))) {
+                return play(data, id, seed); // NAT-10: a round-robin is not "the" tournament
+            }
+        }
         List<Fixture> all = fixtures(data, null);
         return all.isEmpty() ? null : play(data, all.get(0).competition(), seed);
     }
@@ -302,7 +359,7 @@ public final class Tournament {
         if (fixtures.isEmpty()) {
             return null;
         }
-        NationalData.Competition meta = national.competition(competition);
+        NationalData.Competition meta = meta(data, competition);
         boolean finalReplay = meta != null && meta.rules().finalReplay();
         Map<String, Double> strength = new LinkedHashMap<>();
         for (NationalData.Side s : national.sides()) {
@@ -363,11 +420,11 @@ public final class Tournament {
      * and the champions once the final is played. Null when the data holds no fixture of {@code competition}.
      */
     public static Result fromState(GameData data, String competition, TournamentState state, long seed) {
-        List<Fixture> fixtures = fixtures(data, competition);
+        List<Fixture> fixtures = fixtures(data, competition, state, seed);
         if (fixtures.isEmpty()) {
             return null;
         }
-        NationalData.Competition meta = NationalData.of(data).competition(competition);
+        NationalData.Competition meta = meta(data, competition);
         List<Played> played = new ArrayList<>();
         Map<String, Map<String, int[]>> acc = new LinkedHashMap<>();
         for (Fixture f : fixtures) {
@@ -441,6 +498,9 @@ public final class Tournament {
             Result r = null;
             if (state != null && !state.isSeededModel()) {
                 r = fromState(data, id, state, seed);
+            } else if (state == null && TournamentGen.decidedByQualifying(data, id) && today != null
+                    && !today.isAfter(fromState(data, id, null, seed).closes())) {
+                continue; // NAT-11b: the finals field is not drawn yet, so the edition is not shown
             } else {
                 Result empty = state == null ? fromState(data, id, null, seed) : null;
                 if (empty != null && (today == null || !today.isAfter(empty.closes()))) {
@@ -464,11 +524,11 @@ public final class Tournament {
     public static Result featured(SaveGame game, LocalDate today) {
         List<Result> all = all(game);
         for (Result r : all) {
-            if (WorldCupView.offered(r, today)) {
+            if (!r.roundRobin() && WorldCupView.offered(r, today)) {
                 return r;
             }
         }
-        return all.isEmpty() ? null : all.get(0);
+        return firstTournament(all);
     }
 
     /** NAT-08: true when a round of a tournament of the career ended in [from, to). */
@@ -619,6 +679,9 @@ public final class Tournament {
 
     private static boolean roundEndedIn(List<Result> results, LocalDate from, LocalDate to) {
         for (Result r : results) {
+            if (r.roundRobin()) {
+                continue;
+            }
             for (String round : ROUNDS) {
                 LocalDate end = roundEnd(r, round);
                 if (end != null && !end.isBefore(from) && end.isBefore(to)) {
@@ -637,7 +700,7 @@ public final class Tournament {
     public static List<String> weekLines(Result r, LocalDate from, LocalDate to, Function<String, String> name,
             Function<String, String> text) {
         List<String> out = new ArrayList<>();
-        if (r == null) {
+        if (r == null || r.roundRobin()) {
             return out;
         }
         for (String round : ROUNDS) {

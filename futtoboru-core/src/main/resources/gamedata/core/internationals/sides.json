@@ -381,5 +381,149 @@
       "docs/design/NATIONAL_SIDES.md"
     ],
     "notes": "NAT-D-ROI (D88, D30): the FAI's side. Names: Irish Free State 1924-36; from 1936 the FAI called it 'Eire or Ireland' (the earlier staged row prints both: Eire is stored) until 1950; 1950-53 is NOT printed, so the previous name runs to the FIFA decree of 1953 (after which neither team could be called Ireland in competitions both could enter): Republic of Ireland. Day-level dates of the changes are not printed (1 Jan placeholders). Strength 0.5 and tier 1 are placeholders; colours are the usual green and white (not sourced here); grounds are the ones of the 1965-72 fixtures (Dalymount Park 16 of the 38 games, Lansdowne Road twice)."
+  },
+  {
+    "id": "side-belgium",
+    "country": "belgium",
+    "tier": 3,
+    "strength": 0.55,
+    "colours": [
+      "red",
+      "yellow"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated)."
+  },
+  {
+    "id": "side-czechoslovakia",
+    "country": "czechoslovakia",
+    "tier": 3,
+    "strength": 0.55,
+    "colours": [
+      "red",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated)."
+  },
+  {
+    "id": "side-romania",
+    "country": "romania",
+    "tier": 3,
+    "strength": 0.5,
+    "colours": [
+      "yellow",
+      "blue"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated)."
+  },
+  {
+    "id": "side-sweden",
+    "country": "sweden",
+    "tier": 3,
+    "strength": 0.5,
+    "colours": [
+      "yellow",
+      "blue"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated)."
+  },
+  {
+    "id": "side-peru",
+    "country": "peru",
+    "tier": 3,
+    "strength": 0.5,
+    "colours": [
+      "white",
+      "red"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated)."
+  },
+  {
+    "id": "side-el-salvador",
+    "country": "el-salvador",
+    "tier": 3,
+    "strength": 0.35,
+    "colours": [
+      "blue",
+      "white"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated)."
+  },
+  {
+    "id": "side-morocco",
+    "country": "morocco",
+    "tier": 3,
+    "strength": 0.35,
+    "colours": [
+      "red",
+      "green"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated)."
+  },
+  {
+    "id": "side-israel",
+    "country": "israel",
+    "tier": 3,
+    "strength": 0.35,
+    "colours": [
+      "white",
+      "blue"
+    ],
+    "homeGrounds": [],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated)."
   }
 ]

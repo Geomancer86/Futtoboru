@@ -46,6 +46,9 @@ public final class TournamentCallUps {
             return;
         }
         for (Tournament.Result cup : Tournament.all(game)) {
+            if (cup.roundRobin()) {
+                continue; // NAT-10: a round-robin (the Home Championship) is no finals squad
+            }
             daily(game, today, messages, cup, CallUps::countryName);
         }
     }
