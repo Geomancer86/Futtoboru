@@ -1,0 +1,4 @@
+season,pos,club_id,points,goal_difference_tiebreak,qualified,note,source
+1999-2000,1,rosario-central,66,,yes,"printed ""[Q]"" = qualified",SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,2,velez-sarsfield,61,,yes,"printed ""[Q]"" = qualified",SRC:https://www.rsssf.org/tablesa/arg00.html
+1999-2000,3,talleres-cordoba,58,,no,"below the printed line, not qualified by this table",SRC:https://www.rsssf.org/tablesa/arg00.html
