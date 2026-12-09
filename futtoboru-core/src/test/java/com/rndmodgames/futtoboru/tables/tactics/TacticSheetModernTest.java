@@ -235,7 +235,11 @@ class TacticSheetModernTest extends BaseTest {
                     }
                 }
                 assertTrue(groups >= 8, where + ": " + groups + " instruction rows");
-                assertNull(sheet.findActor(ModernInstructionsPanel.PICK + "leadPlay"), "its steps need an engine");
+                // TAC66-13b: leadPlay is listed once an engine plays its steps (develop's TAC66-14 does), hidden before
+                boolean leadPlayed = TacticCatalogue.loadDefault().setting("leadPlay").steps().stream()
+                        .filter(st -> !st.needsEngine()).count() >= 2;
+                assertEquals(leadPlayed, sheet.findActor(ModernInstructionsPanel.PICK + "leadPlay") != null,
+                        "leadPlay is listed exactly when its steps are played");
                 find(sheet, ModernInstructionsPanel.PICK + "tempo");
                 // roles, takers
                 find(sheet, SlotRolePanel.NAME);

@@ -46,6 +46,8 @@ public class ModernInstructionsPanel extends VisTable {
     private final boolean anachronism;
     private final Consumer<Step> onChoose;
     private final Consumer<String> onRefused;
+    /** TAC66-13b: when set, the steps each setting lists (a setting not in it is left out); null: the sheet's own list */
+    private final java.util.function.Function<Setting, List<Step>> only;
 
     /** a step in a drop-down */
     private record Item(Step step, String label) {
@@ -61,12 +63,23 @@ public class ModernInstructionsPanel extends VisTable {
      */
     public ModernInstructionsPanel(TacticCatalogue catalogue, Tactic tactic, SaveGame save, int season,
             String country, Consumer<Step> onChoose, Consumer<String> onRefused) {
+        this(catalogue, tactic, TacticEra.anachronism(save), season, country, null, onChoose, onRefused);
+    }
+
+    /**
+     * TAC66-13b: the same drop-downs for the half-time panel: {@code only} gives the steps a setting may be ordered
+     * (the in-match offer, {@code TacticSteps#offered}), a setting it gives none for is left out.
+     */
+    public ModernInstructionsPanel(TacticCatalogue catalogue, Tactic tactic, boolean anachronism, int season,
+            String country, java.util.function.Function<Setting, List<Step>> only, Consumer<Step> onChoose,
+            Consumer<String> onRefused) {
         super(true);
         this.catalogue = catalogue;
         this.tactic = tactic;
         this.season = season;
         this.country = country;
-        this.anachronism = TacticEra.anachronism(save);
+        this.anachronism = anachronism;
+        this.only = only;
         this.onChoose = onChoose;
         this.onRefused = onRefused;
         build();
@@ -115,11 +128,12 @@ public class ModernInstructionsPanel extends VisTable {
                     continue;
                 }
                 String heldId = tactic.getStep(s.id());
-                if (!TacticWords.shown(s, season, anachronism, heldId != null && !heldId.equals(s.defaultId()))) {
+                if (only == null
+                        && !TacticWords.shown(s, season, anachronism, heldId != null && !heldId.equals(s.defaultId()))) {
                     continue;
                 }
                 Step current = TacticSheetView.stepOf(tactic, s, catalogue);
-                List<Step> steps = listed(s, current, country, anachronism);
+                List<Step> steps = only != null ? only.apply(s) : listed(s, current, country, anachronism);
                 if (steps.size() < 2) {
                     continue; // nothing to choose
                 }

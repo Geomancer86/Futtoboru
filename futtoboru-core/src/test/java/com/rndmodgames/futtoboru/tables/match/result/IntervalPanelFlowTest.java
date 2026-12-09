@@ -625,6 +625,68 @@ class IntervalPanelFlowTest extends BaseTest {
         }
     }
 
+    /** TAC66-13b: the half-time panel of a 1965 match offers the modern steps, fits both sizes, and a pick acts */
+    @Test
+    @SuppressWarnings("unchecked")
+    void theHalfTimePanelOffersTheModernStepsAndAPickReachesTheEngine() {
+        for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+            world();
+            java.time.LocalDateTime day = java.time.LocalDateTime.of(1965, 9, 4, 15, 0);
+            world.game.setGameDate(day);
+            match.setMatchDateTime(day);
+            Stage stage = stage(size[0], size[1]);
+            try {
+                MatchResultScreenTable screen = playToInterval(stage);
+                screen.advanceTicker(MinuteTicker.SECONDS);
+                settle(stage);
+                assertTrue(screen.atInterval());
+                IntervalStepsPanel steps = screen.stepsPanel();
+                assertNotNull(steps, "1965: the modern book's steps are offered");
+                String shown = text(steps);
+                assertFalse(shown.contains("interval_steps") || shown.contains("tac_"), "no raw key: " + shown);
+                inside(stage, screen.findActor(MatchResultScreenTable.INTERVAL_PANEL_NAME));
+                com.kotcrab.vis.ui.widget.VisSelectBox<Object> backs = steps.findActor(
+                        com.rndmodgames.futtoboru.tables.tactics.ModernInstructionsPanel.PICK + "backs");
+                assertNotNull(backs, "the backs drop-down");
+                assertNull(steps.findActor(com.rndmodgames.futtoboru.tables.tactics.ModernInstructionsPanel.PICK
+                        + "shape"), "no shape order in play");
+                assertTrue(steps.codes().isEmpty(), "nothing ordered yet");
+                String label = com.rndmodgames.futtoboru.engine.tactics.TacticWords.text(
+                        com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.loadDefault()
+                                .step("backs", "stayHome").labelKey(), true);
+                for (Object item : backs.getItems()) {
+                    if (item.toString().equals(label)) {
+                        backs.setSelected(item);
+                    }
+                }
+                assertEquals(List.of(com.rndmodgames.futtoboru.engine.tactics.TacticSteps.code("backs:stayHome")),
+                        steps.codes());
+                ((VisTextButton) screen.findActor(MatchResultScreenTable.INTERVAL_WORD_NAME + "SILENT"))
+                        .setChecked(true);
+                settle(stage);
+                assertNull(world.engine.matchAtInterval(), "the word with the step ends the interval");
+                assertTrue(home.getPlayedMatches().contains(match));
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    /** TAC66-13b: 1888 has no modern book: no step section */
+    @Test
+    void anOldBookHasNoStepSection() {
+        Stage stage = stage();
+        try {
+            MatchResultScreenTable screen = playToInterval(stage);
+            screen.advanceTicker(MinuteTicker.SECONDS);
+            settle(stage);
+            assertTrue(screen.atInterval());
+            assertNull(screen.stepsPanel());
+        } finally {
+            stage.dispose();
+        }
+    }
+
     @Test
     void theDayMovingOnRecordsAMatchLeftAtTheInterval() {
         FuttoboruGameEngine.PlayerMatch pm = world.engine.startMatchResult();
