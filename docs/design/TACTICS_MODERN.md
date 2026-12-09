@@ -202,6 +202,8 @@ pick for modern sides.
 | TAC66-19 | CAL-66 advisory for the new steps in the 1965 bands, plus the dominant-strategy sweep (TAC-12) over them; report only | Sonnet | 05-11 |
 
 ## 9. Producer questions (recommended option first)
+
+**Decided (D84, producer 2026-12-08 late night): all ten = A.** Build TAC66-02..19 in the order of section 8.
 1. **Where the modern instructions live.** A: the one catalogue, new settings dated (above). B: a second
    `options_modern.json` swapped in by book. C: both, with the modern file overriding.
 2. **Roles on what.** A: on the tactic's slots; named-man orders on the match sheet. B: on the man, following him
