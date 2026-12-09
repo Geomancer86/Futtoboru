@@ -96,3 +96,10 @@ appears in the same line-up (also a bare surname -> a form with a single initial
 - 1972 independiente-trelew: Raúl TAMARGO -> Raúl Tamargo (case/accent/spacing)
 - 1972 independiente-trelew: Raúl Orlando LUQUE -> Raúl Orlando Luque (case/accent/spacing)
 - 1972 independiente-trelew: Rubén Lorenzi -> Rubén LORENZI (case/accent/spacing)
+
+## Fold (RB3-ARG71SQ2, 2026-12-09)
+- `incoming/RB3-ARG71SQ2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 175 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1971/squads.json`: 5 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1972/squads.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

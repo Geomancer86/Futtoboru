@@ -34,3 +34,9 @@ Files: `internationals/argentina_lineups_1965-72.json` (69 matches, key `matchId
 ## Next
 - A second read for the 1967 Sudamericano, 1970 and 1971 Copa Roca/Boutell/Lipton matches (es Wikipedia tournament pages did not print line-ups).
 - Births from non-Wikidata pages for the 49 new men (placeholders now).
+
+## Fold (RB3-NAT-ARG2, 2026-12-09)
+- `incoming/RB3-NAT-ARG2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 49 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/nat_arg_lineups_1965_72_RB3-NAT-ARG2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

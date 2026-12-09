@@ -36,3 +36,14 @@ Wikipedia "Assistant referee" (no history), medium.com viejocasale (403), tandfo
 
 ## Next ideas
 1. Liga Santafesina 1965-68 from El Litoral / the league's own history; 2. AFA reglamento on "jueces de línea" 1930-60 (AFA memorias, El Gráfico); 3. SFA/Scottish League rules on linesmen 1890-1950.
+
+## Fold (RB3-ARG-ASKS10, 2026-12-09)
+- `incoming/RB3-ARG-ASKS10/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/linesmen_neutral_dates_RB3-ARG-ASKS10.json`: 0 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/new_clubs.json`: 13 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/squad_corrections_boca_1965_RB3-ARG-ASKS10.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/linesmen_neutral_dates_RB3-ARG-ASKS10.json: an incoming record has no id (appended unchanged)
+  - proposed/linesmen_neutral_dates_RB3-ARG-ASKS10.json: an incoming record has no id (appended unchanged)
+  - proposed/linesmen_neutral_dates_RB3-ARG-ASKS10.json: an incoming record has no id (appended unchanged)
+  - proposed/linesmen_neutral_dates_RB3-ARG-ASKS10.json: an incoming record has no id (appended unchanged)
