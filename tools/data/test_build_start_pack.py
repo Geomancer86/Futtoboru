@@ -1020,3 +1020,11 @@ def test_a_regional_leagues_clubs_stay_names_only(tmp_path):
                            {"competition": "afa-primera", "participants": ["also-afa", "afa-only"]}]}
     assert bsp.names_only_clubs(season, comps, tmp_path, carried) == {"only-regional"}
     assert bsp.names_only_clubs(season, comps, tmp_path, {}) == set()  # no regional body known: nothing is names only
+
+
+def test_country_start_packs_default_their_country():
+    """FIX-PACK65-BUILD (D31): `--season 1965` without --country read the whole staged world and refused ('34 numbered
+    sourced records left the pack': the setup files' managers and presidents are read only per country). The shipped
+    start packs now default to the country their build test uses."""
+    import test_built_files_match_builder as t
+    assert {season: country for _, season, country in t.PACKS} == bsp.START_COUNTRIES
