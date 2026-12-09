@@ -312,6 +312,7 @@ public final class AiTactics {
         best.applyTactic(played);
         best.setClubId(club.getId());
         AiModern.marker(game, club, opponent, modernIdentity, best, squad, season, country); // TAC66-16
+        AiModern.book(club, played, best, season, country); // TAC66-17: the captain's book, chasing and holding steps
         return new Choice(best, played.getId(), newPassing, counter);
     }
 

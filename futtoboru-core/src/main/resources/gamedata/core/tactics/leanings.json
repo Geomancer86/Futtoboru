@@ -1,7 +1,18 @@
 {
   "version": 1,
   "confidence": "placeholder",
-  "notes": "TAC66-16 (D84 Q-6, TACTICS_MODERN.md 3c): how an AI club on the modern sheet fills the settings its identity leaves at the default. `traits`: per manager trait (BoardTraits.MANAGER) a lean per setting: `weight` is the chance (0-1, drawn once per club and season) that the club takes that step, only where the step is open in the season and country (TacticEra) and the identity (modern_identities.json, then identities.json) has not set the setting. `markDanger` is the chance the club names a marker on the opponent's danger man. `roles`: a man gets a role only where his skills fit: the mean of `skills` (Player attributes, 3-23) must reach `min`; at most one man per role. `marker.clearMargin`: the danger man must rate this much above the next man on the 0-1 ability scale. Every number is a placeholder (D30).",
+  "notes": "TAC66-17: `book` is the captain's book an AI club writes on the modern sheet: behind from minute `chasing.from` it orders the `chasing` steps, ahead from `holding.from` the `holding` steps (STEP orders on both engines); a trait may carry its own `book` that replaces it; a step the club already plays or the era has not opened is left out. TAC66-16 (D84 Q-6, TACTICS_MODERN.md 3c): how an AI club on the modern sheet fills the settings its identity leaves at the default. `traits`: per manager trait (BoardTraits.MANAGER) a lean per setting: `weight` is the chance (0-1, drawn once per club and season) that the club takes that step, only where the step is open in the season and country (TacticEra) and the identity (modern_identities.json, then identities.json) has not set the setting. `markDanger` is the chance the club names a marker on the opponent's danger man. `roles`: a man gets a role only where his skills fit: the mean of `skills` (Player attributes, 3-23) must reach `min`; at most one man per role. `marker.clearMargin`: the danger man must rate this much above the next man on the 0-1 ability scale. Every number is a placeholder (D30).",
+  "book": {
+    "chasing": { "from": 60, "steps": [
+      { "setting": "closing", "step": "pressHigh" },
+      { "setting": "tempo", "step": "quick" },
+      { "setting": "transition", "step": "buildUp" }
+    ] },
+    "holding": { "from": 70, "steps": [
+      { "setting": "leadPlay", "step": "keepBall" },
+      { "setting": "backs", "step": "stayHome" }
+    ] }
+  },
   "traits": {
     "cautious": {
       "markDanger": 0.6,

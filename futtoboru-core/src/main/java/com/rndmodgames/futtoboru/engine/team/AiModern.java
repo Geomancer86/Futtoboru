@@ -5,6 +5,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
+import com.rndmodgames.futtoboru.data.BookTrigger;
+import com.rndmodgames.futtoboru.data.CaptainsBook;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Position;
@@ -200,6 +202,46 @@ final class AiModern {
         named.setMarker(markerId, danger.getId());
         sheet.setSetPieceTakers(named);
         return true;
+    }
+
+    /**
+     * TAC66-17 (TACTICS_MODERN.md 3c): the captain's book an AI club writes from its manager trait: when behind from
+     * minute {@code chasing.from} the chasing steps, when ahead from {@code holding.from} the holding steps
+     * ({@code tactics/leanings.json} {@code book}), each a STEP trigger the engines carry out through the captain
+     * (instant result: at the interval; ECS: the STEP order of TAC66-14). A step the club already plays, or the era
+     * and country have not opened, is left out. Modern sheet only; a sheet with a book of its own is left alone.
+     * @return true when a book was written
+     */
+    static boolean book(Club club, Tactic played, TeamSheet sheet, int season, String country) {
+        if (sheet == null || played == null || !TacticEra.modernSheet(season, country) || sheet.hasCaptainsBook()
+                && !sheet.getCaptainsBook().isEmpty()) {
+            return false;
+        }
+        AiLeanings.BookLean lean = AiLeanings.loadDefault().book(BoardTraits.managerOf(club));
+        if (lean == null) {
+            return false;
+        }
+        TacticCatalogue catalogue = TacticCatalogue.loadDefault();
+        CaptainsBook book = new CaptainsBook();
+        addSteps(book, lean.chasing(), BookTrigger.When.BEHIND_AFTER, catalogue, played, season, country);
+        addSteps(book, lean.holding(), BookTrigger.When.AHEAD_AFTER, catalogue, played, season, country);
+        if (book.isEmpty()) {
+            return false;
+        }
+        sheet.setCaptainsBook(book);
+        return true;
+    }
+
+    private static void addSteps(CaptainsBook book, AiLeanings.BookPart part, BookTrigger.When when,
+            TacticCatalogue catalogue, Tactic played, int season, String country) {
+        for (AiLeanings.Lean l : part == null ? List.<AiLeanings.Lean>of() : part.steps()) {
+            TacticCatalogue.Setting setting = catalogue.setting(l.setting());
+            TacticCatalogue.Step step = setting != null ? setting.step(l.step()) : null;
+            if (step == null || !step.allowedIn(season, country) || l.step().equals(played.getStep(l.setting()))) {
+                continue;
+            }
+            book.add(BookTrigger.step(when, part.from(), l.setting(), l.step()));
+        }
     }
 
     /**

@@ -562,7 +562,12 @@ public final class EcsMatchEngine {
             try {
                 OrderState st = orderState(side);
                 if (r.then() == CaptainBook.Then.ORDER) {
-                    instruct(side, st, r.order());
+                    TeamTacticsComponent tc = tacticsOf(side);
+                    if (r.step() >= 0 && tc != null && tc.stepOrders().get(r.step()) != null) {
+                        order(side, MatchCommand.Kind.STEP, r.step()); // TAC66-17: a modern step, as a STEP order
+                    } else if (r.order() != com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction.NONE) {
+                        instruct(side, st, r.order());
+                    }
                     return;
                 }
                 int slot = r.then() == CaptainBook.Then.CHASING ? CaptainBook.CHASING : CaptainBook.HOLDING;

@@ -38,6 +38,17 @@ public final class AiLeanings {
         }
     }
 
+    /** TAC66-17: one half of an AI captain's book: from minute {@code from}, these steps ({@code weight} unused: 1). */
+    public record BookPart(int from, List<Lean> steps) {
+        public BookPart {
+            steps = List.copyOf(steps);
+        }
+    }
+
+    /** TAC66-17: the captain's book an AI club writes: the steps when behind (chasing) and when ahead (holding). */
+    public record BookLean(BookPart chasing, BookPart holding) {
+    }
+
     /** A role a man earns by skills: the mean of his {@code skills} (attribute names) must reach {@code min}. */
     public record RoleRule(String role, List<String> skills, double min) {
         public RoleRule {
@@ -65,13 +76,17 @@ public final class AiLeanings {
     }
 
     private final Map<String, TraitLean> traits;
+    private final Map<String, BookLean> books;
+    private final BookLean defaultBook;
     private final List<RoleRule> roles;
     private final double clearMargin;
     private final Map<String, List<Row>> rows;
 
-    private AiLeanings(Map<String, TraitLean> traits, List<RoleRule> roles, double clearMargin,
-            Map<String, List<Row>> rows) {
+    private AiLeanings(Map<String, TraitLean> traits, Map<String, BookLean> books, BookLean defaultBook,
+            List<RoleRule> roles, double clearMargin, Map<String, List<Row>> rows) {
         this.traits = traits;
+        this.books = books;
+        this.defaultBook = defaultBook;
         this.roles = roles;
         this.clearMargin = clearMargin;
         this.rows = rows;
@@ -89,6 +104,8 @@ public final class AiLeanings {
     /** From the text of a {@code leanings.json} and a {@code modern_identities.json} (either may be null: none). */
     public static AiLeanings parse(String leanings, String identities) {
         Map<String, TraitLean> traits = new LinkedHashMap<>();
+        Map<String, BookLean> books = new LinkedHashMap<>();
+        BookLean defaultBook = null;
         List<RoleRule> roles = new ArrayList<>();
         double margin = 0.08;
         if (leanings != null) {
@@ -96,6 +113,7 @@ public final class AiLeanings {
             if (root == null || root.getInt("version", 0) != 1) {
                 throw new IllegalArgumentException("tactics/leanings.json: version must be 1");
             }
+            defaultBook = book(root.get("book"));
             JsonValue t = root.get("traits");
             for (JsonValue e = t == null ? null : t.child; e != null; e = e.next) {
                 List<Lean> leans = new ArrayList<>();
@@ -104,6 +122,10 @@ public final class AiLeanings {
                     leans.add(new Lean(l.getString("setting"), l.getString("step"), l.getDouble("weight")));
                 }
                 traits.put(e.name, new TraitLean(leans, e.getDouble("markDanger", 0)));
+                BookLean own = book(e.get("book"));
+                if (own != null) {
+                    books.put(e.name, own);
+                }
             }
             JsonValue r = root.get("roles");
             for (JsonValue e = r == null ? null : r.child; e != null; e = e.next) {
@@ -140,7 +162,33 @@ public final class AiLeanings {
                                 src.getString("ref")));
             }
         }
-        return new AiLeanings(Collections.unmodifiableMap(traits), List.copyOf(roles), margin, rows);
+        return new AiLeanings(Collections.unmodifiableMap(traits), Collections.unmodifiableMap(books), defaultBook,
+                List.copyOf(roles), margin, rows);
+    }
+
+    private static BookLean book(JsonValue b) {
+        if (b == null) {
+            return null;
+        }
+        return new BookLean(bookPart(b.get("chasing")), bookPart(b.get("holding")));
+    }
+
+    private static BookPart bookPart(JsonValue p) {
+        if (p == null) {
+            return null;
+        }
+        List<Lean> steps = new ArrayList<>();
+        JsonValue s = p.get("steps");
+        for (JsonValue l = s == null ? null : s.child; l != null; l = l.next) {
+            steps.add(new Lean(l.getString("setting"), l.getString("step"), 1));
+        }
+        return new BookPart(p.getInt("from"), steps);
+    }
+
+    /** TAC66-17: the captain's book of a manager trait (its own, else the default one); null when the data has none. */
+    public BookLean book(String managerTrait) {
+        BookLean own = managerTrait == null ? null : books.get(managerTrait);
+        return own != null ? own : defaultBook;
     }
 
     /** @return the leanings of a manager trait, or null (no trait, or one the file does not know) */
