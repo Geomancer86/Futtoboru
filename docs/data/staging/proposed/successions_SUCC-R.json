@@ -1,0 +1,98 @@
+[
+  {
+    "id": "succ-arsenal-hillwood-1962",
+    "kind": "succession-model",
+    "country": "england",
+    "club": "Arsenal",
+    "predecessor": "Sir Samuel Hill-Wood, 1st Baronet (chairman 1927-36, 1945-49)",
+    "successor": "Denis Hill-Wood (chairman 1962-82)",
+    "relation": "son",
+    "year": 1962,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Denis_Hill-Wood"
+    ],
+    "quote": "\"Denis became chairman of Arsenal football club in 1962\" ; \"the third son of Sir Samuel Hill-Wood, 1st Baronet\"",
+    "notes": "Not direct: other chairmen sat 1949-62. Dynasty model."
+  },
+  {
+    "id": "succ-ipswich-cobbold-1976",
+    "kind": "succession-model",
+    "country": "england",
+    "club": "Ipswich Town",
+    "predecessor": "John Cobbold (chairman 1957-76)",
+    "successor": "Patrick Cobbold",
+    "relation": "brother",
+    "year": 1976,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Cobbold_(businessman)"
+    ],
+    "quote": "\"Johnny had developed cancer and stood down as Chairman in 1976 in favour of Patrick.\"",
+    "notes": "\"1957 saw Johnny become Chairman of the club.\" Page names no predecessor; their father was killed in 1944. After 1965: model only."
+  },
+  {
+    "id": "succ-liverpool-shankly-paisley-1974",
+    "kind": "succession-model",
+    "country": "england",
+    "club": "Liverpool",
+    "predecessor": "Bill Shankly",
+    "successor": "Bob Paisley",
+    "relation": "protege",
+    "year": 1974,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bob_Paisley"
+    ],
+    "quote": "\"In 1974, Shankly retired as manager and, despite Paisley's own initial reluctance, he was appointed as Shankly's successor.\" ; \"the Liverpool directors appointed Paisley as his replacement in the hope of maintaining continuity.\"",
+    "notes": "Paisley on the staff from 1954, first-team trainer from Aug 1959. After 1965: later model."
+  },
+  {
+    "id": "succ-rangers-wilton-struth-1920",
+    "kind": "succession-model",
+    "country": "scotland",
+    "club": "Rangers",
+    "predecessor": "William Wilton",
+    "successor": "Bill Struth",
+    "relation": "protege",
+    "year": 1920,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Struth"
+    ],
+    "quote": "\"Struth moved to Rangers in 1914 to take up the position of assistant manager.\" ; \"At the age of 45, in 1920, he took over as manager after his predecessor William Wilton drowned in a boating accident off Gourock.\"",
+    "notes": "Died in office: forced succession by the assistant."
+  },
+  {
+    "id": "succ-rangers-struth-symon-1954",
+    "kind": "succession-model",
+    "country": "scotland",
+    "club": "Rangers",
+    "predecessor": "Bill Struth",
+    "successor": "Scot Symon",
+    "relation": "unknown",
+    "year": 1954,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Struth"
+    ],
+    "quote": "Managers list: Struth 1920-54, followed by Scot Symon 1954-67 (no prose on how he was chosen)",
+    "notes": "How chosen is not printed: relation unknown."
+  },
+  {
+    "id": "succ-spurs-anderson-nicholson-1958",
+    "kind": "succession-model",
+    "country": "england",
+    "club": "Tottenham Hotspur",
+    "predecessor": "Jimmy Anderson",
+    "successor": "Bill Nicholson",
+    "relation": "protege",
+    "year": 1958,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Nicholson_(footballer)"
+    ],
+    "quote": "\"appointed manager of the club in succession to Jimmy Anderson\" ; \"quickly rose through the ranks of the coaching staff to become first team coach in 1955\"",
+    "notes": "Page does not say he coached under Anderson: promotion from the coaching staff only."
+  }
+]
