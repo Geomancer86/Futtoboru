@@ -4193,6 +4193,38 @@
     "notes": "ER66-05 placeholder (D30, unverified): Italy reopens in 1980-81 with one foreigner a club (market-italy-1980 QUOTA 1)."
   },
   {
+    "id": "league-1981-modern-points",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1981-01-01",
+    "effective": "1981-01-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.pointsWin",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.league-1981-modern-points",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Three_points_for_a_win"
+    ],
+    "notes": "DC-04a / FIX-ARG-BODIES-PTS: Wales and Ireland keep the 1981 day as a placeholder (D30) until their dates are sourced; England, Scotland and Argentina have their own rows (league-england-points-3, league-scotland-points-3, league-argentina-points-3)."
+  },
+  {
     "id": "league-england-points-3",
     "kind": "rule",
     "authority": "football-league",
@@ -4222,6 +4254,31 @@
       "https://en.wikipedia.org/wiki/Three_points_for_a_win"
     ],
     "notes": "FIX-ARG-BODIES-PTS (D31, D80): three points for a win from 1981-82 in England (sourced season; the day is the placeholder start of the summer). A league whose country has pointsWin 3 takes the modern defaults 3-1-0 with goal difference (TableRules.modern). Replaces the one league-1981-modern-points row that gave every country 1981."
+  },
+  {
+    "id": "ifab-1993-technical-area",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1993-06-01",
+    "effective": "1993-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.benchOrders",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1993-technical-area"
+    },
+    "confidence": "unverified",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Technical_area"
+    ],
+    "notes": "VOICE-ERA: the technical area enters the notes to the Laws in 1993 (one secondary source); value 3 = full instructions and signals from the bench."
   },
   {
     "id": "league-scotland-points-3",
@@ -4284,62 +4341,5 @@
       "https://en.wikipedia.org/wiki/Three_points_for_a_win"
     ],
     "notes": "FIX-ARG-BODIES-PTS: three points for a win from the 1994 Apertura in Argentina (RES-GOVBODY-PTS: the 1995-96 Primera Division page says 'The 1994 Apertura was the first season in which the league implemented a system awarding 3 points per match won'; the en list 'Three points for a win' prints 1995 and the 1994-95 page prints no rule: both kept, the league page used). The day is a placeholder (1 July before the season); before it the 2-1-0 historical rule holds."
-  },
-  {
-    "id": "league-1981-modern-points",
-    "kind": "rule",
-    "authority": "football-league",
-    "announced": "1981-01-01",
-    "effective": "1981-01-01",
-    "dateCertainty": "day",
-    "scope": {
-      "countries": [
-        "wales",
-        "ireland"
-      ]
-    },
-    "effects": [
-      {
-        "param": "league.pointsWin",
-        "op": "set",
-        "value": 3
-      }
-    ],
-    "message": {
-      "key": "era.league-1981-modern-points",
-      "newsOnly": true
-    },
-    "confidence": "placeholder",
-    "activation": "E",
-    "coded": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Three_points_for_a_win"
-    ],
-    "notes": "DC-04a / FIX-ARG-BODIES-PTS: Wales and Ireland keep the 1981 day as a placeholder (D30) until their dates are sourced; England, Scotland and Argentina have their own rows (league-england-points-3, league-scotland-points-3, league-argentina-points-3)."
-  },
-  {
-    "id": "ifab-1993-technical-area",
-    "kind": "rule",
-    "authority": "ifab",
-    "announced": "1993-06-01",
-    "effective": "1993-09-01",
-    "dateCertainty": "year",
-    "effects": [
-      {
-        "param": "rules.benchOrders",
-        "op": "set",
-        "value": 3
-      }
-    ],
-    "message": {
-      "key": "era.ifab-1993-technical-area"
-    },
-    "confidence": "unverified",
-    "activation": "Q",
-    "coded": true,
-    "sources": [
-      "https://en.wikipedia.org/wiki/Technical_area"
-    ],
-    "notes": "VOICE-ERA: the technical area enters the notes to the Laws in 1993 (one secondary source); value 3 = full instructions and signals from the bench."
   }
 ]
