@@ -362,6 +362,10 @@ class ScreenSweepTest {
             // the country page opens from a nationality link, which sets the country (none set shows the person page)
             menu.setSelectedCountry(game.getOwner().getCountry());
             break;
+        case NATIONAL_HISTORY:
+            // NAT-23: a national side's page opens from a link on the desk, which sets the side (none set shows the desk)
+            menu.setSelectedNationalSide(game.getOwner().getCountry().getDataId());
+            break;
         case CLUB_DETAIL:
             for (Club other : game.getAllClubs()) {
                 if (other != club) {

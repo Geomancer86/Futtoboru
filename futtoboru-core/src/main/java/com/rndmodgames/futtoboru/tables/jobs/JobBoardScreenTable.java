@@ -269,8 +269,8 @@ public class JobBoardScreenTable extends VisTable {
                     JobOfferScreenTable.DATE.format(v.deadline().atStartOfDay())), "text.primary");
             line.setName(NAME_NATIONAL);
             jobsListTable.row();
-            jobsListTable.add(line).colspan(COLUMNS - 1).left().width(UiTheme.size("text.wrap"))
-                    .minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm"));
+            jobsListTable.add(line).colspan(COLUMNS - 1).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                    .padLeft(UiTheme.space("sm"));
             if (v.invited()) {
                 VisTextButton accept = new VisTextButton(LanguageModLoader.getValue("jobs_national_accept"));
                 accept.setName("national-accept");
@@ -310,8 +310,8 @@ public class JobBoardScreenTable extends VisTable {
             VisLabel whyLabel = Cards.prose(why, "text.secondary");
             whyLabel.setName(NAME_NATIONAL_WHY);
             jobsListTable.row();
-            jobsListTable.add(whyLabel).colspan(COLUMNS).left().width(UiTheme.size("text.wrap"))
-                    .minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
+            jobsListTable.add(whyLabel).colspan(COLUMNS).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                    .padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
         }
         jobsListTable.row();
         jobsListTable.addSeparator().colspan(COLUMNS);
