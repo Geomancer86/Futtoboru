@@ -179,6 +179,9 @@ public final class CommitteeManager {
             holder = judgedId(game, club);
         }
 
+        // ASM-08: the player's stand (and every AI club's slates) at the club's election, on its dated day
+        com.rndmodgames.futtoboru.engine.era.ClubBoardElection.day(game, club, today, root);
+
         boolean newSeason = c.getSeasonYear() == null || c.getSeasonYear() < year;
         RouteGoals.closeSeason(game, club, c, year, today, ours, messages); // ARG67-10b: no dangling objective
         if (newSeason && c.getSeasonYear() != null && !Objects.equals(c.getReviewedYear(), c.getSeasonYear())) {
