@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.engine.era.Delegate;
+import com.rndmodgames.futtoboru.engine.era.Lobby;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
@@ -67,20 +68,11 @@ public final class ExpansionCampaign {
     static final int LAST_MONTH = 4;
     static final int LAST_DAY = 20;
 
-    /** Costs in pence (D30): a circular 10s, visits round the members £6, a dinner £15. */
-    static final int LETTERS_PENCE = 120;
-    static final int VISITS_PENCE = 1440;
-    static final int DINNER_PENCE = 3600;
-    /** The secretary's days away on the visits (said in the letter). */
-    static final int VISIT_DAYS = 6;
+    /** The secretary's days away on the visits (said in the letter); costs and case bonuses live in {@link Lobby} (ASM-06). */
+    static final int VISIT_DAYS = Lobby.spec(Lobby.Action.ROUND).days();
     /** Promising fixtures and gate guarantees costs Standing with the members (D30). */
-    static final int PROMISE_STANDING = 4;
+    static final int PROMISE_STANDING = Lobby.spec(Lobby.Action.PROMISE).standing();
 
-    /** What each act adds to the club's case at the meeting (D30). */
-    static final double B_LETTERS = 0.03;
-    static final double B_VISITS = 0.08;
-    static final double B_DINNER = 0.07;
-    static final double B_PROMISE = 0.05;
     /** The most a campaign adds. */
     static final double MAX_BONUS = 0.20;
 
@@ -159,23 +151,22 @@ public final class ExpansionCampaign {
         return List.of(LETTERS, VISITS, DINNER, PROMISE);
     }
 
-    public static int costPence(String act) {
+    /** ASM-06: the campaign's acts are lobby actions: one table of costs and effects. */
+    static Lobby.Action lobbyOf(String act) {
         return switch (act) {
-            case LETTERS -> LETTERS_PENCE;
-            case VISITS -> VISITS_PENCE;
-            case DINNER -> DINNER_PENCE;
-            default -> 0;
+            case LETTERS -> Lobby.Action.LETTER;
+            case VISITS -> Lobby.Action.ROUND;
+            case DINNER -> Lobby.Action.DINNER;
+            default -> Lobby.Action.PROMISE;
         };
     }
 
+    public static int costPence(String act) {
+        return Lobby.spec(lobbyOf(act)).pence();
+    }
+
     static double actBonus(String act) {
-        return switch (act) {
-            case LETTERS -> B_LETTERS;
-            case VISITS -> B_VISITS;
-            case DINNER -> B_DINNER;
-            case PROMISE -> B_PROMISE;
-            default -> 0.0;
-        };
+        return Lobby.spec(lobbyOf(act)).caseBonus();
     }
 
     /** @return the acts {@code clubId} has taken (the player's or an AI club's) */
@@ -387,26 +378,16 @@ public final class ExpansionCampaign {
             if (c == null || c.getId() == null || c.getId().equals(ownId)) {
                 continue;
             }
-            double s = f.standing().applyAsDouble(c);
             RandomSource dice = root.fork("elect92:" + today.getYear() + ":" + c.getId());
-            if (dice.nextDouble() >= AI_BASE + AI_PER_STANDING * Math.min(1.0, s)) {
-                continue;
-            }
             List<String> acts = new ArrayList<>();
-            if (CandidateSources.canAfford(c, LETTERS_PENCE)) {
-                Shortlists.book(c, LETTERS_PENCE, now);
-                acts.add(LETTERS);
-            }
-            if (dice.nextDouble() < 0.6 && CandidateSources.canAfford(c, VISITS_PENCE)) {
-                Shortlists.book(c, VISITS_PENCE, now);
-                acts.add(VISITS);
-            }
-            if (s >= 0.55 && dice.nextDouble() < 0.5 && CandidateSources.canAfford(c, DINNER_PENCE)) {
-                Shortlists.book(c, DINNER_PENCE, now);
-                acts.add(DINNER);
-            }
-            if (s < 0.55 && dice.nextDouble() < 0.5) {
-                acts.add(PROMISE);
+            for (Lobby.Action a : Lobby.seek(dice, f.standing().applyAsDouble(c),
+                    x -> CandidateSources.canAfford(c, Lobby.spec(x).pence()), x -> {
+                        if (Lobby.spec(x).pence() > 0) {
+                            Shortlists.book(c, Lobby.spec(x).pence(), now);
+                        }
+                    })) {
+                acts.add(a == Lobby.Action.LETTER ? LETTERS : a == Lobby.Action.ROUND ? VISITS
+                        : a == Lobby.Action.DINNER ? DINNER : PROMISE);
             }
             if (!acts.isEmpty()) {
                 sb.append(sb.length() == 0 ? "" : "|").append(c.getId()).append(':').append(String.join(",", acts));

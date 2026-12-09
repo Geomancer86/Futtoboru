@@ -72,11 +72,44 @@ public class AuthoritiesScreenTable extends VisTable {
                     (club, text) -> EntityLink.toClub(menuManager, club, text),
                     (body, office) -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.holderOf(save, Meetings.data(),
                             body, office, today, Futtoboru.randomOf((Futtoboru) game)),
-                    body -> blocLines(save, body, today, Futtoboru.randomOf((Futtoboru) game)))).left().padLeft(UiTheme.space("sm"))
-                .padTop(UiTheme.space("sm")).row();
+                    body -> blocLines(save, body, today, Futtoboru.randomOf((Futtoboru) game)))
+                .withLobbying(lobbying(save, today, Futtoboru.randomOf((Futtoboru) game)))).left()
+                .padLeft(UiTheme.space("sm")).padTop(UiTheme.space("sm")).row();
         }
         content.add(page(db.getAuthorities(), db.getCompetitions(), selected, menuManager,
                 (competition, text) -> competitionLink(menuManager, save, competition, text))).grow().left();
+    }
+
+    /** ASM-06: the player's lobby actions toward a bloc of a body: take one, and the forecast above moves with a why line. */
+    static BodiesTreeTable.Lobbying lobbying(SaveGame save, java.time.LocalDate today,
+            com.rndmodgames.futtoboru.engine.random.RandomSource rng) {
+        java.util.List<String> ids = new java.util.ArrayList<>();
+        for (com.rndmodgames.futtoboru.engine.era.Lobby.Action a : com.rndmodgames.futtoboru.engine.era.Lobby.playerActions()) {
+            ids.add(a.id());
+        }
+        return new BodiesTreeTable.Lobbying() {
+            @Override
+            public java.util.List<String> actions() {
+                return ids;
+            }
+
+            @Override
+            public boolean can(com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body, String bloc,
+                    String action) {
+                return com.rndmodgames.futtoboru.engine.era.Lobby.can(save, action(action), body.id(), bloc, today);
+            }
+
+            @Override
+            public String take(com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body, String bloc,
+                    String action) {
+                return com.rndmodgames.futtoboru.engine.era.Lobby.take(save, action(action), body.id(), bloc, "bloc",
+                        today, rng, save.getGameDate()).why();
+            }
+
+            private com.rndmodgames.futtoboru.engine.era.Lobby.Action action(String id) {
+                return com.rndmodgames.futtoboru.engine.era.Lobby.Action.valueOf(id.toUpperCase(java.util.Locale.ROOT));
+            }
+        };
     }
 
     /**
