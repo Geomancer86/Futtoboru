@@ -16,6 +16,7 @@ import java.util.TreeMap;
 import java.util.concurrent.ConcurrentHashMap;
 
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.engine.cup.Qualification;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.system.Log;
@@ -710,6 +711,104 @@ public final class ForeignLeagues {
             return made;
         }
 
+        /**
+         * ARG67-06: the second tournament's clubs as the qualification rule names them from the first tournament's
+         * table (cut into its zones, as the places of a table are dealt to zones) and the rule's invited clubs by data
+         * id; an invited club the digest world does not hold enters as a name (no squad).
+         */
+        private List<String> entrants(Qualification.Rule rule, Split split, int year, List<Row> firstRows) {
+            List<String> ids = new ArrayList<>();
+            for (Row r : firstRows) {
+                ids.add(r.club());
+            }
+            int zones = Math.max(1, split.firstZones());
+            Qualification.Outcomes world = new Qualification.Outcomes() {
+                @Override
+                public Long holder(String competition, LocalDate by) {
+                    return null;
+                }
+
+                @Override
+                public List<Long> finalists(String competition, LocalDate by) {
+                    return List.of();
+                }
+
+                @Override
+                public List<Long> table(String competition, LocalDate by) {
+                    List<Long> out = new ArrayList<>();
+                    if (split.first().equals(competition)) {
+                        for (int i = 0; i < firstRows.size(); i++) {
+                            out.add((long) i);
+                        }
+                    }
+                    return out;
+                }
+
+                @Override
+                public List<Long> table(String pyramid, int level, LocalDate by) {
+                    return List.of();
+                }
+
+                @Override
+                public List<List<Long>> sections(String competition, LocalDate by) {
+                    List<List<Long>> out = new ArrayList<>();
+                    if (split.first().equals(competition)) {
+                        for (int z = 0; z < zones; z++) {
+                            List<Long> zone = new ArrayList<>();
+                            for (int i = z; i < firstRows.size(); i += zones) {
+                                zone.add((long) i);
+                            }
+                            out.add(zone);
+                        }
+                    }
+                    return out;
+                }
+
+                @Override
+                public List<Long> reached(String competition, String stage, LocalDate by) {
+                    return List.of();
+                }
+
+                @Override
+                public java.util.Set<Long> entrants(String competition) {
+                    return java.util.Set.of();
+                }
+
+                @Override
+                public Long club(String dataId) {
+                    int at = ids.indexOf(dataId);
+                    if (at < 0) {
+                        ids.add(dataId);
+                        at = ids.size() - 1;
+                    }
+                    return (long) at;
+                }
+
+                @Override
+                public String town(Long club) {
+                    return null;
+                }
+            };
+            List<String> out = new ArrayList<>();
+            for (Long c : Qualification.resolve(rule, world, year, id -> true, 0).clubs()) {
+                String id = ids.get(c.intValue());
+                out.add(id);
+                if (c >= firstRows.size()) {
+                    interiorName(id);
+                }
+            }
+            return out;
+        }
+
+        /** the club's name from the game data when this league's own names lack it */
+        private synchronized void interiorName(String id) {
+            com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance();
+            com.rndmodgames.futtoboru.data.Club data = db != null ? db.getClubByDataId(id) : null;
+            if (data != null && data.getName() != null) {
+                names.putIfAbsent(id, data.getName());
+            }
+        }
+
         private Season makeSecond(long seed, int year, Split split) {
             Season first = season(seed, year);
             ForeignLeagueManifest.Rules rules = entry.rules();
@@ -717,13 +816,34 @@ public final class ForeignLeagues {
                     ? table(first.clubs(), first.results(), LocalDate.MAX, rules) : first.finalRows();
             List<String> clubs = new ArrayList<>();
             Map<String, Double> strength = new LinkedHashMap<>();
+            Map<String, Row> byClub = new LinkedHashMap<>();
             for (Row r : firstRows) {
-                if (clubs.size() >= split.secondClubs()) {
-                    break;
+                byClub.put(r.club(), r);
+            }
+            // ARG67-06: the same dated rows as a full-depth career (Qualification of the second competition); a year with
+            // no row keeps the first tournament's top secondClubs
+            Qualification.Rule rule = Qualification.at(split.second(), year);
+            if (rule == null) {
+                rule = Qualification.first(split.second());
+            }
+            if (rule != null) {
+                clubs.addAll(entrants(rule, split, year, firstRows));
+            } else {
+                for (Row r : firstRows) {
+                    if (clubs.size() >= split.secondClubs()) {
+                        break;
+                    }
+                    clubs.add(r.club());
                 }
-                clubs.add(r.club());
+            }
+            for (String c : clubs) {
+                Row r = byClub.get(c);
+                if (r == null) { // an interior club not in the digest world: a name, no table behind it (placeholder, D30)
+                    strength.put(c, PROMOTED_STRENGTH);
+                    continue;
+                }
                 double ppg = r.played() == 0 ? 1.0 : r.points() / ((double) rules.pointsWin() * r.played());
-                strength.put(r.club(), 0.25 + 0.5 * Math.min(1.0, ppg));
+                strength.put(c, 0.25 + 0.5 * Math.min(1.0, ppg));
             }
             RandomSource rng = RandomSource.seeded(seed).fork(forkName(entry.id(), year) + ":" + split.second());
             List<Result> results = new ArrayList<>();
@@ -767,8 +887,10 @@ public final class ForeignLeagues {
      * ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7): from {@code from} the league plays two competitions a year, each with
      * its own id, table and champion: the Argentine Metropolitano (3 March - 6 August 1967, es Wikipedia) and Nacional
      * (8 September - 17 December 1967, 16 clubs, one round). Openings are the 1967 days (placeholder for later years,
-     * D30); the Metropolitano's zones and final are played as one table, the Nacional's 4 interior clubs as the
-     * Metropolitano's next four (placeholder: no interior club is in the game yet).
+     * D30); the Metropolitano's zones and final are played as one table. In the AI digest the Nacional's entrants are the
+     * year's {@code qualification.json} rows (ARG67-06: the Metropolitano's places per zone, the table dealt into
+     * {@link #firstZones} zones, plus the interior clubs by name from data); a year with no row takes the table's top
+     * {@link #secondClubs}.
      */
     public record Split(int from, String first, String second, int secondClubs, Opening firstOpening,
             Opening secondOpening, int firstZones, String finalGroundClub) {
