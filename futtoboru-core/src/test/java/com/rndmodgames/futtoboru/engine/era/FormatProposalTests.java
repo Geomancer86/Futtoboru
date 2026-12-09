@@ -168,4 +168,17 @@ class FormatProposalTests {
         assertTrue(FormatProposal.daily(g, MEETING.plusDays(1), RandomSource.seeded(3), null, DATA).isEmpty(),
                 "only on the meeting day");
     }
+
+    @Test
+    void theChairTablesADraftFromTheDeskAndOthersMayNot() {
+        SaveGame g = game(1, 1);
+        assertFalse(FormatProposal.mayTable(g, BODY, MEETING), "only the chair tables");
+        PoliticsState.of(g).presidencies().put("assoc/president", "1967-01-01");
+        assertTrue(FormatProposal.mayTable(g, BODY, MEETING));
+        assertEquals(16, FormatProposal.currentSize(g, BODY, MEETING));
+        assertFalse(FormatProposal.forecastOf(g, BODY, MEETING, 20, 1, 2, 2).isEmpty());
+        Outcome o = FormatProposal.tableFor(g, BODY, MEETING, RandomSource.seeded(5), null, 20, 1, 2, 2);
+        assertNotNull(o.letter());
+        assertNotNull(FormatProposal.minute(g, new Proposal("assoc", COMP, 1967, 20, 1, 0, 2, 2, null)), "tabling records the proposal");
+    }
 }

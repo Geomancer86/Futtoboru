@@ -237,6 +237,62 @@ public final class FormatProposal {
         return w == Math.rint(w) ? String.valueOf((long) w) : String.format(Locale.ROOT, "%.1f", w);
     }
 
+    // ------------------------------------------------------------------------------------------------ the player
+
+    /** the season a format tabled on {@code day} starts in: the next one */
+    public static int nextYear(LocalDate day) {
+        return Committee.season(day) + 1;
+    }
+
+    /** the league a body's format proposal is about (its top one), or null */
+    public static League leagueOf(SaveGame game, Body body) {
+        List<League> all = body == null ? List.of() : leaguesOf(game, body);
+        return all.isEmpty() ? null : all.get(0);
+    }
+
+    /** true when the player may table a format at {@code body} on {@code day}: he chairs it, it has an assembly and a league */
+    public static boolean mayTable(SaveGame game, Body body, LocalDate day) {
+        return game != null && body != null && day != null && Committee.active(game) && Presidency.holds(game, body)
+                && BlocVote.assembly(body, day) != null && leagueOf(game, body) != null;
+    }
+
+    /** the size the league is voted to be (or is) for the coming season */
+    public static int currentSize(SaveGame game, Body body, LocalDate day) {
+        League l = leagueOf(game, body);
+        if (l == null) {
+            return 0;
+        }
+        Integer voted = sizeFor(game, Leagues.dataIdOf(game, l), nextYear(day));
+        return voted != null ? voted : l.getLeagueClubs().size();
+    }
+
+    /** the proposal for the body's top league from next season */
+    public static Proposal draft(SaveGame game, Body body, LocalDate day, int size, int sections, int up, int down) {
+        League l = leagueOf(game, body);
+        return new Proposal(body.id(), l == null ? null : Leagues.dataIdOf(game, l), nextYear(day), size, sections, 0,
+                up, down, null);
+    }
+
+    /** the forecast of a draft per group, words + stars */
+    public static List<String> forecastOf(SaveGame game, Body body, LocalDate day, int size, int sections, int up,
+            int down) {
+        return forecast(game, body, draft(game, body, day, size, sections, up, down), day, currentSize(game, body, day));
+    }
+
+    /** the player-president tables a draft: the vote, and on a tie his casting vote is for his own motion */
+    public static Outcome tableFor(SaveGame game, Body body, LocalDate day, RandomSource rng, MessageManager messages,
+            int size, int sections, int up, int down) {
+        if (!mayTable(game, body, day)) {
+            return new Outcome(false, "fmt_bad_proposal", 0, null);
+        }
+        Outcome o = table(game, body, draft(game, body, day, size, sections, up, down), currentSize(game, body, day), day,
+                rng, true, false);
+        if (o.letter() != null && messages != null) {
+            messages.deliverMessage(o.letter());
+        }
+        return o;
+    }
+
     // ------------------------------------------------------------------------------------------------ the AI
 
     /** the leagues of a body in the game (its member clubs' prefix of data ids; {@code *}: every league), top level first */

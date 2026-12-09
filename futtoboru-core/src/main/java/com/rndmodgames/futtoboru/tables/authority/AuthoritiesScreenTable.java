@@ -73,11 +73,51 @@ public class AuthoritiesScreenTable extends VisTable {
                     (body, office) -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.holderOf(save, Meetings.data(),
                             body, office, today, Futtoboru.randomOf((Futtoboru) game)),
                     body -> blocLines(save, body, today, Futtoboru.randomOf((Futtoboru) game)))
-                .withLobbying(lobbying(save, today, Futtoboru.randomOf((Futtoboru) game)))).left()
+                .withLobbying(lobbying(save, today, Futtoboru.randomOf((Futtoboru) game)))
+                .withFormatting(formatting(save, today, Futtoboru.randomOf((Futtoboru) game),
+                        ((Futtoboru) game).getGameEngine() != null
+                                ? ((Futtoboru) game).getGameEngine().getMessageManager() : null))).left()
                 .padLeft(UiTheme.space("sm")).padTop(UiTheme.space("sm")).row();
         }
         content.add(page(db.getAuthorities(), db.getCompetitions(), selected, menuManager,
                 (competition, text) -> competitionLink(menuManager, save, competition, text))).grow().left();
+    }
+
+    /** ASM-17: the player-president's format form: offered at a body he chairs, tabled through the bloc vote */
+    static BodiesTreeTable.Formatting formatting(SaveGame save, java.time.LocalDate today,
+            com.rndmodgames.futtoboru.engine.random.RandomSource rng,
+            com.rndmodgames.futtoboru.engine.messages.MessageManager messages) {
+        return new BodiesTreeTable.Formatting() {
+            @Override
+            public boolean offered(com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body) {
+                return com.rndmodgames.futtoboru.engine.era.FormatProposal.mayTable(save, body, today);
+            }
+
+            @Override
+            public int current(com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body) {
+                return com.rndmodgames.futtoboru.engine.era.FormatProposal.currentSize(save, body, today);
+            }
+
+            @Override
+            public int fromYear() {
+                return com.rndmodgames.futtoboru.engine.era.FormatProposal.nextYear(today);
+            }
+
+            @Override
+            public java.util.List<String> forecast(com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body,
+                    int size, int sections, int up, int down) {
+                return com.rndmodgames.futtoboru.engine.era.FormatProposal.forecastOf(save, body, today, size, sections,
+                        up, down);
+            }
+
+            @Override
+            public String table(com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body, int size, int sections,
+                    int up, int down) {
+                com.rndmodgames.futtoboru.engine.era.FormatProposal.Outcome o = com.rndmodgames.futtoboru.engine.era.FormatProposal
+                        .tableFor(save, body, today, rng, messages, size, sections, up, down);
+                return o.letter() != null ? o.letter().getPlainTextMessage() : LanguageModLoader.getValue(o.reason());
+            }
+        };
     }
 
     /** ASM-06: the player's lobby actions toward a bloc of a body: take one, and the forecast above moves with a why line. */

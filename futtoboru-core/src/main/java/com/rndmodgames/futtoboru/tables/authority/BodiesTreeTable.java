@@ -65,6 +65,33 @@ public class BodiesTreeTable extends VisTable {
         String take(Body body, String bloc, String action);
     }
 
+    /** ASM-17: the player-president's format form (null = none offered) */
+    public interface Formatting {
+        boolean offered(Body body);
+
+        /** the clubs the league has (or is voted to have) for the coming season */
+        int current(Body body);
+
+        /** the season the format would start in */
+        int fromYear();
+
+        /** the forecast per group, words + stars */
+        List<String> forecast(Body body, int size, int sections, int up, int down);
+
+        /** tables the draft; returns the result text (the vote's why lines) */
+        String table(Body body, int size, int sections, int up, int down);
+    }
+
+    public static final String FORMAT_OPEN = "gbh-format-open-";
+    public static final String FORMAT_FORECAST = "gbh-format-forecast-";
+    public static final String FORMAT_VOTE = "gbh-format-vote-";
+    public static final String FORMAT_RESULT = "gbh-format-result-";
+    public static final String FORMAT_STEP = "gbh-format-step-";
+    private Formatting formatting;
+    /** per body: the open form's draft {size, sections, up, down} */
+    private final java.util.Map<String, int[]> drafts = new java.util.HashMap<>();
+    private final java.util.Map<String, String> formatResult = new java.util.HashMap<>();
+
     private Lobbying lobbying;
     private final java.util.Map<String, String> lobbyResult = new java.util.HashMap<>();
 
@@ -101,6 +128,13 @@ public class BodiesTreeTable extends VisTable {
     /** ASM-06: offers the lobby actions under each bloc line */
     public BodiesTreeTable withLobbying(Lobbying lobbying) {
         this.lobbying = lobbying;
+        rebuild();
+        return this;
+    }
+
+    /** ASM-17: offers the player-president's "table a format proposal" form on his body's card */
+    public BodiesTreeTable withFormatting(Formatting formatting) {
+        this.formatting = formatting;
         rebuild();
         return this;
     }
@@ -192,6 +226,9 @@ public class BodiesTreeTable extends VisTable {
                 result.setName(LOBBY_RESULT + b.id());
                 box.add(result).width(w).left().row();
             }
+            if (formatting != null && formatting.offered(b)) {
+                box.add(formatForm(b)).left().padTop(pad).row();
+            }
             String meeting = node.nextMeeting() == null ? LanguageModLoader.getValue("gbh_no_meeting")
                     : LanguageModLoader.format("gbh_next_meeting", GameFormat.mediumDate(node.nextMeeting()));
             box.add(line(meeting, false)).width(w).left().row();
@@ -199,6 +236,81 @@ public class BodiesTreeTable extends VisTable {
         }
         row.add(box).left();
         return row;
+    }
+
+    private VisTable formatForm(Body b) {
+        VisTable t = new VisTable(true);
+        t.defaults().left();
+        float w = CompetitionUi.PARAGRAPH_WIDTH;
+        int[] d = drafts.get(b.id());
+        VisTextButton open = new VisTextButton(d == null ? LanguageModLoader.getValue("fmt_btn_open") : LanguageModLoader.getValue("fmt_btn_close"));
+        open.setName(FORMAT_OPEN + b.id());
+        open.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (drafts.containsKey(b.id())) {
+                    drafts.remove(b.id());
+                } else {
+                    drafts.put(b.id(), new int[] { formatting.current(b), 1, 2, 2 });
+                }
+                rebuild();
+            }
+        });
+        t.add(open).left().row();
+        if (formatResult.containsKey(b.id())) {
+            VisLabel result = line(formatResult.get(b.id()), false);
+            result.setName(FORMAT_RESULT + b.id());
+            t.add(result).width(w).left().row();
+        }
+        if (d == null) {
+            return t;
+        }
+        t.add(line(LanguageModLoader.format("fmt_form_head", formatting.current(b), formatting.fromYear()), false))
+                .width(w).left().row();
+        String[] keys = { "fmt_form_size", "fmt_form_sections", "fmt_form_up", "fmt_form_down" };
+        int[] lo = { com.rndmodgames.futtoboru.engine.era.FormatProposal.MIN_SIZE, 1, 0, 0 };
+        int[] hi = { com.rndmodgames.futtoboru.engine.era.FormatProposal.MAX_SIZE,
+                com.rndmodgames.futtoboru.engine.era.FormatProposal.MAX_SECTIONS,
+                com.rndmodgames.futtoboru.engine.era.FormatProposal.MAX_PLACES,
+                com.rndmodgames.futtoboru.engine.era.FormatProposal.MAX_PLACES };
+        int[] step = { 2, 1, 1, 1 };
+        for (int i = 0; i < 4; i++) {
+            final int k = i;
+            VisTable row = new VisTable(true);
+            row.defaults().left();
+            row.add(WrapLabel.wrapped(LanguageModLoader.format(keys[i], d[i]))).width(UiTheme.size("col.xwide")).left();
+            for (int sign : new int[] { -1, 1 }) {
+                VisTextButton b2 = new VisTextButton(sign < 0 ? LanguageModLoader.getValue("fmt_step_less") : LanguageModLoader.getValue("fmt_step_more"));
+                b2.setName(FORMAT_STEP + b.id() + "/" + k + (sign < 0 ? "-" : "+"));
+                b2.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        d[k] = Math.max(lo[k], Math.min(hi[k], d[k] + sign * step[k]));
+                        rebuild();
+                    }
+                });
+                row.add(b2);
+            }
+            t.add(row).left().row();
+        }
+        t.add(line(LanguageModLoader.getValue("fmt_form_forecast"), true)).width(w).left().row();
+        for (String f : formatting.forecast(b, d[0], d[1], d[2], d[3])) {
+            VisLabel fl = line(f, false);
+            fl.setName(FORMAT_FORECAST + b.id());
+            t.add(fl).width(w).left().row();
+        }
+        VisTextButton vote = new VisTextButton(LanguageModLoader.getValue("fmt_btn_vote"));
+        vote.setName(FORMAT_VOTE + b.id());
+        vote.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                formatResult.put(b.id(), formatting.table(b, d[0], d[1], d[2], d[3]));
+                drafts.remove(b.id());
+                rebuild();
+            }
+        });
+        t.add(vote).left().row();
+        return t;
     }
 
     private VisTable lobbyButtons(Body b, String bloc) {
