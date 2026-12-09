@@ -103,11 +103,12 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG69SQR | redo of held RB3-ARG69SQ (Primera 1969-70 squads) under the WS identity rule | merged (research cb2666779) | 29+29 clubs, 1,722 new sourced men, line-ups = 2x matches of 69R; 70 same-club merges (13 one-letter typo merges: review); validator 0 |
 | RB3-ARG71SQR | redo of held RB3-ARG71SQ (Primera 1971-72 squads) under the WS identity rule | merged (research 2c962cabe) | 24+24 clubs, 1,707 new sourced men, 244 same-club merges; validator 0; 7 interior clubs not staged (69R -ar-unresolved: Huracan CR, Huracan IW, Juventud Antoniana, Guarani AF, Don Orione 1971; Bartolome Mitre, Independiente Trelew 1972) |
 | RB3-ARG73SQR | redo of RB3-ARG73SQ (Primera 1973 squads; name-matched, treat as held) under the WS identity rule | merged (research 04e5ecc84) | 30 clubs, 827 new sourced men, 64 same-club merges; 1 fold-order club error (cipolletti); Racing Nacional r6 line-up not printed |
-| RB3-ARG74SQR | redo of RB3-ARG74SQ (Primera 1974 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | running | `b3/R-RB3-ARG74SQR` |
+| RB3-ARG74SQR | redo of RB3-ARG74SQ (Primera 1974 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | merged (research c5c0c5ebc) | 36 clubs, 941 new sourced men, 23 same-club merges; validator 0 |
 | RB3-ARG75SQR | redo of RB3-ARG75SQ (Primera 1975 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | running | `b3/R-RB3-ARG75SQR` |
 | RB3-ARG77SQR | redo of RB3-ARG77SQ (Primera 1977 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | running | `b3/R-RB3-ARG77SQR` |
 | RB3-ARG79SQ | Primera squads 1979 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG76SQ | merged (research 543ba46fa) | 32 clubs, 830 new sourced men, 14 same-club prefix merges; validator run not finished (WS fold validates) |
 | RB3-ARG80SQ | Primera squads 1980 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG79SQ | running | `b3/R-RB3-ARG80SQ` |
+| RB3-ARG81SQ | Primera squads 1981 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG79SQ | running | `b3/R-RB3-ARG81SQ` |
 
 ## WS bug queue: Argentine career review (ARG-REV, 2026-12-10; D31 bugs first; cards in futtoboru-private/review-arg)
 | Card | What | Size |
