@@ -48,7 +48,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
  * one champion; both in the history; and 1968 rolls over and splits again with no error.
  */
 @Tag("slow") // a 1965 Argentine world and three rollovers, ~15 s
-class ArgentineSplitYearCareerTests extends BaseTest {
+class SplitYearCareerTests extends BaseTest {
 
     private static final long SEED = 1967L;
 
@@ -111,7 +111,7 @@ class ArgentineSplitYearCareerTests extends BaseTest {
     /** every level's edition of {@code year} gets a final table (the Primera too unless the split year sets it) */
     private static void finishByHand(int year, boolean primera) {
         for (String division : LEVELS) {
-            if (!primera && division.equals(ArgentineSplitYear.PRIMERA)) {
+            if (!primera && division.equals(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA)) {
                 continue;
             }
             League l = Leagues.byDataId(game, division);
@@ -171,32 +171,32 @@ class ArgentineSplitYearCareerTests extends BaseTest {
     }
 
     private static Year playSplitYear(int year) {
-        League primera = Leagues.byDataId(game, ArgentineSplitYear.PRIMERA);
-        CompetitionEdition metro = ArgentineSplitYear.metropolitanoOf(game, year);
+        League primera = Leagues.byDataId(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA);
+        CompetitionEdition metro = SplitYear.metropolitanoOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, year);
         assertNotNull(metro, "the " + year + " Primera opens as the Metropolitano");
         List<Integer> sizes = new ArrayList<>();
         for (CupSection s : metro.getSections()) {
             sizes.add(s.getClubIds().size());
         }
         Long own = game.getCurrentClub().getId();
-        List<Match> zone = playUntil(LocalDate.of(year, 12, 31), ArgentineSplitYear.ZONE);
+        List<Match> zone = playUntil(LocalDate.of(year, 12, 31), SplitYear.ZONE);
         LocalDate opening = zone.stream().map(m -> m.getMatchDateTime().toLocalDate()).min(LocalDate::compareTo).get();
         LocalDate last = zone.stream().map(m -> m.getMatchDateTime().toLocalDate()).max(LocalDate::compareTo).get();
         boolean ownPlays = zone.stream().anyMatch(m -> own.equals(m.getHomeClubId()) || own.equals(m.getAwayClubId()));
         day(last);
-        List<Match> semis = playUntil(LocalDate.of(year, 12, 31), ArgentineSplitYear.SEMI);
+        List<Match> semis = playUntil(LocalDate.of(year, 12, 31), SplitYear.SEMI);
         List<LocalDate> semiDays = new ArrayList<>();
         for (Match m : semis) {
             semiDays.add(m.getMatchDateTime().toLocalDate());
         }
         day(semiDays.isEmpty() ? last : semiDays.get(0));
-        List<Match> fin = playUntil(LocalDate.of(year, 12, 31), ArgentineSplitYear.FINAL);
+        List<Match> fin = playUntil(LocalDate.of(year, 12, 31), SplitYear.FINAL);
         LocalDate finalDay = fin.isEmpty() ? null : fin.get(0).getMatchDateTime().toLocalDate();
-        boolean nacionalBefore = ArgentineSplitYear.nacionalOf(game, year) != null;
+        boolean nacionalBefore = SplitYear.nacionalOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, year) != null;
         day(finalDay != null ? finalDay : last);
-        CompetitionEdition nacional = ArgentineSplitYear.nacionalOf(game, year);
+        CompetitionEdition nacional = SplitYear.nacionalOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, year);
         assertNotNull(nacional, "the Nacional opens after the final");
-        List<Match> nac = playUntil(LocalDate.of(year, 12, 31), ArgentineSplitYear.NAC);
+        List<Match> nac = playUntil(LocalDate.of(year, 12, 31), SplitYear.NAC);
         LocalDate nacOpening = nac.stream().map(m -> m.getMatchDateTime().toLocalDate()).min(LocalDate::compareTo).get();
         LocalDate nacLast = nac.stream().map(m -> m.getMatchDateTime().toLocalDate()).max(LocalDate::compareTo).get();
         day(nacLast);
@@ -243,7 +243,7 @@ class ArgentineSplitYearCareerTests extends BaseTest {
             assertEquals(16, y.nacionalClubs());
             assertEquals(120, y.nacionalMatches(), "one round of 16");
             assertNotNull(y.nacionalChampion());
-            assertEquals(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.split(ArgentineSplitYear.PRIMERA, e.getKey())
+            assertEquals(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.split(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, e.getKey())
                     .secondOpening(e.getKey()), y.nacionalOpening(), "the year's printed opening (ER66-06c)");
         }
         assertEquals(LocalDate.of(1968, 3, 3), years.get(1968).opening(), "1 March 1968 -> the Sunday (ER66-06c)");
@@ -255,9 +255,9 @@ class ArgentineSplitYearCareerTests extends BaseTest {
     void theNacionalsSixteenIncludeThePrintedInteriorClubs() {
         DatabaseLoader db = DatabaseLoader.getInstance();
         for (int year : years.keySet()) {
-            List<Long> clubs = ArgentineSplitYear.nacionalOf(game, year).getParticipantClubsIds();
+            List<Long> clubs = SplitYear.nacionalOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, year).getParticipantClubsIds();
             List<Long> primera = new ArrayList<>();
-            for (String dataId : ArgentineSplitYear.nacionalRule(ArgentineSplitYear.nacionalId(year), year)
+            for (String dataId : SplitYear.nacionalRule(SplitYear.nacionalId(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, year), year)
                     .edges(com.rndmodgames.futtoboru.engine.cup.Qualification.INVITATION).get(0).clubs()) {
                 Club c = db.getClubByDataId(dataId);
                 assertNotNull(c, dataId + " is in the world");
@@ -274,8 +274,8 @@ class ArgentineSplitYearCareerTests extends BaseTest {
     /** ER66-06c: after the 1967 Metropolitano two go down and two come up (es Wikipedia; the Reclasificatorio unplayed) */
     @Test
     void the1967MetropolitanosBottomTwoGoDownAndPrimeraBsTopTwoComeUp() {
-        List<LeagueStandingRow> rows = ArgentineSplitYear.metropolitanoOf(game, 1967).getFinalStandings();
-        League primera = Leagues.byDataId(game, ArgentineSplitYear.PRIMERA);
+        List<LeagueStandingRow> rows = SplitYear.metropolitanoOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1967).getFinalStandings();
+        League primera = Leagues.byDataId(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA);
         Set<Long> now = new HashSet<>();
         for (Club c : primera.getLeagueClubs()) {
             now.add(c.getId());
@@ -289,13 +289,13 @@ class ArgentineSplitYearCareerTests extends BaseTest {
     /** FIX-SQUADTARGET: the player's club that went down in 1967 reads the rule and its place in the letter (D46) */
     @Test
     void aRelegatedPlayerClubsLetterSaysWhyWithTheRuleAndThePlace() {
-        List<LeagueStandingRow> rows = ArgentineSplitYear.metropolitanoOf(game, 1967).getFinalStandings();
+        List<LeagueStandingRow> rows = SplitYear.metropolitanoOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1967).getFinalStandings();
         Long was = game.getOwner().getCurrentClubId();
         // the bottom club, else the one above it when the bottom one is the player's own (its letter already went out
         // at the roll call, so a second copy is a duplicate and is dropped)
         Long bottom = rows.get(rows.size() - 1).getClubId();
         Club down = game.getClubById(bottom.equals(was) ? rows.get(rows.size() - 2).getClubId() : bottom);
-        League primera = Leagues.byDataId(game, ArgentineSplitYear.PRIMERA);
+        League primera = Leagues.byDataId(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA);
         int before = game.getAllMessages().size();
         game.getOwner().setCurrentClubId(down.getId());
         try {
@@ -335,11 +335,11 @@ class ArgentineSplitYearCareerTests extends BaseTest {
     @Test
     void the1968YearRollsOverAndSplitsAgain() {
         assertTrue(years.containsKey(1968));
-        CompetitionEdition m67 = ArgentineSplitYear.metropolitanoOf(game, 1967);
-        CompetitionEdition m68 = ArgentineSplitYear.metropolitanoOf(game, 1968);
+        CompetitionEdition m67 = SplitYear.metropolitanoOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1967);
+        CompetitionEdition m68 = SplitYear.metropolitanoOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1968);
         assertNotEquals(m67.getId(), m68.getId());
-        assertNotNull(ArgentineSplitYear.nacionalOf(game, 1968));
+        assertNotNull(SplitYear.nacionalOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1968));
         assertTrue(Leagues.inTwoLeagues(game).isEmpty(), "the one-league rule holds");
-        assertNull(Leagues.byDataId(game, ArgentineSplitYear.nacionalId(1968)), "the Nacional is a competition, not a league");
+        assertNull(Leagues.byDataId(game, SplitYear.nacionalId(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1968)), "the Nacional is a competition, not a league");
     }
 }

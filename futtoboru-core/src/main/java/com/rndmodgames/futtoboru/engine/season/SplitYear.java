@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.engine.cup.CupGroups;
 import com.rndmodgames.futtoboru.engine.cup.Qualification;
+import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagueManifest;
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
@@ -59,27 +60,25 @@ import com.rndmodgames.localization.LanguageModLoader;
  * {@code NAC}; interzonal {@code MZI}). Promotion and relegation: the pyramid's links read the Primera edition's final
  * table (ER66-06c: the printed counts per year, 1967-72; the Reclasificatorio is not played).
  */
-public final class ArgentineSplitYear {
-
-    public static final String PRIMERA = ForeignLeagues.ARGENTINA;
+public final class SplitYear {
 
     /** DC-06w (D80): the first tournament's competition id of {@code year}'s split (the Metropolitano), or null */
-    public static String metroId(int year) {
-        ForeignLeagues.Split s = ForeignLeagues.split(PRIMERA, year);
+    public static String metroId(String league, int year) {
+        ForeignLeagues.Split s = ForeignLeagues.split(league, year);
         return s != null ? s.first() : null;
     }
 
     /** DC-06w (D80): the second tournament's competition id of {@code year}'s split (the Nacional), or null */
-    public static String nacionalId(int year) {
-        ForeignLeagues.Split s = ForeignLeagues.split(PRIMERA, year);
+    public static String nacionalId(String league, int year) {
+        ForeignLeagues.Split s = ForeignLeagues.split(league, year);
         return s != null ? s.second() : null;
     }
 
     /**
      * ARG67-01b: the Metropolitano's zones in {@code year} (the split block's {@code zones}), or -1 with no split
      */
-    static int zones(int year) {
-        ForeignLeagues.Split s = ForeignLeagues.split(PRIMERA, year);
+    static int zones(String league, int year) {
+        ForeignLeagues.Split s = ForeignLeagues.split(league, year);
         return s != null ? Math.max(1, s.firstZones()) : -1;
     }
 
@@ -97,12 +96,12 @@ public final class ArgentineSplitYear {
     static final List<TieBreaker> ORDER = List.of(TieBreaker.POINTS, TieBreaker.GOAL_AVERAGE, TieBreaker.GOALS_SCORED,
             TieBreaker.LOTS);
 
-    private ArgentineSplitYear() {
+    private SplitYear() {
     }
 
     /** @return true when the league's season of {@code year} is played as the Metropolitano and the Nacional */
     public static boolean splits(League league, int year) {
-        return league != null && PRIMERA.equals(league.getDataId()) && ForeignLeagues.split(PRIMERA, year) != null;
+        return league != null && league.getDataId() != null && ForeignLeagues.split(league.getDataId(), year) != null;
     }
 
     // ------------------------------------------------------------------------------------------------ the year opens
@@ -112,14 +111,14 @@ public final class ArgentineSplitYear {
      * their matches in every club's fixtures.
      */
     public static List<Match> open(SaveGame game, League primera, CompetitionEdition edition, int year) {
-        ForeignLeagues.Split split = ForeignLeagues.split(PRIMERA, year);
+        ForeignLeagues.Split split = ForeignLeagues.split(primera.getDataId(), year);
         List<Match> made = new ArrayList<>();
         if (game == null || split == null || primera.getLeagueClubs() == null) {
             return made;
         }
         List<Long> seeded = seededOrder(primera);
         List<List<Long>> zones = new ArrayList<>();
-        int zoneCount = zones(year);
+        int zoneCount = zones(primera.getDataId(), year);
         for (int z = 0; z < zoneCount; z++) {
             zones.add(new ArrayList<>());
         }
@@ -157,7 +156,7 @@ public final class ArgentineSplitYear {
         edition.setStartDate(opening.atStartOfDay());
         edition.setEndDate(last.plusDays(7).atTime(23, 0)); // the final's day
         schedule(game, made);
-        Log.info(Log.ENGINE_AUTHORITY, "ArgentineSplitYear", edition.getName() + ": Metropolitano zones of "
+        Log.info(Log.ENGINE_AUTHORITY, "SplitYear", edition.getName() + ": Metropolitano zones of "
                 + zones.get(0).size() + " and " + zones.get(1).size() + ", " + made.size() + " matches from " + opening);
         return made;
     }
@@ -240,19 +239,26 @@ public final class ArgentineSplitYear {
         if (game == null || game.getMainAuthority() == null) {
             return;
         }
-        League primera = Leagues.byDataId(game, PRIMERA);
+        for (ForeignLeagueManifest.Entry entry : ForeignLeagueManifest.entries()) {
+            if (entry.split() != null) {
+                daily(game, Leagues.byDataId(game, entry.id()), messages);
+            }
+        }
+    }
+
+    private static void daily(SaveGame game, League primera, MessageManager messages) {
         if (primera == null || primera.getEditions() == null) {
             return;
         }
         for (CompetitionEdition edition : new ArrayList<>(primera.getEditions())) {
-            if (edition == null || edition.getStartDate() == null
-                    || edition.getSections().size() != zones(edition.getStartDate().getYear())) {
+            if (edition == null || edition.getStartDate() == null || edition.getSections().size() != zones(
+                    primera.getDataId(), edition.getStartDate().getYear())) {
                 continue;
             }
             try {
                 step(game, primera, edition, messages);
             } catch (RuntimeException e) {
-                Log.error(Log.ENGINE_AUTHORITY, "ArgentineSplitYear", "Split year " + edition.getName() + " failed", e);
+                Log.error(Log.ENGINE_AUTHORITY, "SplitYear", "Split year " + edition.getName() + " failed", e);
             }
         }
     }
@@ -282,7 +288,7 @@ public final class ArgentineSplitYear {
             }
         }
         semis.sort(Comparator.comparing(Match::getBracketPath));
-        Long metroId = competitionId(game, metroId(year));
+        Long metroId = competitionId(game, metroId(primera.getDataId(), year));
         if (semis.isEmpty()) {
             List<Long> a = top(metro.getSections().get(0), ZONE_QUALIFY);
             List<Long> b = top(metro.getSections().get(1), ZONE_QUALIFY);
@@ -300,7 +306,7 @@ public final class ArgentineSplitYear {
             Long w1 = winner(semis.get(0), merged);
             Long w2 = winner(semis.get(1), merged);
             Match f = match(game, w1, w2, lastZoneDay.plusDays(7), metroId, metro.getId(), FINAL);
-            ForeignLeagues.Split split = ForeignLeagues.split(PRIMERA, year);
+            ForeignLeagues.Split split = ForeignLeagues.split(primera.getDataId(), year);
             f.setVenue(neutralGround(game, merged, w1, w2, split != null ? split.finalGroundClub() : null));
             schedule(game, List.of(f));
             return;
@@ -325,9 +331,9 @@ public final class ArgentineSplitYear {
                     LanguageModLoader.format("split_metro_champion_text", year, name(game, champion),
                             name(game, runnerUp), fin.getHomeGoals() + "-" + fin.getAwayGoals()));
         }
-        CompetitionEdition nacional = nacionalOf(game, year);
+        CompetitionEdition nacional = nacionalOf(game, primera.getDataId(), year);
         if (nacional == null) {
-            openNacional(game, metro, year);
+            openNacional(game, primera.getDataId(), metro, year);
             return;
         }
         if (nacional.getChampionsId() != null) {
@@ -484,9 +490,9 @@ public final class ArgentineSplitYear {
         return c != null ? c.getId() : null;
     }
 
-    private static void openNacional(SaveGame game, CompetitionEdition metro, int year) {
-        Competition record = competition(game, nacionalId(year));
-        ForeignLeagues.Split split = ForeignLeagues.split(PRIMERA, year);
+    private static void openNacional(SaveGame game, String league, CompetitionEdition metro, int year) {
+        Competition record = competition(game, nacionalId(league, year));
+        ForeignLeagues.Split split = ForeignLeagues.split(league, year);
         if (record == null || split == null) {
             return;
         }
@@ -517,13 +523,13 @@ public final class ArgentineSplitYear {
         }
         record.getEditions().add(ed);
         schedule(game, made);
-        Log.info(Log.ENGINE_AUTHORITY, "ArgentineSplitYear", ed.getName() + ": " + clubs.size() + " clubs, "
+        Log.info(Log.ENGINE_AUTHORITY, "SplitYear", ed.getName() + ": " + clubs.size() + " clubs, "
                 + made.size() + " matches from " + opening);
     }
 
     /** @return the Nacional's edition of {@code year}, or null */
-    public static CompetitionEdition nacionalOf(SaveGame game, int year) {
-        Competition record = competition(game, nacionalId(year));
+    public static CompetitionEdition nacionalOf(SaveGame game, String league, int year) {
+        Competition record = competition(game, nacionalId(league, year));
         if (record == null || record.getEditions() == null) {
             return null;
         }
@@ -536,14 +542,14 @@ public final class ArgentineSplitYear {
     }
 
     /** @return the Primera's (Metropolitano's) edition of {@code year}, or null */
-    public static CompetitionEdition metropolitanoOf(SaveGame game, int year) {
-        League primera = Leagues.byDataId(game, PRIMERA);
+    public static CompetitionEdition metropolitanoOf(SaveGame game, String league, int year) {
+        League primera = Leagues.byDataId(game, league);
         if (primera == null || primera.getEditions() == null) {
             return null;
         }
         for (CompetitionEdition e : primera.getEditions()) {
             if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == year
-                    && e.getSections().size() == zones(year)) {
+                    && e.getSections().size() == zones(league, year)) {
                 return e;
             }
         }
