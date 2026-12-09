@@ -232,6 +232,10 @@ public final class NationalOffers {
                 open(game, country, day, "body");
             }
         }
+        if (bodyCountry != null && game.getSeed() != null) { // NAT-16: the AI sides fill their staff posts
+            NationalStaff.daily(game, data, bodyCountry, day.atTime(9, 0),
+                    com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(game.getSeed()));
+        }
         for (Vacancy v : new ArrayList<>(game.getNationalVacancies())) {
             if (NationalJob.holds(game, v.country)) {
                 game.getNationalVacancies().remove(v);

@@ -142,12 +142,12 @@ public final class AwayWindows {
     }
 
     /** NAT-12: the national data of these windows (null for {@link #NONE}). */
-    NationalData national() {
+    public NationalData national() {
         return national;
     }
 
     /** NAT-12: body id to country id. */
-    Map<String, String> bodyCountry() {
+    public Map<String, String> bodyCountry() {
         return bodyCountry;
     }
 

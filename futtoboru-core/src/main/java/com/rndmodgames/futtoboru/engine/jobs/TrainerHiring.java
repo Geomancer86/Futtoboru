@@ -617,6 +617,11 @@ public final class TrainerHiring {
         return askOf(club, man, Profession.TRAINER);
     }
 
+    /** NAT-16: what a man asks a week for a post at a body with no club (the same band, no club's wage book) */
+    public static int askFor(Person man, String post) {
+        return askOf(new Club(), man, post);
+    }
+
     /** MGR-09: what a man asks for a post: the trainer's band by his skill for that post (placeholder, D30) */
     static int askOf(Club club, Person man, String post) {
         if (!Profession.TRAINER.equals(post)) {
@@ -739,7 +744,7 @@ public final class TrainerHiring {
         return LanguageModLoader.format("trainer_poach_note", from != null ? from.getName() : "?");
     }
 
-    static String fullName(Person man) {
+    public static String fullName(Person man) {
         return ((man.getName() != null ? man.getName() : "") + " " + (man.getLastname() != null ? man.getLastname() : ""))
                 .trim();
     }
@@ -862,7 +867,7 @@ public final class TrainerHiring {
         return club.getDataId() != null ? club.getDataId() : "id" + club.getId();
     }
 
-    static Person personById(SaveGame game, Long id) {
+    public static Person personById(SaveGame game, Long id) {
         if (id == null) {
             return null;
         }
