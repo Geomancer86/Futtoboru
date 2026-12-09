@@ -10,3 +10,8 @@ Irish FA Selection Committee to May 1951; Doherty 1951-62, Peacock 1962-67, Bing
 
 ## Republic of Ireland
 Selectors until Meagan 1969 (first permanent manager, total control over selecting; two articles for the appointment); Tuohy Oct 1971-May 1973 (500 pounds a year, also a sales manager); Giles player-manager Oct 1973-Mar 1980: his article says nothing on selection powers, so "Giles first with powers" is NOT supported (Meagan is). FAI name dated 1921/1936.
+
+## Fold (RES-NAT-WALIRL, 2026-12-09)
+- `incoming/RES-NAT-WALIRL/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/nat_wal_irl_1946_75_RES-NAT-WALIRL.json`: 25 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
