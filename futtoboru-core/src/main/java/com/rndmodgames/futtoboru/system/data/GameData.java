@@ -381,7 +381,7 @@ public class GameData {
                 "list:name_decade!", "barred", "strs!", "notes", "str", "female", "list:female_decade");
         // SUCC-12 (D83 Q-1): women's first names per birth decade, a source on each row
         spec("female_decade", "decade", "int!", "source", "str!", "confidence", "enum:confidence!", "firstNames",
-                "weights!");
+                "weights!", "notes", "str");
         spec("name_decade", "decade", "int!", "origin", "enum:name_origin!", "people", "int!", "firstNames",
                 "weights!", "lastNames", "weights!");
         // G-08: the bottom clubs seek re-election at the annual meeting (seasons starting in From..Until)

@@ -395,7 +395,7 @@ SPECS = {
                   # SUCC-12 (D83 Q-1): women's first names per birth decade 1850s-1960s, a source on each row
                   "female": ("list:female_decade", False)},
     "female_decade": {"decade": ("int", True), "source": ("str", True), "confidence": ("enum:confidence", True),
-                      "firstNames": ("weights", True)},
+                      "notes": ("str", False), "firstNames": ("weights", True)},
     "name_decade": {"decade": ("int", True), "origin": ("enum:name_origin", True), "people": ("int", True),
                     "firstNames": ("weights", True), "lastNames": ("weights", True)},
     "competition": {"id": ("str", True), "name": ("str", True), "longName": ("str", False),
