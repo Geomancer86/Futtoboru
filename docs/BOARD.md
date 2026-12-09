@@ -111,10 +111,11 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG81SQ | Primera squads 1981 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG79SQ | merged (research 337838b7f) | 29 clubs, 817 new sourced men, 14 same-club merges; validator no errors |
 | RB3-ARG82SQ | Primera squads 1982 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG79SQ | merged (research 79c101cb8) | 32 clubs, 887 new sourced men, 8 same-club merges; 6 fold-order club errors (81CL) |
 | RB3-ARG83SQ | Primera squads 1983 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1983 | merged (research 48866f556) | 32 clubs, 857 new sourced men, 7 same-club merges; validator 0 |
-| RB3-ARG84SQ | Primera squads 1984 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1984 | running | `b3/R-RB3-ARG84SQ` |
+| RB3-ARG84SQ | Primera squads 1984 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1984 | merged (research fdb59789c) | 32 clubs, 794 new sourced men, 2 same-club merges; validator 5 = 5 squads on raw 81R -ar-unresolved club ids (fold-order, 81CL maps them) |
 | RB3-ARG85SQ | Primera squads 1985 Nacional + 1985-86 (first European-calendar season) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-<year> | running | `b3/R-RB3-ARG85SQ` |
 | RB3-ARG86SQ | Primera squads 1986-87 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1986-87 | running | `b3/R-RB3-ARG86SQ` |
 | RB3-ARG87SQ | Primera squads 1987-88 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1987-88 | running | `b3/R-RB3-ARG87SQ` |
+| RB3-ARG88SQ | Primera squads 1988-89 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1988-89 | running | `b3/R-RB3-ARG88SQ` |
 
 ## WS bug queue: Argentine career review (ARG-REV, 2026-12-10; D31 bugs first; cards in futtoboru-private/review-arg)
 | Card | What | Size |
