@@ -288,12 +288,15 @@ class TacticSheetScreenTest extends BaseTest {
                 assertTrue(overlaps.isEmpty(), String.join("\n", overlaps));
 
                 // the full-backs' setting and the 1965 shapes are in the book; the 1891 step is not
-                find(sheet, TacticSheetScreenTable.STEP + "fullBacks-stay");
-                find(sheet, TacticSheetScreenTable.STEP + "fullBacks-overlap");
-                find(sheet, TacticSheetScreenTable.STEP + "shape-fourTwoFour");
-                assertTrue(((VisTextButton) find(sheet, TacticSheetScreenTable.STEP + "shape-fourFourTwo"))
-                        .isDisabled(), where + ": the 4-4-2 greyed until 1966-67");
-                assertNull(sheet.findActor(TacticSheetScreenTable.STEP + "rushKeeper-always"), where);
+                // TAC66-13: the modern sheet picks steps from drop-downs
+                find(sheet, ModernInstructionsPanel.PICK + "fullBacks");
+                find(sheet, ModernInstructionsPanel.PICK + "shape");
+                assertNull(sheet.findActor(TacticSheetScreenTable.STEP + "shape-fourTwoFour"), where);
+                com.kotcrab.vis.ui.widget.VisSelectBox<?> rush = find(sheet, ModernInstructionsPanel.PICK + "rushKeeper");
+                for (Object item : rush.getItems()) {
+                    assertFalse(item.toString().equals(com.rndmodgames.localization.LanguageModLoader.getValue(
+                            TacticCatalogue.loadDefault().step("rushKeeper", "always").labelKey())), where);
+                }
 
                 // the words: the 1965 labels, no 1888-only word on any label or button
                 List<String> texts = new ArrayList<>();
@@ -317,7 +320,7 @@ class TacticSheetScreenTest extends BaseTest {
         TacticSheetScreenTable sheet = new TacticSheetScreenTable(null);
         sheet.setFilesDir(dir.toFile());
         sheet.show(game, club, null);
-        press(sheet, TacticSheetScreenTable.STEP + "fullBacks-overlap");
+        TacticSheetModernTest.pick(sheet, "fullBacks", "overlap");
         press(sheet, TacticSheetScreenTable.SAVE);
         assertEquals("overlap", TacticLibrary.active(club).getStep("fullBacks"));
         assertEquals("overlap", club.getTeamSheet().getTactic().getStep("fullBacks"));

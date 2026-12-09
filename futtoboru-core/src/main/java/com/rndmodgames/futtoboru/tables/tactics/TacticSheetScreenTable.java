@@ -222,6 +222,12 @@ public class TacticSheetScreenTable extends VisTable {
         // FIX-SPILL: the side column goes under the settings when the panel is too narrow for both (960x540)
         add(new SideBySide(settings(t), side(t), UiTheme.space("sm"), 0f, false)).top().left().colspan(2);
         row();
+        if (modern()) { // TAC66-13: the named takers and the named man-marker of the standing sheet
+            VisTable takers = new SetPieceTakersPanel(club, this::sheet, save, today(), this::rebuild);
+            takers.setBackground(CompetitionUi.card());
+            takers.pad(UiTheme.space("xs"));
+            add(takers).left().colspan(2).padTop(UiTheme.space("xs")).row();
+        }
         // TAC-05: the captain's book (the standing sheet's: written at once, not part of the tactic being edited)
         VisTable book = new CaptainsBookPanel(club, this::sheet, today(), this::rebuild);
         book.setBackground(CompetitionUi.card());
@@ -385,6 +391,13 @@ public class TacticSheetScreenTable extends VisTable {
     // ----------------------------------------------------------------------------------- the settings column
 
     private VisTable settings(Tactic t) {
+        if (modern()) { // TAC66-13: the modern sheet's instruction groups are drop-downs with a why line
+            VisTable modernCol = new VisTable(true);
+            modernCol.setName(SETTINGS);
+            modernCol.add(new ModernInstructionsPanel(catalogue, t, save, season(), country(), this::choose,
+                    this::refused)).left();
+            return UiFit.fit(modernCol);
+        }
         VisTable col = new VisTable(true);
         col.setName(SETTINGS);
         int season = season();
@@ -477,6 +490,12 @@ public class TacticSheetScreenTable extends VisTable {
         return rows;
     }
 
+    /** TAC66-13: a step the laws of the season do not allow was picked: say why, play on as before */
+    void refused(String reason) {
+        status = reason;
+        rebuild();
+    }
+
     /** chooses a step on the working copy (the shape moves no one here: the sheet takes it on Save) */
     void choose(Step step) {
         TacticSheetView.choose(editing, step, catalogue);
@@ -550,6 +569,13 @@ public class TacticSheetScreenTable extends VisTable {
         col.add(CompetitionUi.dim(LanguageModLoader.getValue("tac_sheet_places"))).left().padTop(UiTheme.space("xs"))
                 .row();
         col.add(pitch(t)).left().row();
+        if (modern()) { // TAC66-13: a role per slot, picked for the slot pressed on the pitch
+            col.add(new SlotRolePanel(t, roleSlot, roleSlotLabel(t, roleSlot), season(), country(), slot -> {
+                dirty = !editing.equals(TacticLibrary.find(club, selectedId));
+                status = "";
+                rebuild();
+            })).left().width(w).padTop(UiTheme.space("xs")).row();
+        }
         int i = 0;
         for (Position p : Position.values()) {
             String noteId = t.getNote(p);
@@ -607,7 +633,43 @@ public class TacticSheetScreenTable extends VisTable {
         return pitch;
     }
 
+    /** TAC66-13: the slot whose role the modern sheet shows (pressed on the pitch) */
+    private int roleSlot = TeamShape.SLOTS - 1;
+
+    private String roleSlotLabel(Tactic t, int slot) {
+        java.time.LocalDate day = today() != null ? today().toLocalDate() : null;
+        return LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.positions.PlaceWords
+                .slots(t.getShape().slots(), com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), day)
+                .get(slot).labelKey(day));
+    }
+
+    /** TAC66-13: a slot of the modern pitch: its place, marked when it holds a role; a press shows that slot's roles */
+    private VisTextButton roleButton(Tactic t, int slot) {
+        java.time.LocalDate day = today() != null ? today().toLocalDate() : null;
+        com.rndmodgames.futtoboru.engine.positions.Place place = com.rndmodgames.futtoboru.engine.positions.PlaceWords
+                .slots(t.getShape().slots(), com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), day).get(slot);
+        String abbr = LanguageModLoader.getValue(place.abbreviationKey());
+        boolean roled = t.getRole(slot) != null;
+        VisTextButton b = new VisTextButton(roled ? LanguageModLoader.format("tac_sheet_place_noted", abbr) : abbr,
+                UiTheme.style("button.toggle"));
+        b.setName(PLACE + slot);
+        b.setChecked(slot == roleSlot);
+        UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_sheet_place", LanguageModLoader.getValue(
+                place.labelKey(day))));
+        b.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                roleSlot = slot;
+                rebuild();
+            }
+        });
+        return b;
+    }
+
     private VisTextButton placeButton(Tactic t, Position p, int slot) {
+        if (modern()) {
+            return roleButton(t, slot);
+        }
         java.time.LocalDate day = today() != null ? today().toLocalDate() : null; // POS-c: the slot's place of the day
         com.rndmodgames.futtoboru.engine.positions.Place place = com.rndmodgames.futtoboru.engine.positions.PlaceWords
                 .slots(t.getShape().slots(), com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), day).get(slot);
