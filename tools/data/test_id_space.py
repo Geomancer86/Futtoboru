@@ -50,21 +50,22 @@ def test_no_number_in_ids_json_ever_changes(ref):
         assert new["next"] >= old["next"], f"{f}: `next` lowered"
         for kind, lst in old.get("retired", {}).items():
             assert set(lst) <= set(new.get("retired", {}).get(kind, [])), f"{f}: a retired id came back"
-        assert new["range"][0] <= min(entries(old).values(), default=new["range"][0]), f"{f}: range start moved up"
+        assert validate.ranges_of(new)[0][0] <= min(entries(old).values(), default=validate.ranges_of(new)[0][0]), f"{f}: range start moved up"
 
 
 def test_shipped_ranges_follow_the_bands():
-    shipped = {p.name: json.loads((p / "ids.json").read_text(encoding="utf-8"))["range"]
+    shipped = {p.name: validate.ranges_of(json.loads((p / "ids.json").read_text(encoding="utf-8")))
                for p in ROOT.iterdir() if (p / "ids.json").exists()}
-    assert shipped["core"] == list(validate.CORE_BAND)
-    for pack, (a, b) in shipped.items():
+    assert shipped["core"] == [tuple(validate.CORE_BAND)]
+    flat = [(pack, a, b) for pack, rs in shipped.items() for a, b in rs]
+    for pack, a, b in flat:
         band = validate.band_of(a, b)
         assert (band == "core") == (pack == "core") and band not in (None, "mod"), (pack, a, b)
         if band == "pack":
             assert a % validate.BLOCK == 0 and b - a + 1 == validate.BLOCK, f"{pack}: one block of 10 000"
     assert "season-1890-91" in validate.RESERVED_BLOCKS, "PACK-90's block is named"
     owner = validate.RESERVED_BLOCKS["season-1890-91"]
-    assert not any(a <= owner[1] and owner[0] <= b for p, (a, b) in shipped.items() if p != "season-1890-91")
+    assert not any(a <= owner[1] and owner[0] <= b for p, a, b in flat if p != "season-1890-91")
 
 
 def test_block_order_and_reservation():

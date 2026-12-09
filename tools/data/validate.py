@@ -6265,6 +6265,28 @@ REGISTRY_MAX = 899_999       # numbers 900 000+ are for objects the game derives
 REGISTRY_FIELDS = {"range", "next", "ids", "retired", "moved"}
 
 
+def ranges_of(reg) -> list | None:
+    """IDS-BLOCK2: a registry's number ranges as [(first, last), ...] in hand-out order. `range` is one [first, last]
+    (the old form, a one-item list) or a list of such pairs; None when it is neither (check_registry reports it)."""
+    rng = reg.get("range") if isinstance(reg, dict) else None
+    if not isinstance(rng, list) or not rng:
+        return None
+    pairs = [rng] if all(is_int(x) for x in rng) else rng
+    out = []
+    for r in pairs:
+        if not (isinstance(r, list) and len(r) == 2 and all(is_int(x) for x in r)):
+            return None
+        out.append((r[0], r[1]))
+    return out
+
+
+def in_ranges(n: int, ranges) -> bool:
+    return any(a <= n <= b for a, b in ranges)
+
+
+FULL_WARN = 0.9   # IDS-BLOCK2: a pack whose last range is this full gets a warning to add a block
+
+
 def moved_entries(s: Scan) -> list:
     """PACK-89: (holder pack, kind, lower id, number, from pack, where) of every well-formed `moved` entry. A record moved
     from a season pack into core keeps the pack's number: the pack's `ids` entry stays (append-only) and core's `moved`
@@ -6382,25 +6404,32 @@ def check_registry(s: Scan):
         for k in reg:
             if k not in REGISTRY_FIELDS:
                 rep.error(where, f"unknown field `{k}` (allowed: {', '.join(sorted(REGISTRY_FIELDS))})")
-        rng, nxt = reg.get("range"), reg.get("next")
-        if not (isinstance(rng, list) and len(rng) == 2 and all(is_int(x) for x in rng)
-                and 1 <= rng[0] <= rng[1] <= REGISTRY_MAX):
-            rep.error(where, f"`range` must be [first, last] with 1 <= first <= last <= {REGISTRY_MAX}")
-            rng = None
+        rngs, nxt = ranges_of(reg), reg.get("next")
+        if rngs is None or not all(1 <= a <= b <= REGISTRY_MAX for a, b in rngs):
+            rep.error(where, f"`range` must be [first, last] (or a list of them) with 1 <= first <= last <= {REGISTRY_MAX}")
+            rngs = None
         else:
-            ranges.append((rng[0], rng[1], pack))
-            band = band_of(rng[0], rng[1])
-            if band is None:
-                rep.error(where, f"`range` {rng} crosses a band edge (bands: " + ", ".join(
-                    f"{n} {a}-{b}" for n, (a, b) in BANDS.items()) + ")")
-            elif (band == "core") != (pack == "core"):
-                rep.error(where, f"`range` {rng}: the core band {CORE_BAND[0]}-{CORE_BAND[1]} is core's alone")
-            elif band == "mod" and pack not in s.mod_packs:
-                rep.error(where, f"`range` {rng}: a shipped pack never takes the mod band "
-                                 f"{MOD_BAND[0]}-{MOD_BAND[1]} (python tools/data/assign_ids.py gives a pack block)")
-            for owner, (a, b) in RESERVED_BLOCKS.items():
-                if owner != pack and a <= rng[1] and rng[0] <= b:
-                    rep.error(where, f"`range` {rng} overlaps the block {a}-{b} reserved for `{owner}`")
+            for k, (a, b) in enumerate(rngs):
+                rng = [a, b]
+                ranges.append((a, b, pack))
+                if any(a <= b2 and a2 <= b for a2, b2 in rngs[:k]):
+                    rep.error(where, f"`range` {rng} overlaps another range of the same pack")
+                band = band_of(a, b)
+                if band is None:
+                    rep.error(where, f"`range` {rng} crosses a band edge (bands: " + ", ".join(
+                        f"{n} {x}-{y}" for n, (x, y) in BANDS.items()) + ")")
+                elif (band == "core") != (pack == "core"):
+                    rep.error(where, f"`range` {rng}: the core band {CORE_BAND[0]}-{CORE_BAND[1]} is core's alone")
+                elif band == "mod" and pack not in s.mod_packs:
+                    rep.error(where, f"`range` {rng}: a shipped pack never takes the mod band "
+                                     f"{MOD_BAND[0]}-{MOD_BAND[1]} (python tools/data/assign_ids.py gives a pack block)")
+                for owner, (x, y) in RESERVED_BLOCKS.items():
+                    if owner != pack and x <= b and a <= y:
+                        rep.error(where, f"`range` {rng} overlaps the block {x}-{y} reserved for `{owner}`")
+            last_a, last_b = rngs[-1]
+            if is_int(nxt) and (nxt - last_a) >= FULL_WARN * (last_b - last_a + 1):
+                rep.warn(where, f"the pack's last range [{last_a}, {last_b}] is {nxt - last_a} of {last_b - last_a + 1} "
+                                f"used: add a block (RESERVED_BLOCKS / assign_ids.add_block)")
         if not is_int(nxt):
             rep.error(where, "`next` must be a whole number (the next free number, never lowered)")
             nxt = None
@@ -6425,9 +6454,9 @@ def check_registry(s: Scan):
                 if n in seen_numbers:
                     rep.error(where, f"number {n} is used twice ({seen_numbers[n]} and {label})")
                 seen_numbers.setdefault(n, label)
-                if rng and not rng[0] <= n <= rng[1]:
-                    rep.error(f"{where}.ids.{kind}.{rid}", f"number {n} is outside the pack's range {rng}")
-                elif nxt is not None and n >= nxt:
+                if rngs and not in_ranges(n, rngs):
+                    rep.error(f"{where}.ids.{kind}.{rid}", f"number {n} is outside the pack's range {reg.get('range')}")
+                elif nxt is not None and rngs and rngs[-1][0] <= n <= rngs[-1][1] and n >= nxt:
                     rep.error(f"{where}.ids.{kind}.{rid}", f"number {n} is not below `next` ({nxt})")
         retired = reg.get("retired", {})
         if not isinstance(retired, dict):
