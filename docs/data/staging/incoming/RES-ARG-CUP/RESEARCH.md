@@ -9,4 +9,4 @@ Sources read: es Wikipedia Copa_Argentina, Copa_Argentina_1969, Copa_Argentina_1
 - 1971, 1972: none printed.
 
 ## Quota
-Not sourced (see below).
+Not sourced. en wiki 1965_in_Argentine_football prints no foreigner rule; two searches found no 1960s rule (only a 1990s one: 5 foreigners per squad, naturalised/youth-trained not counted, El Grafico 1995 article snippet; not 1965-72). Lead: AFA Cronicas y Estadisticas PDFs (historical-lineups.com 1961/1965), not fetched.
