@@ -125,6 +125,10 @@ public final class OfficeHolders {
                     sent.addAll(news);
                 }
             }
+            List<Message> broken = Promises.settle(game, body.id(), today, rng); // ASM-07: due promises kept or broken
+            if (game.getCurrentClub() != null && AuthorityOverview.officesInCountry(data, playerCountry, body.id(), today)) {
+                sent.addAll(broken);
+            }
         }
         if (messages != null) {
             for (Message m : sent) {

@@ -124,6 +124,7 @@ public class AuthoritiesScreenTable extends VisTable {
             for (com.rndmodgames.futtoboru.system.data.LivingHistoryData.Office o : body.offices()) {
                 out.addAll(voteLines(save, Meetings.data(), body, o, day, rng));
             }
+            out.addAll(com.rndmodgames.futtoboru.engine.era.Promises.lines(save, body.id())); // ASM-07: promises and their why
         }
         return out;
     }

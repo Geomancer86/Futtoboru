@@ -20,7 +20,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * ASM-06 (D89, AUTHORITY_POLITICS 5): the one lobbying path. A lobby action costs something (money, days, Standing) and
  * moves a group's stance toward the chair through what {@link BlocVote} reads: its <b>trust</b> and the <b>favours</b> it
  * owes, and how much the observer <b>knows</b> of it (the forecast's spread narrows, {@link Needs#knowledge}). A promise
- * and a coalition are recorded in the save (the ledger that keeps them is ASM-07). The same table serves the player's
+ * and a coalition are recorded in the save (the ledger that keeps them is {@link Promises}, ASM-07). The same table serves the player's
  * seat, the AI office-seekers ({@link #seekReelection}) and the League expansion campaign ({@code ExpansionCampaign}
  * reads its costs, case bonuses and AI menu from here). Seeded randomness only; every number is a placeholder (D30); no
  * body, country or year is named (D80).
@@ -147,6 +147,9 @@ public final class Lobby {
         }
         if (a == Action.PROMISE || a == Action.COALITION) {
             game.getBlocs().merge(a.id() + "/" + bodyId + "/" + group, day.toString(), (x, y) -> x + "," + y);
+            if (a == Action.PROMISE) {
+                Promises.record(game, bodyId, group, kind, day, true); // ASM-07: the ledger keeps it to its due day
+            }
         }
         String why = LanguageModLoader.format(doneKey(a, traced), name)
                 + LanguageModLoader.format("asm_lobby_trust", BlocVote.trustWords(before),
@@ -246,6 +249,9 @@ public final class Lobby {
             RandomSource dice = rng.fork("lobby:" + bodyId + ":" + g + ":" + day);
             for (Action a : seek(dice, BlocVote.trust(game, bodyId, g), x -> true, x -> { })) {
                 apply(game, a, bodyId, g, false);
+                if (a == Action.PROMISE) {
+                    Promises.record(game, bodyId, g, "bloc", day, false); // ASM-07: an AI chair's promise is kept to the same ledger
+                }
             }
         }
     }
