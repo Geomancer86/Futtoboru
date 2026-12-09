@@ -77,7 +77,7 @@ public final class BoysCard {
     private static VisTable row(SaveGame save, Club club, Boy b, RandomSource root, Runnable refresh) {
         VisTable row = Cards.card();
         row.setName(ROW);
-        String position = b.getPlayer().getPosition() != null ? text(b.getPlayer().getPosition().labelKey()) : "-";
+        String position = b.getPlayer().getPosition() != null ? com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(b.getPlayer()) : "-";
         VisLabel who = new WrapLabel(LanguageModLoader.format("rg16_boy_line", b.getPlayer().getPerson().getName() + " "
                 + b.getPlayer().getPerson().getLastname(), b.getAge(), area(b.getHomeArea()), position));
         who.setWrap(true);

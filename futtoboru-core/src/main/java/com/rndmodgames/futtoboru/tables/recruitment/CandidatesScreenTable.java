@@ -238,7 +238,8 @@ public class CandidatesScreenTable extends VisTable {
         });
         actions.add(order).left().padLeft(UiTheme.space("lg"));
         this.add(new com.rndmodgames.futtoboru.ui.SideBySide(top, actions, UiTheme.space("lg"), 0, false)).left().row();
-        VisTable filters = controls.filterBar(this::updateDynamicComponents);
+        VisTable filters = controls.filterBar(this::updateDynamicComponents, placeDay(save), // POS-c
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(currentClub));
         // TRF-11: the Abroad filter swaps the pool for the men of clubs in other countries we may approach
         ListControls.check(filters, ABROAD_KEY, abroad, on -> abroad = on, this::updateDynamicComponents);
         if (abroad) { // POL-08: off by default, kept with the other filters
@@ -443,6 +444,18 @@ public class CandidatesScreenTable extends VisTable {
         return l;
     }
 
+    /** POS-c: the id of the place {@code p} would play for {@code club} on {@code day} (null: no position) */
+    static String placeId(Player p, Club club, java.time.LocalDate day) {
+        com.rndmodgames.futtoboru.engine.positions.Place place = com.rndmodgames.futtoboru.engine.positions.Places.of(p,
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), day);
+        return place != null ? place.id() : null;
+    }
+
+    /** POS-c: the game day the lists read places on (null: none) */
+    private static java.time.LocalDate placeDay(SaveGame save) {
+        return save != null && save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
+    }
+
     /** QOL2-U8: a click on a (non-button) cell of a row opens that man in the panel */
     private void clickToOpen(Actor cell, Player p) {
         cell.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.enabled);
@@ -465,6 +478,9 @@ public class CandidatesScreenTable extends VisTable {
 
     /** @return the men in the order shown; the rows (one line each) are in {@link #rows} */
     private List<Row> buildRows(SaveGame save, List<Candidate> men, LocalDateTime today) {
+        // POS-c: each man's place as this club would play him today (its country's set)
+        String country = com.rndmodgames.futtoboru.engine.country.CountryContext.of(currentClub);
+        java.time.LocalDate day = today != null ? today.toLocalDate() : null;
         rows.clear();
         rows.setName("cand-rows");
         verdictRows = new ArrayList<>();
@@ -495,7 +511,8 @@ public class CandidatesScreenTable extends VisTable {
             items.add(new CandidateListData.Item<>(r, who.getName() + " " + who.getLastname(),
                     who.getBirthDate() != null ? CandidatePools.age(who, today) : 0, r.c().getPlayer().getPosition(),
                     r.v().trainer().level(), r.v().score(), r.v().committee().wage().ordinal(),
-                    r.v().tipped(), r.c().getPlaysFor(), 0, r.favoured()));
+                    r.v().tipped(), r.c().getPlaysFor(), 0, r.favoured(),
+                    placeId(r.c().getPlayer(), currentClub, day))); // POS-c
         }
         for (CandidateListData.Item<Row> i : CandidateListData.apply(items, controls.column(),
                 controls.descending(), controls.filter())) {
@@ -526,10 +543,10 @@ public class CandidatesScreenTable extends VisTable {
             VisLabel age = oneLine(person.getBirthDate() != null ? String.valueOf(CandidatePools.age(person, today)) : "-");
             clickToOpen(age, p);
             put(age, 2);
-            VisLabel pos = oneLine(p.getPosition() != null ? text(com.rndmodgames.futtoboru.tables.squad.TeamSheetEditor
-                    .abbreviationKey(p.getPosition())) : "-");
-            com.rndmodgames.futtoboru.ui.UiTooltips.tipText(pos, p.getPosition() != null
-                    ? text(p.getPosition().labelKey()) : text("position_unknown"));
+            VisLabel pos = oneLine(p.getPosition() != null // POS-c: the place he would play for us today
+                    ? com.rndmodgames.futtoboru.engine.positions.PlaceWords.abbreviation(p, country, day) : "-");
+            com.rndmodgames.futtoboru.ui.UiTooltips.tipText(pos,
+                    com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p, country, day));
             clickToOpen(pos, p);
             put(pos, 3);
             // PT-C04: the trainer's word and its stars (D46: as sure as his own view)

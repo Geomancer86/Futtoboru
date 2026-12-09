@@ -432,9 +432,9 @@ public final class WeeklyPaper {
         String name = e.getName() != null ? e.getName() : "?";
         return e.getHome() != null
                 ? t("trialmatch_paper_line", ground, t("report_weekday_" + day.getDayOfWeek().getValue()), side,
-                        t(pos.labelKey(day)), name, e.getHome(), how)
+                        com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(pos, club, day), name, e.getHome(), how)
                 : t("trialmatch_paper_line_nohome", ground, t("report_weekday_" + day.getDayOfWeek().getValue()),
-                        side, t(pos.labelKey(day)), name, how);
+                        side, com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(pos, club, day), name, how);
     }
 
     private List<League> leaguesOf(Club own) {

@@ -143,7 +143,9 @@ public class SecondElevenCard extends VisTable {
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Player p = second.getPlayerId(s) != null ? squad.get(second.getPlayerId(s)) : null;
             boolean onTrial = s == trialistSlot;
-            places.add(new WrapLabel(LanguageModLoader.getValue(second.position(s).labelKey()))).left();
+            places.add(new WrapLabel(LanguageModLoader.getValue(TeamSheetEditor.slotPlaces(second.getShape(), // POS-c
+                    com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), saturday).get(s).labelKey(saturday))))
+                    .left();
             if (mine) {
                 places.add(manBox(s, squad)).left().width(UiTheme.size("col.wide"));
             } else {
@@ -349,7 +351,7 @@ public class SecondElevenCard extends VisTable {
         items.add(none);
         TeamSheetEditor.Choice selected = none;
         for (Player p : men) {
-            TeamSheetEditor.Choice c = new TeamSheetEditor.Choice(p.getId(), TeamSheetEditor.slotChoiceLabel(p, place));
+            TeamSheetEditor.Choice c = new TeamSheetEditor.Choice(p.getId(), TeamSheetEditor.slotChoiceLabel(p, place, club));
             items.add(c);
             if (p.getId().equals(chosen.getPlayerId(slot))) {
                 selected = c;

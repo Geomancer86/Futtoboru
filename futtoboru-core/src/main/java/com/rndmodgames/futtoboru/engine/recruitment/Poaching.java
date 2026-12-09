@@ -30,7 +30,6 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
 import com.rndmodgames.futtoboru.system.newgame.LeagueDetail;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -245,14 +244,14 @@ public final class Poaching {
                 && !OutlawLeagues.noFee(own, rival, day);
     }
 
-    /** @return true when his club can spare him: eleven men stay and a 2-3-5 can still be fielded */
+    /** @return true when his club can spare him: eleven men stay and its shape can still be fielded */
     static boolean canLose(Club own, Player p) {
         if (own.getPlayers().size() <= MidSeasonRelease.MIN_MEN) {
             return false;
         }
         List<Player> rest = new ArrayList<>(own.getPlayers());
         ContractManager.removeSame(rest, p);
-        return PositionAssigner.canFieldTwoThreeFive(rest);
+        return com.rndmodgames.futtoboru.engine.team.ClubShape.canField(com.rndmodgames.futtoboru.engine.team.ClubShape.of(own), rest); // POS-b: its own shape
     }
 
     /**

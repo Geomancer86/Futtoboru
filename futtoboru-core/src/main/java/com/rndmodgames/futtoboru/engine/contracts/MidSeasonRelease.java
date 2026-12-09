@@ -19,7 +19,6 @@ import com.rndmodgames.futtoboru.engine.recruitment.CandidateSources;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
-import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
 
 /**
  * SQD-01: a club lets a man go outside the 16-30 April window. The engagement ends and the club pays him up to the
@@ -149,7 +148,7 @@ public final class MidSeasonRelease {
             }
             List<Player> rest = new ArrayList<>(club.getPlayers());
             ContractManager.removeSame(rest, p);
-            if (!PositionAssigner.canFieldTwoThreeFive(rest)) {
+            if (!com.rndmodgames.futtoboru.engine.team.ClubShape.canField(com.rndmodgames.futtoboru.engine.team.ClubShape.of(club), rest)) {
                 continue;
             }
             int n = picks(club, p, today);

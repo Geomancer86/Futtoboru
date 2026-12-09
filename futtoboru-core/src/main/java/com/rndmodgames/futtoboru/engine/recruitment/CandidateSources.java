@@ -824,7 +824,7 @@ public final class CandidateSources {
     }
 
     static String position(Player p) {
-        return LanguageModLoader.getValue(p.getPosition() != null ? p.getPosition().labelKey() : "position_unknown");
+        return com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p); // POS-c
     }
 
     static int age(Person person, LocalDateTime now) {

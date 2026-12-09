@@ -94,9 +94,11 @@ public final class TrialMatches {
     public static final String TAG = "TRIAL_GATE";
     /** fit men of our own the club needs to make two sides with its trialists */
     static final int MIN_MEN = 11;
-    /** a 2-3-5 squad's men per line, for the thinnest line first (placeholder, D30) */
-    private static final Map<Position.Line, Integer> LINE_TARGET = new EnumMap<>(Map.of(Position.Line.GOAL, 2,
-            Position.Line.BACK, 4, Position.Line.HALF, 6, Position.Line.FORWARD, 10));
+    /**
+     * a squad's men per place of its shape, for the thinnest line first: two sides' worth (a 2-3-5's 2 / 4 / 6 / 10, a
+     * 4-2-4's 2 / 8 / 4 / 8; POS-b, placeholder D30)
+     */
+    private static final int MEN_PER_PLACE = 2;
 
     private TrialMatches() {
     }
@@ -209,7 +211,7 @@ public final class TrialMatches {
 
     /**
      * The pick by position, the AI's and the secretary's first suggestion (D31): the lines ordered by how thin the
-     * club is in each (its men against a 2-3-5 squad's), then one man per line in that order, round after round, up
+     * club is in each (its men against two sides of its shape, POS-b), then one man per line in that order, round after round, up
      * to {@link #MAX_TRIALISTS}; all in the Reserves (the sourced form, R§2.3).
      */
     public static List<TrialMatch.Trialist> suggest(SaveGame game, Club club) {
@@ -224,9 +226,10 @@ public final class TrialMatches {
         for (Player p : TeamSheets.available(club)) {
             own.merge(lineOf(p), 1, Integer::sum);
         }
+        TeamShape shape = com.rndmodgames.futtoboru.engine.team.ClubShape.of(game, club); // POS-b: its own shape
         List<Position.Line> lines = new ArrayList<>(List.of(Position.Line.values()));
-        lines.sort(Comparator.comparingDouble(
-                (Position.Line l) -> own.getOrDefault(l, 0) / (double) LINE_TARGET.get(l)).thenComparing(l -> l));
+        lines.sort(Comparator.comparingDouble((Position.Line l) -> own.getOrDefault(l, 0)
+                / (double) Math.max(1, MEN_PER_PLACE * shape.count(l))).thenComparing(l -> l));
         List<TrialMatch.Trialist> out = new ArrayList<>();
         for (int round = 0; out.size() < MAX_TRIALISTS; round++) {
             boolean any = false;
@@ -605,7 +608,7 @@ public final class TrialMatches {
             }
         }
         TeamSheet chosen = club.getSecondSheet();
-        TeamSheet reserves = new TeamSheet(club.getId(), chosen != null ? chosen.getShape() : TeamShape.TWO_THREE_FIVE,
+        TeamSheet reserves = new TeamSheet(club.getId(), chosen != null ? chosen.getShape() : first.getShape(),
                 chosen != null ? chosen.getStyle() : ClubStyle.COMBINATION);
         for (TrialMatch.Trialist e : t.getTrialists()) {
             if (!e.isFirst() && trialists.containsKey(e.getPlayer())) {

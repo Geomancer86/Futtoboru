@@ -608,7 +608,10 @@ public class TacticSheetScreenTable extends VisTable {
     }
 
     private VisTextButton placeButton(Tactic t, Position p, int slot) {
-        String abbr = LanguageModLoader.getValue(abbreviationKey(p));
+        java.time.LocalDate day = today() != null ? today().toLocalDate() : null; // POS-c: the slot's place of the day
+        com.rndmodgames.futtoboru.engine.positions.Place place = com.rndmodgames.futtoboru.engine.positions.PlaceWords
+                .slots(t.getShape().slots(), com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), day).get(slot);
+        String abbr = LanguageModLoader.getValue(place.abbreviationKey());
         boolean noted = t.getNote(p) != null;
         VisTextButton b = new VisTextButton(noted ? LanguageModLoader.format("tac_sheet_place_noted", abbr) : abbr,
                 UiTheme.style("button.toggle"));
@@ -621,7 +624,7 @@ public class TacticSheetScreenTable extends VisTable {
             return b;
         }
         UiTooltips.tipText(b, LanguageModLoader.format("tip_tac_sheet_place", LanguageModLoader.getValue(
-                p.labelKey(today() != null ? today().toLocalDate() : null))));
+                place.labelKey(day))));
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
@@ -629,11 +632,6 @@ public class TacticSheetScreenTable extends VisTable {
             }
         });
         return b;
-    }
-
-    /** {@code position_abbr_centre_forward} */
-    private static String abbreviationKey(Position p) {
-        return "position_abbr_" + p.name().toLowerCase(Locale.ROOT);
     }
 
     private List<TacticCatalogue.PlaceNote> notesFor(Position p) {

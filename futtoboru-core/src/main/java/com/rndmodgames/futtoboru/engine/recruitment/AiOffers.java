@@ -6,6 +6,7 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
@@ -148,13 +149,37 @@ public final class AiOffers {
                     continue;
                 }
                 double ability = judges.ability(p);
-                Need need = need(rival, judges, p.getPosition(), ability);
+                Need need = need(rival, judges, p, ability, day); // POS-c: by place in a modern era
                 if (need != null) {
                     out.add(new Target(p, own, need, p.getPosition(), ability));
                 }
             }
         }
         return out;
+    }
+
+    /**
+     * POS-c (D31): the club's need of {@code p}: in a modern era for its country by the place he would play for it
+     * (a full back read as a centre back fills a club with no centre back), else by his stored position as before.
+     */
+    static Need need(Club rival, ClubJudges judges, Player p, double ability, LocalDate day) {
+        String country = com.rndmodgames.futtoboru.engine.country.CountryContext.of(rival);
+        if (!com.rndmodgames.futtoboru.engine.positions.Places.modernAt(day, country)) {
+            return need(rival, judges, p.getPosition(), ability);
+        }
+        com.rndmodgames.futtoboru.engine.positions.Place his = com.rndmodgames.futtoboru.engine.positions.Places.of(p,
+                country, day);
+        double best = -1;
+        for (Map.Entry<Player, com.rndmodgames.futtoboru.engine.positions.Place> e : com.rndmodgames.futtoboru.engine
+                .positions.Places.ofSquad(rival.getPlayers(), country, day).entrySet()) {
+            if (e.getValue().id().equals(his.id())) {
+                best = Math.max(best, judges.ability(e.getKey()));
+            }
+        }
+        if (best < 0) {
+            return Need.GAP;
+        }
+        return ability > best ? Need.BETTER : null;
     }
 
     /** @return the club's need of a man of {@code ability} in {@code place}, or null when it has better there */
@@ -226,7 +251,10 @@ public final class AiOffers {
 
     /** "Leeds United offer £30,000 for Collins: they have no inside right of their own." */
     static String why(Club rival, Club own, Player p, Need need, Position place, int fee, LocalDate day) {
-        String where = LanguageModLoader.getValue(place.labelKey(day)).toLowerCase(Locale.ROOT);
+        // POS-c: the place he would play for the rival, in the day's words for its country (old words before)
+        String where = (p.getPosition() == place
+                ? com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p, com.rndmodgames.futtoboru.engine.country.CountryContext.of(rival), day)
+                : com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(place, rival, day)).toLowerCase(Locale.ROOT);
         return LanguageModLoader.format(KEY + "why", rival.getName(), TransferMoney.sellerText(rival, own, fee, day),
                 CandidateSources.name(p.getPerson()),
                 LanguageModLoader.format(KEY + "need_" + need.name().toLowerCase(Locale.ROOT), where));
