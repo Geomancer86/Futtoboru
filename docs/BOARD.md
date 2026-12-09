@@ -37,8 +37,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG69R | Metropolitano and Nacional 1969-72: tables and results, Regional qualifiers' results | merged (research 9dd7d74a5) | 9fdcf18a9: Metro/Nacional/Petit/Reclasificatorio/Regional 1969-72, 52 files, 19/20 tables re-sum (1969 Nacional Union 10 vs 12 kept as printed), 51 -ar-unresolved Regional clubs |
 | RB3-ARG67SQ | Primera 1967-68 squads and men (the Metropolitano clubs), ids reused | running | `b3/R-RB3-ARG67SQ` |
 | RB3-ARG65CD | Primera C and D 1965-66: results where printed, squads where printed | running | `b3/R-RB3-ARG65CD` |
-| RB3-ARG66B | Primera B 1967-72 (+ check of develop's 1966 B files): club lists, tables, results, promotion (RSSSF second-level sections) | running | `b3/R-RB3-ARG66B` |
-| RB3-ARG67F | finals and deciders 1967-68: scorers, line-ups, referees (RSSSF arg67/arg68); es Wikipedia season pages as second source (attendances, venues); resolve Huracan (CNQ) and Atletico de la Juventud via argint67/68 | todo | |
+| RB3-ARG66B | Primera B 1967-72 (+ check of develop's 1966 B files): club lists, tables, results, promotion (RSSSF second-level sections) | merged (research 85b918764) | RSSSF arg2-66..72: 17 tables, 1,821 results 1967-72 + 1966 dates overlay/promedios/playoff; 13/17 re-sum (4 printed-table faults noted); develop 1966 B Tigre v Central Cordoba 10 Dec: RSSSF 1-1 vs es Wikipedia 3-0 |
+| RB3-ARG67F | finals and deciders 1967-68: scorers, line-ups, referees (RSSSF arg67/arg68); es Wikipedia season pages as second source (attendances, venues); resolve Huracan (CNQ) and Atletico de la Juventud via argint67/68 | running | `b3/R-RB3-ARG67F` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
