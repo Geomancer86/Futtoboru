@@ -22,10 +22,11 @@ import validate  # noqa: E402
 ROOT = validate.DEFAULT_ROOT
 STAGING = bsp.DEFAULT_STAGING
 # (pack folder, season, builder --country)
-PACKS = [("season-1965-66", "1965-66", "england,scotland"), ("season-1965", "1965", "argentina")]
+PACKS = [("season-1965-66", "1965-66", "england,scotland"), ("season-1965", "1965", "argentina"),
+         ("season-1967", "1967", "argentina")]  # ARG67-08
 
 
-@pytest.mark.parametrize("pack,season,country", PACKS)
+@pytest.mark.parametrize("pack,season,country", PACKS[:2])  # 1967 inherits its economy and contracts (nothing staged)
 def test_built_economy_and_contracts_are_the_staged_inputs(pack, season, country):
     for name in ("economy.json", "contracts.json"):
         built = (ROOT / pack / "seasons" / season / name).read_bytes()
