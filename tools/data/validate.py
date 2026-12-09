@@ -464,7 +464,7 @@ SPECS = {
              "namePool": ("ref:country", False),
              # H-05: identity facts (the prose is in text/<lang>/history.json)
              "origin": ("enum:club_origin", False), "nicknames": ("list:nickname", False),
-             "rivals": ("refs:club", False), "nameHistory": ("list:club_name", False),
+             "rivals": ("refs:club", False), "rivalryNames": ("list:rivalry_name", False), "nameHistory": ("list:club_name", False),
              # amateur touring / old-boys / university side whose men also hold a League or Alliance place (squad rule 9)
              "amateurDual": ("bool", False),
              # PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
@@ -485,6 +485,8 @@ SPECS = {
     # period: true = sourced as used at the time (the game shows only these in-season), false = a later name
     "nickname": {"name": ("str", True), "from": ("int", False), "to": ("int", False), "period": ("bool", False),
                  "sources": ("strs", True)},
+    # ARGD-05: the name a rivalry is known by ("Superclasico"), per rival club listed in `rivals`
+    "rivalry_name": {"club": ("ref:club", True), "name": ("str", True)},
     "club_name": {"name": ("str", True), "from": ("int", True), "to": ("int", False), "rename": ("bool", False), "sources": ("strs", True)},
     # text/<lang>/history.json: prose keyed by data id, per kind (the structured facts stay in the records)
     "history_club": {"hook": ("str", True), "history": ("strs", True), "seasons": ("seasontexts", False),

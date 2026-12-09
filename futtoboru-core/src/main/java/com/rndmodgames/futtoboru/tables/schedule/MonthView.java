@@ -240,8 +240,12 @@ final class MonthView {
         }
         // SCHED-TAGS (kept): the derby / cup marks sit on the number row, so a match day costs no extra line
         List<FixtureTags.Tag> tags = new java.util.ArrayList<>();
+        String rivalry = null; // ARGD-05: the derby's own name, when the data gives one
         for (CalendarData.Entry entry : cell.entries()) {
             if (entry.match() != null) {
+                if (rivalry == null) {
+                    rivalry = com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(entry.match());
+                }
                 for (FixtureTags.Tag tag : FixtureTags.of(entry.match())) {
                     if (!tags.contains(tag)) {
                         tags.add(tag);
@@ -260,7 +264,7 @@ final class MonthView {
         if (!tags.isEmpty() || dusk != null) {
             VisTable marks = new VisTable();
             if (!tags.isEmpty()) {
-                marks.add(FixtureTagBadge.badges(tags)).right().minWidth(UiTheme.space("none"))
+                marks.add(FixtureTagBadge.badges(tags, rivalry)).right().minWidth(UiTheme.space("none"))
                         .prefWidth(UiTheme.space("none"));
             }
             if (dusk != null) {
@@ -625,7 +629,7 @@ final class MonthView {
         // SCHED-TAGS: the big-match marks (Derby, Cup)
         List<FixtureTags.Tag> tags = entry.match() != null ? FixtureTags.of(entry.match()) : List.of();
         if (!tags.isEmpty()) {
-            lines.add(FixtureTagBadge.badges(tags)).left().growX().minWidth(UiTheme.space("none")).row();
+            lines.add(FixtureTagBadge.badges(tags, com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(entry.match()))).left().growX().minWidth(UiTheme.space("none")).row();
         }
         String dusk = lateLightTip(save, entry.match()); // POL-KICKOFF-LIGHT
         if (dusk != null) {

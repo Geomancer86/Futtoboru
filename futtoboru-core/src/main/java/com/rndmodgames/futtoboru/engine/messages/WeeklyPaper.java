@@ -251,7 +251,7 @@ public final class WeeklyPaper {
                 "paper_table_gap", "paper_leading", "paper_leading_row", "paper_talk", "paper_tp_disputed_stood",
                 "paper_tp_disputed_off", "paper_tp_disputed_stood_lm", "paper_tp_disputed_off_lm", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
                 "paper_tp_big_win", "paper_tp_derby", "paper_derby", "paper_derby_win", "paper_derby_draw",
-                "paper_derby_loss", "paper_derby_mood_win", "paper_derby_mood_draw", "paper_derby_mood_loss",
+                "paper_derby_loss", "paper_derby_named_win", "paper_derby_named_draw", "paper_derby_named_loss", "paper_derby_mood_win", "paper_derby_mood_draw", "paper_derby_mood_loss",
                 "paper_gates", "paper_gate_row", "paper_gate_total",
                 "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere", "paper_meetings", "paper_meeting_one",
                 "paper_meeting_two", "paper_meeting_nobody", "paper_meeting_excused", "paper_testmatches",
@@ -817,6 +817,10 @@ public final class WeeklyPaper {
             String result = mine > theirs ? "win" : mine == theirs ? "draw" : "loss";
             out.append('\n');
             section(out, "paper_derby");
+            String rivalry = com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(game, m); // ARGD-05
+            if (rivalry != null) {
+                out.append(t("paper_derby_named_" + result, rivalry)).append('\n');
+            }
             out.append(t("paper_derby_" + result, own.getName(), home ? f.away() : f.home(), mine, theirs)).append('\n');
             if (own.getSupporters() != null) {
                 out.append(t("paper_derby_mood_" + result,

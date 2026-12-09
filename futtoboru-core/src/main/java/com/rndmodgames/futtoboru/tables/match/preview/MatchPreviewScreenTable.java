@@ -311,7 +311,9 @@ public class MatchPreviewScreenTable extends VisTable {
             info.row();
         }
         if (com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(save, match)) {
-            VisLabel derby = new WrapLabel(LanguageModLoader.getValue("preview_derby"));
+            String rivalry = com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(save, match); // ARGD-05
+            VisLabel derby = new WrapLabel(rivalry == null ? LanguageModLoader.getValue("preview_derby")
+                    : LanguageModLoader.getValue("preview_derby_named").replace("{0}", rivalry));
             derby.setColor(UiTheme.color("state.warning"));
             info.add(derby).left();
             info.row();

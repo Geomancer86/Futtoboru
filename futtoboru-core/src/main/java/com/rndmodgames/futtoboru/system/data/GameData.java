@@ -532,7 +532,7 @@ public class GameData {
         spec("club", "id", "str!", "name", "str!", "fullName", "str", "founded", "int", "foundedOn", "date",
                 "country", "ref:country!",
                 "sources", "strs!", "notes", "str", "origin", "enum:club_origin", "nicknames", "list:nickname",
-                "rivals", "refs:club", "nameHistory", "list:club_name",
+                "rivals", "refs:club", "rivalryNames", "list:rivalry_name", "nameHistory", "list:club_name",
                 // PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
                 "place", "ref:place",
                 // W65-10 (WORLD_1965 §5.2): an L1 AI-only club and the sourced stars its generated squad is built around
@@ -547,6 +547,7 @@ public class GameData {
         spec("place_population", "year", "int!", "population", "int!", "confidence", "enum:data_confidence!",
                 "sources", "strs", "notes", "str");
         spec("nickname", "name", "str!", "from", "int", "to", "int", "period", "bool", "sources", "strs!");
+        spec("rivalry_name", "club", "ref:club!", "name", "str!"); // ARGD-05, same as validate.py
         spec("club_name", "name", "str!", "from", "int!", "to", "int", "rename", "bool", "sources", "strs!");
         spec("history_club", "hook", "str!", "history", "strs!", "seasons", "seasontexts", "sources", "strs!");
         spec("history_person", "bio", "str!", "sources", "strs!");
