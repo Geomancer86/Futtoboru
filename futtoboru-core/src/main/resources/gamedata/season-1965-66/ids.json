@@ -9,7 +9,7 @@
       739999
     ]
   ],
-  "next": 868967,
+  "next": 868975,
   "ids": {
     "continent": {},
     "country": {},
@@ -422,7 +422,14 @@
       "nl65-worthing-ground": 865804,
       "cambridge-united-ground": 867342,
       "love-street": 868963,
-      "shawfield": 868964
+      "shawfield": 868964,
+      "airdrieonians-ground-1965": 868967,
+      "cowdenbeath-ground-1965": 868968,
+      "dumbarton-ground-1965": 868969,
+      "east-stirlingshire-ground-1965": 868970,
+      "montrose-ground-1965": 868971,
+      "queens-park-ground-1965": 868972,
+      "third-lanark-ground-1965": 868973
     },
     "person": {
       "aaron-king-1907": 860153,
@@ -8930,7 +8937,8 @@
       "syd-collings-1901": 868961,
       "ted-buller-1899": 868962,
       "clifford-coombs-1905": 868965,
-      "norman-smith-1899": 868966
+      "norman-smith-1899": 868966,
+      "archie-liddell-1927": 868974
     },
     "region": {},
     "season": {
@@ -11175,6 +11183,7 @@
       "willie-rodger-1934",
       "willie-rutherford-1924",
       "willie-scott-1945",
+      "willie-telfer-1927",
       "willie-thornton-1928",
       "willie-toner-1911",
       "willie-watson-1922",

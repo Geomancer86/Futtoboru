@@ -23740,7 +23740,7 @@
       "david-gray-1933",
       "john-melrose-1938"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 3000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 4300 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 3000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 4300 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "bobby-mcalpine-1941": {
         "position": "full-back",
@@ -23957,7 +23957,7 @@
       "alan-mcgraw-1939",
       "danny-mackay-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 3000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 4500 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) ARG65-04: balance 3000 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 4500 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "thomson-sweenie-1941": {
         "position": "full-back",
@@ -24142,7 +24142,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "broomfield-park",
+    "ground": "airdrieonians-ground-1965",
     "balance": 3000,
     "wageBill": 13100,
     "subscriptions": 4500,
@@ -24174,7 +24174,7 @@
       "bobby-mcmillan-1938",
       "joe-cunningham-1933"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 1600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3400 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 1600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3400 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "alex-brogan-1945": {
         "position": "full-back",
@@ -24391,7 +24391,7 @@
       "hamish-munro-1944",
       "bobby-baker-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 1900 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3400 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 1900 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3400 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "frank-hamilton-1939": {
         "position": "full-back",
@@ -24608,7 +24608,7 @@
       "bobby-gray-1934",
       "drew-gray-1947"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 1500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3400 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 1500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3400 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "gerry-blackwood-1938": {
         "position": "full-back",
@@ -24825,7 +24825,7 @@
       "kenneth-gardner-1942",
       "andy-black-1944"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 1500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3000 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 1500 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3000 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "erich-hamilton-1947": {
         "position": "full-back",
@@ -25042,7 +25042,7 @@
       "max-burns-1938",
       "bobby-baird-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 1600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3200 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 1600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3200 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "ian-cousin-1935": {
         "position": "full-back",
@@ -25232,7 +25232,7 @@
     "wageBill": 9400,
     "subscriptions": 3200,
     "foreignGuarantee": 2580,
-    "manager": "willie-telfer-1927",
+    "manager": "archie-liddell-1927",
     "president": "dave-mcmenemy-1909"
   },
   {
@@ -25259,7 +25259,7 @@
       "alex-younger-1937",
       "tommy-stein-1944"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 1200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3200 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 1200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3200 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "ernie-oneill-1946": {
         "position": "full-back",
@@ -25476,7 +25476,7 @@
       "bert-bone-1942",
       "tommy-young-1941"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1891-92; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 1700 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2900 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) ARG65-04: balance 1700 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2900 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "dave-ferguson-1933": {
         "position": "full-back",
@@ -25661,7 +25661,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "links-park-1887",
+    "ground": "montrose-ground-1965",
     "balance": 1700,
     "wageBill": 8400,
     "subscriptions": 2900,
@@ -25693,7 +25693,7 @@
       "alan-hamilton-1935",
       "ian-henderson-1944"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1901-02; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 1600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3000 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) ARG65-04: balance 1600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3000 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "kit-boyle-1940": {
         "position": "full-back",
@@ -25878,7 +25878,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "north-end-park-cowdenbeath",
+    "ground": "cowdenbeath-ground-1965",
     "balance": 1600,
     "wageBill": 8600,
     "subscriptions": 3000,
@@ -25910,7 +25910,7 @@
       "roy-sinclair-1946",
       "bob-miller-1937"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 1600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2900 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 1600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2900 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "tommy-grierson-1933": {
         "position": "full-back",
@@ -26127,8 +26127,8 @@
       "bobby-frizzell-1933",
       "john-brogan-1942"
     ],
-    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Dumbarton_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 1800 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2900 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
-    "ground": "boghead-park",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Dumbarton_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) ARG65-04: balance 1800 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2900 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "ground": "dumbarton-ground-1965",
     "positions": {
       "campbell-cooke-1942": {
         "position": "full-back",
@@ -26329,8 +26329,8 @@
       "pat-benson-1940",
       "jim-stanton-1945"
     ],
-    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Queen%27s_Park_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 1600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3000 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
-    "ground": "hampden-park-1903",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Queen%27s_Park_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) ARG65-04: balance 1600 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3000 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "ground": "queens-park-ground-1965",
     "positions": {
       "jackie-gemmell-1946": {
         "position": "full-back",
@@ -26511,7 +26511,7 @@
       "peter-callaghan-1947",
       "frank-gibson-1936"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1912-13; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 1300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3000 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) ARG65-04: balance 1300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 3000 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "colin-mclean-1940": {
         "position": "full-back",
@@ -26696,7 +26696,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "cathkin-park-old",
+    "ground": "third-lanark-ground-1965",
     "balance": 1300,
     "wageBill": 8600,
     "subscriptions": 3000,
@@ -26728,7 +26728,7 @@
       "duncan-white-1938",
       "ally-herd-1939"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 1300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2900 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 1300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2900 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "andy-mclaughlin-1936": {
         "position": "full-back",
@@ -26945,7 +26945,7 @@
       "andy-crawford-1945",
       "doug-wilson-1945"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 1400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2700 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 1400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2700 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "willie-darling-1946": {
         "position": "full-back",
@@ -27162,7 +27162,7 @@
       "john-penman-1946",
       "jim-davidson-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1890-91; replace when research finds the ground for this season. (START65-05 ground) ARG65-04: balance 1200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2700 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground) ARG65-04: balance 1200 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2700 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "willie-beattie-1932": {
         "position": "full-back",
@@ -27347,7 +27347,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "merchiston-park",
+    "ground": "east-stirlingshire-ground-1965",
     "balance": 1200,
     "wageBill": 8000,
     "subscriptions": 2700,
@@ -27379,7 +27379,7 @@
       "lawrie-stevenson-1932",
       "john-coulston-1940"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 1300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2800 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 1300 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2800 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "jim-fascione-1945": {
         "position": "full-back",
@@ -27596,7 +27596,7 @@
       "tommy-hamilton-1935",
       "alex-moran-1935"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground) ARG65-04: balance 1400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2800 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground) ARG65-04: balance 1400 gbp and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a); members money 2800 gbp is a placeholder (D30): estimate: wage bill x 0.343, the Scotland Division 2 ratio between the two anchors (Everton 1964-65 season tickets 78,572 / players' wages 76,687 = 1.025 for Division 1; Port Vale 1964-65 gates 24,117 x Everton's season tickets : League gates 0.585 / its wages 41,092 = 0.343 for Division 4) (placeholder, D30); foreign visitor's friendly guarantee 129 gbp is a placeholder (D30) (estimate: a foreign visitor's guarantee, Exeter City's printed 650 pounds (Division 3) x 0.198, Scotland Division 2's mean wage bill over England Division 3's (placeholder, D30)).",
     "positions": {
       "drew-quinn-1944": {
         "position": "full-back",

@@ -40,12 +40,24 @@ STAGING = fill_squad.STAGING
 PROPOSED = STAGING / "proposed"
 DIVISIONS = ("football-league-1965-66", "football-league-second-1965-66", "football-league-third-1965-66",
              "football-league-fourth-1965-66", "scottish-league-1965-66", "scottish-league-second-1965-66")
-MANAGER_FILES = ("managers_RP-17a.json", "managers_RP-17b.json")
+MANAGER_FILES = ("managers_RP-17a.json", "managers_RP-17b.json", "managers_1965_66_RP-SCOT65.json")
+# SCOT65-DATA: a row of these files sets a manager ONLY where its printed years cover the whole 1965-66 season (status
+# "yes" on the opening day); a part-year row (1965-66 only, a year that ends or starts in 1965) and its rival stay
+# unset and are recorded on the generated placeholder (`heldBackRows`)
+FULL_COVER_FILES = ("managers_1965_66_RP-SCOT65.json",)
 CHAIRMEN_GLOB = "chairmen_*.json"
 SETUP = "club_setup_START65-04.json"
 TAG = "START65-04"
 SOURCE = "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-NO_MANAGER_UNTIL_1966 = {"east-stirlingshire"}
+# clubs whose sources say no manager was appointed: the top post is the secretary (staging `managerPost`: "secretary");
+# the pack still holds a generated placeholder man in the post (the model has no manager-less club field)
+NO_MANAGER = {"east-stirlingshire": "the club had no manager until 1966",
+              "queens-park": "the club appointed no head coach until 1975-76"}
+# SCOT65-DATA: two different men printed in post around the start, none decided (MGR-DECIDED): the post stays a generated
+# placeholder and every row is recorded on it (`heldBackRows`)
+UNSET_MANAGERS = {"albion-rovers": "Willie Telfer 1962-65 and Bobby Flavell 1965-66 are both printed at 1965"}
+# SCOT65-DATA: a chairman row kept as a NOTE only (no term printed, he is also the manager): club -> why
+NOTE_ONLY_CHAIRMEN = {"third-lanark": "Bill Hiddleston is called club chairman in the 1960s but no term is printed (RP-SCOT65)"}
 MONTHS = {m.lower(): i for i, m in enumerate(calendar.month_name) if m}
 
 
@@ -152,6 +164,8 @@ def _rows(proposed: Path, files, role=None) -> dict:
                     continue
                 if printed(r) and r.get("club"):
                     out.setdefault(r["club"], []).append(r)
+                    if f in FULL_COVER_FILES:
+                        r["_fullCoverOnly"] = True
     return out
 
 
@@ -226,6 +240,14 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
         taken |= {p["id"] for p in core}
         existing += core
     mgr_rows, chair_rows = _rows(proposed, MANAGER_FILES), _rows(proposed, chairmen_files(proposed), "chairman")
+    held = {}  # SCOT65-DATA: part-year rows of a full-cover file, kept out of the pick and recorded on the placeholder
+    for club, rs in mgr_rows.items():
+        held[club] = [r for r in rs if r.pop("_fullCoverOnly", False) and status(r) != "yes"]
+        mgr_rows[club] = [r for r in rs if r not in held[club]]
+    for club in UNSET_MANAGERS:
+        held[club] = held.get(club, []) + mgr_rows.pop(club, [])
+    for club in NOTE_ONLY_CHAIRMEN:
+        chair_rows.pop(club, None)
     pools = {}
     out = []
     for club in clubs:
@@ -267,8 +289,8 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                     people.append(p)
                     pid = p["id"]
             else:
-                secretary = post == "manager" and club in NO_MANAGER_UNTIL_1966
-                what = "secretary (the club had no manager until 1966; run by secretary and committee)" if secretary else title.lower()
+                secretary = post == "manager" and club in NO_MANAGER
+                what = f"secretary ({NO_MANAGER[club]}; run by secretary and committee)" if secretary else title.lower()
                 prev = prev_setup.get(club, {})
                 kept = prev_people.get(prev.get(post)) if prev.get(f"{post}Source", {}).get("kind") == "generated" else None
                 if kept is not None and kept["id"] not in taken:
@@ -301,6 +323,15 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
                                        for r in conflicting(rows)]
                 if secretary:
                     entry["managerPost"] = "secretary"
+                    src["noManager"] = NO_MANAGER[club]
+                if post == "manager" and held.get(club):  # SCOT65-DATA: printed, but not covering the whole season
+                    rows_held = {(printed(r), r.get("from"), r.get("to")): r for r in held[club]}.values()
+                    src["heldBackRows"] = [{"name": printed(r), "from": r.get("from"), "to": r.get("to"), "sources": list(r["source"])}
+                                           for r in rows_held]
+                    if club in UNSET_MANAGERS:
+                        src["unset"] = UNSET_MANAGERS[club]
+                if post == "chairman" and club in NOTE_ONLY_CHAIRMEN:
+                    src["note"] = NOTE_ONLY_CHAIRMEN[club]
             entry[post] = pid
             entry[f"{post}Source"] = src
         entry.setdefault("managerPost", "manager")

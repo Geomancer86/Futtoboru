@@ -1,0 +1,269 @@
+{
+  "_comment": "SCOT65-DATA: RP-SCOT65 record attendances as ground-history rows; dated verified rows are also on the ground record, conflict rows are flagged and ignored by gen_fill.",
+  "rows": [
+    {
+      "ground": "ayr-united-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Somerset_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): notes only (dated after 1966, undated or a season, not on the ground record): record 25225 (1969-09-13, v Rangers). Quote: \"The ground's record attendance of 25,225 was set on 13 September 1969 in a match against Rangers.\""
+    },
+    {
+      "ground": "queen-of-the-south-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 26552,
+          "date": "1952-02-23",
+          "match": "v Hearts, Scottish Cup 3rd round"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Palmerston_Park"
+      ],
+      "confidence": "medium",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): verified; on the ground record. Quote: \"The highest recorded attendance at Palmerston Park was set on 23 February 1952, when a crowd of 26,552...\""
+    },
+    {
+      "ground": "airdrieonians-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 24000,
+          "date": "1952-03-08",
+          "match": "v Heart of Midlothian"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)"
+      ],
+      "confidence": "medium",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): verified; on the ground record. Quote: \"24,000 | -v- Heart of Midlothian on 8 March 1952 at Broomfield Park\""
+    },
+    {
+      "ground": "east-fife-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 22515,
+          "date": "1950",
+          "match": "v Raith Rovers (local derby)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayview_Park,_Methil"
+      ],
+      "confidence": "medium",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): verified; on the ground record. Quote: \"a record attendance of 22,515 was present for a local derby against Raith Rovers\""
+    },
+    {
+      "ground": "arbroath-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 13510,
+          "date": "1952-02-23",
+          "match": "v Rangers, Scottish Cup 3rd round"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gayfield_Park"
+      ],
+      "confidence": "medium",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): verified; on the ground record. Quote: \"Gayfield's record attendance of 13,510 was set against Rangers in February 1952.\""
+    },
+    {
+      "ground": "albion-rovers-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 27381,
+          "date": "1936-02-08",
+          "match": "v Rangers"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cliftonhill"
+      ],
+      "confidence": "medium",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): verified; on the ground record. Quote: \"Cliftonhill's record attendance was set on 8 February 1936 when 27,381 watched the visit of Rangers.\""
+    },
+    {
+      "ground": "alloa-athletic-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Recreation_Park,_Alloa"
+      ],
+      "confidence": "unverified",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): notes only (dated after 1966, undated or a season, not on the ground record): record 15467 (1954-55, v Celtic, Scottish Cup). Quote: \"A record attendance of 15,467 was set by a 1954-55 Scottish Cup match against Celtic.\""
+    },
+    {
+      "ground": "montrose-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Links_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): notes only (dated after 1966, undated or a season, not on the ground record): record 8983 (1973-03, v Dundee, Scottish Cup quarter-final). Quote: \"The record attendance at the ground was 8,983, for a Scottish Cup quarter-final tie against Dundee in March 1973.\""
+    },
+    {
+      "ground": "cowdenbeath-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 25586,
+          "date": "1949",
+          "match": "v Rangers, League Cup tie"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Central_Park,_Cowdenbeath"
+      ],
+      "confidence": "medium",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): verified; on the ground record. Quote: \"A record crowd of 25,586 attended a Scottish League Cup tie against Rangers in 1949.\""
+    },
+    {
+      "ground": "berwick-rangers-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shielfield_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): notes only (dated after 1966, undated or a season, not on the ground record): record 13365 (1967-01-28, v Rangers, Scottish Cup (Berwick won 1-0)). Quote: \"The record attendance at Shielfield Park is 13,365, for the Scottish Cup game against Rangers on 28 January 1967...\""
+    },
+    {
+      "ground": "dumbarton-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 18001,
+          "date": "1957",
+          "match": "v Raith Rovers, Scottish Cup (lost 4-1)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boghead_Park"
+      ],
+      "confidence": "medium",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): verified; on the ground record. Quote: \"...the ground's record attendance was set in the same year, 18,001...\""
+    },
+    {
+      "ground": "queens-park-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "conflict": true,
+      "recordGate": [
+        {
+          "crowd": 149415,
+          "date": null,
+          "match": "Scotland v England, 1937",
+          "conflict": true
+        },
+        {
+          "crowd": 149547,
+          "date": "1937-04-17",
+          "conflict": true
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hampden_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): CONFLICT, not on the ground record: the page prints more than one figure (149,415 vs 149,547); none chosen. gen_fill ignores conflict rows. Quote: \"The record attendance of 149,415, for Scotland v England in 1937, is the European record for an international football match.\""
+    },
+    {
+      "ground": "third-lanark-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cathkin_Park"
+      ],
+      "confidence": "unverified",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): notes only (dated after 1966, undated or a season, not on the ground record): record 51518 (no date, match not printed). Quote: \"Record attendance | 51,518\""
+    },
+    {
+      "ground": "stranraer-fc-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 6000,
+          "date": "1948",
+          "match": "v Rangers, Scottish Cup"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stair_Park"
+      ],
+      "confidence": "medium",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): verified; on the ground record. Quote: \"The record attendance of 6,000 was set by a Scottish Cup tie against Rangers in 1948.\""
+    },
+    {
+      "ground": "brechin-city-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Glebe_Park,_Brechin"
+      ],
+      "confidence": "unverified",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): notes only (dated after 1966, undated or a season, not on the ground record): record 8123 (1973-02-03, v Aberdeen, Scottish Cup). Quote: \"The biggest ever attendance was 8,123, against Aberdeen in a Scottish Cup tie played on 3 February 1973.\""
+    },
+    {
+      "ground": "east-stirlingshire-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 12000,
+          "date": "1921-02-21",
+          "match": "v Partick Thistle, Scottish Cup 3rd round"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Firs_Park"
+      ],
+      "confidence": "medium",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): verified; on the ground record. Quote: \"...when 12,000 people watched the match.\""
+    },
+    {
+      "ground": "stenhousemuir-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 12525,
+          "date": "1950-03-11",
+          "match": "v East Fife, Scottish Cup quarter-final"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ochilview_Park"
+      ],
+      "confidence": "medium",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): verified; on the ground record. Quote: \"Ochilview Park recorded its largest official attendance on 11 March 1950, when 12,525 spectators attended\""
+    },
+    {
+      "ground": "forfar-athletic-ground-1965",
+      "season": "1965-66",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Station_Park,_Forfar"
+      ],
+      "confidence": "unverified",
+      "notes": "SCOT65-DATA (RP-SCOT65 second read): notes only (dated after 1966, undated or a season, not on the ground record): record 10780 (1970, v Rangers). Quote: \"The record crowd is 10,780 against Rangers in 1970.\""
+    }
+  ]
+}

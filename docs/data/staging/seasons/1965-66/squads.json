@@ -12791,7 +12791,7 @@
       "david-gray-1933",
       "john-melrose-1938"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "bobby-mcalpine-1941": {
         "position": "full-back",
@@ -13002,7 +13002,7 @@
       "alan-mcgraw-1939",
       "danny-mackay-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
     "positions": {
       "thomson-sweenie-1941": {
         "position": "full-back",
@@ -13187,7 +13187,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "broomfield-park"
+    "ground": "airdrieonians-ground-1965"
   },
   {
     "club": "queen-of-the-south",
@@ -13213,7 +13213,7 @@
       "bobby-mcmillan-1938",
       "joe-cunningham-1933"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "alex-brogan-1945": {
         "position": "full-back",
@@ -13424,7 +13424,7 @@
       "hamish-munro-1944",
       "bobby-baker-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "frank-hamilton-1939": {
         "position": "full-back",
@@ -13635,7 +13635,7 @@
       "bobby-gray-1934",
       "drew-gray-1947"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "gerry-blackwood-1938": {
         "position": "full-back",
@@ -13846,7 +13846,7 @@
       "kenneth-gardner-1942",
       "andy-black-1944"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "erich-hamilton-1947": {
         "position": "full-back",
@@ -14057,7 +14057,7 @@
       "max-burns-1938",
       "bobby-baird-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "ian-cousin-1935": {
         "position": "full-back",
@@ -14268,7 +14268,7 @@
       "alex-younger-1937",
       "tommy-stein-1944"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "ernie-oneill-1946": {
         "position": "full-back",
@@ -14479,7 +14479,7 @@
       "bert-bone-1942",
       "tommy-young-1941"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1891-92; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
     "positions": {
       "dave-ferguson-1933": {
         "position": "full-back",
@@ -14664,7 +14664,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "links-park-1887"
+    "ground": "montrose-ground-1965"
   },
   {
     "club": "cowdenbeath",
@@ -14690,7 +14690,7 @@
       "alan-hamilton-1935",
       "ian-henderson-1944"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1901-02; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
     "positions": {
       "kit-boyle-1940": {
         "position": "full-back",
@@ -14875,7 +14875,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "north-end-park-cowdenbeath"
+    "ground": "cowdenbeath-ground-1965"
   },
   {
     "club": "berwick-rangers",
@@ -14901,7 +14901,7 @@
       "roy-sinclair-1946",
       "bob-miller-1937"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "tommy-grierson-1933": {
         "position": "full-back",
@@ -15112,8 +15112,8 @@
       "bobby-frizzell-1933",
       "john-brogan-1942"
     ],
-    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Dumbarton_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground)",
-    "ground": "boghead-park",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Dumbarton_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
+    "ground": "dumbarton-ground-1965",
     "positions": {
       "campbell-cooke-1942": {
         "position": "full-back",
@@ -15296,8 +15296,8 @@
       "pat-benson-1940",
       "jim-stanton-1945"
     ],
-    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Queen%27s_Park_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1913-14; replace when research finds the ground for this season. (START65-05 ground)",
-    "ground": "hampden-park-1903",
+    "notes": "RP-07c: membership from https://en.wikipedia.org/wiki/List_of_Queen%27s_Park_F.C._players, club years covering 1965-66; no per-season appearances printed. Births from each man's own Wikipedia article. START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
+    "ground": "queens-park-ground-1965",
     "positions": {
       "jackie-gemmell-1946": {
         "position": "full-back",
@@ -15444,7 +15444,7 @@
       "peter-callaghan-1947",
       "frank-gibson-1936"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1912-13; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
     "positions": {
       "colin-mclean-1940": {
         "position": "full-back",
@@ -15629,7 +15629,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "cathkin-park-old"
+    "ground": "third-lanark-ground-1965"
   },
   {
     "club": "stranraer-fc",
@@ -15655,7 +15655,7 @@
       "duncan-white-1938",
       "ally-herd-1939"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "andy-mclaughlin-1936": {
         "position": "full-back",
@@ -15866,7 +15866,7 @@
       "andy-crawford-1945",
       "doug-wilson-1945"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "willie-darling-1946": {
         "position": "full-back",
@@ -16077,7 +16077,7 @@
       "john-penman-1946",
       "jim-davidson-1932"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py, fill_grounds.py): last printed ground carried forward from 1890-91; replace when research finds the ground for this season. (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA). (START65-05 ground)",
     "positions": {
       "willie-beattie-1932": {
         "position": "full-back",
@@ -16262,7 +16262,7 @@
         "source": "generated START65-02: banded by club strength percentile (RP-14)"
       }
     },
-    "ground": "merchiston-park"
+    "ground": "east-stirlingshire-ground-1965"
   },
   {
     "club": "stenhousemuir",
@@ -16288,7 +16288,7 @@
       "lawrie-stevenson-1932",
       "john-coulston-1940"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "jim-fascione-1945": {
         "position": "full-back",
@@ -16499,7 +16499,7 @@
       "tommy-hamilton-1935",
       "alex-moran-1935"
     ],
-    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground (START65-05 ground)",
+    "notes": "START65-03: season 1965-66; no sourced 1965-66 squad staged. ground sourced (RP-SCOT65, SCOT65-DATA) (START65-05 ground)",
     "positions": {
       "drew-quinn-1944": {
         "position": "full-back",

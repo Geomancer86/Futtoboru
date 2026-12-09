@@ -47,7 +47,7 @@ def test_sourced_managers_kept_by_name_as_printed():
         m = people[r["manager"]]
         assert f"{m['firstName']} {m['lastName']}" == chosen["nameAsPrinted"]
         assert "generated" not in m and r["managerSource"]["sources"] == chosen["source"]
-    assert n == 112 and sum(1 for r in setup.values() if r["managerSource"]["kind"] == "generated") == 17
+    assert n == 111 and sum(1 for r in setup.values() if r["managerSource"]["kind"] == "generated") == 18
 
 
 def test_overlap_rule_decides_only_on_printed_dates():
@@ -73,7 +73,24 @@ def test_east_stirlingshire_is_a_secretary_not_a_manager():
     r = setup["east-stirlingshire"]
     assert r["managerSource"]["kind"] == "generated" and r["managerPost"] == "secretary"
     assert "secretary" in people[r["manager"]]["notes"]
-    assert sum(1 for x in setup.values() if x["managerPost"] == "secretary") == 1
+    assert sum(1 for x in setup.values() if x["managerPost"] == "secretary") == 2
+
+
+def test_scot65_no_manager_and_part_year_rows_stay_unset():
+    """SCOT65-DATA: Queen's Park (no head coach until 1975-76) is a secretary post like East Stirlingshire; a part-year
+    row sets nobody (Albion Rovers: Telfer / Flavell, MGR-DECIDED), Hiddleston is a chairman NOTE only; full-cover rows set the man."""
+    setup, people = _state()
+    qp = setup["queens-park"]
+    assert qp["managerPost"] == "secretary" and qp["managerSource"]["kind"] == "generated" and "noManager" in qp["managerSource"]
+    ar = setup["albion-rovers"]
+    assert ar["managerSource"]["kind"] == "generated" and "unset" in ar["managerSource"]
+    assert {r["name"] for r in ar["managerSource"]["heldBackRows"]} == {"Bobby Flavell", "Willie Telfer"}
+    tl = setup["third-lanark"]
+    assert tl["chairmanSource"]["kind"] == "generated" and "Hiddleston" in tl["chairmanSource"]["note"]
+    for club, last in (("ayr-united", "McCreath"), ("east-fife", "Bonthrone"), ("raith-rovers", "Farm"), ("arbroath", "Henderson"),
+                       ("alloa-athletic", "McPherson"), ("cowdenbeath", "Robertson"), ("berwick-rangers", "Spence"),
+                       ("dumbarton", "Toner")):
+        assert setup[club]["managerSource"]["kind"] == "sourced" and people[setup[club]["manager"]]["lastName"] == last
 
 
 def test_existing_person_only_on_exact_name_and_full_birth_date():

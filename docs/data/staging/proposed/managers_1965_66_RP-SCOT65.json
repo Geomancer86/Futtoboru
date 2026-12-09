@@ -1,0 +1,209 @@
+{
+  "_comment": "RP-SCOT65: managers of Scottish Division Two clubs in 1965-66, en Wikipedia club articles via WebFetch, two reads each (entries re-quoted). Years only unless a month is printed; person null (no birth dates printed).",
+  "rows": [
+    {
+      "club": "ayr-united",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Tom McCreath",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1964",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Ayr_United_F.C."
+      ],
+      "confidence": "single-source",
+      "quote": "1964-1966 | Tom McCreath",
+      "verified": "verified (two reads)",
+      "note": "Previous row 1963-1964 Bobby Flavell; next 1966-1975 Ally MacLeod. Years only."
+    },
+    {
+      "club": "queen-of-the-south",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bobby Shearer (P/C)",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1965",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Queen_of_the_South_F.C."
+      ],
+      "confidence": "single-source",
+      "quote": "Bobby Shearer (P/C) (1965-1966)",
+      "verified": "verified (two reads)",
+      "note": "P/C = player-coach. Entries: Board of Directors (1964-1965); Shearer (1965-1966); Jackie Husband (1967-1968), so 1966-67 is not listed. Start month not printed: whether it covers 21 Aug 1965 is not shown."
+    },
+    {
+      "club": "east-fife",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Jimmy Bonthrone",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1963",
+      "to": "1969",
+      "source": [
+        "https://en.wikipedia.org/wiki/East_Fife_F.C."
+      ],
+      "confidence": "single-source",
+      "quote": "Jimmy Bonthrone (1963-1969)",
+      "verified": "verified (two reads)",
+      "note": "Previous Charlie McCaig (1958-1963); next Bill Baxter (1969-1970)."
+    },
+    {
+      "club": "raith-rovers",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "George Farm",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1964",
+      "to": "1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/Raith_Rovers_F.C."
+      ],
+      "confidence": "single-source",
+      "quote": "1964-1967, 1971-1974: George Farm",
+      "verified": "dates first read only; neighbours two reads",
+      "note": "Previous Doug Cowie 1963-1964; next Tommy Walker 1967-1969. Farm's dates read on the first read; the second read returned his bullet and the neighbours' rows but not his dates in the same wording."
+    },
+    {
+      "club": "arbroath",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bert Henderson",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1962",
+      "to": "1980",
+      "source": [
+        "https://en.wikipedia.org/wiki/Arbroath_F.C."
+      ],
+      "confidence": "single-source",
+      "quote": "Bert Henderson (1962-1980)",
+      "verified": "verified (two reads)",
+      "note": "Previous John Prentice (1960-1962); next Ian Stewart (1980-82)."
+    },
+    {
+      "club": "albion-rovers",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bobby Flavell",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1965",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+      ],
+      "confidence": "single-source",
+      "quote": "Bobby Flavell (1965-1966)",
+      "verified": "verified (two reads)",
+      "note": "Previous Willie Telfer (1962-1965); next Jackie Stewart (1966-1968). Both Telfer and Flavell are printed at 1965; the page does not show who held the post on 21 Aug 1965. Telfer row kept beside this one, nothing decided."
+    },
+    {
+      "club": "albion-rovers",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Willie Telfer",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1962",
+      "to": "1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+      ],
+      "confidence": "single-source",
+      "quote": "Willie Telfer (1962-1965)",
+      "verified": "verified (two reads)",
+      "note": "Overlaps the start of 1965-66 only by the printed year; kept beside Flavell, nothing decided."
+    },
+    {
+      "club": "alloa-athletic",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Archie McPherson",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1959",
+      "to": "1969",
+      "source": [
+        "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C."
+      ],
+      "confidence": "single-source",
+      "quote": "Archie McPherson (1959-1969)",
+      "verified": "verified (two reads)",
+      "note": "Previous Jerry Kerr (1955-1959); next Duncan McCallum (1969-1971)."
+    },
+    {
+      "club": "cowdenbeath",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Archie Robertson",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1964",
+      "to": "1968",
+      "source": [
+        "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
+      ],
+      "confidence": "single-source",
+      "quote": "Archie Robertson (1964-1968)",
+      "verified": "verified (two reads)",
+      "note": "Previous Harry Colville (1960-1964); next Andy Matthew (1968-1974)."
+    },
+    {
+      "club": "berwick-rangers",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Ian Spence",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1963-08",
+      "to": "1966-10",
+      "source": [
+        "https://en.wikipedia.org/wiki/Berwick_Rangers_F.C."
+      ],
+      "confidence": "single-source",
+      "quote": "Ian Spence (Aug 1963 - Oct 1966)",
+      "verified": "verified (two reads)",
+      "note": "Previous Jimmy McIntosh (Apr 1960-Feb 1963); next Jock Wallace (Nov 1966-Jan 1969)."
+    },
+    {
+      "club": "dumbarton",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Willie Toner",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1964-10",
+      "to": "1967-09",
+      "source": [
+        "https://en.wikipedia.org/wiki/Dumbarton_F.C."
+      ],
+      "confidence": "single-source",
+      "quote": "Willie Toner Scotland October 1964 September 1967 131 47 27 57 35.88",
+      "verified": "verified (two reads)",
+      "note": "Managerial history table. Previous Jackie Fearn May 1962-Sept 1964; next Ian Spence Sept 1967-Oct 1968."
+    },
+    {
+      "club": "third-lanark",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bill Hiddleston",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1965",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
+      ],
+      "confidence": "single-source",
+      "quote": "Bill Hiddleston | 1965-1966",
+      "verified": "verified (two reads)",
+      "note": "Managers table (also listed 1955-1957). Previous Bobby Evans 1964-1965; next Frank Joyner 1966-1967. The article also calls Hiddleston club chairman (see chairmen file). Evans 1964-1965 overlaps by the printed year: nothing decided."
+    }
+  ]
+}

@@ -3438,16 +3438,32 @@
   {
     "club": "albion-rovers",
     "country": "scotland",
-    "manager": "willie-telfer-1927",
+    "manager": "archie-liddell-1927",
     "managerSource": {
-      "kind": "sourced",
-      "from": "1962",
-      "to": "1965",
+      "kind": "generated",
+      "confidence": "placeholder",
       "sources": [
-        "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+        "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
       ],
-      "confidence": "single-source",
-      "ambiguity": "printed dates do not decide who was in post on 21 Aug 1965 (Willie Telfer (1962 to 1965), Bobby Flavell (1965 to 1966)); first row kept"
+      "heldBackRows": [
+        {
+          "name": "Bobby Flavell",
+          "from": "1965",
+          "to": "1966",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+          ]
+        },
+        {
+          "name": "Willie Telfer",
+          "from": "1962",
+          "to": "1965",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+          ]
+        }
+      ],
+      "unset": "Willie Telfer 1962-65 and Bobby Flavell 1965-66 are both printed at 1965"
     },
     "chairman": "dave-mcmenemy-1909",
     "chairmanSource": {
@@ -3556,8 +3572,8 @@
     "manager": "ian-spence-1909",
     "managerSource": {
       "kind": "sourced",
-      "from": "Aug 1963",
-      "to": "Oct 1966",
+      "from": "1963-08",
+      "to": "1966-10",
       "sources": [
         "https://en.wikipedia.org/wiki/Berwick_Rangers_F.C."
       ],
@@ -3585,8 +3601,8 @@
     "manager": "willie-toner-1924",
     "managerSource": {
       "kind": "sourced",
-      "from": "October 1964",
-      "to": "September 1967",
+      "from": "1964-10",
+      "to": "1967-09",
       "sources": [
         "https://en.wikipedia.org/wiki/Dumbarton_F.C."
       ],
@@ -3611,13 +3627,15 @@
   {
     "club": "queens-park",
     "country": "scotland",
+    "managerPost": "secretary",
     "manager": "david-buchanan-1924",
     "managerSource": {
       "kind": "generated",
       "confidence": "placeholder",
       "sources": [
         "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+      ],
+      "noManager": "the club appointed no head coach until 1975-76"
     },
     "chairman": "peter-leslie-1907",
     "chairmanSource": {
@@ -3627,7 +3645,6 @@
         "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
       ]
     },
-    "managerPost": "manager",
     "confidence": "placeholder",
     "generated": true,
     "sources": [
@@ -3655,7 +3672,8 @@
       "confidence": "placeholder",
       "sources": [
         "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+      ],
+      "note": "Bill Hiddleston is called club chairman in the 1960s but no term is printed (RP-SCOT65)"
     },
     "managerPost": "manager",
     "confidence": "placeholder",
@@ -3729,7 +3747,8 @@
       "confidence": "placeholder",
       "sources": [
         "tools/data/fill_start65_people.py START65-04 (generated placeholder, D30)"
-      ]
+      ],
+      "noManager": "the club had no manager until 1966"
     },
     "chairman": "denis-millar-1895",
     "chairmanSource": {
