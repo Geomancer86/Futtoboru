@@ -106,7 +106,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG74SQR | redo of RB3-ARG74SQ (Primera 1974 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | running | `b3/R-RB3-ARG74SQR` |
 | RB3-ARG75SQR | redo of RB3-ARG75SQ (Primera 1975 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | running | `b3/R-RB3-ARG75SQR` |
 | RB3-ARG77SQR | redo of RB3-ARG77SQ (Primera 1977 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | running | `b3/R-RB3-ARG77SQR` |
-| RB3-ARG79SQ | Primera squads 1979 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG76SQ | running | `b3/R-RB3-ARG79SQ` |
+| RB3-ARG79SQ | Primera squads 1979 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG76SQ | merged (research 543ba46fa) | 32 clubs, 830 new sourced men, 14 same-club prefix merges; validator run not finished (WS fold validates) |
+| RB3-ARG80SQ | Primera squads 1980 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, method of RB3-ARG79SQ | running | `b3/R-RB3-ARG80SQ` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
