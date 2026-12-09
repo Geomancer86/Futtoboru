@@ -292,6 +292,15 @@ public final class EraRules {
                 && "NEUTRAL".equals(matchAt(date, competition, homeCountry).getString("rules.officialsAppointment"));
     }
 
+    /**
+     * REV65-14: true when the league's own committee draws the fixture list on {@code date} ({@code rules.fixtureList}
+     * DRAWN, dated data, a placeholder date); false while the clubs arrange it between themselves (1888). A null
+     * date is the first season: false.
+     */
+    public static boolean fixturesDrawn(LocalDate date, String competition) {
+        return date != null && "DRAWN".equals(at(date, competition).getString("rules.fixtureList"));
+    }
+
     /** POL-01: as {@link #refereeOnField(LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
     public static boolean refereeOnField(LocalDate date, String competition, String homeCountry) {
         return date != null

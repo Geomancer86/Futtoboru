@@ -117,7 +117,12 @@ final class MonthView {
         // the month's own minimum width counts (a zero minimum let its navigation run past the panel's edge)
         VisTable page = new com.rndmodgames.futtoboru.ui.SideBySide(left, right, UiTheme.space("md"),
                 UiTheme.size("schedule.form.w"), true);
-        return UiScroll.vertical(page);
+        // REV65-14: the page is taller than the panel only after its side-by-side/stacked choice, which needs the width.
+        // A bar that appeared after that first layout took its width from the page one frame late (the old "not
+        // filling the width until a click" TODO); the bar's lane is always reserved, so the width never changes under it
+        VisScrollPane pane = UiScroll.vertical(page);
+        pane.setForceScroll(false, true);
+        return pane;
     }
 
     /** QOL2-U4: the month as a list: the club's fixtures of the shown month, one row each (the upcoming card's rows) */

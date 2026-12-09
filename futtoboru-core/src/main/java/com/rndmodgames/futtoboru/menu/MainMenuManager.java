@@ -1057,11 +1057,7 @@ public class MainMenuManager {
 
         case SCHEDULE:
 
-            /**
-             * TODO: fix the calendar/fixtures screen not filling the complete width until we click or do continue game.
-             *  NOTE: issue seems related to the scrollbars
-             */
-            
+            // REV65-14: the page reserves its scroll bar's lane (MonthView.page), so its width is right on the first frame
             // Set the Club for the Schedule Screen
             // NOTE: Redirect to home if unemployed (no club)
             if (currentClub == null) {
