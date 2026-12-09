@@ -70,9 +70,19 @@ public final class NationalManagers {
         private String since;
         private int confidence = START_CONFIDENCE;
         private int played;
+        /** NAT-14a: true when the player holds the post (his own man, never dismissed by this rule) */
+        private boolean player;
 
         /** For the save codec. */
         public Post() {
+        }
+
+        /** NAT-14a: the player's post (no trait: he picks for himself) */
+        Post(String country, Person person, LocalDate since) {
+            this.country = country;
+            this.person = person;
+            this.since = since.toString();
+            this.player = true;
         }
 
         Post(String country, Person person, boolean generated, Trait trait, LocalDate since) {
@@ -96,8 +106,14 @@ public final class NationalManagers {
             return generated;
         }
 
+        /** @return his trait, or null for the player's post */
         public Trait trait() {
-            return Trait.valueOf(trait);
+            return trait == null ? null : Trait.valueOf(trait);
+        }
+
+        /** @return true when the player holds this post (NAT-14a) */
+        public boolean player() {
+            return player;
         }
 
         public LocalDate since() {
@@ -185,6 +201,13 @@ public final class NationalManagers {
         }
         NationalData.Selection row = data == null ? null : data.selection(country, day);
         Post cur = post(game, country);
+        if (NationalJob.holds(game, country)) {
+            return playerPost(game, country, cur, day); // NAT-14a: the player's side is his, whatever the row says
+        }
+        if (cur != null && cur.player()) {
+            game.getNationalManagers().remove(cur); // NAT-14a: he has left the post: the side gets a man of its own
+            cur = null;
+        }
         boolean silent = cur == null && !dismissedBefore(game, country);
         String sourced = row == null || row.person() == null || row.person().isBlank() ? null : row.person();
         if (row != null && sourced == null && !managerMode(row)) {
@@ -205,7 +228,7 @@ public final class NationalManagers {
 
     /** The manager's trait nudge for the selectors, or null when a committee picks. */
     public static ToDoubleFunction<NationalSelection.Chosen> nudge(Post post, String country) {
-        if (post == null) {
+        if (post == null || post.trait() == null) { // NAT-14a: the player's side is picked on the selectors' score
             return null;
         }
         Trait t = post.trait();
@@ -221,7 +244,7 @@ public final class NationalManagers {
      * The shape stays the era's; the steps are the style's.
      */
     public static Tactic tactic(Post post, LocalDateTime when) {
-        if (post == null) {
+        if (post == null || post.trait() == null) { // NAT-14a: the player's side plays the era's pick until NAT-19
             return null;
         }
         Map<String, String> steps = switch (post.trait()) {
@@ -278,6 +301,25 @@ public final class NationalManagers {
             }
         }
         return out;
+    }
+
+    /**
+     * NAT-14a: the player's post of {@code country}: the one kept, else made now (the man in post before him leaves;
+     * the paper reports the appointment).
+     */
+    private static Post playerPost(SaveGame game, String country, Post cur, LocalDate day) {
+        if (cur != null && cur.player() && cur.person() == game.getOwner()) {
+            return cur;
+        }
+        if (cur != null) {
+            game.getNationalManagers().remove(cur);
+        }
+        NationalPost held = game.getNationalPost();
+        LocalDate since = held != null && held.since() != null ? held.since() : day;
+        Post post = new Post(country, game.getOwner(), since);
+        game.getNationalManagers().add(post);
+        game.getNationalManagerNews().add(new News(day, "appointed", country, post.fullName()));
+        return post;
     }
 
     private static boolean dismissedBefore(SaveGame game, String country) {

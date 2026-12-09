@@ -77,7 +77,10 @@ public enum GameScreenId {
     STAFF(50004),
 
     // H-14c: the World Cup of a 1965-66 career (from the Competitions list; no menu entry)
-    WORLD_CUP(50005);
+    WORLD_CUP(50005),
+
+    // NAT-14a: the national desk (the player's national post: post, standing, fixtures, squad, results; a menu entry)
+    NATIONAL_DESK(50006);
 
     private final int id;
 

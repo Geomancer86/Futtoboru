@@ -207,6 +207,10 @@ public final class CallUps {
                 }
             }
             picked.addAll(picks);
+            String mine = NationalJob.country(game);
+            if (messages != null && mine != null && (mine.equals(f.home()) || mine.equals(f.away()))) {
+                messages.deliverMessage(squadLetter(f, mine, picks, countryName)); // NAT-14a: the desk's own letter
+            }
         }
         for (Club club : clubs) {
             for (Player p : squad(club)) {
@@ -346,6 +350,32 @@ public final class CallUps {
         String opponent = pick.country().equals(f.home()) ? f.away() : f.home();
         return LanguageModLoader.format("msg_callup_why", surname(pick.player()), countryName.apply(pick.country()),
                 countryName.apply(opponent), f.venue());
+    }
+
+    /** NAT-14a: the player's side's squad for {@code f}, one letter to the national manager naming every man and club. */
+    static Message squadLetter(Fixture f, String country, List<Pick> picks, Function<String, String> countryName) {
+        String opponent = country.equals(f.home()) ? f.away() : f.home();
+        StringBuilder men = new StringBuilder();
+        for (Pick pick : picks) {
+            if (country.equals(pick.country())) {
+                men.append(LanguageModLoader.format("nat_squad_letter_man", fullName(pick.player()),
+                        pick.club() == null || pick.club().getName() == null ? "" : pick.club().getName())).append('\n');
+            }
+        }
+        if (men.length() == 0) {
+            men.append(LanguageModLoader.getValue("nat_squad_letter_none")).append('\n');
+        }
+        Message m = new Message();
+        m.setCategory(MessageCategory.AUTHORITY);
+        m.setMessageType(NationalJob.MSG_SQUAD);
+        m.setPriority(MessagePriority.NORMAL);
+        m.setTitle(LanguageModLoader.format("nat_squad_letter_title", countryName.apply(country),
+                countryName.apply(opponent), GameFormat.mediumDate(f.date())));
+        m.setPlainTextMessage(LanguageModLoader.format("nat_squad_letter_text", countryName.apply(country),
+                countryName.apply(opponent), GameFormat.mediumDate(f.date())) + "\n\n" + men.toString().trim());
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        return m;
     }
 
     static Message letter(Pick pick, Function<String, String> countryName) {
