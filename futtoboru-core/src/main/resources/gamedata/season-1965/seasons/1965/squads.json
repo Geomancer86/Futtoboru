@@ -1893,7 +1893,7 @@
       "orlando-colombo-1937",
       "hilario-gutierrez-1944"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). ARG65-04: balance 12938000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). RP-ARG65MONEY: River Plate had 60,000 socios in 1965 (Panorama, Oct 1965, https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm, verified, read twice); the club's officials get 600 free tickets each match Sunday (AFA quota, typical 1 percent of the socios). ARG65-04: balance 12938000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "mario-alfredo-soler-1937": {
         "position": "half-back",
@@ -2097,7 +2097,7 @@
     "currency": "ars-mn",
     "balance": 12938000,
     "wageBill": 37737000,
-    "socios": 64700,
+    "socios": 60000,
     "manager": "renato-cesarini-1916",
     "president": "atilio-sosa-1906",
     "fame": {
@@ -2145,7 +2145,7 @@
       "ricardo-hipolito-u",
       "jose-agustin-mesiano-1942"
     ],
-    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). ARG65-04: balance 10979000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ARG65-02: Calendar-year season 1965; no sourced 1965 squad staged. ARG65-03: ground generated (placeholder). ARG65-SQ-DATA: men of the AFA 1965 line-ups confirmed on their own article replace generated fillers (RP-ARG65S2-S5). ARG65-LINEUP-DATA: the men of the AFA 1965 1a División line-ups replace generated fillers, most starts first (RP-ARG65S). RP-ARG65MONEY wage anchor (club level, no person link): 'Jose Sacia' (as printed), the Uruguayan who joined Rosario Central in 1965, is named among the players earning over 1 million m$n (Panorama, Oct 1965, https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm, verified, read twice; the period of the million is not printed). No person record is linked. ARG65-04: balance 10979000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "aldo-pedro-poy-1945": {
         "position": "forward",
