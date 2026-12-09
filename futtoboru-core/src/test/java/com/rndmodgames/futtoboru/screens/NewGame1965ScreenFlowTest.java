@@ -194,7 +194,8 @@ class NewGame1965ScreenFlowTest extends BaseTest {
             }
             assertTrue(lawsLetter, "the Laws of 1965-66 letter is on the desk on day 1");
             Club mine = game.getCurrentClub();
-            assertTrue(mine.getPlayers() != null && mine.getPlayers().size() >= 20, "Liverpool has its squad");
+            // FIX-START-HOLIDAY: the world plays the close season before the desk day, so a club may lose or sign a man in it
+            assertTrue(mine.getPlayers() != null && mine.getPlayers().size() >= 18, "Liverpool has its squad");
         } finally {
             screen.dispose();
         }
