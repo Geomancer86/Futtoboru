@@ -509,7 +509,9 @@ public class GameData {
                 // ER66-03: a CUP_WINNER edge's league: only its clubs may take the place, else it passes down its table
                 "league", "ref:competition",
                 // ARG67-01b: a LEAGUE_PLACE edge's places taken in each section (zone) of the table
-                "perSection", "bool");
+                "perSection", "bool",
+                // ARG67-03: which season of the league feeds the entry
+                "season", "enum:qualification_season");
         // CONT-06: a city's clubs are soft refs (a club only a later pack holds, as a founder in a core-only tree)
         spec("qualification_city", "id", "str!", "name", "str", "clubs", "refs?:club!", "notes", "str");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
@@ -521,7 +523,9 @@ public class GameData {
                 // ARG-PLAY-3 (D71 Q4): strict amateurism: no wages, fees or retain and transfer before this day
                 "amateurUntil", "datetime",
                 // SCOT-PLAY-1: the amateur rule holds only in a career whose start season plays the body's country
-                "amateurStartOnly", "bool");
+                "amateurStartOnly", "bool",
+                // ARG67-03: the kind of body (regional = a provincial league's) and the names it bore by date
+                "kind", "enum:authority_kind", "nameHistory", "list:country_name");
         // H-05: origin, nicknames, rivals, nameHistory (the prose is in text/<lang>/history.json)
         spec("club", "id", "str!", "name", "str!", "fullName", "str", "founded", "int", "foundedOn", "date",
                 "country", "ref:country!",
@@ -2904,6 +2908,9 @@ public class GameData {
         case "club":
             checkClubStates(v, where);
             break;
+        case "authority":
+            checkAuthorityNames(v, where);
+            break;
         case "neutral_venues": {
             countTwice(v.get("rounds"), "round", where + ".rounds", " times");
             JsonValue rounds = v.get("rounds");
@@ -2945,6 +2952,45 @@ public class GameData {
      */
     private static String dated(JsonValue v) {
         return v != null && v.isString() && DATE_RE.matcher(v.asString()).matches() ? v.asString() : null;
+    }
+
+    /**
+     * ARG67-03: a body's {@code nameHistory} runs oldest first, {@code until} not before {@code from}, inside the
+     * body's life (same as validate.py check_authority_names).
+     */
+    private void checkAuthorityNames(JsonValue v, String where) {
+        String start = v.getString("founded", "");
+        start = start.length() > 10 ? start.substring(0, 10) : start;
+        String end = v.getString("dissolved", "");
+        end = end.length() > 10 ? end.substring(0, 10) : end;
+        String last = null;
+        JsonValue names = v.get("nameHistory");
+        int i = 0;
+        for (JsonValue n = names != null && names.isArray() ? names.child : null; n != null; n = n.next, i++) {
+            String f = n.isObject() ? dated(n.get("from")) : null;
+            if (f == null) {
+                continue;
+            }
+            String w = where + ".nameHistory[" + i + "]";
+            if (last != null && f.compareTo(last) <= 0) {
+                report.error(w + ".from", f + " is not after the name before (" + last + "): names run oldest first");
+            }
+            last = f;
+            String u = dated(n.get("until"));
+            if (u != null && f.compareTo(u) > 0) {
+                report.error(w, "`from` " + f + " is after `until` " + u);
+            }
+            if (!start.isEmpty() && f.compareTo(start.substring(0, Math.min(f.length(), start.length()))) < 0) {
+                report.error(w + ".from", f + " is before the body was founded (" + start + ")");
+            }
+            if (!end.isEmpty() && f.compareTo(end.substring(0, Math.min(f.length(), end.length()))) > 0) {
+                report.error(w + ".from", f + " is after the body was dissolved (" + end + ")");
+            }
+            String name = n.getString("name", null);
+            if (name != null && name.trim().isEmpty()) {
+                report.error(w + ".name", "empty");
+            }
+        }
     }
 
     /**

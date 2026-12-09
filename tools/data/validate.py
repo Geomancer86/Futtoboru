@@ -450,7 +450,10 @@ SPECS = {
                   # ARG-PLAY-3 (D71 Q4): the body allows no professionals (wages, fees, retain) before this day
                   "amateurUntil": ("datetime", False),
                   # SCOT-PLAY-1: the amateur rule holds only in a career whose start season plays the body's country
-                  "amateurStartOnly": ("bool", False)},
+                  "amateurStartOnly": ("bool", False),
+                  # ARG67-03 (ARGENTINA_1967 2.1): the kind of body (`regional` = a provincial league's) and the names
+                  # it bore by date (the Federacion Tucumana before the Liga Tucumana)
+                  "kind": ("enum:authority_kind", False), "nameHistory": ("list:country_name", False)},
     "club": {"id": ("str", True), "name": ("str", True), "fullName": ("str", False),
              "founded": ("int", False), "country": ("ref:country", True), "sources": ("strs", True),
              # CLUB-ARRIVALS: the founding day when sourced (a running career takes the club in that day)
@@ -1038,6 +1041,8 @@ LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
 ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F|G)"  # C2-12: G = a groups stage
 ROUNDS_RE = re.compile(rf"^{ROUND_TOKEN}(?:-{ROUND_TOKEN})?$")  # one round or a range: 1-SF, Q1-Q4, F
 STAGE_RE = re.compile(r"^(?:L[1-9]\d*|QF|SF|F)$")  # C2-13: a STAGE edge: the last n clubs (L16), QF, SF, F
+ENUMS.update({"authority_kind": {"international", "national", "league", "county", "regional", "federation"},
+              "qualification_season": {"current", "previous"}})
 ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order": TABLE_ORDERS,
               "table_tie": TABLE_TIES, "stage_kind": STAGE_KINDS, "draw_kind": DRAW_KINDS, "venue_kind": VENUE_KINDS,
               "pairing": PAIRINGS, "playoff_format": PLAYOFF_FORMATS, "assign_by": ASSIGN_BY, "exempt_who": EXEMPT_WHO,
@@ -1138,7 +1143,9 @@ SPECS.update({
                            "country": ("ref:country", False), "cities": ("list:qualification_city", False),
                            "league": ("ref:competition", False),
                            # ARG67-01b: a LEAGUE_PLACE edge's places taken in each section (zone) of the table
-                           "perSection": ("bool", False)},
+                           "perSection": ("bool", False),
+                           # ARG67-03: which season of the league feeds the entry (a Regional reads the one just played)
+                           "season": ("enum:qualification_season", False)},
     "qualification_city": {"id": ("str", True), "name": ("str", False), "clubs": ("refs?:club", True),
                            "notes": ("str", False)},
 })
@@ -1793,10 +1800,37 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(f"{where}.fill", "`fill` is a `LEAGUE_PLACE` edge's")
         if rec.get("perSection") and (src != "LEAGUE_PLACE" or rec.get("fill")):
             rep.error(f"{where}.perSection", "`perSection` is a `LEAGUE_PLACE` edge's, without `fill`")
+        if rec.get("season") is not None and src != "LEAGUE_PLACE":
+            rep.error(f"{where}.season", "`season` is a `LEAGUE_PLACE` edge's")
 
 
-def check_pyramid_bodies(pyramids, authority_ids: set, rep: Report):
-    """C2-01: a pyramid's `body` (and a move's) is an authorities.json id (cross-file, so here and not in GameData)."""
+def check_pyramid_bodies(pyramids, authority_ids: set, rep: Report, authority_rows=()):
+    """C2-01: a pyramid's `body` (and a move's) is an authorities.json id (cross-file, so here and not in GameData).
+    ARG67-03: one pyramid per body, the body's country, and a regional body's levels inside its life."""
+    rows = {r["id"]: r for r in authority_rows if isinstance(r, dict) and isinstance(r.get("id"), str)}
+    owner = {}
+    for recs, where in pyramids:
+        for i, p in enumerate(recs):
+            body = p.get("body") if isinstance(p, dict) else None
+            row = rows.get(body)
+            if row is None:
+                continue
+            w = f"{where}[{i}]"
+            if body in owner and owner[body] != p.get("id"):
+                rep.error(f"{w}.body", f"`{body}` already has the pyramid `{owner[body]}` (one pyramid per body)")
+            owner.setdefault(body, p.get("id"))
+            if p.get("country") != row.get("country"):
+                rep.error(f"{w}.country", f"`{p.get('country')}` is not the country of `{body}` ({row.get('country')})")
+            if row.get("kind") == "regional":
+                born, died = str(row.get("founded") or "")[:4], str(row.get("dissolved") or "")[:4]
+                for j, lv in enumerate(p.get("levels") or []):
+                    a, b = season_start(lv.get("from")), season_start(lv.get("until"))
+                    if a is not None and born.isdigit() and a < int(born):
+                        rep.error(f"{w}.levels[{j}].from", f"{lv['from']} is before `{body}` was founded ({born})")
+                    if a is not None and died.isdigit() and a > int(died):
+                        rep.error(f"{w}.levels[{j}].from", f"{lv['from']} is after `{body}` was dissolved ({died})")
+                    if b is not None and died.isdigit() and b > int(died):
+                        rep.error(f"{w}.levels[{j}].until", f"{lv['until']} is after `{body}` was dissolved ({died})")
     for recs, where in pyramids:
         for i, p in enumerate(recs):
             if not isinstance(p, dict):
@@ -1847,6 +1881,29 @@ def check_country_dates(rec: dict, where: str, rep: Report):
         if isinstance(n.get("name"), str) and not n["name"].strip():
             rep.error(f"{w}.name", "empty")
     check_country_memberships(rec, where, rep)
+
+
+def check_authority_names(rec: dict, where: str, rep: Report):
+    """ARG67-03: a body's `nameHistory` runs oldest first, `until` not before `from`, inside the body's life
+    (`founded` .. `dissolved`; dates compare as text, a partial date against the same prefix). Same in Java GameData."""
+    start = str(rec.get("founded") or "")[:10]
+    end = str(rec.get("dissolved") or "")[:10]
+    last = None
+    for i, n in enumerate(rec.get("nameHistory") or []):
+        if not isinstance(n, dict) or not _dated(n.get("from")):
+            continue
+        f, u, w = n["from"], n.get("until"), f"{where}.nameHistory[{i}]"
+        if last is not None and f <= last:
+            rep.error(f"{w}.from", f"{f} is not after the name before ({last}): names run oldest first")
+        last = f
+        if _dated(u) and f > u:
+            rep.error(w, f"`from` {f} is after `until` {u}")
+        if start and f < start[:len(f)]:
+            rep.error(f"{w}.from", f"{f} is before the body was founded ({start})")
+        if end and f > end[:len(f)]:
+            rep.error(f"{w}.from", f"{f} is after the body was dissolved ({end})")
+        if isinstance(n.get("name"), str) and not n["name"].strip():
+            rep.error(f"{w}.name", "empty")
 
 
 def check_club_states(rec: dict, where: str, rep: Report):
@@ -1965,6 +2022,8 @@ def check_rules(rec: dict, spec_name: str, where: str, rep: Report):
             check_country_dates(rec, where, rep)
     elif spec_name == "club":
         check_club_states(rec, where, rep)
+    elif spec_name == "authority":
+        check_authority_names(rec, where, rep)
     elif spec_name in COMPETITIONS_V2_SPECS:
         check_competitions_v2(rec, spec_name, where, rep)
     elif spec_name in LADDER_SPECS:
@@ -6264,7 +6323,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_era(root, era_baselines, era_events, rep, refs, set(s.mod_packs))
     check_body_links(era_bodies, authority_ids, rep)
     check_continental_organisers(continental, era_bodies, rep)
-    check_pyramid_bodies(pyramid_files, authority_ids, rep)
+    check_pyramid_bodies(pyramid_files, authority_ids, rep, authority_rows)
     check_membership_bodies(country_files, authority_rows, rep)
     check_club_state_countries(s.clubs, country_files, rep)
     season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events,
