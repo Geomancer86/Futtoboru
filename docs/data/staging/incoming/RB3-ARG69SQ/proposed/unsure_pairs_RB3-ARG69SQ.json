@@ -1,0 +1,2774 @@
+[
+  {
+    "season": 1969,
+    "club": "argentinos-juniors",
+    "printed": "Francisco Roberto CASAL",
+    "reused_id": "francisco-roberto-casal-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "argentinos-juniors",
+    "printed": "Jorge Roberto DUBANCED",
+    "reused_id": "jorge-roberto-dubanced-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "argentinos-juniors",
+    "printed": "Horacio René IBAÑEZ",
+    "reused_id": "horacio-rene-ibanez-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "banfield-athletic-club",
+    "printed": "Ricardo Bernabé ROMERA",
+    "reused_id": "ricardo-bernabe-romera-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "banfield-athletic-club",
+    "printed": "Fernando Luis LAVEZZI",
+    "reused_id": "fernando-luis-lavezzi-1865",
+    "kind": "probable-multi(fernando-luis-lavezzi-1865,fernando-luis-lavezzi-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "banfield-athletic-club",
+    "printed": "Roberto Oscar GONZALO",
+    "reused_id": "roberto-oscar-gonzalo-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "banfield-athletic-club",
+    "printed": "David ACEVEDO",
+    "reused_id": "david-acevedo-1937",
+    "kind": "probable-multi(david-acevedo-1937,david-acevedo-1937-2)",
+    "staged_born": "1937-02-20",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "banfield-athletic-club",
+    "printed": "Mario PARDO",
+    "reused_id": "mario-pardo-1943",
+    "kind": "probable-multi(mario-pardo-1943,mario-pardo-1865-2)",
+    "staged_born": "1943-06-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "boca-juniors",
+    "printed": "Rubén Alfredo MAGDALENA",
+    "reused_id": "ruben-alfredo-magdalena-1942",
+    "kind": "exact-prefix",
+    "staged_born": "1942-03-30",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "boca-juniors",
+    "printed": "Aldo Virgilio VILLAGRA",
+    "reused_id": "aldo-virgilio-villagra-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "boca-juniors",
+    "printed": "Jorge Antonio COCH",
+    "reused_id": "jorge-coch-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "boca-juniors",
+    "printed": "Raúl Armando SAVOY",
+    "reused_id": "raul-savoy-1940",
+    "kind": "exact-prefix",
+    "staged_born": "1940-11-11",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "boca-juniors",
+    "printed": "Rubén José SUÑE",
+    "reused_id": "ruben-sune-1947",
+    "kind": "exact-prefix",
+    "staged_born": "1947-03-07",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "chacarita-juniors",
+    "printed": "Horacio Ricardo NEUMANN",
+    "reused_id": "horacio-neumann-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-07-12",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "chacarita-juniors",
+    "printed": "Manuel Zacarías ZURITA",
+    "reused_id": "manuel-zurita-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "chacarita-juniors",
+    "printed": "Rodolfo Alfredo ORIFE",
+    "reused_id": "rodolfo-orife-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "chacarita-juniors",
+    "printed": "Ángel Alberto MARCOS",
+    "reused_id": "angel-marcos-1943",
+    "kind": "exact-prefix",
+    "staged_born": "1943-04-07",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "chacarita-juniors",
+    "printed": "Ángel Hugo BARGAS",
+    "reused_id": "angel-bargas-1946-2",
+    "kind": "exact-prefix",
+    "staged_born": "1946-10-29",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-atlanta",
+    "printed": "Ernesto Enrique MASTRANGELO",
+    "reused_id": "ernesto-mastrangelo-1948",
+    "kind": "exact-prefix",
+    "staged_born": "1948-07-05",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-atlanta",
+    "printed": "Rodolfo Gregorio VICENTE",
+    "reused_id": "rodolfo-vicente-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-07-21",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-atlanta",
+    "printed": "Norberto Santiago RAFFO",
+    "reused_id": "norberto-santiago-raffo-1939",
+    "kind": "probable",
+    "staged_born": "1939-04-27",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-atlanta",
+    "printed": "Miguel Ángel PECORARO",
+    "reused_id": "miguel-angel-pecoraro-1865",
+    "kind": "probable",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-atlanta",
+    "printed": "Osvaldo Luis MURA",
+    "reused_id": "osvaldo-luis-mura-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-atlanta",
+    "printed": "Eduardo COLLADO",
+    "reused_id": "eduardo-collado-1942",
+    "kind": "probable",
+    "staged_born": "1942-07-31",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-huracan",
+    "printed": "Rodolfo Alberto CHAZARRETA",
+    "reused_id": "rodolfo-alberto-chazarreta-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-huracan",
+    "printed": "Néstor Manuel HERNANDORENA",
+    "reused_id": "nestor-manuel-hernandorena-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-huracan",
+    "printed": "Carlos Alberto BABINGTON",
+    "reused_id": "carlos-babington-1949-2",
+    "kind": "exact-prefix",
+    "staged_born": "1949-09-20",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-huracan",
+    "printed": "Alfredo Domingo OBBERTI",
+    "reused_id": "alfredo-obberti-1945",
+    "kind": "exact-prefix",
+    "staged_born": "1945-08-12",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-huracan",
+    "printed": "Luis Norberto ABDENNUR",
+    "reused_id": "luis-norberto-abdennur-1865",
+    "kind": "probable-multi(luis-norberto-abdennur-1865,luis-norberto-abdennur-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-huracan",
+    "printed": "Hugo Ángel TEDESCO",
+    "reused_id": "hugo-tedesco-1947",
+    "kind": "exact-prefix",
+    "staged_born": "1947-02-20",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-huracan",
+    "printed": "Nelson Juan LOPEZ",
+    "reused_id": "nelson-juan-lopez-1941",
+    "kind": "probable",
+    "staged_born": "1941-06-24",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-huracan",
+    "printed": "José Néstor MEIJA",
+    "reused_id": "jose-nestor-meija-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-huracan",
+    "printed": "Rodolfo VILANOVA",
+    "reused_id": "rodolfo-vilanova-1948",
+    "kind": "probable",
+    "staged_born": "1948-05-19",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-independiente",
+    "printed": "Eduardo Antonio COMMISSO",
+    "reused_id": "eduardo-commisso-1948",
+    "kind": "exact-prefix",
+    "staged_born": "1948-07-29",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-independiente",
+    "printed": "Carlos Alberto FIGUEROA",
+    "reused_id": "carlos-alberto-figueroa-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-independiente",
+    "printed": "Roberto Aníbal TARABINI",
+    "reused_id": "roberto-tarabini-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-independiente",
+    "printed": "Eduardo Andrés MAGLIONI",
+    "reused_id": "eduardo-maglioni-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-04-14",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-independiente",
+    "printed": "Miguel Ángel GIACHELLO",
+    "reused_id": "miguel-angel-giachello-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-independiente",
+    "printed": "Toribio Ramón ADORNO",
+    "reused_id": "toribio-ramon-adorno-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-independiente",
+    "printed": "José Omar PASTORIZA",
+    "reused_id": "jose-pastoriza-1942",
+    "kind": "exact-prefix",
+    "staged_born": "1942-05-23",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-independiente",
+    "printed": "Raúl Emilio BERNAO",
+    "reused_id": "raul-bernao-1941",
+    "kind": "exact-prefix",
+    "staged_born": "1941-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-independiente",
+    "printed": "Ricardo VIZZO",
+    "reused_id": "ricardo-vizzo-1865",
+    "kind": "probable-multi(ricardo-vizzo-1865,ricardo-vizzo-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-lanus",
+    "printed": "Humberto Horacio BALLESTEROS",
+    "reused_id": "humberto-ballesteros-1944",
+    "kind": "exact-prefix",
+    "staged_born": "1944-05-08",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-lanus",
+    "printed": "Mario Rodolfo CARNEVALE",
+    "reused_id": "mario-carnevale-1947",
+    "kind": "exact-prefix",
+    "staged_born": "1947-02-05",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-lanus",
+    "printed": "Osvaldo José PIAZZA",
+    "reused_id": "osvaldo-piazza-1947",
+    "kind": "exact-prefix",
+    "staged_born": "1947-04-06",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-los-andes",
+    "printed": "Rodolfo Edgardo VALLAUD",
+    "reused_id": "rodolfo-edgardo-vallaud-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-los-andes",
+    "printed": "Oscar Vicente STORTI",
+    "reused_id": "oscar-vicente-storti-1865",
+    "kind": "probable-multi(oscar-vicente-storti-1865,oscar-vicente-storti-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-los-andes",
+    "printed": "Luis Alberto VERA",
+    "reused_id": "luis-alberto-vera-1943",
+    "kind": "probable",
+    "staged_born": "1943-11-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-los-andes",
+    "printed": "José Luis DACUNTO",
+    "reused_id": "jose-luis-dacunto-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-los-andes",
+    "printed": "Felipe Omar UNZUE",
+    "reused_id": "felipe-omar-unzue-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-los-andes",
+    "printed": "Luis MEDINA",
+    "reused_id": "luis-medina-1940",
+    "kind": "probable-multi(luis-medina-1940,luis-medina-1865)",
+    "staged_born": "1940-11-10",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Antonio Segundo VERGARA",
+    "reused_id": "antonio-segundo-vergara-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Adolfo Francisco SOTO",
+    "reused_id": "adolfo-francisco-soto-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Victor Exequiel PEREYRA",
+    "reused_id": "victor-exequiel-pereyra-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Carlos ROMANO",
+    "reused_id": "carlos-romano-1865",
+    "kind": "probable-multi(carlos-romano-1865,carlos-romano-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Osvaldo Delfín FERNANDEZ",
+    "reused_id": "osvaldo-delfin-fernandez-1865",
+    "kind": "probable-multi(osvaldo-delfin-fernandez-1865,osvaldo-delfin-fernandez-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Delfín Edmundo BENITEZ",
+    "reused_id": "delfin-edmundo-benitez-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Horacio Oscar MORALES",
+    "reused_id": "horacio-oscar-morales-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Mario Rubén MENDOZA",
+    "reused_id": "mario-mendoza-1949-2",
+    "kind": "exact-prefix",
+    "staged_born": "1949-01-19",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Santiago José DEDE",
+    "reused_id": "santiago-jose-dede-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Juan Carlos DIAZ",
+    "reused_id": "juan-carlos-diaz-1865",
+    "kind": "probable-multi(juan-carlos-diaz-1865,juan-carlos-diaz-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "club-deportivo-moron",
+    "printed": "Osvaldo Lorenzo BIAGGIO",
+    "reused_id": "osvaldo-lorenzo-biaggio-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-deportivo-moron",
+    "printed": "Néstor Juan CANEVARI",
+    "reused_id": "nestor-juan-canevari-1865",
+    "kind": "probable-multi(nestor-juan-canevari-1865,nestor-juan-canevari-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "club-deportivo-moron",
+    "printed": "Luis Ángel TREMONTI",
+    "reused_id": "luis-angel-tremonti-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-deportivo-moron",
+    "printed": "Juan Manuel VIZOSO",
+    "reused_id": "juan-manuel-vizoso-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-deportivo-moron",
+    "printed": "Enry Juan BARALE",
+    "reused_id": "enry-juan-barale-1941",
+    "kind": "probable",
+    "staged_born": "1941-11-16",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-sportivo-desamparados",
+    "printed": "Teodoro FERNANDEZ",
+    "reused_id": "teodoro-fernandez-1913",
+    "kind": "probable",
+    "staged_born": "1913-05-20",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-sportivo-desamparados",
+    "printed": "Isaac Roque PAZ",
+    "reused_id": "isaac-roque-paz-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "club-sportivo-desamparados",
+    "printed": "Juan José PEREZ",
+    "reused_id": "juan-jose-perez-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "colon-santa-fe",
+    "printed": "Ricardo Rubén Ramón ULRICH",
+    "reused_id": "ricardo-ruben-ramon-ulrich-1865",
+    "kind": "probable-multi(ricardo-ruben-ramon-ulrich-1865,ricardo-ruben-ramon-ulrich-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "colon-santa-fe",
+    "printed": "Agustín Alberto BALBUENA",
+    "reused_id": "agustin-balbuena-1945",
+    "kind": "exact-prefix",
+    "staged_born": "1945-09-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "colon-santa-fe",
+    "printed": "Luis Antonio FELICETTI",
+    "reused_id": "luis-antonio-felicetti-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "colon-santa-fe",
+    "printed": "Carlos Alberto MACHAO",
+    "reused_id": "carlos-alberto-machao-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "colon-santa-fe",
+    "printed": "Juan Vicente LEZCANO",
+    "reused_id": "juan-lezcano-1937",
+    "kind": "exact-prefix",
+    "staged_born": "1937-04-05",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "colon-santa-fe",
+    "printed": "Lucas Amadeo CARRO",
+    "reused_id": "lucas-amadeo-carro-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "colon-santa-fe",
+    "printed": "Carlos CASTILLO",
+    "reused_id": "carlos-castillo-1865-2",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "colon-santa-fe",
+    "printed": "Orlando RUIZ",
+    "reused_id": "orlando-ruiz-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "estudiantes-la-plata",
+    "printed": "Ramón Alberto AGUIRRE SUAREZ",
+    "reused_id": "ramon-aguirre-suarez-1944",
+    "kind": "exact-prefix",
+    "staged_born": "1944-10-18",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "estudiantes-la-plata",
+    "printed": "Marcos Norberto CONIGLIARO",
+    "reused_id": "marcos-conigliaro-1942",
+    "kind": "exact-prefix",
+    "staged_born": "1942-12-09",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "estudiantes-la-plata",
+    "printed": "Eduardo Norberto CREMASCO",
+    "reused_id": "eduardo-cremasco-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "estudiantes-la-plata",
+    "printed": "Juan Miguel ECHECOPAR",
+    "reused_id": "juan-echecopar-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-10-16",
+    "candidates": 3
+  },
+  {
+    "season": 1969,
+    "club": "estudiantes-la-plata",
+    "printed": "Carlos Oscar PACHAME",
+    "reused_id": "carlos-pachame-1944",
+    "kind": "exact-prefix",
+    "staged_born": "1944-02-25",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "estudiantes-la-plata",
+    "printed": "Eduardo Raúl FLORES",
+    "reused_id": "eduardo-flores-1944",
+    "kind": "exact-prefix",
+    "staged_born": "1944-04-23",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "estudiantes-la-plata",
+    "printed": "Néstor Martín ERREA",
+    "reused_id": "nestor-errea-1939",
+    "kind": "exact-prefix",
+    "staged_born": "1939-04-27",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "estudiantes-la-plata",
+    "printed": "Daniel Mario ROMEO",
+    "reused_id": "daniel-romeo-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "estudiantes-la-plata",
+    "printed": "José Luis GOMEZ",
+    "reused_id": "jose-luis-gomez-1865-2",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Hugo Daniel FERNANDEZ",
+    "reused_id": "hugo-fernandez-1945",
+    "kind": "exact-prefix",
+    "staged_born": "1945-02-02",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Osvaldo Rubens NEMIÑA",
+    "reused_id": "osvaldo-rubens-nemina-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "José Carlos MAGLIOLO",
+    "reused_id": "jose-carlos-magliolo-1943",
+    "kind": "probable-multi(jose-carlos-magliolo-1943,jose-carlos-magliolo-1865)",
+    "staged_born": "1943",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Carlos Jorge MINOIAN",
+    "reused_id": "carlos-jose-minoian-1939",
+    "kind": "override(66SQ pairing)",
+    "staged_born": "1939-04-21",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Ricardo Ramón PALMA",
+    "reused_id": "ricardo-ramon-palma-1945",
+    "kind": "probable",
+    "staged_born": "1945-08-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Hugo Orlando GATTI",
+    "reused_id": "hugo-orlando-gatti-1944",
+    "kind": "probable",
+    "staged_born": "1944-08-19",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Juan Carlos MASNIK",
+    "reused_id": "juan-masnik-1943-2",
+    "kind": "exact-prefix",
+    "staged_born": "1943-03-02",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Omar José DIEGUEZ",
+    "reused_id": "omar-jose-dieguez-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Carlos Miguel DIZ",
+    "reused_id": "carlos-miguel-diz-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "newells-old-boys",
+    "printed": "Jaime Donald MARTINOLI",
+    "reused_id": "jaime-donald-martinoli-1940",
+    "kind": "probable",
+    "staged_born": "1940-10-05",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "newells-old-boys",
+    "printed": "Jorge Ubaldo TRAVERSO",
+    "reused_id": "jorge-ubaldo-traverso-1947",
+    "kind": "probable-multi(jorge-ubaldo-traverso-1947,jorge-ubaldo-traverso-1865)",
+    "staged_born": "1947-10-18",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "newells-old-boys",
+    "printed": "Roque Alberto AVALLAY",
+    "reused_id": "roque-avallay-1945",
+    "kind": "exact-prefix",
+    "staged_born": "1945-12-14",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "newells-old-boys",
+    "printed": "Hugo Alberto ROSALES",
+    "reused_id": "hugo-alberto-rosales-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "newells-old-boys",
+    "printed": "Juan Carlos MONTES",
+    "reused_id": "juan-carlos-montes-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "newells-old-boys",
+    "printed": "Julio ALAS",
+    "reused_id": "julio-alas-1943",
+    "kind": "probable-multi(julio-alas-1943,julio-alas-1865)",
+    "staged_born": "1943-07-19",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "platense",
+    "printed": "Francisco Faustino RUSSO",
+    "reused_id": "francisco-faustino-russo-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "platense",
+    "printed": "Osvaldo Ramón LORENZATTO",
+    "reused_id": "osvaldo-ramon-lorenzatto-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "platense",
+    "printed": "Elvio Martín CAPDEVILA",
+    "reused_id": "elvio-martin-capdevila-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "platense",
+    "printed": "José Luis CRUZ",
+    "reused_id": "jose-luis-cruz-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "platense",
+    "printed": "Jorge CHAVES",
+    "reused_id": "jorge-chaves-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "platense",
+    "printed": "Ramiro PEREZ",
+    "reused_id": "ramiro-perez-1865",
+    "kind": "probable-multi(ramiro-perez-1865,ramiro-perez-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "quilmes-cricket-club",
+    "printed": "Carlos Alberto DELLA SAVIA",
+    "reused_id": "carlos-della-savia-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-02-14",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "quilmes-cricket-club",
+    "printed": "Andrés Arturo BERTOLOTTI",
+    "reused_id": "andres-bertolotti-1943",
+    "kind": "exact-prefix",
+    "staged_born": "1943-09-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "quilmes-cricket-club",
+    "printed": "Carlos Roberto MAGUNA",
+    "reused_id": "carlos-roberto-maguna-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "racing-club-avellaneda",
+    "printed": "Roberto Alfredo PERFUMO",
+    "reused_id": "roberto-perfumo-1942",
+    "kind": "exact-prefix",
+    "staged_born": "1942-10-03",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "racing-club-avellaneda",
+    "printed": "Roberto Rodolfo AGUIRRE",
+    "reused_id": "roberto-aguirre-1942",
+    "kind": "exact-prefix",
+    "staged_born": "1942-02-10",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "racing-club-avellaneda",
+    "printed": "Mario Norberto CHALDU",
+    "reused_id": "mario-chaldu-1942-2",
+    "kind": "exact-prefix",
+    "staged_born": "1942-06-06",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "racing-club-avellaneda",
+    "printed": "Enrique Ernesto WOLFF",
+    "reused_id": "enrique-wolff-1949",
+    "kind": "exact-prefix",
+    "staged_born": "1949-02-21",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "racing-club-avellaneda",
+    "printed": "Carlos Vicente SQUEO",
+    "reused_id": "carlos-squeo-1948",
+    "kind": "exact-prefix",
+    "staged_born": "1948-06-04",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "racing-club-avellaneda",
+    "printed": "Agustín Mario CEJAS",
+    "reused_id": "agustin-cejas-1945",
+    "kind": "exact-prefix",
+    "staged_born": "1945-03-22",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "racing-club-avellaneda",
+    "printed": "Nelson Pedro CHABAY",
+    "reused_id": "nelson-chabay-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "racing-club-avellaneda",
+    "printed": "Conrado RABBITO",
+    "reused_id": "conrado-rabbito-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "racing-club-avellaneda",
+    "printed": "Raúl CARDOZO",
+    "reused_id": "raul-cardozo-1865",
+    "kind": "probable-multi(raul-cardozo-1865,raul-cardozo-1865-2,raul-cardozo-1865-3)",
+    "staged_born": "1865-01-01",
+    "candidates": 3
+  },
+  {
+    "season": 1969,
+    "club": "river-plate-buenos-aires",
+    "printed": "Héctor Salvador MINNITI",
+    "reused_id": "hector-salvador-minniti-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "river-plate-buenos-aires",
+    "printed": "Roberto Oscar FERREIRO",
+    "reused_id": "roberto-ferreiro-1935",
+    "kind": "exact-prefix",
+    "staged_born": "1935-04-25",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "river-plate-buenos-aires",
+    "printed": "Reinaldo Carlos MERLO",
+    "reused_id": "reinaldo-merlo-1950",
+    "kind": "exact-prefix",
+    "staged_born": "1950-05-20",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "river-plate-buenos-aires",
+    "printed": "Raúl Ricardo NOGUERA",
+    "reused_id": "raul-ricardo-noguera-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "river-plate-buenos-aires",
+    "printed": "Daniel Germán ONEGA",
+    "reused_id": "daniel-onega-1945",
+    "kind": "exact-prefix",
+    "staged_born": "1945-03-17",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "river-plate-buenos-aires",
+    "printed": "Jorge Raúl SOLARI",
+    "reused_id": "jorge-solari-1941",
+    "kind": "exact-prefix",
+    "staged_born": "1941-11-11",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "rosario-central",
+    "printed": "Aurelio José PASCUTTINI",
+    "reused_id": "aurelio-pascuttini-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "rosario-central",
+    "printed": "Raúl Osvaldo CASTRONOVO",
+    "reused_id": "raul-castronovo-1949",
+    "kind": "exact-prefix",
+    "staged_born": "1949-01-11",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "rosario-central",
+    "printed": "Ángel Antonio LANDUCCI",
+    "reused_id": "angel-landucci-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "rosario-central",
+    "printed": "Carlos Ángel BIASUTTO",
+    "reused_id": "carlos-angel-biasutto-1946",
+    "kind": "probable",
+    "staged_born": "1946-02-22",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "rosario-central",
+    "printed": "Rubén Délfor BEDOGNI",
+    "reused_id": "ruben-bedogni-1944-2",
+    "kind": "exact-prefix",
+    "staged_born": "1944-12-30",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "rosario-central",
+    "printed": "Hugo Norberto MATEOS",
+    "reused_id": "hugo-mateos-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "rosario-central",
+    "printed": "Alberto Luis FANESI",
+    "reused_id": "alberto-fanesi-1948",
+    "kind": "exact-prefix",
+    "staged_born": "1948-02-16",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "rosario-central",
+    "printed": "Alberto GOMEZ",
+    "reused_id": "alberto-jesus-gomez-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Roberto Jorge D'ALESSANDRO",
+    "reused_id": "roberto-jorge-dalessandro-1865",
+    "kind": "probable",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Victorio Nicolás COCCO",
+    "reused_id": "victorio-cocco-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-03-23",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Sergio Bismark VILLAR",
+    "reused_id": "sergio-villar-1944",
+    "kind": "exact-prefix",
+    "staged_born": "1944-01-05",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Oscar Osvaldo CALICS",
+    "reused_id": "oscar-calics-1939",
+    "kind": "exact-prefix",
+    "staged_born": "1939-11-18",
+    "candidates": 2
+  },
+  {
+    "season": 1969,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Carlos José VEGLIO",
+    "reused_id": "carlos-veglio-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-08-27",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Miguel Ángel TOJO",
+    "reused_id": "miguel-tojo-1943",
+    "kind": "exact-prefix",
+    "staged_born": "1943-07-09",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Rubén Hugo AYALA",
+    "reused_id": "ruben-ayala-1950",
+    "kind": "exact-prefix",
+    "staged_born": "1950-01-08",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Osvaldo Ángel MOSCONI",
+    "reused_id": "osvaldo-angel-mosconi-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Alberto GOMEZ",
+    "reused_id": "alberto-gomez-1944",
+    "kind": "probable",
+    "staged_born": "1944-06-10",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "talleres-cordoba",
+    "printed": "Jorge Emiliano SOFRANICIUK",
+    "reused_id": "jorge-emiliano-sofraniciuk-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "talleres-cordoba",
+    "printed": "Roberto CASTILLO",
+    "reused_id": "roberto-castillo-1930",
+    "kind": "probable",
+    "staged_born": "1930-04-29",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "talleres-cordoba",
+    "printed": "José GOMEZ",
+    "reused_id": "jose-gomez-1949",
+    "kind": "probable",
+    "staged_born": "1949-10-23",
+    "candidates": 1
+  },
+  {
+    "season": 1969,
+    "club": "velez-sarsfield",
+    "printed": "José Miguel MARIN",
+    "reused_id": "jose-marin-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "argentinos-juniors",
+    "printed": "Antonino Rodolfo SPILINGA",
+    "reused_id": "antonino-rodolfo-spilinga-1865",
+    "kind": "probable",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "argentinos-juniors",
+    "printed": "Galdino Merardo LURASCHI",
+    "reused_id": "galdino-luraschi-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "argentinos-juniors",
+    "printed": "Antonio Justo ALCIBAR",
+    "reused_id": "antonio-justo-alcibar-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "argentinos-juniors",
+    "printed": "Osvaldo Alberto SOSA",
+    "reused_id": "osvaldo-sosa-1948",
+    "kind": "exact-prefix",
+    "staged_born": "1948-01-26",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "argentinos-juniors",
+    "printed": "Juan Carlos MARENDA",
+    "reused_id": "juan-carlos-marenda-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "argentinos-juniors",
+    "printed": "Juan Carlos SOSA",
+    "reused_id": "juan-carlos-sosa-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "argentinos-juniors",
+    "printed": "Juan Luis VITALI",
+    "reused_id": "juan-luis-vitali-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "banfield-athletic-club",
+    "printed": "Carlos Jorge MINOIAN",
+    "reused_id": "carlos-jose-minoian-1939",
+    "kind": "override(66SQ pairing)",
+    "staged_born": "1939-04-21",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "banfield-athletic-club",
+    "printed": "Carlos Luis ZIBECCHI",
+    "reused_id": "carlos-luis-zibecchi-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "banfield-athletic-club",
+    "printed": "Hugo Norberto MATEOS",
+    "reused_id": "hugo-norberto-mateos-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "banfield-athletic-club",
+    "printed": "Santiago José DEDE",
+    "reused_id": "santiago-jose-dede-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "banfield-athletic-club",
+    "printed": "Oscar LOPEZ",
+    "reused_id": "oscar-lopez-1937",
+    "kind": "probable-multi(oscar-lopez-1937,oscar-lopez-1939,oscar-lopez-1865,oscar-lopez-1865-2)",
+    "staged_born": "1937-12-11",
+    "candidates": 4
+  },
+  {
+    "season": 1970,
+    "club": "boca-juniors",
+    "printed": "José Rubén PALACIOS",
+    "reused_id": "jose-palacios-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "boca-juniors",
+    "printed": "Raúl Armando SAVOY",
+    "reused_id": "raul-savoy-1940",
+    "kind": "exact-prefix",
+    "staged_born": "1940-11-11",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "boca-juniors",
+    "printed": "Omar Rubén LARROSA",
+    "reused_id": "omar-larrosa-1947-2",
+    "kind": "exact-prefix",
+    "staged_born": "1947-11-18",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "boca-juniors",
+    "printed": "Jorge Antonio COCH",
+    "reused_id": "jorge-coch-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "boca-juniors",
+    "printed": "Rubén José SUÑE",
+    "reused_id": "ruben-sune-1947",
+    "kind": "exact-prefix",
+    "staged_born": "1947-03-07",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "chacarita-juniors",
+    "printed": "Horacio Ricardo NEUMANN",
+    "reused_id": "horacio-neumann-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-07-12",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "chacarita-juniors",
+    "printed": "Roberto Aníbal VASSALLO",
+    "reused_id": "roberto-anibal-vassallo-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "chacarita-juniors",
+    "printed": "Manuel Zacarías ZURITA",
+    "reused_id": "manuel-zurita-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "chacarita-juniors",
+    "printed": "Norberto Omar ERESUMA",
+    "reused_id": "norberto-omar-eresuma-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "chacarita-juniors",
+    "printed": "Rodolfo Alfredo ORIFE",
+    "reused_id": "rodolfo-orife-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "chacarita-juniors",
+    "printed": "Ángel Alberto MARCOS",
+    "reused_id": "angel-marcos-1943",
+    "kind": "exact-prefix",
+    "staged_born": "1943-04-07",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "chacarita-juniors",
+    "printed": "Ángel Hugo BARGAS",
+    "reused_id": "angel-bargas-1946-2",
+    "kind": "exact-prefix",
+    "staged_born": "1946-10-29",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-atlanta",
+    "printed": "Ernesto Enrique MASTRANGELO",
+    "reused_id": "ernesto-mastrangelo-1948",
+    "kind": "exact-prefix",
+    "staged_born": "1948-07-05",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-atlanta",
+    "printed": "Rodolfo Gregorio VICENTE",
+    "reused_id": "rodolfo-vicente-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-07-21",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-atlanta",
+    "printed": "Horacio Oscar MORALES",
+    "reused_id": "horacio-oscar-morales-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-huracan",
+    "printed": "Carlos Alberto BABINGTON",
+    "reused_id": "carlos-babington-1949-2",
+    "kind": "exact-prefix",
+    "staged_born": "1949-09-20",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-huracan",
+    "printed": "Rolando Jorge GRAMARI",
+    "reused_id": "rolando-jorge-gramari-1943",
+    "kind": "probable-multi(rolando-jorge-gramari-1943,rolando-jorge-gramari-1865)",
+    "staged_born": "1943",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-huracan",
+    "printed": "Héctor Rodolfo VEIRA",
+    "reused_id": "hector-rodolfo-veira-1946",
+    "kind": "probable",
+    "staged_born": "1946-05-29",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-huracan",
+    "printed": "Otto Norberto SESANA",
+    "reused_id": "otto-norberto-sesana-1943",
+    "kind": "probable",
+    "staged_born": "1943-07-16",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-huracan",
+    "printed": "Hugo Ángel TEDESCO",
+    "reused_id": "hugo-tedesco-1947",
+    "kind": "exact-prefix",
+    "staged_born": "1947-02-20",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-huracan",
+    "printed": "Alberto RENDO",
+    "reused_id": "alberto-rendo-1940",
+    "kind": "probable",
+    "staged_born": "1940-01-03",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-huracan",
+    "printed": "Julio ALAS",
+    "reused_id": "julio-alas-1943",
+    "kind": "probable-multi(julio-alas-1943,julio-alas-1865)",
+    "staged_born": "1943-07-19",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-independiente",
+    "printed": "Alejandro Estanislao SEMENEWICZ",
+    "reused_id": "alejandro-semenewicz-1949",
+    "kind": "exact-prefix",
+    "staged_born": "1949-06-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-independiente",
+    "printed": "Eduardo Antonio COMMISSO",
+    "reused_id": "eduardo-commisso-1948",
+    "kind": "exact-prefix",
+    "staged_born": "1948-07-29",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-independiente",
+    "printed": "Roberto Aníbal TARABINI",
+    "reused_id": "roberto-tarabini-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-independiente",
+    "printed": "Eduardo Andrés MAGLIONI",
+    "reused_id": "eduardo-maglioni-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-04-14",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-independiente",
+    "printed": "José Omar PASTORIZA",
+    "reused_id": "jose-pastoriza-1942",
+    "kind": "exact-prefix",
+    "staged_born": "1942-05-23",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-independiente",
+    "printed": "Raúl Emilio BERNAO",
+    "reused_id": "raul-bernao-1941",
+    "kind": "exact-prefix",
+    "staged_born": "1941-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-independiente",
+    "printed": "Juan José DE MARIO",
+    "reused_id": "juan-jose-de-mario-1941",
+    "kind": "probable-multi(juan-jose-de-mario-1941,juan-jose-de-mario-1865)",
+    "staged_born": "1941-09-29",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-lanus",
+    "printed": "Fernando Evarildo LIRES MARTINEZ",
+    "reused_id": "fernando-evarildo-lires-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-lanus",
+    "printed": "Humberto Horacio BALLESTEROS",
+    "reused_id": "humberto-ballesteros-1944",
+    "kind": "exact-prefix",
+    "staged_born": "1944-05-08",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-lanus",
+    "printed": "Mario Rodolfo CARNEVALE",
+    "reused_id": "mario-carnevale-1947",
+    "kind": "exact-prefix",
+    "staged_born": "1947-02-05",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-lanus",
+    "printed": "Osvaldo José PIAZZA",
+    "reused_id": "osvaldo-piazza-1947",
+    "kind": "exact-prefix",
+    "staged_born": "1947-04-06",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-los-andes",
+    "printed": "Vicente Manuel BUSTAMANTE",
+    "reused_id": "vicente-manuel-bustamante-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-los-andes",
+    "printed": "Alberto Raúl CABALEIRO",
+    "reused_id": "alberto-raul-cabaleiro-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-los-andes",
+    "printed": "Carlos Eligio FERREYRA",
+    "reused_id": "carlos-eligio-ferreyra-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-los-andes",
+    "printed": "Jorge Alberto CORDERO",
+    "reused_id": "jorge-alberto-cordero-1865",
+    "kind": "probable-multi(jorge-alberto-cordero-1865,jorge-alberto-cordero-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-los-andes",
+    "printed": "Ricardo Ramón PALMA",
+    "reused_id": "ricardo-ramon-palma-1945",
+    "kind": "probable",
+    "staged_born": "1945-08-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-los-andes",
+    "printed": "Victor DONATO",
+    "reused_id": "victor-donato-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-san-martin-san-juan",
+    "printed": "Luis Armando CORTEZ",
+    "reused_id": "luis-armando-cortez-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-san-martin-san-juan",
+    "printed": "Ricardo VIZZO",
+    "reused_id": "ricardo-vizzo-1865",
+    "kind": "probable-multi(ricardo-vizzo-1865,ricardo-vizzo-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-san-martin-san-juan",
+    "printed": "Raúl CARDOZO",
+    "reused_id": "raul-cardozo-1865",
+    "kind": "probable-multi(raul-cardozo-1865,raul-cardozo-1865-2,raul-cardozo-1865-3)",
+    "staged_born": "1865-01-01",
+    "candidates": 3
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Alberto Manuel IGLESIAS",
+    "reused_id": "alberto-manuel-iglesias-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Sebastián Félix GARCIA",
+    "reused_id": "sebastian-felix-garcia-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Raúl Ricardo NOGUERA",
+    "reused_id": "raul-ricardo-noguera-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "club-atletico-union-santa-fe",
+    "printed": "Rubén Aldo ZARATE",
+    "reused_id": "ruben-aldo-zarate-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "colon-santa-fe",
+    "printed": "Carlos Alberto BULGHERONI",
+    "reused_id": "carlos-alberto-bulgheroni-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "colon-santa-fe",
+    "printed": "Hugo Francisco FIGUEROA",
+    "reused_id": "hugo-francisco-figueroa-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "colon-santa-fe",
+    "printed": "Daniel Eduardo VALLEDOR",
+    "reused_id": "daniel-eduardo-valledor-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "colon-santa-fe",
+    "printed": "Luis Ángel TREMONTI",
+    "reused_id": "luis-tremonti-1938",
+    "kind": "exact-prefix",
+    "staged_born": "1938-06-02",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "colon-santa-fe",
+    "printed": "Roberto José CANOSA",
+    "reused_id": "roberto-jose-canosa-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "colon-santa-fe",
+    "printed": "Miguel Ángel COBIAN",
+    "reused_id": "miguel-angel-cobian-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "estudiantes-la-plata",
+    "printed": "Ramón Alberto AGUIRRE SUAREZ",
+    "reused_id": "ramon-aguirre-suarez-1944",
+    "kind": "exact-prefix",
+    "staged_born": "1944-10-18",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "estudiantes-la-plata",
+    "printed": "Marcos Norberto CONIGLIARO",
+    "reused_id": "marcos-conigliaro-1942",
+    "kind": "exact-prefix",
+    "staged_born": "1942-12-09",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "estudiantes-la-plata",
+    "printed": "Juan Miguel ECHECOPAR",
+    "reused_id": "juan-echecopar-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-10-16",
+    "candidates": 3
+  },
+  {
+    "season": 1970,
+    "club": "estudiantes-la-plata",
+    "printed": "Carlos Oscar PACHAME",
+    "reused_id": "carlos-pachame-1944",
+    "kind": "exact-prefix",
+    "staged_born": "1944-02-25",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "estudiantes-la-plata",
+    "printed": "Eduardo Raúl FLORES",
+    "reused_id": "eduardo-flores-1944",
+    "kind": "exact-prefix",
+    "staged_born": "1944-04-23",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "estudiantes-la-plata",
+    "printed": "Néstor Martín ERREA",
+    "reused_id": "nestor-errea-1939",
+    "kind": "exact-prefix",
+    "staged_born": "1939-04-27",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "estudiantes-la-plata",
+    "printed": "Daniel Mario ROMEO",
+    "reused_id": "daniel-romeo-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "estudiantes-la-plata",
+    "printed": "Jorge Raúl SOLARI",
+    "reused_id": "jorge-solari-1941",
+    "kind": "exact-prefix",
+    "staged_born": "1941-11-11",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "René Domingo TARITOLAY",
+    "reused_id": "rene-domingo-taritolay-1943",
+    "kind": "probable",
+    "staged_born": "1943-01-26",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "José René HERRERA",
+    "reused_id": "jose-rene-herrera-1865",
+    "kind": "probable-multi(jose-rene-herrera-1865,jose-rene-herrera-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-de-jujuy",
+    "printed": "Héctor LOPEZ",
+    "reused_id": "hector-lopez-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Miguel Ángel ALBARRACIN",
+    "reused_id": "miguel-angel-albarracin-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Osvaldo Román CAMARGO",
+    "reused_id": "osvaldo-roman-camargo-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Alfredo Ángel SOSA",
+    "reused_id": "alfredo-angel-sosa-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Juan Carlos IBAÑEZ",
+    "reused_id": "juan-carlos-ibanez-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-de-mendoza",
+    "printed": "Eladio José OROPEL",
+    "reused_id": "eladio-jose-oropel-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Roberto Oscar GONZALO",
+    "reused_id": "roberto-oscar-gonzalo-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "José Bernabé LEONARDI",
+    "reused_id": "jose-bernabe-leonardi-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Roberto José SANTIAGO",
+    "reused_id": "roberto-jose-santiago-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Ricardo Ramón PEREZ",
+    "reused_id": "ricardo-ramon-perez-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Juan Carlos MASNIK",
+    "reused_id": "juan-masnik-1943-2",
+    "kind": "exact-prefix",
+    "staged_born": "1943-03-02",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "José Néstor MEIJA",
+    "reused_id": "jose-nestor-meija-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Salvador Héctor CATALANO",
+    "reused_id": "salvador-hector-catalano-1865",
+    "kind": "probable-multi(salvador-hector-catalano-1865,salvador-hector-catalano-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Rubén Alberto LUCANGIOLI",
+    "reused_id": "ruben-alberto-lucangioli-1865",
+    "kind": "probable-multi(ruben-alberto-lucangioli-1865,ruben-alberto-lucangioli-1865-2,ruben-alberto-lucangioli-1865-3,ruben-alberto-lucangioli-1865-4)",
+    "staged_born": "1865-01-01",
+    "candidates": 4
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Vicente Héctor LOMBARDO",
+    "reused_id": "vicente-hector-lombardo-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Carlos Rodolfo RAMIREZ",
+    "reused_id": "carlos-rodolfo-ramirez-1865",
+    "kind": "probable-multi(carlos-rodolfo-ramirez-1865,carlos-rodolfo-ramirez-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "José Emilio MITROVICH",
+    "reused_id": "jose-emilio-mitrovich-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Luis Domingo RAIMONDI",
+    "reused_id": "luis-domingo-raimondi-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Eduardo Rolando UCHA",
+    "reused_id": "eduardo-rolando-ucha-1865",
+    "kind": "probable-multi(eduardo-rolando-ucha-1865,eduardo-rolando-ucha-1865-2,eduardo-rolando-ucha-1865-3)",
+    "staged_born": "1865",
+    "candidates": 3
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Ludovico Héctor AVIO",
+    "reused_id": "ludovico-hector-avio-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Luis José FORTUNATO",
+    "reused_id": "luis-jose-fortunato-1865",
+    "kind": "probable-multi(luis-jose-fortunato-1865,luis-jose-fortunato-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "José Alberto MINORE",
+    "reused_id": "jose-alberto-minore-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Juan José VALIENTE",
+    "reused_id": "juan-jose-valiente-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "José Enrique DIEZ",
+    "reused_id": "jose-enrique-diez-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "Jorge DAVINO",
+    "reused_id": "jorge-davino-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "kimberley-mar-del-plata",
+    "printed": "José MALLEO",
+    "reused_id": "jose-malleo-1944",
+    "kind": "probable",
+    "staged_born": "1944-01-29",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "newells-old-boys",
+    "printed": "Rodolfo Alberto CHAZARRETA",
+    "reused_id": "rodolfo-alberto-chazarreta-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "newells-old-boys",
+    "printed": "Carlos Roberto ZEBALLOS",
+    "reused_id": "carlos-roberto-zeballos-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "newells-old-boys",
+    "printed": "José Demetrio SOLORZANO",
+    "reused_id": "jose-demetrio-solorzano-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "newells-old-boys",
+    "printed": "Ricardo Eugenio CORONEL",
+    "reused_id": "ricardo-eugenio-coronel-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "newells-old-boys",
+    "printed": "Oscar Marcelino ALVAREZ",
+    "reused_id": "oscar-marcelino-alvarez-1948",
+    "kind": "probable",
+    "staged_born": "1948-05-25",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "newells-old-boys",
+    "printed": "Mario Nicasio ZANABRIA",
+    "reused_id": "mario-nicasio-zanabria-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "newells-old-boys",
+    "printed": "Enrique Alberto CAVOLI",
+    "reused_id": "enrique-alberto-cavoli-1865",
+    "kind": "probable-multi(enrique-alberto-cavoli-1865,enrique-alberto-cavoli-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "newells-old-boys",
+    "printed": "Osvaldo Agustín MEITES",
+    "reused_id": "osvaldo-agustin-meites-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "newells-old-boys",
+    "printed": "Héctor Raúl ALGOSINO",
+    "reused_id": "hector-raul-algosino-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "platense",
+    "printed": "Mario Enrique ZANOTTI",
+    "reused_id": "mario-enrique-zanotti-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "platense",
+    "printed": "Juan Carlos GARMENDIA",
+    "reused_id": "juan-carlos-garmendia-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "platense",
+    "printed": "Luis Alberto CASSANO",
+    "reused_id": "luis-alberto-cassano-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "platense",
+    "printed": "Eduardo RICAGNI",
+    "reused_id": "eduardo-ricagni-1926",
+    "kind": "probable",
+    "staged_born": "1926-04-29",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "quilmes-cricket-club",
+    "printed": "Carlos Alberto DELLA SAVIA",
+    "reused_id": "carlos-della-savia-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-02-14",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "quilmes-cricket-club",
+    "printed": "Marcos Ernesto COMINELLI",
+    "reused_id": "marcos-ernesto-cominelli-1865",
+    "kind": "probable-multi(marcos-ernesto-cominelli-1865,marcos-ernesto-cominelli-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "quilmes-cricket-club",
+    "printed": "Ubaldo Matildo FILLOL",
+    "reused_id": "ubaldo-fillol-1950-2",
+    "kind": "exact-prefix",
+    "staged_born": "1950-07-21",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "quilmes-cricket-club",
+    "printed": "Jorge Ubaldo TRAVERSO",
+    "reused_id": "jorge-ubaldo-traverso-1947",
+    "kind": "probable-multi(jorge-ubaldo-traverso-1947,jorge-ubaldo-traverso-1865)",
+    "staged_born": "1947-10-18",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "quilmes-cricket-club",
+    "printed": "José Carlos MAGLIOLO",
+    "reused_id": "jose-carlos-magliolo-1943",
+    "kind": "probable-multi(jose-carlos-magliolo-1943,jose-carlos-magliolo-1865)",
+    "staged_born": "1943",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "quilmes-cricket-club",
+    "printed": "Roberto Jesús PUPPO",
+    "reused_id": "roberto-jesus-puppo-1937",
+    "kind": "probable-multi(roberto-jesus-puppo-1937,roberto-jesus-puppo-1865)",
+    "staged_born": "1937-01-15",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "quilmes-cricket-club",
+    "printed": "Jorge Osvaldo PEREZ",
+    "reused_id": "jorge-osvaldo-perez-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "quilmes-cricket-club",
+    "printed": "Horacio René IBAÑEZ",
+    "reused_id": "horacio-rene-ibanez-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "racing-club-avellaneda",
+    "printed": "Roberto Alfredo PERFUMO",
+    "reused_id": "roberto-perfumo-1942",
+    "kind": "exact-prefix",
+    "staged_born": "1942-10-03",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "racing-club-avellaneda",
+    "printed": "Roberto Rodolfo AGUIRRE",
+    "reused_id": "roberto-aguirre-1942",
+    "kind": "exact-prefix",
+    "staged_born": "1942-02-10",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "racing-club-avellaneda",
+    "printed": "Enrique Ernesto WOLFF",
+    "reused_id": "enrique-wolff-1949",
+    "kind": "exact-prefix",
+    "staged_born": "1949-02-21",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "racing-club-avellaneda",
+    "printed": "Carlos Vicente SQUEO",
+    "reused_id": "carlos-squeo-1948",
+    "kind": "exact-prefix",
+    "staged_born": "1948-06-04",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "racing-club-avellaneda",
+    "printed": "Nelson Pedro CHABAY",
+    "reused_id": "nelson-chabay-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "racing-club-avellaneda",
+    "printed": "Agustín Mario CEJAS",
+    "reused_id": "agustin-cejas-1945",
+    "kind": "exact-prefix",
+    "staged_born": "1945-03-22",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "racing-club-avellaneda",
+    "printed": "Juan Carlos CARONE",
+    "reused_id": "juan-carlos-carone-1942",
+    "kind": "probable",
+    "staged_born": "1942-05-18",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "river-plate-buenos-aires",
+    "printed": "Roberto Oscar FERREIRO",
+    "reused_id": "roberto-ferreiro-1935",
+    "kind": "exact-prefix",
+    "staged_born": "1935-04-25",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "river-plate-buenos-aires",
+    "printed": "Raúl Alberto GIUSTOZZI",
+    "reused_id": "raul-alberto-giustozzi-1865",
+    "kind": "probable",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "river-plate-buenos-aires",
+    "printed": "Reinaldo Carlos MERLO",
+    "reused_id": "reinaldo-merlo-1950",
+    "kind": "exact-prefix",
+    "staged_born": "1950-05-20",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "river-plate-buenos-aires",
+    "printed": "Enzo Enrique GENNONI",
+    "reused_id": "enzo-enrique-gennoni-1943",
+    "kind": "probable",
+    "staged_born": "1943-04-27",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "river-plate-buenos-aires",
+    "printed": "Néstor Leonel SCOTTA",
+    "reused_id": "nestor-leonel-scotta-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "river-plate-buenos-aires",
+    "printed": "Carlos Manuel MORETE",
+    "reused_id": "carlos-manuel-morete-1952",
+    "kind": "probable",
+    "staged_born": "1952-01-14",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "river-plate-buenos-aires",
+    "printed": "Daniel Germán ONEGA",
+    "reused_id": "daniel-onega-1945",
+    "kind": "exact-prefix",
+    "staged_born": "1945-03-17",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "river-plate-buenos-aires",
+    "printed": "Juan José LOPEZ",
+    "reused_id": "juan-jose-lopez-1950",
+    "kind": "probable",
+    "staged_born": "1950-10-31",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "river-plate-buenos-aires",
+    "printed": "Ramiro PEREZ",
+    "reused_id": "ramiro-perez-1865",
+    "kind": "probable-multi(ramiro-perez-1865,ramiro-perez-1865-2)",
+    "staged_born": "1865-01-01",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "rosario-central",
+    "printed": "Agustín Alberto BALBUENA",
+    "reused_id": "agustin-balbuena-1945",
+    "kind": "exact-prefix",
+    "staged_born": "1945-09-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "rosario-central",
+    "printed": "Norberto Américo MENUTTI",
+    "reused_id": "norberto-americo-menutti-1943",
+    "kind": "probable-multi(norberto-americo-menutti-1943,norberto-americo-menutti-1865)",
+    "staged_born": "1943-12-30",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "rosario-central",
+    "printed": "Raúl Osvaldo CASTRONOVO",
+    "reused_id": "raul-castronovo-1949",
+    "kind": "exact-prefix",
+    "staged_born": "1949-01-11",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "rosario-central",
+    "printed": "Aurelio José PASCUTTINI",
+    "reused_id": "aurelio-pascuttini-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "rosario-central",
+    "printed": "Ángel Antonio LANDUCCI",
+    "reused_id": "angel-landucci-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "rosario-central",
+    "printed": "Julio Antonio CORREA",
+    "reused_id": "julio-antonio-correa-1945",
+    "kind": "probable-multi(julio-antonio-correa-1945,julio-antonio-correa-1865)",
+    "staged_born": "1945-01-20",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "rosario-central",
+    "printed": "Alberto Luis FANESI",
+    "reused_id": "alberto-fanesi-1948",
+    "kind": "exact-prefix",
+    "staged_born": "1948-02-16",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "rosario-central",
+    "printed": "Alberto GOMEZ",
+    "reused_id": "alberto-jesus-gomez-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Victorio Nicolás COCCO",
+    "reused_id": "victorio-cocco-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-03-23",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Roberto Mario ESPOSITO",
+    "reused_id": "roberto-mario-esposito-1865",
+    "kind": "probable",
+    "staged_born": "1865",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Sergio Bismark VILLAR",
+    "reused_id": "sergio-villar-1944",
+    "kind": "exact-prefix",
+    "staged_born": "1944-01-05",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Oscar Osvaldo CALICS",
+    "reused_id": "oscar-calics-1939",
+    "kind": "exact-prefix",
+    "staged_born": "1939-11-18",
+    "candidates": 2
+  },
+  {
+    "season": 1970,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Carlos José VEGLIO",
+    "reused_id": "carlos-veglio-1946",
+    "kind": "exact-prefix",
+    "staged_born": "1946-08-27",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Miguel Ángel TOJO",
+    "reused_id": "miguel-tojo-1943",
+    "kind": "exact-prefix",
+    "staged_born": "1943-07-09",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Rubén Hugo AYALA",
+    "reused_id": "ruben-ayala-1950",
+    "kind": "exact-prefix",
+    "staged_born": "1950-01-08",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "talleres-cordoba",
+    "printed": "Mario Roberto CARBALLO",
+    "reused_id": "mario-roberto-carballo-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "talleres-cordoba",
+    "printed": "Luis Adolfo GALVAN",
+    "reused_id": "luis-adolfo-galvan-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "talleres-cordoba",
+    "printed": "Luis CORNEJO",
+    "reused_id": "luis-cornejo-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "talleres-cordoba",
+    "printed": "José LOPEZ",
+    "reused_id": "jose-lopez-1922",
+    "kind": "probable",
+    "staged_born": "1922-12-15",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "velez-sarsfield",
+    "printed": "Miguel Ángel Alfredo BENITO",
+    "reused_id": "miguel-angel-alfredo-benito-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "velez-sarsfield",
+    "printed": "Juan Martín de Jesús GOMEZ",
+    "reused_id": "juan-martin-gomez-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "velez-sarsfield",
+    "printed": "Héctor Antonio VITALE",
+    "reused_id": "hector-antonio-vitale-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "velez-sarsfield",
+    "printed": "José Bautista ROMERO",
+    "reused_id": "jose-bautista-romero-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "velez-sarsfield",
+    "printed": "Juan Carlos LAPALMA",
+    "reused_id": "juan-carlos-lapalma-1865",
+    "kind": "probable",
+    "staged_born": "1865-01-01",
+    "candidates": 1
+  },
+  {
+    "season": 1970,
+    "club": "velez-sarsfield",
+    "printed": "José Miguel MARIN",
+    "reused_id": "jose-marin-1865",
+    "kind": "exact-prefix",
+    "staged_born": "1865",
+    "candidates": 1
+  }
+]
