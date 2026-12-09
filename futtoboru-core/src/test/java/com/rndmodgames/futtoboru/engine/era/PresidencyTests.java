@@ -36,17 +36,17 @@ class PresidencyTests {
     private static final String ELECTORATE = "\"electorate\":[{\"from\":\"1967-01-01\",\"voters\":[{\"kind\":\"bloc\","
             + "\"of\":\"big\",\"weight\":1},{\"kind\":\"bloc\",\"of\":\"lower\",\"weight\":1}],\"majority\":0.5}],"
             + "\"terms\":[{\"from\":\"1967-01-01\",\"years\":2}]";
-    private static final LivingHistoryData DATA = LivingHistoryData.parse(List.of("{\"bodies\":[{\"id\":\"assoc\","
+    static final LivingHistoryData DATA = LivingHistoryData.parse(List.of("{\"bodies\":[{\"id\":\"assoc\","
             + "\"name\":\"Test Association\",\"from\":\"1950-01-01\",\"majority\":0.6,\"memberClubs\":\"*\","
             + "\"country\":\"argentina\",\"confidence\":\"placeholder\",\"sources\":[\"x\"],\"offices\":["
             + "{\"id\":\"executive\",\"seats\":4," + ELECTORATE + ",\"mayHoldWith\":[],\"generatedHolderFrom\":\"1990-01-01\"},"
             + "{\"id\":\"president\",\"seats\":1," + ELECTORATE + ",\"mayHoldWith\":[],\"generatedHolderFrom\":\"1990-01-01\"}"
             + "]}]}"), null);
-    private static final Body BODY = DATA.body("assoc");
+    static final Body BODY = DATA.body("assoc");
     private static final Office EXEC = ExecSeat.officeOf(BODY);
-    private static final Office PRES = Presidency.officeOf(BODY);
+    static final Office PRES = Presidency.officeOf(BODY);
 
-    private static SaveGame game() {
+    static SaveGame game() {
         SaveGame g = new SaveGame();
         g.setGameStartDate(START.atTime(4, 0));
         g.setGameDate(g.getGameStartDate());
@@ -81,7 +81,7 @@ class PresidencyTests {
     }
 
     /** the game after the presidential election he stood in, on {@code seed} */
-    private static SaveGame elected(long seed) {
+    static SaveGame elected(long seed) {
         SaveGame g = game();
         RandomSource rng = RandomSource.seeded(seed);
         OfficeHolders.daily(g, START, rng, null, DATA);
@@ -91,7 +91,7 @@ class PresidencyTests {
         return g;
     }
 
-    private static long winningSeed() {
+    static long winningSeed() {
         for (long seed = 1; seed < 40; seed++) {
             if (Presidency.holds(elected(seed), "assoc", "president")) {
                 return seed;

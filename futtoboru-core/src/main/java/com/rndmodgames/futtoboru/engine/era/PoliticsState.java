@@ -16,6 +16,8 @@ import java.util.TreeMap;
  * <li>{@code motions}: {@code body/office/season/question} = {@code putDay|member votes|AI president's cast|slot}</li>
  * <li>{@code outcomes}: {@code body/office/season/question} = {@code option|yes|no|abstain|caster}</li>
  * <li>{@code casts}: {@code body/office/season/question} = the player-president's casting vote</li>
+ * <li>{@code visionAnswers}: {@code body/question} = the player-president's answer (a or b) to the vision questionnaire (ASM-12)</li>
+ * <li>{@code visions}: {@code body/player} or {@code body/ai:name} = the stated vision's axes, comma separated (ASM-12)</li>
  * <li>{@code sent}: the letters sent once ({@code invite/...}, {@code agenda/...}, {@code casting/...})</li>
  * </ul>
  */
@@ -25,6 +27,10 @@ public final class PoliticsState implements Serializable {
 
     /** the candidacy value of a declined invitation */
     public static final String DECLINED = "-";
+    /** ASM-12: the key of the player's stated vision in {@code visions} */
+    public static final String PLAYER = "player";
+    /** ASM-12: the key prefix of an AI president's vision in {@code visions} */
+    public static final String AI_PREFIX = "ai:";
 
     private TreeMap<String, String> candidacies = new TreeMap<>();
     private TreeMap<String, String> presidencies = new TreeMap<>();
@@ -33,6 +39,9 @@ public final class PoliticsState implements Serializable {
     private TreeMap<String, String> outcomes = new TreeMap<>();
     private TreeMap<String, String> casts = new TreeMap<>();
     private TreeMap<String, String> sent = new TreeMap<>();
+    /** ASM-12: null in a save written before it; read through the accessors */
+    private TreeMap<String, String> visionAnswers = new TreeMap<>();
+    private TreeMap<String, String> visions = new TreeMap<>();
 
     /** For the save codec. */
     public PoliticsState() {
@@ -84,5 +93,13 @@ public final class PoliticsState implements Serializable {
 
     public Map<String, String> sent() {
         return sent = safe(sent);
+    }
+
+    public Map<String, String> visionAnswers() {
+        return visionAnswers = safe(visionAnswers);
+    }
+
+    public Map<String, String> visions() {
+        return visions = safe(visions);
     }
 }
