@@ -76,7 +76,9 @@ public final class Cards {
 
     /** a label: value row of {@code table} (two columns): the dim label in the label column, the value left */
     public static void pair(VisTable table, String label, Actor value) {
-        table.add(dim(label)).left().minWidth(UiTheme.size("col.label")); // UX-SWEEP: a longer label widens the column, never clipped
+        VisLabel key = dim(label);
+        key.setWrap(true); // POL-23b: "Wage you may agree alone (a week)" wraps when the card squeezes its column
+        table.add(key).left().minWidth(UiTheme.size("col.label")); // UX-SWEEP: a longer label widens the column, never clipped
         table.add(value).left();
         table.row();
     }
