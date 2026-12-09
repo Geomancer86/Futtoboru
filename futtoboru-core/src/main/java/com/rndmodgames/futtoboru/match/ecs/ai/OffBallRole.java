@@ -655,6 +655,11 @@ final class OffBallRole {
             Shape.Duty duty = anchors.duty(slot);
             overlap = attacking && duty != null && duty.overlaps();
         }
+        if (tc.hasSlotRoles()) {
+            // REV65-11: the disc moved off its spot on the board shifts his anchor (any shape; 0 for a slot without)
+            depth = Shape.offsetDepth(depth, tc.slotRole(TacticKnobs.Knob.SLOT_DEPTH, slot));
+            lateral = Shape.offsetLateral(lateral, tc.slotRole(TacticKnobs.Knob.SLOT_LATERAL, slot));
+        }
         double baseX = -hl + Math.min(depth, 1) * hl;
         Position.Line line = sl.position().getLine();
         TacticKnobs tk = c.tacticOf(c.side[i]);

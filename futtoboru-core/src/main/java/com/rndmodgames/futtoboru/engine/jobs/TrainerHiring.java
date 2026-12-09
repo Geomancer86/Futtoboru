@@ -215,7 +215,7 @@ public final class TrainerHiring {
         game.getTrainerSearches().add(s);
         Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " gives its " + post + " notice (" + reason + ")");
         if (club != game.getCurrentClub() && Profession.TRAINER.equals(post)) {
-            news(game, today, "trainer_rival_dismissed", club.getName(), fullName(trainer), reasonText(game, s));
+            news(game, club, today, "trainer_rival_dismissed", club.getName(), fullName(trainer), reasonText(game, s));
         }
         return s;
     }
@@ -458,7 +458,7 @@ public final class TrainerHiring {
                 Log.info(Log.ENGINE_JOBS, "TrainerHiring", club.getName() + " engages " + man.getName() + " "
                         + man.getLastname() + " as " + post);
                 if (club != game.getCurrentClub() && trainer) {
-                    news(game, today, "trainer_rival_engaged", club.getName(), fullName(man),
+                    news(game, club, today, "trainer_rival_engaged", club.getName(), fullName(man),
                             LanguageModLoader.getValue(skillKey(man)));
                 }
                 return;
@@ -614,7 +614,7 @@ public final class TrainerHiring {
             leftLetter(game, from, man, to, today, free);
         } else {
             advertise(game, from, today);
-            news(game, today, "trainer_rival_left", from.getName(), fullName(man), to.getName());
+            news(game, from, today, "trainer_rival_left", from.getName(), fullName(man), to.getName());
         }
         return free;
     }
@@ -836,8 +836,11 @@ public final class TrainerHiring {
         game.getAllMessages().add(m);
     }
 
-    /** TRN-02: a line in the player's inbox when a rival changes its trainer (no reply wanted). */
-    private static void news(SaveGame game, LocalDateTime now, String key, Object... args) {
+    /**
+     * ENGREV-07: a rival's trainer change. Only a club in the player's own league is a letter in the inbox (the cap folds
+     * the surplus); every other club's change goes to the week's news digest only, with no letter (FIX-ARGREV-10).
+     */
+    private static void news(SaveGame game, Club rival, LocalDateTime now, String key, Object... args) {
         if (game.getCurrentClub() == null) {
             return;
         }
@@ -846,7 +849,17 @@ public final class TrainerHiring {
         m.setPlainTextMessage(LanguageModLoader.format(key, args));
         m.setActionScreen(GameScreenId.TRAINING);
         game.getAllMessages().add(m);
-        com.rndmodgames.futtoboru.engine.messages.InboxBudget.digestOnly(game, m, now.toLocalDate()); // FIX-ARGREV-10
+        if (!inPlayersLeague(game, rival)) {
+            com.rndmodgames.futtoboru.engine.messages.InboxBudget.digestOnly(game, m, now.toLocalDate());
+        }
+    }
+
+    /** @return true when the club plays in the same league as the player's club */
+    static boolean inPlayersLeague(SaveGame game, Club rival) {
+        com.rndmodgames.futtoboru.data.League mine = Leagues.of(game, game.getCurrentClub());
+        com.rndmodgames.futtoboru.data.League theirs = rival != null ? Leagues.of(game, rival) : null;
+        return mine != null && theirs != null && (mine == theirs
+                || (mine.getId() != null && mine.getId().equals(theirs.getId())));
     }
 
     private static Message message(SaveGame game, String type, MessagePriority priority, LocalDateTime now) {

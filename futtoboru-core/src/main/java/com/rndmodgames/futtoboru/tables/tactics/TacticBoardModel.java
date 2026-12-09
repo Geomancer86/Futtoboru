@@ -90,7 +90,9 @@ public final class TacticBoardModel {
             Player p = id == null ? null : squad.get(id);
             String man = p == null ? LanguageModLoader.getValue("tac_board_no_man") : nameOf(p);
             RoleCatalogue.Role role = tactic.getRole(i) == null ? null : roles.role(tactic.getRole(i));
-            slots.add(new TacticBoard.Slot(i, spot.depth(), spot.lateral(),
+            // REV65-11: a disc moved off its spot stands where the player left it (the match plays it there too)
+            slots.add(new TacticBoard.Slot(i, Shape.offsetDepth(spot.depth(), tactic.offsetDepth(i)),
+                    Shape.offsetLateral(spot.lateral(), tactic.offsetLateral(i)),
                     LanguageModLoader.getValue(places.get(i).labelKey(day)), man,
                     role == null ? "" : LanguageModLoader.getValue(role.labelKey()), p == null ? null : p.getId(),
                     p == null ? 0 : SlotFit.band(p.getPosition(), shape.slots().get(i)),
@@ -188,9 +190,13 @@ public final class TacticBoardModel {
         for (int i = 0; i < TeamShape.SLOTS; i++) {
             Shape.Slot slot = engine.slot(i);
             Shape.Duty duty = anchors.duty(i);
-            out.add(new TacticBoard.PhaseSpot(anchors.depth(i, slot, Shape.Phase.ATTACK),
-                    anchors.lateral(i, slot, Shape.Phase.ATTACK), anchors.depth(i, slot, Shape.Phase.DEFEND),
-                    anchors.lateral(i, slot, Shape.Phase.DEFEND), duty != null && duty.marksTight()));
+            double dd = tactic == null ? 0 : tactic.offsetDepth(i); // REV65-11: the disc's offset, as the match
+            double dl = tactic == null ? 0 : tactic.offsetLateral(i);
+            out.add(new TacticBoard.PhaseSpot(Shape.offsetDepth(anchors.depth(i, slot, Shape.Phase.ATTACK), dd),
+                    Shape.offsetLateral(anchors.lateral(i, slot, Shape.Phase.ATTACK), dl),
+                    Shape.offsetDepth(anchors.depth(i, slot, Shape.Phase.DEFEND), dd),
+                    Shape.offsetLateral(anchors.lateral(i, slot, Shape.Phase.DEFEND), dl),
+                    duty != null && duty.marksTight()));
         }
         return out;
     }

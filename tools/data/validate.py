@@ -983,6 +983,16 @@ SPECS = {
                   "op": ("str", False), "value": ("num", False), "disposition": ("num", False), "body": ("str", False),
                   "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
                   "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ASM-15 (D89): the advisors' portfolios (yearly base wage), alignment cells (price factor), skill range and the yearly budget
+    "advisor_rule": {"id": ("str", True), "type": ("str", True), "key": ("str", True), "law": ("str", False),
+                     "ethic": ("str", False), "wage": ("num", False), "factor": ("num", False), "lo": ("int", False),
+                     "hi": ("int", False), "from": ("int", True), "to": ("int", False),
+                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ASM-21 (D89): a temptation event kind; it never carries a person (no living person named or tied to corruption)
+    "temptation": {"id": ("str", True), "kind": ("str", True), "channel": ("str", True), "gain": ("num", True),
+                   "exposure": ("num", True), "delayYears": ("num", False), "country": ("ref:country", False),
+                   "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                   "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
@@ -990,6 +1000,9 @@ SPECS = {
                           "technical": ("int", True), "mental": ("int", True), "keeper": ("int", True),
                           "committee": ("int", True), "press": ("int", True), "players": ("int", True),
                           "network": ("strs", True), "weight": ("int", True),
+                          # REV65-05: era gate (rung secretary|manager, dated, optional country, default of its rung)
+                          "rung": ("str", False), "from": ("date", False), "until": ("date", False),
+                          "country": ("refs:country", False), "default": ("bool", False),
                           "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                           "notes": ("str", False)},
     # CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
@@ -1071,6 +1084,7 @@ SPECS = {
     "national_posts": {"id": ("str", True), "body": ("str", True), "from": ("date", True), "until": ("date", False),
                        "posts": ("list:national_post", True), "budget": ("obj:national_budget", False),
                        "dualRole": ("enum:dual_role", True), "friendlyRule": ("enum:friendly_rule", True),
+                       "conflicts": ("strs", False),
                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                        "notes": ("str", False)},
     "national_post": {"id": ("enum:national_post_role", True), "count": ("int", True),
@@ -1498,6 +1512,8 @@ PACK_FILES = {
     "career/succession.json": ("succession_rule", None),
     "people/family.json": ("succession_rule", None),
     "politics/blocs.json": ("bloc_rule", None),
+    "politics/advisors.json": ("advisor_rule", None),
+    "politics/temptations.json": ("temptation", None),
     "club/stature.json": ("stature_tuning", None),
     "club/board_traits.json": ("stature_tuning", None),
     "detail/presets.json": ("detail_preset", None),
@@ -1562,11 +1578,18 @@ class Report:
         self.warnings.append(f"{where}: {msg}")
 
 
+TEMPTATION_PERSON_FIELDS = {"person", "name", "holder", "official", "who", "people", "persons", "personid", "person_id"}
+
+
 def check_record(rec, spec_name: str, where: str, rep: Report, refs: list):
     spec = SPECS[spec_name]
     if not isinstance(rec, dict):
         rep.error(where, f"expected an object, got {type(rec).__name__}")
         return
+    if spec_name == "temptation":  # ASM-21: no person field, named in the message
+        for k in rec:
+            if k.lower() in TEMPTATION_PERSON_FIELDS:
+                rep.error(where, f"a temptation names no person (`{k}`)")
     for k in rec:
         if k not in spec:
             rep.error(where, f"unknown field `{k}` (allowed: {', '.join(spec)})")
@@ -3129,6 +3152,9 @@ def check_national_posts(data, where: str, rep: Report):
                     rep.error(f"{w}.posts[{i}].count", "one or more")
                 if isinstance(p.get("contractMonths"), int) and p["contractMonths"] < 1:
                     rep.error(f"{w}.posts[{i}].contractMonths", "one or more")
+        for k in r.get("conflicts") or []:  # ASM-11: the office kinds that bar the post (AUTHORITY_POLITICS 2)
+            if k not in ("president", "executive"):
+                rep.error(f"{w}.conflicts", f"`{k}` is not an office kind (president, executive)")
         b = r.get("budget")
         if isinstance(b, dict):
             if is_num(b.get("perYear")) and b["perYear"] < 0:
@@ -6209,8 +6235,20 @@ def check_tactics_roles(data, where: str, rep: Report, root: Path | None = None)
         rep.error(where, "expected an object")
         return
     for k in data:
-        if k not in ("version", "confidence", "notes", "roles"):
+        if k not in ("version", "confidence", "notes", "roles", "discOffset"):
             rep.error(where, f"unknown field `{k}`")
+    if "discOffset" in data:  # REV65-11: the tactics board's disc offset bounds (shares of half length / half width)
+        off = data["discOffset"]
+        if not isinstance(off, dict):
+            rep.error(where, "`discOffset` must be an object")
+        else:
+            for k in off:
+                if k not in ("depth", "lateral", "notes"):
+                    rep.error(where, f"`discOffset` has unknown field `{k}`")
+            for k in ("depth", "lateral"):
+                v = off.get(k)
+                if isinstance(v, bool) or not isinstance(v, (int, float)) or not 0 < v <= 0.5:
+                    rep.error(where, f"`discOffset.{k}` must be a number in (0, 0.5]")
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     if data.get("confidence") not in DATA_CONFIDENCE:

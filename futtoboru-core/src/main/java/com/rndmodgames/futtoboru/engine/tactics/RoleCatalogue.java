@@ -61,9 +61,34 @@ public final class RoleCatalogue {
     private static volatile RoleCatalogue core;
 
     private final Map<String, Role> roles;
+    /** REV65-11: how far a disc may move off its spot on the tactics board (shares of half the length / width). */
+    private final double offsetDepth;
+    private final double offsetLateral;
+
+    /** REV65-11: the bounds when the file names none (placeholder, D30). */
+    static final double OFFSET_DEPTH_DEFAULT = 0.10, OFFSET_LATERAL_DEFAULT = 0.20;
 
     private RoleCatalogue(Map<String, Role> roles) {
+        this(roles, OFFSET_DEPTH_DEFAULT, OFFSET_LATERAL_DEFAULT);
+    }
+
+    private RoleCatalogue(Map<String, Role> roles, double offsetDepth, double offsetLateral) {
         this.roles = roles;
+        this.offsetDepth = offsetDepth;
+        this.offsetLateral = offsetLateral;
+    }
+
+    /**
+     * REV65-11: the furthest a disc may stand off its spot toward either goal on the tactics board, a share of half the
+     * length ({@code discOffset.depth} of the file).
+     */
+    public double offsetDepthBound() {
+        return offsetDepth;
+    }
+
+    /** REV65-11: likewise across, a share of half the width ({@code discOffset.lateral}). */
+    public double offsetLateralBound() {
+        return offsetLateral;
     }
 
     /** The core catalogue (an empty one when the file is missing). */
@@ -137,7 +162,9 @@ public final class RoleCatalogue {
                 throw new IllegalArgumentException("tactics/roles.json: role " + id + " twice");
             }
         }
-        return new RoleCatalogue(out);
+        JsonValue off = root.get("discOffset");
+        return new RoleCatalogue(out, off == null ? OFFSET_DEPTH_DEFAULT : off.getDouble("depth", OFFSET_DEPTH_DEFAULT),
+                off == null ? OFFSET_LATERAL_DEFAULT : off.getDouble("lateral", OFFSET_LATERAL_DEFAULT));
     }
 
     /** TAC66-10: a role's instant multiplier ({@code instant.attack} / {@code instant.defence}); 1 when absent. */

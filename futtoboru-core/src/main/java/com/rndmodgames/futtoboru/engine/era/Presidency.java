@@ -44,6 +44,9 @@ public final class Presidency {
     public static final String MSG_AGENDA = "PRES_AGENDA";
     public static final String MSG_CASTING = "PRES_CASTING";
     public static final String MSG_OUTCOME = "PRES_OUTCOME";
+    /** ASM-12: the vision questionnaire's letter, sent once a term to the player-president */
+    public static final String MSG_MANDATE = "PRES_MANDATE";
+    public static final String MSG_VISION = "PRES_VISION";
 
     static final int LETTER_DAYS = 14;
     /** the agenda letter comes this many days before a meeting (placeholder, D30) */
@@ -56,7 +59,7 @@ public final class Presidency {
     static final String NO = "no";
     static final String ABSTAIN = "abstain";
     /** who decided a tie */
-    static final String CAST_PLAYER = "player";
+    public static final String CAST_PLAYER = "player";
     static final String CAST_AI = "president";
     static final String CAST_NONE = "none";
     /** no tie: the members decided */
@@ -185,6 +188,9 @@ public final class Presidency {
         Map<String, Double> offer = new LinkedHashMap<>();
         for (String d : Needs.DIMS) {
             offer.put(d, d.equals(focus) ? ClubBoardElection.FOCUS_OFFER : ClubBoardElection.OTHER_OFFER);
+        }
+        if (holds(game, bodyId, officeId)) { // ASM-14: the sitting president's mandate lifts or lowers his offer
+            offer = Mandate.lift(offer, Mandate.factor(game, bodyId, CAST_PLAYER));
         }
         return new BlocVote.Option("player", name, offer, BlocVote.Backer.CHAIR);
     }
@@ -342,7 +348,9 @@ public final class Presidency {
             votes.add(d < P_ABSTAIN ? ABSTAIN : d < (1 + P_ABSTAIN) / 2 ? YES : NO);
         }
         String aiCast = president == null || CAST_PLAYER.equals(president) ? ""
-                : rng.fork("pol:" + body.id() + ":" + exec.id() + ":cast:" + season + ":" + q.id()).nextBoolean() ? YES : NO;
+                : Counsel.follow(game, body.id(), president, q.id(), season, rng,
+                        rng.fork("pol:" + body.id() + ":" + exec.id() + ":cast:" + season + ":" + q.id()).nextBoolean())
+                                ? YES : NO; // ASM-16: his advisor's advice, by the man's skill
         s.motions().put(motionKey(body.id(), exec.id(), season, q.id()),
                 today + "|" + String.join(",", votes) + "|" + aiCast + "|" + slot);
         if (member) {
@@ -395,6 +403,11 @@ public final class Presidency {
     /** the agenda letter's data "bodyId|execId|season|slot", or null */
     public static String[] agenda(Message letter) {
         return parts(letter, MSG_AGENDA, 4);
+    }
+
+    /** the vision letter's data "bodyId|officeId", or null */
+    public static String[] vision(Message letter) {
+        return parts(letter, MSG_VISION, 2);
     }
 
     /** the invite letter's data "bodyId|officeId|electionDay", or null */
@@ -490,8 +503,16 @@ public final class Presidency {
                 }
             }
         }
+        String chair = president(game, data, body, today == null ? put : today, null);
+        if (chair != null) { // ASM-14: the chair's decision is judged against his stated vision (D31: an AI chair too)
+            Mandate.Judgement j = Mandate.decide(game, body.id(), chair, season, questionId, questionId + "." + result,
+                    today == null ? put : today);
+            if (j != null && CAST_PLAYER.equals(chair)) {
+                sent.add(Mandate.reaction(body, j, today == null ? put : today, messages));
+            }
+        }
         if (member || holds(game, body)) {
-            Message letter = outcomeLetter(body, questionId, result, yes, no, abstain, caster,
+            Message letter = outcomeLetter(game, data, body, questionId, result, yes, no, abstain, caster,
                     today == null ? put : today);
             deliver(messages, letter);
             sent.add(letter);
@@ -527,6 +548,10 @@ public final class Presidency {
                 continue;
             }
             boolean chair = holds(game, body.id(), pres.id());
+            if (chair || president(game, data, body, today, rng) != null) { // ASM-15: the advisors hire and are paid
+                Advisors.daily(game, data, body, chair, today, rng);
+                sent.addAll(Exposure.daily(game, data, body, pres, chair, today, rng, messages)); // ASM-22
+            }
             if (!chair && ExecSeat.seated(game, body, exec)) {
                 LocalDate election = nextElection(game, data, body, pres, today, rng);
                 String sentKey = "invite/" + candidacyKey(body.id(), pres.id(), String.valueOf(election));
@@ -538,6 +563,14 @@ public final class Presidency {
                 }
             }
             if (chair) {
+                String took = PoliticsState.read(game).presidencies().get(key(body.id(), pres.id()));
+                String visionKey = "vision/" + body.id() + "/" + took;
+                if (took != null && !VisionQuiz.questions().isEmpty()
+                        && !PoliticsState.read(game).sent().containsKey(visionKey)) {
+                    PoliticsState.of(game).sent().put(visionKey, today.toString());
+                    VisionQuiz.reset(game, body.id());
+                    sent.add(visionLetter(body, pres, today, messages));
+                }
                 LocalDate meetingDay = today.plusDays(AGENDA_DAYS);
                 int slot = slotOn(meetingDay);
                 int season = Committee.season(meetingDay);
@@ -572,7 +605,7 @@ public final class Presidency {
     // ------------------------------------------------------------------------------------------------ letters
 
     public static boolean owns(Message letter) {
-        return letter != null && (MSG_INVITE.equals(letter.getMessageType()) || MSG_AGENDA.equals(letter.getMessageType())
+        return letter != null && (MSG_INVITE.equals(letter.getMessageType()) || MSG_VISION.equals(letter.getMessageType()) || MSG_AGENDA.equals(letter.getMessageType())
                 || MSG_CASTING.equals(letter.getMessageType()));
     }
 
@@ -594,6 +627,10 @@ public final class Presidency {
             } catch (NumberFormatException ex) {
                 return true;
             }
+        }
+        p = vision(letter);
+        if (p != null) {
+            return VisionQuiz.complete(game, p[0]);
         }
         p = casting(letter);
         if (p != null) {
@@ -624,6 +661,14 @@ public final class Presidency {
         return m;
     }
 
+    private static Message visionLetter(Body body, Office office, LocalDate today, MessageManager messages) {
+        Message m = letter(MSG_VISION, body.id(), LanguageModLoader.format("vision_letter_title", body.name()),
+                LanguageModLoader.format("vision_letter_text", body.name()), body.id() + "|" + office.id(), today);
+        ReplyMarks.mark(m, today.plusDays(REPLY_DAYS));
+        deliver(messages, m);
+        return m;
+    }
+
     private static Message agendaLetter(SaveGame game, Body body, Office exec, int season, int slot,
             LocalDate meetingDay, LocalDate today, MessageManager messages) {
         StringBuilder text = new StringBuilder(LanguageModLoader.format("pres_agenda_text", body.name(),
@@ -648,11 +693,15 @@ public final class Presidency {
         return m;
     }
 
-    private static Message outcomeLetter(Body body, String questionId, String result, int yes, int no, int abstain,
+    private static Message outcomeLetter(SaveGame game, LivingHistoryData data, Body body, String questionId, String result, int yes, int no, int abstain,
             String caster, LocalDate today) {
         StringBuilder text = new StringBuilder(LanguageModLoader.format(PREFIX + "_outcome_" + result,
                 LanguageModLoader.getValue(ExecSeat.PREFIX + "_q_" + questionId + "_title"), yes, no, abstain));
         text.append("\n\n").append(LanguageModLoader.getValue(PREFIX + "_outcome_cast_" + caster));
+        String vision = VisionQuiz.line(game, data, body, today);
+        if (vision != null) {
+            text.append("\n\n").append(vision);
+        }
         return letter(MSG_OUTCOME, body.id(), LanguageModLoader.format("pres_outcome_title", body.name()),
                 text.toString(), questionId, today);
     }
@@ -663,7 +712,7 @@ public final class Presidency {
         }
     }
 
-    private static Message letter(String type, String bodyId, String title, String text, String data, LocalDate today) {
+    static Message letter(String type, String bodyId, String title, String text, String data, LocalDate today) {
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(type);

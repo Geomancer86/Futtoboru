@@ -1,0 +1,27 @@
+{
+  "club": {
+    "bishop-auckland": {
+      "hook": "Los amateurs del condado de Durham que volvieron a la Northern League en 1893 y se asentaron en Kingsway.",
+      "history": [
+        "El Bishop Auckland ganó su primer trofeo, la Durham Challenge Cup, en 1892, y desde ese año jugó en Kingsway, un campo compartido con el club de cricket de la ciudad. No disputó liga en 1891-93.",
+        "Volvió a la Northern League en 1893 con el nuevo nombre y fue quinto de ocho en 1893-94. Se le recuerda como uno de los equipos amateurs de mayor éxito."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bishop_Auckland_F.C.",
+        "https://en.wikipedia.org/wiki/1893–94_Northern_Football_League"
+      ]
+    },
+    "northampton-town": {
+      "hook": "Fundado por maestros en una taberna en 1897, campeón de la Southern League en 1909 con Herbert Chapman.",
+      "history": [
+        "El Northampton Town lo fundaron el 6 de marzo de 1897 unos maestros locales y el abogado A. J. Darnell en la taberna Princess Royal; el club de rugby se opuso a llamarlo solo Northampton FC, así que se añadió Town. Jugaba en el County Ground, que compartía con los jugadores de críquet del condado, ganó la Northants League, pasó dos temporadas en la Midland League y entró en la Southern League en 1901.",
+        "Herbert Chapman llegó como jugador y entrenador en 1907. En 1908-09 el Northampton ganó la Southern League con 55 puntos, 90 goles a favor y 45 en contra, y perdió 2-0 con el Newcastle United el Charity Shield en The Oval."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Northampton_Town_F.C.",
+        "https://en.wikipedia.org/wiki/County_Ground,_Northampton",
+        "https://en.wikipedia.org/wiki/1908%E2%80%9309_Southern_Football_League"
+      ]
+    }
+  }
+}

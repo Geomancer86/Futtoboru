@@ -1717,6 +1717,36 @@
               "restartDelayS": 8
             }
           }
+        },
+        {
+          "id": "spoil",
+          "labelKey": "tac_step_leadplay_spoil",
+          "doesKey": "tac_does_leadplay_spoil",
+          "counterKey": "tac_counter_leadplay_spoil",
+          "source": {
+            "tag": "M",
+            "ref": "Spoiling and time-wasting with the lead (antifutbol, Estudiantes 1967-70) from the 4-2-4 era on; gate 1960 placeholder (verify, RP-40); TACTICS_MODERN.md sections 1 and 10.2"
+          },
+          "fromSeason": 1960,
+          "gateKey": "tac_why_leadplay_spoil",
+          "note": "TAC66-28: placeholder (D30); condition ahead; ECS knobs keepBall, restartDelayS 12 (a longer stall than waste time, so the referee's caution chance is higher: Laws wasteCautionRefSeconds), played by LeadPlay/LawsSystem; the referee adds time from 1898 and cautions where the era takes names (rules.timeWastingCaution).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0,
+            "conditions": {
+              "ahead": {
+                "attack": 0.93,
+                "defence": 1.03
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "keepBall": 1,
+              "restartDelayS": 12
+            }
+          }
         }
       ]
     },

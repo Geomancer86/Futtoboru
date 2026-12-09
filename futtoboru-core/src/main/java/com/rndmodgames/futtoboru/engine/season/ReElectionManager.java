@@ -1400,7 +1400,11 @@ public class ReElectionManager {
         String dataId = dataIdOf(league);
         ReElectionRule rule = ReElectionRule.of(DatabaseLoader.getInstance().getGameData(), dataId);
         LocalDate day = save() != null && save().getGameDate() != null ? save().getGameDate().toLocalDate() : null;
-        return withEraPlaces(rule, dataId, day == null ? null : EraRules.at(day, Leagues.legacyTop()));
+        ReElectionRule era = withEraPlaces(rule, dataId, day == null ? null : EraRules.at(day, Leagues.legacyTop()));
+        // ASM-17b: a passed format row's relegation places are the places that go to the vote
+        com.rndmodgames.futtoboru.engine.era.FormatProposal.Proposal row = day == null || era == null ? null
+                : com.rndmodgames.futtoboru.engine.era.FormatProposal.row(save(), dataId, day.getYear());
+        return row != null ? era.withPlaces(row.down()) : era;
     }
 
     /**
@@ -1427,6 +1431,10 @@ public class ReElectionManager {
         String dataId = dataIdOf(league);
         if (dataId == null || day == null) {
             return null;
+        }
+        Integer voted = com.rndmodgames.futtoboru.engine.era.FormatProposal.sizeFor(save(), dataId, day.getYear());
+        if (voted != null) {
+            return voted; // ASM-17: a format the body voted
         }
         if (SecondDivision.dataId().equals(dataId)) {
             return secondDivisionSize(EraRules.at(day, Leagues.legacyTop()));

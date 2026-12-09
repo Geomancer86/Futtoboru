@@ -73,6 +73,7 @@ class ClubDetailDataTest {
         League league = new League();
         league.setLeagueClubs(new ArrayList<>(List.of(own, other)));
         own.setCurrentLeague(league);
+        own.setMatchesPlayed(3); // ENGREV-19: no place before a match has been played
 
         ClubDetailData d = ClubDetailData.of(own, p -> tier.get(p.getId()), id -> id == 2 ? other : own, id -> null, null);
 

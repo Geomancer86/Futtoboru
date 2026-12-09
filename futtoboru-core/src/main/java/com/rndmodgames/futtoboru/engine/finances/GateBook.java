@@ -117,7 +117,18 @@ public final class GateBook {
         int free = holders <= 0 ? 0 : (int) Math.round((double) holders * days / SELLING_DAYS);
         int least = Math.max(0, Math.min(ceiling, days * minPerDay) - free);
         int most = Math.max(0, Math.min(ceiling, days * maxPerDay) - free);
-        return new ExpectedGate(pounds(admission, least), pounds(admission, most));
+        // ENGREV-17: what is booked is what is counted: the gatemen's expected loss comes off the forecast (GRD-02)
+        return new ExpectedGate(counted(home, match, pounds(admission, least), least),
+                counted(home, match, pounds(admission, most), most));
+    }
+
+    /** {@code paid} less the share the club's gatemen are expected to lose at a crowd of {@code crowd} (own ground only) */
+    public static BigDecimal counted(Club home, Match match, BigDecimal paid, int crowd) {
+        if (match.getVenue() != null || paid.signum() <= 0) {
+            return paid;
+        }
+        double lost = com.rndmodgames.futtoboru.engine.grounds.GateLeakage.expectedShare(home, crowd);
+        return paid.subtract(paid.multiply(BigDecimal.valueOf(lost))).setScale(2, java.math.RoundingMode.HALF_UP);
     }
 
     private static BigDecimal pounds(BigDecimal admission, int tickets) {

@@ -124,12 +124,12 @@ public class FinancesScreenTable extends VisTable {
             java.math.BigDecimal transfers = // GP-09a: the transfer budget beside it, shaped by the chairman's trait
                     com.rndmodgames.futtoboru.engine.finances.TransferBudget.of(currentGame, club);
             if (transfers != null) {
-                VisLabel line = new WrapLabel(LanguageModLoader.format("finances_transfer_budget_line",
+                VisLabel line = WrapLabel.wrapped(LanguageModLoader.format("finances_transfer_budget_line",
                         com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, transfers),
                         LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(com.rndmodgames.futtoboru.engine.club.BoardAsks.TRAIT_PREFIX,
                                 com.rndmodgames.futtoboru.engine.club.BoardTraits.chairmanOf(club)))));
                 line.setName(TRANSFER_BUDGET_NAME);
-                this.add(line).left().growX().padLeft(gap).padRight(gap).row();
+                this.add(line).left().growX().minWidth(WrapLabel.narrowest()).padLeft(gap).padRight(gap).row();
                 this.add(purseCard(club)).left().growX().padLeft(gap).padRight(gap).row(); // GP-09b
             }
         }
@@ -557,13 +557,13 @@ public class FinancesScreenTable extends VisTable {
                 com.rndmodgames.futtoboru.engine.finances.TransferBudget.purse(currentGame, club, data);
         VisTable t = new VisTable(true);
         java.time.LocalDate day = currentGame.getGameDate().toLocalDate();
-        VisLabel line = new WrapLabel(LanguageModLoader.format("finances_purse_line",
+        VisLabel line = WrapLabel.wrapped(LanguageModLoader.format("finances_purse_line",
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, com.rndmodgames.futtoboru.engine.finances.BookMoney
                         .toBooks(club, purse.spent(), day)),
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, com.rndmodgames.futtoboru.engine.finances.BookMoney
                         .toBooks(club, purse.left().max(java.math.BigDecimal.ZERO), day))));
         line.setName(PURSE_NAME);
-        t.add(line).left().growX().colspan(2).row();
+        t.add(line).left().growX().colspan(2).minWidth(WrapLabel.narrowest()).row();
         for (String kind : new String[] { com.rndmodgames.futtoboru.engine.finances.TransferBudget.MONEY,
                 com.rndmodgames.futtoboru.engine.finances.TransferBudget.GROUND }) {
             com.rndmodgames.futtoboru.data.BoardBook book = club.getBoard();
@@ -823,8 +823,8 @@ public class FinancesScreenTable extends VisTable {
         }
         com.rndmodgames.futtoboru.engine.finances.SeasonForecast.Forecast f = com.rndmodgames.futtoboru.engine.finances.SeasonForecast
                 .of(currentGame, club, currentGame.getGameDate().toLocalDate(), this::books);
-        card.add(Cards.tinted(LanguageModLoader.format("finances_season_intro", GameFormat.integer(f.weeksLeft())),
-                "text.secondary")).colspan(2).left().growX().row();
+        card.add(Cards.prose(LanguageModLoader.format("finances_season_intro", GameFormat.integer(f.weeksLeft())),
+                "text.secondary")).colspan(2).left().growX().minWidth(WrapLabel.narrowest()).row();
         for (com.rndmodgames.futtoboru.engine.finances.SeasonForecast.Line l : f.lines()) {
             String id = l.id();
             VisLabel name = new WrapLabel(LanguageModLoader.getValue(SEASON_KEYS.get(id)[0])
@@ -835,16 +835,14 @@ public class FinancesScreenTable extends VisTable {
             amount(card, l.amount(), !l.included() ? "text.secondary"
                     : l.amount().signum() < 0 ? "state.negative" : "state.positive");
             card.row();
-            VisLabel why = new WrapLabel(LanguageModLoader.format(SEASON_KEYS.get(id)[1],
-                    l.args().toArray()));
-            why.setColor(UiTheme.color("text.secondary"));
-            card.add(why).colspan(2).left().growX().row();
+            VisLabel why = Cards.prose(LanguageModLoader.format(SEASON_KEYS.get(id)[1], l.args().toArray()),
+                    "text.secondary"); // wraps: the card narrows with the panel
+            card.add(why).colspan(2).left().growX().minWidth(WrapLabel.narrowest()).row();
             if (l.basis() != null && !l.id().equals(com.rndmodgames.futtoboru.engine.finances.SeasonForecast.PAID)) { // MON-65a: a quiet mark, how firm the rate is (D82)
-                VisLabel mark = new WrapLabel(LanguageModLoader.getValue(BASIS_KEYS.get(l.basis())));
+                VisLabel mark = Cards.prose(LanguageModLoader.getValue(BASIS_KEYS.get(l.basis())), "text.secondary");
                 mark.setName("finance-season-basis-" + id);
-                mark.setColor(UiTheme.color("text.secondary"));
                 mark.setFontScale(UiTheme.fontScale("small"));
-                card.add(mark).colspan(2).left().growX().row();
+                card.add(mark).colspan(2).left().growX().minWidth(WrapLabel.narrowest()).row();
             }
         }
         card.addSeparator().colspan(2);
@@ -855,11 +853,10 @@ public class FinancesScreenTable extends VisTable {
         amount(card, f.endBalance(), f.overdrawn() ? "state.negative" : "text.primary");
         card.row();
         if (f.overdrawn()) {
-            VisLabel warn = new WrapLabel(LanguageModLoader.format("finances_season_warning",
-                    books(f.endBalance().abs())));
+            VisLabel warn = Cards.prose(LanguageModLoader.format("finances_season_warning",
+                    books(f.endBalance().abs())), "state.negative");
             warn.setName(SEASON_WARNING);
-            warn.setColor(UiTheme.color("state.negative"));
-            card.add(warn).colspan(2).left().growX().row();
+            card.add(warn).colspan(2).left().growX().minWidth(WrapLabel.narrowest()).row();
         }
         return card;
     }

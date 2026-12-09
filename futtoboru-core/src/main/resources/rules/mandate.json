@@ -1,0 +1,21 @@
+{
+  "_comment": "ASM-14 (D89, D30): the president's mandate (docs/design/AUTHORITY_POLITICS.md 6). Each decision (ExecSeat question and the option the executive carried: <question>.<option>; ASM-17's format proposals add rows <kind>.<option>) is tagged with its effect on the five vision axes (rules/vision-quiz.json), -2..2. A decision's alignment is the sum of its tags over the axes he stated; it moves the mandate by alignment * step (0..100, start from 'start'). The mandate scales the sitting chair's offer at his re-election by up to +-spread. Every number is a placeholder for review. Words: mandate_* and exec_q_<question>_title.",
+  "confidence": "placeholder",
+  "start": 50,
+  "step": 6,
+  "spread": 0.2,
+  "decisions": {
+    "fixtures.yes":      { "fans": 1, "earning": 1, "lower": -1 },
+    "fixtures.no":       { "fair": 1, "lower": 1, "earning": -1 },
+    "fixtures.abstain":  {},
+    "tv.yes":            { "earning": 2, "fair": -1, "fans": -1, "lower": -1 },
+    "tv.no":             { "earning": -2, "fair": 1, "fans": 1, "lower": 1 },
+    "tv.abstain":        {},
+    "referees.yes":      { "fair": 2, "fans": 1, "earning": -1 },
+    "referees.no":       { "fair": -2, "fans": -1, "earning": 1 },
+    "referees.abstain":  {},
+    "nationalside.yes":  { "competitive": 2, "fans": 1, "earning": -1 },
+    "nationalside.no":   { "competitive": -2, "fans": -1, "earning": 1 },
+    "nationalside.abstain": {}
+  }
+}

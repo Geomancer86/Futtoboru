@@ -95,8 +95,8 @@ public class NationalMatchScreenTable extends VisTable {
         content.add(title).padLeft(pad).padTop(pad).row();
         String venue = f != null ? f.venue() : played.venue();
         content.add(prose(LanguageModLoader.format("nat19_when", GameFormat.mediumDate(day),
-                venue == null ? "" : venue), "text.secondary")).padLeft(pad).width(UiTheme.size("text.wrap"))
-                .minWidth(WrapLabel.narrowest()).row();
+                venue == null ? "" : venue), "text.secondary")).padLeft(pad).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                    .row();
 
         VisTable press = card(PRESS_NAME, LanguageModLoader.getValue("nat19_press"));
         Message letter = lastLetter(save, NationalMatchDay.MSG_PREVIEW);

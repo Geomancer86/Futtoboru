@@ -84,6 +84,10 @@ public final class TacticKnobs {
         // ball in toward goal (cutInside)
         CHASER("chaser"), OUTLET_WEIGHT("outletWeight"), TARGET_WEIGHT("targetWeight"), FREEDOM("freedom"),
         W_SHOT("wShot"), CUT_INSIDE("cutInside"),
+        // REV65-11 (appended likewise): per slot only, the disc moved off its spot on the tactics board: the offset of
+        // the slot's anchor toward the goal attacked (a share of half the length) and to the left attacking (a share of
+        // half the width), read by OffBallRole#anchor on every shape
+        SLOT_DEPTH("slotDepth"), SLOT_LATERAL("slotLateral"),
         // TAC66-26 (appended likewise): fluid interchange (0.5 or more: the men swap places inside a zone when one
         // leaves his; AiContext#interchangeSlot, brains.json interchange)
         INTERCHANGE("interchange");

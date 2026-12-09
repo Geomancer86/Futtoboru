@@ -188,12 +188,16 @@ public final class HypeLines {
         return h;
     }
 
-    private static String fill(String template, Object... args) {
+    /** ENGREV-20: a lower-case word met again, capitalised, straight after: "young Young" is a man named Young */
+    private static final java.util.regex.Pattern DOUBLED = java.util.regex.Pattern
+            .compile("\\b(\\p{Ll}\\p{L}*) (?=(?i:\\1)\\b)(?=\\p{Lu})");
+
+    public static String fill(String template, Object... args) {
         String result = template;
         for (int i = 0; i < args.length; i++) {
             result = result.replace("{" + i + "}", String.valueOf(args[i]));
         }
-        return result;
+        return DOUBLED.matcher(result).replaceAll("");
     }
 
     // ------------------------------------------------------------------------------------------------ words + stars

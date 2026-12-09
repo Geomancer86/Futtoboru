@@ -57,6 +57,7 @@ class LawsScreenLayoutTest extends SaveScreenHarness {
             String page = text(stage().getRoot());
             assertTrue(page.contains("New this season"), page);
             assertTrue(page.contains("(source: "), where + "\n" + page);
+            assertFalse(page.contains("http"), where + ": a raw source link\n" + page); // ENGREV-10
             assertFalse(page.contains("season_laws_"), where + ": a raw key\n" + page);
             assertSound(where);
         }

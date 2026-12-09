@@ -247,13 +247,22 @@ public final class Minutes {
         return letter(body, date, text.toString());
     }
 
+    private static final String MEETING_END = "meeting";
+    private static final String TITLE_KEY = "minutes_title";
+    private static final String TITLE_KEY_NAMED = "minutes_title_named";
+
+    /** ENGREV-05: a body already called "... meeting" is not "meeting meeting" */
+    public static String titleKey(String bodyName) {
+        return bodyName.endsWith(MEETING_END) ? TITLE_KEY_NAMED : TITLE_KEY;
+    }
+
     private static Message letter(Body body, LocalDate date, String text) {
         Message m = new Message();
         m.setCategory(MessageCategory.AUTHORITY);
         m.setMessageType(MSG_MINUTES);
         m.setSender(body.id());
         m.setPriority(MessagePriority.NORMAL);
-        m.setTitle(LanguageModLoader.format("minutes_title", body.name()));
+        m.setTitle(LanguageModLoader.format(titleKey(body.name()), body.name()));
         m.setPlainTextMessage(text);
         m.setMessageTime(date.atStartOfDay());
         m.setActionData(body.id() + "|" + date);
