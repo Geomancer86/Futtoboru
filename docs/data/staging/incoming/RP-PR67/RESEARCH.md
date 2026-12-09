@@ -1,8 +1,8 @@
 # RP-PR67: club presidents 1967-72 (Argentina)
 
-**Part (b): 22 Primera A 1967 clubs: 20 found with named presidents covering 1967-72, River found for 1967-68 and 1968-71 only (entries 22 and 25 unnamed on the page), Newell's/Rosario Central/Boca carry flagged points. Interior Nacional 1967: 1 of 4 found (Central Córdoba SdE); Chaco For Ever, San Lorenzo MdP, San Martín (Mendoza) not found. 1968-72 interior and part (a) not reached.**
+**Part (b): 22 Primera A 1967 clubs: 20 found with named presidents covering 1967-72, River found for 1967-68 and 1968-71 only (entries 22 and 25 unnamed on the page), Newell's/Rosario Central/Boca carry flagged points. Interior Nacional 1967: 1 of 4 found (Central Córdoba SdE); Chaco For Ever, San Lorenzo MdP, San Martín (Mendoza) not found. Belgrano (1968+) also found; San Martín (Tucumán) es page 404, Talleres es page is a disambiguation; other 1968-72 interior and part (a) not reached.**
 
-Rows: `proposed/presidents_1967_72_RP-PR67.json` (70 rows, `seasons_covered` per row; a season counts only if printed from <= season <= to). All single-source (one page read with an exact-row request; the page text is the quote). person is null everywhere. Terms are as printed; nothing inferred or linked by name + year.
+Rows: `proposed/presidents_1967_72_RP-PR67.json` (74 rows, `seasons_covered` per row; a season counts only if printed from <= season <= to). All single-source (one page read with an exact-row request; the page text is the quote). person is null everywhere. Terms are as printed; nothing inferred or linked by name + year.
 
 ## Per club
 | Club | Result | Source | Notes |
@@ -30,6 +30,7 @@ Rows: `proposed/presidents_1967_72_RP-PR67.json` (70 rows, `seasons_covered` per
 | Chacarita | found | en Chacarita Juniors | Nader 1967-70, Gómez 1971-72 |
 | Ferro | found (prose only) | en Ferro | Leyden 1964-1993 |
 | Central Córdoba (SdE) | found | es Central Córdoba (SdE) | Alegre 1963-71, Alfano (hijo) 1972-73 |
+| Belgrano (1968+ interior, bonus) | found | es Belgrano (offset 100000) | Escuti 1965-67, García 1968-69, Escuti 1970-71, Correa 1971-73 |
 | Chaco For Ever | not found | es Chaco For Ever (0-200000) | no list in the text; names López Lotero (1960 stadium) and García, no years |
 | San Lorenzo (MdP) | not found | es San_Lorenzo_de_Mar_del_Plata | infobox only, no list |
 | San Martín (Mendoza) | not found | none | the two page names tried both 404 |
