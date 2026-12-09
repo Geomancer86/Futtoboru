@@ -509,8 +509,12 @@ public class CupBracketManager {
      * with chance 0.3 ({@code extra-time:<id>}); the goals join the match's score.
      */
     private void playExtraTime(Match match) {
-        com.rndmodgames.futtoboru.engine.random.RandomSource r = com.rndmodgames.futtoboru.game.Futtoboru
-                .randomOf(gameInstance).fork("extra-time:" + match.getId());
+        playExtraTime(match, com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance));
+    }
+
+    /** FIX-KO-TIES: the same thirty minutes for a tie another competition settles (the zoned Nacional's knock-out). */
+    public static void playExtraTime(Match match, com.rndmodgames.futtoboru.engine.random.RandomSource root) {
+        com.rndmodgames.futtoboru.engine.random.RandomSource r = root.fork("extra-time:" + match.getId());
         int home = r.nextDouble() < EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
         int away = r.nextDouble() < EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
         match.setHomeGoals((match.getHomeGoals() != null ? match.getHomeGoals() : 0) + home);

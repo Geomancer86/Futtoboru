@@ -1808,7 +1808,7 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
         elif src == "PLAYOFF":  # ARG67-12: two entrants and a rule for a level match
             if rec.get("tieRule") is None:
                 rep.error(where, "a `PLAYOFF` edge needs `tieRule`")
-            if len(rec.get("clubs") or []) < 2 and not (_table_entrants(rec) and len(rec.get("places") or []) >= 2):
+            if len(rec.get("clubs") or []) < 2 and not (len(rec.get("clubs") or []) == 1 and isinstance(rec.get("count"), int) and rec["count"] >= 2) and not (_table_entrants(rec) and len(rec.get("places") or []) >= 2):
                 rep.error(where, "a `PLAYOFF` edge names at least two `clubs`, or a table's at least two `places`")
         elif src == "PYRAMID" and rec.get("pyramid") is None:
             rep.error(where, "a `PYRAMID` edge needs `pyramid`")
@@ -6496,7 +6496,7 @@ DEPTH_FIELDS = {"from", "until", "depth", "sources", "confidence", "notes"}
 
 
 SPLIT_STAGE_KINDS = {"zones", "semi-finals", "semi-final", "final", "round-robin", "mini-league", "playoff"}
-SPLIT_STAGE_FIELDS = {"kind", "zones", "qualify", "clubs", "position", "legs"}
+SPLIT_STAGE_FIELDS = {"kind", "zones", "qualify", "clubs", "position", "legs", "members", "pairs", "tie", "venue"}
 SPLIT_BLOCK_FIELDS = {"from", "until", "stages", "sources", "confidence", "notes"}
 
 
@@ -6537,6 +6537,20 @@ def check_split_stages(split, w: str, rep: Report):
                     rep.error(bw, f"unknown stage field `{k}`")
                 if st["kind"] == "zones" and not (is_int(st.get("zones")) and st["zones"] >= 1):
                     rep.error(bw, "a zones stage needs `zones` >= 1")
+                if st.get("members") is not None:  # ARG67-15: the printed zones, one list of club ids each
+                    m = st["members"]
+                    if st["kind"] != "zones" or not isinstance(m, list) or len(m) != st.get("zones") or not all(
+                            isinstance(z, list) and z and all(isinstance(c, str) for c in z) for z in m):
+                        rep.error(bw, "`members` is one non-empty list of club ids per zone of a zones stage")
+                if st.get("pairs") is not None and (st["kind"] not in ("semi-finals", "semi-final", "final") or not all(
+                        isinstance(x, str) and re.fullmatch(r"([A-Z][1-9]\d*|SF[1-9])-([A-Z][1-9]\d*|SF[1-9])", x)
+                        for x in st["pairs"])):
+                    rep.error(bw, "`pairs` of a knock-out stage are like `A1-B2` or `SF1-SF2`")
+                tie_words = str(st.get("tie") or "table").split("+")  # FIX-KO-TIES: extra-time+penalties
+                if not all(w in ("table", "goals-for", "extra-time", "replay", "penalties") for w in tie_words):
+                    rep.error(bw, "`tie` is `table`, `goals-for` or `extra-time`, `replay`, `penalties` joined by `+`")
+                if st.get("venue") not in (None, "neutral"):
+                    rep.error(bw, "`venue` is `neutral`")
                 if st["kind"] == "playoff" and st.get("position") not in (1, 2, 3):
                     rep.error(bw, "a playoff stage needs `position` (the place it decides)")
                 if st["kind"] in ("round-robin", "mini-league") and not (is_int(st.get("clubs")) and st["clubs"] >= 2):
