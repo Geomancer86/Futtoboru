@@ -93,7 +93,9 @@ public final class CommitteeHolidayProgress extends VisDialog {
         long until = TimeUtils.millis() + FRAME_BUDGET_MS;
         try {
             work.poll(); // PACE-2: a match day computed off the render thread is applied here
-            while (!holiday.finished() && !failed && !work.working() && TimeUtils.millis() < until) {
+            // FIX-SAVE-RACE (D31): no press while a save reads the game (the autosave of a 1st); the next frame tries again
+            while (!holiday.finished() && !failed && !work.working() && TimeUtils.millis() < until
+                    && !com.rndmodgames.futtoboru.system.save.SaveJob.worldFrozen()) {
                 CommitteeHoliday.Press press = holiday.begin();
                 if (press == null) {
                     break;
