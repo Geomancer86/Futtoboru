@@ -24,3 +24,13 @@ Pages read: es AFA (twice), en AFA (once; chars 100000+ unread), es Asociacion A
 | AFA | 3 Nov 1934 | - | Football Argentino; Futbol from 10 Oct 1939 (es table) or 1946 (text, en, LAF page) | first tournament 1935 | professional |
 
 Disagreements kept in the JSON: AAmF merger 28 vs 19 Nov 1926; AAmF start 22 Sep vs 31 Aug 1919; LAF founding 19 May vs 10/18 May 1931; Spanish name 1939 vs 1946; "Amateurs" vs "Amateur"; en treats the 1931 body as switching name, es as a separate LAF.
+
+## Part 2 result
+
+See `proposed/three_points_RES-GOVBODY-PTS.json`. List years on the en "Three points for a win" page are season-start years.
+
+- England 1981-82 (list x2, 1981-82 page).
+- Scotland 1994-95 (list x2, 1994-95 Premier Division page).
+- Argentina: UNRESOLVED. List says 1995; the 1995-96 league page says "The 1994 Apertura was the first season in which the league implemented a system awarding 3 points per match won"; the 1994-95 page prints no rule. Brief belief 1995-96 not confirmed.
+- Uruguay 1995, Brazil 1995 (Serie A; 1988 shootout scheme differs), Chile 1995, Spain 1995, Germany 1995, Netherlands 1995, Italy 1994 (Serie A/B; C1/C2 1993), France 1994, Ireland 1993 (R_212 staging found 1982-83 tables fitting 3W+D: kept), Northern Ireland 1986, Wales not listed.
+- Only the one list page and three season pages were read; the other countries have one source (the list, read twice).
