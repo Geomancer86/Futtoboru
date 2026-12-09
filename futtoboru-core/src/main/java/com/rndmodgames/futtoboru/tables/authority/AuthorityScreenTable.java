@@ -411,6 +411,19 @@ public class AuthorityScreenTable extends VisTable {
         t.add(new WrapLabel(stated.isEmpty() ? text("asm13_desk_no_vision")
                 : LanguageModLoader.format("vision_done", com.rndmodgames.futtoboru.engine.era.VisionQuiz.words(stated))))
             .width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padBottom(UiTheme.space("xs")).row();
+        // ASM-14: the mandate, in words + stars, with the latest decision that moved it
+        int mandateStars = com.rndmodgames.futtoboru.engine.era.Mandate.stars(currentGame, body.id(),
+                com.rndmodgames.futtoboru.engine.era.Presidency.CAST_PLAYER);
+        VisTable mandate = new VisTable();
+        mandate.add(wrapped(new WrapLabel(text("mandate_desk_label")))).width(UiTheme.size("col.wide")).left().top().padRight(pad());
+        mandate.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(text(com.rndmodgames.futtoboru.engine.era.Mandate.levelKey(mandateStars)),
+                com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(mandateStars), null, false)).left().top();
+        t.add(mandate).left().row();
+        com.rndmodgames.futtoboru.engine.era.Mandate.Judgement lastDecision = com.rndmodgames.futtoboru.engine.era.Mandate
+                .last(currentGame, body.id(), com.rndmodgames.futtoboru.engine.era.Presidency.CAST_PLAYER);
+        VisLabel mandateWhy = wrapped(new WrapLabel(lastDecision == null ? text("mandate_desk_none") : lastDecision.why()));
+        mandateWhy.setColor(UiTheme.color("text.secondary"));
+        t.add(mandateWhy).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padBottom(UiTheme.space("xs")).row();
         for (com.rndmodgames.futtoboru.engine.era.VisionIndicators.Reading r
                 : com.rndmodgames.futtoboru.engine.era.VisionIndicators.all(currentGame)) {
             VisTable row = new VisTable();

@@ -42,6 +42,8 @@ public final class PoliticsState implements Serializable {
     /** ASM-12: null in a save written before it; read through the accessors */
     private TreeMap<String, String> visionAnswers = new TreeMap<>();
     private TreeMap<String, String> visions = new TreeMap<>();
+    /** ASM-14: {@code body/who} = mandate points 0..100; {@code body/who/season/question} = {@code day|delta|axis|decision}; null in an older save */
+    private TreeMap<String, String> mandates = new TreeMap<>();
 
     /** For the save codec. */
     public PoliticsState() {
@@ -101,5 +103,9 @@ public final class PoliticsState implements Serializable {
 
     public Map<String, String> visions() {
         return visions = safe(visions);
+    }
+
+    public TreeMap<String, String> mandates() {
+        return mandates = safe(mandates);
     }
 }
