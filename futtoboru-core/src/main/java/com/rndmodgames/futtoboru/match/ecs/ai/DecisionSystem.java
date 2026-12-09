@@ -414,6 +414,24 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         }
     }
 
+    /** TAC66-11 (placeholder D30): the ball-winner closes down a carrier within this many metres per unit of chaser. */
+    static final double CHASER_ZONE_M = 18;
+
+    /**
+     * TAC66-11: the ball-winner's role ({@code chaser} on his slot): he closes down the man on the ball when the ball is
+     * in his zone ({@link #CHASER_ZONE_M} of him as he sees it), whatever his rank among the chasers. False for every
+     * man without the role, so a sheet without roles plays as before.
+     */
+    private boolean ballWinner(int i, int slot, TeamTacticsComponent tc) {
+        double chaser = tc.slotRole(TacticKnobs.Knob.CHASER, slot);
+        if (chaser <= 0) {
+            return false;
+        }
+        PerceptionComponent pc = c.perception[i];
+        BodyComponent b = c.body[i];
+        return AiGeometry.dist(b.x, b.y, pc.ballX, pc.ballY) < CHASER_ZONE_M * chaser;
+    }
+
     /** IQ-10: the defending duties a man reviews at his own pace (shape, marking, recovering). */
     private static boolean duty(Role r) {
         return r == Role.MARK || r == Role.SHAPE || r == Role.RECOVER;
@@ -434,7 +452,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
                 + tc.instruction.extraChasers() + tc.talkEffect.extraChasers()
                 + c.chasersOf(i); // S1-03: the phase's chasers; B-19 V8: as the relay told him; TAC-03 the tactic's
-        if (!ourBall && c.rank < chasers && !passenger) {
+        if (!ourBall && !passenger && (c.rank < chasers || ballWinner(i, slot, tc))) {
             return Role.COVER.ordinal();
         }
         if (ourBall) {

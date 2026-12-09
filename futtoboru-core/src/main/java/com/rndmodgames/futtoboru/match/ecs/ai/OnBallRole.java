@@ -73,6 +73,18 @@ final class OnBallRole {
     static final double CROSS_FROM_M = 28, CROSS_WIDE_M = 15;
     /** TAC-03 (placeholder D30): metres further out a cross starts from per unit of "cross early". */
     static final double CROSS_EARLY_M = 15;
+    /**
+     * TAC66-11 (placeholder D30): the new roles' weights, each per unit of the role's knob: a pass to the playmaker
+     * (outletWeight), a lofted pass to the target man (targetWeight) and a cross with him in the goalmouth, his
+     * shielding (holding it up), the shot of the wide man who cuts inside (wShot), and his carry inside: the share of
+     * his dribble's aim turned toward goal and the dribble's weight (cutInside).
+     */
+    static final double OUTLET_GAIN = 0.6, TARGET_LOFT_GAIN = 0.9, TARGET_CROSS_GAIN = 0.4, TARGET_HOLD_GAIN = 0.5,
+            SHOT_GAIN = 0.5, CUT_TURN = 1.0, CUT_DRIBBLE_GAIN = 0.3;
+    /** TAC66-11 (placeholder D30): the target man counts as in the goalmouth within this of its middle, m. */
+    static final double TARGET_BOX_M = 14;
+    /** TAC66-11 (placeholder D30): a wide man cuts inside from this far off the middle, m. */
+    static final double CUT_WIDE_M = 10;
     /** TAC-03 (placeholder D30): forwards hustling the backs charge from this much further per unit. */
     static final double HUSTLE_CHARGE_GAIN = 1.0;
     private static final double[] DIR_COS = {1, 0.9238795325112867, 0.9238795325112867, 0.7071067811865476,
@@ -615,6 +627,13 @@ final class OnBallRole {
         boolean capped = markSeen(i, pressure);
         double simple = p.sense ? (1 - c.senseEff) * p.senseSimplicity * p.eraSimplicity : 0;
 
+        // TAC66-11: the role of his slot, if the tactic gives it one (0 for every knob without roles)
+        boolean roles = tc.hasSlotRoles();
+        int mySlot = tc.slotOf[b.slot];
+        double roleShot = roles ? tc.slotRole(TacticKnobs.Knob.W_SHOT, mySlot) : 0;
+        double roleCut = roles ? tc.slotRole(TacticKnobs.Knob.CUT_INSIDE, mySlot) : 0;
+        double roleHold = roles ? tc.slotRole(TacticKnobs.Knob.TARGET_WEIGHT, mySlot) : 0;
+
         // shoot
         double wShot = rnd.nextDouble() * p.whim;
         double gx = s * hl;
@@ -625,6 +644,9 @@ final class OnBallRole {
             double q = aimShot(i, bx, by, gx, sk.kicking, pressure, pick);
             double u = (p.wShot * t.uShot * (1 - dg / (p.shotRangeM + tc.talkEffect.shotRangeM())) * (0.5 + 0.5 * sk.kicking) * (0.7 + 0.3 * (1 - pressure))
                     * angle + (dg < 14 ? 0.4 : 0)) * (0.7 + 0.8 * q);
+            if (roleShot != 0) {
+                u *= 1 + SHOT_GAIN * roleShot; // TAC66-11: the wide man who cuts inside has a go
+            }
             shotU = u + wShot + shoutShot;
             consider(shotU + sticky(brain, stick, ActionIntent.SHOT, -1), ActionIntent.SHOT, -1, gx, shotY, shotZ,
                     shotPower);
@@ -639,6 +661,9 @@ final class OnBallRole {
         double mClear = tactic ? Math.max(0, 1 + tk.of(TacticKnobs.Knob.CLEAR_UTILITY, at)) : 1;
         double mDribble = tactic ? Math.max(0, 1 + tk.of(TacticKnobs.Knob.DRIBBLE_FACTOR, at)) : 1;
         double crossEarly = tactic ? tk.of(TacticKnobs.Knob.CROSS_EARLY, at) : 0;
+        if (roles) {
+            crossEarly += tc.slotRole(TacticKnobs.Knob.CROSS_EARLY, mySlot); // TAC66-11: hug the line's early cross
+        }
         double mCross = Math.max(0, 1 + crossEarly);
         double switchGain = tactic ? tk.of(TacticKnobs.Knob.CROSS_FIELD_WEIGHT, at) : 0;
 
@@ -651,11 +676,17 @@ final class OnBallRole {
         double shortM = (tc.style == TeamStyle.COMBINATION ? p.shortPassCombinationM : p.shortPassDribblingM)
                 + tc.instruction.shortPassBiasM() + tc.talkEffect.shortPassM()
                 + (tactic ? tk.of(TacticKnobs.Knob.SHORT_PASS_BIAS_M, at) : 0);
+        double boxTarget = 0;
         for (int j = 0; j < c.cached; j++) {
             if (j == i || c.side[j] != c.side[i] || !c.onField(j)) {
                 continue;
             }
             int sj = tc.slotOf[c.body[j].slot];
+            double outlet = roles ? tc.slotRole(TacticKnobs.Knob.OUTLET_WEIGHT, sj) : 0;
+            double target = roles ? tc.slotRole(TacticKnobs.Knob.TARGET_WEIGHT, sj) : 0;
+            if (target > boxTarget && AiGeometry.dist(pc.x(j), pc.y(j), gx - s * 9, 0) < TARGET_BOX_M) {
+                boxTarget = target; // TAC66-11: the target man is in the goalmouth for a cross
+            }
             if (sj == 0 && pressure < 0.7) {
                 continue; // back to the keeper only in trouble
             }
@@ -693,6 +724,9 @@ final class OnBallRole {
             if (tactic) {
                 u *= mPass * mSwitch;
             }
+            if (outlet != 0) {
+                u *= 1 + OUTLET_GAIN * outlet; // TAC66-11: team-mates look for the playmaker
+            }
             if (c.index[j] == giver) {
                 u *= 1 + p.oneTwoGain * (sk.oneTwos + c.skill[j].oneTwos - 1);
             }
@@ -710,6 +744,10 @@ final class OnBallRole {
                 if (tactic) {
                     ul *= mLoft * mSwitch; // TAC-03: pass height, the long game, the switch
                 }
+                if (outlet != 0 || target != 0) {
+                    // TAC66-11: the playmaker is looked for; the long ball goes up to the target man
+                    ul *= (1 + OUTLET_GAIN * outlet) * (1 + TARGET_LOFT_GAIN * target);
+                }
                 consider(ul + wLofted + stickJ, ActionIntent.PASS, j, mx, my, 1.0, 0.5);
             }
             // through ball: into the path of a man running in behind who is onside as the passer sees him
@@ -726,6 +764,9 @@ final class OnBallRole {
                             * (dl <= shortM ? 1 : shortM / dl) * pc.clarity(lx, ly); // ENG-SIGHT-b
                     if (tactic) {
                         ut *= mPass;
+                    }
+                    if (outlet != 0) {
+                        ut *= 1 + OUTLET_GAIN * outlet; // TAC66-11
                     }
                     if (pb > 0 && ut > stepU) {
                         stepU = ut;
@@ -764,6 +805,9 @@ final class OnBallRole {
             if (tactic) {
                 u *= mCross;
             }
+            if (boxTarget != 0) {
+                u *= 1 + TARGET_CROSS_GAIN * boxTarget; // TAC66-11: a man in the middle to aim at
+            }
             double cb = plans.bonus(i, ActionIntent.CROSS, -1, false, 0, 0); // S3-05: the channel run's cross
             if (cb > 0 && u > stepU) {
                 stepU = u;
@@ -795,6 +839,17 @@ final class OnBallRole {
             double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
             gdx = ux / n;
             gdy = uy / n;
+        } else if (roleCut > 0 && fwd > 0 && Math.abs(by) > CUT_WIDE_M) {
+            // TAC66-11: the wide man who cuts inside aims his carry in toward goal, off the line
+            double ux = gx - bx;
+            double uy = -by;
+            double n = Math.sqrt(ux * ux + uy * uy) + 1e-9;
+            double w = Math.min(1, CUT_TURN * roleCut);
+            double vx = (1 - w) * gdx + w * ux / n;
+            double vy = (1 - w) * gdy + w * uy / n;
+            double m = Math.sqrt(vx * vx + vy * vy) + 1e-9;
+            gdx = vx / m;
+            gdy = vy / m;
         }
         double close = AiGeometry.clamp01(1 - nearest / p.closeControlM);
         double tight = AiGeometry.lerp(p.touchPowerTightWorst, p.touchPowerTightBest, sk.dribbling);
@@ -831,7 +886,8 @@ final class OnBallRole {
         double goX = bx + ddx * 0.6;
         double goY = by + ddy * 0.6;
         // shield: roll it away from the nearest man and keep the body between him and the ball
-        double shieldV = p.shieldValue * close * (0.5 + 0.5 * sk.dribbling);
+        double shieldV = p.shieldValue * close * (0.5 + 0.5 * sk.dribbling)
+                * (roleHold != 0 ? 1 + TARGET_HOLD_GAIN * roleHold : 1); // TAC66-11: the target man holds it up
         if (shieldV > bestV && r.gatheredCount() > 0) {
             int nk = nearestGatheredIndex(b.x, b.y);
             double ax = bx - r.gatheredX(nk);
@@ -859,7 +915,8 @@ final class OnBallRole {
         }
         double dStyle = tc.style == TeamStyle.DRIBBLING ? p.dribbleStyleDribbling : p.dribbleStyleCombination;
         double u = p.wDribble * t.uDribble * (tactic ? mDribble : 1) * dStyle * (0.35 + 0.65 * sk.dribbling)
-                * (0.25 + 0.75 * bestV) * (1 - p.dribblePressurePenalty * pressure) * (0.5 + 0.5 * roomShare) + simple;
+                * (0.25 + 0.75 * bestV) * (1 - p.dribblePressurePenalty * pressure) * (0.5 + 0.5 * roomShare)
+                * (roleCut != 0 ? 1 + CUT_DRIBBLE_GAIN * roleCut : 1) + simple; // TAC66-11: he takes them on
         double tx = c.clampX(bx + ddx * 8);
         double ty = c.clampY(by + ddy * 8);
         double dStick = brain.isChoice(ActionIntent.DRIBBLE_TOUCH, -1, ddx, ddy) ? stick : 0;

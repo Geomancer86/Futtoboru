@@ -29,7 +29,10 @@ import com.rndmodgames.futtoboru.match.ecs.body.Shape;
  *       clearUtility, crossEarly (cross weight and the depth crosses start from);</li>
  *   <li>per man (place notes add to the side's value for his position): every knob through {@link #of};</li>
  *   <li>per slot (TAC66-10, the roles of the tactic's slots, {@link #withSlots}): roleDuty and roleWidth, read by
- *       {@code TeamTacticsComponent#anchors} as the slot's duty and width; two full backs may differ.</li>
+ *       {@code TeamTacticsComponent#anchors} as the slot's duty and width; two full backs may differ. TAC66-11, through
+ *       {@code TeamTacticsComponent#slotRole}: chaser (DecisionSystem), outletWeight and targetWeight (OnBallRole's
+ *       pass choice; UnitDefence leaves the playmaker free), freedom (OffBallRole#anchor), wShot, cutInside and the
+ *       slot's crossEarly (OnBallRole).</li>
  * </ul>
  * The toss knobs (tossWindFirst, tossKickOff) are read by the game before kick-off, not here.
  */
@@ -66,7 +69,14 @@ public final class TacticKnobs {
         RESTART_DELAY_S("restartDelayS"),
         // TAC66-10 (appended likewise): per slot only (a role of the tactic, TacticKnobs#withSlots): the slot's duty on an
         // anchored shape, a code (0: the shape's own; else Shape.Duty#ofCode), and its width in attack, a factor 1 + v
-        ROLE_DUTY("roleDuty"), ROLE_WIDTH("roleWidth");
+        ROLE_DUTY("roleDuty"), ROLE_WIDTH("roleWidth"),
+        // TAC66-11 (appended likewise): per slot only, the new roles' knobs (each 0 = none): the ball-winner closes
+        // down the man on the ball in his zone (chaser), team-mates look for the playmaker (outletWeight) and he takes
+        // no man, long balls and crosses go to the target man who holds it up (targetWeight), the free role leaves his
+        // spot for the ball side and space (freedom), the wide man who cuts inside shoots more (wShot) and carries the
+        // ball in toward goal (cutInside)
+        CHASER("chaser"), OUTLET_WEIGHT("outletWeight"), TARGET_WEIGHT("targetWeight"), FREEDOM("freedom"),
+        W_SHOT("wShot"), CUT_INSIDE("cutInside");
 
         public final String id;
 

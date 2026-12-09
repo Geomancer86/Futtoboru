@@ -179,6 +179,28 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
         return rolesBuilt;
     }
 
+    /**
+     * TAC66-11: the value a role of the tactic in force sets for knob {@code k} on shape slot {@code slot} (0: none).
+     * 0 for a small side, for a tactic without roles and when another shape than the roles' is played, so every
+     * reader is exact for a sheet without roles.
+     */
+    public double slotRole(TacticKnobs.Knob k, int slot) {
+        if (small != null) {
+            return 0;
+        }
+        TacticKnobs t = knobs();
+        return t.hasSlotRoles() && t.rolesShape() == shape ? t.ofSlot(k, slot) : 0;
+    }
+
+    /** TAC66-11: true when the tactic in force gives some slot of the shape played a role. */
+    public boolean hasSlotRoles() {
+        if (small != null) {
+            return false;
+        }
+        TacticKnobs t = knobs();
+        return t.hasSlotRoles() && t.rolesShape() == shape;
+    }
+
     /** TAC66-10: the anchors last built with the slot roles, and what from (derived, not hashed). */
     private TacticKnobs rolesFor;
     private Shape.Anchors rolesBase;
