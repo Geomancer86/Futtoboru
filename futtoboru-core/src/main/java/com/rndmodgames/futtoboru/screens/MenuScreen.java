@@ -210,6 +210,8 @@ public class MenuScreen implements Screen {
         // group 2: Settings, Credits
         column.add(item(new VisTextButton(text("settings")), () -> game.changeScreen(Futtoboru.SETTINGS_SCREEN)))
                 .width(width).padBottom(gap).row();
+        column.add(item(new VisTextButton(text("menu_hall")), () -> game.changeScreen(Futtoboru.HALL_SCREEN)))
+                .width(width).padBottom(gap).row();
         column.add(item(new VisTextButton(text("menu_credits")), () -> game.changeScreen(Futtoboru.CREDITS_SCREEN)))
                 .width(width).padBottom(group).row();
 

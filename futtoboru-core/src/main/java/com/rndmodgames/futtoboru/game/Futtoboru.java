@@ -68,6 +68,7 @@ public class Futtoboru extends Game {
     public static final int MATCH_ENGINE_DEBUG_SCREEN    = 4; // retired (E-21m): number reserved, opens Home
     public static final int MATCH_ENGINE_SCREEN          = 5; // retired (E-21m): number reserved, opens Home
     public static final int CREDITS_SCREEN               = 6;
+    public static final int HALL_SCREEN                  = 7; // SUCC-16: the Hall of the game
     
     // New career (U-20f: one wizard screen)
     public static final int NEW_GAME_SCREEN             = 10;
@@ -425,6 +426,10 @@ public class Futtoboru extends Game {
             this.setScreen(new CreditsScreen(this));
             break;
 
+        case HALL_SCREEN:
+            this.setScreen(new com.rndmodgames.futtoboru.screens.HallScreen(this));
+            break;
+
         case MENU_SCREEN:
             awaitAutosave(); // Quit to menu: the running autosave of the game left is finished first (U-06)
             this.setScreen(new MenuScreen(this));
@@ -474,7 +479,7 @@ public class Futtoboru extends Game {
     /** True for the ids {@link #changeScreen(int)} builds a screen for; every other id opens the main menu. */
     public static boolean isLiveScreen(int screen) {
         switch (screen) {
-        case SPLASH_SCREEN: case CREDITS_SCREEN: case MENU_SCREEN: case NEW_GAME_SCREEN:
+        case SPLASH_SCREEN: case CREDITS_SCREEN: case HALL_SCREEN: case MENU_SCREEN: case NEW_GAME_SCREEN:
         case GAME_ADD_PLAYER_SCREEN: case GAME_SCREEN: case SETTINGS_SCREEN:
             return true;
         default:
