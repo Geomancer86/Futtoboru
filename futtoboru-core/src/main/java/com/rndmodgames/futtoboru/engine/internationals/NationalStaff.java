@@ -199,6 +199,19 @@ public final class NationalStaff {
         return s;
     }
 
+    /** @return true when a national side's staff post is held by this man (the free market never offers him to a club) */
+    public static boolean employs(SaveGame game, Long personId) {
+        if (game == null || personId == null) {
+            return false;
+        }
+        for (Slot s : game.getNationalStaff()) {
+            if (personId.equals(s.personId)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** @return the man in a slot, or null */
     public static Person holder(SaveGame game, Slot s) {
         return s == null || s.personId == null ? null : TrainerHiring.personById(game, s.personId);

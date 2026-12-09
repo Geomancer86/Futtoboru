@@ -43,8 +43,6 @@ public class NationalStaffTests extends BaseTest {
     public static GameData sample(String posts) {
         Map<String, String> files = new HashMap<>();
         files.put("core/internationals/posts.json", posts);
-        files.put("core/pack.json", BASE.read("core/pack.json").replace("\"internationals/sides.json\",",
-                "\"internationals/sides.json\", \"internationals/posts.json\","));
         return GameData.load(new GameData.Source() {
             @Override
             public String read(String path) {
@@ -119,6 +117,38 @@ public class NationalStaffTests extends BaseTest {
         assertEquals(20, NationalStaff.sideDays(new SaveGame(), away, 20), "no staff, no cut");
         int cut = NationalStaff.sideDays(game, away, 20);
         assertTrue(cut < 20 && cut >= 10, "the physio and the doctor shorten it: " + cut);
+    }
+
+    @Test
+    void shippedDataGivesA1965NationalPostAHireablePhysioWhomTheMarketNeverOffersAClub() {
+        AwayWindows windows = AwayWindows.of(GameData.loadDefault());
+        LocalDateTime day = LocalDate.of(1965, 9, 1).atTime(9, 0);
+        SaveGame game = new SaveGame();
+        game.setSeed(16L);
+        RandomSource root = RandomSource.seeded(16L);
+        NationalData.Posts row = NationalStaff.row(windows.national(), windows.bodyCountry(), "scotland",
+                day.toLocalDate());
+        assertNotNull(row, "the shipped data has Scotland's staff row for 1965");
+        assertTrue(NationalStaff.openRoles(row).contains("physio"));
+        List<NationalStaff.Candidate> men = NationalStaff.candidates(game, row, "scotland", "physio", 0, day, root);
+        assertFalse(men.isEmpty(), "a hireable physio");
+        Long hired = men.get(0).id();
+        assertEquals(NationalStaff.Result.HIRED, NationalStaff.hire(game, row, "scotland", "physio", 0, hired, day));
+        assertTrue(NationalStaff.employs(game, hired));
+
+        // a club's free-market draw never returns the man the Association pays
+        com.rndmodgames.futtoboru.data.Club club = new com.rndmodgames.futtoboru.data.Club("Some Club");
+        club.setId(100L);
+        club.setCountry(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryByDataId("scotland"));
+        game.addClub(club);
+        for (int d = 0; d < 40; d++) {
+            LocalDateTime when = day.plusDays(d + 1L);
+            com.rndmodgames.futtoboru.data.jobs.TrainerSearch s = com.rndmodgames.futtoboru.engine.jobs.TrainerHiring
+                    .shortlistNow(game, club, com.rndmodgames.futtoboru.data.Profession.PHYSIO, when, root);
+            assertNotNull(s);
+            assertFalse(s.getApplicants().contains(hired), "day " + d);
+            game.getTrainerSearches().clear();
+        }
     }
 
     @Test

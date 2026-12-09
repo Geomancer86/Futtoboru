@@ -468,7 +468,8 @@ public final class TrainerHiring {
         for (Person p : game.getAllPersons()) {
             if (p != null && p != owner && p.getId() != null && p.getCurrentClubId() == null
                     && p.getPrimaryProfession() != null && post.getId().equals(p.getPrimaryProfession().getId())
-                    && !hasDismissed(game, club, p.getId())) {
+                    && !hasDismissed(game, club, p.getId())
+                    && !com.rndmodgames.futtoboru.engine.internationals.NationalStaff.employs(game, p.getId())) { // NAT-16
                 pool.add(p);
             }
         }
