@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2001-02,1,river-plate-buenos-aires,19,13,4,2,39,13,43,printed note: Clausura Champions,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,2,gimnasia-y-esgrima-la-plata,19,11,4,4,33,23,37,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,3,boca-juniors,19,10,5,4,25,17,35,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,4,club-atletico-huracan,19,9,3,7,27,24,30,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,5,banfield-athletic-club,19,8,6,5,21,19,30,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,6,racing-club-avellaneda,19,8,5,6,19,17,29,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,7,newells-old-boys,19,8,4,7,26,25,28,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,8,estudiantes-la-plata,19,7,6,6,34,27,27,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,9,velez-sarsfield,19,7,5,7,27,20,26,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,10,club-atletico-lanus,19,6,8,5,20,18,26,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,11,san-lorenzo-de-almagro,19,6,8,5,24,23,26,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,12,colon-santa-fe,19,6,6,7,24,23,24,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,13,nueva-chicago,19,6,6,7,16,21,24,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,14,chacarita-juniors,19,4,9,6,23,24,21,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,15,club-atletico-union-santa-fe,19,5,6,8,20,27,21,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,16,rosario-central,19,5,5,9,20,26,20,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,17,argentinos-juniors,19,5,5,9,20,32,20,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,18,club-atletico-belgrano,19,5,3,11,16,24,18,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,19,talleres-cordoba,19,5,2,12,14,31,17,,SRC:https://www.rsssf.org/tablesa/arg02.html
+2001-02,20,club-atletico-independiente,19,3,6,10,14,28,15,,SRC:https://www.rsssf.org/tablesa/arg02.html

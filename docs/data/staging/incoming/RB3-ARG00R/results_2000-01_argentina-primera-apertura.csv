@@ -1,0 +1,191 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2000-07-28,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,1,"scorers as printed: Franco (2), Abreu"
+2000-07-29,talleres-cordoba,racing-club-avellaneda,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,1,"scorers as printed: Roth, Gigena (2, 1 pen)"
+2000-07-30,velez-sarsfield,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,1,scorers as printed: D. Husain
+2000-07-30,colon-santa-fe,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,1,scorers as printed: Gorostidi - Morquio
+2000-07-30,estudiantes-la-plata,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,1,scorers as printed: Lombardi (o.g) - Cardetti
+2000-07-30,boca-juniors,argentinos-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,1,"scorers as printed: Giménez, Bermúdez, Barijho, Palermo"
+2000-07-31,chacarita-juniors,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,1,
+2000-08-12,club-atletico-independiente,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,1,
+2000-08-12,club-atletico-los-andes,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,1,scorers as printed: Monje - Fuentes
+2000-08-13,rosario-central,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,1,scorers as printed: Sánchez - Coria
+2000-08-04,club-atletico-huracan,rosario-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,2,"scorers as printed: Soto, Morquio, Casas - Pierucci"
+2000-08-05,club-atletico-belgrano,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,2,scorers as printed: Artime (pen) - Astudillo
+2000-08-05,club-atletico-union-santa-fe,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,2,scorers as printed: Silvera - Barijho (2)
+2000-08-06,club-atletico-lanus,colon-santa-fe,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,2,"scorers as printed: Graf (2, 1 pen)"
+2000-08-06,river-plate-buenos-aires,velez-sarsfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,2,"scorers as printed: Zapata, Cardetti - F. Domínguez"
+2000-08-06,gimnasia-y-esgrima-la-plata,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,2,"scorers as printed: Fernández, Adinolfi"
+2000-08-06,newells-old-boys,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,2,scorers as printed: Cobelli
+2000-08-06,racing-club-avellaneda,club-atletico-los-andes,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,2,"scorers as printed: Estévez - V. López, Monje"
+2000-08-06,club-almagro,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,2,scorers as printed: Sinisterra - Martínez
+2000-08-07,argentinos-juniors,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,2,scorers as printed: Insúa - Agoglia
+2000-08-12,boca-juniors,gimnasia-y-esgrima-la-plata,3,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,3,"scorers as printed: Palermo (2), Riquelme - Pereyra (2, 1 pen), Sava"
+2000-08-18,estudiantes-la-plata,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,3,
+2000-08-19,colon-santa-fe,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,3,"scorers as printed: Morales Santos (pen) - Saviola, Ángel"
+2000-08-20,chacarita-juniors,newells-old-boys,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,3,"scorers as printed: Guiñazú, Real"
+2000-08-20,argentinos-juniors,club-atletico-union-santa-fe,4,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,3,"scorers as printed: Insúa, Schiavi, Bustos, Yaqué"
+2000-08-20,rosario-central,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,3,scorers as printed: Maceratesi - Klimowicz
+2000-08-20,club-atletico-independiente,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,3,"scorers as printed: R. Graieb, Soto"
+2000-08-20,club-atletico-los-andes,club-atletico-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,3,"scorers as printed: Monje, Levato - Torres, Artime"
+2000-08-20,san-lorenzo-de-almagro,racing-club-avellaneda,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,3,"scorers as printed: Romeo, Abreu (2, 1 pen) - Chatruc"
+2000-08-21,talleres-cordoba,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,3,scorers as printed: Albornos
+2000-08-25,velez-sarsfield,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,4,scorers as printed: Chilavert (pen) - Graf
+2000-08-26,newells-old-boys,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,4,"scorers as printed: Cejas (pen) - Riquelme (pen), Ibarra, Palermo"
+2000-08-27,club-atletico-lanus,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,4,"scorers as printed: Zubeldía, J. Fernández - Estigarribia"
+2000-08-27,club-atletico-union-santa-fe,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,4,scorers as printed: Farías
+2000-08-27,racing-club-avellaneda,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,4,
+2000-08-27,club-atletico-belgrano,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,4,scorers as printed: Erviti
+2000-08-27,club-almagro,club-atletico-los-andes,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,4,"scorers as printed: Aragón, Coria - Maggiolo, Levato"
+2000-08-27,club-atletico-huracan,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,4,scorers as printed: Astudillo - Moner
+2000-08-27,river-plate-buenos-aires,rosario-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,4,"scorers as printed: Saviola, Placente, Ángel (2) - Maceratesi (pen)"
+2000-08-28,gimnasia-y-esgrima-la-plata,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,4,scorers as printed: Enría - Yaqué
+2000-09-05,argentinos-juniors,newells-old-boys,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,5,scorers as printed: Gigena
+2000-09-05,talleres-cordoba,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,5,"scorers as printed: Unali, Garay, Rueda"
+2000-09-05,club-atletico-los-andes,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,5,scorers as printed: Caiafa
+2000-09-05,san-lorenzo-de-almagro,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,5,"scorers as printed: Romeo, Abreu"
+2000-09-06,chacarita-juniors,club-atletico-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,5,"scorers as printed: Adippe, Rosasda - Lujambio, L. Torres"
+2000-09-06,boca-juniors,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,5,scorers as printed: Gvo. Barros Schelotto - Neira
+2000-09-06,rosario-central,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,5,"scorers as printed: Canals (pen), Sánchez - Müller (2)"
+2000-09-06,club-atletico-independiente,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,5,scorers as printed: Ángel
+2000-09-06,club-atletico-union-santa-fe,gimnasia-y-esgrima-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,5,"scorers as printed: Pereyra, Sava"
+2000-09-06,estudiantes-la-plata,colon-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,5,"scorers as printed: Farías, Azconzábal"
+2000-09-09,club-atletico-belgrano,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,6,"scorers as printed: Battaglia (o.g) - Palermo, Gvo. Barros Schelotto, Delgado"
+2000-09-10,club-atletico-lanus,club-atletico-los-andes,6,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,6,"scorers as printed: Capria (2, 1 pen), A. López, J. Fernández, Klimowicz (2)"
+2000-09-10,river-plate-buenos-aires,talleres-cordoba,4,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,6,"scorers as printed: Ángel (2), Ortega, Cardetti"
+2000-09-10,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,6,"scorers as printed: Messera, Pereyra (pen), Sava - Azconzábal, Osorio"
+2000-09-10,club-atletico-huracan,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,6,"scorers as printed: Morquio, Gabrich - Romeo"
+2000-09-10,newells-old-boys,club-atletico-union-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,6,
+2000-09-10,velez-sarsfield,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,6,scorers as printed: D. Husain - Rambert
+2000-09-11,colon-santa-fe,rosario-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,6,scorers as printed: Biaggio
+2000-09-11,club-almagro,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,6,scorers as printed: Moreno (pen)
+2000-10-06,racing-club-avellaneda,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,6,"first part 2000-09-08 (printed as its own line): abandoned 0-0 at 47' because of rain. To be continued next Oct 6; stored once under the date of the continuation, final score as printed there; printed: remaining 43'"
+2000-09-15,club-atletico-union-santa-fe,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,7,scorers as printed: Tilger (2)
+2000-09-16,talleres-cordoba,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,7,scorers as printed: Franco
+2000-09-17,chacarita-juniors,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,7,"scorers as printed: Carrario - Gabrich, Morquio (pen)"
+2000-09-17,boca-juniors,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,7,"scorers as printed: Palermo (pen), Delgado"
+2000-09-17,argentinos-juniors,club-atletico-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,7,scorers as printed: Bustos - Mugnani
+2000-09-17,gimnasia-y-esgrima-la-plata,newells-old-boys,4,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,7,"scorers as printed: Pereyra (pen), Sava (2), Messera - Gigena, Manso, Vojvoda"
+2000-09-17,club-atletico-independiente,colon-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,7,"scorers as printed: Garnero (pen), Forlán - Graf"
+2000-09-17,san-lorenzo-de-almagro,club-atletico-lanus,4,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,7,"scorers as printed: Abreu (2, 1 pen), Romeo (2) - Klimowicz (2)"
+2000-09-17,club-atletico-los-andes,river-plate-buenos-aires,0,4,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,7,"scorers as printed: Trotta (pen), Ángel, Aimar, Gancedo"
+2000-09-18,rosario-central,estudiantes-la-plata,2,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,7,"scorers as printed: Vespa, Maceratesi - Farías (3, 2 pen)"
+2000-09-22,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,8,"scorers as printed: Sava, F. Fernández"
+2000-09-23,rosario-central,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,8,scorers as printed: E. González - Cambiasso
+2000-09-24,club-atletico-lanus,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,8,scorers as printed: Furios
+2000-09-24,club-atletico-huracan,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,8,scorers as printed: Palermo
+2000-09-24,velez-sarsfield,club-atletico-los-andes,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,8,"scorers as printed: Chilavert, D. Husain, Müller - Maggiolo"
+2000-09-24,colon-santa-fe,talleres-cordoba,4,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,8,"scorers as printed: Graf, Valencia, Morant, Biaggio - Albornos, Rueda"
+2000-09-24,river-plate-buenos-aires,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,8,"scorers as printed: Saviola, Ángel - Franco (2)"
+2000-09-25,club-almagro,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,8,
+2000-09-25,club-atletico-belgrano,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,8,scorers as printed: Torres - Tilger
+2000-11-14,estudiantes-la-plata,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,8,"first part 2000-09-24 (printed as its own line): abandoned 0-0 at 41' because a clamour bomb was dropped into the playground; stored once under the date of the continuation, final score as printed there"
+2000-09-29,boca-juniors,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,9,"scorers as printed: Delgado, Serna, Palermo - Klimowicz, Capria"
+2000-09-30,newells-old-boys,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,9,scorers as printed: Real - Lux
+2000-10-01,chacarita-juniors,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,9,scorers as printed: Moreno
+2000-10-01,argentinos-juniors,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,9,scorers as printed: Insúa - Juárez
+2000-10-01,club-atletico-union-santa-fe,club-almagro,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,9,"scorers as printed: Ríos (2), M. Donnett"
+2000-10-01,gimnasia-y-esgrima-la-plata,club-atletico-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,9,"scorers as printed: M. Gómez, Sava - Artime, Mignaini"
+2000-10-01,club-atletico-independiente,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,9,scorers as printed: Pompei
+2000-10-01,talleres-cordoba,rosario-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,9,"scorers as printed: Astudillo, Rueda"
+2000-10-01,san-lorenzo-de-almagro,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,9,scorers as printed: Morigi
+2000-10-02,club-atletico-los-andes,colon-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,9,scorers as printed: Gigena
+2000-10-13,club-atletico-independiente,talleres-cordoba,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,10,"scorers as printed: Forlán - Rueda, Monrroy"
+2000-10-14,club-atletico-huracan,club-atletico-union-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,10,scorers as printed: Tilger
+2000-10-14,colon-santa-fe,san-lorenzo-de-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,10,"scorers as printed: Graf, Delgado (pen), Morant - Romeo, Romagnoli"
+2000-10-15,velez-sarsfield,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,10,scorers as printed: Castillo
+2000-10-15,estudiantes-la-plata,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,10,scorers as printed: Farías (pen) - Neira
+2000-10-15,rosario-central,club-atletico-los-andes,6,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,10,"scorers as printed: Cáceres (3), Vespa (2), Maceratesi (pen) - D. Díaz (o.g), V. López (pen)"
+2000-10-15,club-atletico-belgrano,newells-old-boys,5,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,10,"scorers as printed: Liendo (2), Artime (pen), Lujambio, Mugnaini - Quintana"
+2000-10-15,river-plate-buenos-aires,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,10,scorers as printed: Saviola - Palermo
+2000-10-16,club-almagro,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,10,scorers as printed: Pereyra (pen)
+2000-10-16,club-atletico-lanus,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,10,scorers as printed: Capria (pen) - Zermattén
+2000-10-20,racing-club-avellaneda,club-atletico-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,11,
+2000-10-22,chacarita-juniors,colon-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,11,"scorers as printed: 2-1? | Carrario (2), Moreno (pen) - Biaggio"
+2000-10-22,argentinos-juniors,river-plate-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,11,"scorers as printed: Pena, Schiavi (pen) - Trotta, Placente"
+2000-10-22,club-atletico-union-santa-fe,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,11,
+2000-10-22,gimnasia-y-esgrima-la-plata,club-atletico-huracan,4,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,11,"scorers as printed: M. Gómez, Pereyra (pen), Messera, Sava - Morquio (pen), Padra, Soto"
+2000-10-22,talleres-cordoba,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,11,printed: Rueda (3)
+2000-10-22,club-atletico-los-andes,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,11,scorers as printed: Troyanski - Forlán (2)
+2000-10-22,san-lorenzo-de-almagro,rosario-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,11,"scorers as printed: Portocarrero, Romagnoli, Abreu, Franco - E. González"
+2000-10-22,boca-juniors,velez-sarsfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,11,"scorers as printed: Delgado, Riquelme (2) - D. Husain"
+2000-10-23,newells-old-boys,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,11,scorers as printed: Gigena - Coria
+2000-10-27,river-plate-buenos-aires,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,12,scorers as printed: Saviola - Tilger
+2000-10-28,club-atletico-huracan,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,12,"printed: Morquio (pen), Padra)"
+2000-10-28,rosario-central,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,12,scorers as printed: Vespa
+2000-10-29,club-atletico-lanus,gimnasia-y-esgrima-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,12,"scorers as printed: Capria - Enría, Pereyra (pen), Sava"
+2000-10-29,talleres-cordoba,club-atletico-los-andes,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,12,"scorers as printed: Alaniz, Cuenca (pen) - Marchesini"
+2000-10-29,club-almagro,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,12,"scorers as printed: Bastía, Chatruc"
+2000-10-29,velez-sarsfield,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,12,scorers as printed: Castillo
+2000-10-29,colon-santa-fe,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,12,
+2000-10-29,club-atletico-independiente,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,12,"scorers as printed: Milito - Rivarola, Quinteros"
+2000-10-30,estudiantes-la-plata,club-atletico-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,12,scorers as printed: Farías (2)
+2000-11-03,san-lorenzo-de-almagro,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,13,scorers as printed: Quinteros - Garay
+2000-11-04,club-atletico-union-santa-fe,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,13,scorers as printed: Parmiggiani - Morigi
+2000-11-05,chacarita-juniors,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,13,"scorers as printed: Latorre, Carrario - Vouso"
+2000-11-05,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,13,"scorers as printed: Pereyra (2, 2 pen) - Cardetti, Saviola"
+2000-11-05,newells-old-boys,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,13,scorers as printed: Fuentes
+2000-11-05,racing-club-avellaneda,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,13,"scorers as printed: Canobbio, Saralegui - Morquio, Soto"
+2000-11-05,club-atletico-belgrano,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,13,scorers as printed: Artime
+2000-11-05,club-atletico-los-andes,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,13,scorers as printed: V. López
+2000-11-05,boca-juniors,rosario-central,3,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,13,"scorers as printed: Delgado, Palermo, Gmo. B. Schelotto (pen) - Cáceres (2), Díaz"
+2000-11-06,argentinos-juniors,colon-santa-fe,0,4,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,13,"scorers as printed: Medero, Gigena, Pérez, Gorostidi"
+2000-11-10,club-atletico-los-andes,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,14,scorers as printed: Ameli
+2000-11-11,velez-sarsfield,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,14,"scorers as printed: Óbolo, F. Domínguez, Pellegrino - Ocampos"
+2000-11-11,colon-santa-fe,club-atletico-union-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,14,"scorers as printed: Delgado, Gigena - Ríos, Tilger"
+2000-11-11,estudiantes-la-plata,club-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,14,"scorers as printed: Cardozo, Farías (pen), Galetti - Prátola (o.g), Demus"
+2000-11-11,rosario-central,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,14,scorers as printed: Maceratesi
+2000-11-11,talleres-cordoba,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,14,scorers as printed: Astudillo (2) - Carrario
+2000-12-06,club-atletico-lanus,racing-club-avellaneda,4,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,14,"first part 2000-11-11 (printed as its own line): abandoned 2-0 at 45' because of rain; first part scorers as printed: A. López, Zanetti (o.g); stored once under the date of the continuation, final score as printed there; printed: Remaining 45'; scorers as printed: A. López(2), Zanetti (o.g), Klimowicz (pen) - Cannobio, Zanetti"
+2000-12-06,river-plate-buenos-aires,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,14,"first part 2000-11-11 (printed as its own line): abandoned 1-0 at 31' because of rain; first part scorers as printed: Ortega; stored once under the date of the continuation, final score as printed there; printed: Remaining 59'; scorers as printed: Ortega, Coudet"
+2000-12-06,club-atletico-huracan,club-atletico-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,14,"first part 2000-11-11 (printed as its own line): abandoned 1-0 at 45' because of rain; first part scorers as printed: Lobos; stored once under the date of the continuation, final score as printed there; printed: Remaining 45'; scorers as printed: Lobos, Soto - Mugnaini"
+2000-12-06,club-atletico-independiente,boca-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,14,"scorers as printed: Forlán (2), Guerrero"
+2000-11-17,argentinos-juniors,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,15,scorers as printed: Vuoso
+2000-11-18,newells-old-boys,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,15,scorers as printed: Cobelli - S. Zárate
+2000-11-19,chacarita-juniors,club-atletico-los-andes,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,15,"scorers as printed: Carrario, Moreno (2, 1 pen) - Marzo, Denis"
+2000-11-19,boca-juniors,talleres-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,15,"scorers as printed: Riquelme, Delgado"
+2000-11-19,club-atletico-union-santa-fe,rosario-central,3,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,15,"scorers as printed: Silvera, Tilger, Ríos"
+2000-11-19,gimnasia-y-esgrima-la-plata,colon-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,15,scorers as printed: M. Gómez
+2000-11-19,club-almagro,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,15,"scorers as printed: Couceiro, Carranza (o.g)"
+2000-11-19,san-lorenzo-de-almagro,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,15,scorers as printed: Franco - Osorio
+2000-11-19,racing-club-avellaneda,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,15,scorers as printed: Tambussi (o.g)
+2000-11-20,club-atletico-belgrano,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,15,scorers as printed: Klimowicz
+2000-10-07,club-atletico-los-andes,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,16,scorers as printed: Barijho
+2000-11-25,colon-santa-fe,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,16,scorers as printed: Gorostidi - Saldaña
+2000-11-25,estudiantes-la-plata,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,16,scorers as printed: Farías - L. González
+2000-11-26,river-plate-buenos-aires,club-atletico-belgrano,4,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,16,"scorers as printed: Ángel (2), Trotta (pen), Saviola - Artime, Torres (pen)"
+2000-11-26,rosario-central,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,16,scorers as printed: Cáceres (2)
+2000-11-26,club-atletico-independiente,club-atletico-union-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,16,"scorers as printed: Vitali, Forlán, Vuoso - Tilger (pen)"
+2000-11-26,talleres-cordoba,argentinos-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,16,"scorers as printed: Rueda (2), Astudillo - Zermattén"
+2000-11-26,san-lorenzo-de-almagro,chacarita-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,16,"scorers as printed: Romagnoli, Romeo (3)"
+2000-11-26,velez-sarsfield,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,16,scorers as printed: F. Domínguez - M. García
+2000-11-27,club-atletico-lanus,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,16,scorers as printed: Klimowicz - Couceiro
+2000-12-01,racing-club-avellaneda,colon-santa-fe,0,4,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,17,"scorers as printed: Medero (2), Castagno Suárez, Morales Santos"
+2000-12-02,club-atletico-union-santa-fe,talleres-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,17,"scorers as printed: Tilger (pen), Ortiz, Castillo - Rueda"
+2000-12-02,gimnasia-y-esgrima-la-plata,club-atletico-independiente,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,17,"scorers as printed: Sava, Messera, M. Gómez - Forlán, Páez"
+2000-12-02,club-atletico-belgrano,velez-sarsfield,0,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,17,"scorers as printed: Müller (2), Castillo"
+2000-12-03,chacarita-juniors,estudiantes-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,17,scorers as printed: Galletti (3)
+2000-12-03,newells-old-boys,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,17,
+2000-12-03,club-almagro,river-plate-buenos-aires,4,5,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,17,"scorers as printed: Bevacqua (2), Couceiro, Rivero - Ángel (2), Aimar, Coudet, Saviola"
+2000-12-03,club-atletico-huracan,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,17,
+2000-12-03,boca-juniors,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,17,scorers as printed: Palermo
+2000-12-04,argentinos-juniors,club-atletico-los-andes,5,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,17,"scorers as printed: Yaqué, Insúa (2), Monzón, Schiavi (pen) - G. Denis, Marzo"
+2000-12-08,velez-sarsfield,club-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,18,"scorers as printed: E. Domínguez (pen), Castillo - Maciel, Bevacqua, Aragón"
+2000-12-09,talleres-cordoba,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,18,"scorers as printed: Cuenca (pen), Rueda"
+2000-12-09,rosario-central,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,18,scorers as printed: Arriola
+2000-12-10,chacarita-juniors,boca-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,18,"scorers as printed: Carrario, Moreno - Bermúdez"
+2000-12-10,estudiantes-la-plata,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,18,
+2000-12-10,club-atletico-independiente,newells-old-boys,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,18,"scorers as printed: Eluchans, Forlán - Cobelli, Bernardi"
+2000-12-10,club-atletico-los-andes,club-atletico-union-santa-fe,3,4,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,18,"scorers as printed: Marzo (3) - Silvera (2), Tilger, Zapata"
+2000-12-10,san-lorenzo-de-almagro,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,18,"scorers as printed: Franco, Romeo - Yaqué"
+2000-12-10,river-plate-buenos-aires,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,18,scorers as printed: Saviola - Soto
+2000-12-11,colon-santa-fe,club-atletico-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,18,"scorers as printed: Delgado - Mugnaini, Torres (pen)"
+2000-12-15,club-atletico-union-santa-fe,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,19,
+2000-12-16,racing-club-avellaneda,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,19,"printed as an abandoned match (the printed line has ""abd"" in place of a score), score taken from the printed comment and kept because the page prints it as allowed to stand; printed: abandoned 0-2 at 81' because of incidents; printed: score allowed to stand; scorers as printed: Cambiasso, Vuoso"
+2000-12-16,club-atletico-belgrano,rosario-central,1,4,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,19,"scorers as printed: Mugnaini - Maceratesi, E. González, Arias, Erroz"
+2000-12-16,club-atletico-huracan,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,19,"scorers as printed: Lobos, Chaparro - Morquio (o.g), Candelo (pen)"
+2000-12-17,argentinos-juniors,chacarita-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,19,"scorers as printed: Moreno, Carrario"
+2000-12-17,club-atletico-lanus,river-plate-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,19,"scorers as printed: A. López (2, 2 pen), Sarría - Ángel, H. Díaz"
+2000-12-17,boca-juniors,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,19,scorers as printed: Arce
+2000-12-17,gimnasia-y-esgrima-la-plata,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,19,"scorers as printed: M. Gómez, Pautasso"
+2000-12-17,newells-old-boys,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,19,scorers as printed: Quintana
+2000-12-18,club-almagro,colon-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg01.html,,apertura,19,"scorers as printed: Stalteri, Rivero - Graf"

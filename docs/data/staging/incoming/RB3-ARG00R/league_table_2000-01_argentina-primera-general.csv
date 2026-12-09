@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2000-01,1,san-lorenzo-de-almagro,38,25,6,7,76,35,81,"printed marker [1]: Qualified to ""Copa Mercosur 2000""; printed marker [2]: Qualified to ""Copa Libertadores 2001""",SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,2,river-plate-buenos-aires,38,23,9,6,89,51,78,"printed marker [1]: Qualified to ""Copa Mercosur 2000""; printed marker [2]: Qualified to ""Copa Libertadores 2001""",SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,3,boca-juniors,38,20,11,7,64,45,71,"printed marker [1]: Qualified to ""Copa Mercosur 2000""; printed marker [2]: Qualified to ""Copa Libertadores 2001""",SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,4,talleres-cordoba,38,18,7,13,54,44,61,"printed marker [1]: Qualified to ""Copa Mercosur 2000""; printed marker [2]: Qualified to ""Copa Libertadores 2001""",SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,5,velez-sarsfield,38,14,14,10,51,44,56,"printed marker [1]: Qualified to ""Copa Mercosur 2000""; printed marker [2]: Qualified to ""Copa Libertadores 2001""",SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,6,estudiantes-la-plata,38,14,14,10,45,41,56,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,7,chacarita-juniors,38,16,8,14,40,49,56,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,8,club-atletico-huracan,38,14,13,11,54,49,55,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,9,gimnasia-y-esgrima-la-plata,38,15,10,13,58,57,55,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,10,colon-santa-fe,38,13,10,15,51,50,49,"check: Apertura + Clausura staged rows give 38/13/10/15/50/50/49 (played/won/drawn/lost/gf/ga/points), printed 38/13/10/15/51/50/49",SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,11,newells-old-boys,38,12,12,14,45,50,48,"check: Apertura + Clausura staged rows give 38/12/12/14/45/51/48 (played/won/drawn/lost/gf/ga/points), printed 38/12/12/14/45/50/48",SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,12,club-atletico-union-santa-fe,38,11,13,14,55,57,46,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,13,club-atletico-lanus,38,11,10,17,53,56,43,"check: Apertura + Clausura staged rows give 38/11/10/17/52/56/43 (played/won/drawn/lost/gf/ga/points), printed 38/11/10/17/53/56/43",SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,14,argentinos-juniors,38,10,13,15,45,50,43,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,15,club-atletico-independiente,38,11,9,18,42,44,42,"printed marker [1]: Qualified to ""Copa Mercosur 2000""",SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,16,rosario-central,38,10,11,17,52,69,41,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,17,racing-club-avellaneda,38,8,16,14,33,50,40,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,18,club-almagro,38,9,12,17,45,58,39,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,19,club-atletico-belgrano,38,8,13,17,40,57,37,,SRC:https://www.rsssf.org/tablesa/arg01.html
+2000-01,20,club-atletico-los-andes,38,8,9,21,45,78,30,printed marker [*]: 3 points deducted,SRC:https://www.rsssf.org/tablesa/arg01.html

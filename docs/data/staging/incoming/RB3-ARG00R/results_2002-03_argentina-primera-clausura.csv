@@ -1,0 +1,191 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2003-02-14,racing-club-avellaneda,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,1,scorers as printed: Lobos (o.g)
+2003-02-15,colon-santa-fe,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,1,scorers as printed: Píccoli - Carignano
+2003-02-15,banfield-athletic-club,club-atletico-union-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,1,"scorers as printed: Moreno y Fabianesi (2) - Leguizamón, Weisheim"
+2003-02-15,club-atletico-olimpo,arsenal-de-sarandi,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,1,scorers as printed: Domínguez - Piersimone
+2003-02-15,san-lorenzo-de-almagro,rosario-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,1,"scorers as printed: Saja (pen), Michelini - Figueroa, Carbonari"
+2003-02-16,newells-old-boys,river-plate-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,1,"scorers as printed: ?????, Marino - Fuertes, Ameli"
+2003-02-16,gimnasia-y-esgrima-la-plata,talleres-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,1,scorers as printed: González - Enría
+2003-02-16,boca-juniors,nueva-chicago,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,1,"scorers as printed: González, Donnet"
+2003-02-16,velez-sarsfield,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,1,scorers as printed: Nanni (pen)
+2003-02-16,club-atletico-lanus,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,1,scorers as printed: Moreno (pen)
+2003-02-21,club-atletico-independiente,gimnasia-y-esgrima-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,2,"scorers as printed: Sosa, San Esteban (pen), Enría"
+2003-02-22,talleres-cordoba,club-atletico-olimpo,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,2,"scorers as printed: Castillo, Laspada"
+2003-02-22,club-atletico-huracan,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,2,scorers as printed: López Rojas - Rosales
+2003-02-22,rosario-central,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,2,scorers as printed: Ferrari (2)
+2003-02-22,arsenal-de-sarandi,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,2,scorers as printed: Milito
+2003-02-22,nueva-chicago,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,2,"scorers as printed: Tilger, Argüello (pen) - Michelini, G. Rodríguez"
+2003-02-22,estudiantes-la-plata,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,2,scorers as printed: Farías (2)
+2003-02-22,chacarita-juniors,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,2,
+2003-02-22,river-plate-buenos-aires,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,2,scorers as printed: Nanni
+2003-02-22,club-atletico-union-santa-fe,boca-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,2,scorers as printed: Islas (2)
+2003-03-01,san-lorenzo-de-almagro,club-atletico-union-santa-fe,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,3,"scorers as printed: Islas, Leguizamón"
+2003-03-02,velez-sarsfield,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,3,"scorers as printed: Nanni, Gutiérrez"
+2003-03-02,club-atletico-olimpo,club-atletico-independiente,3,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,3,"scorers as printed: Carrario, González, E. Domínguez"
+2003-03-03,newells-old-boys,arsenal-de-sarandi,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,3,"scorers as printed: Silvani (pen), Ponzio"
+2003-03-03,chacarita-juniors,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,3,scorers as printed: Pompei
+2003-03-03,gimnasia-y-esgrima-la-plata,rosario-central,0,4,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,3,"scorers as printed: Delgado, Figueroa (3)"
+2003-03-03,club-atletico-lanus,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,3,"scorers as printed: Mannara - Poli, Argüello"
+2003-03-03,racing-club-avellaneda,talleres-cordoba,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,3,"scorers as printed: Milito, Rueda"
+2003-03-03,boca-juniors,banfield-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,3,"scorers as printed: Barros Schelotto (2, 1 pen), Moreno - Bilos"
+2003-03-03,colon-santa-fe,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,3,"scorers as printed: Cavenaghi, González"
+2003-03-07,club-atletico-huracan,colon-santa-fe,2,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,4,"scorers as printed: Cabrol (pen), Villa - Blanco, Martínez, Belloso"
+2003-03-08,arsenal-de-sarandi,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,4,scorers as printed: S. González
+2003-03-08,banfield-athletic-club,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,4,scorers as printed: Sanguinetti - Chatruc
+2003-03-08,rosario-central,club-atletico-olimpo,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,4,"scorers as printed: Delgado, Aguirre (o.g) - Castillo"
+2003-03-09,club-atletico-union-santa-fe,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,4,scorers as printed: Mosset - Risso
+2003-03-09,talleres-cordoba,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,4,scorers as printed: Gandolfi
+2003-03-09,nueva-chicago,gimnasia-y-esgrima-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,4,"scorers as printed: Serrano, Amaya, Carreño (2) - Sanguinetti"
+2003-03-09,river-plate-buenos-aires,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,4,"scorers as printed: C. Husain, Ameli - Pena (pen)"
+2003-03-09,club-atletico-independiente,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,4,scorers as printed: Silvera - D. Milito
+2003-03-09,estudiantes-la-plata,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,4,"scorers as printed: Angelleri (o.g), Villarreal"
+2003-03-14,velez-sarsfield,talleres-cordoba,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,5,
+2003-03-15,chacarita-juniors,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,5,"scorers as printed: Delgado (2), Astudillo"
+2003-03-15,gimnasia-y-esgrima-la-plata,club-atletico-union-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,5,"scorers as printed: González, Turienzo - Nto. Fernández"
+2003-03-15,newells-old-boys,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,5,"scorers as printed: Domizi, Rosales - S. Domínguez (o.g), Pusineri"
+2003-03-16,club-atletico-lanus,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,5,scorers as printed: Rodríguez
+2003-03-16,club-atletico-olimpo,nueva-chicago,0,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,5,"scorers as printed: Carreño, Tilger, Santana"
+2003-03-16,racing-club-avellaneda,rosario-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,5,"scorers as printed: Mirosevic, González - Delgado (2)"
+2003-03-16,san-lorenzo-de-almagro,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,5,"scorers as printed: Luna - Villarreal, Rodríguez"
+2003-03-16,colon-santa-fe,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,5,
+2003-03-16,river-plate-buenos-aires,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,5,scorers as printed: D. Husain
+2003-03-21,estudiantes-la-plata,san-lorenzo-de-almagro,4,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,6,"scorers as printed: Paredes (o.g), Aquino, Maggiolo, Farías - Saja (pen)"
+2003-03-22,banfield-athletic-club,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,6,scorers as printed: ChoyGonzález
+2003-03-22,rosario-central,newells-old-boys,3,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,6,"scorers as printed: Figueroa, Messera, Delgado"
+2003-03-22,nueva-chicago,racing-club-avellaneda,0,5,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,6,"scorers as printed: M. González, Rueda (2), Milito, Amarilla"
+2003-03-23,boca-juniors,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,6,"scorers as printed: Tévez, Donnet, E. González - Moreno"
+2003-03-23,arsenal-de-sarandi,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,6,
+2003-03-23,talleres-cordoba,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,6,
+2003-03-23,club-atletico-independiente,velez-sarsfield,1,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,6,"scorers as printed: Insúa (pen) - Nanni (2), Bardaro"
+2003-03-23,club-atletico-union-santa-fe,club-atletico-olimpo,1,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,6,"scorers as printed: Giménez - Castillo, Laspada (pen)"
+2003-03-23,club-atletico-huracan,river-plate-buenos-aires,0,6,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,6,"scorers as printed: Cavenaghi (2), D. Husain, Fuertes, D'Alessandro, Barrado"
+2003-03-28,colon-santa-fe,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,7,scorers as printed: Carignano - Pusineri
+2003-03-29,club-atletico-huracan,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,7,scorers as printed: Cabrol (pen) - Farías
+2003-03-29,chacarita-juniors,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,7,"scorers as printed: Díaz, Cella Ruggeri - Real"
+2003-03-29,newells-old-boys,nueva-chicago,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,7,scorers as printed: Rosales (2) - Ceballos (2)
+2003-03-29,club-atletico-lanus,san-lorenzo-de-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,7,"scorers as printed: Galván, Díaz - Acosta (2), Astudillo"
+2003-03-30,racing-club-avellaneda,club-atletico-union-santa-fe,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,7,scorers as printed: Islas (2)
+2003-03-30,velez-sarsfield,rosario-central,5,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,7,"scorers as printed: Nanni (2, 1 pen), Sena, Gracián, Valdemarín - Carbonari (pen), Figueroa"
+2003-03-30,club-atletico-olimpo,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,7,scorers as printed: Castillo (2)
+2003-03-30,gimnasia-y-esgrima-la-plata,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,7,"scorers as printed: Ibarra (pen), Tévez"
+2003-03-30,river-plate-buenos-aires,arsenal-de-sarandi,3,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,7,"scorers as printed: Cavenaghi (2), D'Alessandro (pen) - S. González (pen)"
+2003-04-04,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,8,scorers as printed: Paredes - Morel Rodríguez (o.g)
+2003-04-04,banfield-athletic-club,racing-club-avellaneda,2,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,8,"scorers as printed: Cervera, Jiménez - Orozco, Rueda, Milito"
+2003-04-05,rosario-central,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,8,scorers as printed: Carbonari (pen) - Toresani
+2003-04-05,club-atletico-independiente,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,8,scorers as printed: Pusineri
+2003-04-06,talleres-cordoba,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,8,"scorers as printed: Real (pen) - Pereyra, Coudet, D'Alessandro"
+2003-04-06,club-atletico-union-santa-fe,newells-old-boys,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,8,"scorers as printed: Grabinski, Adinolfi"
+2003-04-06,arsenal-de-sarandi,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,8,
+2003-04-06,nueva-chicago,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,8,scorers as printed: Gracián
+2003-04-06,estudiantes-la-plata,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,8,scorers as printed: Gelabert - Bustos Montoya
+2003-04-06,boca-juniors,club-atletico-olimpo,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,8,scorers as printed: Moreno - Carrario
+2003-04-11,club-atletico-olimpo,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,9,scorers as printed: Cordone
+2003-04-12,arsenal-de-sarandi,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,9,scorers as printed: Grondona
+2003-04-12,chacarita-juniors,rosario-central,0,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,9,"scorers as printed: Messera, Figueroa (2)"
+2003-04-12,velez-sarsfield,club-atletico-union-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,9,"scorers as printed: Nanni (pen), Bardaro - Giménez"
+2003-04-13,racing-club-avellaneda,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,9,scorers as printed: Donnet
+2003-04-13,gimnasia-y-esgrima-la-plata,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,9,scorers as printed: Goux - Bustos Montoya (2)
+2003-04-13,newells-old-boys,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,9,scorers as printed: Silvani (2) - Rodríguez
+2003-04-13,colon-santa-fe,nueva-chicago,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,9,"scorers as printed: Argüello (o.g), Capurro"
+2003-04-13,club-atletico-huracan,talleres-cordoba,2,4,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,9,"scorers as printed: Garipe, Gigena - Devallis, Gandolfi, González"
+2003-04-13,river-plate-buenos-aires,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,9,"scorers as printed: Fuertes, Milito (o.g) - Montenegro"
+2003-04-18,club-atletico-independiente,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,10,"scorers as printed: Insúa (pen), Silvera - Villa"
+2003-04-19,nueva-chicago,chacarita-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,10,"scorers as printed: Carreño (2), Amaya"
+2003-04-19,banfield-athletic-club,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,10,"scorers as printed: Ladino (o.g), Colautti"
+2003-04-20,club-atletico-union-santa-fe,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,10,
+2003-04-20,club-atletico-lanus,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,10,scorers as printed: Alessandria
+2003-04-20,talleres-cordoba,arsenal-de-sarandi,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,10,scorers as printed: La Paglia
+2003-04-20,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,2,4,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,10,"scorers as printed: Zapata, Maggiolo - Sanguinetti (2, 1 pen), Enría, Sosa"
+2003-04-20,boca-juniors,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,10,"scorers as printed: Battaglia, Estévez"
+2003-04-20,rosario-central,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,10,"scorers as printed: L. González, Cavenaghi"
+2003-04-20,san-lorenzo-de-almagro,racing-club-avellaneda,3,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,10,"scorers as printed: Michelini, Astudillo, Acosta - Mirosevic"
+2003-05-02,newells-old-boys,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,11,"scorers as printed: Silvani (pen), Rosales - Morel Rodríguez"
+2003-05-03,arsenal-de-sarandi,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,11,
+2003-05-03,club-atletico-huracan,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,11,"scorers as printed: Alonso - Sánchez, Barros Schelotto"
+2003-05-04,club-atletico-olimpo,gimnasia-y-esgrima-la-plata,2,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,11,"scorers as printed: Laspada, C. Castillo - Sanguinetti (pen), Enría, G. Castillo"
+2003-05-04,racing-club-avellaneda,club-atletico-lanus,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,11,scorers as printed: Díaz (2)
+2003-05-04,estudiantes-la-plata,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,11,scorers as printed: Farías (2) - Plaza
+2003-05-04,river-plate-buenos-aires,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,11,scorers as printed: Cavenaghi - Amaya
+2003-05-04,velez-sarsfield,boca-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,11,"scorers as printed: Cubero, Sena"
+2003-05-17,colon-santa-fe,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,11,
+2003-05-17,chacarita-juniors,club-atletico-union-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,11,scorers as printed: Torales - Capria
+2003-05-09,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,12,
+2003-05-10,rosario-central,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,12,
+2003-05-10,club-atletico-lanus,newells-old-boys,4,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,12,"scorers as printed: Mannara, Moreno (pen), García, Benítez - Domizi, Silvani (pen)"
+2003-05-10,san-lorenzo-de-almagro,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,12,"scorers as printed: Valdemarín, Nanni (pen)"
+2003-05-10,club-atletico-independiente,talleres-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,12,"scorers as printed: Insúa (pen), Pusineri - Real"
+2003-05-11,club-atletico-olimpo,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,12,"scorers as printed: Laspada (2, 2 pen) - Farías (2, 1 pen)"
+2003-05-11,banfield-athletic-club,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,12,"scorers as printed: Moreno y Fabianesi (pen), Colautti - Pena"
+2003-05-11,nueva-chicago,club-atletico-huracan,4,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,12,"scorers as printed: Ceballos, Carreño (2), Amaya - Alonso, Hirsig"
+2003-05-11,club-atletico-union-santa-fe,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,12,scorers as printed: Capria - González
+2003-05-11,boca-juniors,colon-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,12,"scorers as printed: Barros Schelotto (pen), Tévez"
+2003-05-22,club-atletico-huracan,club-atletico-union-santa-fe,0,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,13,"scorers as printed: González, Islas, Giménez"
+2003-05-22,estudiantes-la-plata,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,13,
+2003-05-23,chacarita-juniors,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,13,"scorers as printed: Schiavi (pen), Tévez"
+2003-05-23,colon-santa-fe,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,13,scorers as printed: Chatruc
+2003-05-23,talleres-cordoba,rosario-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,13,"scorers as printed: Devallis, Bustos - Delgado, Figueroa"
+2003-05-23,racing-club-avellaneda,club-atletico-olimpo,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,13,scorers as printed: Castillo (2)
+2003-05-23,arsenal-de-sarandi,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,13,scorers as printed: Romero - Ceballos
+2003-05-23,river-plate-buenos-aires,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,13,"scorers as printed: D. Husain, Cavenaghi - Colautti"
+2003-05-23,newells-old-boys,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,13,scorers as printed: Silvani - González
+2003-05-23,velez-sarsfield,club-atletico-lanus,4,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,13,"scorers as printed: Nanni (2), Gracián, Benítez (o.g)"
+2003-05-30,racing-club-avellaneda,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,14,scorers as printed: Estévez - Maggiolo
+2003-05-31,san-lorenzo-de-almagro,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,14,scorers as printed: Chatruc
+2003-05-31,rosario-central,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,14,"scorers as printed: Sánchez, Figueroa"
+2003-06-01,boca-juniors,river-plate-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,14,"scorers as printed: Barros Schelotto (2) - D'Alessandro, Cavenaghi (pen)"
+2003-06-01,banfield-athletic-club,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,14,scorers as printed: Villa
+2003-06-01,nueva-chicago,talleres-cordoba,3,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,14,"scorers as printed: Huerta, Ceballos, Serrano - Lux"
+2003-06-01,club-atletico-lanus,colon-santa-fe,4,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,14,"scorers as printed: Moreno, Morales, Mannara, Salomón - Delgado, Capurro, Blanco"
+2003-06-01,club-atletico-union-santa-fe,arsenal-de-sarandi,0,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,14,"scorers as printed: Esmerado, D. Espínola, Romero"
+2003-06-01,club-atletico-olimpo,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,14,scorers as printed: Castillo
+2003-06-01,gimnasia-y-esgrima-la-plata,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,14,scorers as printed: Nanni
+2003-06-06,club-atletico-independiente,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,15,
+2003-06-07,newells-old-boys,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,15,scorers as printed: Liendo - Orozco
+2003-06-07,velez-sarsfield,club-atletico-olimpo,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,15,scorers as printed: Castillo
+2003-06-07,talleres-cordoba,club-atletico-union-santa-fe,3,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,15,"scorers as printed: González (2), Real"
+2003-06-08,chacarita-juniors,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,15,
+2003-06-08,colon-santa-fe,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,15,"scorers as printed: Carignano, Blanco"
+2003-06-08,estudiantes-la-plata,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,15,
+2003-06-08,arsenal-de-sarandi,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,15,
+2003-06-08,river-plate-buenos-aires,san-lorenzo-de-almagro,4,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,15,"scorers as printed: Cavenaghi, Lequi, D'Alessandro, Pereyra"
+2003-06-08,club-atletico-huracan,boca-juniors,0,4,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,15,"scorers as printed: Bracamonte (3), Pinto"
+2003-06-13,club-atletico-union-santa-fe,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,16,scorers as printed: Insúa
+2003-06-14,nueva-chicago,rosario-central,0,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,16,"scorers as printed: Figueroa, Sánchez, Pino"
+2003-06-14,racing-club-avellaneda,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,16,"printed: Milito, Peralta (pen) - Nanni (2, 2 pen)"
+2003-06-14,san-lorenzo-de-almagro,club-atletico-huracan,4,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,16,"scorers as printed: Chatruc, Acosta (2), Luna"
+2003-06-14,banfield-athletic-club,talleres-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,16,scorers as printed: Jiménez
+2003-06-14,gimnasia-y-esgrima-la-plata,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,16,scorers as printed: Enría
+2003-06-14,newells-old-boys,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,16,
+2003-06-14,club-atletico-olimpo,colon-santa-fe,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,16,
+2003-06-14,boca-juniors,arsenal-de-sarandi,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,16,"scorers as printed: Tévez, Schiavi - Romero (2)"
+2003-06-14,club-atletico-lanus,river-plate-buenos-aires,3,4,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,16,"scorers as printed: Díaz, Benítez, Morales - Cavenaghi, Fuertes (2), González"
+2003-06-20,arsenal-de-sarandi,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,17,"scorers as printed: González - Luna, Saja (pen)"
+2003-06-21,club-atletico-huracan,club-atletico-lanus,1,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,17,"scorers as printed: Garipe (pen) - Díaz (2), Bustos Montoya"
+2003-06-21,club-atletico-independiente,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,17,scorers as printed: Moreno y Fabianesi (pen)
+2003-06-22,velez-sarsfield,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,17,scorers as printed: Nanni
+2003-06-22,colon-santa-fe,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,17,"scorers as printed: Blanco, Romagnoli - Peralta"
+2003-06-22,estudiantes-la-plata,nueva-chicago,5,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,17,"scorers as printed: Argüello (o.g), Carrusca, Maggiolo (2), Lugüercio - Ceballos"
+2003-06-22,rosario-central,club-atletico-union-santa-fe,4,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,17,"scorers as printed: Figueroa, Carbonari (pen), Ortiz (o.g), Pino"
+2003-06-22,chacarita-juniors,club-atletico-olimpo,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,17,scorers as printed: Castillo
+2003-06-22,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,17,"scorers as printed: Cavenaghi, Fuertes, D'Alessandro"
+2003-06-22,talleres-cordoba,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,17,"scorers as printed: Perrone, La Paglia, C. González - Silvestre"
+2003-06-27,racing-club-avellaneda,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,18,"scorers as printed: Arce, Amarilla - Mignini, Delgado"
+2003-06-28,banfield-athletic-club,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,18,
+2003-06-28,san-lorenzo-de-almagro,talleres-cordoba,2,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,18,"scorers as printed: Luna, Rodríguez - Lux, Real"
+2003-06-29,velez-sarsfield,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,18,scorers as printed: Sosa
+2003-06-29,boca-juniors,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,18,"scorers as printed: Caneo, Calvo, Bracamonte - Rivas"
+2003-06-29,club-atletico-union-santa-fe,nueva-chicago,1,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,18,"printed: Abandoned at 87' because of incidents. Socre Allowed to stand; scorers as printed: Leguizamón - García, Carreño, Ceballos"
+2003-06-29,club-atletico-lanus,arsenal-de-sarandi,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,18,scorers as printed: Álvarez
+2003-06-29,newells-old-boys,colon-santa-fe,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,18,"scorers as printed: Blanco, Carignano"
+2003-06-29,gimnasia-y-esgrima-la-plata,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,18,"scorers as printed: Lobos, Enría"
+2003-06-29,club-atletico-olimpo,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,18,"scorers as printed: Zapata, Barrado"
+2003-07-04,arsenal-de-sarandi,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,19,
+2003-07-05,chacarita-juniors,newells-old-boys,1,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,19,"scorers as printed: Romero - Torres, Adinolfi"
+2003-07-05,club-atletico-independiente,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,19,scorers as printed: Esquivel
+2003-07-05,talleres-cordoba,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,19,scorers as printed: Real - Bustos Montoya
+2003-07-05,colon-santa-fe,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,19,scorers as printed: Imhoff
+2003-07-05,nueva-chicago,banfield-athletic-club,0,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,19,"scorers as printed: Cervera (2), Sanguinetti"
+2003-07-06,river-plate-buenos-aires,racing-club-avellaneda,1,3,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,19,"scorers as printed: Cavenaghi - Romero, Vitali, Mirosevic"
+2003-07-06,estudiantes-la-plata,club-atletico-union-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,19,"scorers as printed: Maggiolo, Farías"
+2003-07-06,rosario-central,boca-juniors,7,2,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,19,"scorers as printed: Delgado, Figueroa (5), Messera - Fabbro, Bracamonte"
+2003-11-11,club-atletico-huracan,club-atletico-olimpo,0,1,,SRC:https://www.rsssf.org/tablesa/arg03.html,,clausura,19,"first part 2003-07-06 (printed as its own line): abandoned 0-0 at 75' because of incidents; stored once under the date of the continuation, final score as printed there; check: the printed continuation date Nov 11 is 128 days after the first part, after the end of the clausura and the printed table; possibly a page typo, kept as printed (year by the clausura rule); printed: Remaining 15'; scorers as printed: Delorte"
