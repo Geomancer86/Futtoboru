@@ -1,0 +1,147 @@
+{
+  "rows": [
+    {
+      "kind": "rule",
+      "what": "No relegation from Primera to Primera B in 1965 (suspended for the third consecutive year although the promedios system was in force); 1966 field 20 teams after Colon and Quilmes promoted",
+      "value": "0 relegated",
+      "currency": "",
+      "date_or_season": "1965",
+      "clubs": "",
+      "quote": "No hubo descensos a la Primera B, dado que se suspendieron por tercer año consecutivo,",
+      "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_1965_(Argentina)",
+      "verified": "verified (read twice, es Wikipedia)"
+    },
+    {
+      "kind": "rule",
+      "what": "1965 Primera had 18 teams; Lanus and Platense promoted into it",
+      "value": "18 teams",
+      "currency": "",
+      "date_or_season": "1965",
+      "clubs": "lanus; platense",
+      "quote": "There were 18 teams in the tournament",
+      "source": "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n",
+      "verified": "verified (en read once, es read twice)"
+    },
+    {
+      "kind": "transfer",
+      "what": "Sivori, River Plate to Juventus, record of the time (outside the 1960-66 window, context)",
+      "value": "10000000",
+      "currency": "pesos argentinos (es Wikipedia wording; a search summary of El Grafico says pesos moneda nacional)",
+      "date_or_season": "1957 (last River match 5 May 1957; exact date not printed)",
+      "clubs": "River Plate; Juventus",
+      "quote": "a la que fue transferido por la cantidad de diez millones de pesos argentinos, récord de la época.",
+      "source": "https://es.wikipedia.org/wiki/Omar_Sívori",
+      "verified": "verified (read twice)"
+    },
+    {
+      "kind": "transfer",
+      "what": "Gatti pase, 23 million pesos plus five players (search summary only; buying club not named; es Wikipedia Gatti page prints no fee and says Atlanta sold him to River in 1964: year differs 1963 vs 1964)",
+      "value": "23000000 plus five players",
+      "currency": "pesos de la época",
+      "date_or_season": "1963 (summary) / 1964 (Wikipedia)",
+      "clubs": "Atlanta; River Plate (unconfirmed)",
+      "quote": "pagó 23 millones de pesos de la época, más cinco jugadores",
+      "source": "https://www.elgrafico.com.ar (search summary only; page not fetched, domain dead)",
+      "verified": "not re-readable"
+    },
+    {
+      "kind": "transfer",
+      "what": "Matosas, Penarol to River Plate (search summary only; es Wikipedia prints no fee)",
+      "value": "33000000",
+      "currency": "pesos",
+      "date_or_season": "1964",
+      "clubs": "Penarol; River Plate",
+      "quote": "pagando 33 millones de pesos a Peñarol de Montevideo por la cesión de Roberto Matosas",
+      "source": "https://www.elgrafico.com.ar (search summary only; page not fetched, domain dead)",
+      "verified": "not re-readable"
+    },
+    {
+      "kind": "bonus",
+      "what": "Sivori quoting what players should be paid per player in a dispute with AFA (national-team context, year not printed); AFA president Bruzzone: at most 400,000 for the Germany match and 200,000 for Israel",
+      "value": "500000-700000 per player (Sivori); 400000 / 200000 (Bruzzone)",
+      "currency": "pesos",
+      "date_or_season": "not printed",
+      "clubs": "",
+      "quote": "entre 500 y 700 mil pesos a cada jugador",
+      "source": "https://es.wikipedia.org/wiki/Omar_Sívori",
+      "verified": "read once (second request paraphrased)"
+    },
+    {
+      "kind": "income",
+      "what": "River Plate had 60,000 socios (club officials get 600 free tickets each match Sunday)",
+      "value": "60000",
+      "currency": "socios",
+      "date_or_season": "1965 (Panorama, Oct 1965)",
+      "clubs": "River Plate",
+      "quote": "Por lo tanto, los dirigentes de River Plate, que cuentan con 60.000 socios",
+      "source": "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm",
+      "verified": "verified (read twice)"
+    },
+    {
+      "kind": "rule",
+      "what": "AFA issues free tickets to each club in fixed quotas by number of socios; typical share 1 percent of the padron",
+      "value": "1 percent of socios",
+      "currency": "",
+      "date_or_season": "1965",
+      "clubs": "",
+      "quote": "el porcentaje típico es el uno por ciento del padrón total",
+      "source": "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm",
+      "verified": "verified (read twice)"
+    },
+    {
+      "kind": "income",
+      "what": "Free tickets cut gate receipts of Primera A and B",
+      "value": "80000000",
+      "currency": "pesos",
+      "date_or_season": "1965",
+      "clubs": "",
+      "quote": "una merma de 80 millones de pesos en las recaudaciones de las primeras A y B",
+      "source": "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm",
+      "verified": "read once (already anchored in RP-MON65)"
+    },
+    {
+      "kind": "income",
+      "what": "Value of free tickets paid to touts as payment for services to club officials",
+      "value": "4000-40000",
+      "currency": "pesos",
+      "date_or_season": "1965",
+      "clubs": "",
+      "quote": "Y a los precios del fútbol actual, esas retribuciones van desde 4 hasta 40 mil pesos.",
+      "source": "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm",
+      "verified": "verified (read twice); not a ticket price list"
+    },
+    {
+      "kind": "wage",
+      "what": "Uruguayan Jose Sacia (joined Rosario Central 1965) is among players earning over one million pesos",
+      "value": "over 1000000",
+      "currency": "pesos",
+      "date_or_season": "1965",
+      "clubs": "Rosario Central",
+      "quote": "bromeó el uruguayo José Sacia, incorporado en 1965 a Rosario Central",
+      "source": "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm",
+      "verified": "verified (read twice); period of the million not printed"
+    },
+    {
+      "kind": "rule",
+      "what": "FAA 1948 strike won minimum salaries for first and second division players (outside window, context)",
+      "value": "minimum salary",
+      "currency": "",
+      "date_or_season": "1948",
+      "clubs": "",
+      "quote": "En 1948 declaró una prolongada huelga",
+      "source": "https://es.wikipedia.org/wiki/Futbolistas_Argentinos_Agremiados",
+      "verified": "read once; no 1960-66 content on the page"
+    },
+    {
+      "kind": "rule",
+      "what": "Foreign-player trend: from 1960 clubs imported foreigners, almost every club had one in 1961; Boca and River dropped the idea for 1962. No formal cap found",
+      "value": "no cap found",
+      "currency": "",
+      "date_or_season": "1961-62",
+      "clubs": "Boca Juniors; River Plate",
+      "quote": "la moda iniciada en 1960 de traer a jugadores extranjeros, se acentuó en 1961",
+      "source": "https://www.historical-lineups.com/wp-content/uploads/2019/11/1961.pdf (search summary only, not fetched)",
+      "verified": "not re-readable"
+    }
+  ]
+}
