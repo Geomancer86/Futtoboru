@@ -107,7 +107,7 @@ def test_every_argentine_1967_club_has_20_men_and_no_placeholder_birth_man():
 
 
 def test_1967_setup_has_a_dt_a_president_and_money_in_pesos_per_club():
-    clubs = fill_arg65.argentine_clubs(_read(STG / "seasons" / "1967" / "season.json"))
+    clubs = fill_arg65.argentine_clubs(_read(STG / "seasons" / "1967" / "season.json"), regional=True)
     setup = {r["club"]: r for r in _read(STG / "proposed" / "club_setup_ARG67-08.json")}
     people = {p["id"] for p in _read(STG / "people.json")}
     assert set(clubs) == set(setup)

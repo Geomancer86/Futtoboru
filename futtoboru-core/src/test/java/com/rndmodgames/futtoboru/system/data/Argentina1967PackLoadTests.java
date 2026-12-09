@@ -49,7 +49,7 @@ class Argentina1967PackLoadTests {
     void theFourDivisionsHaveTwentyMenADtAPresidentAndMoneyInPesos() {
         GameData data = GameData.loadDefault();
         List<DataRecord> squads = data.records("squad", SEASON);
-        assertEquals(123, squads.size(), "the 82 clubs of the four divisions plus the 41 world clubs (Nacional interior, invited cup clubs)");
+        assertEquals(130, squads.size(), "the 82 clubs of the four divisions plus the 41 world clubs (Nacional interior, invited cup clubs) plus 7 regional-league members");
         Set<String> clubs = new HashSet<>();
         Set<String> managers = new HashSet<>();
         for (DataRecord sq : squads) {

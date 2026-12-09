@@ -47,10 +47,14 @@ def slug(s: str) -> str:
     return "".join(c for c in s.lower().replace(" ", "-") if c.isalnum() or c == "-")
 
 
-def argentine_clubs(season_doc: dict) -> list:
+def argentine_clubs(season_doc: dict, regional: bool = False) -> list:
+    """The clubs of the AFA editions; `regional` (ARG67-11) adds the regional leagues' clubs of the same year, so that
+    a league the world holds in full is not names-only (RegionalLeagues.namesOnly needs every member in the world)."""
     out = []
     for e in season_doc.get("editions") or []:
-        if str(e.get("id", "")).startswith("argentine-"):
+        eid = str(e.get("id", ""))
+        if eid.startswith("argentine-") or (regional and e.get("competition") and not eid.startswith("argentine-")
+                                            and eid.startswith(("liga-", "federacion-"))):
             out += [c for c in e.get("participants") or [] if c not in out]
     return out
 
@@ -86,7 +90,7 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
     tag = "ARG65-02" if season == SEASON else "ARG67-08"
     source = SOURCE if season == SEASON else f"https://www.rsssf.org/tablesa/arg{season[2:]}.html"
     sdoc = _read(staging / "seasons" / season / "season.json")
-    clubs = argentine_clubs(sdoc)
+    clubs = argentine_clubs(sdoc, regional=season != SEASON)  # ARG67-11: 1967's regional leagues are in the world in full
     new = entrants(staging, sdoc, season) if season == SEASON else []
     clubs = clubs + new
     pct = gen_fill.load_strength(strength)

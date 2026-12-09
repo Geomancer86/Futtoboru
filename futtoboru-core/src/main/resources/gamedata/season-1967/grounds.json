@@ -1,5 +1,59 @@
 [
   {
+    "id": "argentinos-del-norte-salta-1965-ground",
+    "name": "Argentinos del Norte ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for argentinos-del-norte-salta-1965 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "club-atletico-general-paz-juniors-ground",
+    "name": "General Paz Juniors ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for club-atletico-general-paz-juniors 1967 (ARG67-08, D30): capacity 5500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "club-atletico-olimpo-ground",
+    "name": "Olimpo ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for club-atletico-olimpo 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "penarol-san-juan-1965-ground",
+    "name": "Peñarol ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for penarol-san-juan-1965 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "racing-cordoba-1965-ground",
+    "name": "Racing ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for racing-cordoba-1965 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "sporting-bahia-blanca-1965-ground",
+    "name": "Sporting ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for sporting-bahia-blanca-1965 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
     "id": "sportivo-barracas-ground",
     "name": "Sportivo Barracas ground",
     "capacity": 6000,
@@ -7,5 +61,14 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated ground for sportivo-barracas 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "sportivo-guzman-1965-ground",
+    "name": "Sportivo Guzmán ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for sportivo-guzman-1965 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   }
 ]
