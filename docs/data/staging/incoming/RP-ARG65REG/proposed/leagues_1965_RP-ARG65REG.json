@@ -85,7 +85,16 @@
    "champion_1965": "Club Atlético Racing (Córdoba)",
    "source": "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol",
    "quote": "'29 de julio de 1913' (Fundacion); champions table 1964 General Paz Juniors | Talleres; 1965 'Club Atlético Racing' | 'Instituto Atlético Central Córdoba'; 1966 Instituto | 'Club Atlético Sportivo Belgrano'. Verified (2 reads, 1965 row identical). Page prints NO 1965 first-division club list (only 2025: 22 clubs). The clubs above are those named by the champions table / Torneo Regional 1967, not a full 1965 list. Racing page also says 1965 'El segundo título de liga' and 1962 first official title.",
-   "first_division_list_1965": "not printed anywhere read"
+   "first_division_list_1965": "not printed anywhere read",
+   "champions_1966_1970": {
+    "1966": "Instituto Atlético Central Córdoba",
+    "1967": "Club Atlético Racing",
+    "1968": "Club Sportivo Belgrano",
+    "1969": "Club Atlético Talleres",
+    "1970": "Club Atlético Belgrano",
+    "_note": "es league page champions table, 1 read for 1967-70 (1965-66 rows verified 2 reads); Racing page also says 1967 title (3rd)"
+   },
+   "first_division_list_1966_1970": "not printed on any page read"
   },
   {
    "name": "Federación Tucumana de Fútbol (predecessor of Liga Tucumana de Fútbol, founded 1977)",
@@ -142,7 +151,16 @@
    "champion_1965": "Sportivo Guzmán",
    "source": "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol",
    "quote": "'1964. Atlético Tucumán' '1965. Sportivo Guzmán' '1966. San Martín de Tucumán' (verified, 2 reads). Infobox Fundación: '5 de febrero de 1977, 49 años'; 'fusión de las tres ligas que existían en la Provincia de Tucumán hasta esa fecha' - so the 1965 body was the Federación Tucumana; the page contradicts itself for 1966 (list San Martín vs palmarés 'Desierto'). Sportivo Guzmán represented Liga Tucumana at the Torneo Regional 1967.",
-   "first_division_list_1965": "not printed"
+   "first_division_list_1965": "not printed",
+   "champions_1966_1970": {
+    "1966": "San Martín de Tucumán (list; palmarés says Desierto)",
+    "1967": "San Martín de Tucumán",
+    "1968": "Sportivo Guzmán",
+    "1969": "San Martín de Tucumán",
+    "1970": "San Martín de Tucumán",
+    "_note": "champions list, 1 read for 1967-70; Sportivo Guzmán page confirms 1968 in its honours list"
+   },
+   "first_division_list_1966_1970": "not printed on any page read"
   },
   {
    "name": "Liga Mendocina de Fútbol",
@@ -199,7 +217,16 @@
    "champion_1965": "Independiente Rivadavia",
    "source": "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol",
    "quote": "Fundación '3 de octubre de 1921 (105 años)'. No year-by-year table: champion by per-club 'Años' cell (verified twice). No 1965 club list ('Equipos participantes' dated 2024).",
-   "first_division_list_1965": "not printed"
+   "first_division_list_1965": "not printed",
+   "champions_1966_1970": {
+    "1966": "San Martín",
+    "1967": "Independiente Rivadavia",
+    "1968": "Godoy Cruz",
+    "1969": "Gimnasia y Esgrima",
+    "1970": "Independiente Rivadavia",
+    "_note": "derived from per-club Años cells (no year table); 1966 verified 2 reads, others 1 read"
+   },
+   "first_division_list_1966_1970": "not printed on any page read"
   },
   {
    "name": "Liga del Sur (Bahía Blanca)",
@@ -256,7 +283,13 @@
    "champion_1965": "Olimpo",
    "source": "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)",
    "quote": "'La Liga fue fundada el 18 de junio de 1908' (page also gives a meeting 12 June 1908). Champions '1963: Sporting' '1964: Sporting' '1965: Olimpo' '1966: Olimpo' '1967: Huracán' (verified, 2 reads). DIFFERS: a web-search snippet (not a fetched page) said Huracán I. White won its first title in 1966; fetched page says Olimpo 1966, Huracán 1967. Formato section lists 15 clubs (no year): Rosario Puerto Belgrano, Olimpo, Liniers, Villa Mitre, Bella Vista, Sansinena, Libertad, Huracán, Comercial, Pacífico, Sporting, San Francisco, Pacífico de Cabildo, Tiro Federal, La Armonía - current format, NOT a 1965 list.",
-   "first_division_list_1965": "not printed"
+   "first_division_list_1965": "not printed",
+   "champions_1966_1970": {
+    "1966": "Olimpo",
+    "1967": "Huracán",
+    "_note": "1966 verified 2 reads, 1967 2 reads (list read for 1963-67); 1968-70 not read"
+   },
+   "first_division_list_1966_1970": "not printed on any page read"
   },
   {
    "name": "Liga Santafesina de Fútbol",
@@ -267,7 +300,13 @@
    "champion_1965": "Unión (Reserva) (title no. 19)",
    "source": "https://es.wikipedia.org/wiki/Liga_Santafesina_de_F%C3%BAtbol",
    "quote": "Fundación '24 de junio de 1931'. Rows: '1963 (XXXIII) Oficial Unión (Reserva) (17)', '1964 (XXXIV) ... (18)', '1965 (XXXV) Oficial Unión (Reserva) (19)', '1966 (XXXVI) ... (20)', '1967 (XXXVII) Oficial Unión II (21)'. Single read of table (not re-read; page cut at 100000 chars). No 1965 club list. The 1965 champion was the reserve side of the AFA club Unión, so no non-AFA Santa Fe club is identified; Santa Fe interior clubs NOT researched.",
-   "first_division_list_1965": "not printed"
+   "first_division_list_1965": "not printed",
+   "champions_1966_1970": {
+    "1966": "Unión (Reserva) (20)",
+    "1967": "Unión II (21)",
+    "_note": "1 read; 1968-70 not read"
+   },
+   "first_division_list_1966_1970": "not printed on any page read"
   },
   {
    "name": "Asociación Rosarina de Fútbol (the Liga Rosarina de Fútbol 1905-1930 per es page)",
@@ -278,7 +317,13 @@
    "champion_1965": "Newell's Old Boys (title no. 10)",
    "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Rosarina_de_F%C3%BAtbol",
    "quote": "Rows 1963 Rosario Central (11); 1964 Talleres Rosario Puerto Belgrano (1); 1965 Newell's Old Boys (10); 1966 Newell's Old Boys (11); 1967 Central Córdoba (9). Single read. Newell's and Central played ARF championships with amateur teams. No 1965 club list. es 'Liga Rosarina de Fútbol' page covers only 1905-1930 (champions end 1930). Rosario non-AFA clubs NOT listed.",
-   "first_division_list_1965": "not printed"
+   "first_division_list_1965": "not printed",
+   "champions_1966_1970": {
+    "1966": "Newell's Old Boys (11)",
+    "1967": "Central Córdoba (9)",
+    "_note": "1 read; 1968-70 not read"
+   },
+   "first_division_list_1966_1970": "not printed on any page read"
   },
   {
    "name": "Liga Marplatense de Fútbol",
@@ -305,7 +350,12 @@
    "champion_1965": "San Lorenzo",
    "source": "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol",
    "quote": "Fundación '26 de junio de 1913'; rows 1964 San Lorenzo, 1965 San Lorenzo, 1966 San Lorenzo. Single read. 'Equipos afiliados' not tied to a season.",
-   "first_division_list_1965": "not printed"
+   "first_division_list_1965": "not printed",
+   "champions_1966_1970": {
+    "1966": "San Lorenzo",
+    "_note": "1 read; 1967-70 not read"
+   },
+   "first_division_list_1966_1970": "not printed on any page read"
   },
   {
    "name": "Liga Salteña de Fútbol",
@@ -347,7 +397,12 @@
    "champion_1965": "Central Norte (15)",
    "source": "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol",
    "quote": "Infobox 'Fundación 16 de abril de 1921'; infobox official name printed 'Torneo Anual' (not a league name). Table Temporada|Campeón: 1964 Argentinos del Norte, 1965 Central Norte (15), 1966 Central Norte (16). Single read.",
-   "first_division_list_1965": "not printed"
+   "first_division_list_1965": "not printed",
+   "champions_1966_1970": {
+    "1966": "Central Norte (16)",
+    "_note": "1 read; 1967-70 not read"
+   },
+   "first_division_list_1966_1970": "not printed on any page read"
   },
   {
    "name": "Liga Sanjuanina de Fútbol",
@@ -358,7 +413,12 @@
    "champion_1965": "Peñarol (as printed 'Peñarol')",
    "source": "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol",
    "quote": "Fundación '31 de enero de 1921'. Year list (no headers) 1964 'San Martín', 1965 'Peñarol', 1966 'Desamparados'. Single read. Torneo Regional 1967 sent Juventud Alianza (Santa Lucía) for this league.",
-   "first_division_list_1965": "not printed"
+   "first_division_list_1965": "not printed",
+   "champions_1966_1970": {
+    "1966": "Desamparados",
+    "_note": "1 read; 1967-70 not read"
+   },
+   "first_division_list_1966_1970": "not printed on any page read"
   }
  ],
  "nacional_1967": {
@@ -524,6 +584,58 @@
     "Liga Rionegrina de Fútbol"
    ]
   ],
-  "note": "Olimpo page: 'En 1966 Olimpo fue campeón de la Liga del Sur, clasificándose así para el Torneo Regional 1967'; Racing page: its 1967 league title qualified it for the 1967 Torneo Regional. Olimpo finished 6th."
+  "note": "Olimpo page: 'En 1966 Olimpo fue campeón de la Liga del Sur, clasificándose así para el Torneo Regional 1967'; Racing page: its 1967 league title qualified it for the 1967 Torneo Regional. Olimpo finished 6th.",
+  "regional_qualifiers_by_year": {
+   "1967": {
+    "source": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
+    "clubs": [
+     "Central Córdoba (Santiago del Estero)",
+     "Chaco For Ever (Resistencia)",
+     "San Lorenzo (Mar del Plata)",
+     "San Martín (San Martín = Mendoza link)"
+    ],
+    "quote": "cuatro indirectamente afiliados, que clasificaron por medio del Torneo Regional 1967",
+    "reads": 2
+   },
+   "1968": {
+    "source": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+    "clubs": [
+     "Belgrano (Córdoba)",
+     "Huracán (Ingeniero White)",
+     "Independiente Rivadavia (Mendoza)",
+     "San Martín (San Miguel de Tucumán)"
+    ],
+    "quote": "cuatro equipos indirectamente afiliados, provenientes del Torneo Regional 1968",
+    "reads": 1
+   },
+   "1969": {
+    "source": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+    "clubs": [
+     "Desamparados (San Juan)",
+     "San Lorenzo (Mar del Plata)",
+     "San Martín (San Miguel de Tucumán)",
+     "San Martín (San Martín)",
+     "Talleres (Córdoba)"
+    ],
+    "quote": "13 clasificados en el Metropolitano y 5 a través del Torneo Regional 1969",
+    "reads": 1
+   },
+   "1970": {
+    "source": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+    "clubs": [
+     "Gimnasia y Esgrima (San Salvador de Jujuy)",
+     "San Martín (San Juan)"
+    ],
+    "quote": "2 del Torneo Regional; table 'Los 2 equipos ganadores de la edición 1970'",
+    "reads": 1,
+    "plazas_fijas_not_regional": [
+     "Gimnasia y Esgrima (Mendoza)",
+     "Kimberley (Mar del Plata)",
+     "San Martín (San Miguel de Tucumán)",
+     "Talleres (Córdoba)"
+    ]
+   }
+  },
+  "note_1968_70": "Tournament formats/results belong to lane RP-ARG67; only the regional-club lists are recorded here. Each year single read except 1967."
  }
 }

@@ -11,6 +11,10 @@ Output: proposed/leagues_1965_RP-ARG65REG.json. Scope reached: Córdoba, Tucumá
 - DIFFERS: web-search snippet (not a page) said Huracán I. White won first Liga del Sur title in 1966; fetched es league page: 1966 Olimpo, 1967 Huracán; Olimpo club page agrees with Olimpo 1966. Liga Tucumana page: 1966 list says San Martín, palmarés says "Desierto".
 - Club facts (single read each, verified=false): Instituto 1918-08-08, Presidente Perón opened 1951-08-15; Racing Córdoba 1924-12-14, Miguel Sancho 1948-05-27; General Paz Juniors 1914-04-27, Lacasia 1948-07-16; Atlético Tucumán 1902-09-27, José Fierro 1922-05-21; Sportivo Guzmán 1921-04-15, Humberto Rizza stands 1962-03-31, 7.155 (1970); Olimpo 1910-10-15, Carminatti 1942-01-22. Capacities printed without year are not recorded.
 
+## D85 addition: 1966-70
+- JSON key champions_1966_1970 per league (what the same pages printed; 1 read unless the _note says more). No page printed a 1966-70 first-division club list.
+- Regional clubs in the Nacional (regional_qualifiers_by_year; each from that year's es Nacional page; 1967 2 reads, others 1): 1967 Central Córdoba SdE, Chaco For Ever, San Lorenzo MdP, San Martín Mendoza; 1968 Belgrano, Huracán I. White, Independiente Rivadavia, San Martín Tucumán; 1969 Desamparados, San Lorenzo MdP, San Martín Tucumán, San Martín (San Martín), Talleres; 1970 Gimnasia Jujuy, San Martín San Juan via Regional, plus plazas fijas (not Regional) Gimnasia Mendoza, Kimberley, San Martín Tucumán, Talleres.
+
 ## Not reached
 Liga Paranaense, Chaqueña, Correntina, Santiagueña pages; Rosario/Santa Fe non-AFA clubs; Talleres/Belgrano/other club articles; non-Wikipedia sources; RSSSF. Second read of Santafesina, Rosarina, Marplatense, Salteña, Sanjuanina tables.
 
