@@ -157,7 +157,7 @@ class NationalSchemaTests {
         GameData data = GameData.load(BASE);
         assertEquals("", data.getReport().errorsText());
         NationalData n = NationalData.of(data);
-        assertEquals(4, n.competitions().size());
+        assertEquals(15, n.competitions().size());
         assertTrue(n.competitions().stream().allMatch(c -> c.format().isEmpty() && c.entry().isEmpty()
                 && c.body() == null));
         assertTrue(n.editions("world-cup-1966").isEmpty());

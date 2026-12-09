@@ -354,5 +354,961 @@
       "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
     ],
     "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-scotland-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-arg-1965-06-03-france",
+    "date": "1965-06-03",
+    "home": "france",
+    "away": "argentina",
+    "venue": "Parc des Princes, Paris",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-06-09-brazil",
+    "date": "1965-06-09",
+    "home": "brazil",
+    "away": "argentina",
+    "venue": "Maracana Stadium, Rio de Janeiro",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-07-14-chile",
+    "date": "1965-07-14",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-07-21-chile",
+    "date": "1965-07-21",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Santiago",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-08-01-paraguay",
+    "date": "1965-08-01",
+    "home": "argentina",
+    "away": "paraguay",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-08-08-paraguay",
+    "date": "1965-08-08",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Estadio Defensores del Chaco, Asuncion",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-08-17-bolivia",
+    "date": "1965-08-17",
+    "home": "argentina",
+    "away": "bolivia",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-08-29-bolivia",
+    "date": "1965-08-29",
+    "home": "bolivia",
+    "away": "argentina",
+    "venue": "Estadio Hernando Siles, La Paz",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-12-01-soviet",
+    "date": "1965-12-01",
+    "home": "argentina",
+    "away": "soviet-union",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1966-06-11-poland",
+    "date": "1966-06-11",
+    "home": "argentina",
+    "away": "poland",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1966-06-22-italy",
+    "date": "1966-06-22",
+    "home": "italy",
+    "away": "argentina",
+    "venue": "Stadio Comunale, Turin",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-01-18-paraguay",
+    "date": "1967-01-18",
+    "home": "argentina",
+    "away": "paraguay",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-01-22-bolivia",
+    "date": "1967-01-22",
+    "home": "argentina",
+    "away": "bolivia",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-01-25-venezuela",
+    "date": "1967-01-25",
+    "home": "argentina",
+    "away": "venezuela",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-01-28-chile",
+    "date": "1967-01-28",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-02-02-uruguay",
+    "date": "1967-02-02",
+    "home": "argentina",
+    "away": "uruguay",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-08-15-chile",
+    "date": "1967-08-15",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Santiago",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1967-08-22-mexico",
+    "date": "1967-08-22",
+    "home": "mexico",
+    "away": "argentina",
+    "venue": "Estadio Azteca, Mexico City",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-10-13-paraguay",
+    "date": "1967-10-13",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Asuncion",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date differs between reads (en 13 Oct, RSSSF 12 Oct): 13 Oct kept. Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1967-11-08-chile",
+    "date": "1967-11-08",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Santiago",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-05-15-paraguay",
+    "date": "1968-05-15",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Asuncion",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1968-06-05-uruguay",
+    "date": "1968-06-05",
+    "home": "argentina",
+    "away": "uruguay",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Copa Lipton",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-06-20-uruguay",
+    "date": "1968-06-20",
+    "home": "uruguay",
+    "away": "argentina",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Copa Newton",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-08-29-peru",
+    "date": "1968-08-29",
+    "home": "peru",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Lima",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-09-01-peru",
+    "date": "1968-09-01",
+    "home": "peru",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Lima",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-11-27-chile",
+    "date": "1968-11-27",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "Estadio Lisandro de la Torre, Rosario",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-12-04-chile",
+    "date": "1968-12-04",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Santiago",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-12-17-poland",
+    "date": "1968-12-17",
+    "home": "argentina",
+    "away": "poland",
+    "venue": "Mar del Plata",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1968-12-22-yugoslavia",
+    "date": "1968-12-22",
+    "home": "argentina",
+    "away": "yugoslavia",
+    "venue": "Mar del Plata",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1969-03-19-paraguay",
+    "date": "1969-03-19",
+    "home": "argentina",
+    "away": "paraguay",
+    "venue": "Rosario",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1969-04-09-paraguay",
+    "date": "1969-04-09",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Asuncion",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1969-05-28-chile",
+    "date": "1969-05-28",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Santiago",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1969-06-11-chile",
+    "date": "1969-06-11",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "La Plata",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1969-07-27-bolivia",
+    "date": "1969-07-27",
+    "home": "bolivia",
+    "away": "argentina",
+    "venue": "Estadio Hernando Siles, La Paz",
+    "competition": "1970 World Cup qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1969-08-03-peru",
+    "date": "1969-08-03",
+    "home": "peru",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Lima",
+    "competition": "1970 World Cup qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1969-08-24-bolivia",
+    "date": "1969-08-24",
+    "home": "argentina",
+    "away": "bolivia",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "1970 World Cup qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1969-08-31-peru",
+    "date": "1969-08-31",
+    "home": "argentina",
+    "away": "peru",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "1970 World Cup qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1970-03-04-brazil",
+    "date": "1970-03-04",
+    "home": "brazil",
+    "away": "argentina",
+    "venue": "Estadio Beira-Rio, Porto Alegre",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1970-03-08-brazil",
+    "date": "1970-03-08",
+    "home": "brazil",
+    "away": "argentina",
+    "venue": "Maracana Stadium, Rio de Janeiro",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1970-04-08-uruguay",
+    "date": "1970-04-08",
+    "home": "argentina",
+    "away": "uruguay",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1970-04-15-uruguay",
+    "date": "1970-04-15",
+    "home": "uruguay",
+    "away": "argentina",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1970-10-22-paraguay",
+    "date": "1970-10-22",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Asuncion",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1971-01-08-france",
+    "date": "1971-01-08",
+    "home": "argentina",
+    "away": "france",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-01-13-france",
+    "date": "1971-01-13",
+    "home": "argentina",
+    "away": "france",
+    "venue": "Mar del Plata",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1971-07-04-paraguay",
+    "date": "1971-07-04",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Estadio Defensores del Chaco, Asuncion",
+    "competition": "Copa Rosa Chevallier Boutell",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-09-paraguay",
+    "date": "1971-07-09",
+    "home": "argentina",
+    "away": "paraguay",
+    "venue": "Estadio Lisandro de la Torre, Rosario",
+    "competition": "Copa Rosa Chevallier Boutell",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-14-uruguay",
+    "date": "1971-07-14",
+    "home": "argentina",
+    "away": "uruguay",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "Copa Lipton",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-18-uruguay",
+    "date": "1971-07-18",
+    "home": "uruguay",
+    "away": "argentina",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Copa Lipton",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-21-chile",
+    "date": "1971-07-21",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Santiago",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-28-brazil",
+    "date": "1971-07-28",
+    "home": "argentina",
+    "away": "brazil",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Copa Julio Argentino Roca",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-31-brazil",
+    "date": "1971-07-31",
+    "home": "argentina",
+    "away": "brazil",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Copa Julio Argentino Roca",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-08-04-chile",
+    "date": "1971-08-04",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-05-25-paraguay",
+    "date": "1972-05-25",
+    "home": "argentina",
+    "away": "paraguay",
+    "venue": "Salta",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1972-05-31-chile",
+    "date": "1972-05-31",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Santiago",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-06-22-colombia",
+    "date": "1972-06-22",
+    "home": "argentina",
+    "away": "colombia",
+    "venue": "Estadio Fonte Nova, Salvador",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-06-25-france",
+    "date": "1972-06-25",
+    "home": "argentina",
+    "away": "france",
+    "venue": "Estadio Fonte Nova, Salvador",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-06-29-portugal",
+    "date": "1972-06-29",
+    "home": "argentina",
+    "away": "portugal",
+    "venue": "Maracana Stadium, Rio de Janeiro",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-07-02-soviet",
+    "date": "1972-07-02",
+    "home": "argentina",
+    "away": "soviet-union",
+    "venue": "Mineirao, Belo Horizonte",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-07-06-uruguay",
+    "date": "1972-07-06",
+    "home": "argentina",
+    "away": "uruguay",
+    "venue": "Estadio Beira-Rio, Porto Alegre",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-07-09-yugoslavia",
+    "date": "1972-07-09",
+    "home": "argentina",
+    "away": "yugoslavia",
+    "venue": "Maracana Stadium, Rio de Janeiro",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-09-27-chile",
+    "date": "1972-09-27",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "Jose Amalfitani Stadium, Buenos Aires",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-10-11-spain",
+    "date": "1972-10-11",
+    "home": "spain",
+    "away": "argentina",
+    "venue": "Santiago Bernabeu Stadium, Madrid",
+    "competition": "Copa Hispanidad",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-10-25-peru",
+    "date": "1972-10-25",
+    "home": "peru",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Lima",
+    "competition": "Copa Ramon Castilla",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
   }
 ]
