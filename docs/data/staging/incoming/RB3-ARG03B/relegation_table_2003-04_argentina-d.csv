@@ -1,0 +1,19 @@
+season,pos,club_id,pts_2001-02,pts_2002-03,pts_2003-04,pts_total,matches_played,average,status,source,average_computed,note
+2003-04,1,berazategui-ar-unresolved,,,56,56,27,2.074,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,2.0741,
+2003-04,2,club-atletico-defensores-unidos,60,53,45,158,86,1.837,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.8372,
+2003-04,3,victoriano-arenas-1965,49,46,48,143,86,1.662,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.6628,
+2003-04,4,fenix-buenos-aires-1965,63,38,39,140,86,1.627,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.6279,
+2003-04,5,lugano-ar-unresolved,58,39,37,133,86,1.546,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.5465,printed total 133 != column sum 134
+2003-04,6,puerto-nuevo-ar-unresolved,53,41,38,132,86,1.534,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.5349,
+2003-04,7,leandro-n-alem-1965,33,38,56,127,86,1.476,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.4767,
+2003-04,8,yupanqui-ar-unresolved,24,57,46,127,86,1.476,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.4767,
+2003-04,9,central-ballester-ar-unresolved,48,36,32,117,86,1.360,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.3605,printed total 117 != column sum 116
+2003-04,10,juventud-unida-san-miguel-1965,42,46,29,117,86,1.360,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.3605,
+2003-04,11,club-atletico-ferrocarril-midland,,32,37,69,54,1.277,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.2778,
+2003-04,12,barracas-bolivar-ar-unresolved,34,16,42,92,86,1.069,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.0698,
+2003-04,13,ferrocarril-urquiza-ar-unresolved,20,42,28,90,86,1.046,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.0465,
+2003-04,14,deportivo-riestra,,28,27,55,54,1.018,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,1.0185,
+2003-04,15,muniz-ar-unresolved,,,25,25,27,0.925,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,0.9259,
+2003-04,16,centro-espanol-villa-sarmiento-1965,45,12,23,80,86,0.930,,SRC:https://www.rsssf.org/tablesa/arg5-04.html,0.9302,
+2003-04,17,claypole-ar-unresolved,30,28,20,78,86,0.906,[*],SRC:https://www.rsssf.org/tablesa/arg5-04.html,0.9070,
+2003-04,18,atlas-ar-unresolved,22,34,20,76,86,0.883,Relegated,SRC:https://www.rsssf.org/tablesa/arg5-04.html,0.8837,

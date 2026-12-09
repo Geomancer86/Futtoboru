@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2003-04,1,instituto-atletico-central-cordoba,19,10,6,3,34,22,36,[Apertura Winners],SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,2,club-atletico-belgrano,19,8,5,6,24,19,29,re-sum from printed results differs (P W D L GF GA Pts): 19-8-5-6-24-18-29; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,3,club-atletico-san-martin-mendoza,19,7,8,4,20,16,29,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,4,huracan-tres-arroyos-ar-unresolved,19,7,7,5,29,24,28,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,5,comision-actividades-infantiles-ar-unresolved,19,7,6,6,32,30,27,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,6,gimnasia-y-esgrima-de-jujuy,19,7,6,6,24,24,27,re-sum from printed results differs (P W D L GF GA Pts): 18-6-6-6-22-23-24; printed table differs from the printed results; kept as printed; printed results list holds 18 of the 19 matches,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,7,defensa-y-justicia,19,8,3,8,22,22,27,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,8,club-atletico-defensores-de-belgrano,19,6,8,5,27,19,26,re-sum from printed results differs (P W D L GF GA Pts): 19-6-8-5-28-20-26; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,9,club-atletico-huracan,19,6,8,5,18,20,26,re-sum from printed results differs (P W D L GF GA Pts): 19-6-8-5-19-21-26; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,10,juventud-antoniana-salta,19,7,4,8,25,27,25,re-sum from printed results differs (P W D L GF GA Pts): 19-7-4-8-25-28-25; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,11,godoy-cruz-antonio-tomba,19,6,7,6,17,21,25,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,12,ferro-carril-oeste,19,6,6,7,23,18,24,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,13,argentinos-juniors,19,4,11,4,28,23,23,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,14,tiro-federal-rosario,19,4,11,4,26,28,23,re-sum from printed results differs (P W D L GF GA Pts): 18-4-11-3-25-26-23; printed table differs from the printed results; kept as printed; printed results list holds 18 of the 19 matches,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,15,club-atletico-los-andes,19,4,9,6,16,17,21,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,16,club-almagro,19,5,6,8,22,24,21,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,17,club-atletico-union-santa-fe,19,4,9,6,19,22,21,re-sum from printed results differs (P W D L GF GA Pts): 19-4-9-6-20-23-21; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,18,club-el-porvenir,19,5,6,8,19,26,21,re-sum from printed results differs (P W D L GF GA Pts): 19-5-6-8-18-26-21; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,19,gimnasia-y-esgrima-concepcion-del-uruguay,19,3,10,6,14,27,19,,SRC:https://www.rsssf.org/tablesa/arg2-04.html
+2003-04,20,club-atletico-san-martin-san-juan,19,4,6,9,18,27,18,re-sum from printed results differs (P W D L GF GA Pts): 19-5-6-8-18-27-21; printed table differs from the printed results; kept as printed,SRC:https://www.rsssf.org/tablesa/arg2-04.html

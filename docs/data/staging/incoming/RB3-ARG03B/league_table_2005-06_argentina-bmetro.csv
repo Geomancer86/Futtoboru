@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2005-06,1,platense,34,16,11,7,57,35,59,Champions and Promoted,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,2,club-atletico-sarmiento-junin,34,16,10,8,60,42,58,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,3,club-atletico-temperley,34,16,10,8,41,30,58,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,4,club-deportivo-moron,34,15,11,8,51,36,56,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,5,club-atletico-defensores-de-belgrano,34,14,13,7,45,35,55,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,6,central-cordoba-rosario,34,15,7,12,54,44,52,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,7,deportivo-armenio-ar-unresolved,34,14,10,10,34,30,52,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,8,estudiantes-buenos-aires,34,11,18,5,31,25,51,Reducido,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,9,talleres-remedios-de-escalada,34,15,6,13,42,44,51,"Reducido; the difference is the San Telmo v Talleres (RE) match, not played and awarded 0-1 against both clubs (a 0-1 defeat for each in the printed table); re-sum from printed results differs (P W D L GF GA Pts): 33-15-6-12-42-43-51; printed table differs from the printed results; kept as printed; printed results list holds 33 of the 34 matches",SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,10,social-espanol-ar-unresolved,34,12,13,9,45,40,49,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,11,club-almirante-brown,34,14,6,14,49,51,48,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,12,all-boys,34,13,9,12,46,48,48,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,13,club-atletico-atlanta,34,12,10,12,42,43,46,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,14,club-tristan-suarez,34,11,11,12,33,38,44,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,15,flandria-1965,34,10,13,11,29,31,43,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,16,sportivo-italiano-ar-unresolved,34,7,15,12,38,42,36,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,17,club-atletico-los-andes,34,7,14,13,36,40,35,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,18,comunicaciones-buenos-aires-1965,34,8,11,15,35,40,35,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,19,defensores-de-cambaceres-1965,34,6,14,14,33,47,32,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,20,deportivo-laferrere-ar-unresolved,34,6,13,15,27,38,31,,SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,21,club-atletico-san-telmo,34,5,15,14,25,45,30,"the difference is the San Telmo v Talleres (RE) match, not played and awarded 0-1 against both clubs (a 0-1 defeat for each in the printed table); re-sum from printed results differs (P W D L GF GA Pts): 33-5-15-13-25-44-30; printed table differs from the printed results; kept as printed; printed results list holds 33 of the 34 matches",SRC:https://www.rsssf.org/tablesa/arg3-06.html
+2005-06,22,brown-de-adrogue-1965,34,5,10,19,33,64,25,,SRC:https://www.rsssf.org/tablesa/arg3-06.html

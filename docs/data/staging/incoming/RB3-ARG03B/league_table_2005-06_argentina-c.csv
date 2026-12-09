@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+2005-06,1,deportivo-merlo-ar-unresolved,28,19,4,5,64,30,61,Champions and Promoted,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,2,lujan-1965,28,16,5,7,45,34,53,Qualify to Reducido,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,3,barracas-bolivar-ar-unresolved,28,12,10,6,40,26,48,"Qualify to Reducido; printed points 48 differ from 3W+D = 46 (footnote deduction or fault, kept as printed); re-sum from printed results differs (P W D L GF GA Pts): 28-12-10-6-40-26-46; printed table differs from the printed results; kept as printed",SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,4,argentino-de-rosario-ar-unresolved,28,10,13,5,39,27,43,"Winners Zona Par, qualify to Second Phase Reducido",SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,5,excursionistas-buenos-aires,28,11,10,7,41,30,43,Qualify to Reducido,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,6,sacachispas-1965,28,10,12,6,41,35,42,Qualify to Reducido,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,7,fenix-buenos-aires-1965,28,11,9,8,32,26,42,Qualify to Reducido,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,8,argentino-de-merlo-ar-unresolved,28,10,9,9,35,28,39,Qualify to Reducido,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,9,club-atletico-colegiales-argentina,28,11,6,11,34,29,39,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,10,club-atletico-acassuso,28,9,11,8,29,24,38,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,11,sportivo-dock-sud,28,8,12,8,24,24,36,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,12,san-martin-de-burzaco-ar-unresolved,28,7,13,8,37,44,34,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,13,club-atletico-san-miguel,28,8,10,10,26,37,34,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,14,canuelas-ar-unresolved,28,8,9,11,33,42,33,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,15,barracas-central,28,9,5,14,31,44,32,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,16,villa-dalmine,28,8,8,12,26,41,32,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,17,jj-urquiza-1965,28,7,9,12,25,34,30,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,18,general-lamadrid-1965,28,6,12,10,29,35,30,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,19,villa-san-carlos-ar-unresolved,28,4,10,14,31,51,22,,SRC:https://www.rsssf.org/tablesa/arg4-06.html
+2005-06,20,argentino-de-quilmes,28,4,7,17,22,43,19,,SRC:https://www.rsssf.org/tablesa/arg4-06.html

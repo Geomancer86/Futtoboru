@@ -1,0 +1,10 @@
+season,pos,club_id,pts_2001-02,pts_2002-03,pts_2003-04,pts_total,matches_played,average,status,source,average_computed,note
+2003-04,1,argentinos-juniors,,74,59,133,76,1.750,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,1.7500,
+2003-04,2,ferro-carril-oeste,,,54,54,38,1.421,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,1.4211,
+2003-04,3,club-atletico-huracan,,,54,54,38,1.421,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,1.4211,
+2003-04,4,club-almagro,43,59,58,160,114,1.403,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,1.4035,
+2003-04,5,defensa-y-justicia,57,55,48,160,114,1.403,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,1.4035,
+2003-04,6,club-el-porvenir,59,42,52,153,114,1.342,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,1.3421,
+2003-04,7,club-atletico-defensores-de-belgrano,56,49,46,151,114,1.324,,SRC:https://www.rsssf.org/tablesa/arg2-04.html,1.3246,
+2003-04,8,club-atletico-union-santa-fe,,,47,47,38,1.236,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg2-04.html,1.2368,
+2003-04,9,club-atletico-los-andes,49,45,46,140,114,1.228,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-04.html,1.2281,

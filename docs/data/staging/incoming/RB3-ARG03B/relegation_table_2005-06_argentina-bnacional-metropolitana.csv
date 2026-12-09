@@ -1,0 +1,10 @@
+season,pos,club_id,pts_2003-04,pts_2004-05,pts_2005-06,pts_total,matches_played,average,status,source,average_computed,note
+2005-06,1,club-atletico-huracan,54,61,56,171,114,1.500,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,1.5000,
+2005-06,2,club-atletico-tigre,0,0,55,55,38,1.447,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,1.4474,
+2005-06,3,club-almagro,58,0,52,110,76,1.447,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,1.4474,
+2005-06,4,nueva-chicago,0,55,54,109,76,1.434,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,1.4342,
+2005-06,5,chacarita-juniors,0,45,60,105,76,1.382,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,1.3816,
+2005-06,6,ferro-carril-oeste,54,52,43,149,114,1.307,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,1.3070,
+2005-06,7,club-atletico-union-santa-fe,47,51,46,144,114,1.263,,SRC:https://www.rsssf.org/tablesa/arg2-06.html,1.2632,
+2005-06,8,defensa-y-justicia,48,40,51,139,114,1.219,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg2-06.html,1.2193,
+2005-06,9,club-el-porvenir,52,46,40,138,114,1.211,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-06.html,1.2105,
