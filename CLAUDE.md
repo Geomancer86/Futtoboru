@@ -41,6 +41,10 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
 11. **D87 (producer 2026-12-09): the release is delayed, no date.** Keep pushing data, seasons, features, QoL and UI toward
    VISION as planned, every slot busy on both machines; Argentina 1965+ must be top notch in gameplay (D85 first after bugs).
    No playtest jars or human sessions until the producer asks. Save size is not a goal (only freezes are bugs).
+12. **D88 (producer 2026-12-09): playable national sides now** (D44's 1.x item pulled forward), after the D85 cards: a dated
+   international calendar as data for every country (qualifiers, continental championships, cups, friendlies, tours, by their
+   period names: the Jules Rimet Cup, the Campeonato Sudamericano), call-ups from all clubs, and a national-team job (squad,
+   scouting, staff, the authority's budget, matches on ECS). No tournament or year in Java (D80).
 If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
 
 ## Tests: the whole rule (D40; one statement, BUILD.md "The gate" says the same)
