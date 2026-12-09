@@ -542,6 +542,28 @@ public class MatchPreviewScreenTable extends VisTable {
         return "orders_style_" + style.name().toLowerCase(java.util.Locale.ROOT);
     }
 
+    /** TB-10b: the actor name of the board in the orders card (tests) */
+    public static final String ORDERS_BOARD_NAME = "hub-orders-board";
+    private com.rndmodgames.futtoboru.tables.tactics.TacticBoardEdit boardEdit;
+
+    /** TB-10b: the shared board over the standing sheet; a move refreshes the hub's orders and warnings */
+    private void addBoard(VisTable card, Club club, TeamSheet sheet) {
+        SaveGame save = game.getSession().getGame();
+        if (boardEdit == null || !boardEdit.isFor(club, save)) {
+            boardEdit = new com.rndmodgames.futtoboru.tables.tactics.TacticBoardEdit(club, () -> sheet,
+                    () -> sheet.getTactic(), save, TeamSheets.isManaged(club, save));
+        }
+        com.rndmodgames.futtoboru.ui.TacticBoardPanel panel = new com.rndmodgames.futtoboru.ui.TacticBoardPanel(
+                boardEdit, () -> {
+                    TacticLibrary.followSheet(club, sheet, save.getGameDate());
+                    updateDynamicComponents();
+                });
+        VisTable wrap = new VisTable();
+        wrap.setName(ORDERS_BOARD_NAME);
+        wrap.add(panel).left();
+        card.add(wrap).colspan(2).left().padBottom(UiTheme.space("sm")).row();
+    }
+
     /** A captain's choice in the card's box (null id: nobody). */
     private record CaptainChoice(Long id, String label) {
         @Override
@@ -563,6 +585,7 @@ public class MatchPreviewScreenTable extends VisTable {
         VisLabel title = new WrapLabel(LanguageModLoader.getValue("orders_title"));
         title.setColor(UiTheme.color("text.heading"));
         card.add(title).colspan(2).left().row();
+        addBoard(card, club, sheet); // TB-10b
 
         VisSelectBox<TeamShape> shapeBox = new VisSelectBox<TeamShape>() {
             @Override

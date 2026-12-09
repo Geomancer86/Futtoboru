@@ -682,6 +682,44 @@ class MatchHubFlowTest {
         }
     }
 
+    /** TB-10b: the orders card holds the shared board over the standing sheet, inside the window at both sizes. */
+    @Test
+    void theOrdersCardHoldsTheBoardAtBothSizes() {
+        Match match = nextMatch(game.getCurrentClub());
+        assertNotNull(match);
+        game.setGameDate(match.getMatchDateTime().toLocalDate().atTime(8, 0));
+        try {
+            for (float[] size : new float[][] { { 1280, 720 }, { 960, 540 } }) {
+                graphics.set((int) size[0], (int) size[1]);
+                application.getSession().navigation().reset();
+                MainGameScreen screen = new MainGameScreen(application);
+                try {
+                    screen.resize((int) size[0], (int) size[1]);
+                    frame(screen);
+                    screen.menuManager.openMenuEntry(GameScreenId.HOME);
+                    screen.menuManager.showMatchPreview(match);
+                    frame(screen);
+                    press(stepButton(screen, MatchHub.Step.CAPTAIN_ORDERS));
+                    frame(screen);
+                    frame(screen);
+                    Actor board = screen.stage().getRoot().findActor(MatchPreviewScreenTable.ORDERS_BOARD_NAME);
+                    String where = (int) size[0] + "x" + (int) size[1];
+                    assertNotNull(board, where + ": the board in the orders card");
+                    assertNotNull(screen.stage().getRoot().findActor(
+                            com.rndmodgames.futtoboru.ui.TacticBoardPanel.NAME), where + ": the shared panel");
+                    com.badlogic.gdx.math.Vector2 at = board.localToStageCoordinates(
+                            new com.badlogic.gdx.math.Vector2(0, 0));
+                    assertTrue(at.x >= -0.5f && at.x + board.getWidth() <= screen.stage().getWidth() + 0.5f,
+                            where + ": board " + at.x + "+" + board.getWidth());
+                } finally {
+                    screen.dispose();
+                }
+            }
+        } finally {
+            graphics.set(1280, 720);
+        }
+    }
+
     private static void assertHub(MainGameScreen screen, String when) {
         assertEquals(GameScreenId.MATCH_PREVIEW, current(), when + ": the hub");
         for (MatchHub.Step step : MatchHub.Step.values()) {
