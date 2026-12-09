@@ -174,13 +174,14 @@ public final class CommitteeManager {
             }
         }
 
+        // ASM-08 (D31): the player's stand (and every AI club's slates) at the club's election, on its dated day; first,
+        // so that the same day's confidence vote below cannot dismiss him before his own vote is held and answered
+        com.rndmodgames.futtoboru.engine.era.ClubBoardElection.day(game, club, today, root);
+
         // MGR-12: a comision directiva's socios vote on its election day (may seat a new comision, dismiss the top post)
         if (ComisionElections.day(game, club, c, today, root, staff)) {
             holder = judgedId(game, club);
         }
-
-        // ASM-08: the player's stand (and every AI club's slates) at the club's election, on its dated day
-        com.rndmodgames.futtoboru.engine.era.ClubBoardElection.day(game, club, today, root);
 
         boolean newSeason = c.getSeasonYear() == null || c.getSeasonYear() < year;
         RouteGoals.closeSeason(game, club, c, year, today, ours, messages); // ARG67-10b: no dangling objective
