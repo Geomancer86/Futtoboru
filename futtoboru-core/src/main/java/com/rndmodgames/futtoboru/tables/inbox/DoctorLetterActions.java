@@ -14,7 +14,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * SUCC-11 (Q-10): under the doctor's letter, the why line and "Hand over early", which opens SUCC-07's hand-over (the
- * choice is made from the Personal details page), or the answer once a hand-over is open.
+ * choice screen opens at once), or the answer once a hand-over is open.
  */
 public final class DoctorLetterActions {
 
@@ -27,6 +27,11 @@ public final class DoctorLetterActions {
 
     /** @return the actions of this letter, or null when it is not the doctor's letter */
     public static VisTable of(SaveGame game, Message letter, Runnable refresh) {
+        return of(game, letter, refresh, null);
+    }
+
+    /** @param openChoice opens the succession choice screen once the hand-over is open (null: nothing) */
+    public static VisTable of(SaveGame game, Message letter, Runnable refresh, Runnable openChoice) {
         if (game == null || letter == null || !SuccessionCare.MSG_DOCTOR.equals(letter.getMessageType())) {
             return null;
         }
@@ -53,6 +58,9 @@ public final class DoctorLetterActions {
                 SuccessionCare.handOver(game);
                 if (refresh != null) {
                     refresh.run();
+                }
+                if (openChoice != null && game.getSuccession() != null) {
+                    openChoice.run();
                 }
             }
         });

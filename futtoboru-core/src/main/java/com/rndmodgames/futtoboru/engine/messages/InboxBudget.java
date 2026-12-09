@@ -54,7 +54,7 @@ public final class InboxBudget {
     static final Set<String> ALWAYS_SHOWN = Set.of("MATCH_RESULT", "WELCOME", "SEASON_SUMMARY", "COMMITTEE_WARNING",
             "COMMITTEE_FINAL_WARNING", "COMMITTEE_DISMISSAL", "COMMITTEE_RELIEVED", "COMMITTEE_REVIEW", "COMMITTEE_TESTIMONIAL",
             "REELECTION_RESULT", "CUP_DRAW_RESULT", "LEAGUE_COMPLETE", "CUP_COMPLETE",
-            "FAMILY_BIRTH"); // SUCC-05: a child born is never folded into the digest
+            "FAMILY_BIRTH", "FAMILY_CHILD"); // SUCC-05: a child born is never folded into the digest
 
     /** Prefixes of kinds that always reach the tray (pre-season items, debts, job letters). */
     static final List<String> ALWAYS_SHOWN_PREFIXES = List.of(com.rndmodgames.futtoboru.engine.preseason.Preseason.MSG_PREFIX,
