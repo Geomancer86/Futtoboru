@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2008-06-25,club-atletico-belgrano,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,promotion-relegation-playoff,first-leg,scorers as printed: Matías Gigli 76; Facundo Sava 14
+2008-06-25,club-atletico-union-santa-fe,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg08.html,,promotion-relegation-playoff,first-leg,scorers as printed: Juan José Serrizuela 44; César Carranza 34
+2008-06-29,racing-club-avellaneda,club-atletico-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,promotion-relegation-playoff,second-leg,scorers as printed: Maximiliano Moralez 10; printed outcome line: NB: Racing Club and Gimnasia y Esgrima (Jujuy) remain at 1st level
+2008-06-29,gimnasia-y-esgrima-de-jujuy,club-atletico-union-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg08.html,,promotion-relegation-playoff,second-leg,scorers as printed: Juan José Arraya 69; printed outcome line: NB: Racing Club and Gimnasia y Esgrima (Jujuy) remain at 1st level
