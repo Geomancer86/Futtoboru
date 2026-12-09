@@ -428,7 +428,7 @@ public class ReElectionManager {
      * no professional on its books. A club of that band that has turned professional may; a club that engages only
      * amateurs for want of money (FIX-DEBT) is not of that stance and may apply.
      */
-    static boolean amateurClub(Club club, int year) {
+    public static boolean amateurClub(Club club, int year) {
         if (club.getDataId() == null || !ContractBand.AMATEUR.equals(ContractBand.forStanding(
                 DatabaseLoader.getInstance().getContractBands(year), club.getDataId(), ContractBand.OTHER).getStanding())) {
             return false;

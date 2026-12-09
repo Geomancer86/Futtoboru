@@ -295,6 +295,31 @@ class AllianceFoundingTests extends BaseTest {
     }
 
     @Test
+    void anAmateurClubByStanceNeverStandsForAnEmptyChair() {
+        // FIX-ALLIANCE-AM (D31): Corinthians and Old Brightonians (the data's amateur band, amateurs only) never sought
+        // league football: they do not stand, so the ballot never fills a chair with them; a professional club still may
+        for (long seed = 1888; seed < 1896; seed++) {
+            build(seed, 40, false);
+            Club corinthians = world.club(20);
+            Club oldBoys = world.club(21);
+            corinthians.setDataId("corinthians");
+            oldBoys.setDataId("old-brightonians");
+            FoundingRule r = rule(List.of("nl-12", "nl-13", "nl-14", "nl-15", "nl-16"), 12, 6);
+            AllianceFounding founding = founding(r);
+            assertFalse(founding.mayStand(corinthians, 1889), "Corinthians stood for the Alliance");
+            assertFalse(founding.mayStand(oldBoys, 1889), "Old Brightonians stood for the Alliance");
+            assertTrue(founding.mayStand(world.club(22), 1889), "a professional club may stand");
+            LeagueFounding state = openAndHold(founding);
+            assertFalse(state.getCandidateIds().isEmpty(), "seed " + seed + ": clubs stood");
+            for (Club c : List.of(corinthians, oldBoys)) {
+                assertFalse(state.getCandidateIds().contains(c.getId()), "seed " + seed + ": " + c.getDataId() + " stood");
+                assertFalse(Leagues.lists(Leagues.byDataId(world.game, FoundingRule.ALLIANCE), c),
+                        "seed " + seed + ": " + c.getDataId() + " is in the Alliance");
+            }
+        }
+    }
+
+    @Test
     void fewerThanSixClubsLapsesWithALetterAndIsTriedAgainNextSpring() {
         build(1888, 15, false); // only three clubs outside the League
         FoundingRule r = rule(List.of("nl-12", "nl-13", "nl-14"), 12, 6);

@@ -690,9 +690,13 @@ public final class GameInvariants {
                 }
                 // FIX-UNPLAYED90: the journey to a match stopped for bad light and voided was made and paid on its
                 // first day; the void clears the match's travel (DarkStops.clearPlay), the replay books its own
+                // FIX-ALLIANCE-AM: a match first called off by frost keeps that first day in postponedFrom, so the
+                // voided day may be any day from it up to (not on) the replay (Derby Midland v Newcastle West End: put
+                // off 7 Dec 1889 to the 9th, stopped for bad light on the 9th, replayed the 11th)
                 if (c.getId().equals(m.getAwayClubId()) && m.getDarkVoids() != null && m.getDarkVoids() > 0
-                        && m.getPostponedFrom() != null
-                        && m.getPostponedFrom().toLocalDate().equals(e.getPeriodStart().toLocalDate())) {
+                        && m.getPostponedFrom() != null && m.getMatchDateTime() != null
+                        && !e.getPeriodStart().toLocalDate().isBefore(m.getPostponedFrom().toLocalDate())
+                        && e.getPeriodStart().toLocalDate().isBefore(m.getMatchDateTime().toLocalDate())) {
                     return true;
                 }
                 if (c.getId().equals(m.getHomeClubId()) && m.getMatchType() != null

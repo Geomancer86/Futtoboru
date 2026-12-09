@@ -259,7 +259,7 @@ public final class AllianceFounding {
         }
         // PACK-91 (D31): a club of another country (the player at Linfield) does not stand for an English chair; it
         // was elected, then the Irish League took it mid-season on 14 March 1890 with 15 Alliance games on its table
-        if (own != null && f.getPlayerClubId() == null && eligible(own) && ofLeagueCountry(own)) {
+        if (own != null && f.getPlayerClubId() == null && mayStand(own, now.getYear())) {
             f.setPlayerClubId(own.getId()); // not on the list: may stand for an empty chair
         }
         Log.info(Log.ENGINE_AUTHORITY, "AllianceFounding", rule.name() + ": " + f.getInvitedIds().size()
@@ -351,7 +351,7 @@ public final class AllianceFounding {
             if (f.isPlayerInvited()) {
                 (LeagueFounding.JOIN.equals(a) ? f.getAcceptedIds() : f.getDeclinedIds()).add(own.getId());
             } else {
-                ownStands = LeagueFounding.JOIN.equals(a) && ofLeagueCountry(own);
+                ownStands = LeagueFounding.JOIN.equals(a) && mayStand(own, f.getYear());
             }
         }
         // a club that took a League place since its answer is no founder
@@ -419,15 +419,25 @@ public final class AllianceFounding {
         return c.getCountry().getId() != null ? "#" + c.getCountry().getId() : null;
     }
 
-    /** Non-League clubs of the League's country with an XI and a ground, not invited, by id. */
+    /**
+     * FIX-ALLIANCE-AM (D31): a club not on the invitation list may stand for an empty chair: eligible, of the League's
+     * country, and not an amateur club by stance ({@link ReElectionManager#amateurClub}: the data's {@code amateur} wage
+     * band, no professional on its books). The old boys', university and gentlemen's sides never sought league
+     * football; a club the sourced invitations name is asked still.
+     */
+    boolean mayStand(Club club, int year) {
+        return eligible(club) && ofLeagueCountry(club) && !ReElectionManager.amateurClub(club, year);
+    }
+
+    /** Non-League clubs of the League's country with an XI and a ground, not invited, not amateur by stance, by id. */
     private List<Club> standingCandidates(LeagueFounding f, Club own) {
         List<Club> out = new ArrayList<>();
         for (Club c : save().getAllClubs()) {
-            if (!eligible(c) || f.getInvitedIds().contains(c.getId()) || (own != null && own.getId().equals(c.getId()))
+            if (c == null || f.getInvitedIds().contains(c.getId()) || (own != null && own.getId().equals(c.getId()))
                     || out.contains(c)) {
                 continue;
             }
-            if (!ofLeagueCountry(c)) {
+            if (!mayStand(c, f.getYear())) {
                 continue;
             }
             out.add(c);

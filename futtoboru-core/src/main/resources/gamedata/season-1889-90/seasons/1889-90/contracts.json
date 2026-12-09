@@ -43,7 +43,11 @@
       "swifts",
       "chatham-town",
       "heeley",
-      "derby-junction"
+      "derby-junction",
+      "corinthians",
+      "casuals",
+      "oxford-university",
+      "wellingborough-grammar-school"
     ],
     "professionalShare": 0,
     "seasonWageMin": 0,
@@ -62,7 +66,10 @@
       "https://en.wikipedia.org/wiki/Swifts_F.C.",
       "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
       "https://en.wikipedia.org/wiki/Heeley_F.C.",
-      "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
+      "https://en.wikipedia.org/wiki/Derby_Junction_F.C.",
+      "https://en.wikipedia.org/wiki/Corinthian_F.C.",
+      "https://en.wikipedia.org/wiki/Casuals_F.C.",
+      "https://en.wikipedia.org/wiki/Oxford_University_A.F.C."
     ],
     "notes": "1889-90: no staged money row; every field inherited (see provenance)."
   }
