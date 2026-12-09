@@ -137,6 +137,66 @@
     ]
   },
   {
+    "id": "argentine-torneo-regional",
+    "name": "Torneo Regional",
+    "longName": "Torneo Regional of the Asociacion del Futbol Argentino (the interior leagues qualifier for the Nacional)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "ARG67-05a (D85, RP-ARG65REG and RP-ARG65REG2): the AFA qualifier for the interior clubs, the route to the Nacional from 1967. 1967: the winners of 21 provincial leagues in 4 groups (A 4 clubs, B 5, C 6, D 6); the four group winners play the 1967 Nacional (Central Cordoba SdE, San Martin Mendoza, Chaco For Ever, San Lorenzo MdP; two reads agree), the losing finalists the Promocional (not built). Its entrants are the qualification.json rows of this id: the sourced clubs that are in the world, by name, each with its group, until the regional leagues are (ARG67-07). A group with one club in the world is won by it; a group with two or more is played, so its winner is whoever wins it. Not sourced for 1967 and placeholder: the legs (home and away as in 1968), the points and tie-break, the dates (Sundays, the last the week before the Nacional qualification day), the venues. 1968-72 formats are ARG67-05b.",
+    "table": [
+      {
+        "from": "1967",
+        "until": "1967",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "the group tables count 2 points a win like the Nacional; the points and the tie-break are not printed for the Regional (goal average, placeholder D30)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1967",
+        "until": "1967",
+        "kind": "groups",
+        "groups": 4,
+        "groupSize": 6,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+          "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "21 league winners in 4 groups A-D (4, 5, 6 and 6 clubs, groupSize is the largest); the group winners to the Nacional. The legs (home and away) are a placeholder: the 1967 page prints no fixtures."
+      }
+    ]
+  },
+  {
     "id": "argentine-primera-b",
     "name": "Argentine Primera B",
     "longName": "Primera B, the second division of the Asociacion del Futbol Argentino",

@@ -3,7 +3,7 @@
     90000,
     99999
   ],
-  "next": 90152,
+  "next": 90153,
   "ids": {
     "continent": {},
     "country": {},
@@ -15,7 +15,8 @@
       "argentine-primera-c": 90105,
       "argentine-primera-d": 90106,
       "argentine-metropolitano": 90107,
-      "argentine-nacional": 90108
+      "argentine-nacional": 90108,
+      "argentine-torneo-regional": 90152
     },
     "club": {
       "buenos-aires-and-rosario-railway": 90000,

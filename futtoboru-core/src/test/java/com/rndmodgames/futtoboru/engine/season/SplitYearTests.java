@@ -54,6 +54,7 @@ class SplitYearTests {
 
     static final String METRO = "argentine-metropolitano";
     static final String NACIONAL = "argentine-nacional";
+    static final String REGIONAL = "argentine-torneo-regional";
 
     /** ARG67-01b: the shipped Nacional entry rows (season-1965/qualification.json), by year */
     static Map<Integer, Qualification.Rule> shippedNacionalRows() {
@@ -293,7 +294,12 @@ class SplitYearTests {
             List<String> old = OLD_INTERIOR.get(year);
             Qualification.Rule row = rows.get(year);
             assertTrue(row != null, "a row for " + year);
-            assertEquals(old, row.edges(Qualification.INVITATION).get(0).clubs(), year + " interior clubs");
+            if (year == 1967) { // ARG67-05a: the interim invitation is gone, the Regional's group winners enter
+                assertTrue(row.edges(Qualification.INVITATION).isEmpty(), "1967 has no invitation edge");
+                assertEquals(REGIONAL, row.edges(Qualification.STAGE).get(0).competition());
+            } else {
+                assertEquals(old, row.edges(Qualification.INVITATION).get(0).clubs(), year + " interior clubs");
+            }
             int metroPlaces = year == 1969 ? 13 : 12;
             // every interior club in the world, then one missing (its place to the Metropolitano's next best)
             for (int missing = -1; missing < old.size(); missing += old.size()) {
@@ -306,7 +312,8 @@ class SplitYearTests {
                     }
                 }
                 List<Long> want = oldNacionalClubs(metro, metroPlaces, interior, metroPlaces + old.size());
-                assertEquals(want, SplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get),
+                Map<String, List<Long>> winners = year == 1967 ? Map.of(REGIONAL, interior) : Map.of();
+                assertEquals(want, SplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get, winners),
                         year + " (missing " + missing + ")");
             }
         }
@@ -403,5 +410,71 @@ class SplitYearTests {
         LocalDate last = split.secondRoundDay(1971, 14, 15);
         assertTrue(last.isBefore(LocalDate.of(1971, 12, 23)), last.toString());
         assertEquals(split.secondOpening(1971).plusDays(3), split.secondRoundDay(1971, 1, 15), "the Wednesday after");
+    }
+
+    // ------------------------------------------------------------------------------------------------ ARG67-05a
+
+    private static Qualification.Rule regionalRow() {
+        try (InputStream in = SplitYearTests.class.getResourceAsStream("/gamedata/season-1965/qualification.json")) {
+            for (JsonValue v = new JsonReader().parse(in).child; v != null; v = v.next) {
+                Qualification.Rule r = Qualification.parse(v);
+                if (REGIONAL.equals(r.to())) {
+                    return r;
+                }
+            }
+        } catch (java.io.IOException e) {
+            throw new IllegalStateException(e);
+        }
+        return null;
+    }
+
+    /** ARG67-05a: the 1967 Nacional names the Regional by its rule (no id in Java); the other years name none */
+    @Test
+    void only1967sNacionalReadsTheRegionalsGroupWinners() {
+        assertEquals(REGIONAL, SplitYear.regionalId(NACIONAL, 1967));
+        for (int year = 1968; year <= 1972; year++) {
+            assertEquals(null, SplitYear.regionalId(NACIONAL, year), year + " is unchanged: no Regional edge yet");
+        }
+    }
+
+    /** ARG67-05a: the Regional's entry rows give the sourced groups: A and C are played, B and D have one club here */
+    @Test
+    void theRegionalRowPutsTheSourcedClubsInTheirGroups() {
+        Qualification.Rule row = regionalRow();
+        assertTrue(row != null && row.closed() && row.from() == 1967 && row.until() == 1967);
+        Map<String, List<String>> groups = new java.util.TreeMap<>();
+        for (Qualification.Edge e : row.edges(Qualification.INVITATION)) {
+            groups.put(e.stage(), e.clubs());
+        }
+        assertEquals(List.of("GA", "GB", "GC", "GD"), new ArrayList<>(groups.keySet()));
+        assertEquals(List.of("club-atletico-central-cordoba-santiago-del-estero", "gimnasia-y-esgrima-de-jujuy"),
+                groups.get("GA"));
+        assertEquals(List.of("club-atletico-san-martin-mendoza"), groups.get("GB"));
+        assertEquals(List.of("chaco-for-ever", "guarani-antonio-franco-posadas"), groups.get("GC"));
+        assertEquals(List.of("san-lorenzo-mar-del-plata-1965"), groups.get("GD"));
+    }
+
+    /**
+     * ARG67-05a: the Regional's winners are whoever won their groups: the Nacional takes them in group order, and a
+     * club that lost its group (history's winner or not) is out; a group with no winner gives its place to the
+     * Metropolitano's next best.
+     */
+    @Test
+    void theNacionalTakesTheGroupWinnersWhoeverTheyAre() {
+        CompetitionEdition metro = new CompetitionEdition();
+        metro.setSections(List.of(zone(1, 100, 11), zone(2, 200, 11)));
+        Qualification.Rule row = shippedNacionalRows().get(1967);
+        // group A won by the club history did not send (a Jujuy club here), B and D by their only club, C by Chaco
+        List<Long> winners = List.of(951L, 952L, 953L, 954L);
+        List<Long> clubs = SplitYear.nacionalClubs(metro, METRO, row, 1967, 16, d -> null, Map.of(REGIONAL, winners));
+        assertEquals(16, clubs.size());
+        assertEquals(winners, clubs.subList(12, 16), "the four group winners after the twelve of the Metropolitano");
+        assertFalse(clubs.contains(950L), "a club that lost its group is not in the Nacional");
+        // three groups played out: the fourth place goes to the Metropolitano's next best, not to a losing finalist
+        List<Long> three = SplitYear.nacionalClubs(metro, METRO, row, 1967, 16, d -> null,
+                Map.of(REGIONAL, winners.subList(0, 3)));
+        assertEquals(16, three.size());
+        assertEquals(winners.subList(0, 3), three.subList(12, 15));
+        assertTrue(three.get(15) >= 100L && three.get(15) < 300L, "the next best of the Metropolitano");
     }
 }
