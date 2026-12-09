@@ -416,6 +416,18 @@ public class TacticBoard extends WidgetGroup {
         return yAt(depthOf(s));
     }
 
+    /** REV65-11: the lateral a drag of {@code dx} pixels to the right moves a disc by (positive: to the left) */
+    public double lateralDelta(float dx) {
+        float span = getWidth() * LATERAL_SPAN;
+        return span <= 0 ? 0 : -dx / span;
+    }
+
+    /** REV65-11: the depth a drag of {@code dy} pixels up the board moves a disc by (positive: toward the goal attacked) */
+    public double depthDelta(float dy) {
+        float span = getHeight() * (FRONT - MARGIN_BOTTOM);
+        return span <= 0 ? 0 : dy / span;
+    }
+
     private float xAt(double lateral) {
         return getWidth() * (0.5f - (float) lateral * LATERAL_SPAN);
     }

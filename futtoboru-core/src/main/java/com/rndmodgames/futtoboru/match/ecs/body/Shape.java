@@ -387,6 +387,25 @@ public enum Shape {
         }
     }
 
+    /** REV65-11: the widest a disc moved on the tactics board puts a man (share of half the width), short of the line. */
+    public static final double OFFSET_LATERAL_MAX = 0.95;
+
+    /**
+     * REV65-11: a spot's depth with the offset of a disc moved on the tactics board ({@code dd}, a share of half the
+     * length toward the goal attacked), kept on the pitch; the depth itself, untouched, for no offset.
+     */
+    public static double offsetDepth(double depth, double dd) {
+        return dd == 0 ? depth : Math.min(1, Math.max(0.02, depth + dd));
+    }
+
+    /**
+     * REV65-11: a spot's lateral with the offset of a disc moved on the tactics board ({@code dl}, a share of half the
+     * width, to the left attacking), short of the touchline; the lateral itself, untouched, for no offset.
+     */
+    public static double offsetLateral(double lateral, double dl) {
+        return dl == 0 ? lateral : Math.max(-OFFSET_LATERAL_MAX, Math.min(OFFSET_LATERAL_MAX, lateral + dl));
+    }
+
     /** TAC65-05: the shape's spots per phase and duties per slot; null when it has none (the 1888-1957 shapes). */
     public Anchors anchors() {
         return anchors;

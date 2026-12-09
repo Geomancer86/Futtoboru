@@ -241,7 +241,10 @@ public class TacticSheetScreenTable extends VisTable {
         // TB-02: the board is editable: drag or keyboard moves write the standing team sheet
         com.rndmodgames.futtoboru.ui.TacticBoardPanel old = boardPanel;
         boolean hadFocus = boardHadFocus;
-        boardPanel = new com.rndmodgames.futtoboru.ui.TacticBoardPanel(boardEdit(), this::rebuild);
+        boardPanel = new com.rndmodgames.futtoboru.ui.TacticBoardPanel(boardEdit(), () -> {
+            dirty = !editing.equals(TacticLibrary.find(club, selectedId)); // REV65-11: a disc moved is an edit
+            rebuild();
+        });
         // TB-06: the instructions strip under the pitch, through the same choose path as the settings column
         boardPanel.setStrip(new TacticInstructionsStrip(catalogue, t, save, season(), country(), modern(),
                 UiTheme.size("tactics.board.w"), this::choose));

@@ -6209,8 +6209,20 @@ def check_tactics_roles(data, where: str, rep: Report, root: Path | None = None)
         rep.error(where, "expected an object")
         return
     for k in data:
-        if k not in ("version", "confidence", "notes", "roles"):
+        if k not in ("version", "confidence", "notes", "roles", "discOffset"):
             rep.error(where, f"unknown field `{k}`")
+    if "discOffset" in data:  # REV65-11: the tactics board's disc offset bounds (shares of half length / half width)
+        off = data["discOffset"]
+        if not isinstance(off, dict):
+            rep.error(where, "`discOffset` must be an object")
+        else:
+            for k in off:
+                if k not in ("depth", "lateral", "notes"):
+                    rep.error(where, f"`discOffset` has unknown field `{k}`")
+            for k in ("depth", "lateral"):
+                v = off.get(k)
+                if isinstance(v, bool) or not isinstance(v, (int, float)) or not 0 < v <= 0.5:
+                    rep.error(where, f"`discOffset.{k}` must be a number in (0, 0.5]")
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     if data.get("confidence") not in DATA_CONFIDENCE:
