@@ -73,11 +73,19 @@ public final class TacticEra {
 
         /** The reason in the current language ("Not allowed before the 1925-26 season: played as X"), "" if allowed. */
         public String reasonText() {
+            return reasonText(false);
+        }
+
+        /**
+         * The why line with the step it is played as in the words of the period ({@code modern}: the 1965+ words,
+         * TacticWords); TB-06 (D31): the 1965 sheet read "played as Independent", an 1888 word.
+         */
+        public String reasonText(boolean modern) {
             if (reasonKey == null) {
                 return "";
             }
             TacticCatalogue.Step played = TacticCatalogue.loadDefault().step(setting, playedAs);
-            String playedLabel = played != null ? LanguageModLoader.getValue(played.labelKey()) : String.valueOf(playedAs);
+            String playedLabel = played != null ? TacticWords.text(played.labelKey(), modern) : String.valueOf(playedAs);
             return LanguageModLoader.format(reasonKey, gateSeason == null ? "" : Season.label(gateSeason), playedLabel);
         }
     }
