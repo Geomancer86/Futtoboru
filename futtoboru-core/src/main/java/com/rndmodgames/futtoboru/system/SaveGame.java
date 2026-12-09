@@ -344,6 +344,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News> nationalManagerNews;
     /** NAT-14a (D88): the national post the player holds, with or without a club (saveVersion 16; null: none). */
     private com.rndmodgames.futtoboru.engine.internationals.NationalPost nationalPost;
+    /** NAT-14b (D88): the national posts open for applications (optional; absent in older saves). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalOffers.Vacancy> nationalVacancies;
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
     /** CRAM-WORLD: the world options the career began with (WorldOptions keys; optional, saveVersion 3). */
@@ -1096,6 +1098,14 @@ public class SaveGame implements Serializable {
             nationalManagerNews = new ArrayList<>();
         }
         return nationalManagerNews;
+    }
+
+    /** @return the national posts open for applications (never null, live list; NAT-14b) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalOffers.Vacancy> getNationalVacancies() {
+        if (nationalVacancies == null) {
+            nationalVacancies = new ArrayList<>();
+        }
+        return nationalVacancies;
     }
 
     /** @return the national post the player holds, or null (NAT-14a) */

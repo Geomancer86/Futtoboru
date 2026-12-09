@@ -151,6 +151,11 @@ public final class AwayWindows {
         return bodyCountry;
     }
 
+    /** NAT-14b: body id to country id, for the job offers (empty when nothing is loaded). */
+    public Map<String, String> bodyCountryMap() {
+        return bodyCountry == null ? Map.of() : bodyCountry;
+    }
+
     private Match match(CallUps.Fixture f) {
         for (Match m : matches) {
             if (m.date().equals(f.date()) && m.home().equals(f.home()) && m.away().equals(f.away())) {

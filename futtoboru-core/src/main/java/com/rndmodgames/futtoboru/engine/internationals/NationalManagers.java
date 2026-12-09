@@ -223,6 +223,14 @@ public final class NationalManagers {
         if (cur != null && cur.generated()) {
             return cur;
         }
+        if (cur != null && !cur.player()) {
+            game.getNationalManagers().remove(cur); // NAT-14b: his sourced term ended and no one is named
+            NationalOffers.open(game, country, day, "ended");
+            cur = null;
+        }
+        if (NationalOffers.blocks(game, country, day)) {
+            return null; // NAT-14b: the post is open on the job board: no man is made until the body picks
+        }
         return appoint(game, country, null, true, day, silent, cur);
     }
 
@@ -285,6 +293,7 @@ public final class NationalManagers {
         if (p.generated() && p.played >= MIN_MATCHES && p.confidence < DISMISS_BELOW) {
             game.getNationalManagers().remove(p);
             game.getNationalManagerNews().add(new News(day, "dismissed", country, p.fullName()));
+            NationalOffers.open(game, country, day, "dismissed"); // NAT-14b: the post goes on the job board
         }
     }
 
