@@ -32,6 +32,7 @@ import com.rndmodgames.futtoboru.engine.inbox.DelegateUndo;
 import com.rndmodgames.futtoboru.engine.inbox.DelegationCatalog;
 import com.rndmodgames.futtoboru.engine.inbox.InboxDelegate;
 import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.injuries.InjuryManager;
 import com.rndmodgames.futtoboru.engine.injuries.Treatments;
 import com.rndmodgames.futtoboru.engine.jobs.TrainerHiring;
@@ -46,6 +47,7 @@ import com.rndmodgames.futtoboru.engine.temporal.GroundCalls;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
+
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -422,6 +424,11 @@ public final class CraftLearning {
      * turns into growth.
      */
     public static void daily(SaveGame game, LocalDate today) {
+        daily(game, today, null);
+    }
+
+    /** As {@link #daily(SaveGame, LocalDate)}; a level the player's man crosses on Monday gets an inbox line (SUCC-17). */
+    public static void daily(SaveGame game, LocalDate today, MessageManager messages) {
         if (game == null || today == null) {
             return;
         }
@@ -437,13 +444,18 @@ public final class CraftLearning {
         StaffSchool.refresh(game, today); // CAREER-04c: who has been at the club long enough to teach
         CareerLanguages.monthly(game, today); // CAREER-11: living abroad teaches the language
         if (today.getDayOfWeek() == DayOfWeek.MONDAY) {
-            weekly(game, today);
+            weekly(game, today, messages);
             CareerLanguages.weekly(game, today); // CAREER-11: evening classes
         }
     }
 
     /** Mondays: every man with practice grows by it (the player's man by his level's numbers, all others Normal). */
     public static void weekly(SaveGame game, LocalDate today) {
+        weekly(game, today, null);
+    }
+
+    /** As {@link #weekly(SaveGame, LocalDate)}, announcing the player's man's level-ups (SUCC-17; AI men silently). */
+    public static void weekly(SaveGame game, LocalDate today, MessageManager messages) {
         if (game == null || game.getAllPersons() == null) {
             return;
         }
@@ -455,7 +467,11 @@ public final class CraftLearning {
                 if (mine && school == null) {
                     school = StaffSchool.forPlayer(game, today);
                 }
+                Map<String, Integer> before = mine ? CareerLevels.snapshot(p) : null;
                 grow(p, mine ? CraftRates.forMan(game, p) : normal, today, mine ? school : null);
+                if (mine) {
+                    CareerLevels.announce(game, p, CareerLevels.since(before, p), messages);
+                }
             }
         }
     }
