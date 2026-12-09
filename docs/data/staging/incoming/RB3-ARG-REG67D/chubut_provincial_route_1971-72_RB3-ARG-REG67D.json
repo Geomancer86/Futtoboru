@@ -1,0 +1,141 @@
+{
+ "id": "chubut_regional_entry_1971_1972",
+ "batch": "RB3-ARG-REG67D",
+ "answer": "1971: a three-club provincial round robin (Huracan Comodoro Rivadavia, Racing Club Trelew, San Martin Esquel) in Apr-May 1971 sent Huracan; only three of the six printed rounds have scores. 1972: no provincial play-off is printed anywhere; Chubut had TWO entrants, Independiente (Trelew) as 1971 Oficial champion of the Liga del Valle and Huracan (Comodoro Rivadavia); they met each other inside Regional Group 3 and Independiente went through on away goals (2-0 home, 2-4 away) and then to the Nacional 1972.",
+ "1971": {
+  "entrants": [
+   "huracan-comodoro-rivadavia",
+   "racing-trelew",
+   "san-martin-esquel-ar-unresolved"
+  ],
+  "format": "preliminary phase, province of Chubut; 6 dated rounds printed, rounds 4-6 blank; no standings or points printed",
+  "matches": [
+   {
+    "round": 1,
+    "date": "1971-04-25",
+    "venue": "Comodoro Rivadavia",
+    "home": "Huracan",
+    "away": "San Martin (Esquel)",
+    "score": "1-2",
+    "note": "Racing off"
+   },
+   {
+    "round": 2,
+    "date": "1971-05-02",
+    "venue": "Trelew",
+    "home": "Racing Club",
+    "away": "Huracan",
+    "score": "0-1",
+    "note": "San Martin off"
+   },
+   {
+    "round": 3,
+    "date": "1971-05-09",
+    "venue": "Esquel",
+    "home": "San Martin",
+    "away": "Huracan",
+    "score": "0-2",
+    "note": "Racing off"
+   }
+  ],
+  "result": "\"Clasificado a la Fase Torneo por Chubut: Huracán de Comodoro Rivadavia.\" Huracan then won Regional Group 6 (Talleres de Canadon Seco, Cipolletti) with 6 pts, 3W 0D 1L, 11-5 (RSSSF) and qualified for the Nacional 1971.",
+  "confidence": "unverified",
+  "sources": [
+   "https://ascensodelinterior.com.ar/noticias/13884/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1971/",
+   "https://rsssf.org/tablesa/argint71.html"
+  ],
+  "sources_note": "the Ascenso del Interior page is the only one that prints the provincial matches (small-model summary of one page); RSSSF prints the Regional group and Huracan qualified; the es Wikipedia Comodoro league page says Huracan qualified for the Nacional and was the first league/province representative but prints no play-off",
+  "second_read_of_outcome": "sourced: Huracan was Chubut entrant (Ascenso 1971 page + RSSSF Regional 1971 + es Huracan page \"debut federal en el Torneo Regional 1971\")",
+  "league_context": "Comodoro 1971 titles on the league page: Clasificatorio Tiro Federal, Petit Torneo Huracan, Independencia Huracan; Valle del Chubut 1971 Oficial and Preparacion: Independiente (Trelew). So the Chubut entrant was not a league champion by a simple rule."
+ },
+ "1972": {
+  "provincial_playoff_printed": false,
+  "entrants": [
+   "independiente-trelew",
+   "huracan-comodoro-rivadavia"
+  ],
+  "qualification": [
+   {
+    "club": "independiente-trelew",
+    "route": "won the 1971 Torneo Oficial of the Liga de Futbol Valle del Chubut (\"gano el derecho a intervenir en el Torneo Regional 1972\")",
+    "source": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente_(Trelew)",
+    "confidence": "unverified"
+   },
+   {
+    "club": "huracan-comodoro-rivadavia",
+    "route": "not described; the Huracan page lists Clasificatorio 1972 as a Comodoro league title and its \"segundo Regional\" ended in the second round",
+    "source": "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Hurac%C3%A1n_(Comodoro_Rivadavia)",
+    "confidence": "unverified"
+   }
+  ],
+  "regional_group3_matches": [
+   {
+    "stage": "first round",
+    "date": "1972-05-28",
+    "home": "FC YCF (Rio Gallegos)",
+    "away": "Independiente (Trelew)",
+    "score": "0-1"
+   },
+   {
+    "stage": "first round",
+    "date": "1972-06-04",
+    "home": "Independiente (Trelew)",
+    "away": "FC YCF (Rio Gallegos)",
+    "score": "5-3"
+   },
+   {
+    "stage": "winners",
+    "date": "1972-06-11",
+    "home": "Independiente (Trelew)",
+    "away": "Huracan (Comodoro Rivadavia)",
+    "score": "2-0",
+    "venue": "Trelew (Villa Deportiva de Gaiman per diariojornada)"
+   },
+   {
+    "stage": "winners",
+    "date": "1972-06-18",
+    "home": "Huracan (Comodoro Rivadavia)",
+    "away": "Independiente (Trelew)",
+    "score": "4-2"
+   },
+   {
+    "stage": "winners vs losers",
+    "date": "1972-07-16",
+    "home": "Cipolletti",
+    "away": "Independiente (Trelew)",
+    "score": "2-1"
+   },
+   {
+    "stage": "winners vs losers",
+    "date": "1972-07-23",
+    "home": "Independiente (Trelew)",
+    "away": "Cipolletti",
+    "score": "1-0"
+   },
+   {
+    "stage": "winners final",
+    "date": "1972-07-30",
+    "home": "All Boys (Santa Rosa)",
+    "away": "Independiente (Trelew)",
+    "score": "1-0"
+   },
+   {
+    "stage": "winners final",
+    "date": "1972-08-06",
+    "home": "Independiente (Trelew)",
+    "away": "All Boys (Santa Rosa)",
+    "score": "1-0, 4-2 on penalties"
+   }
+  ],
+  "huracan_after": "Huracan lost the Group 3 winners tie on away goals (4-4), then went to a second stage vs Villa Congreso (Viedma): 0-1 and 2-2, out.",
+  "confidence": "sourced",
+  "sources": [
+   "https://rsssf.org/tablesa/argint72.html",
+   "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Independiente_(Trelew)",
+   "https://ascensodelinterior.com.ar/noticias/14109/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1972/",
+   "https://diariojornada.com.ar/330709/deportes/llanto_risa_canto_rojinegro_glorioso"
+  ],
+  "sources_note": "the first-round to winners-final scores are printed in the same form by RSSSF Regional 1972 and by the es Independiente (Trelew) page; the Huracan tie 2-0 / 2-4 is also in the diariojornada match account (4-4 aggregate, Independiente through on away goals). RSSSF/es Independiente: Independiente qualified to the Nacional 1972."
+ },
+ "correction_to_REG67C": "REG67C says Chubut sent one club per Regional through a provincial play-off the pages do not describe, 1972 Independiente. The 1972 pages print two Chubut clubs in Group 3 and no provincial play-off."
+}
