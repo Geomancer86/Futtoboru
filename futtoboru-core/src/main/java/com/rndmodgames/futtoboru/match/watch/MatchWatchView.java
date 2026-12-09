@@ -2952,23 +2952,11 @@ public final class MatchWatchView {
             return;
         }
         java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
-        subBoardPop.clear();
         subBoardPop.setName(SUB_BOARD_NAME);
         subBoardPop.setBackground(tinted("ticker.paper"));
-        subBoardPop.pad(UiTheme.space("sm"));
-        com.rndmodgames.futtoboru.ui.TacticBoardPanel panel = new com.rndmodgames.futtoboru.ui.TacticBoardPanel(
-                new SubstituteBoard(club, sheet, day, subPanel::state, this::substitute), this::refreshSubstitute);
-        VisScrollPane pane = new VisScrollPane(panel);
-        pane.setFadeScrollBars(false);
-        VisTextButton close = new VisTextButton(LanguageModLoader.getValue("watch_orders_close"));
-        close.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                subBoardPop.setVisible(false);
-            }
-        });
-        subBoardPop.add(pane).grow().row();
-        subBoardPop.add(close).growX().padTop(UiTheme.space("xs"));
+        SubstituteBoard.pop(subBoardPop, new com.rndmodgames.futtoboru.ui.TacticBoardPanel(
+                new SubstituteBoard(club, sheet, day, subPanel::state, this::substitute), this::refreshSubstitute),
+                () -> subBoardPop.setVisible(false));
         if (subBoardPop.getStage() == null) {
             stage.addActor(subBoardPop);
         }
@@ -2984,12 +2972,7 @@ public final class MatchWatchView {
         if (!subBoardPop.isVisible()) {
             return;
         }
-        float m = UiTheme.space("md");
-        subBoardPop.setBounds(m, m, Math.max(1f, stage.getViewport().getWorldWidth() - 2 * m),
-                Math.max(1f, stage.getViewport().getWorldHeight() - 2 * m));
-        subBoardPop.invalidateHierarchy();
-        subBoardPop.validate();
-        subBoardPop.toFront();
+        SubstituteBoard.layout(subBoardPop, stage.getViewport().getWorldWidth(), stage.getViewport().getWorldHeight());
     }
 
     // ---- MATCH-UX-11: the keys overlay ----------------------------------------------------------------------------

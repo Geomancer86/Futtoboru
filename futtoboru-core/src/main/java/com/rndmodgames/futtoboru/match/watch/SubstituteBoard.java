@@ -7,6 +7,12 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.Supplier;
 
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
+import com.kotcrab.vis.ui.widget.VisScrollPane;
+import com.kotcrab.vis.ui.widget.VisTable;
+import com.kotcrab.vis.ui.widget.VisTextButton;
+import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamSheet;
@@ -43,6 +49,33 @@ public final class SubstituteBoard implements TacticBoardPanel.Controller {
         this.day = day;
         this.state = state;
         this.sender = sender;
+    }
+
+    /** the pop-out: the board in a scroll pane over a Close button; {@code panel} is the board panel made on this controller */
+    public static VisTable pop(VisTable pop, TacticBoardPanel panel, Runnable onClose) {
+        pop.clear();
+        pop.pad(UiTheme.space("sm"));
+        VisScrollPane pane = new VisScrollPane(panel);
+        pane.setFadeScrollBars(false);
+        VisTextButton close = new VisTextButton(LanguageModLoader.getValue("watch_orders_close"));
+        close.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                onClose.run();
+            }
+        });
+        pop.add(pane).grow().row();
+        pop.add(close).growX().padTop(UiTheme.space("xs"));
+        return pop;
+    }
+
+    /** the pop-out fills the window inside a margin */
+    public static void layout(VisTable pop, float worldW, float worldH) {
+        float m = UiTheme.space("md");
+        pop.setBounds(m, m, Math.max(1f, worldW - 2 * m), Math.max(1f, worldH - 2 * m));
+        pop.invalidateHierarchy();
+        pop.validate();
+        pop.toFront();
     }
 
     @Override
