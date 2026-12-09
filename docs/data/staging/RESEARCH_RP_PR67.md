@@ -40,3 +40,8 @@ Rows: `proposed/presidents_1967_72_RP-PR67.json` (77 rows, `seasons_covered` per
 - Main club pages cut at 100000-character ranges: Independiente, Racing (names without years), Estudiantes, Rosario Central (names, no years), Huracán es not read again.
 - No Wikidata, no curl, no elgrafico; nothing inferred.
 - Not reached: 1968-72 interior Nacional clubs, part (a) (Newell's handover, River 1964-67, Primera B 1965).
+
+## Fold (RP-PR67, 2026-12-09)
+- `incoming/RP-PR67/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/presidents_1967_72_RP-PR67.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
