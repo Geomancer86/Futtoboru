@@ -103,7 +103,39 @@ public final class TacticBoardModel {
             }
             men.add(new TacticBoard.Man(p.getId(), nameOf(p), placed, bands, stars));
         }
-        return new TacticBoard.Model(shape.label(), slots, men);
+        return new TacticBoard.Model(shape.label(), slots, men, phasesOf(engine, tactic, roles));
+    }
+
+    /**
+     * TB-07: the engine's own spots per phase for each slot ({@link Shape.Anchors}, with the roles of the tactic's slots
+     * on top, as the match plays them); empty for a shape without anchors. Read only.
+     */
+    public static List<TacticBoard.PhaseSpot> phasesOf(Shape engine, Tactic tactic, RoleCatalogue roles) {
+        Shape.Anchors anchors = engine.anchors();
+        if (anchors == null) {
+            return List.of();
+        }
+        Shape.Duty[] duties = new Shape.Duty[TeamShape.SLOTS];
+        double[] widths = new double[TeamShape.SLOTS];
+        java.util.Arrays.fill(widths, 1.0);
+        for (int i = 1; i < TeamShape.SLOTS; i++) {
+            RoleCatalogue.Role role = tactic == null || tactic.getRole(i) == null ? null : roles.role(tactic.getRole(i));
+            if (role != null) {
+                duties[i] = role.duty() == null ? null : Shape.Duty.valueOf(role.duty());
+                Double w = role.knobs().get("width");
+                widths[i] = w == null ? 1.0 : w;
+            }
+        }
+        anchors = anchors.withRoles(duties, widths);
+        List<TacticBoard.PhaseSpot> out = new ArrayList<>();
+        for (int i = 0; i < TeamShape.SLOTS; i++) {
+            Shape.Slot slot = engine.slot(i);
+            Shape.Duty duty = anchors.duty(i);
+            out.add(new TacticBoard.PhaseSpot(anchors.depth(i, slot, Shape.Phase.ATTACK),
+                    anchors.lateral(i, slot, Shape.Phase.ATTACK), anchors.depth(i, slot, Shape.Phase.DEFEND),
+                    anchors.lateral(i, slot, Shape.Phase.DEFEND), duty != null && duty.marksTight()));
+        }
+        return out;
     }
 
     /**
