@@ -7,6 +7,8 @@ import java.util.Map;
 import java.util.function.ToDoubleFunction;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.SetPieceTakers;
+import com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Tactic;
 import com.rndmodgames.futtoboru.data.TeamShape;
@@ -82,7 +84,8 @@ public final class TacticBoardModel {
             slots.add(new TacticBoard.Slot(i, spot.depth(), spot.lateral(),
                     LanguageModLoader.getValue(places.get(i).labelKey(day)), man,
                     role == null ? "" : LanguageModLoader.getValue(role.labelKey()), p == null ? null : p.getId(),
-                    p == null ? 0 : SlotFit.band(p.getPosition(), shape.slots().get(i))));
+                    p == null ? 0 : SlotFit.band(p.getPosition(), shape.slots().get(i)),
+                    marksOf(p, sheet, club, day)));
         }
         List<TacticBoard.Man> men = new ArrayList<>();
         for (Player p : squad.values()) {
@@ -101,6 +104,48 @@ public final class TacticBoardModel {
             men.add(new TacticBoard.Man(p.getId(), nameOf(p), placed, bands, stars));
         }
         return new TacticBoard.Model(shape.label(), slots, men);
+    }
+
+    /**
+     * TB-08: the marks of a man on his disc: captain, penalty taker (only under laws with the kick), and the named
+     * corner, free-kick and long-throw takers. Read from the standing sheet (the orders are the man's, not the place's).
+     */
+    static List<TacticBoard.Mark> marksOf(Player p, TeamSheet sheet, Club club, LocalDate day) {
+        List<TacticBoard.Mark> marks = new ArrayList<>();
+        if (p == null || sheet == null) {
+            return marks;
+        }
+        Long id = p.getId();
+        if (id.equals(sheet.getCaptainId())) {
+            marks.add(mark("captain"));
+        }
+        if (id.equals(sheet.getPenaltyTakerId()) && PenaltyKicks.inForce(day, null, CountryContext.of(club))) {
+            marks.add(mark("penalty"));
+        }
+        SetPieceTakers named = sheet.getSetPieceTakers();
+        if (named != null) {
+            if (id.equals(named.getCornerTakerId())) {
+                marks.add(mark("corner"));
+            }
+            if (id.equals(named.getFreeKickTakerId())) {
+                marks.add(mark("freekick"));
+            }
+            if (id.equals(named.getLongThrowTakerId())) {
+                marks.add(mark("longthrow"));
+            }
+        }
+        return marks;
+    }
+
+    private static TacticBoard.Mark mark(String id) {
+        return switch (id) {
+        case "captain" -> new TacticBoard.Mark(id, LanguageModLoader.getValue("tb_mark_captain_g"), "tb_mark_captain");
+        case "penalty" -> new TacticBoard.Mark(id, LanguageModLoader.getValue("tb_mark_penalty_g"), "tb_mark_penalty");
+        case "corner" -> new TacticBoard.Mark(id, LanguageModLoader.getValue("tb_mark_corner_g"), "tb_mark_corner");
+        case "freekick" -> new TacticBoard.Mark(id, LanguageModLoader.getValue("tb_mark_freekick_g"),
+                "tb_mark_freekick");
+        default -> new TacticBoard.Mark(id, LanguageModLoader.getValue("tb_mark_longthrow_g"), "tb_mark_longthrow");
+        };
     }
 
     /** a rating on the attribute scale as stars: exact with no doubt, else the stars he is sure of and the doubtful ones */

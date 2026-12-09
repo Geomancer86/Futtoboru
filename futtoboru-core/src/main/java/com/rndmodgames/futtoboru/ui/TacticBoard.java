@@ -6,6 +6,7 @@ import java.util.List;
 import com.badlogic.gdx.graphics.Color;
 import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.ui.Cell;
 import com.badlogic.gdx.scenes.scene2d.ui.WidgetGroup;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.badlogic.gdx.utils.Align;
@@ -30,23 +31,36 @@ public class TacticBoard extends WidgetGroup {
 
     /** Actor names for the headless tests. */
     public static final String NAME = "tactic-board", DISC = "tactic-disc-", PLACE = "tactic-place-",
-            MAN = "tactic-man-", ROLE = "tactic-role-", FIT = "tactic-fit-";
+            MAN = "tactic-man-", ROLE = "tactic-role-", FIT = "tactic-fit-", MARK = "tactic-mark-";
 
     /** One place of the shape: where it stands and what to write on its disc (all text is read from the model). */
     public record Slot(int index, double depth, double lateral, String place, String man, String role, Long manId,
-            int fit) {
+            int fit, List<Mark> marks) {
+        public Slot {
+            marks = marks == null ? List.of() : List.copyOf(marks);
+        }
+
         /** a slot nobody judges (no fit band, no glow) */
         public Slot(int index, double depth, double lateral, String place, String man, String role) {
-            this(index, depth, lateral, place, man, role, null, 0);
+            this(index, depth, lateral, place, man, role, null, 0, List.of());
         }
 
         public Slot(int index, double depth, double lateral, String place, String man, String role, Long manId) {
-            this(index, depth, lateral, place, man, role, manId, 0);
+            this(index, depth, lateral, place, man, role, manId, 0, List.of());
         }
 
         public Slot(int index, double depth, double lateral, String place, String man, String role, int fit) {
-            this(index, depth, lateral, place, man, role, null, fit);
+            this(index, depth, lateral, place, man, role, null, fit, List.of());
         }
+
+        public Slot(int index, double depth, double lateral, String place, String man, String role, Long manId,
+                int fit) {
+            this(index, depth, lateral, place, man, role, manId, fit, List.of());
+        }
+    }
+
+    /** TB-08: a small mark on a disc: the glyph shown and the language key of the word its tooltip says (no numbers) */
+    public record Mark(String id, String glyph, String tipKey) {
     }
 
     /**
@@ -108,6 +122,7 @@ public class TacticBoard extends WidgetGroup {
     private final List<VisLabel> labels = new ArrayList<>();
     private int cursorSlot = -1, heldSlot = -1;
     private final List<VisLabel> fitWords = new ArrayList<>();
+    private final List<VisTable> markRows = new ArrayList<>();
     private Man focus;
 
     public TacticBoard(Model model) {
@@ -125,6 +140,22 @@ public class TacticBoard extends WidgetGroup {
             VisLabel fit = label(FIT + s.index(), "", "text.primary");
             fitWords.add(fit);
             disc.add(fit).row();
+            VisTable marks = new VisTable();
+            for (int k = 0; k < s.marks().size(); k++) {
+                Mark m = s.marks().get(k);
+                VisLabel g = new WrapLabel(m.glyph());
+                g.setWrap(false);
+                g.setName(MARK + s.index() + "-" + m.id());
+                g.setEllipsis(true);
+                g.setAlignment(Align.center);
+                g.setColor(UiTheme.color("state.warning"));
+                UiTooltips.tip(g, m.tipKey());
+                marks.add(g).padLeft(k == 0 ? 0 : UiTheme.space("xxs"));
+            }
+            markRows.add(marks);
+            if (!s.marks().isEmpty()) {
+                disc.add(marks).row();
+            }
             discs.add(disc);
             addActor(disc);
         }
@@ -240,6 +271,15 @@ public class TacticBoard extends WidgetGroup {
             Slot s = model.slots().get(i);
             for (int k = 0; k < LABELS; k++) {
                 d.getCell(labels.get(i * LABELS + k)).width(dw - 2 * pad);
+            }
+            int n = s.marks().size();
+            if (n > 0) { // the marks share the disc's width; their glyphs ellipsise before they cross its edge
+                float each = Math.max(1f, (dw - 2 * pad - (n - 1) * pad) / n);
+                for (Cell<?> c : markRows.get(i).getCells()) {
+                    c.width(each);
+                }
+                markRows.get(i).invalidate();
+                d.getCell(markRows.get(i)).width(dw - 2 * pad);
             }
             d.invalidate();
             d.setSize(dw, d.getPrefHeight());
