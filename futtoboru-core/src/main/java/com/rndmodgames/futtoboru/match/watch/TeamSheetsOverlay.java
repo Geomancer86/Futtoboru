@@ -90,6 +90,12 @@ public final class TeamSheetsOverlay extends VisTable {
     }
 
     private final VisTable content = new VisTable();
+    /** REV65-12: the pieces of the last refresh, so the two sides can be set side by side or one above the other */
+    private VisLabel titleLabel;
+    private VisTable homeSide;
+    private VisTable awaySide;
+    private VisLabel legendLabel;
+    private boolean stacked;
     private final com.badlogic.gdx.scenes.scene2d.ui.Cell<VisScrollPane> paneCell;
     private final VisScrollPane pane;
 
@@ -124,19 +130,32 @@ public final class TeamSheetsOverlay extends VisTable {
 
     /** Fills the overlay with both sides' rows as they stand now. */
     public void refresh(Source source, String homeName, String awayName) {
-        content.clear();
         setBackground(VisUI.getSkin().newDrawable("white", UiTheme.color("ticker.paper")));
+        titleLabel = new WrapLabel(LanguageModLoader.getValue("watch_sheets_title"));
+        titleLabel.setFontScale(UiTheme.fontScale("heading"));
+        titleLabel.setColor(UiTheme.color(INK));
+        homeSide = side(source, true, homeName);
+        awaySide = side(source, false, awayName);
+        legendLabel = new WrapLabel(LanguageModLoader.getValue("watch_sheets_legend"));
+        legendLabel.setWrap(true);
+        legendLabel.setColor(UiTheme.color(SOFT));
+        arrange();
+    }
+
+    /** the sides side by side, or (REV65-12) one above the other when the window is too narrow for both */
+    private void arrange() {
+        content.clear();
         content.pad(UiTheme.space("xs"));
-        VisLabel title = new WrapLabel(LanguageModLoader.getValue("watch_sheets_title"));
-        title.setFontScale(UiTheme.fontScale("heading"));
-        title.setColor(UiTheme.color(INK));
-        content.add(title).colspan(2).center().padBottom(UiTheme.space("xs")).row();
-        content.add(side(source, true, homeName)).top().left().padRight(UiTheme.space("md"));
-        content.add(side(source, false, awayName)).top().left().row();
-        VisLabel legend = new WrapLabel(LanguageModLoader.getValue("watch_sheets_legend"));
-        legend.setWrap(true);
-        legend.setColor(UiTheme.color(SOFT));
-        content.add(legend).colspan(2).growX().left().padTop(UiTheme.space("xs"));
+        content.add(titleLabel).colspan(stacked ? 1 : 2).center().padBottom(UiTheme.space("xs")).row();
+        if (stacked) {
+            content.add(homeSide).top().left().padBottom(UiTheme.space("xs")).row();
+            content.add(awaySide).top().left().row();
+        } else {
+            content.add(homeSide).top().left().padRight(UiTheme.space("md"));
+            content.add(awaySide).top().left().row();
+        }
+        content.add(legendLabel).colspan(stacked ? 1 : 2).growX().left().padTop(UiTheme.space("xs"));
+        content.invalidateHierarchy();
     }
 
     private static VisTable side(Source source, boolean home, String clubName) {
@@ -197,6 +216,13 @@ public final class TeamSheetsOverlay extends VisTable {
         }
     }
 
+    /** whether the two sides side by side are wider than {@code capW}: they stack */
+    private boolean stackedNeeded(float capW) {
+        float sideBySide = homeSide.getPrefWidth() + awaySide.getPrefWidth() + UiTheme.space("md")
+                + 2 * UiTheme.space("xs");
+        return sideBySide > capW;
+    }
+
     /**
      * Sizes the overlay to its rows, at most the room {@code maxW} x {@code maxH} (the rest scrolls inside), and
      * centres it in that room whose lower left corner is {@code (left, bottom)}.
@@ -204,10 +230,17 @@ public final class TeamSheetsOverlay extends VisTable {
     public void layout(float left, float bottom, float maxW, float maxH) {
         float frame = 2 * UiTheme.space("xs");
         float bar = UiTheme.size("attr.bar.h") * 2f; // room for a scroll bar
-        float w = content.getPrefWidth();
-        float h = content.getPrefHeight();
         float capW = Math.max(1f, maxW - frame);
         float capH = Math.max(1f, maxH - frame);
+        if (titleLabel != null) {
+            boolean narrow = stackedNeeded(capW);
+            if (narrow != stacked) {
+                stacked = narrow;
+                arrange();
+            }
+        }
+        float w = content.getPrefWidth();
+        float h = content.getPrefHeight();
         paneCell.width(w > capW ? capW : Math.min(capW, w + (h > capH ? bar : 0f)))
                 .height(h > capH ? capH : Math.min(capH, h + (w > capW ? bar : 0f)));
         invalidate();
