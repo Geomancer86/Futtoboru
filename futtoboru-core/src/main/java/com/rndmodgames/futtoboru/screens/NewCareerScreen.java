@@ -121,6 +121,8 @@ public class NewCareerScreen implements Screen {
     private final com.kotcrab.vis.ui.widget.VisSelectBox<String> backgroundBox = new com.kotcrab.vis.ui.widget.VisSelectBox<>();
     private final List<String> backgroundIds = new ArrayList<>();
     private Label backgroundInfo;
+    /** REV65-05: the default of the list offered for the start date */
+    private String backgroundDefault = Backgrounds.DEFAULT;
     private boolean unattached;
     /** the furthest step shown: the summary's background and club appear once "Your start" was reached */
     private int reached = SEASON;
@@ -753,7 +755,12 @@ public class NewCareerScreen implements Screen {
         String keep = selectedBackgroundId();
         backgroundIds.clear();
         com.badlogic.gdx.utils.Array<String> names = new com.badlogic.gdx.utils.Array<>();
-        for (Backgrounds.Background b : Backgrounds.all()) {
+        Country startCountry = NewCareerBuilder.birthCountry(choices.countries(), choices.season(),
+                game.getSession().database().getCountries());
+        List<Backgrounds.Background> offered = Backgrounds.forStart(
+                startCountry != null ? startCountry.getDataId() : null, NewCareerBuilder.startDay(choices.season()));
+        backgroundDefault = Backgrounds.defaultOf(offered);
+        for (Backgrounds.Background b : offered) {
             backgroundIds.add(b.id());
             names.add(Backgrounds.name(b));
         }
@@ -764,7 +771,7 @@ public class NewCareerScreen implements Screen {
         }
         backgroundBox.setItems(names);
         int index = backgroundIds.indexOf(keep);
-        backgroundBox.setSelectedIndex(Math.max(0, index));
+        backgroundBox.setSelectedIndex(Math.max(0, index >= 0 ? index : backgroundIds.indexOf(backgroundDefault)));
         backgroundBox.setName("background-box");
         backgroundInfo = new WrapLabel("", skin.smallDimStyle);
         backgroundInfo.setWrap(true);
@@ -777,7 +784,7 @@ public class NewCareerScreen implements Screen {
 
     private String selectedBackgroundId() {
         int i = backgroundBox.getSelectedIndex();
-        return i >= 0 && i < backgroundIds.size() ? backgroundIds.get(i) : Backgrounds.DEFAULT;
+        return i >= 0 && i < backgroundIds.size() ? backgroundIds.get(i) : backgroundDefault;
     }
 
     private void showBackground() {
@@ -2494,7 +2501,7 @@ public class NewCareerScreen implements Screen {
         firstNameField.setText("");
         lastNameField.setText("");
         birthDate.reset();
-        backgroundBox.setSelectedIndex(Math.max(0, backgroundIds.indexOf(Backgrounds.DEFAULT)));
+        backgroundBox.setSelectedIndex(Math.max(0, backgroundIds.indexOf(backgroundDefault)));
         choices.manager(selectedManager.person());
         rebuildLater();
         return true;
