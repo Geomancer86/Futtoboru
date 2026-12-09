@@ -30,7 +30,7 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * ({@link InternationalMatch}); a side with no squad in the game plays by its strength (placeholder, D30). A level
  * knock-out tie goes to extra time, then a replay of the final when the competition's rules say so, then lots. Every
  * result goes to the {@link NationalRecord} (and so to the paper). A side the player manages is left for its own match
- * day (NAT-21: none yet). An edition an older save had under way keeps the H-14a seeded model and is not touched. No
+ * day (NAT-21: {@link #nextFor}, {@link #settle}) when both sides can field a team; else it plays by strength. An edition an older save had under way keeps the H-14a seeded model and is not touched. No
  * tournament, country or year is named here (D80).
  */
 public final class TournamentPlay {
@@ -44,10 +44,11 @@ public final class TournamentPlay {
     private TournamentPlay() {
     }
 
-    /** The day's step on the loaded data; no side is the player's yet (NAT-14a gives him a national post). */
+    /** The day's step on the loaded data; the side the player manages (NAT-21) is left for its match day. */
     public static List<TournamentState.Match> daily(SaveGame game, LocalDateTime today, RandomSource root) {
         DatabaseLoader db = DatabaseLoader.loadedOrNull();
-        return daily(game, today, root, db != null ? db.getGameData() : null, country -> false);
+        return daily(game, today, root, db != null ? db.getGameData() : null,
+                country -> game != null && country != null && country.equals(NationalJob.country(game)));
     }
 
     /**
@@ -104,10 +105,7 @@ public final class TournamentPlay {
         NationalData national = NationalData.of(data);
         NationalData.Competition meta = Tournament.meta(data, competition);
         boolean finalReplay = meta != null && meta.rules().finalReplay();
-        Map<String, Double> strength = new LinkedHashMap<>();
-        for (NationalData.Side s : national.sides()) {
-            strength.put(s.country(), s.strength());
-        }
+        Map<String, Double> strength = strengths(national);
         List<Club> clubs = null;
         Tournament.Result now = Tournament.fromState(data, competition, state, seed);
         for (Tournament.Fixture f : now.schedule()) {
@@ -123,8 +121,9 @@ public final class TournamentPlay {
                 Log.warn(Log.ENGINE_MATCH, "TournamentPlay", "Fixture " + f.id() + " not played: its sides are not known");
                 break; // the round before it is not over (an earlier match left for the player's match day)
             }
-            if (managed.test(home) || managed.test(away)) {
-                continue;
+            if ((managed.test(home) || managed.test(away))
+                    && NationalMatchDay.tournamentSides(game, call(f, home, away)) != null) {
+                continue; // NAT-21: the player's own match is played on his match day
             }
             if (clubs == null) {
                 clubs = ContractManager.uniqueClubs(game);
@@ -139,11 +138,19 @@ public final class TournamentPlay {
     /** One fixture: 90 minutes, then extra time, a replay of the final and lots for a level knock-out tie. */
     private static TournamentState.Match play(SaveGame game, RandomSource root, Tournament.Fixture f, String home,
             String away, String host, Map<String, Double> strength, boolean finalReplay, List<Club> clubs) {
-        NationalSelection.Squad hs = squad(clubs, home, f.date());
-        NationalSelection.Squad as = squad(clubs, away, f.date());
-        RandomSource own = root.fork("tour:" + f.competition() + ":" + f.id());
+        NationalSelection.Squad hs = NationalPool.order(game, home, squad(clubs, home, f.date()));
+        NationalSelection.Squad as = NationalPool.order(game, away, squad(clubs, away, f.date()));
         boolean neutral = !home.equals(host);
-        Score s = match(game, root, own, f, f.id(), home, away, hs, as, neutral, host, strength);
+        Score s = match(game, root, root.fork("tour:" + f.competition() + ":" + f.id()), f, f.id(), home, away, hs, as,
+                neutral, host, strength);
+        return settle(game, root, f, home, away, host, strength, finalReplay, hs, as, neutral, s);
+    }
+
+    /** The 90 minutes of a fixture given; extra time, the replay of the final and lots for a level knock-out tie. */
+    private static TournamentState.Match settle(SaveGame game, RandomSource root, Tournament.Fixture f, String home,
+            String away, String host, Map<String, Double> strength, boolean finalReplay, NationalSelection.Squad hs,
+            NationalSelection.Squad as, boolean neutral, Score s) {
+        RandomSource own = root.fork("tour:" + f.competition() + ":" + f.id());
         int hEt = s.home;
         int aEt = s.away;
         boolean et = false;
@@ -171,6 +178,126 @@ public final class TournamentPlay {
         }
         return new TournamentState.Match(f.id(), home, away, s.home, s.away, hEt, aEt, et, replay, lots, winner,
                 s.engine);
+    }
+
+    private static Map<String, Double> strengths(NationalData national) {
+        Map<String, Double> strength = new LinkedHashMap<>();
+        for (NationalData.Side s : national.sides()) {
+            strength.put(s.country(), s.strength());
+        }
+        return strength;
+    }
+
+    /** A tournament fixture as the match day takes it (its sides known). */
+    static CallUps.Fixture call(Tournament.Fixture f, String home, String away) {
+        return new CallUps.Fixture(f.id(), f.date(), home, away, f.venue(), f.competition());
+    }
+
+    /** The live edition of {@code competition} (saved, not the seeded model, its field drawn), or null. */
+    private static Tournament.Result live(SaveGame game, GameData data, String competition) {
+        TournamentState state = TournamentState.find(game, competition);
+        if (state == null || state.isSeededModel()
+                || TournamentGen.decidedByQualifying(data, competition) && state.getField() == null) {
+            return null;
+        }
+        return Tournament.fromState(data, competition, state, game.getSeed() == null ? 0L : game.getSeed());
+    }
+
+    /**
+     * NAT-21: the first match of the player's country still to be played on or before {@code day}, in any live
+     * edition, that both sides can field a team for; else null.
+     */
+    static CallUps.Fixture nextFor(SaveGame game, LocalDate day, String country) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        GameData data = db == null ? null : db.getGameData();
+        if (game == null || day == null || country == null || data == null) {
+            return null;
+        }
+        for (String competition : Tournament.competitions(data)) {
+            Tournament.Result now = live(game, data, competition);
+            if (now == null) {
+                continue;
+            }
+            TournamentState state = TournamentState.find(game, competition);
+            for (Tournament.Fixture f : now.schedule()) {
+                if (f.date().isAfter(day)) {
+                    break;
+                }
+                String home = now.side(f, true);
+                String away = now.side(f, false);
+                if (state.match(f.id()) != null || NationalRecord.has(game, f.id()) || home == null || away == null
+                        || !country.equals(home) && !country.equals(away)) {
+                    continue;
+                }
+                CallUps.Fixture c = call(f, home, away);
+                if (NationalMatchDay.tournamentSides(game, c) != null) {
+                    return c;
+                }
+            }
+        }
+        return null;
+    }
+
+    /** NAT-21: true when {@code f} is a fixture of a live tournament edition. */
+    static boolean isTournament(SaveGame game, CallUps.Fixture f) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        return f != null && f.competition() != null && db != null && db.getGameData() != null
+                && Tournament.competitions(db.getGameData()).contains(f.competition())
+                && live(game, db.getGameData(), f.competition()) != null;
+    }
+
+    /** NAT-21: true when {@code f} is a knock-out match of a live edition. */
+    static boolean knockout(SaveGame game, CallUps.Fixture f) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        Tournament.Result now = db == null || f == null ? null : live(game, db.getGameData(), f.competition());
+        if (now != null) {
+            for (Tournament.Fixture x : now.schedule()) {
+                if (x.id().equals(f.id())) {
+                    return !"group".equals(x.stage());
+                }
+            }
+        }
+        return false;
+    }
+
+    /** NAT-21: true when the match is played on neutral ground (a side that is not the edition's host). */
+    static boolean neutral(SaveGame game, CallUps.Fixture f) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        Tournament.Result now = db == null || f == null ? null : live(game, db.getGameData(), f.competition());
+        return now != null && !f.home().equals(now.host());
+    }
+
+    /**
+     * NAT-21: the player's match, played on his match day with {@code r} after 90 minutes: extra time, a replay of the
+     * final and lots as for any tie, and the match kept in the edition's saved state so the table and the draw advance.
+     *
+     * @return null when the fixture is not of a live edition
+     */
+    static TournamentState.Match settle(SaveGame game, RandomSource root, CallUps.Fixture cf, NationalMatchDay.Sides sides,
+            InternationalMatch.Result r) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        GameData data = db == null || cf == null ? null : db.getGameData();
+        Tournament.Result now = data == null ? null : live(game, data, cf.competition());
+        TournamentState state = now == null ? null : TournamentState.find(game, cf.competition());
+        if (state == null || state.match(cf.id()) != null) {
+            return null;
+        }
+        Tournament.Fixture f = null;
+        for (Tournament.Fixture x : now.schedule()) {
+            if (x.id().equals(cf.id())) {
+                f = x;
+            }
+        }
+        if (f == null) {
+            return null;
+        }
+        NationalData.Competition meta = Tournament.meta(data, cf.competition());
+        boolean finalReplay = meta != null && meta.rules().finalReplay();
+        TournamentState.Match m = settle(game, root, f, cf.home(), cf.away(), now.host(),
+                strengths(NationalData.of(data)), finalReplay, sides.home(), sides.away(), !cf.home().equals(now.host()),
+                new Score(r.homeGoals(), r.awayGoals(), r.engine()));
+        state.getPlayed().add(m);
+        return m;
     }
 
     private record Score(int home, int away, String engine) {
