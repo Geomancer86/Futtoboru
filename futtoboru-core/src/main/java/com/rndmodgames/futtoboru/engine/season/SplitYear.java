@@ -20,11 +20,14 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.engine.cup.CupBracketManager;
 import com.rndmodgames.futtoboru.engine.cup.CupGroups;
+import com.rndmodgames.futtoboru.engine.cup.PenaltyShootout;
 import com.rndmodgames.futtoboru.engine.cup.Qualification;
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagueManifest;
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
@@ -260,17 +263,22 @@ public final class SplitYear {
 
     /** Runs each split year of the career on: zone tables, semi-finals, the final, the Nacional and its champion. */
     public static void daily(SaveGame game, MessageManager messages) {
+        daily(game, messages, com.rndmodgames.futtoboru.game.Futtoboru.randomOf(null));
+    }
+
+    /** As {@link #daily(SaveGame, MessageManager)}, the game's root source for the extra time and kicks of a level tie. */
+    public static void daily(SaveGame game, MessageManager messages, RandomSource random) {
         if (game == null || game.getMainAuthority() == null) {
             return;
         }
         for (ForeignLeagueManifest.Entry entry : ForeignLeagueManifest.entries()) {
             if (entry.split() != null) {
-                daily(game, Leagues.byDataId(game, entry.id()), messages);
+                daily(game, Leagues.byDataId(game, entry.id()), messages, random);
             }
         }
     }
 
-    private static void daily(SaveGame game, League primera, MessageManager messages) {
+    private static void daily(SaveGame game, League primera, MessageManager messages, RandomSource random) {
         if (primera == null || primera.getEditions() == null) {
             return;
         }
@@ -280,14 +288,15 @@ public final class SplitYear {
                 continue;
             }
             try {
-                step(game, primera, edition, messages);
+                step(game, primera, edition, messages, random);
             } catch (RuntimeException e) {
                 Log.error(Log.ENGINE_AUTHORITY, "SplitYear", "Split year " + edition.getName() + " failed", e);
             }
         }
     }
 
-    private static void step(SaveGame game, League primera, CompetitionEdition metro, MessageManager messages) {
+    private static void step(SaveGame game, League primera, CompetitionEdition metro, MessageManager messages,
+            RandomSource random) {
         int year = metro.getStartDate().getYear();
         boolean regionalPlayed = regionalPlayed(game, primera, year);
         List<Match> zone = matches(game, metro.getSections(), m -> metro.getId().equals(m.getCompetitionEditionId())
@@ -396,7 +405,7 @@ public final class SplitYear {
             return;
         }
         if (!nacional.getSections().isEmpty()) { // ARG67-14: zones, then the knock-out
-            stepZonedNacional(game, primera, nacional, split, year, messages);
+            stepZonedNacional(game, primera, nacional, split, year, messages, random);
             return;
         }
         List<Match> nac = matches(game, sectionsOf(nacional), m -> nacional.getId().equals(m.getCompetitionEditionId())
@@ -1110,22 +1119,96 @@ public final class SplitYear {
         return top(sections.get(zone), place).get(place - 1);
     }
 
+    /** FIX-KO-TIES: the replay of a drawn knock-out match is the same path with this suffix */
+    static final String REPLAY_SUFFIX = "R";
+
     /**
-     * ARG67-16: the winner of a one-match knock-out tie under the stage's printed tie rule: a draw goes to
-     * penalties (a fixed coin of the match, so a replay of the day decides alike) or to the club higher in the table
-     * (placeholder, D30)
+     * FIX-KO-TIES: the steps of a stage's tie rule, in order: {@code extra-time}, {@code replay}, {@code penalties}
+     * joined by {@code +} (kicks from the mark); {@code table}/{@code goals-for} (none) leave a level match to the club
+     * higher in the table (placeholder, D30)
+     */
+    static List<String> tieWords(String tie) {
+        List<String> out = new ArrayList<>();
+        if (tie != null) {
+            for (String w : tie.split("\\+")) {
+                String t = w.trim();
+                if (ForeignLeagues.Split.TIE_EXTRA_TIME.equals(t) || ForeignLeagues.Split.TIE_REPLAY.equals(t)
+                        || ForeignLeagues.Split.TIE_PENALTIES.equals(t)) {
+                    out.add(t);
+                }
+            }
+        }
+        return out;
+    }
+
+    private static boolean level(Match m) {
+        return n(m.getHomeGoals()) == n(m.getAwayGoals());
+    }
+
+    /**
+     * FIX-KO-TIES: plays out a level knock-out match as the stage's tie rule says, once (a settled match is left as it
+     * is): extra time through the cup's own extra time, kicks from the mark through the cup's shoot-out (both clubs'
+     * sheets; the instant result for the AI and the player alike, as every cup tie). Penalties belong to the stage's
+     * data, which prints them only for years that have them.
+     *
+     * @return true when the rule says a replay and the match is not one already
+     */
+    static boolean settle(SaveGame game, Match m, String tie, RandomSource random) {
+        if (!Boolean.TRUE.equals(m.getIsPlayed()) || m.getHomeGoals() == null || m.getAwayGoals() == null) {
+            return false;
+        }
+        boolean isReplay = m.getBracketPath() != null && m.getBracketPath().endsWith(REPLAY_SUFFIX);
+        for (String word : tieWords(tie)) {
+            if (!level(m) || m.getShootoutHome() != null) {
+                return false;
+            }
+            if (ForeignLeagues.Split.TIE_EXTRA_TIME.equals(word)) {
+                if (!Boolean.TRUE.equals(m.getExtraTime())) {
+                    CupBracketManager.playExtraTime(m, random);
+                }
+            } else if (ForeignLeagues.Split.TIE_PENALTIES.equals(word)) {
+                PenaltyShootout.record(m, PenaltyShootout.playAfter(game, m, random));
+                return false;
+            } else if (!isReplay) { // replay
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * FIX-KO-TIES: settles {@code m} ({@link #settle}) and, when the rule says a replay, fixes it a week on at the same
+     * ground; true when it did
+     */
+    private static boolean settleOrReplay(SaveGame game, Match m, String tie, RandomSource random, Long competition,
+            Long edition, CompetitionEdition nac) {
+        if (!settle(game, m, tie, random)) {
+            return false;
+        }
+        LocalDate day = m.getMatchDateTime().toLocalDate().plusDays(7);
+        Match r = match(game, m.getHomeClubId(), m.getAwayClubId(), day, competition, edition,
+                m.getBracketPath() + REPLAY_SUFFIX);
+        r.setVenue(m.getVenue());
+        schedule(game, List.of(r));
+        nac.setEndDate(day.atTime(23, 0));
+        return true;
+    }
+
+    /**
+     * ARG67-16: the winner of a knock-out match: the club that scored more (extra time included), else the kicks from
+     * the mark ({@link #settle}), else the club higher in the table (placeholder, D30). No coin.
      */
     static Long knockOutWinner(Match m, List<LeagueStandingRow> table, String tie) {
-        if (ForeignLeagues.Split.TIE_PENALTIES.equals(tie) && n(m.getHomeGoals()) == n(m.getAwayGoals())) {
-            boolean home = ((m.getId() * 0x9E3779B97F4A7C15L) >>> 63) == 0;
-            return home ? m.getHomeClubId() : m.getAwayClubId();
+        if (level(m) && m.getShootoutHome() != null && m.getShootoutAway() != null
+                && !m.getShootoutHome().equals(m.getShootoutAway())) {
+            return m.getShootoutHome() > m.getShootoutAway() ? m.getHomeClubId() : m.getAwayClubId();
         }
         return winner(m, table);
     }
 
     /** ARG67-14: the zoned Nacional's days: zone tables, the semi-final(s), the final, the champion */
     private static void stepZonedNacional(SaveGame game, League primera, CompetitionEdition nac,
-            ForeignLeagues.Split split, int year, MessageManager messages) {
+            ForeignLeagues.Split split, int year, MessageManager messages, RandomSource random) {
         List<CupSection> sections = nac.getSections();
         List<Match> zone = matches(game, sections, m -> nac.getId().equals(m.getCompetitionEditionId())
                 && m.getBracketPath() != null && m.getBracketPath().startsWith(NAC_ZONE));
@@ -1137,17 +1220,27 @@ public final class SplitYear {
         Long competition = competitionId(game, nacionalId(primera.getDataId(), year));
         List<Match> ko = matches(game, sections, m -> nac.getId().equals(m.getCompetitionEditionId())
                 && m.getBracketPath() != null
-                && (m.getBracketPath().startsWith(NAC_SEMI) || m.getBracketPath().equals(NAC_FINAL)));
+                && (m.getBracketPath().startsWith(NAC_SEMI) || m.getBracketPath().startsWith(NAC_FINAL)));
         List<Match> semis = new ArrayList<>();
         Match fin = null;
+        Map<String, Match> replays = new HashMap<>();
         for (Match m : ko) {
-            if (m.getBracketPath().equals(NAC_FINAL)) {
+            String path = m.getBracketPath();
+            if (path.endsWith(REPLAY_SUFFIX)) { // FIX-KO-TIES: the replay stands in for the drawn match
+                replays.put(path.substring(0, path.length() - 1), m);
+            } else if (path.equals(NAC_FINAL)) {
                 fin = m;
             } else {
                 semis.add(m);
             }
         }
         semis.sort(Comparator.comparing(Match::getBracketPath));
+        for (int i = 0; i < semis.size(); i++) {
+            semis.set(i, replays.getOrDefault(semis.get(i).getBracketPath(), semis.get(i)));
+        }
+        if (fin != null) {
+            fin = replays.getOrDefault(NAC_FINAL, fin);
+        }
         ForeignLeagues.Split.Stage semiStage = split.second(year, ForeignLeagues.Split.SEMI_FINALS);
         boolean two = semiStage != null;
         if (!two) {
@@ -1175,6 +1268,11 @@ public final class SplitYear {
             schedule(game, made);
             return;
         }
+        for (Match sm : semis) { // FIX-KO-TIES: a level semi-final is played on as its stage's tie rule says
+            if (settleOrReplay(game, sm, semiTie, random, competition, nac.getId(), nac)) {
+                return;
+            }
+        }
         if (!allPlayed(semis)) {
             return;
         }
@@ -1194,6 +1292,9 @@ public final class SplitYear {
             return;
         }
         if (!Boolean.TRUE.equals(fin.getIsPlayed())) {
+            return;
+        }
+        if (settleOrReplay(game, fin, finalTie, random, competition, nac.getId(), nac)) {
             return;
         }
         Long champion = knockOutWinner(fin, merged, finalTie);
@@ -1435,7 +1536,7 @@ public final class SplitYear {
         if (h != a) {
             return h > a ? m.getHomeClubId() : m.getAwayClubId();
         }
-        for (LeagueStandingRow r : table) {
+        for (LeagueStandingRow r : table != null ? table : List.<LeagueStandingRow>of()) {
             if (r.getClubId().equals(m.getHomeClubId()) || r.getClubId().equals(m.getAwayClubId())) {
                 return r.getClubId();
             }

@@ -164,7 +164,7 @@
               "RSSSF arg70 (21 clubs, one group, 20 matches each, 20 Mar-27 Jul; places 13-16 to the Petit Torneo, 17-21 to the Reclasificatorio)",
               "en.wikipedia.org 1970 Argentine Primera Division (21 teams, single round-robin; Petit Torneo of four clubs, three matches each, Estudiantes and Chacarita to the Nacional)"
             ],
-            "notes": "the champion is the table's first (Independiente over River on 27 points each, printed as goals-for 43-42: the table's goal average and goals scored decide here, not forced); the Petit is places 13-16, 2-16 August, the best two go to the Nacional (the Nacional row's PT stage); the Reclasificatorio and the relegations are not played: the pyramid's moves read the table (placeholder, D30)"
+            "notes": "the champion is the table's first (Independiente over River on 27 points each, printed as goals-for 43-42: the table's goal average and goals scored decide here, not forced); the Petit is places 13-16, 2-16 August, the best two go to the Nacional (the Nacional row's PT stage); the Reclasificatorio and the relegations are not played: the pyramid's moves read the table (placeholder, D30); FIX-KO-TIES: the knock-out tie rule is extra-time+penalties, played by the cup engine (instant result), the 1970 final went to extra time (RSSSF arg70: Boca Juniors 2-1 Rosario Central aet), the rule for the other ties is placeholder (D30); FIX-KO-TIES: the knock-out tie rule is extra-time+penalties, played by the cup engine (instant result), the 1971 semi-final Independiente 2-2 San Lorenzo went to kicks, 9-8 (en.wikipedia 1971 Argentine Primera Division), the rule for the other ties is placeholder (D30); FIX-KO-TIES: the knock-out tie rule is extra-time+penalties, played by the cup engine (instant result), the 1972 final went to extra time (RSSSF arg72: San Lorenzo 1-0 River Plate aet), the rule for the other ties is placeholder (D30)"
           },
           {
             "from": "1971",
@@ -326,13 +326,13 @@
                 "kind": "semi-finals",
                 "pairs": ["A1-B2", "B1-A2"],
                 "venue": "neutral",
-                "tie": "penalties"
+                "tie": "extra-time+penalties"
               },
               {
                 "kind": "final",
                 "pairs": ["SF1-SF2"],
                 "venue": "neutral",
-                "tie": "penalties"
+                "tie": "extra-time+penalties"
               }
             ],
             "sources": [
@@ -360,13 +360,13 @@
                 "kind": "semi-finals",
                 "pairs": ["A1-B2", "B1-A2"],
                 "venue": "neutral",
-                "tie": "penalties"
+                "tie": "extra-time+penalties"
               },
               {
                 "kind": "final",
                 "pairs": ["SF1-SF2"],
                 "venue": "neutral",
-                "tie": "penalties"
+                "tie": "extra-time+penalties"
               }
             ],
             "sources": [
@@ -394,13 +394,13 @@
                 "kind": "semi-final",
                 "pairs": ["A2-B1"],
                 "venue": "neutral",
-                "tie": "penalties"
+                "tie": "extra-time+penalties"
               },
               {
                 "kind": "final",
                 "pairs": ["A1-SF1"],
                 "venue": "neutral",
-                "tie": "penalties"
+                "tie": "extra-time+penalties"
               }
             ],
             "sources": [

@@ -206,7 +206,8 @@ public class AuthorityManager {
         
         // ER66-06b: an Argentine career's split year (Metropolitano zones, semi-finals and final; then the Nacional)
         com.rndmodgames.futtoboru.engine.season.SplitYear.daily(currentGame,
-                game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null);
+                game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null,
+                Futtoboru.randomOf(game));
 
         // LG-1892f: the test matches between the divisions, after both tables and before the meetings
         testMatches.daily(currentGame.getGameDate());

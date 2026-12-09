@@ -55,7 +55,7 @@ class NacionalZonesDataTests {
                     : ForeignLeagues.Split.SEMI_FINALS);
             assertEquals(semis.get(year - 1970), s.pairs(), year + " semi-final pairings");
             assertEquals(List.of(finals.get(year - 1970)), split.second(year, ForeignLeagues.Split.FINAL).pairs());
-            assertEquals(ForeignLeagues.Split.TIE_PENALTIES, s.tie());
+            assertEquals("extra-time+penalties", s.tie());
             assertEquals(ForeignLeagues.Split.VENUE_NEUTRAL, s.venue());
         }
     }

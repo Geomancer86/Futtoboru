@@ -6511,8 +6511,9 @@ def check_split_stages(split, w: str, rep: Report):
                         isinstance(x, str) and re.fullmatch(r"([A-Z][1-9]\d*|SF[1-9])-([A-Z][1-9]\d*|SF[1-9])", x)
                         for x in st["pairs"])):
                     rep.error(bw, "`pairs` of a knock-out stage are like `A1-B2` or `SF1-SF2`")
-                if st.get("tie") not in (None, "table", "penalties"):
-                    rep.error(bw, "`tie` is `table` or `penalties`")
+                tie_words = str(st.get("tie") or "table").split("+")  # FIX-KO-TIES: extra-time+penalties
+                if not all(w in ("table", "goals-for", "extra-time", "replay", "penalties") for w in tie_words):
+                    rep.error(bw, "`tie` is `table`, `goals-for` or `extra-time`, `replay`, `penalties` joined by `+`")
                 if st.get("venue") not in (None, "neutral"):
                     rep.error(bw, "`venue` is `neutral`")
                 if st["kind"] == "playoff" and st.get("position") not in (1, 2, 3):

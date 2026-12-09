@@ -340,7 +340,7 @@ class SplitYearCareerTests extends BaseTest {
                     : split.second(year, ForeignLeagues.Split.SEMI_FINAL);
             ForeignLeagues.Split.Stage finalStage = split.second(year, ForeignLeagues.Split.FINAL);
             assertFalse(semiStage.pairs().isEmpty(), year + ": the semi-finals print their pairings");
-            assertEquals(ForeignLeagues.Split.TIE_PENALTIES, semiStage.tie(), year + ": the tie rule is read from data");
+            assertEquals("extra-time+penalties", semiStage.tie(), year + ": the tie rule is read from data");
             CompetitionEdition nac = SplitYear.nacionalOf(game, ForeignLeagues.ARGENTINA, year);
             List<List<Long>> places = SplitYear.zonePlaces(nac);
             Map<String, Match> ko = new LinkedHashMap<>();
