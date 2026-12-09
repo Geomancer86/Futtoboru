@@ -251,8 +251,8 @@ public final class SecretaryProfileCard {
 
     /** "1889-90 to 1891-92, one title: dismissed" */
     static String spellLine(Spells.Spell s) {
-        String years = s.running() ? LanguageModLoader.format("sp_spell_since", Season.label(s.from()))
-                : LanguageModLoader.format("sp_spell_years", Season.label(s.from()), Season.label(Math.max(s.from(), s.to())));
+        String years = s.running() ? LanguageModLoader.format("sp_spell_since", Season.shown(s.from()))
+                : LanguageModLoader.format("sp_spell_years", Season.shown(s.from()), Season.shown(Math.max(s.from(), s.to())));
         String honours = s.honours() <= 0 ? "" : ", " + LanguageModLoader.format("sp_spell_titles", s.honours());
         String endKey = "sp_end_" + s.end();
         String end = s.running() ? "" : ": " + LanguageModLoader.getValue(endKey);
@@ -263,6 +263,6 @@ public final class SecretaryProfileCard {
     static String roomLine(DressingRoom.Entry e) {
         String key = e.change() > 0 ? "dr_line_up" : "dr_line_down";
         String whyKey = "dr_why_" + e.source();
-        return LanguageModLoader.format(key, Season.label(e.year()), LanguageModLoader.getValue(whyKey));
+        return LanguageModLoader.format(key, Season.shown(e.year()), LanguageModLoader.getValue(whyKey));
     }
 }

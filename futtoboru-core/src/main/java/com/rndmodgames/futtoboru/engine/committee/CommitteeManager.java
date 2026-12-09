@@ -1033,7 +1033,7 @@ public final class CommitteeManager {
         Log.info(Log.ENGINE_GAME, "CommitteeManager", club.getName() + " " + Season.label(year) + " judged: "
                 + delta + ", confidence " + c.getConfidence() + ", balance " + c.getStartBalance() + " -> " + balance);
         if (ours && messages != null) {
-            Message m = letter(game, club, c, MSG_REVIEW, today, "msg_committee_review_title", "msg_committee_review_text", Season.label(year),
+            Message m = letter(game, club, c, MSG_REVIEW, today, "msg_committee_review_title", "msg_committee_review_text", Season.shown(year),
                     lines.toString().trim(), LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence())));
             messages.deliverMessage(m);
         }
@@ -1124,7 +1124,7 @@ public final class CommitteeManager {
         }
         Person secretary = person(game, c.getSecretaryId());
         return letter(game, club, c, MSG_EXPECTATIONS, today, "msg_committee_expectations_title", "msg_committee_expectations_text",
-                secretary != null ? fullName(secretary) : "", Season.label(c.getSeasonYear()),
+                secretary != null ? fullName(secretary) : "", Season.shown(c.getSeasonYear()),
                 lines.toString().trim());
     }
 

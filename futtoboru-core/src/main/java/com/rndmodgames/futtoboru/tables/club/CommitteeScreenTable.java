@@ -114,7 +114,7 @@ public class CommitteeScreenTable extends VisTable {
 
         // the season's expectations (and the wage band that needs a vote)
         VisTable expectations = Cards.card();
-        Cards.section(expectations, LanguageModLoader.format("committee_expectations", Season.label(c.getSeasonYear())), 1);
+        Cards.section(expectations, LanguageModLoader.format("committee_expectations", Season.shown(c.getSeasonYear())), 1);
         for (String line : CommitteeManager.expectationLines(currentGame, c, club, balanceOf(club))) {
             expectations.add(Cards.prose("- " + line, "text.primary")).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest())
                     .row();

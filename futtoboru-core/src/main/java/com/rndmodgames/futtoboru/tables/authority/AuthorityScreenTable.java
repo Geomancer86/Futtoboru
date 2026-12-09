@@ -615,7 +615,7 @@ public class AuthorityScreenTable extends VisTable {
             return SeasonCalendar.forDate(game.getGameDate().toLocalDate(), country).label();
         }
         int year = SeasonCalendar.forDate(game.getGameDate()).getStartYear();
-        return Season.label(year);
+        return Season.shown(year);
     }
 
     /**
