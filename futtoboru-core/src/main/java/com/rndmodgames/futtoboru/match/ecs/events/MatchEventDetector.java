@@ -348,7 +348,7 @@ public final class MatchEventDetector {
             case LawRecord.FULL_TIME:
                 shotTeam = -1;
                 settlePenalty(now, MatchEvent.PENALTY_MISSED, -1);
-                log.add(now, MatchEventType.FULL_TIME, -1, -1, -1, 0, 0, score());
+                log.add(now, MatchEventType.FULL_TIME, -1, -1, -1, 0, 0, score() | wasteBits());
                 break;
             default:
                 break;
@@ -388,6 +388,21 @@ public final class MatchEventDetector {
 
     private int score() {
         return Math.min(255, play.homeGoals) | (Math.min(255, play.awayGoals) << 8);
+    }
+
+    /** TAC66-28 (placeholder D30): the seconds of slowed dead balls a side must pile up for the report to say so. */
+    static final int WASTE_NOTED_SECONDS = 40;
+
+    /** TAC66-28: the time-wasting the referee met, in the FULL_TIME data's upper bits ({@link MatchEvent#WASTE_SHIFT}). */
+    private int wasteBits() {
+        int bits = 0;
+        for (int t = 0; t < 2; t++) {
+            bits |= Math.min(3, play.wasteCautions[t]) << (2 * t);
+            if (play.wastedTicks[t] >= (long) WASTE_NOTED_SECONDS * log.tickHz()) {
+                bits |= 1 << (4 + t);
+            }
+        }
+        return bits << MatchEvent.WASTE_SHIFT;
     }
 
     private int team(int index) {
