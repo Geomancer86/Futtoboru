@@ -27,3 +27,11 @@ returned as a paraphrase, kept `unverified`. All presidents lists are year-level
 ## Gaps (next)
 - Huracan (es annexes/article 0-376k chars read: no presidents list; Anexo 404), Estudiantes before/after Mangano, San Martin de Tucuman (Mirkin elected 9 Dec 1973 per a search lead, not read; 1964-73 list not found), Gimnasia Mendoza before 1973, Boca elections (Armando re-elected? not printed), Racing and Boca socios by year, Velez rival lists, interventions (1966-73 de facto regime) and ground sales: nothing printed in the pages read.
 - Next ideas: club official history pages and Hemeroteca/El Grafico issues for assemblies 1966-72; es "Historia del Club Atletico Newell's Old Boys"; a lane for Chacarita, Lanus, Banfield, Atlanta, Platense, Argentinos, Union, Colon presidents.
+
+## Fold (RB3-ARG-CLUBGOV, 2026-12-09)
+- `incoming/RB3-ARG-CLUBGOV/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 47 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/club_events_1965_72_RB3-ARG-CLUBGOV.json`: 9 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/club_presidents_1965_72_RB3-ARG-CLUBGOV.json`: 49 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): presidents (49 rows) and events (9) stay proposals in proposed/*_RB3-ARG-CLUBGOV.json, verbatim; the 47 president persons fold into people.json (0 id clashes); elections and socios CSVs carry the batch suffix.

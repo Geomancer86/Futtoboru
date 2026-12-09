@@ -32,3 +32,18 @@ lane's RSSSF links are kept as sources).
 - WS PM: alias `atletico-uruguay-c-del-uruguay` to `atletico-uruguay-concepcion-del-uruguay` (RB3-ARG85CL resolution), after
   checking the squads do not collide; `san-martin-cipolletti` and `union-deportivo-catriel-cipolletti` are other Cipolletti clubs, not this one.
 - Fold the held squads against the existing ids; the clubs are already there, so no `club_resolutions` row is needed.
+
+## Fold (RB3-ARG-3CLUBS, 2026-12-09)
+- `incoming/RB3-ARG-3CLUBS/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `people.json`: 171 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1973/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1975/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1976/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1977/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1979/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1980/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1984/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1985/squads.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): on research the three clubs had no record (develop has them from a later WS lane), so clubs.json folded as 3 new staging records with `replaces` dropped (core on research has none; the develop integration merges them by id). The 8 held squads of these clubs (cipolletti 1973/75/77/79/80/85, sportivo-patria-formosa 1976, atletico-uruguay-concepcion-del-uruguay 1984; 171 men, 0 id clashes, no staged squad for those club-seasons) moved out of the RB3-ARG73SQR/75SQR/76SQ/77SQR/79SQ/80SQ/84SQ/85SQ -HOLD folders and folded here under the identity rule. Alias atletico-uruguay-c-del-uruguay not written (PM decision).

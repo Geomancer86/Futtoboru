@@ -37,3 +37,10 @@ Date note: COPA-ARG-R said RSSSF dates the 1970 second round "March 1971"; the R
 - Goalscorers, line-ups, referees and attendances of every tie (neither page nor the AFA PDFs print them).
 - Interior clubs' leagues and which preliminary clubs were not invited; Wikipedia club pages for Lipton, Guarani, Zapla.
 - Next: Argentine press (El Grafico 1969 issues) if reachable; Recopa Sudamericana 1970/1971 for the qualification of Atlanta.
+
+## Fold (RB3-ARG-COPA69, 2026-12-09)
+- `incoming/RB3-ARG-COPA69/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/competition_copa_argentina_1969_70_RB3-ARG-COPA69.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/new_clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): the core-shaped copa-argentina record (`replaces: true`) stays a proposal in proposed/competition_copa_argentina_1969_70_RB3-ARG-COPA69.json: on research copa-argentina is a staging record, not core, so a replaces row would fail the validator; the PM merges its notes/abandoned/suspended fields at promotion.

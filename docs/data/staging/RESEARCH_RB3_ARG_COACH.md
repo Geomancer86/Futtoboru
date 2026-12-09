@@ -42,3 +42,10 @@
 
 ## Re-key (PM fix, B3 handover)
 The 38 spells that reused develop person ids (27 persons) now each have a NEW person `<name>-<club id>-coach` in people.json (368 persons) with `possibleSameAs` = the develop id (same club, same printed name; not linked: no printed link).
+
+## Fold (RB3-ARG-COACH, 2026-12-09)
+- `incoming/RB3-ARG-COACH/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 368 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/club_coaches_1965_72_RB3-ARG-COACH.json`: 461 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): new kind with no staging target: spells stay in proposed/club_coaches_1965_72_RB3-ARG-COACH.json (461 rows, verbatim; the fold tool used to collapse a new proposal list to one row per club, fixed in tools/data/staging.py with a test), the 368 coach persons fold into people.json (0 id clashes).

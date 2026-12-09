@@ -25,3 +25,8 @@ Weaker accepted ties (text sentence, not a table row): Rendo, Onega, Solorzano, 
 ## Not done
 Records 961-1793 (7 starts or fewer) unchecked, and every checked record where no es/en page tied the man to club and season
 (about 640 of 760, mostly men with no article).
+
+## Fold (RB3-ARG67BIRTH2, 2026-12-09)
+- `incoming/RB3-ARG67BIRTH2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/births_RB3-ARG67BIRTH2.json`: 120 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

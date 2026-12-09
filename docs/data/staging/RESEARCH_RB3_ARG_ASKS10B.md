@@ -15,3 +15,8 @@
 - Liga Santafesina 1965-68: El Litoral hemeroteca, the Liga's own history, club books (Ciclón Racing, Atenas, Sportivo Guadalupe), "Unión II"/"Colón II" reserve histories. The 1969 annex list could be a labelled placeholder proxy only if WS accepts it.
 - AFA linesmen: mine the historical-lineups.com annual PDFs for printed linesmen names, AFA statutes, Iwanczuk 1992.
 - Scotland/England: SFL minutes, British Newspaper Archive, Football League handbooks.
+
+## Fold (RB3-ARG-ASKS10B, 2026-12-09)
+- `incoming/RB3-ARG-ASKS10B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/linesmen_neutral_dates_RB3-ARG-ASKS10B.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

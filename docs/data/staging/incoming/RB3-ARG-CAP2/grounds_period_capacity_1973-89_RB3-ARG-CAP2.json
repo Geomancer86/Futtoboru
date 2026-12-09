@@ -1830,7 +1830,7 @@
    "openedConfidence": "unverified",
    "capacities": [
     {
-     "value": 42563,
+     "value": null,
      "years": "1978",
      "status": "differs",
      "quote": "Capacidad: 42 563 (es Copa Mundial 1978 table); es Minella page prints 35 180 (current) and a 42,373 crowd on 2 Jun 1978 (Italy 2-1 France)",
@@ -1838,7 +1838,13 @@
       "https://es.wikipedia.org/wiki/Copa_Mundial_de_Fútbol_de_1978",
       "https://es.wikipedia.org/wiki/Estadio_José_María_Minella"
      ],
-     "note": "42,373 crowd fits 42,563; 35,180 is the later figure."
+     "note": "42,373 crowd fits 42,563; 35,180 is the later figure.",
+     "readings": [
+      {
+       "value": 42563,
+       "note": "the lane's first reading (sources[0]); the other reading(s) are printed in quote; value null at the fold (conflict rows set no value, as RB3-ARG-CAP Boca)"
+      }
+     ]
     }
    ],
    "works": [
@@ -1899,7 +1905,7 @@
    "openedConfidence": "sourced",
    "capacities": [
     {
-     "value": 42000,
+     "value": null,
      "years": "1978",
      "status": "differs",
      "quote": "capacidad total de 42.000 espectadores (mendoza.gov.ar); search snippets: AFA 42,500, estadiosdeargentina 40,500, EcuRed 48,268; es Copa Mundial 1978 table 47 542",
@@ -1907,7 +1913,13 @@
       "https://www.mendoza.gov.ar/prensa/el-estadio-malvinas-argentinas-cumple-40-anos/",
       "https://es.wikipedia.org/wiki/Copa_Mundial_de_Fútbol_de_1978"
      ],
-     "note": "es Wikipedia stadium page not read (404 on the guessed URL, not retried)."
+     "note": "es Wikipedia stadium page not read (404 on the guessed URL, not retried).",
+     "readings": [
+      {
+       "value": 42000,
+       "note": "the lane's first reading (sources[0]); the other reading(s) are printed in quote; value null at the fold (conflict rows set no value, as RB3-ARG-CAP Boca)"
+      }
+     ]
     }
    ],
    "works": [
@@ -3061,13 +3073,19 @@
    "openedConfidence": "sourced",
    "capacities": [
     {
-     "value": 46755,
+     "value": null,
      "years": "1978",
      "status": "differs",
      "quote": "tras las obras de 1978, la capacidad subio a 46.755 espectadores (es Arroyito); es Copa Mundial 1978 table prints 41 465",
      "sources": [
       "https://es.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito",
       "https://es.wikipedia.org/wiki/Copa_Mundial_de_Fútbol_de_1978"
+     ],
+     "readings": [
+      {
+       "value": 46755,
+       "note": "the lane's first reading (sources[0]); the other reading(s) are printed in quote; value null at the fold (conflict rows set no value, as RB3-ARG-CAP Boca)"
+      }
      ]
     }
    ],
@@ -3300,7 +3318,7 @@
    "openedConfidence": "sourced",
    "capacities": [
     {
-     "value": 49540,
+     "value": null,
      "years": "1978",
      "status": "differs",
      "quote": "la capacidad subio a 49 540 tras la remodelacion mundialista (es Amalfitani text); infobox 49 543; es Copa Mundial 1978 table 49 318",
@@ -3308,7 +3326,13 @@
       "https://es.wikipedia.org/wiki/Estadio_José_Amalfitani",
       "https://es.wikipedia.org/wiki/Copa_Mundial_de_Fútbol_de_1978"
      ],
-     "note": "Three figures for one number: no value chosen as sourced."
+     "note": "Three figures for one number: no value chosen as sourced.",
+     "readings": [
+      {
+       "value": 49540,
+       "note": "the lane's first reading (sources[0]); the other reading(s) are printed in quote; value null at the fold (conflict rows set no value, as RB3-ARG-CAP Boca)"
+      }
+     ]
     }
    ],
    "works": [

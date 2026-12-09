@@ -47,3 +47,4 @@ Wikipedia "Assistant referee" (no history), medium.com viejocasale (403), tandfo
   - proposed/linesmen_neutral_dates_RB3-ARG-ASKS10.json: an incoming record has no id (appended unchanged)
   - proposed/linesmen_neutral_dates_RB3-ARG-ASKS10.json: an incoming record has no id (appended unchanged)
   - proposed/linesmen_neutral_dates_RB3-ARG-ASKS10.json: an incoming record has no id (appended unchanged)
+- Fold note (B3 research PM, RB3-FOLD-1210): proposed/squad_corrections_boca_1965_RB3-ARG-ASKS10.json restored verbatim (with its verdict) after the fold tool unwrapped it; position fix stays optional, not applied.

@@ -251,5 +251,63 @@
       "https://es.wikipedia.org/wiki/Anexo:Liga_Santafesina_de_F%C3%BAtbol_(Temporada_1969)"
     ],
     "notes": "RB3-ARG-ASKS10: printed \"Sunchales\" in the Liga Santafesina Primera División participant table (1969); town as printed there; not matched to any staged club."
+  },
+  {
+    "id": "general-san-martin-formosa-ar-unresolved",
+    "name": "General San Martín (Formosa)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://rsssf.org/tablesa/argcup69.html"
+    ],
+    "confidence": "unverified",
+    "notes": "RB3-ARG-COPA69: Club Sportivo General San Martín, printed in region B of the 1968-69 Copa Argentina regional preliminary (Dec 1968 - Jan 1969); town and province come only from the bracketed place of its home match (Formosa). Not identified with any club id in core or staging. Lost to Chaco For Ever 2-3 and 0-1."
+  },
+  {
+    "id": "talleres-juniors-rawson-ar-unresolved",
+    "name": "Talleres Juniors (Rawson)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://rsssf.org/tablesa/argcup69.html"
+    ],
+    "confidence": "unverified",
+    "notes": "RB3-ARG-COPA69: Club Atlético Talleres Juniors, region D of the 1968-69 Copa Argentina regional preliminary; lost 1-2 and 0-2 to Independiente (Trelew), played at the bracketed places Rawson and Comodoro Rivadavia; its own town is not printed. Not identified with any club id in core or staging."
+  },
+  {
+    "id": "lafinur-san-luis-ar-unresolved",
+    "name": "Lafinur (San Luis)",
+    "town": "San Luis",
+    "province": "San Luis",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html",
+      "https://ascensodelinterior.com.ar/noticias/13508/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1968/"
+    ],
+    "notes": "Printed as Lafinur (San Luis); lost the 1968 Regional first-stage group C tie to Union (La Rioja) 2-3 on aggregate. Town not printed beyond the province."
+  },
+  {
+    "id": "sportivo-urquiza-parana-ar-unresolved",
+    "name": "Sportivo Urquiza (Parana)",
+    "town": "Parana",
+    "province": "Entre Rios",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html",
+      "https://ascensodelinterior.com.ar/noticias/13508/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1968/"
+    ],
+    "notes": "Printed as Urquiza (Entre Rios) / Sp. Urquiza in the 1968 Regional group B; same id as RB3-ARG-REG67C proposes."
+  },
+  {
+    "id": "tiro-y-gimnasia-centenario-ar-unresolved",
+    "name": "Tiro y Gimnasia (Centenario)",
+    "town": "Centenario",
+    "province": "Neuquen",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html",
+      "https://ascensodelinterior.com.ar/noticias/13508/campeonatos-histricos-del-interior:-te-contamos-el-torneo-regional-1968/"
+    ],
+    "notes": "Printed as Tiro y Gimnasia (Neuquen); lost the 1968 Regional second-stage group C tie to Independiente Rivadavia 0-8 on aggregate. Same id as RB3-ARG-REG67C proposes."
   }
 ]

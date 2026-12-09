@@ -30,3 +30,10 @@ El Gráfico (Suárez interview 1988, Juvenal ch. XIV, AFA 130 años): 403. es Wi
 
 ## Relation to RES-ARG-GOV / RES-ARG-GOV2 (origin/research)
 Read first: `proposed/afa_governance_RES-ARG-GOV.json` (presidents 1966-79) and `afa_electorate_1966_89_RES-ARG-GOV2.json` (1966-69 bodies, membership, votes, term, selection procedure: all "not printed" in AFA Cronicas). This lane does not redo those rows; person ids cite the RES-ARG-GOV table (1966-73 presidents are the same men). New here: 1965-66 (Colombo, Perette), the 1967 format decision search (still not printed), the Consejo Federal frame, the 1970 fixed places, and the 442.perfil / en 1971 "interventor" labels.
+
+## Fold (RB3-ARG-GOV, 2026-12-09)
+- `incoming/RB3-ARG-GOV/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/afa_events_1965_72_RB3-ARG-GOV.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/afa_officeholders_1965_72_RB3-ARG-GOV.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): officeholders and events stay proposals (proposed/afa_*_1965_72_RB3-ARG-GOV.json), as RES-ARG-GOV did; nothing enters era/events.json.

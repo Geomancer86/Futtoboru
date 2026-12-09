@@ -25,3 +25,9 @@ Nacional places by year: 1967 4 (+4 Promocional), 1968 4 (+4), 1969 5, 1970 6, 1
 - Venues are printed on neither 1967-68 page; the first-named club is treated as host.
 - Entrants' league-champion link (the "regional league champion that qualified it") is only in REG67B/C for the leagues read; Santa Fe, Santiago, Salta 1968-69-71, Neuquen/Alto Valle still open.
 - Next: es Wikipedia "Campeonato Nacional 1967/1968" as a third read of the qualifiers; the 1969-72 per-group entrant lists matched to club ids.
+
+## Fold (RB3-ARG-TREG, 2026-12-09)
+- `incoming/RB3-ARG-TREG/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/new_clubs.json`: 3 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/torneo_regional_1967_72_RB3-ARG-TREG.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
