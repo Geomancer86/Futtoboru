@@ -88,7 +88,8 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG20R | Primera 2020 Copa de la LPF, 2021, 2022, 2023 (Copa de la Liga + league): tables, results, promedios, relegation, finals (RSSSF arg2021.., same shapes as RB3-ARG16R) | merged (research cfe431d09) | 1,806 results, 399 table rows all re-sum, promedios 2022 + 2023, qualification; Copa Boca 20, Colon 21, Boca 22, Rosario Central 23; Liga River 21, Boca 22, River 23 |
 | RB3-ARG16B | lower levels 2016 to 2019-20 (Primera Nacional, B Metro, C, D) + Primera C/D 2011-12 from es Wikipedia (RSSSF; same shapes as RB3-ARG09B/12B) | running | `b3/R-RB3-ARG16B` |
 | RB3-NAT-FROM | first OFFICIAL international per side of core/internationals/sides.json: date, opponent, venue; two reads (RSSSF / federation / national-team pages; no Wikidata); output proposed/sides_from_RB3-NAT-FROM.json for the WS PM to apply (NAT-24b's 28 `from` dates are placeholders) | todo | |
-| RB3-ARG20B | lower levels 2020 to 2023: Primera Nacional, B Metro, Primera C and D (RSSSF arg2020..2023 + es Wikipedia; same shapes as RB3-ARG12B) | running | `b3/R-RB3-ARG20B` |
+| RB3-ARG20B | lower levels 2020 to 2023: Primera Nacional, B Metro, Primera C and D (RSSSF arg2020..2023 + es Wikipedia; same shapes as RB3-ARG12B) | merged (research 6c56ab82e) | 4,066 results + 167 playoff, 802 table rows (re-sum bar 3 printed deductions), 23 movements (pages print few; none for 2021); no promedios printed |
+| RB3-ARG24 | 2024 and 2025, all five levels (RSSSF arg2024/2025 + es Wikipedia), plus the 2020-23 lower-level movements the RSSSF pages omit (es Wikipedia season articles) | running | `b3/R-RB3-ARG24` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
