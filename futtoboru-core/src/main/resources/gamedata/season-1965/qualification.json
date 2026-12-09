@@ -30,7 +30,166 @@
       "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n"
     ],
     "confidence": "medium",
-    "notes": "CONT-16a (CONTINENTAL_CUPS 3.1): the holders and Argentina's two places, read in the feeding season (ContinentalSeasonKeys: Argentina 1965 into the Libertadores 1966). The other countries' entrants are the edition's staged `entries` until their leagues are competitions of the game (WORLD_1965)."
+    "notes": "CONT-16a (CONTINENTAL_CUPS 3.1): the holders and Argentina's two places, read in the feeding season (ContinentalSeasonKeys: Argentina 1965 into the Libertadores 1966). The other countries' entrants are the edition's staged `entries` until their leagues are competitions of the game (WORLD_1965).",
+    "until": "1967"
+  },
+  {
+    "to": "copa-libertadores",
+    "from": "1968",
+    "until": "1968",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders of the edition before"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "argentine-nacional",
+        "fallback": "NONE",
+        "notes": "the Nacional 1967 champion (Independiente)"
+      },
+      {
+        "source": "RUNNER_UP",
+        "competition": "argentine-nacional",
+        "fallback": "NONE",
+        "notes": "the Nacional 1967 runner-up (Estudiantes, La Plata)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1968_Copa_Libertadores",
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "confidence": "medium",
+    "notes": "ARGD-09 (D87): 1968, the 1967 Nacional's champion and runner-up (RSSSF arg67: Independiente 26 points, Estudiantes 24), with the holders (Racing Club)."
+  },
+  {
+    "to": "copa-libertadores",
+    "from": "1969",
+    "until": "1969",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders of the edition before"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1969_Copa_Libertadores",
+      "https://www.rsssf.org/tablesa/arg68.html"
+    ],
+    "confidence": "medium",
+    "notes": "ARGD-09 (D87): 1969, the holders only (Estudiantes, La Plata): en Wikipedia 1969 prints Argentina's second berth as None and lists no league place (1968: Metropolitano San Lorenzo, Nacional Velez Sarsfield); no reason is printed in the sources read, so no league edge is invented."
+  },
+  {
+    "to": "copa-libertadores",
+    "from": "1970",
+    "until": "1970",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders of the edition before"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "argentine-nacional",
+        "fallback": "NONE",
+        "notes": "the Nacional 1969 champion (Boca Juniors)"
+      },
+      {
+        "source": "RUNNER_UP",
+        "competition": "argentine-nacional",
+        "fallback": "NONE",
+        "notes": "the Nacional 1969 runner-up (River Plate, who won the second-place play-off v San Lorenzo)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_Copa_Libertadores",
+      "https://www.rsssf.org/tablesa/arg69.html"
+    ],
+    "confidence": "medium",
+    "notes": "ARGD-09 (D87): 1970, the 1969 Nacional's champion and runner-up (RSSSF arg69), with the holders (Estudiantes, La Plata)."
+  },
+  {
+    "to": "copa-libertadores",
+    "from": "1971",
+    "until": "1971",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders of the edition before"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "argentine-nacional",
+        "fallback": "NONE",
+        "notes": "the Nacional 1970 champion (Boca Juniors)"
+      },
+      {
+        "source": "RUNNER_UP",
+        "competition": "argentine-nacional",
+        "fallback": "NONE",
+        "notes": "the Nacional 1970 runner-up (Rosario Central)"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1971_Copa_Libertadores",
+      "https://www.rsssf.org/tablesa/arg70.html"
+    ],
+    "confidence": "medium",
+    "notes": "ARGD-09 (D87): 1971, the 1970 Nacional's champion and runner-up (en Wikipedia 1971), with the holders (Estudiantes, La Plata)."
+  },
+  {
+    "to": "copa-libertadores",
+    "from": "1972",
+    "until": "1972",
+    "closed": true,
+    "edges": [
+      {
+        "source": "HOLDER",
+        "notes": "the holders of the edition before"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "argentine-nacional",
+        "fallback": "NONE",
+        "notes": "the Nacional 1971 winner (Rosario Central)"
+      },
+      {
+        "source": "CHAMPION",
+        "competition": "argentine-primera-division",
+        "fallback": "NEXT_PLACE",
+        "notes": "the 1971 Metropolitano winner (Independiente): the Primera's table of the year; a place taken passes down the table"
+      }
+    ],
+    "constraints": [
+      "notAlreadyIn"
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1972_Copa_Libertadores",
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "confidence": "medium",
+    "notes": "ARGD-09 (D87): 1972, the 1971 Nacional winner and the 1971 Metropolitano winner (en Wikipedia 1972), with the holders (Nacional, Uruguay)."
   },
   {
     "to": "argentine-torneo-regional",

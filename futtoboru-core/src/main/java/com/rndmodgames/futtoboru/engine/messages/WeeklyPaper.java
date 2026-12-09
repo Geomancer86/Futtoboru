@@ -311,6 +311,7 @@ public final class WeeklyPaper {
         meetings(news, from);
         testMatches(news, from);
         qualifying(news, from);
+        routes(news, from);
         if (week.isEmpty() && news.length() == 0 && trial.isEmpty()) {
             return null;
         }
@@ -580,6 +581,20 @@ public final class WeeklyPaper {
         }
         out.append('\n');
         section(out, "paper_meetings");
+        for (String line : lines) {
+            out.append(line).append('\n');
+        }
+    }
+
+    /** ARG67-10: the clubs that qualified for, or missed, a competition by their route this week. */
+    private void routes(StringBuilder out, LocalDate from) {
+        List<String> lines = com.rndmodgames.futtoboru.engine.committee.RouteGoals.weekLines(game, from, monday,
+                key -> t(key));
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_route");
         for (String line : lines) {
             out.append(line).append('\n');
         }

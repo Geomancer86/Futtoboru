@@ -89,8 +89,20 @@ public class ClubCommittee implements Serializable {
     /** GRD-03a: who owns the ground and on what terms, null until made on a game day (optional in saves). */
     private GroundLease groundLease;
 
+    /** ARG67-10: the season's route objective ("reach the ..."), null when none (optional in saves). */
+    private RouteGoalState route;
+
     /** GRD-03b: the limited company, null for a members' club (optional in saves). */
     private LimitedCompany company;
+
+    /** ARG67-10: the season's route objective, or null */
+    public RouteGoalState getRoute() {
+        return route;
+    }
+
+    public void setRoute(RouteGoalState route) {
+        this.route = route;
+    }
 
     /**
      * MGR-04 (MANAGER_CAREER §2.2): members-committee, board or comision-directiva; set when the committee is seated,

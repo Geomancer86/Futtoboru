@@ -83,7 +83,7 @@ class SplitYearCareerTests extends BaseTest {
     static void run() {
         app = new Futtoboru(SEED);
         app.prepareNewGame(SEED, "1965");
-        DatabaseLoader db = DatabaseLoader.getInstance();
+        final DatabaseLoader db = DatabaseLoader.getInstance();
         Season season = db.getSeasonByDataId("1965");
         Country argentina = db.getCountryByDataId("argentina");
         Person owner = new Person();
@@ -104,6 +104,18 @@ class SplitYearCareerTests extends BaseTest {
             rollInto(year + 1);
         }
         for (int year = 1967; year <= 1972; year++) {
+            if (year == 1967) {
+                // ARG67-10b: the board's objectives of 1967, set as the season opens, for a Metropolitano club and the interior
+                for (String d : List.of("boca-juniors", INTERIOR)) {
+                    Club club = db.getClubByDataId(d);
+                    Club inGame = club != null ? game.getClubById(club.getId()) : null;
+                    if (inGame != null) {
+                        com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensure(game, inGame,
+                                Futtoboru.randomOf(app));
+                        com.rndmodgames.futtoboru.engine.committee.RouteGoals.assign(game, inGame, inGame.getCommittee(), 1967);
+                    }
+                }
+            }
             if (year <= 1969) {
                 years.put(year, playSplitYear(year));
             } else {
@@ -115,6 +127,80 @@ class SplitYearCareerTests extends BaseTest {
             }
         }
         history = HistoryProvider.forGame(game, db.getGameData());
+        // ARGD-09: the Libertadores of 1967, 1969 and 1971 made as the day loop makes them (the feeding tables are in the save)
+        for (int year : List.of(1967, 1969, 1971)) {
+            game.setGameDate(LocalDate.of(year, 1, 10).atTime(12, 0));
+            com.rndmodgames.futtoboru.engine.cup.ContinentalCups.daily(game, LocalDate.of(year, 1, 10),
+                    Futtoboru.randomOf(app));
+            libertadores.put(year, com.rndmodgames.futtoboru.engine.cup.ContinentalCups.edition(game,
+                    "copa-libertadores", String.valueOf(year)));
+        }
+    }
+
+    /** ARGD-09: the Libertadores editions made in the roll, by year */
+    static final Map<Integer, CompetitionEdition> libertadores = new LinkedHashMap<>();
+
+    private static List<String> names(CompetitionEdition e) {
+        List<String> out = new ArrayList<>();
+        for (Long id : e.getParticipantClubsIds()) {
+            Club c = game.getClubById(id);
+            out.add(c != null ? c.getName() : null);
+        }
+        return out;
+    }
+
+    private static List<Long> topTwo(CompetitionEdition e) {
+        List<LeagueStandingRow> rows = new ArrayList<>(e.getFinalStandings());
+        rows.sort(java.util.Comparator.comparing(LeagueStandingRow::getPosition));
+        return List.of(rows.get(0).getClubId(), rows.get(1).getClubId());
+    }
+
+    /**
+     * ARGD-09 (D87): the 1967 edition holds the 1966 Primera's top two; 1968-72 read the Nacional of the year before
+     * (a split-year competition record: champion and runner-up); 1969 has no Argentine league place; each edition
+     * carries the printed names-only foreign clubs.
+     */
+    @Test
+    void theLibertadoresEntrantsOf1967And1969And1971AreTheSourcedArgentineClubsAndNamedForeignClubs() {
+        CompetitionEdition l67 = libertadores.get(1967);
+        assertNotNull(l67, "the Libertadores 1967 is made in January");
+        CompetitionEdition primera1966 = edition(Leagues.byDataId(game, ForeignLeagues.ARGENTINA), 1966);
+        List<Long> top = topTwo(primera1966);
+        assertTrue(l67.getParticipantClubsIds().containsAll(top), "1967: the 1966 Primera's champion and runner-up");
+        assertTrue(names(l67).containsAll(List.of("Cerro Porteño", "Universitario", "Deportivo Galicia")),
+                "1967: the printed foreign clubs are in: " + names(l67));
+        CompetitionEdition l69 = libertadores.get(1969);
+        assertNotNull(l69, "the Libertadores 1969 is made in January");
+        for (Long id : l69.getParticipantClubsIds()) {
+            Club c = game.getClubById(id);
+            assertTrue(c == null || c.getCountry() == null || !"argentina".equals(c.getCountry().getDataId()),
+                    "1969: no Argentine league place (en Wikipedia: None)");
+        }
+        CompetitionEdition l71 = libertadores.get(1971);
+        assertNotNull(l71, "the Libertadores 1971 is made in January");
+        CompetitionEdition nac1970 = SplitYear.nacionalOf(game, ForeignLeagues.ARGENTINA, 1970);
+        assertTrue(l71.getParticipantClubsIds().contains(nac1970.getChampionsId()), "1971: the 1970 Nacional's champion");
+        assertTrue(l71.getParticipantClubsIds().contains(nac1970.getRunnersUpId()), "1971: and its runner-up");
+        assertTrue(names(l71).containsAll(List.of("Fluminense", "Chaco Petrolero", "The Strongest")),
+                "1971: with the printed foreign clubs, names only: " + names(l71));
+    }
+
+    private static final String INTERIOR = "club-atletico-san-martin-mendoza";
+
+    /** ARG67-10b: the 1967 objectives of a Metropolitano club and an interior club (a Regional winner) are set and settled */
+    @Test
+    void the1967RouteObjectivesOfAMetropolitanoClubAndAnInteriorClubSettle() {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        for (String d : List.of("boca-juniors", INTERIOR)) {
+            Club c = game.getClubById(db.getClubByDataId(d).getId());
+            com.rndmodgames.futtoboru.data.RouteGoalState s = c.getCommittee().getRoute();
+            assertNotNull(s, d + ": a 1967 objective");
+            assertEquals(SplitYear.nacionalId(ForeignLeagues.ARGENTINA, 1967), s.target, d);
+            assertNotNull(s.result, d + ": settled by its target's entry, not left dangling");
+        }
+        Club inland = game.getClubById(db.getClubByDataId(INTERIOR).getId());
+        assertEquals(com.rndmodgames.futtoboru.engine.committee.RouteGoals.QUALIFIED, inland.getCommittee().getRoute().result,
+                "a group of one's winner enters the Nacional");
     }
 
     @AfterAll
