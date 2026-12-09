@@ -93,7 +93,7 @@ public final class CommitteeLetterActions {
         VisTable t = new VisTable(true);
         t.setName(TABLE_NAME);
         if (!Exposure.OPEN.equals(o.status())) {
-            done(t, LanguageModLoader.getValue("asm22_done_" + o.status()));
+            done(t, LanguageModLoader.getValue(Exposure.DONE_KEY + o.status()));
             return t;
         }
         java.time.LocalDate day = game.getGameDate() == null ? o.day() : game.getGameDate().toLocalDate();

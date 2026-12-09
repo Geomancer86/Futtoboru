@@ -54,6 +54,11 @@ public final class Exposure {
     public static final String CHECK = "check";
 
     private static final String RESOURCE = "rules/exposure.json";
+    private static final String PORTFOLIO_KEY = "asm15_portfolio_";
+    private static final String LINE_KEY = "asm22_line_";
+    private static final String GAIN_KEY = "asm22_gain_";
+    /** the answered letter's line: this + the offer's status */
+    public static final String DONE_KEY = "asm22_done_";
     private static final DateTimeFormatter MONTH = DateTimeFormatter.ofPattern("yyyy-MM");
 
     /** an offer as saved */
@@ -257,10 +262,10 @@ public final class Exposure {
 
     private static String offerText(SaveGame game, Offer o, Advisors.Advisor man, Temptations.Kind k) {
         StringBuilder t = new StringBuilder(LanguageModLoader.format("asm22_offer_text", man.name(),
-                LanguageModLoader.getValue("asm15_portfolio_" + o.portfolio())));
-        t.append("\n\n\"").append(LanguageModLoader.getValue("asm22_line_" + man.law())).append("\"");
+                LanguageModLoader.getValue(PORTFOLIO_KEY + o.portfolio())));
+        t.append("\n\n\"").append(LanguageModLoader.getValue(LINE_KEY + man.law())).append("\"");
         t.append("\n\n").append(LanguageModLoader.format("asm22_offer_kind", kindWord(k.kind())));
-        t.append("\n").append(LanguageModLoader.getValue("asm22_gain_" + gainLevel(k.gain())));
+        t.append("\n").append(LanguageModLoader.getValue(GAIN_KEY + gainLevel(k.gain())));
         if (mood(game, Advisors.PLAYER, o.bodyId(), o.portfolio()) < 0) {
             t.append("\n").append(LanguageModLoader.getValue("asm22_mood_sour"));
         }
