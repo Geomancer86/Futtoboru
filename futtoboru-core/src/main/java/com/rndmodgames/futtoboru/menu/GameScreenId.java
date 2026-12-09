@@ -80,7 +80,10 @@ public enum GameScreenId {
     WORLD_CUP(50005),
 
     // NAT-14a: the national desk (the player's national post: post, standing, fixtures, squad, results; a menu entry)
-    NATIONAL_DESK(50006);
+    NATIONAL_DESK(50006),
+
+    // NAT-15: the national manager's squad pool (from the desk; no menu entry)
+    NATIONAL_POOL(50007);
 
     private final int id;
 

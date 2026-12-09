@@ -1,0 +1,86 @@
+package com.rndmodgames.futtoboru.engine.internationals;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.List;
+
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * NAT-15 (D88): what the player keeps for his national side between matches: the men on his watch list, the squad he
+ * has named and the XI among them (player ids). Kept in the save as the optional field {@code nationalSides} (absent
+ * in older saves: no bump). The AI sides keep none and are picked by the selectors ({@link NationalSelection}).
+ */
+public final class NationalSideState implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    private String country;
+    private List<Long> watch = new ArrayList<>();
+    private List<Long> squad = new ArrayList<>();
+    private List<Long> xi = new ArrayList<>();
+
+    /** For the save codec. */
+    public NationalSideState() {
+    }
+
+    public NationalSideState(String country) {
+        this.country = country;
+    }
+
+    /** @return the state of {@code country}'s side, made on first use */
+    public static NationalSideState of(SaveGame game, String country) {
+        NationalSideState s = peek(game, country);
+        if (s == null) {
+            s = new NationalSideState(country);
+            game.getNationalSides().add(s);
+        }
+        return s;
+    }
+
+    /** @return the state of {@code country}'s side, or null when the player never kept any */
+    public static NationalSideState peek(SaveGame game, String country) {
+        if (game == null || country == null) {
+            return null;
+        }
+        for (NationalSideState s : game.getNationalSides()) {
+            if (country.equals(s.country)) {
+                return s;
+            }
+        }
+        return null;
+    }
+
+    public String country() {
+        return country;
+    }
+
+    /** @return the watch list, live (never null) */
+    public List<Long> watch() {
+        if (watch == null) {
+            watch = new ArrayList<>();
+        }
+        return watch;
+    }
+
+    /** @return the named squad, live (never null) */
+    public List<Long> squad() {
+        if (squad == null) {
+            squad = new ArrayList<>();
+        }
+        return squad;
+    }
+
+    /** @return the XI among the squad, live, in the order named (never null) */
+    public List<Long> xi() {
+        if (xi == null) {
+            xi = new ArrayList<>();
+        }
+        return xi;
+    }
+
+    /** @return true when the player has named a squad */
+    public boolean named() {
+        return !squad().isEmpty();
+    }
+}

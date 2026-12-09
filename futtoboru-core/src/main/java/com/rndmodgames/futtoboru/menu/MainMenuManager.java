@@ -146,6 +146,7 @@ public class MainMenuManager {
     private com.rndmodgames.futtoboru.tables.club.StaffScreenTable staffScreenTable = null; // POL-10
     private com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable worldCupScreenTable = null; // H-14c
     private com.rndmodgames.futtoboru.tables.national.NationalDeskScreenTable nationalDeskScreenTable = null; // NAT-14a
+    private com.rndmodgames.futtoboru.tables.national.NationalPoolScreenTable nationalPoolScreenTable = null; // NAT-15
     // MC-05: the governing body a link opened (null = the tree of all of them)
     private com.rndmodgames.futtoboru.data.Authority selectedAuthority = null;
     private com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable authoritiesScreenTable = null;
@@ -181,6 +182,9 @@ public class MainMenuManager {
         staffScreenTable = new com.rndmodgames.futtoboru.tables.club.StaffScreenTable(game); // POL-10
         worldCupScreenTable = new com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable(game); // H-14c
         nationalDeskScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalDeskScreenTable(game); // NAT-14a
+        nationalDeskScreenTable.setMenuManager(this);
+        nationalPoolScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalPoolScreenTable(game); // NAT-15
+        nationalPoolScreenTable.setMenuManager(this);
         authoritiesScreenTable = new com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable(game);
         authoritiesScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
@@ -864,6 +868,12 @@ public class MainMenuManager {
             parentTable.add(nationalDeskScreenTable).grow();
             break;
 
+        // NAT-15: the national manager's squad pool
+        case NATIONAL_POOL:
+            nationalPoolScreenTable.updateDynamicComponents();
+            parentTable.add(nationalPoolScreenTable).grow();
+            break;
+
         // POL-10: the club's staff posts
         case STAFF:
             if (currentClub == null) {
@@ -1447,6 +1457,10 @@ public class MainMenuManager {
 
         case NATIONAL_DESK:
             nationalDeskScreenTable.updateDynamicComponents(); // NAT-14a: call-ups and results show on their day
+            break;
+
+        case NATIONAL_POOL:
+            nationalPoolScreenTable.updateDynamicComponents(); // NAT-15
             break;
 
         case STAFF:
