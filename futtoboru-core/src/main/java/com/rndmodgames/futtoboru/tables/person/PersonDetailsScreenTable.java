@@ -57,6 +57,8 @@ public class PersonDetailsScreenTable extends VisTable {
 
     private final Game game;
     private MainMenuManager menuManager;
+    /** SUCC-13: the next rebuild shows the family screen (read once) */
+    private boolean familyOpen;
 
     private final DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language
 
@@ -112,6 +114,12 @@ public class PersonDetailsScreenTable extends VisTable {
         Club club = person.getCurrentClubId() == null || save == null ? null : save.getClubById(person.getCurrentClubId());
         LocalDateTime today = save == null ? null : save.getGameDate();
         owner = save == null ? null : save.getOwner();
+        boolean family = familyOpen && save != null && person == owner;
+        familyOpen = false;
+        if (family) { // SUCC-13: the family screen replaces the page until "Back"
+            add(FamilyPage.of(save, person, () -> rebuildKeepingScroll(person))).left().top().grow();
+            return;
+        }
         ManagerDetailsData data = ManagerDetailsData.of(save, person, club, today);
 
         if (person == owner) {
@@ -147,6 +155,21 @@ public class PersonDetailsScreenTable extends VisTable {
                 row();
             }
         }
+        // SUCC-13: the family screen
+        VisTable familyCard = Cards.card("family_open");
+        familyCard.add(Cards.dim(LanguageModLoader.getValue("family_open_hint"))).left().growX().row();
+        VisTextButton familyButton = new VisTextButton(LanguageModLoader.getValue("family_open"));
+        familyButton.setName(FamilyPage.OPEN_NAME);
+        familyButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                familyOpen = true;
+                rebuildKeepingScroll(person);
+            }
+        });
+        familyCard.add(familyButton).left();
+        add(familyCard).colspan(2).left().top().growX().padBottom(gap);
+        row();
         // CAREER-08: his background, the five audiences and his spells in posts
         add(SecretaryProfileCard.of(save, person, owner, data.club)).colspan(2).left().top().growX().padBottom(gap);
         row();
