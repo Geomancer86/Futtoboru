@@ -708,7 +708,32 @@
         },
         {
           "id": "president",
-          "seats": 1
+          "seats": 1,
+          "electorate": [
+            {
+              "from": "1967-01-01",
+              "voters": [
+                {
+                  "kind": "club",
+                  "of": "argentine-primera-division",
+                  "weight": 1
+                }
+              ],
+              "majority": 0.667
+            }
+          ],
+          "terms": [
+            {
+              "from": "1967-01-01",
+              "years": 2
+            }
+          ],
+          "mayHoldWith": [
+            "committee"
+          ],
+          "generatedHolderFrom": "1990-01-01",
+          "placeholder": true,
+          "notes": "ASM-01 (D89, D30): sample AFA row, unsourced. Electorate, term and majority wait for RES-ARG-GOV (none printed yet); the 1990 generated-holder date is the design default (Q-POL-4). No office-holder is named."
         }
       ],
       "founding": {
