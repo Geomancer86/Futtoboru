@@ -57,6 +57,11 @@ public final class SaveLoading<T> {
         return pending != null;
     }
 
+    /** FIX-SAVE-HANG-a: true when the worker's part is done and {@link #poll} would hand it back now. */
+    public boolean ready() {
+        return pending != null && pending.isDone();
+    }
+
     public boolean indicatorShown(long nowMs) {
         return pending != null && nowMs - startedAt >= INDICATOR_AFTER_MS;
     }

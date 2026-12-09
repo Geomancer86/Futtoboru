@@ -110,6 +110,9 @@ public class CupBracketManager {
             Log.info(Log.ENGINE_CUP, "CupBracketManager", "Tie " + root.getBracketPath() + " (" + tieRules + "): " + d);
             switch (d.kind) {
             case NEXT_LEG:
+                if (abandonAfterFirstLeg(root, completedMatch)) {
+                    return null; // ARG67-19: the final's return leg is never played, the edition has no champion
+                }
                 scheduleFollowUp(completedMatch, true, "L2", false);
                 return null;
             case EXTRA_TIME:
@@ -509,8 +512,12 @@ public class CupBracketManager {
      * with chance 0.3 ({@code extra-time:<id>}); the goals join the match's score.
      */
     private void playExtraTime(Match match) {
-        com.rndmodgames.futtoboru.engine.random.RandomSource r = com.rndmodgames.futtoboru.game.Futtoboru
-                .randomOf(gameInstance).fork("extra-time:" + match.getId());
+        playExtraTime(match, com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance));
+    }
+
+    /** FIX-KO-TIES: the same thirty minutes for a tie another competition settles (the zoned Nacional's knock-out). */
+    public static void playExtraTime(Match match, com.rndmodgames.futtoboru.engine.random.RandomSource root) {
+        com.rndmodgames.futtoboru.engine.random.RandomSource r = root.fork("extra-time:" + match.getId());
         int home = r.nextDouble() < EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
         int away = r.nextDouble() < EXTRA_TIME_GOAL_CHANCE ? 1 : 0;
         match.setHomeGoals((match.getHomeGoals() != null ? match.getHomeGoals() : 0) + home);
@@ -542,6 +549,35 @@ public class CupBracketManager {
         }
     }
     
+    /**
+     * ARG67-19: the cup's data says this edition ended after the final's first leg (the 1970 Copa Argentina): no return
+     * leg is scheduled, the edition is marked abandoned with its dated note and ends today, with no champion.
+     */
+    private boolean abandonAfterFirstLeg(Match root, Match firstLeg) {
+        if (!isBracketFinal(root) || firstLeg.getCompetitionEditionId() == null) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.data.Competition cup = getCupForEdition(firstLeg.getCompetitionEditionId());
+        com.rndmodgames.futtoboru.data.CompetitionEdition edition = null;
+        for (com.rndmodgames.futtoboru.data.CompetitionEdition e : cup != null && cup.getEditions() != null
+                ? cup.getEditions() : java.util.List.<com.rndmodgames.futtoboru.data.CompetitionEdition>of()) {
+            if (e != null && firstLeg.getCompetitionEditionId().equals(e.getId())) {
+                edition = e;
+            }
+        }
+        java.time.LocalDateTime when = firstLeg.getMatchDateTime() != null ? firstLeg.getMatchDateTime()
+                : currentGame.getGameDate();
+        String note = edition != null ? NationalCups.abandonedAfter(cup, NationalCups.seasonOf(cup, when.toLocalDate()),
+                "final-first-leg") : null;
+        if (note == null) {
+            return false;
+        }
+        edition.setAbandonedNote(note);
+        edition.setEndDate(currentGame.getGameDate());
+        Log.info(Log.ENGINE_CUP, "CupBracketManager", edition.getName() + " abandoned after the final's first leg: " + note);
+        return true;
+    }
+
     /**
      * Schedule a replay for a drawn cup match
      * Replay is scheduled 7 days later at the away team's venue (venue swap)

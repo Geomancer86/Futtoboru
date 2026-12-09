@@ -215,7 +215,9 @@ public class MatchResultScreenTable extends VisTable {
         java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls = hurtMan != null && hurtCall != null
                 ? java.util.Map.of(hurtMan.getPersonId(), hurtCall) : java.util.Map.of();
         // SUB-07: the tactical substitution goes with the word (none chosen: the trainer's plan)
-        engine.giveIntervalOrders(word, calls, tacticalBlocked() ? null : tacticalOrder); // records the match; the menu may rebuild this screen
+        // TAC66-13b: the instruction steps ordered for the second half go with it (STEP orders of the instant result)
+        engine.giveIntervalOrders(word, calls, tacticalBlocked() ? null : tacticalOrder,
+                stepsPanel != null ? stepsPanel.codes() : java.util.List.of()); // records the match; the menu may rebuild this screen
         if (tickerFlow.pending()) {
             updateDynamicComponents();
         }
@@ -638,6 +640,31 @@ public class MatchResultScreenTable extends VisTable {
         }
     }
 
+    /** TAC66-13b: the step section of the interval panel (null: the era's book has none to order) */
+    private IntervalStepsPanel stepsPanel;
+
+    /** TAC66-13b: the modern book's instruction steps for the second half, where the era offers them */
+    private void fillStepsRow(Match match, TeamSheet sheet, float wrap) {
+        stepsPanel = null;
+        if (sheet == null || sheet.getTactic() == null) {
+            return;
+        }
+        Club mine = game.getSession().getGame().getClubById(
+                game.getGameEngine().intervalHome() ? match.getHomeClubId() : match.getAwayClubId());
+        String country = mine == null || mine.getCountry() == null ? null : mine.getCountry().getDataId();
+        int season = com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(match.getMatchDateTime());
+        stepsPanel = IntervalStepsPanel.of(sheet.getTactic(), season, country,
+                com.rndmodgames.futtoboru.engine.tactics.TacticEra.anachronism(game.getSession().getGame()), wrap);
+        if (stepsPanel != null) {
+            intervalPanel.add(stepsPanel).left().padTop(UiTheme.space("xs")).row();
+        }
+    }
+
+    /** TAC66-13b: the step section of the interval panel, null when none (tests) */
+    public IntervalStepsPanel stepsPanel() {
+        return stepsPanel;
+    }
+
     /** MATCH-02: a ticker for the match, holding at the change of ends when it waits there for the word */
     private MinuteTicker intervalTicker(Match match, List<MinuteTicker.Goal> goals) {
         MinuteTicker ticker = new MinuteTicker(goals);
@@ -691,6 +718,7 @@ public class MatchResultScreenTable extends VisTable {
         intervalPanel.add(orderLine).width(wrap).left().padTop(UiTheme.space("xs")).row();
         fillHurtRow(match, wrap);
         fillTacticalRow(match, wrap, mine - theirs);
+        fillStepsRow(match, sheet, wrap);
         VisTable words = new VisTable(true);
         IntervalWord suggested = standing != null ? standing : IntervalWord.SILENT;
         for (IntervalWord word : IntervalWord.values()) {
@@ -1123,7 +1151,7 @@ public class MatchResultScreenTable extends VisTable {
         addFact(facts, LanguageModLoader.getValue("match_venue"), venueName);
         addFact(facts, LanguageModLoader.getValue("match_type_label"), matchType);
         addFact(facts, LanguageModLoader.getValue("match_attendance"), attendance);
-        addGateFacts(facts, match, homeClub); // POST-MATCH-GATE: the secretary's own home matches only
+        addGateFacts(facts, match, homeClub, ground); // POST-MATCH-GATE-2: the secretary's own matches, home and away
         if (ground != null && ground.getCapacity() != null) {
             // STARS-04 (D46): the ground's size as a word (and its stars), the figure only with "Show figures"
             addFact(facts, LanguageModLoader.getValue("match_capacity"), com.rndmodgames.futtoboru.tables.club.GroundRating
@@ -1464,26 +1492,63 @@ public class MatchResultScreenTable extends VisTable {
     static final String GATE_NAME = "result-gate-money";
     static final String GATE_NOTE_NAME = "result-gate-note";
 
-    /** POST-MATCH-GATE: for the secretary's home match, the gate money and the assistant's crowd note (display only). */
-    private void addGateFacts(VisTable facts, Match match, Club homeClub) {
+    /** POST-MATCH-GATE-2: the name of the ground-fill line (tests) */
+    static final String GATE_FILL_NAME = "result-gate-fill";
+
+    /**
+     * POST-MATCH-GATE / -2: for the secretary's match, home or away: the gross gate, the League levy and visitors'
+     * share the books hold, the club's own take, how full the ground was, and (home only) the assistant's crowd note.
+     * Display only: every sum is read from the ledger rows the gate rules booked.
+     */
+    private void addGateFacts(VisTable facts, Match match, Club homeClub, Stadium ground) {
         com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
-        if (save == null || homeClub == null || homeClub != save.getCurrentClub() || NeutralVenues.isNeutral(match)
+        Club me = save != null ? save.getCurrentClub() : null;
+        if (me == null || homeClub == null || NeutralVenues.isNeutral(match)
                 || match.getMatchRevenue() == null || match.getAttendance() == null) {
             return;
         }
-        com.rndmodgames.futtoboru.engine.finances.GateNote.Note note =
-                com.rndmodgames.futtoboru.engine.finances.GateNote.of(save, homeClub, match);
-        WrapLabel money = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.GateNote.gateText(homeClub, match));
+        boolean home = me == homeClub;
+        if (!home && !(match.getAwayClubId() != null && match.getAwayClubId().equals(me.getId()))) {
+            return;
+        }
+        com.rndmodgames.futtoboru.engine.finances.GateFacts.Facts gate =
+                com.rndmodgames.futtoboru.engine.finances.GateFacts.of(me, homeClub, match, ground);
+        if (gate == null) {
+            return;
+        }
+        addFact(facts, LanguageModLoader.getValue("pmg_gross_label"),
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.gross()));
+        if (gate.levy().signum() > 0) {
+            addFact(facts, LanguageModLoader.getValue("pmg_levy_label"),
+                    com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.levy()));
+        }
+        if (gate.visitorsShare().signum() != 0) {
+            addFact(facts, LanguageModLoader.getValue(gate.visitorsShare().signum() < 0 ? "pmg_share_paid_label"
+                    : "pmg_share_got_label"), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me,
+                            gate.visitorsShare().abs()));
+        }
+        WrapLabel money = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.BookMoney.text(me, gate.take()));
         money.setName(GATE_NAME);
-        facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_gate_label"))).left().width(UiTheme.size("col.long"))
-                .padTop(UiTheme.space("xxs"));
+        facts.add(CompetitionUi.dim(LanguageModLoader.getValue(home ? "pmg_gate_label" : "pmg_take_label"))).left()
+                .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
         facts.add(money).left().padTop(UiTheme.space("xxs")).row();
-        if (note != null) {
-            WrapLabel words = new WrapLabel(com.rndmodgames.futtoboru.engine.finances.GateNote.words(homeClub, note));
-            words.setName(GATE_NOTE_NAME);
-            facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_note_label"))).left()
+        String fill = com.rndmodgames.futtoboru.engine.finances.GateFacts.fillText(gate);
+        if (!fill.isEmpty()) {
+            WrapLabel fillLabel = new WrapLabel(fill);
+            fillLabel.setName(GATE_FILL_NAME);
+            facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_fill_label"))).left()
                     .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
-            facts.add(words).left().padTop(UiTheme.space("xxs")).row();
+            facts.add(fillLabel).left().padTop(UiTheme.space("xxs")).row();
+        }
+        com.rndmodgames.futtoboru.engine.finances.GateNote.Note note = home
+                ? com.rndmodgames.futtoboru.engine.finances.GateNote.of(save, homeClub, match) : null;
+        if (note != null) {
+            WrapLabel words = WrapLabel.wrapped(com.rndmodgames.futtoboru.engine.finances.GateNote.words(homeClub, note));
+            words.setName(GATE_NOTE_NAME);
+            facts.add(CompetitionUi.dim(LanguageModLoader.getValue("pmg_note_label"))).left().top()
+                    .width(UiTheme.size("col.long")).padTop(UiTheme.space("xxs"));
+            // POL-23b: the assistant's crowd note is a sentence: it wraps in what the picture leaves
+            facts.add(words).left().growX().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
         }
     }
 

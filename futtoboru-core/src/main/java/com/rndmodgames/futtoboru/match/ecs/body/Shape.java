@@ -194,6 +194,33 @@ public enum Shape {
             return width[p.ordinal()];
         }
 
+        /**
+         * TAC66-01: the full backs' duty for a {@code fullBackDuty} knob code (1 stay, 2 push, 3 overlap); null for 0
+         * (the shape's own) and any other code.
+         */
+        public static Duty fullBack(int code) {
+            return switch (code) {
+                case 1 -> STAY;
+                case 2 -> PUSH;
+                case 3 -> OVERLAP;
+                default -> null;
+            };
+        }
+
+        /**
+         * TAC66-10: the duty for a role's {@code roleDuty} knob code ({@link #code()}); null for 0 (the shape's own)
+         * and any code out of range.
+         */
+        public static Duty ofCode(int code) {
+            Duty[] all = values();
+            return code >= 1 && code <= all.length ? all[code - 1] : null;
+        }
+
+        /** TAC66-10: the {@code roleDuty} knob code of this duty (ordinal + 1; 0 means the shape's own). */
+        public int code() {
+            return ordinal() + 1;
+        }
+
         /** True when he may go up as far as a half in attack. */
         public boolean overlaps() {
             return this == OVERLAP;
@@ -215,10 +242,48 @@ public enum Shape {
      * slot's spot in each phase. Immutable.
      */
     public static final class Anchors {
+        /** TAC66-10: the widest a role's width factor puts a slot in attack (share of half the width). */
+        static final double ROLE_LATERAL_MAX = 0.95;
+
         private final Duty[] duties;
+        /** TAC66-10: the attack width factor per slot a role sets; null when no slot has one (every factor 1). */
+        private final double[] attackWidths;
 
         private Anchors(Duty[] duties) {
+            this(duties, null);
+        }
+
+        private Anchors(Duty[] duties, double[] attackWidths) {
             this.duties = duties;
+            this.attackWidths = attackWidths;
+        }
+
+        /**
+         * TAC66-10: these anchors with the roles of a tactic's slots: {@code duties[s]} (null: keep this slot's duty)
+         * and {@code attackWidths[s]}, a factor on the slot's lateral in attack (1: none; null array: none at all).
+         * The keeper (slot 0) keeps no duty. These anchors themselves when nothing changes.
+         */
+        public Anchors withRoles(Duty[] roleDuties, double[] roleWidths) {
+            Duty[] d = duties.clone();
+            boolean changed = false;
+            for (int s = 1; s < d.length && roleDuties != null && s < roleDuties.length; s++) {
+                if (roleDuties[s] != null && roleDuties[s] != d[s]) {
+                    d[s] = roleDuties[s];
+                    changed = true;
+                }
+            }
+            double[] w = null;
+            for (int s = 1; s < d.length && roleWidths != null && s < roleWidths.length; s++) {
+                if (roleWidths[s] != 1.0) {
+                    if (w == null) {
+                        w = new double[d.length];
+                        java.util.Arrays.fill(w, 1.0);
+                    }
+                    w[s] = roleWidths[s];
+                    changed = true;
+                }
+            }
+            return changed ? new Anchors(d, w) : this;
         }
 
         /** The duties of slots 1..10, in slot order. */
@@ -228,6 +293,17 @@ public enum Shape {
             }
             Duty[] d = new Duty[11];
             System.arraycopy(outfield, 0, d, 1, 10);
+            return new Anchors(d);
+        }
+
+        /** TAC66-01: these anchors with every slot of {@code slots} at {@code FULL_BACK} given {@code duty}. */
+        Anchors withFullBacks(List<Slot> slots, Duty duty) {
+            Duty[] d = duties.clone();
+            for (int s = 1; s < d.length; s++) {
+                if (slots.get(s).position() == Position.FULL_BACK) {
+                    d[s] = duty;
+                }
+            }
             return new Anchors(d);
         }
 
@@ -245,7 +321,12 @@ public enum Shape {
         /** The lateral of {@code slot} (slot {@code s} of the shape) in phase {@code p}. */
         public double lateral(int s, Slot slot, Phase p) {
             Duty d = duties[s];
-            return d == null ? slot.lateral() : slot.lateral() * d.width(p);
+            double lateral = d == null ? slot.lateral() : slot.lateral() * d.width(p);
+            if (attackWidths != null && p == Phase.ATTACK && attackWidths[s] != 1.0) {
+                // TAC66-10: a role's width (hug the line / come inside), short of the touchline
+                lateral = Math.max(-ROLE_LATERAL_MAX, Math.min(ROLE_LATERAL_MAX, lateral * attackWidths[s]));
+            }
+            return lateral;
         }
 
         /** TAC65-06: true when a slot of this shape sweeps (a libero behind the line). */
@@ -264,6 +345,8 @@ public enum Shape {
     private final List<Slot> slots;
     /** TAC65-05: null for the shapes without anchors (they play their kick-off spots shifted by the phase knobs). */
     private final Anchors anchors;
+    /** TAC66-01: the anchors with the full backs' duty overridden, by {@link Duty} ordinal (null: no anchors). */
+    private final Anchors[] fullBackAnchors;
 
     Shape(String label, int kicker, List<Slot> slots) {
         this(label, kicker, slots, null);
@@ -277,11 +360,31 @@ public enum Shape {
         this.kicker = kicker;
         this.slots = slots;
         this.anchors = anchors;
+        if (anchors == null) {
+            this.fullBackAnchors = null;
+        } else {
+            this.fullBackAnchors = new Anchors[Duty.values().length];
+            for (Duty d : new Duty[] {Duty.STAY, Duty.PUSH, Duty.OVERLAP}) {
+                fullBackAnchors[d.ordinal()] = anchors.withFullBacks(slots, d);
+            }
+        }
     }
 
     /** TAC65-05: the shape's spots per phase and duties per slot; null when it has none (the 1888-1957 shapes). */
     public Anchors anchors() {
         return anchors;
+    }
+
+    /**
+     * TAC66-01: the anchors with the full backs given {@code fullBacks} (stay, push or overlap; the {@code fullBacks}
+     * team setting); null {@code fullBacks}: the shape's own ({@link #anchors()}). Null when the shape has none.
+     */
+    public Anchors anchors(Duty fullBacks) {
+        if (anchors == null || fullBacks == null) {
+            return anchors;
+        }
+        Anchors a = fullBackAnchors[fullBacks.ordinal()];
+        return a != null ? a : anchors;
     }
 
     /**

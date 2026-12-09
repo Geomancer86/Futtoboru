@@ -103,6 +103,8 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
         NOT_INJURED,
         /** The side has used every substitute the rule allows. */
         LIMIT,
+        /** ERA-SUBWIN: the rule allows a change only up to half-time and the second half is under way. */
+        AFTER_INTERVAL,
         /** There is no man at that bench place, or he has already come on. */
         NO_MAN,
         /** The man named has already gone off (replaced or sent off), or is not on the field. */
@@ -273,6 +275,11 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
         return (play.half - 1) * 45 + Math.min(m, 44);
     }
 
+    /** ERA-SUBWIN: the second half has kicked off (a change at the interval is made before this tick). */
+    private boolean secondHalfUnderway(PlayStateComponent play) {
+        return play.half == 2 && world.tickCount() > play.secondHalfFrom();
+    }
+
     /** SUB-07 (ANY): each side's trainer plans his change from the score at the change of ends. */
     private void planHalfTime(PlayStateComponent play) {
         planned[0] = true;
@@ -323,8 +330,16 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
         RulesProfile rules = world.params().rules;
         int minute = minute(play);
         boolean keeperOnly = rules.substituteReason() == SubstituteReason.GOALKEEPER_INJURY;
+        boolean windowOpen = rules.substituteWindowOpen(secondHalfUnderway(play));
         int n = players.refresh();
         for (Team t : TEAMS) {
+            if (!windowOpen) { // ERA-SUBWIN: no change after the interval, the AI's included; orders are refused
+                plan[t.ordinal()] = null;
+                if (!orders.isEmpty()) {
+                    managerOrders(t, play, minute);
+                }
+                continue;
+            }
             if (!orders.isEmpty()) {
                 managerOrders(t, play, minute); // TAC65-08: the manager's own changes before the trainer's
                 n = players.refresh();
@@ -381,7 +396,7 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
             boolean onField = i >= 0 && !replaced(t, o.slot()) && !play.sentOff(players.index[i]);
             boolean hurt = onField && hurt(t, i, o.slot(), minute);
             Refusal why = check(rules, benchEntity != null && !benchEntity.getComponent(BenchComponent.class).active,
-                    onField, used(t), hurt, o.slot() == 0);
+                    onField, used(t), hurt, o.slot() == 0, rules.substituteWindowOpen(secondHalfUnderway(play)));
             Substitution.Reason reason = switch (rules.substituteReason()) {
                 case GOALKEEPER_INJURY -> Substitution.Reason.KEEPER;
                 case INJURY -> Substitution.Reason.INJURY;
@@ -418,8 +433,17 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
      */
     public static Refusal check(RulesProfile rules, boolean benchManFree, boolean onField, int used, boolean hurt,
             boolean keeperSlot) {
+        return check(rules, benchManFree, onField, used, hurt, keeperSlot, true);
+    }
+
+    /** ERA-SUBWIN: as above; {@code windowOpen} false (the second half under way, rule INTERVAL) refuses every order. */
+    public static Refusal check(RulesProfile rules, boolean benchManFree, boolean onField, int used, boolean hurt,
+            boolean keeperSlot, boolean windowOpen) {
         if (!rules.substitutesAllowed()) {
             return Refusal.NO_SUBSTITUTES;
+        }
+        if (!windowOpen) {
+            return Refusal.AFTER_INTERVAL;
         }
         if (!benchManFree) {
             return Refusal.NO_MAN;
@@ -455,7 +479,7 @@ public final class SubstitutionSystem extends EntitySystem implements SimSystem 
         boolean hurt = onField && (hurt(team, i, slot, minute(play))
                 || players.injury[i] != null && players.injury[i].liesOnField());
         return check(rules, benchEntity != null && !benchEntity.getComponent(BenchComponent.class).active, onField,
-                used(team), hurt, slot == 0);
+                used(team), hurt, slot == 0, rules.substituteWindowOpen(secondHalfUnderway(play)));
     }
 
     /** TAC65-09, read only: the bench places of {@code team} named on the sheet, in order (empty: no bench). */

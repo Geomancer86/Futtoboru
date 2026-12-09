@@ -73,6 +73,15 @@ public final class PositionEra {
         return own != null ? own : any;
     }
 
+    /** TAC66-09: the places of every set (a place id may repeat across sets), in file order. */
+    public List<Place> allPlaces() {
+        List<Place> out = new ArrayList<>();
+        for (List<Place> set : sets.values()) {
+            out.addAll(set);
+        }
+        return out;
+    }
+
     /** @return every row, in file order */
     public List<Row> rows() {
         return rows;

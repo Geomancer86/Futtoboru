@@ -67,7 +67,8 @@ class ArgentinaSplitYearTests {
 
         assertEquals(16, nacional.season().clubs().size(), "16 clubs in the Nacional");
         assertEquals(16 * 15 / 2, nacional.season().results().size(), "one round, all against all");
-        assertTrue(metro.season().clubs().containsAll(nacional.season().clubs()), "the Nacional's clubs from the year's league");
+        assertTrue(nacional.season().clubs().stream().filter(metro.season().clubs()::contains).count() >= 12,
+                "the Nacional's 12 direct places from the year's league (the rest are the Regional's winners, ARG67-06)");
 
         assertEquals(LocalDate.of(1967, 3, 5), metro.season().opening(), "first Sunday on or after 3 March");
         assertEquals(LocalDate.of(1967, 9, 10), nacional.season().opening(), "first Sunday on or after 8 September");

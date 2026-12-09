@@ -39,6 +39,8 @@ injuries.recover
 injuries.influenza
 internationals.callups
 internationals.worldcup
+internationals.tournament
+internationals.play
 scripts
 authority.schedule
 continental.cups
@@ -107,5 +109,5 @@ tours
 gate.ai
 gate.committee
 clubs.matches
-autosave
 ui.refresh?
+autosave

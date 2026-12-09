@@ -196,6 +196,10 @@ public final class TacticLedger {
         tactic.getSettings().forEach((k, v) -> sb.append(k).append('=').append(v).append(','));
         sb.append('|');
         tactic.getNotes().forEach((k, v) -> sb.append(k).append('=').append(v).append(','));
+        if (!tactic.getRoles().isEmpty()) { // TAC66-09: a tactic with no roles hashes as before
+            sb.append('|');
+            tactic.getRoles().forEach((k, v) -> sb.append(k).append('=').append(v).append(','));
+        }
         CRC32 crc = new CRC32();
         crc.update(sb.toString().getBytes(java.nio.charset.StandardCharsets.UTF_8));
         return String.format(java.util.Locale.ROOT, "%08x", crc.getValue());
@@ -462,6 +466,10 @@ public final class TacticLedger {
             }
             case INSTRUCTION -> {
                 return TacticInstructions.withInstruction(t, TeamInstruction.values()[c.arg()]);
+            }
+            case STEP -> { // TAC66-14: the step ordered in play counts under the tactic it makes
+                return com.rndmodgames.futtoboru.engine.tactics.TacticSteps.withSteps(t,
+                        com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.loadDefault(), List.of(c.arg()));
             }
             default -> {
                 return t;

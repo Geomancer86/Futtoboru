@@ -21,6 +21,8 @@ public class Predecessor implements Serializable {
     private Integer dismissals;
     private Integer fame;
     private Long club;
+    /** SUCC-09: how the man after him came (an {@code Inheritance} kind), null for the committee's plain man. Optional. */
+    private String successorKind;
 
     public Predecessor() {
     }
@@ -103,5 +105,13 @@ public class Predecessor implements Serializable {
 
     public void setClub(Long club) {
         this.club = club;
+    }
+
+    public String getSuccessorKind() {
+        return successorKind;
+    }
+
+    public void setSuccessorKind(String successorKind) {
+        this.successorKind = successorKind;
     }
 }

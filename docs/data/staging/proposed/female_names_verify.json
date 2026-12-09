@@ -1,0 +1,810 @@
+[
+  {
+    "country": "england_wales",
+    "decade": 1850,
+    "list_source": "none: ONS historical top-100 starts at 1904; no published list read for this decade",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "england_wales",
+    "decade": 1860,
+    "list_source": "none: ONS historical top-100 starts at 1904; no published list read for this decade",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "england_wales",
+    "decade": 1870,
+    "list_source": "none: ONS historical top-100 starts at 1904; no published list read for this decade",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "england_wales",
+    "decade": 1880,
+    "list_source": "none: ONS historical top-100 starts at 1904; no published list read for this decade",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "england_wales",
+    "decade": 1890,
+    "list_source": "none: ONS historical top-100 starts at 1904; no published list read for this decade",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "england_wales",
+    "decade": 1900,
+    "list_source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (released 31 July 2025), https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalestop100babynameshistoricaldata , file historicalnames2024.xlsx, sheet Table_1 (girls, 10-yearly single years, exact-spelling ranks); decade compared to the single year 1904",
+    "list_year": 1904,
+    "list_top20": [
+      "Mary",
+      "Florence",
+      "Doris",
+      "Edith",
+      "Dorothy",
+      "Annie",
+      "Margaret",
+      "Alice",
+      "Elizabeth",
+      "Elsie",
+      "Gladys",
+      "Winifred",
+      "Ethel",
+      "Hilda",
+      "Lilian",
+      "Ivy",
+      "Violet",
+      "Kathleen",
+      "Ellen",
+      "Lily"
+    ],
+    "pool_names_on_list": [
+      {
+        "name": "Mary",
+        "rank": 1
+      },
+      {
+        "name": "Florence",
+        "rank": 2
+      },
+      {
+        "name": "Doris",
+        "rank": 3
+      },
+      {
+        "name": "Edith",
+        "rank": 4
+      },
+      {
+        "name": "Dorothy",
+        "rank": 5
+      },
+      {
+        "name": "Annie",
+        "rank": 6
+      },
+      {
+        "name": "Margaret",
+        "rank": 7
+      },
+      {
+        "name": "Alice",
+        "rank": 8
+      },
+      {
+        "name": "Elsie",
+        "rank": 10
+      },
+      {
+        "name": "Elizabeth",
+        "rank": 9
+      },
+      {
+        "name": "Gladys",
+        "rank": 11
+      },
+      {
+        "name": "Ethel",
+        "rank": 13
+      }
+    ],
+    "pool_names_not_on_list": [],
+    "status": "verified_against_list_single_year"
+  },
+  {
+    "country": "england_wales",
+    "decade": 1910,
+    "list_source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (released 31 July 2025), https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalestop100babynameshistoricaldata , file historicalnames2024.xlsx, sheet Table_1 (girls, 10-yearly single years, exact-spelling ranks); decade compared to the single year 1914",
+    "list_year": 1914,
+    "list_top20": [
+      "Mary",
+      "Margaret",
+      "Doris",
+      "Dorothy",
+      "Kathleen",
+      "Florence",
+      "Elsie",
+      "Edith",
+      "Elizabeth",
+      "Winifred",
+      "Gladys",
+      "Annie",
+      "Alice",
+      "Phyllis",
+      "Hilda",
+      "Lilian",
+      "Ivy",
+      "Marjorie",
+      "Ethel",
+      "Violet"
+    ],
+    "pool_names_on_list": [
+      {
+        "name": "Mary",
+        "rank": 1
+      },
+      {
+        "name": "Margaret",
+        "rank": 2
+      },
+      {
+        "name": "Doris",
+        "rank": 3
+      },
+      {
+        "name": "Dorothy",
+        "rank": 4
+      },
+      {
+        "name": "Elsie",
+        "rank": 7
+      },
+      {
+        "name": "Florence",
+        "rank": 6
+      },
+      {
+        "name": "Edith",
+        "rank": 8
+      },
+      {
+        "name": "Winifred",
+        "rank": 10
+      },
+      {
+        "name": "Kathleen",
+        "rank": 5
+      },
+      {
+        "name": "Gladys",
+        "rank": 11
+      },
+      {
+        "name": "Annie",
+        "rank": 12
+      },
+      {
+        "name": "Irene",
+        "rank": 21
+      }
+    ],
+    "pool_names_not_on_list": [],
+    "status": "verified_against_list_single_year"
+  },
+  {
+    "country": "england_wales",
+    "decade": 1920,
+    "list_source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (released 31 July 2025), https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalestop100babynameshistoricaldata , file historicalnames2024.xlsx, sheet Table_1 (girls, 10-yearly single years, exact-spelling ranks); decade compared to the single year 1924",
+    "list_year": 1924,
+    "list_top20": [
+      "Margaret",
+      "Mary",
+      "Joan",
+      "Joyce",
+      "Dorothy",
+      "Kathleen",
+      "Doris",
+      "Irene",
+      "Elizabeth",
+      "Eileen",
+      "Betty",
+      "Jean",
+      "Marjorie",
+      "Gladys",
+      "Doreen",
+      "Vera",
+      "Elsie",
+      "Barbara",
+      "Winifred",
+      "Edna"
+    ],
+    "pool_names_on_list": [
+      {
+        "name": "Margaret",
+        "rank": 1
+      },
+      {
+        "name": "Joan",
+        "rank": 3
+      },
+      {
+        "name": "Dorothy",
+        "rank": 5
+      },
+      {
+        "name": "Doris",
+        "rank": 7
+      },
+      {
+        "name": "Kathleen",
+        "rank": 6
+      },
+      {
+        "name": "Mary",
+        "rank": 2
+      },
+      {
+        "name": "Irene",
+        "rank": 8
+      },
+      {
+        "name": "Winifred",
+        "rank": 19
+      },
+      {
+        "name": "Betty",
+        "rank": 11
+      },
+      {
+        "name": "Violet",
+        "rank": 29
+      },
+      {
+        "name": "Joyce",
+        "rank": 4
+      },
+      {
+        "name": "Edna",
+        "rank": 20
+      }
+    ],
+    "pool_names_not_on_list": [],
+    "status": "verified_against_list_single_year"
+  },
+  {
+    "country": "england_wales",
+    "decade": 1930,
+    "list_source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (released 31 July 2025), https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalestop100babynameshistoricaldata , file historicalnames2024.xlsx, sheet Table_1 (girls, 10-yearly single years, exact-spelling ranks); decade compared to the single year 1934",
+    "list_year": 1934,
+    "list_top20": [
+      "Margaret",
+      "Jean",
+      "Mary",
+      "Joan",
+      "Patricia",
+      "Sheila",
+      "Barbara",
+      "Doreen",
+      "June",
+      "Shirley",
+      "Dorothy",
+      "Joyce",
+      "Maureen",
+      "Elizabeth",
+      "Audrey",
+      "Brenda",
+      "Kathleen",
+      "Sylvia",
+      "Eileen",
+      "Pamela"
+    ],
+    "pool_names_on_list": [
+      {
+        "name": "Margaret",
+        "rank": 1
+      },
+      {
+        "name": "Joan",
+        "rank": 4
+      },
+      {
+        "name": "Jean",
+        "rank": 2
+      },
+      {
+        "name": "Patricia",
+        "rank": 5
+      },
+      {
+        "name": "Joyce",
+        "rank": 12
+      },
+      {
+        "name": "Barbara",
+        "rank": 7
+      },
+      {
+        "name": "Doreen",
+        "rank": 8
+      },
+      {
+        "name": "Mary",
+        "rank": 3
+      },
+      {
+        "name": "Brenda",
+        "rank": 16
+      },
+      {
+        "name": "Sheila",
+        "rank": 6
+      },
+      {
+        "name": "Betty",
+        "rank": 21
+      },
+      {
+        "name": "Eileen",
+        "rank": 19
+      }
+    ],
+    "pool_names_not_on_list": [],
+    "status": "verified_against_list_single_year"
+  },
+  {
+    "country": "england_wales",
+    "decade": 1940,
+    "list_source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (released 31 July 2025), https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalestop100babynameshistoricaldata , file historicalnames2024.xlsx, sheet Table_1 (girls, 10-yearly single years, exact-spelling ranks); decade compared to the single year 1944",
+    "list_year": 1944,
+    "list_top20": [
+      "Margaret",
+      "Patricia",
+      "Christine",
+      "Mary",
+      "Jean",
+      "Ann",
+      "Susan",
+      "Janet",
+      "Maureen",
+      "Barbara",
+      "Valerie",
+      "Carol",
+      "Sandra",
+      "Pauline",
+      "Elizabeth",
+      "Joan",
+      "Pamela",
+      "Jennifer",
+      "Kathleen",
+      "Anne"
+    ],
+    "pool_names_on_list": [
+      {
+        "name": "Margaret",
+        "rank": 1
+      },
+      {
+        "name": "Patricia",
+        "rank": 2
+      },
+      {
+        "name": "Christine",
+        "rank": 3
+      },
+      {
+        "name": "Jean",
+        "rank": 5
+      },
+      {
+        "name": "Maureen",
+        "rank": 9
+      },
+      {
+        "name": "Sheila",
+        "rank": 21
+      },
+      {
+        "name": "Barbara",
+        "rank": 10
+      },
+      {
+        "name": "Joan",
+        "rank": 16
+      },
+      {
+        "name": "Mary",
+        "rank": 4
+      },
+      {
+        "name": "Brenda",
+        "rank": 22
+      },
+      {
+        "name": "Pamela",
+        "rank": 17
+      },
+      {
+        "name": "Ann",
+        "rank": 6
+      }
+    ],
+    "pool_names_not_on_list": [],
+    "status": "verified_against_list_single_year"
+  },
+  {
+    "country": "england_wales",
+    "decade": 1950,
+    "list_source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (released 31 July 2025), https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalestop100babynameshistoricaldata , file historicalnames2024.xlsx, sheet Table_1 (girls, 10-yearly single years, exact-spelling ranks); decade compared to the single year 1954",
+    "list_year": 1954,
+    "list_top20": [
+      "Susan",
+      "Linda",
+      "Christine",
+      "Margaret",
+      "Janet",
+      "Patricia",
+      "Carol",
+      "Elizabeth",
+      "Mary",
+      "Anne",
+      "Ann",
+      "Jane",
+      "Jacqueline",
+      "Barbara",
+      "Sandra",
+      "Gillian",
+      "Pauline",
+      "Elaine",
+      "Lesley",
+      "Angela"
+    ],
+    "pool_names_on_list": [
+      {
+        "name": "Susan",
+        "rank": 1
+      },
+      {
+        "name": "Linda",
+        "rank": 2
+      },
+      {
+        "name": "Christine",
+        "rank": 3
+      },
+      {
+        "name": "Margaret",
+        "rank": 4
+      },
+      {
+        "name": "Janet",
+        "rank": 5
+      },
+      {
+        "name": "Patricia",
+        "rank": 6
+      },
+      {
+        "name": "Carol",
+        "rank": 7
+      },
+      {
+        "name": "Jennifer",
+        "rank": 23
+      },
+      {
+        "name": "Barbara",
+        "rank": 14
+      },
+      {
+        "name": "Mary",
+        "rank": 9
+      },
+      {
+        "name": "Ann",
+        "rank": 11
+      },
+      {
+        "name": "Maureen",
+        "rank": 30
+      }
+    ],
+    "pool_names_not_on_list": [],
+    "status": "verified_against_list_single_year"
+  },
+  {
+    "country": "england_wales",
+    "decade": 1960,
+    "list_source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (released 31 July 2025), https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/datasets/babynamesenglandandwalestop100babynameshistoricaldata , file historicalnames2024.xlsx, sheet Table_1 (girls, 10-yearly single years, exact-spelling ranks); decade compared to the single year 1964",
+    "list_year": 1964,
+    "list_top20": [
+      "Susan",
+      "Julie",
+      "Karen",
+      "Jacqueline",
+      "Deborah",
+      "Tracey",
+      "Jane",
+      "Helen",
+      "Diane",
+      "Sharon",
+      "Tracy",
+      "Angela",
+      "Sarah",
+      "Alison",
+      "Caroline",
+      "Amanda",
+      "Sandra",
+      "Linda",
+      "Catherine",
+      "Elizabeth"
+    ],
+    "pool_names_on_list": [
+      {
+        "name": "Susan",
+        "rank": 1
+      },
+      {
+        "name": "Julie",
+        "rank": 2
+      },
+      {
+        "name": "Karen",
+        "rank": 3
+      },
+      {
+        "name": "Jacqueline",
+        "rank": 4
+      },
+      {
+        "name": "Deborah",
+        "rank": 5
+      },
+      {
+        "name": "Tracey",
+        "rank": 6
+      },
+      {
+        "name": "Jane",
+        "rank": 7
+      },
+      {
+        "name": "Helen",
+        "rank": 8
+      },
+      {
+        "name": "Diane",
+        "rank": 9
+      },
+      {
+        "name": "Sharon",
+        "rank": 10
+      },
+      {
+        "name": "Alison",
+        "rank": 14
+      }
+    ],
+    "pool_names_not_on_list": [],
+    "status": "verified_against_list_single_year"
+  },
+  {
+    "country": "scotland",
+    "decade": 1850,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "scotland",
+    "decade": 1860,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "scotland",
+    "decade": 1870,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "scotland",
+    "decade": 1880,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "scotland",
+    "decade": 1890,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "scotland",
+    "decade": 1900,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "scotland",
+    "decade": 1910,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "scotland",
+    "decade": 1920,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "scotland",
+    "decade": 1930,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "scotland",
+    "decade": 1940,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "scotland",
+    "decade": 1950,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "scotland",
+    "decade": 1960,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "argentina",
+    "decade": 1860,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "argentina",
+    "decade": 1870,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "argentina",
+    "decade": 1880,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "argentina",
+    "decade": 1890,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "argentina",
+    "decade": 1900,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "argentina",
+    "decade": 1910,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "argentina",
+    "decade": 1920,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "argentina",
+    "decade": 1930,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "argentina",
+    "decade": 1940,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "argentina",
+    "decade": 1950,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  },
+  {
+    "country": "argentina",
+    "decade": 1960,
+    "list_source": "none read: see RESEARCH.md",
+    "list_top20": [],
+    "pool_names_on_list": [],
+    "pool_names_not_on_list": [],
+    "status": "placeholder"
+  }
+]

@@ -179,6 +179,41 @@ public class DatabaseLoader {
      */
     private RandomSource random = RandomSource.seeded(RandomSource.newSeed());
 
+    /** FIX-NEWCAREER-LOAD: the mod pack set the held {@link #gameData} was read with; null = unknown (always reused) */
+    private String packSignature;
+
+    /** FIX-NEWCAREER-LOAD: how many times the default packs were read from disk/classpath (tests count it) */
+    private static final java.util.concurrent.atomic.AtomicInteger packReads = new java.util.concurrent.atomic.AtomicInteger();
+
+    public static int packReadCount() {
+        return packReads.get();
+    }
+
+    private static GameData readDefault(DatabaseLoader db) {
+        packReads.incrementAndGet();
+        db.packSignature = packSetSignature();
+        return GameData.loadDefault();
+    }
+
+    /** the mods folder and the pack folders in it with their time stamps: a change means the packs must be read again */
+    static String packSetSignature() {
+        java.io.File mods = GameData.getModsFolder();
+        StringBuilder sb = new StringBuilder(String.valueOf(mods));
+        java.io.File[] folders = mods == null ? null : mods.listFiles(java.io.File::isDirectory);
+        if (folders != null) {
+            java.util.Arrays.sort(folders);
+            for (java.io.File f : folders) {
+                java.io.File pack = new java.io.File(f, "pack.json");
+                sb.append('|').append(f.getName()).append(':').append(pack.lastModified()).append(':').append(pack.length());
+            }
+        }
+        return sb.toString();
+    }
+
+    private boolean packsChanged() {
+        return packSignature != null && !packSignature.equals(packSetSignature());
+    }
+
     /** True once built (what the old singleton's "instance != null" meant); {@link #resetDatabaseLoaderInstance()} clears it. */
     private boolean loaded;
 
@@ -288,7 +323,7 @@ public class DatabaseLoader {
     public static synchronized DatabaseLoader getInstance() {
         DatabaseLoader db = holder();
         if (!db.loaded && !db.loading) {
-            db.reload(GameData.loadDefault(), db.random);
+            db.reload(readDefault(db), db.random);
             db.loaded = true;
         }
         return db;
@@ -457,15 +492,15 @@ public class DatabaseLoader {
     public static synchronized LoadProgress loadSteps() {
         DatabaseLoader db = holder();
         LoadProgress steps = new LoadProgress();
-        if (db.loaded && db.gameData != null) {
+        if (db.loaded && db.gameData != null && !db.packsChanged()) {
             db.buildSteps(db.gameData, null, () -> db.random, steps);
-        } else if (!db.loaded) {
+        } else if (!db.loaded || db.gameData != null) {
             GameData[] read = new GameData[1];
             steps.add("load_step_read", () -> {
                 synchronized (DatabaseLoader.class) {
                     db.loading = true;
                     try {
-                        read[0] = GameData.loadDefault();
+                        read[0] = readDefault(db);
                     } catch (RuntimeException | Error e) {
                         db.loading = false;
                         throw e;
@@ -497,6 +532,7 @@ public class DatabaseLoader {
                     com.rndmodgames.futtoboru.engine.messages.PressRules.from(data), press); // PRESS-01: placeholder numbers
 
             DataReport report = data.getReport();
+            if (data.markReportLogged()) { // once per read: a rebuild from the same data does not repeat thousands of lines
             for (String error : report.getErrors()) {
                 Log.error(Log.DATA_LOADING, "GameData", error);
             }
@@ -505,6 +541,7 @@ public class DatabaseLoader {
             }
             Log.info(Log.DATA_LOADING, "GameData",
                     "Read packs " + data.getPacks() + ": " + report);
+            }
             // a copy: every build (start, rebuild before a load or a new game) hands out the same derived ids (P2-10)
             ctx[1] = new IdAllocator(data.getDataIdAllocator().peek());
         }));
@@ -2146,7 +2183,20 @@ public class DatabaseLoader {
      * START65-09: a squad's own posts in the data: the man in its top post, its chairman (both people.json records,
      * sourced or labelled placeholders) and its yearly wage bill in its own money; any of them may be null.
      */
-    public record SquadPosts(Person manager, Person president, java.math.BigDecimal wageBill) {
+    public record SquadPosts(Person manager, Person president, java.math.BigDecimal wageBill, boolean secretaryRun,
+            java.time.LocalDate secretaryRunUntil) {
+    }
+
+    /** CLUB-NOMGR: true when the start squad of this club (data id) says it is run by a secretary and committee */
+    public boolean isSecretaryRun(String clubDataId) {
+        return isSecretaryRun(clubDataId, null);
+    }
+
+    /** CLUB-NOMGR-b: as above, but false from the squad's {@code managerPostUntil} day (the board appoints a manager) */
+    public boolean isSecretaryRun(String clubDataId, java.time.LocalDate date) {
+        SquadPosts p = getSquadPosts(clubDataId);
+        return p != null && p.secretaryRun()
+                && (date == null || p.secretaryRunUntil() == null || date.isBefore(p.secretaryRunUntil()));
     }
 
     /** START65-09: the posts the start season's squad of this club (data id) names, or null when it names none */
@@ -2204,10 +2254,13 @@ public class DatabaseLoader {
                 club.setForeignGuarantee(sq.decimal("foreignGuarantee"));
             }
             // START65-09: the squad's own top post and chairman (people.json), for the start (PackPosts)
-            if (sq.ref("manager") != null || sq.ref("president") != null) {
+            boolean secretaryRun = "secretary".equals(sq.str("managerPost", null));
+            if (sq.ref("manager") != null || sq.ref("president") != null || secretaryRun) {
                 squadPosts.put(club.getDataId(), new SquadPosts(personsByDataId.get(sq.ref("manager")),
                         personsByDataId.get(sq.ref("president")),
-                        sq.has("wageBill") ? sq.decimal("wageBill") : null));
+                        sq.has("wageBill") ? sq.decimal("wageBill") : null, secretaryRun,
+                        secretaryRun && sq.str("managerPostUntil", null) != null
+                                ? java.time.LocalDate.parse(sq.str("managerPostUntil", null)) : null));
             }
             if (sq.ref("currency") != null && sq.has("balance")) { // ARG65-08: books stated in the pack's own money
                 packBooks.put(club.getDataId(), new com.rndmodgames.futtoboru.engine.finances.PackBooks.Row(

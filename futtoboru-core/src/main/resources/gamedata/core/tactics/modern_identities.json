@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "confidence": "placeholder",
+  "notes": "TAC66-16 (D84 Q-6): dated identities of famous sides for the modern sheet, read by the AI match by match (engine.team.AiModern), only for the days from..until. A row names only what its source prints: `shape` (optional), `settings` (catalogue steps, tactics/options.json), `markDanger` (a named marker on the opponent's danger man). Several rows of one club in force on a day are merged in file order. A step the season or country has not opened is left out (TacticEra). No row, no change: the club plays its identities.json / era-shape identity. Sources: the TAC-R2 and TAC-R2b-ARG staging files (origin/research, docs/data/staging/proposed); tag H primary, M good secondary, L single or inferred; the reading of a quote into a step is a placeholder (D30).",
+  "rows": [
+    {
+      "club": "racing-club-avellaneda",
+      "from": "1966-01-01",
+      "until": "1967-12-31",
+      "settings": { "closing": "pressHigh", "fullBacks": "overlap" },
+      "source": { "tag": "M", "ref": "es.wikipedia Juan Jose Pizzuti: 'presion alta' and 'laterales y centrales se proyectaban de a dos a la vez' (Racing 1966, title 1966; TAC-R2b-ARG)" }
+    },
+    {
+      "club": "estudiantes-la-plata",
+      "from": "1967-01-01",
+      "until": "1970-12-31",
+      "settings": { "backs": "offsideTrap", "setPieces": "freeKickSpecialist", "defence": "combined" },
+      "markDanger": true,
+      "source": { "tag": "M", "ref": "en.wikipedia Estudiantes de La Plata and es.wikipedia Osvaldo Zubeldia: the offside trap, set-piece drills for free kicks and corners, double-marking opponents, the first coach to study the opponent (Zubeldia 1967-70; TAC-R2, TAC-R2b-ARG)" }
+    },
+    {
+      "club": "internazionale-milano",
+      "from": "1960-07-09",
+      "until": "1968-06-30",
+      "shape": "CATENACCIO",
+      "settings": {},
+      "source": { "tag": "M", "ref": "en.wikipedia Helenio Herrera: catenaccio with a sweeper (Picchi), Inter 9 Jul 1960 to 30 Jun 1968 (TAC-R2)" }
+    },
+    {
+      "club": "internazionale-milano",
+      "from": "1960-07-09",
+      "until": "1968-06-30",
+      "settings": { "transition": "counter" },
+      "source": { "tag": "L", "ref": "en.wikipedia Helenio Herrera: quick counter-attacks with few touches (TAC-R2, low confidence)" }
+    },
+    {
+      "club": "leeds-united",
+      "from": "1961-07-01",
+      "until": "1974-06-30",
+      "settings": { "leadPlay": "keepBall" },
+      "source": { "tag": "M", "ref": "en.wikipedia Don Revie: 'dour play and playing to defend 1-0 leads', Revie era 1961-74 (TAC-R2)" }
+    }
+  ]
+}

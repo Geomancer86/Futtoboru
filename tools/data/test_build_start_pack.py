@@ -281,7 +281,7 @@ def test_a_start_pack_takes_a_free_block_never_the_mods_one():
     for p in validate.DEFAULT_ROOT.iterdir():
         reg = json.loads((p / "ids.json").read_text(encoding="utf-8")) if (p / "ids.json").exists() else None
         if reg:
-            taken[p.name] = tuple(reg["range"])
+            taken[p.name] = validate.ranges_of(reg)[0]
     assert taken["season-1893"] == (90_000, 99_999) and taken["core"] == core
     shipped = taken
     assert not any(a <= 199_999 and 100_000 <= b for a, b in shipped.values()), "the mods' block stays free"
@@ -450,11 +450,13 @@ def test_the_shipped_1965_pack_carries_the_setup_in_pesos():
     manifest = json.loads((pack / "pack.json").read_text(encoding="utf-8"))
     assert manifest["startSeasons"] == ["1965"] and manifest["squadTarget"] == 20 and manifest["level"] == "L1"
     squads = json.loads((pack / "seasons/1965/squads.json").read_text(encoding="utf-8"))
-    # ARG65-07b: 80 + the 2 Primera D 1966 entrants; ER66-06c, ARG67-NAC-DATA: + the 20 interior clubs of the 1967-72 Nacional
-    assert len(squads) == 102 and all(len(s["players"]) >= 20 for s in squads)
-    interior = {r["club"] for r in json.loads((validate.DEFAULT_ROOT.parents[4] / "docs/data/staging/proposed/"
-                                               "club_setup_ER66-06c.json").read_text(encoding="utf-8"))}
-    assert len(interior) == 20 and interior <= {s["club"] for s in squads}
+    # ARG65-07b: 80 + the 2 Primera D 1966 entrants; ER66-06c / ARG67-NAC-DATA: + the 20 interior clubs of the 1967-72
+    # Nacional; ARG67-19: + the 21 invited clubs of the 1969-70 Copa Argentina that no league names
+    assert len(squads) == 123 and all(len(s["players"]) >= 20 for s in squads)
+    staged = validate.DEFAULT_ROOT.parents[4] / "docs/data/staging/proposed"
+    interior = {r["club"] for f in ("club_setup_ER66-06c.json", "club_setup_ARG67-19.json")
+                for r in json.loads((staged / f).read_text(encoding="utf-8"))}
+    assert len(interior) == 41 and interior <= {s["club"] for s in squads}
     assert "1966" in manifest["seasons"] and (pack / "seasons/1966/season.json").exists()
     assert all(s["currency"] == "ars-mn" and s["balance"] > 0 and s["manager"] and s["president"] for s in squads)
 

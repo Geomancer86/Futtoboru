@@ -110,7 +110,7 @@ class QualificationPerSectionTests {
         assertNotNull(first);
         assertEquals(first, Qualification.at("argentine-nacional", 1967));
         assertEquals(16, first.count());
-        assertEquals(4, first.edges(Qualification.INVITATION).get(0).clubs().size());
+        assertEquals(4, first.edges(Qualification.STAGE).get(0).count()); // ARG67-05a: the Regional's four group winners
         assertNull(Qualification.first("no-such-cup"));
     }
 }

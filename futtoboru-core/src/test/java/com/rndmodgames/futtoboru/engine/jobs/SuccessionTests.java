@@ -167,12 +167,13 @@ class SuccessionTests extends JobGameTestBase {
         Succession.monthly(game, root, staff);
 
         assertTrue(old.isRetired());
-        assertNull(club.getStaffId(manager.getId()), "the post is vacant");
+        // SUCC-10: the club names its successor at once (same kinds and weights as the player's), the post is not vacant
         assertNull(old.getCurrentClubId());
-        Person next = staff.appointCandidate(club, manager, root.fork("next"));
-        assertNotNull(next);
+        Long heldBy = club.getStaffId(manager.getId());
+        assertNotNull(heldBy, "the club has a successor");
+        assertFalse(heldBy.equals(old.getId()));
+        Person next = game.getAllPersons().stream().filter(p -> heldBy.equals(p.getId())).findFirst().orElseThrow();
         assertNotSame(old, next);
-        assertEquals(next.getId(), club.getStaffId(manager.getId()), "the club has a successor");
         assertFalse(next.isRetired());
     }
 

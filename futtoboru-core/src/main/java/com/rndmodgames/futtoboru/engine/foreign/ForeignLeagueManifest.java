@@ -261,8 +261,57 @@ public final class ForeignLeagueManifest {
         JsonValue f = b.get("first");
         JsonValue s = b.get("second");
         return new ForeignLeagues.Split(b.getInt("from"), f.getString("id"), s.getString("id"),
-                b.getInt("secondClubs", 0), opening(f), opening(s), f.getInt("zones", 1),
-                f.getString("finalGroundClub", null));
+                b.getInt("secondClubs", 0), opening(f), opening(s), f.getString("finalGroundClub", null),
+                stages(f, f.getInt("zones", 1)), stages(s, 0));
+    }
+
+    /**
+     * ARG67-13: a tournament's dated {@code stages} blocks ({@code from}/{@code until} years, a list of stages); with
+     * {@code legacyZones} above 1 and no block, the zones of the first tournament's older {@code zones} field.
+     */
+    private static List<ForeignLeagues.Split.StageBlock> stages(JsonValue t, int legacyZones) {
+        List<ForeignLeagues.Split.StageBlock> out = new ArrayList<>();
+        JsonValue list = t.get("stages");
+        for (JsonValue c = list == null ? null : list.child; c != null; c = c.next) {
+            int from = Integer.parseInt(c.getString("from"));
+            List<ForeignLeagues.Split.Stage> stages = new ArrayList<>();
+            for (JsonValue st = c.get("stages") == null ? null : c.get("stages").child; st != null; st = st.next) {
+                stages.add(new ForeignLeagues.Split.Stage(st.getString("kind"), st.getInt("zones", 0),
+                        st.getInt("qualify", 0), st.getInt("clubs", 0), st.getInt("position", 0), st.getInt("legs", 1), members(st.get("members")), strings(st.get("pairs")),
+                        st.getString("tie", null), st.getString("venue", null)));
+            }
+            out.add(new ForeignLeagues.Split.StageBlock(from, Integer.parseInt(c.getString("until", c.getString("from"))),
+                    Collections.unmodifiableList(stages)));
+        }
+        if (out.isEmpty() && legacyZones >= 1) { // a manifest with only `zones` (no stage list): zones, semis, final
+            out.add(new ForeignLeagues.Split.StageBlock(0, 9999, List.of(
+                    new ForeignLeagues.Split.Stage(ForeignLeagues.Split.ZONES, legacyZones, 2, 0, 0, 0),
+                    new ForeignLeagues.Split.Stage(ForeignLeagues.Split.SEMI_FINALS, 0, 0, 0, 0, 0),
+                    new ForeignLeagues.Split.Stage(ForeignLeagues.Split.FINAL, 0, 0, 0, 0, 0))));
+        }
+        return Collections.unmodifiableList(out);
+    }
+
+    /** ARG67-16: a knock-out stage's printed {@code pairs} (empty: none given) */
+    private static List<String> strings(JsonValue list) {
+        List<String> out = new ArrayList<>();
+        for (JsonValue c = list == null ? null : list.child; c != null; c = c.next) {
+            out.add(c.asString());
+        }
+        return Collections.unmodifiableList(out);
+    }
+
+    /** ARG67-15: a zones stage's {@code members}: one list of club data ids per zone (empty: none given) */
+    private static List<List<String>> members(JsonValue list) {
+        List<List<String>> out = new ArrayList<>();
+        for (JsonValue z = list == null ? null : list.child; z != null; z = z.next) {
+            List<String> ids = new ArrayList<>();
+            for (JsonValue c = z.child; c != null; c = c.next) {
+                ids.add(c.asString());
+            }
+            out.add(Collections.unmodifiableList(ids));
+        }
+        return Collections.unmodifiableList(out);
     }
 
     private static ForeignLeagues.Split.Opening opening(JsonValue t) {

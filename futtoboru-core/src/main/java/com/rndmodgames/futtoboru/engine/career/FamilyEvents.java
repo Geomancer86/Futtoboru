@@ -16,6 +16,10 @@ public final class FamilyEvents {
 
     public static final String MARRIAGE = "marriage";
     public static final String BIRTH = "birth";
+    /** SUCC-14: a child's life */
+    public static final String LEFT_SCHOOL = "left-school";
+    public static final String FIRST_MATCH = "first-match";
+    public static final String CHILD_MARRIAGE = "child-marriage";
 
     /** one line of the list: when, what, and who (the wife, or the child) */
     public record Event(LocalDate date, String kind, Kin who) {
@@ -37,6 +41,15 @@ public final class FamilyEvents {
             if (child.getBirthDate() != null) {
                 out.add(new Event(child.getBirthDate(), BIRTH, child));
             }
+            if (child.getLeftSchoolOn() != null) {
+                out.add(new Event(child.getLeftSchoolOn(), LEFT_SCHOOL, child));
+            }
+            if (child.getFirstMatchOn() != null) {
+                out.add(new Event(child.getFirstMatchOn(), FIRST_MATCH, child));
+            }
+            if (child.getMarriedOn() != null) {
+                out.add(new Event(child.getMarriedOn(), CHILD_MARRIAGE, child));
+            }
         }
         out.sort(Comparator.comparing(Event::date).reversed()
                 .thenComparing(e -> MARRIAGE.equals(e.kind()) ? 1 : 0));
@@ -47,13 +60,14 @@ public final class FamilyEvents {
      * @return the age at which his next marriage letter is due, or -1 when none will come (married, said "not for me",
      *         a letter open, or past the last age letters are written)
      */
-    public static int nextLetterAge(Family family, int age, int thisYear, String country) {
+    public static int nextLetterAge(Family family, int age, int thisYear, String country,
+            int firstAge) {
         if (family != null && (family.isMarried() || FamilyLife.NEVER.equals(family.getMarriageAnswer())
                 || FamilyLife.PENDING.equals(family.getMarriageAnswer())
                 || FamilyLife.MARRY.equals(family.getMarriageAnswer()))) {
             return -1;
         }
-        int min = FamilyRules.marryAgeMin(country, thisYear);
+        int min = firstAge;
         int last = FamilyRules.marryOfferAgeLast(country, thisYear);
         int next = age < min ? min : age + (family != null && family.getLastOfferYear() != null
                 && family.getLastOfferYear() >= thisYear ? 1 : 0);

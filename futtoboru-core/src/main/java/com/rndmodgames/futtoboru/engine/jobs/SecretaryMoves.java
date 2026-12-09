@@ -111,7 +111,8 @@ public final class SecretaryMoves {
         LocalDate monday = day.toLocalDate().with(DayOfWeek.MONDAY);
         int n = 0;
         for (SecretaryMove m : game.getSecretaryMoves()) {
-            if (m != null && m.getDate() != null && m.getDate().toLocalDate().with(DayOfWeek.MONDAY).equals(monday)) {
+            if (m != null && m.getSucceeded() == null && m.getDate() != null
+                    && m.getDate().toLocalDate().with(DayOfWeek.MONDAY).equals(monday)) {
                 n++;
             }
         }

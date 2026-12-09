@@ -55,6 +55,8 @@ public final class SuccessionChoiceScreen extends VisTable {
     private final MessageManager messages;
     private final Runnable onChosen;
     private final Runnable onMainMenu;
+    /** SUCC-09: the page of the line of men shows in place of the summary (a finished save opens on it) */
+    private boolean lineOpen;
 
     /**
      * @param onChosen run once the player has taken a man or stayed on (the overlay has removed itself)
@@ -71,6 +73,7 @@ public final class SuccessionChoiceScreen extends VisTable {
         setFillParent(true);
         setTouchable(Touchable.enabled);
         setBackground(VisUI.getSkin().newDrawable("white", UiTheme.color("bg.screen")));
+        lineOpen = save != null && save.getSuccession() != null && save.getSuccession().isEnded();
         rebuild();
     }
 
@@ -81,8 +84,16 @@ public final class SuccessionChoiceScreen extends VisTable {
         VisTable content = new VisTable(true);
         content.top().left();
         if (offer != null && offer.isEnded()) {
-            content.setName(SUMMARY_NAME);
-            summary(content, offer);
+            if (lineOpen) {
+                content.add(DynastyPage.of(save, "dynasty_back_summary", () -> {
+                    lineOpen = false;
+                    rebuild();
+                })).left().top().growX().row();
+                content.add(menuButton()).left().padTop(UiTheme.space("md")).row();
+            } else {
+                content.setName(SUMMARY_NAME);
+                summary(content, offer);
+            }
         } else if (offer != null) {
             choice(content, offer);
         }
@@ -172,6 +183,10 @@ public final class SuccessionChoiceScreen extends VisTable {
     }
 
     private VisTable choiceCard(SuccessionChoices.Choice choice, int index) {
+        if (SuccessionCandidateCard.isKinded(choice)) {
+            // SUCC-04: a man of a kind shows what passes and what is lost
+            return SuccessionCandidateCard.of(save, choice, CHOOSE_NAME + index, () -> take(index));
+        }
         Person man = choice.man();
         VisTable row = Cards.card();
         VisTable text = new VisTable(true);
@@ -224,6 +239,7 @@ public final class SuccessionChoiceScreen extends VisTable {
     public boolean endCareer() {
         boolean ended = Succession.endCareer(save);
         if (ended) {
+            lineOpen = false;
             rebuild();
         }
         return ended;
@@ -266,6 +282,17 @@ public final class SuccessionChoiceScreen extends VisTable {
                         LanguageModLoader.getValue(Succession.reasonKey("reason", p.getReason()))))).left().growX().row();
             }
         }
+        VisTextButton line = new VisTextButton(LanguageModLoader.getValue("dynasty_open"));
+        line.setName(DynastyPage.OPEN_NAME);
+        line.addListener(changed(() -> {
+            lineOpen = true;
+            rebuild();
+        }));
+        content.add(line).left().padTop(UiTheme.space("md")).row();
+        content.add(menuButton()).left().padTop(UiTheme.space("xs")).row();
+    }
+
+    private VisTextButton menuButton() {
         VisTextButton menu = new VisTextButton(LanguageModLoader.getValue("succession_summary_menu"));
         menu.setName(MENU_NAME);
         menu.addListener(changed(() -> {
@@ -273,7 +300,7 @@ public final class SuccessionChoiceScreen extends VisTable {
                 onMainMenu.run();
             }
         }));
-        content.add(menu).left().padTop(UiTheme.space("md")).row();
+        return menu;
     }
 
     private static VisLabel heading(String text) {

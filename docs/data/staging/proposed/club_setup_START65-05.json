@@ -2544,11 +2544,9 @@
     "percentileWorld": 30.5,
     "ground": "ayr-united-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 16000,
     "capacitySource": {
@@ -2660,11 +2658,11 @@
     "club": "airdrieonians",
     "band": 3,
     "percentileWorld": 27.3,
-    "ground": "broomfield-park",
+    "ground": "airdrieonians-ground-1965",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1913-14",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 17500,
     "capacitySource": {
@@ -2867,11 +2865,9 @@
     "percentileWorld": 21.9,
     "ground": "east-fife-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 9000,
     "capacitySource": {
@@ -2898,11 +2894,9 @@
     "percentileWorld": 21.1,
     "ground": "queen-of-the-south-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 9000,
     "capacitySource": {
@@ -3190,11 +3184,9 @@
     "percentileWorld": 12.9,
     "ground": "albion-rovers-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 9000,
     "capacitySource": {
@@ -3221,11 +3213,9 @@
     "percentileWorld": 12.9,
     "ground": "raith-rovers-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 8000,
     "capacitySource": {
@@ -3281,11 +3271,9 @@
     "percentileWorld": 10.9,
     "ground": "alloa-athletic-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 7500,
     "capacitySource": {
@@ -3312,11 +3300,9 @@
     "percentileWorld": 10.2,
     "ground": "arbroath-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 7000,
     "capacitySource": {
@@ -3341,11 +3327,11 @@
     "club": "cowdenbeath",
     "band": 4,
     "percentileWorld": 9.4,
-    "ground": "north-end-park-cowdenbeath",
+    "ground": "cowdenbeath-ground-1965",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1901-02",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 9000,
     "capacitySource": {
@@ -3428,11 +3414,11 @@
     "club": "montrose",
     "band": 4,
     "percentileWorld": 7.0,
-    "ground": "links-park-1887",
+    "ground": "montrose-ground-1965",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1891-92",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 9000,
     "capacitySource": {
@@ -3457,7 +3443,7 @@
     "club": "queens-park",
     "band": 4,
     "percentileWorld": 6.2,
-    "ground": "hampden-park-1903",
+    "ground": "queens-park-ground-1965",
     "groundSource": {
       "kind": "reused",
       "fromSeason": "RP-30",
@@ -3486,11 +3472,9 @@
     "percentileWorld": 5.5,
     "ground": "berwick-rangers-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 9000,
     "capacitySource": {
@@ -3515,11 +3499,11 @@
     "club": "dumbarton",
     "band": 4,
     "percentileWorld": 4.7,
-    "ground": "boghead-park",
+    "ground": "dumbarton-ground-1965",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1913-14",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 8500,
     "capacitySource": {
@@ -3544,11 +3528,11 @@
     "club": "third-lanark",
     "band": 4,
     "percentileWorld": 3.9,
-    "ground": "cathkin-park-old",
+    "ground": "third-lanark-ground-1965",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1912-13",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 7500,
     "capacitySource": {
@@ -3575,11 +3559,9 @@
     "percentileWorld": 3.1,
     "ground": "brechin-city-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 9000,
     "capacitySource": {
@@ -3606,11 +3588,9 @@
     "percentileWorld": 2.3,
     "ground": "stranraer-fc-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 8500,
     "capacitySource": {
@@ -3635,11 +3615,11 @@
     "club": "east-stirlingshire",
     "band": 4,
     "percentileWorld": 1.6,
-    "ground": "merchiston-park",
+    "ground": "east-stirlingshire-ground-1965",
     "groundSource": {
       "kind": "reused",
-      "fromSeason": "1890-91",
-      "confidence": "unverified"
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 8000,
     "capacitySource": {
@@ -3666,11 +3646,9 @@
     "percentileWorld": 0.8,
     "ground": "stenhousemuir-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 8000,
     "capacitySource": {
@@ -3697,11 +3675,9 @@
     "percentileWorld": 0.0,
     "ground": "forfar-athletic-ground-1965",
     "groundSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-      ]
+      "kind": "reused",
+      "fromSeason": "RP-30",
+      "confidence": "sourced"
     },
     "capacity": 8000,
     "capacitySource": {

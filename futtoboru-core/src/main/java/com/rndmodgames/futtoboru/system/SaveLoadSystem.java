@@ -35,6 +35,7 @@ import com.badlogic.gdx.utils.SerializationException;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.system.save.LoadResult;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
+import com.rndmodgames.futtoboru.system.save.SaveJob;
 import com.rndmodgames.futtoboru.system.save.SaveSummary;
 import com.rndmodgames.futtoboru.system.serializers.BigDecimalSerializer;
 import com.rndmodgames.futtoboru.system.serializers.JsonDateSerializer;
@@ -59,6 +60,8 @@ public class SaveLoadSystem {
     private static final String GAME_FOLDER_NAME = "Futtoboru";
     /** The folder's earlier, misspelt name: its contents are moved to {@link #GAME_FOLDER_NAME} once. */
     static final String OLD_GAME_FOLDER_NAME = "Futtuboru";
+    /** system property: the game folder to use instead of Documents (surefire sets it to a folder under target/) */
+    public static final String GAME_FOLDER_PROPERTY = "futtoboru.gamefolder";
     private static final String MANAGERS_FOLDER = "managers";
     private static final String SAVEGAMES_FOLDER = "savegames";
 
@@ -90,6 +93,10 @@ public class SaveLoadSystem {
     public static synchronized File getGameFolder() {
         if (gameFolderOverride != null) {
             return gameFolderOverride;
+        }
+        String forced = System.getProperty(GAME_FOLDER_PROPERTY); // the test run: never the player's real saves
+        if (forced != null && !forced.isEmpty()) {
+            return new File(forced);
         }
         File parent = new File(System.getProperty(USER_HOME), RNDMOD_FOLDER);
         File folder = new File(parent, GAME_FOLDER_NAME);
@@ -202,6 +209,42 @@ public class SaveLoadSystem {
         return file;
     }
 
+    /** FIX-SAVE-HANG-a: the overlay title of a named save and of an autosave */
+    public static final String SAVE_TITLE_KEY = "save_writing_title";
+    public static final String AUTOSAVE_TITLE_KEY = "autosave_writing_title";
+    /** FIX-SAVE-HANG-a: the last step of a save: the gzip finished and the file moved into place */
+    public static final String STEP_COMPRESSING = "save_step_compressing";
+
+    /** FIX-SAVE-HANG-a: the steps of a save job, in order */
+    public static List<String> saveStepKeys() {
+        List<String> keys = SaveCodec.encodeStepKeys();
+        keys.add(STEP_COMPRESSING);
+        return keys;
+    }
+
+    /**
+     * FIX-SAVE-HANG-a: {@link #saveGame} on the save worker. The part that changes the game ({@link SaveCodec#prepare})
+     * runs here, on the caller's (render) thread; the encode, the gzip and the move into place on the worker, the
+     * world frozen ({@link SaveJob#worldFrozen()}) until it ends. The file is written next to the slot first and moved
+     * over it, so a failed save leaves the slot's previous save as it was.
+     */
+    public static SaveJob startSave(SaveGame saveGame, String saveName) {
+        File file = saveFileFor(saveName);
+        String name = saveName == null || saveName.trim().isEmpty() ? file.getName() : saveName.trim();
+        LocalDateTime now = LocalDateTime.now();
+        SaveCodec.prepare(saveGame);
+        return SaveJob.start(SAVE_TITLE_KEY, saveStepKeys(), job -> {
+            writeSaveFile(file, out -> {
+                SaveCodec.encodePreparedTo(saveGame, name, now, out, job::begin);
+                job.begin(STEP_COMPRESSING);
+            });
+            saveGame.setIsSaved(true);
+            saveGame.setSaveName(name);
+            log("game saved to " + file);
+            return file;
+        });
+    }
+
     /**
      * Writes a save's text to {@code file}: next to it first, then moved over it, so a failed write never destroys
      * the slot's previous save. The folder is made when missing.
@@ -302,6 +345,21 @@ public class SaveLoadSystem {
             Files.move(newest.toPath(), older.toPath(), StandardCopyOption.REPLACE_EXISTING);
         }
         Files.move(tmp.toPath(), newest.toPath(), StandardCopyOption.REPLACE_EXISTING);
+    }
+
+    /**
+     * FIX-SAVE-HANG-a: {@link #writeRotatingAutosave(String)} as {@code body} streams it (gzipped, never the whole text
+     * held): written to a staging file first, then the newest becomes the older slot and the staged file the newest.
+     */
+    public static void writeRotatingAutosave(SaveWriting body) throws IOException {
+        File newest = autosaveFile();
+        File older = previousAutosaveFile();
+        File staged = new File(newest.getParentFile(), newest.getName() + ".new");
+        writeSaveFile(staged, body);
+        if (newest.isFile()) {
+            Files.move(newest.toPath(), older.toPath(), StandardCopyOption.REPLACE_EXISTING);
+        }
+        Files.move(staged.toPath(), newest.toPath(), StandardCopyOption.REPLACE_EXISTING);
     }
 
     /** @return true when saving under {@code saveName} would overwrite an existing save (ask the player first) */
@@ -447,6 +505,7 @@ public class SaveLoadSystem {
                 .withDifficulty(headerWorld(root, "difficulty"), headerWorld(root, "difficultyStart") != null)
                 .withRpgPicks("custom".equals(headerWorld(root, "difficulty")) ? headerWorld(root, "rpgPicks") : null)
                 .withSandboxTag(headerSandboxTag(root))
+                .withFinished(headerFinished(root))
                 .withPlayed(s != null && s.has("played") && s.get("played").isNumber() ? s.getInt("played") : null);
     }
 
@@ -457,6 +516,13 @@ public class SaveLoadSystem {
         }
         JsonValue g = root.get("game");
         return g != null && g.has("seed") && g.get("seed").isNumber() ? g.getLong("seed") : null;
+    }
+
+    /** SUCC-09: whether the player ended the career in this save (its succession offer is marked ended) */
+    static boolean headerFinished(JsonValue root) {
+        JsonValue g = root.get("game");
+        JsonValue offer = g != null ? g.get("succession") : null;
+        return offer != null && offer.isObject() && offer.getBoolean("ended", false);
     }
 
     /** W-11: the Sandbox label from the game's world options, or null */

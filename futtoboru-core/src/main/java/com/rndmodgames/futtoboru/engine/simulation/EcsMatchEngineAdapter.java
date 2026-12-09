@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.match.ecs.EcsMatchResult;
 import com.rndmodgames.futtoboru.match.ecs.TickProfile;
 import com.rndmodgames.futtoboru.match.ecs.UniformPitch;
 import com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook;
+import com.rndmodgames.futtoboru.match.ecs.ai.NamedTakers;
 import com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamInstruction;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
@@ -519,6 +520,23 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         return bare;
     }
 
+    /**
+     * TAC66-12: the sheet's named corner, free-kick and long-throw men and man-marker as sheet slots (a man named who
+     * is not in the eleven: -1, the best by attribute takes it); the marker's man is found later, on the other sheet.
+     */
+    static NamedTakers takersOf(com.rndmodgames.futtoboru.data.SetPieceTakers named, List<Long> playerIds) {
+        if (named == null) {
+            return NamedTakers.NONE;
+        }
+        return new NamedTakers(slotOf(playerIds, named.getCornerTakerId()),
+                slotOf(playerIds, named.getFreeKickTakerId()), slotOf(playerIds, named.getLongThrowTakerId()),
+                named.getMarkTargetId() == null ? -1 : slotOf(playerIds, named.getMarkerId()), -1);
+    }
+
+    private static int slotOf(List<Long> playerIds, Long id) {
+        return id == null ? -1 : playerIds.indexOf(id);
+    }
+
     /** The engine's input for the fixture with these two sides, on a still day with the engine's own coin. */
     static EcsMatchInput input(MatchFixture fixture, Eleven home, Eleven away) {
         return input(fixture, home, away, bareOf(fixture));
@@ -536,9 +554,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 size.lengthM() / 2, size.widthM() / 2, bare);
         return new EcsMatchInput(fixture.matchKey(), ground, 0.0, HALF_MINUTES,
                 new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder, home.tactics, home.book,
-                        home.understanding, home.murk),
+                        home.understanding, home.murk, home.takersAgainst(away), home.steps),
                 new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder, away.tactics, away.book,
-                        away.understanding, away.murk),
+                        away.understanding, away.murk, away.takersAgainst(home), away.steps),
                 fixture.neutral(), home.attendance).withSlope(slopeGrade(pitch))
                 .withSight(MatchSight.of(fixture, size.lengthM(), size.widthM())); // ENG-SIGHT-a: fog, unlit patches
     }
@@ -650,6 +668,12 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             for (Map.Entry<String, Double> k : step.ecs().knobs().entrySet()) {
                 team.merge(k.getKey(), k.getValue(), Double::sum);
             }
+            if (step.backFour() != null && effect.backFour(setting.id())) {
+                // TAC66-07: the step's back-four form, as the compiler decided it (the instant result reads the same)
+                for (Map.Entry<String, Double> k : step.backFour().ecs().knobs().entrySet()) {
+                    team.merge(k.getKey(), k.getValue(), Double::sum);
+                }
+            }
         }
         Map<Position, Map<String, Double>> notes = new TreeMap<>();
         if (tactic != null) {
@@ -665,8 +689,39 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         if (COMBINATION_STEP.equals(passing) || DRIBBLING_STEP.equals(passing)) {
             passing = null; // the club style's own profiles
         }
-        return TacticKnobs.of(team, notes, passing, effect.ecsPlans());
+        return withRoles(TacticKnobs.of(team, notes, passing, effect.ecsPlans()), tactic, effect);
     }
+
+    /**
+     * TAC66-10: the roles compiled for the tactic's slots ({@link TacticEffect#roles()}, the same read as the instant
+     * result's) as per-slot knobs: the role's duty as {@code roleDuty} (a {@code Shape.Duty} code), its {@code width}
+     * as {@code roleWidth} (a factor less 1), its other knobs by name. None when the tactic has no role or its shape is
+     * not the one played (the roles sit on that shape's slots): the knobs as they were.
+     */
+    static TacticKnobs withRoles(TacticKnobs knobs, com.rndmodgames.futtoboru.data.Tactic tactic, TacticEffect effect) {
+        if (tactic == null || effect.roles().isEmpty() || playedShape(tactic.getShape(), effect) != tactic.getShape()) {
+            return knobs;
+        }
+        Map<Integer, Map<String, Double>> slots = new TreeMap<>();
+        for (TacticEffect.SlotRole r : effect.roles()) {
+            Map<String, Double> k = new TreeMap<>();
+            for (Map.Entry<String, Double> e : r.knobs().entrySet()) {
+                if (ROLE_WIDTH.equals(e.getKey())) {
+                    k.merge(TacticKnobs.Knob.ROLE_WIDTH.id, e.getValue() - 1, Double::sum);
+                } else {
+                    k.merge(e.getKey(), e.getValue(), Double::sum);
+                }
+            }
+            if (r.duty() != null) {
+                k.put(TacticKnobs.Knob.ROLE_DUTY.id, (double) Shape.Duty.valueOf(r.duty()).code());
+            }
+            slots.put(r.slot(), k);
+        }
+        return knobs.withSlots(shapeOf(tactic.getShape()), slots);
+    }
+
+    /** TAC66-10: the roles.json knob for a slot's width in attack (a factor; 1 = the duty's own). */
+    private static final String ROLE_WIDTH = "width";
 
     private static final String Tactic_PASSING = com.rndmodgames.futtoboru.data.Tactic.PASSING;
 
@@ -775,11 +830,32 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         final com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding;
         /** ORD-FOG: the frozen sheet's order for a murky day (the player's, or the AI secretary's at kick-off). */
         final com.rndmodgames.futtoboru.data.MurkOrder murk;
+        /** TAC66-12: the frozen sheet's named dead-ball men by slot (the marker's man still unknown, -1). */
+        final NamedTakers takers;
+        /** TAC66-12: the player id the named marker marks (null: none), and the game sheet's player id per slot. */
+        final Long markTargetId;
+        final List<Long> playerIds;
+        /** TAC66-14: the steps the side may be ordered in play ({@link #stepsOf}). */
+        final com.rndmodgames.futtoboru.match.ecs.ai.StepOrders steps;
 
         private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds, int attendance,
                 List<Integer> penaltyOrder, List<TacticKnobs> tactics, CaptainBook book,
                 com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding,
                 com.rndmodgames.futtoboru.data.MurkOrder murk) {
+            this(sheet, style, personIds, attendance, penaltyOrder, tactics, book, understanding, murk,
+                    NamedTakers.NONE, null, List.of(),
+                    com.rndmodgames.futtoboru.match.ecs.ai.StepOrders.NONE);
+        }
+
+        private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds, int attendance,
+                List<Integer> penaltyOrder, List<TacticKnobs> tactics, CaptainBook book,
+                com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding,
+                com.rndmodgames.futtoboru.data.MurkOrder murk, NamedTakers takers, Long markTargetId,
+                List<Long> playerIds, com.rndmodgames.futtoboru.match.ecs.ai.StepOrders steps) {
+            this.steps = steps;
+            this.takers = takers;
+            this.markTargetId = markTargetId;
+            this.playerIds = playerIds;
             this.understanding = understanding;
             this.murk = murk;
             this.sheet = sheet;
@@ -806,9 +882,11 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             // SUB-05a: the snapshot keeps the eleven; the bench comes from the frozen sheet (empty before 1965)
             return new Eleven[] {
                     new Eleven(d.homeSheet().withBench(home.sheet.bench()), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder,
-                            home.tactics, home.book, home.understanding, home.murk),
+                            home.tactics, home.book, home.understanding, home.murk, home.takers, home.markTargetId,
+                            home.playerIds, home.steps),
                     new Eleven(d.awaySheet().withBench(away.sheet.bench()), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder,
-                            away.tactics, away.book, away.understanding, away.murk) };
+                            away.tactics, away.book, away.understanding, away.murk, away.takers, away.markTargetId,
+                            away.playerIds, away.steps) };
         }
 
         static Eleven of(com.rndmodgames.futtoboru.data.TeamSheet gameSheet, Club club, MatchFixture fixture) {
@@ -835,11 +913,54 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                             -RATED_SCALE_OFFSET));
                 }
             }
+            List<Long> playerIds = new ArrayList<>(TeamShape.SLOTS);
+            for (int s = 0; s < TeamShape.SLOTS; s++) {
+                playerIds.add(gameSheet.getPlayerId(s));
+            }
+            com.rndmodgames.futtoboru.data.SetPieceTakers named = gameSheet.getSetPieceTakers();
             return new Eleven(new TeamSheet(shape, inputs).withBench(bench), styleOf(gameSheet.getStyle()), ids,
                     expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture),
                     tacticsOf(gameSheet.getTactic(), effect, TacticCatalogue.loadDefault()),
-                    bookOf(gameSheet, club, fixture), understandingOf(gameSheet, fixture), gameSheet.getMurkOrder());
+                    bookOf(gameSheet, club, fixture), understandingOf(gameSheet, fixture), gameSheet.getMurkOrder(),
+                    takersOf(named, playerIds), named != null ? named.getMarkTargetId() : null, playerIds,
+                    stepsOf(effect, club, fixture));
         }
+
+        /**
+         * TAC66-12: this side's named dead-ball men with the marker's man found on {@code other}'s sheet (-1 when he
+         * does not play); {@link NamedTakers#NONE} when nobody is named.
+         */
+        NamedTakers takersAgainst(Eleven other) {
+            if (takers.none() && takers.marker() < 0) {
+                return NamedTakers.NONE;
+            }
+            int target = markTargetId == null || other == null ? -1 : other.playerIds.indexOf(markTargetId);
+            NamedTakers t = takers.withTarget(target);
+            return t.none() ? NamedTakers.NONE : t;
+        }
+    }
+
+    /**
+     * TAC66-14: the catalogue steps a side may be ordered in play on the modern sheet, against its compiled tactic
+     * ({@code TacticSteps}); {@code StepOrders.NONE} on the classic sheet, whose orders are the seven instructions.
+     */
+    static com.rndmodgames.futtoboru.match.ecs.ai.StepOrders stepsOf(TacticEffect effect, Club club,
+            MatchFixture fixture) {
+        int season = com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(
+                fixture != null ? fixture.kickOff() : null);
+        String country = club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
+        return stepsOf(effect, season, country, fixture != null && fixture.anachronism());
+    }
+
+    /** TAC66-14: {@link #stepsOf(TacticEffect, Club, MatchFixture)} for a match of {@code season} in {@code country}. */
+    static com.rndmodgames.futtoboru.match.ecs.ai.StepOrders stepsOf(TacticEffect effect, int season, String country,
+            boolean anachronism) {
+        if (!com.rndmodgames.futtoboru.engine.tactics.TacticSteps.modernOrders(season, country)) {
+            return com.rndmodgames.futtoboru.match.ecs.ai.StepOrders.NONE;
+        }
+        TacticCatalogue catalogue = TacticCatalogue.loadDefault();
+        return com.rndmodgames.futtoboru.engine.tactics.TacticSteps.orders(effect, catalogue,
+                com.rndmodgames.futtoboru.engine.tactics.TacticSteps.offered(catalogue, season, country, anachronism));
     }
 
     /**

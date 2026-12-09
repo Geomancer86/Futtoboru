@@ -480,6 +480,11 @@ public final class SeasonCalendar {
         for (MonthDay day : rules.noLeagueOn) {
             blocked.add(day.atYear(rules.yearIn(day.getMonth(), startYear)));
         }
+        // NAT-05 (D88): the days a country's league stops for its side's internationals (selection row
+        // `leagueStops`/`leagueStopKinds`); a country with no stopping row blocks nothing
+        if (country != null) {
+            blocked.addAll(com.rndmodgames.futtoboru.engine.internationals.AwayWindows.current().leagueStops(country));
+        }
         if (rules.breakFrom != null) { // ARG65-06: the winter break
             LocalDate from = rules.breakFrom.atYear(rules.yearIn(rules.breakFrom.getMonth(), startYear));
             LocalDate to = rules.breakTo.atYear(rules.yearIn(rules.breakTo.getMonth(), startYear));

@@ -824,13 +824,16 @@ def carry_unowned(season_rec: dict, prev: dict | None) -> set:
 
 # ARG65-04: a start season's club setup (director tecnico, comision president, balance in the country's money, wage
 # bill, socios) by season, from staging/proposed
-SETUP_FILES = {"1965": ["club_setup_ARG65-03.json", "club_setup_ER66-06c.json"],
+SETUP_FILES = {"1965": ["club_setup_ARG65-03.json", "club_setup_ER66-06c.json", "club_setup_ARG67-19.json"],
                # START65-07: managers + chairmen (START65-04) and money in pounds (START65-06), merged by club
                "1965-66": ["club_setup_START65-04.json", "club_setup_START65-06.json"]}
 SETUP_FIELDS = ("currency", "balance", "wageBill", "subscriptions", "foreignGuarantee", "socios")  # ECO65-PH2: members' money
 # ER66-06c: proposed files whose clubs join a start season's world in no league, with a squad (generated men) and a
 # ground: the Argentine Nacional's interior clubs of 1967-72 (ArgentineSplitYear.INTERIOR), money from the same rows
-WORLD_FILES = {"1965": ["club_setup_ER66-06c.json"]}
+WORLD_FILES = {"1965": ["club_setup_ER66-06c.json", "club_setup_ARG67-19.json"]}
+# ARG67-19: a competition the pack always carries although no staged edition names it (the Copa Argentina of 1969-70:
+# its editions are played in the game, never data editions, D17)
+WORLD_COMPETITIONS = {"1965": ["copa-argentina"]}
 WORLD_SQUAD = 20  # the season-1965 pack's squadTarget (every Argentine squad 20+ men)
 
 
@@ -1246,7 +1249,9 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         need = follow_on_needs(squads, season_rec, sdir)
     need["person"] = {keep.get(r, r) for r in need["person"]}
     for row in setup.values():  # ARG65-04: the director tecnico and the comision president are people of the pack
-        need["person"].update(row[k] for k in ("manager", "president", "chairman") if row.get(k))
+        # CLUB-NOMGR: a secretary-run club (`managerPost` "secretary") has no manager man in the pack
+        need["person"].update(row[k] for k in ("manager", "president", "chairman")
+                              if row.get(k) and not (k == "manager" and row.get("managerPost") == "secretary"))
     # VERIFY-STAFF65: the men of the pack's hand-added dated staff changes (staff/anchors.json, STAFF-ANCHOR, carried over
     # byte for byte) stay people of the pack
     for a in json.loads(carried.get("staff/anchors.json", b"[]").decode("utf-8")):
@@ -1259,6 +1264,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     for pyr in json.loads(carried.get("pyramids.json", b"[]").decode("utf-8")):
         for lv in pyr.get("levels") or []:
             need["competition"] |= {c for c in lv.get("divisions") or [] if c in staged_comps}
+    need["competition"] |= {c for c in WORLD_COMPETITIONS.get(season, []) if c in staged_comps}  # ARG67-19
     # PACK-92: the staged seasons between the last season a loaded pack holds and this one come along as history
     # (season.json without rules, history.json, real results: reference only, D17), so the history screens have no gap
     hist_recs = {}
@@ -1440,6 +1446,11 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             for f in SETUP_FIELDS + ("manager", "president"):
                 if row.get(f) is not None:
                     sq[f] = row[f]
+            if row.get("managerPost") == "secretary":  # CLUB-NOMGR: run by secretary and committee, no manager man
+                sq.pop("manager", None)
+                sq["managerPost"] = "secretary"
+                if row.get("managerPostUntil"):  # CLUB-NOMGR-b: the day the board appoints a manager
+                    sq["managerPostUntil"] = row["managerPostUntil"]
             if row.get("chairman"):  # START65-07: an English or Scottish chairman is the squad row's `president`
                 sq["president"] = row["chairman"]
             sq["notes"] = (str(sq.get("notes", "")) + " " + setup_money_note(row)).strip()
@@ -1654,8 +1665,7 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
         taken = []
         for p in root.iterdir():
             reg = _read(p / "ids.json") if p.is_dir() and p.name != pack else None
-            if isinstance(reg, dict) and isinstance(reg.get("range"), list):
-                taken.append(tuple(reg["range"]))
+            taken.extend(validate.ranges_of(reg) or [])
         first, size = number_block(taken, pack)
         kept_ids = {"range": [first, first + size - 1], "next": first,
                     "ids": {kind: {} for kind in validate.KINDS}, "retired": {}}

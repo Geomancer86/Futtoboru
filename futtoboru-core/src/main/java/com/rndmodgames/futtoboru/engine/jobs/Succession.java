@@ -16,8 +16,10 @@ import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.jobs.ApplicationStatus;
 import com.rndmodgames.futtoboru.data.jobs.JobApplication;
 import com.rndmodgames.futtoboru.data.jobs.Predecessor;
+import com.rndmodgames.futtoboru.data.jobs.SecretaryMove;
 import com.rndmodgames.futtoboru.data.jobs.SuccessionOffer;
 import com.rndmodgames.futtoboru.engine.career.CareerLanguages;
+import com.rndmodgames.futtoboru.engine.career.Heirs;
 import com.rndmodgames.futtoboru.engine.career.Inheritance;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
 import com.rndmodgames.futtoboru.engine.country.CountryContext;
@@ -61,7 +63,6 @@ public final class Succession {
     /** SUCC-07 (placeholder): the share of the legacy an early hand-over loses, percent */
     public static final int EARLY_HANDOVER_COST_PERCENT = 50;
     /** SUCC-07 (placeholder): the goodwill a man who stays on the committee leaves his successor */
-    public static final int COMMITTEE_SEAT_TRUST = 1;
     /** SUCC-07 (placeholder): an AI top-post man of this age to 59 may hand over of his own choice, per month */
     public static final int AI_HANDOVER_MIN_AGE = 50;
     static final double AI_HANDOVER_PER_MONTH = 0.001;
@@ -124,6 +125,82 @@ public final class Succession {
     public static int legacyFor(SaveGame game) {
         int fame = legacyFame(game == null ? null : game.getOwner());
         return earlyHandover(game) ? fame * (100 - EARLY_HANDOVER_COST_PERCENT) / 100 : fame;
+    }
+
+    /** SUCC-04: the share of the legacy that passes: 100, less the early hand-over cost (SUCC-07) */
+    public static int legacyPercent(SaveGame game) {
+        return earlyHandover(game) ? 100 - EARLY_HANDOVER_COST_PERCENT : 100;
+    }
+
+    /**
+     * SUCC-04: the rules {@link #choose} would hand over by for a man of a kind, for the cards' preview.
+     *
+     * @return the rules, or null when nothing is pending
+     */
+    public static Inheritance.Rules previewRules(SaveGame game, Person man) {
+        SuccessionOffer offer = game == null ? null : game.getSuccession();
+        Person old = game == null ? null : game.getOwner();
+        if (offer == null || offer.isEnded() || old == null) {
+            return null;
+        }
+        Club club = old.getCurrentClubId() != null ? game.getClubById(old.getCurrentClubId()) : null;
+        Predecessor gone = new Predecessor();
+        gone.setReason(offer.getReason());
+        gone.setSeasons(game.careerRecord().getSeasons());
+        return rules(old, gone, club, CommitteeManager.seasonOf(game, game.getGameDate()), man)
+                .withLegacyPercent(legacyPercent(game));
+    }
+
+    /** SUCC-04: exactly what taking {@code man} as {@code kind} would pass and lose (null: nothing pending) */
+    public static Inheritance.Preview preview(SaveGame game, Person man, String kind) {
+        Inheritance.Rules rules = previewRules(game, man);
+        return rules == null || !Inheritance.isKind(kind) ? null
+                : Inheritance.preview(game.getOwner(), man, kind, heirRules(rules, game, man, kind));
+    }
+
+    /**
+     * SUCC-06 (Q-6): an heir's own marks on the rules: a boyhood in the club (his schooling) adds committee trust and
+     * fan standing; an heir under the data's minimum age loses trust and fan standing and carries only a share of the
+     * name. Any other kind keeps the rules as they are.
+     */
+    static Inheritance.Rules heirRules(Inheritance.Rules rules, SaveGame game, Person man, String kind) {
+        if (rules == null || !Inheritance.HEIR.equals(kind) || man == null) {
+            return rules;
+        }
+        String c = rules.country();
+        int y = rules.year();
+        int trust = Heirs.trustBonus(man, c, y);
+        int fans = Heirs.fansBonus(man, c, y);
+        int percent = rules.legacyPercent();
+        if (isYoungHeir(game, man, kind, rules)) {
+            trust += Heirs.youngTrust(c, y);
+            fans += Heirs.youngFans(c, y);
+            percent = percent * Heirs.youngLegacyPercent(c, y) / 100;
+        }
+        return rules.withLegacyPercent(percent).withBonus(trust, fans);
+    }
+
+    /** SUCC-06 (Q-6): true when an heir is under the minimum age of the data on the day */
+    static boolean isYoungHeir(SaveGame game, Person man, String kind, Inheritance.Rules rules) {
+        return Inheritance.HEIR.equals(kind) && rules != null
+                && Heirs.young(age(man, game.getGameDate()), rules.country(), rules.year());
+    }
+
+    /**
+     * SUCC-06 (Q-6): the why line of a young heir ("X is 16, under 21: the committee trusts him 5 less ..."), or null
+     * when he is not young or not an heir
+     */
+    public static String youngHeirLine(SaveGame game, Person man, String kind) {
+        Inheritance.Rules rules = previewRules(game, man);
+        if (!isYoungHeir(game, man, kind, rules)) {
+            return null;
+        }
+        String c = rules.country();
+        int y = rules.year();
+        return LanguageModLoader.format("succession_heir_young", age(man, game.getGameDate()),
+                com.rndmodgames.futtoboru.engine.career.FamilyRules.heirMinAge(c, y), -Heirs.youngTrust(c, y),
+                -(int) com.rndmodgames.futtoboru.engine.career.SuccessionRules.youngHeir("fan-tiers", c, y),
+                100 - Heirs.youngLegacyPercent(c, y));
     }
 
     /** SUCC-07: the why line of an early hand-over ("the legacy pays a share"), null when it costs nothing */
@@ -333,32 +410,7 @@ public final class Succession {
         String fate = offer.getFate();
         boolean handover = SuccessionOffer.HANDOVER.equals(offer.getReason());
 
-        // SUCC-03: a real man (a staff man, an old player, a man out of work) is already in the world and leaves his post
-        boolean inWorld = man.getId() != null && game.getAllPersons().contains(man);
-        if (inWorld) {
-            for (Club c : game.getAllClubs()) {
-                for (Long post : new ArrayList<>(c.getStaff().keySet())) {
-                    if (man.getId().equals(c.getStaffId(post))) {
-                        c.setStaffId(post, null);
-                    }
-                }
-            }
-            man.setRetiredSeason(null);
-            if (old.getPrimaryProfession() != null) {
-                man.setPrimaryProfession(old.getPrimaryProfession());
-            }
-        } else {
-            game.assignId(man);
-            game.getAllPersons().add(man);
-        }
-        if (man.getJudgement() == null) {
-            man.setJudgement(StaffRoles.judgementOf(man, Profession.SECRETARY, new ArrayList<>(),
-                    root.fork("succession-judge:" + man.getId())));
-        }
-        if (man.getLanguages().isEmpty() && DatabaseLoader.getInstance().getLanguageData() != null) {
-            LanguageGenerator.assign(man, DatabaseLoader.getInstance().getLanguageData(), null,
-                    root.fork("succession-languages:" + man.getId()));
-        }
+        enterWorld(game, root, man, old);
 
         // the old man: retired, out of the post, his record kept as a predecessor
         CareerRecord rec = game.careerRecord();
@@ -373,6 +425,7 @@ public final class Succession {
         gone.setDismissals(rec.getDismissedBy().size());
         gone.setFame(old.getReputation());
         gone.setClub(club != null ? club.getId() : offer.getClub());
+        gone.setSuccessorKind(Inheritance.isKind(kind) ? kind : null); // SUCC-09: the dynasty page's family link
         game.getPredecessors().add(gone);
         game.setCareerRecord(new CareerRecord());
         withdrawApplications(game, old);
@@ -402,7 +455,9 @@ public final class Succession {
         }
         if (Inheritance.isKind(kind)) {
             // SUCC-02 (D83): the kind's share of the old man's skills, XP and legacy; the same function serves AI clubs
-            Inheritance.apply(old, man, kind, rules(old, gone, club, year, man));
+            // SUCC-04/06: the early hand-over share and the heir's schooling/age terms, through the one door (SUCC-10)
+            applyInheritance(old, man, kind,
+                    heirRules(rules(old, gone, club, year, man).withLegacyPercent(legacyPercent(game)), game, man, kind));
         }
         // SUCC-07: legacyFor carries the early hand-over cost; a kinded successor takes his legacy through Inheritance
         int fame = successful && !Inheritance.isKind(kind) ? legacyFor(game) : 0;
@@ -411,8 +466,9 @@ public final class Succession {
             FameLog.add(man, year, made, List.of(FAME_PREDECESSOR));
             man.setLegacyTrust(legacyTrust(fame));
         }
-        if (handover && SuccessionOffer.FATE_COMMITTEE.equals(fate)) {
-            man.setLegacyTrust(man.getLegacyTrust() + COMMITTEE_SEAT_TRUST);
+        // SUCC-11 supersedes SUCC-07's flat committee-seat bonus: the old man's backing below scales with his name
+        if (SuccessionOffer.FATE_COMMITTEE.equals(fate)) {
+            SuccessionCare.backing(game, old, man, club, kind, year); // SUCC-11: the old man backs (or harms) his successor
         }
         game.setOwner(man);
         game.setSuccession(null);
@@ -421,6 +477,104 @@ public final class Succession {
         Log.info(Log.ENGINE_JOBS, "Succession", fullName(old) + " (" + offer.getReason() + ") is followed by "
                 + fullName(man) + ", the player's choice");
         return man;
+    }
+
+    /**
+     * SUCC-03 / SUCC-10: a successor enters the world as the old man's profession: a real man (a staff man, an old
+     * player, a man out of work) leaves his post, a made-up man is given an id; both get a judgement and languages.
+     * The player's and the AI clubs' successions share it.
+     */
+    static void enterWorld(SaveGame game, RandomSource root, Person man, Person old) {
+        boolean inWorld = man.getId() != null && game.getAllPersons().contains(man);
+        if (inWorld) {
+            for (Club c : game.getAllClubs()) {
+                for (Long post : new ArrayList<>(c.getStaff().keySet())) {
+                    if (man.getId().equals(c.getStaffId(post))) {
+                        c.setStaffId(post, null);
+                    }
+                }
+            }
+            man.setRetiredSeason(null);
+            if (old.getPrimaryProfession() != null) {
+                man.setPrimaryProfession(old.getPrimaryProfession());
+            }
+        } else {
+            game.assignId(man);
+            game.getAllPersons().add(man);
+        }
+        if (man.getJudgement() == null) {
+            man.setJudgement(StaffRoles.judgementOf(man, Profession.SECRETARY, new ArrayList<>(),
+                    root.fork("succession-judge:" + man.getId())));
+        }
+        if (man.getLanguages().isEmpty() && DatabaseLoader.getInstance().getLanguageData() != null) {
+            LanguageGenerator.assign(man, DatabaseLoader.getInstance().getLanguageData(), null,
+                    root.fork("succession-languages:" + man.getId()));
+        }
+    }
+
+    /**
+     * SUCC-10 (D83, D31): an AI club whose top-post man has gone (retired, died or handed over) names a successor from
+     * the same sources and by the same kind weights as the player's committee ({@link SuccessionKinds#candidates}; SUCC-15: the
+     * heir kind comes from the old man's lazily drawn family), through the same {@link Inheritance#apply}. The club's post is not
+     * left vacant; the paper prints "X follows Y at Z" (a {@link SecretaryMove} with a predecessor).
+     *
+     * @return the successor, or null when the man had no club or no candidate came
+     */
+    static Person nameAiSuccessor(SaveGame game, Person old, Club club, String reason, LocalDateTime today,
+            RandomSource root, ClubStaffManager staff) {
+        if (game == null || old == null || club == null || staff == null || old.getPrimaryProfession() == null) {
+            return null;
+        }
+        RandomSource rng = root.fork("succession-ai-successor:" + old.getId() + ":" + today.getYear() + "-"
+                + today.getMonthValue());
+        String country = CountryContext.of(club);
+        // SUCC-15: the old man's family is drawn now (lazily, by the data), so a son can be named
+        com.rndmodgames.futtoboru.engine.career.FamilyLife.ensureAi(game, old, country, today.toLocalDate());
+        List<SuccessionChoices.Choice> cards = SuccessionKinds.candidates(game, club, old, today, rng.fork("kinds"));
+        SuccessionChoices.Choice pick = SuccessionKinds.aiPick(cards, country, CommitteeManager.seasonOf(game, today),
+                rng.fork("ai-pick")); // Q-9: the data's kind weights, heirs among them
+        Person man = pick == null ? null : pick.man();
+        if (man == null) {
+            return null;
+        }
+        String kind = pick.kind();
+        int year = CommitteeManager.seasonOf(game, today);
+        enterWorld(game, rng.fork("enter"), man, old);
+        Predecessor gone = new Predecessor();
+        gone.setPerson(old.getId());
+        gone.setName(fullName(old));
+        gone.setReason(reason);
+        gone.setYear(year);
+        gone.setSeasons(com.rndmodgames.futtoboru.engine.career.ManagerStanding.yearsAt(old, club.getId(), year));
+        gone.setFame(old.getReputation());
+        gone.setClub(club.getId());
+        old.setSuccessorId(man.getId());
+        man.setPredecessorId(old.getId());
+        man.setPreviousClubId(old.getPreviousClubId());
+        man.setCurrentClubId(club.getId());
+        com.rndmodgames.futtoboru.engine.career.ManagerStanding.appoint(man, club.getId(), year);
+        staff.hireStaff(club, old.getPrimaryProfession(), man);
+        applyInheritance(old, man, kind, gone, club, year);
+        game.getSecretaryMoves().removeIf(m -> m == null || m.getDate() == null
+                || m.getDate().isBefore(today.minusDays(SecretaryMoves.KEEP_DAYS)));
+        SecretaryMove line = new SecretaryMove(today, man.getId(), club.getId(), club.getId());
+        line.setSucceeded(old.getId());
+        line.setHeirOf(SuccessionKinds.heirRelationKey(pick));
+        game.getSecretaryMoves().add(line);
+        Log.info(Log.ENGINE_JOBS, "Succession", fullName(man) + " (" + kind + ") follows " + fullName(old) + " at "
+                + club.getName());
+        return man;
+    }
+
+    /** SUCC-02 / SUCC-10: the one door the player's and the AI clubs' successions take the old man's share through */
+    static Inheritance.Preview applyInheritance(Person old, Person man, String kind, Predecessor gone, Club club,
+            int year) {
+        return applyInheritance(old, man, kind, rules(old, gone, club, year, man));
+    }
+
+    /** the one door with rules already built (the player's path adds the hand-over share and heir terms) */
+    static Inheritance.Preview applyInheritance(Person old, Person man, String kind, Inheritance.Rules rules) {
+        return Inheritance.apply(old, man, kind, rules);
     }
 
     /**
@@ -491,6 +645,7 @@ public final class Succession {
         old.setCurrentClubId(null);
         old.setRetiredSeason(CommitteeManager.seasonOf(game, today));
         offer.setEnded(true);
+        com.rndmodgames.futtoboru.engine.career.Hall.record(game); // SUCC-16: the per-profile Hall of the game
         Log.info(Log.ENGINE_JOBS, "Succession", fullName(old) + " (" + offer.getReason() + ") ends the career, the player's choice");
         return true;
     }
@@ -569,6 +724,7 @@ public final class Succession {
         }
         Log.info(Log.ENGINE_JOBS, "Succession", fullName(p) + " (" + age + ") hands over" + (club != null ? " " + club.getName() : "")
                 + (elsewhere ? ", looks for a post elsewhere" : ", retires from the desk"));
+        nameAiSuccessor(game, p, club, SuccessionOffer.HANDOVER, today, root, staff);
         return true;
     }
 
@@ -595,7 +751,26 @@ public final class Succession {
         p.setRetiredSeason(CommitteeManager.seasonOf(game, today));
         Log.info(Log.ENGINE_JOBS, "Succession", fullName(p) + " (" + age + ") " + (dies ? "died" : "retired")
                 + (club != null ? ", the post at " + club.getName() + " falls vacant" : ""));
+        nameAiSuccessor(game, p, club, dies ? SuccessionOffer.DIED : SuccessionOffer.RETIRED, today, root, staff);
         return true;
+    }
+
+    /** the monthly chance of his death at this age (zero below {@link #MAY_RETIRE_AT}) */
+    static double deathChance(int age) {
+        return age < MAY_RETIRE_AT ? 0 : DEATH_PER_YEAR * (age - (MAY_RETIRE_AT - 1));
+    }
+
+    /**
+     * SUCC-11: the player's man's seeded death draw of the month of {@code day}: a named fork of the root, which
+     * depends on nothing drawn before, so reading it ahead (the doctor's letter) leaves the date where it was.
+     */
+    static boolean deathDraw(RandomSource root, Person owner, LocalDateTime day) {
+        int age = age(owner, day);
+        if (age < MAY_RETIRE_AT) {
+            return false;
+        }
+        RandomSource rng = root.fork("succession-death:" + owner.getId() + ":" + day.getYear() + "-" + day.getMonthValue());
+        return rng.nextDouble() < deathChance(age);
     }
 
     private static void player(SaveGame game, Person owner, LocalDateTime today, RandomSource root,
@@ -618,12 +793,12 @@ public final class Succession {
         } else {
             owner.setJoblessSince(null);
         }
+        SuccessionCare.doctor(game, owner, today, root, messages); // SUCC-11: the doctor writes a season ahead
         int age = age(owner, today);
         if (age < MAY_RETIRE_AT) {
             return;
         }
-        RandomSource rng = root.fork("succession-death:" + owner.getId() + ":" + today.getYear() + "-" + today.getMonthValue());
-        if (rng.nextDouble() < DEATH_PER_YEAR * (age - (MAY_RETIRE_AT - 1))) {
+        if (deathDraw(root, owner, today)) {
             offer(game, SuccessionOffer.DIED, true, messages);
         } else if (age >= FORCED_AT) {
             offer(game, SuccessionOffer.RETIRED, true, messages);
@@ -640,7 +815,7 @@ public final class Succession {
 
     // ------------------------------------------------------------------------------------------------ letters
 
-    static String fullName(Person p) {
+    public static String fullName(Person p) {
         return ((p.getName() != null ? p.getName() : "") + " " + (p.getLastname() != null ? p.getLastname() : "")).trim();
     }
 
@@ -650,12 +825,17 @@ public final class Succession {
      */
     private static void letter(SaveGame game, MessageManager messages, String titleKey, String text,
             MessagePriority priority) {
+        letter(game, messages, titleKey, text, priority, MSG_TYPE);
+    }
+
+    static void letter(SaveGame game, MessageManager messages, String titleKey, String text,
+            MessagePriority priority, String type) {
         Message message = new Message();
         message.setId(game.nextLetterId());
         message.setMessageTime(game.getGameDate());
         message.setCategory(MessageCategory.JOB);
         message.setPriority(priority);
-        message.setMessageType(MSG_TYPE);
+        message.setMessageType(type);
         Person owner = game.getOwner();
         String title = LanguageModLoader.getValue(titleKey);
         message.setTitle(owner != null ? title + " (" + fullName(owner) + ")" : title);

@@ -79,6 +79,8 @@ public final class Signings {
     public static final String SIGNING_ON_OVER_CAP = "signing_on_over_cap";
     /** TRF-10: a man registered with a club abroad whose move the three gates refuse; nothing sent */
     public static final String GATE = "gate";
+    /** ARGD-07: the club's (or the man's club's) signing window is closed ({@link TransferWindow}) */
+    public static final String WINDOW_CLOSED = "window_closed";
 
     // refusal reasons (bundle keys signing_reason_<id>)
     public static final String REASON_WAGE = "wage";
@@ -374,6 +376,9 @@ public final class Signings {
         if (gateRefuses(game, club, p, day)) {
             return GATE; // TRF-10: the three gates of a move abroad (a free man at home never asks them)
         }
+        if (windowClosed(game, club, p, day)) {
+            return WINDOW_CLOSED; // ARGD-07: no signing while the window is closed (the AFA's Nacional)
+        }
         Offer last = lastOffer(game, club.getId(), p.getId());
         offer.setClub(club.getId());
         offer.setId(game.getIdAllocator().nextId());
@@ -432,6 +437,13 @@ public final class Signings {
                 || Pase.blocks(game, from, club, p, day)); // ARG-RULES: his club's pase, sold or released first
     }
 
+    /** ARGD-07: true when the club's window, or that of the club holding the man, is closed on {@code day} */
+    static boolean windowClosed(SaveGame game, Club club, Player p, LocalDate day) {
+        Long held = p != null ? Registrations.registeredElsewhere(game, p, club, CandidatePools.poolSeason(game, day))
+                : null;
+        return TransferWindow.closed(game, club, held != null ? game.getClubById(held) : null, day);
+    }
+
     // ------------------------------------------------------------------------------------------------ why not (WHYNOT)
 
     /** WHYNOT: bundle keys for why the club cannot make this man an offer now (read-only, see {@link #whyNot}). */
@@ -441,6 +453,7 @@ public final class Signings {
     public static final String WHY_WAITING = "signing_why_waiting";
     public static final String WHY_ELSEWHERE = "signing_why_elsewhere";
     public static final String WHY_PASE = "signing_why_pase";
+    public static final String WHY_WINDOW = "signing_why_window";
     public static final String WHY_NO_PROFESSIONALS = "signing_why_no_professionals";
 
     /**
@@ -465,6 +478,9 @@ public final class Signings {
             return WHY_WAITING;
         }
         Long held = Registrations.registeredElsewhere(game, man, club, CandidatePools.poolSeason(game, day));
+        if (TransferWindow.closed(game, club, held != null ? game.getClubById(held) : null, day)) {
+            return WHY_WINDOW; // ARGD-07: no signings during the competition that closes the window
+        }
         if (held != null && Pase.blocks(game, game.getClubById(held), club, man, day)) {
             return WHY_PASE; // ARG-RULES: the club owns his pase
         }
@@ -640,6 +656,11 @@ public final class Signings {
                 o.setStatus(Offer.REFUSED);
                 continue;
             }
+            LocalDate reopens = TransferWindow.reopens(game, club, today);
+            if (reopens != null && p != null) {
+                o.setDue(reopens.atStartOfDay()); // ARGD-07: no signing while the window is closed: he answers after
+                continue;
+            }
             Answer a = p == null ? new Answer(Offer.REFUSED, REASON_ENGAGED, null)
                     : decide(game, club, o, p, today, root);
             o.setStatus(a.status());
@@ -781,6 +802,9 @@ public final class Signings {
             }
             if (TransferDeadline.passed(game, club, day)) {
                 continue; // TRF-06: past its league's transfer deadline a man signed could not play: it stops buying
+            }
+            if (TransferWindow.closed(game, club, day)) {
+                continue; // ARGD-07: its window is closed (the Nacional): no signing
             }
             ContractBand band = ContractManager.bandOf(game, club, season);
             int target = Math.min(band.getSquadSize(), band.getMinimumSquad() + AI_OVER_MINIMUM);

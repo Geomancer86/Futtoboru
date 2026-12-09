@@ -14,7 +14,9 @@ import com.rndmodgames.components.FlowGrid;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.career.CareerLanguages;
+import com.rndmodgames.futtoboru.engine.career.CareerLevels;
 import com.rndmodgames.futtoboru.engine.career.CraftLearning;
+import com.rndmodgames.futtoboru.ui.XpBar;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
 import com.rndmodgames.futtoboru.engine.finances.Money;
@@ -59,6 +61,8 @@ public class PersonDetailsScreenTable extends VisTable {
     private MainMenuManager menuManager;
     /** SUCC-13: the next rebuild shows the family screen (read once) */
     private boolean familyOpen;
+    /** SUCC-09: the dynasty page replaces the page until "Back" */
+    private boolean dynastyOpen;
 
     private final DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language
 
@@ -116,6 +120,12 @@ public class PersonDetailsScreenTable extends VisTable {
         owner = save == null ? null : save.getOwner();
         boolean family = familyOpen && save != null && person == owner;
         familyOpen = false;
+        boolean dynasty = dynastyOpen && save != null && person == owner;
+        dynastyOpen = false;
+        if (dynasty) { // SUCC-09: "Your line"
+            add(DynastyPage.of(save, "dynasty_back", () -> rebuildKeepingScroll(person))).left().top().grow();
+            return;
+        }
         if (family) { // SUCC-13: the family screen replaces the page until "Back"
             add(FamilyPage.of(save, person, () -> rebuildKeepingScroll(person))).left().top().grow();
             return;
@@ -169,6 +179,21 @@ public class PersonDetailsScreenTable extends VisTable {
         });
         familyCard.add(familyButton).left();
         add(familyCard).colspan(2).left().top().growX().padBottom(gap);
+        row();
+        // SUCC-09: "Your line", the men of this career in order
+        VisTable lineCard = Cards.card("dynasty_title");
+        lineCard.add(Cards.dim(LanguageModLoader.getValue("dynasty_open_hint"))).left().growX().row();
+        VisTextButton lineButton = new VisTextButton(LanguageModLoader.getValue("dynasty_open"));
+        lineButton.setName(DynastyPage.OPEN_NAME);
+        lineButton.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                dynastyOpen = true;
+                rebuildKeepingScroll(person);
+            }
+        });
+        lineCard.add(lineButton).left();
+        add(lineCard).colspan(2).left().top().growX().padBottom(gap);
         row();
         // CAREER-08: his background, the five audiences and his spells in posts
         add(SecretaryProfileCard.of(save, person, owner, data.club)).colspan(2).left().top().growX().padBottom(gap);
@@ -285,6 +310,12 @@ public class PersonDetailsScreenTable extends VisTable {
             Cards.paragraph(card, fansWhy, paragraph()).colspan(2);
             card.row();
         }
+        // SUCC-11: the old man on the committee backs him (or weighs on him), with why
+        String backing = save != null ? com.rndmodgames.futtoboru.engine.jobs.SuccessionCare.backingWhy(p, save.getGameDate()) : null;
+        if (backing != null) {
+            Cards.paragraph(card, backing, paragraph()).colspan(2);
+            card.row();
+        }
         // CAREER-02: why it moved, the last three lines (words only)
         for (com.rndmodgames.futtoboru.engine.jobs.FameLog.Entry e : ManagerDetailsData.fameWhy(p, FAME_LINES)) {
             Cards.paragraph(card, ManagerDetailsData.fameWhyLine(e), paragraph()).colspan(2);
@@ -393,6 +424,9 @@ public class PersonDetailsScreenTable extends VisTable {
                     PerceptionStars.around(level, CRAFT_CUTS, ManagerDetailsData.SELF_SPREAD),
                     GameFormat.integer(level), false));
         }
+        if (owner != null && p == owner) { // SUCC-18 (D83 Q-11): his own XP and levels; other men keep words + stars
+            xpBlock(card, p);
+        }
         java.util.List<String> why = CraftLearning.whyLines(p, CRAFT_LINES);
         if (why.isEmpty()) {
             Cards.paragraph(card, LanguageModLoader.getValue("craft_why_none"), paragraph()).colspan(2);
@@ -403,6 +437,44 @@ public class PersonDetailsScreenTable extends VisTable {
             card.row();
         }
         return card;
+    }
+
+    /** SUCC-18: the manager XP bar and a level with a small bar per skill, for the player's own man only. */
+    private void xpBlock(VisTable card, Person p) {
+        java.util.Map<String, CareerLevels.SkillLevel> levels = CareerLevels.levels(p);
+        if (levels.isEmpty()) {
+            return;
+        }
+        card.add(Cards.titleLabel(LanguageModLoader.getValue("xp_title"))).left().colspan(2).padTop(UiTheme.space("sm"));
+        card.row();
+        int total = 0;
+        int cap = 0;
+        int nearest = Integer.MAX_VALUE;
+        for (CareerLevels.SkillLevel s : levels.values()) {
+            total += s.xp();
+            cap += CareerLevels.xpOf(com.rndmodgames.futtoboru.data.StaffJudgement.MAX, 0);
+            if (!s.top()) {
+                nearest = Math.min(nearest, s.toNext());
+            }
+        }
+        VisTable manager = new VisTable(true);
+        manager.add(new XpBar(cap <= 0 ? 0 : total / (double) cap)).left().growX();
+        manager.row();
+        manager.add(Cards.dim(nearest == Integer.MAX_VALUE ? LanguageModLoader.getValue("xp_manager_top")
+                : LanguageModLoader.format("xp_manager_text", GameFormat.integer(total), GameFormat.integer(nearest))))
+                .left().growX();
+        Cards.pair(card, LanguageModLoader.getValue("xp_manager"), manager);
+        for (CareerLevels.SkillLevel s : levels.values()) {
+            VisTable row = new VisTable(true);
+            row.add(Cards.dim(LanguageModLoader.format("xp_level", "" + s.level()))).left().growX();
+            row.row();
+            row.add(new XpBar(s.fraction())).left().growX();
+            row.row();
+            row.add(Cards.dim(s.top() ? LanguageModLoader.getValue("xp_progress_top")
+                    : LanguageModLoader.format("xp_progress", GameFormat.integer(s.into()),
+                            GameFormat.integer(s.nextXp() - s.levelXp()), "" + (s.level() + 1)))).left().growX();
+            Cards.pair(card, LanguageModLoader.getValue(CraftLearning.skillKey(s.skill())), row);
+        }
     }
 
     /** CAREER-11: his languages (words and stars, D46) and the evening classes lever (a weekly fee, off by default) */

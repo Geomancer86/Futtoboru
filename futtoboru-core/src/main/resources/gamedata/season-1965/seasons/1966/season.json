@@ -37,7 +37,60 @@
         "notes": "Matches mostly on Sundays, with some Wednesday, Thursday, Friday and Saturday dates printed; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1966, every month in the start year (inverted). ER66-06b (D31): the season turns on 1 January as 1965 does (without it the 1966 season ran on to 1 May 1967 and 1967 was never made); ER66-06c: staged here so a pack rebuild keeps it.",
-      "rollover": "01-01"
+      "rollover": "01-01",
+      "cups": [
+        {
+          "competition": "copa-argentina",
+          "opens": {
+            "onOrAfter": "01-02",
+            "weekday": "monday",
+            "confidence": "placeholder",
+            "notes": "ARG67-19: the entry day is not printed; a placeholder Monday at the year's turn, before the first draw."
+          },
+          "firstDraw": {
+            "onOrAfter": "01-20",
+            "weekday": "monday",
+            "confidence": "placeholder",
+            "notes": "ARG67-19: the draw day is not printed; a placeholder Monday before the first round (5 February 1969)."
+          },
+          "laterDraws": "open-draw",
+          "drawDaysAfterRound": 2,
+          "properFrom": "02-05",
+          "daysBetweenRounds": 14,
+          "maxEarlyRounds": 0,
+          "roundDays": [
+            "02-05",
+            "02-12",
+            "07-09",
+            "07-16",
+            "07-23"
+          ],
+          "legPairs": [
+            "02-05",
+            "02-10",
+            "02-12",
+            "02-19",
+            "07-09",
+            "07-13",
+            "07-16",
+            "07-20",
+            "07-23",
+            "07-27"
+          ],
+          "final": {
+            "onOrBefore": "07-27",
+            "weekday": "sunday",
+            "confidence": "unverified",
+            "source": "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+            "notes": "1969: the final's two legs on 23 and 27 July at El Gasometro (es Copa_Argentina_1969)."
+          },
+          "sources": [
+            "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+            "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+          ],
+          "notes": "ARG67-19 (es Copa_Argentina_1969): dieciseisavos 5-10 Feb, octavos 12-20 Feb, cuartos 9-13 Jul, semifinales 16-20 Jul, final 23 and 27 Jul 1969 (first-leg days and the days of the second legs are the first and last printed day of each window: placeholder, D30). The 1970 edition reuses these days: the real 1970 cup ran 4 March 1970 to March 1971 (es Copa_Argentina_1970), which a calendar-year season cannot hold (placeholder). The game's dates come from these rules, never from the real fixture list (D17)."
+        }
+      ]
     }
   ],
   "editions": [
@@ -197,21 +250,6 @@
         "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
       ],
       "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: San Martín de Tucumán in the champions list, 'Desierto' (no title played) in the palmarés: the page differs, both kept. Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Atlético Tucumán (champion 1964), Sportivo Guzmán (champion 1965) and San Martín (champion list 1966)."
-    },
-    {
-      "id": "liga-mendocina-primera-1966",
-      "competition": "liga-mendocina-primera",
-      "name": "1966 Liga Mendocina (Mendoza), names only",
-      "participants": [
-        "club-sportivo-independiente-rivadavia",
-        "club-atletico-san-martin-mendoza",
-        "gimnasia-y-esgrima-de-mendoza",
-        "godoy-cruz-antonio-tomba"
-      ],
-      "sources": [
-        "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol"
-      ],
-      "notes": "ARG67-07 (D85, RP-ARG65REG + RP-ARG65REG2): champion 1966: San Martín (3 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list. Listed: Independiente Rivadavia (champion 1965), San Martín (1966), Gimnasia y Esgrima (champion 1969, Nacional 1970) and Godoy Cruz (champion 1968), from the clubs' own \"Años\" cells."
     },
     {
       "id": "liga-del-sur-primera-1966",

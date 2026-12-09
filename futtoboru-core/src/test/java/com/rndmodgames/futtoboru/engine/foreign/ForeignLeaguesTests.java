@@ -162,4 +162,18 @@ class ForeignLeaguesTests {
         assertTrue(ForeignLeagues.between(SEED, day, day.plusDays(7)).contains(first), "its own Monday opens the week");
         assertFalse(ForeignLeagues.between(SEED, day.minusDays(7), day).contains(first), "not in the paper of that Monday");
     }
+
+    @Test
+    void theDigestNacionalReadsTheQualificationRows() {
+        // ARG67-06: 12 of the Metropolitano (6 of each of 2 zones) + the 4 interior clubs the 1967 row names, by data id
+        Season metro = ForeignLeagues.season(SEED, 1967);
+        Season nac = ForeignLeagues.editions("argentine-primera-division", SEED, 1967).get(1).season();
+        assertEquals(16, nac.clubs().size());
+        List<String> interior = List.of("club-atletico-central-cordoba-santiago-del-estero", "chaco-for-ever",
+                "san-lorenzo-mar-del-plata-1965", "club-atletico-san-martin-mendoza");
+        assertTrue(nac.clubs().containsAll(interior));
+        assertEquals(12, nac.clubs().stream().filter(metro.clubs()::contains).count());
+        assertEquals(nac.results(), ForeignLeagues.editions("argentine-primera-division", SEED, 1967).get(1).season().results());
+        assertEquals(16 * 15 / 2, nac.results().size());
+    }
 }

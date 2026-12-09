@@ -87,6 +87,7 @@ public final class Cards {
         k.setWrap(true); // FIX-UXWALK: a long key ("Clubs that dismissed you") wraps when the card squeezes its column
         table.add(k).left().top().minWidth(UiTheme.size("col.label")).padRight(UiTheme.space("sm"));
         VisLabel v = new WrapLabel(value == null ? "" : value);
+        v.setWrap(true); // POL-23b: a long value ("League gate raised to 5s: the last gate ...") wraps, never widens the card
         if (valueToken != null) {
             v.setColor(UiTheme.color(valueToken));
         }

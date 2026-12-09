@@ -293,7 +293,7 @@ public class MatchPreviewScreenTable extends VisTable {
             info.add(l).left();
             info.row();
         }
-        String tie = com.rndmodgames.futtoboru.engine.cup.TieText.lineOf(save, match, null,
+        String tie = com.rndmodgames.futtoboru.engine.cup.FullTimeWords.lineOf(save, match,
                 com.rndmodgames.futtoboru.game.Futtoboru.randomOf(game)); // POL-11: the legs so far and the aggregate
         if (tie != null) {
             VisLabel tieLabel = new WrapLabel(tie);
@@ -311,7 +311,8 @@ public class MatchPreviewScreenTable extends VisTable {
             info.row();
         }
         if (com.rndmodgames.futtoboru.engine.fans.Derbies.isDerby(save, match)) {
-            VisLabel derby = new WrapLabel(LanguageModLoader.getValue("preview_derby"));
+            String rivalry = com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(save, match); // ARGD-05
+            VisLabel derby = new WrapLabel(derbyLine(rivalry));
             derby.setColor(UiTheme.color("state.warning"));
             info.add(derby).left();
             info.row();
@@ -405,6 +406,12 @@ public class MatchPreviewScreenTable extends VisTable {
     public static final String OPPOSITION_BACK_NAME = "hub-opposition-back";
 
     /** LINK-04: name of a man's name cell on the preview elevens (own club / the opposition), for the links test. */
+    /** ARGD-05: the derby line of the preview letter; names the rivalry when the data does. */
+    public static String derbyLine(String rivalry) {
+        return rivalry == null ? LanguageModLoader.getValue("preview_derby")
+                : LanguageModLoader.getValue("preview_derby_named").replace("{0}", rivalry);
+    }
+
     public static final String PREVIEW_MAN_OWN = "preview-man-own";
     public static final String PREVIEW_MAN_OPP = "preview-man-opp";
 

@@ -147,6 +147,20 @@ public class SaveGame implements Serializable {
         return seenLetterKinds;
     }
 
+    /**
+     * POL-26b (QOL-B3a): the matches whose unpicked team sheet already stopped a run (once per match, kept across a
+     * load). Optional: null in older saves ({@link #getSheetStoppedMatches()} makes it), so no save version bump.
+     */
+    private List<Long> sheetStoppedMatches;
+
+    /** @return the ids of the matches whose unpicked-sheet stop was already given (never null; mutable) */
+    public List<Long> getSheetStoppedMatches() {
+        if (sheetStoppedMatches == null) {
+            sheetStoppedMatches = new ArrayList<>();
+        }
+        return sheetStoppedMatches;
+    }
+
     /** FS-01: the guided pre-season's progress. Optional: null in older saves ({@link #getPreseason()} makes it). */
     private com.rndmodgames.futtoboru.data.PreseasonProgress preseason;
 
@@ -321,6 +335,13 @@ public class SaveGame implements Serializable {
     private com.rndmodgames.futtoboru.data.RetainedSettlement retainedSettlement;
     /** FC-01a: the fixture offers clubs wrote, open and recently answered (optional, saveVersion 3). */
     private List<com.rndmodgames.futtoboru.data.FixtureOffer> fixtureOffers = new ArrayList<>();
+    /** NAT-07 (D88): the internationals played, oldest first (optional; absent in older saves). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalRecord.Entry> nationalRecord;
+    /** NAT-13 (D88): each side's manager, and the appointments and dismissals the paper reports (optional). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.Post> nationalManagers;
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News> nationalManagerNews;
+    /** NAT-08 (D88): the international tournament editions the career plays, one per competition (saveVersion 15). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.TournamentState> tournaments;
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
     /** CRAM-WORLD: the world options the career began with (WorldOptions keys; optional, saveVersion 3). */
@@ -1041,6 +1062,38 @@ public class SaveGame implements Serializable {
         } else {
             playerNotes.put(String.valueOf(playerId), t);
         }
+    }
+
+    /** @return the internationals played so far, oldest first (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalRecord.Entry> getNationalRecord() {
+        if (nationalRecord == null) {
+            nationalRecord = new ArrayList<>();
+        }
+        return nationalRecord;
+    }
+
+    /** @return the national managers in post (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.Post> getNationalManagers() {
+        if (nationalManagers == null) {
+            nationalManagers = new ArrayList<>();
+        }
+        return nationalManagers;
+    }
+
+    /** @return the national managers' appointments and dismissals, oldest first (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News> getNationalManagerNews() {
+        if (nationalManagerNews == null) {
+            nationalManagerNews = new ArrayList<>();
+        }
+        return nationalManagerNews;
+    }
+
+    /** @return the tournament editions the career plays or played (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.TournamentState> getTournaments() {
+        if (tournaments == null) {
+            tournaments = new ArrayList<>();
+        }
+        return tournaments;
     }
 
     /** @return every note, player id (as text) to text; never null, read-only */

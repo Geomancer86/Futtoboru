@@ -20,7 +20,7 @@ public final class WorldCupView {
     }
 
     /** A group: its table on the day and its matches. */
-    public record Group(String name, List<WorldCup1966.Row> table, List<Line> lines) {
+    public record Group(String name, List<Tournament.Row> table, List<Line> lines) {
     }
 
     /** A knockout round: the stage key and its matches. */
@@ -70,50 +70,60 @@ public final class WorldCupView {
     static final int OFFERED_DAYS = 365;
 
     /** Is the tournament part of the career on this day (data in the game, and its year is near): the screen's door. */
-    public static boolean offered(WorldCup1966.Result r, LocalDate today) {
+    public static boolean offered(Tournament.Result r, LocalDate today) {
         if (r == null || today == null) {
             return false;
         }
-        LocalDate last = r.matches().get(r.matches().size() - 1).fixture().date();
+        LocalDate last = r.closes();
         return !today.isBefore(r.opens().minusDays(OFFERED_DAYS)) && !today.isAfter(last.plusDays(OFFERED_DAYS));
     }
 
-    public static WorldCupView of(WorldCup1966.Result r, LocalDate today) {
+    /**
+     * The view of a tournament on {@code today}. NAT-08: a saved edition holds only the matches played so far; a
+     * fixture not played yet is a line with its day and venue, its sides once the round before it is over.
+     */
+    public static WorldCupView of(Tournament.Result r, LocalDate today) {
         WorldCupView v = new WorldCupView();
         if (r == null) {
             return v;
         }
         v.opens = r.opens();
         Map<String, Boolean> stageDone = new LinkedHashMap<>();
-        for (WorldCup1966.Played p : r.matches()) {
-            stageDone.merge(p.fixture().stage(), p.fixture().date().isBefore(today), (a, b) -> a && b);
+        for (Tournament.Fixture f : r.schedule()) {
+            Tournament.Played p = r.played(f.id());
+            stageDone.merge(f.stage(), p != null && f.date().isBefore(today), (a, b) -> a && b);
         }
-        for (Map.Entry<String, List<WorldCup1966.Row>> g : r.tables().entrySet()) {
+        for (Map.Entry<String, List<Tournament.Row>> g : r.tables().entrySet()) {
             List<Line> lines = new ArrayList<>();
             Map<String, int[]> acc = new LinkedHashMap<>();
             List<String> order = new ArrayList<>();
-            for (WorldCup1966.Row row : g.getValue()) {
+            for (Tournament.Row row : g.getValue()) {
                 order.add(row.country());
                 acc.put(row.country(), new int[6]);
             }
-            for (WorldCup1966.Played p : r.stage("group")) {
-                if (!g.getKey().equals(p.fixture().group())) {
+            for (Tournament.Fixture f : r.schedule()) {
+                if (!"group".equals(f.stage()) || !g.getKey().equals(f.group())) {
                     continue;
                 }
-                boolean done = p.fixture().date().isBefore(today);
+                Tournament.Played p = r.played(f.id());
+                if (p == null) {
+                    lines.add(unplayed(f, f.home(), f.away()));
+                    continue;
+                }
+                boolean done = f.date().isBefore(today);
                 lines.add(line(p, done, true));
                 if (done) {
                     tally(acc, p.home(), p.homeGoals(), p.awayGoals());
                     tally(acc, p.away(), p.awayGoals(), p.homeGoals());
                 }
             }
-            List<WorldCup1966.Row> rows = new ArrayList<>();
-            acc.forEach((c, a) -> rows.add(new WorldCup1966.Row(c, a[0], a[1], a[2], a[3], a[4], a[5], a[1] * 2 + a[2])));
+            List<Tournament.Row> rows = new ArrayList<>();
+            acc.forEach((c, a) -> rows.add(new Tournament.Row(c, a[0], a[1], a[2], a[3], a[4], a[5], a[1] * 2 + a[2])));
             if (rows.stream().allMatch(x -> x.played() == 3)) { // the final table, with the tie-breaks the tournament used
                 rows.sort(Comparator.comparingInt(x -> order.indexOf(x.country())));
             } else {
-                rows.sort(Comparator.comparingInt(WorldCup1966.Row::points).reversed()
-                        .thenComparing(Comparator.comparingDouble(WorldCup1966.Row::goalAverage).reversed())
+                rows.sort(Comparator.comparingInt(Tournament.Row::points).reversed()
+                        .thenComparing(Comparator.comparingDouble(Tournament.Row::goalAverage).reversed())
                         .thenComparingInt(x -> order.indexOf(x.country())));
             }
             v.groups.add(new Group(g.getKey(), rows, lines));
@@ -123,15 +133,23 @@ public final class WorldCupView {
                     : "semi-final".equals(stage) ? "quarter-final" : "group";
             boolean known = Boolean.TRUE.equals(stageDone.get(before));
             List<Line> lines = new ArrayList<>();
-            for (WorldCup1966.Played p : r.stage(stage)) {
-                boolean done = p.fixture().date().isBefore(today);
+            for (Tournament.Fixture f : r.schedule()) {
+                if (!stage.equals(f.stage())) {
+                    continue;
+                }
+                Tournament.Played p = r.played(f.id());
+                if (p == null) {
+                    lines.add(known ? unplayed(f, r.side(f, true), r.side(f, false)) : unplayed(f, null, null));
+                    continue;
+                }
+                boolean done = f.date().isBefore(today);
                 lines.add(line(p, done, known || done));
             }
             if (!lines.isEmpty()) {
                 v.stages.add(new Stage(stage, lines));
             }
         }
-        for (WorldCup1966.Played p : r.stage("final")) {
+        for (Tournament.Played p : r.stage("final")) {
             if (p.fixture().date().isBefore(today)) {
                 v.winner = r.winner();
                 v.runnerUp = r.runnerUp();
@@ -140,8 +158,12 @@ public final class WorldCupView {
         return v;
     }
 
-    private static Line line(WorldCup1966.Played p, boolean played, boolean sides) {
-        WorldCup1966.Fixture f = p.fixture();
+    private static Line unplayed(Tournament.Fixture f, String home, String away) {
+        return new Line(f.id(), f.stage(), f.date(), f.venue(), home, away, false, 0, 0, false, false, false, null);
+    }
+
+    private static Line line(Tournament.Played p, boolean played, boolean sides) {
+        Tournament.Fixture f = p.fixture();
         return new Line(f.id(), f.stage(), f.date(), f.venue(), sides ? p.home() : null, sides ? p.away() : null, played,
                 played ? p.homeEt() : 0, played ? p.awayEt() : 0, played && p.extraTime(), played && p.replay(),
                 played && p.lots(), played ? p.winner() : null);

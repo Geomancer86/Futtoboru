@@ -64,6 +64,7 @@ public class PeriodWordsGuardTest {
             "staff_posts_", "MGR-09: names the later posts to say that no club keeps them yet (true in 1888)",
             "tip_shape_", "TAC65-02: the 1958-70 shapes, offered (and shown) only from 1958 (TacticWords hides them)",
             "watch_sub_count", "MATCH-UX-5: the Substitute button's count and why, hidden when the side has no bench (before 1965)",
+            "position_place_", "POS-a: the modern places (Striker, Midfielder...), read only for a later position set (Place.modern)",
             "view_subs_caption", "VIEW-SUBS: the viewer's caption of a substitution, which no match before 1965 has");
 
     /** A key that may keep a banned word, and why. */
@@ -75,6 +76,8 @@ public class PeriodWordsGuardTest {
             Map.entry("preview_bench_heading", "SUB-02: shown only when the era names a bench (1965-66 on)"),
             Map.entry("team_sheet_bench", "SUB-02: shown only when the era names a bench (1965-66 on)"),
             Map.entry("tip_team_sheet_bench_keeper", "SUB-02: shown only when the era names a bench (1965-66 on)"),
+            Map.entry("paper_intl_manager_in", "NAT-13: written only when a national side gets a manager (dated selection rows; committee-picked sides have none)"),
+            Map.entry("paper_intl_manager_out", "NAT-13: written only when a national side dismisses its manager (dated selection rows; committee-picked sides have none)"),
             Map.entry("hurt_call_substitute", "SUB-04: offered only when the era allows a substitute (1965-66 on)"),
             Map.entry("hurt_tip_substitute", "SUB-04: offered only when the era allows a substitute (1965-66 on)"),
             Map.entry("hurt_advice_substitute", "SUB-04: offered only when the era allows a substitute (1965-66 on)"),
@@ -110,6 +113,7 @@ public class PeriodWordsGuardTest {
             Map.entry("tac_does_shape_fourfourtwo", "TAC65-03: a 1958-70 shape step, hidden before 1958 (TacticWords)"),
             Map.entry("tac_does_shape_catenaccio", "TAC65-03: a 1958-70 shape step, hidden before 1958 (TacticWords)"),
             Map.entry("stats_subs", "INST-PAR: the stats row shows only once a substitute came on (MatchStats.shown, 1965 on)"),
+            Map.entry("succession_kind_post_coach", "SUCC-03: the coach post is offered only once a club keeps one (Profession.COACH, later eras)"),
             Map.entry("newcareer_desk_manager", "FIX-DEV7: offered only to a start on the manager rung (DeskPreset.offered)"));
 
     private static final Pattern ERA_YEAR = Pattern.compile("^era\\.[a-z]+-(\\d{4})-");

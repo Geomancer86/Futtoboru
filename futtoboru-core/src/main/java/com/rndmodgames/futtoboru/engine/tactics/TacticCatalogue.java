@@ -33,7 +33,9 @@ public final class TacticCatalogue {
 
     /** The instant conditions a step may carry factors for. */
     public static final String MUD = "mud", FROST = "frost", WIND = "wind", SECOND_HALF = "secondHalf";
-    public static final List<String> CONDITIONS = List.of(MUD, FROST, WIND, SECOND_HALF);
+    /** TAC66-04: the second half's factors of a side that led at the interval (read by the instant engine only). */
+    public static final String AHEAD = "ahead";
+    public static final List<String> CONDITIONS = List.of(MUD, FROST, WIND, SECOND_HALF, AHEAD);
 
     /** The setting that holds the shape (its steps name a {@link TeamShape}). */
     public static final String SHAPE = "shape";
@@ -70,10 +72,19 @@ public final class TacticCatalogue {
     public record Step(String setting, String id, String labelKey, String doesKey, String counterKey, Source source,
             Integer fromSeason, Integer untilSeason, TeamShape shape, ClubStyle legacyStyle,
             TeamInstruction instruction, Instant instant, Ecs ecs, String eraFrom, String eraUntil, String gateKey,
-            boolean needsEngine, Map<String, Integer> countryFrom) {
+            boolean needsEngine, Map<String, Integer> countryFrom, Step backFour) {
 
         public Step {
             countryFrom = countryFrom == null ? Map.of() : Collections.unmodifiableMap(new TreeMap<>(countryFrom));
+        }
+
+        /** A step with no back-four form (TAC66-07). */
+        public Step(String setting, String id, String labelKey, String doesKey, String counterKey, Source source,
+                Integer fromSeason, Integer untilSeason, TeamShape shape, ClubStyle legacyStyle,
+                TeamInstruction instruction, Instant instant, Ecs ecs, String eraFrom, String eraUntil, String gateKey,
+                boolean needsEngine, Map<String, Integer> countryFrom) {
+            this(setting, id, labelKey, doesKey, counterKey, source, fromSeason, untilSeason, shape, legacyStyle,
+                    instruction, instant, ecs, eraFrom, eraUntil, gateKey, needsEngine, countryFrom, null);
         }
 
         /** "setting:step", the form the counter table and the ordinal map use. */
@@ -91,8 +102,7 @@ public final class TacticCatalogue {
          * {@link #fromSeason} applies), whose own first season in {@code countryFrom} replaces the general one.
          */
         public boolean allowedIn(int seasonStart, String country) {
-            Integer from = fromSeason(country);
-            return (from == null || seasonStart >= from) && (untilSeason == null || seasonStart <= untilSeason);
+            return TacticEra.allowedIn(this, seasonStart, country); // TAC66-03: eraFrom/eraUntil read from the career's era
         }
 
         /** TAC65-03: the first season in {@code country}: its {@code countryFrom} entry, else {@link #fromSeason}. */
@@ -211,7 +221,7 @@ public final class TacticCatalogue {
             if (json == null) {
                 throw new IllegalStateException(RESOURCE + " is missing");
             }
-            return parse(json);
+            return parse(json, TacticTimeline.loadDefault());
         }
     }
 
@@ -291,6 +301,11 @@ public final class TacticCatalogue {
 
     /** A catalogue from the text of an {@code options.json}. Throws on anything the compiler cannot run with. */
     public static TacticCatalogue parse(String json) {
+        return parse(json, TacticTimeline.EMPTY);
+    }
+
+    /** TAC66-20: {@link #parse(String)} with the shape rows of a {@link TacticTimeline} laid over each step's {@code countryFrom}. */
+    static TacticCatalogue parse(String json, TacticTimeline timeline) {
         JsonValue root = new JsonReader().parse(json);
         if (root == null || !root.isObject() || root.getInt("version", 0) != 1) {
             throw new IllegalArgumentException("tactics/options.json: version must be 1");
@@ -309,7 +324,7 @@ public final class TacticCatalogue {
             String sid = s.getString("id");
             List<Step> steps = new ArrayList<>();
             for (JsonValue p = child(s, "steps"); p != null; p = p.next) {
-                steps.add(step(sid, p, knobs));
+                steps.add(step(sid, p, knobs, timeline));
             }
             Setting setting = new Setting(sid, s.getString("group"), s.getString("labelKey"), s.getString("default"),
                     steps, s.has("fromSeason") && !s.get("fromSeason").isNull() ? s.getInt("fromSeason") : null);
@@ -361,8 +376,16 @@ public final class TacticCatalogue {
                 u.getDouble("independentWeight", 1), u.getDouble("reportBelow", 1));
     }
 
-    private static Step step(String setting, JsonValue p, List<String> knobs) {
-        String id = p.getString("id");
+    private static Step step(String setting, JsonValue p, List<String> knobs, TacticTimeline timeline) {
+        return step(setting, p, knobs, null, timeline);
+    }
+
+    /**
+     * One step; {@code base} non-null parses the {@code backFour} form of that step (TAC66-07): its own gate, instant
+     * and ECS blocks, the base step's ids and words. {@code timeline} (TAC66-20) overlays the dated shape countries.
+     */
+    private static Step step(String setting, JsonValue p, List<String> knobs, Step base, TacticTimeline timeline) {
+        String id = base != null ? base.id() : p.getString("id");
         JsonValue inst = p.get("instant");
         if (inst == null || p.get("ecs") == null) {
             throw new IllegalArgumentException("tactics/options.json: " + setting + ":" + id + " needs instant and ecs");
@@ -387,14 +410,27 @@ public final class TacticCatalogue {
         String shape = p.getString("shape", null);
         String style = p.getString("legacyStyle", null);
         String instruction = p.getString("instruction", null);
-        return new Step(setting, id, p.getString("labelKey"), p.getString("doesKey"), p.getString("counterKey"),
+        Step own = new Step(setting, id, base != null ? base.labelKey() : p.getString("labelKey"),
+                base != null ? base.doesKey() : p.getString("doesKey"),
+                base != null ? base.counterKey() : p.getString("counterKey"),
                 source(p), p.has("fromSeason") && !p.get("fromSeason").isNull() ? p.getInt("fromSeason") : null,
                 p.has("untilSeason") && !p.get("untilSeason").isNull() ? p.getInt("untilSeason") : null,
                 shape != null ? TeamShape.valueOf(shape) : null, style != null ? ClubStyle.valueOf(style) : null,
                 instruction != null ? TeamInstruction.valueOf(instruction) : null, instant,
                 new Ecs(knobs(ecs, knobs, setting + ":" + id), plans), p.getString("eraFrom", null),
-                p.getString("eraUntil", null), p.getString("gateKey", null), p.getBoolean("needsEngine", false),
-                countryFrom(p));
+                p.getString("eraUntil", null), p.getString("gateKey", base != null ? base.gateKey() : null),
+                p.getBoolean("needsEngine", false),
+                SHAPE.equals(setting) && timeline != null ? timeline.overlay("shape", id, countryFrom(p)) : countryFrom(p));
+        JsonValue four = base == null ? p.get("backFour") : null;
+        if (four == null) {
+            return own;
+        }
+        // TAC66-07: the step's second meaning for a back four, gated by its own dated law
+        Step variant = step(setting, four, knobs, own, timeline);
+        return new Step(own.setting(), own.id(), own.labelKey(), own.doesKey(), own.counterKey(), own.source(),
+                own.fromSeason(), own.untilSeason(), own.shape(), own.legacyStyle(), own.instruction(), own.instant(),
+                own.ecs(), own.eraFrom(), own.eraUntil(), own.gateKey(), own.needsEngine(), own.countryFrom(),
+                variant);
     }
 
     /** TAC65-03: a step's {@code countryFrom} (country data id to its first season start year), empty when absent. */

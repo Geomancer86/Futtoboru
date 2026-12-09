@@ -57,7 +57,7 @@ public final class SuccessionChoices {
     }
 
     /** The providers the screen asks, in order. Add a new succession kind here. */
-    public static final List<Provider> PROVIDERS = List.of(new Committee());
+    public static final List<Provider> PROVIDERS = List.of(new Committee(), new SuccessionKinds());
 
     private SuccessionChoices() {
     }

@@ -6,8 +6,10 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Family;
+import com.rndmodgames.futtoboru.data.Kin;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.engine.career.FamilyLife;
+import com.rndmodgames.futtoboru.engine.career.Heirs;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
@@ -29,6 +31,9 @@ public final class FamilyLetterActions {
 
     /** @return the actions of this letter, or null when it is not a marriage letter */
     public static VisTable of(SaveGame game, Message letter, Runnable refresh) {
+        if (game != null && letter != null && FamilyLife.MSG_SCHOOLING.equals(letter.getMessageType())) {
+            return schooling(game, letter, refresh);
+        }
         if (game == null || letter == null || !FamilyLife.MSG_MARRIAGE.equals(letter.getMessageType())) {
             return null;
         }
@@ -45,6 +50,41 @@ public final class FamilyLetterActions {
         VisTable buttons = new VisTable(true);
         for (String answer : FamilyLife.ANSWERS) {
             buttons.add(button(game, answer, letter, refresh));
+        }
+        t.add(buttons).left();
+        return t;
+    }
+
+    /** SUCC-06: a button per schooling path under a child's letter, or the path he took */
+    static VisTable schooling(SaveGame game, Message letter, Runnable refresh) {
+        VisTable t = new VisTable(true);
+        t.setName(TABLE_NAME);
+        Kin child = FamilyLife.schoolingChild(game, letter);
+        if (child == null || child.getSchooling() != null) {
+            VisLabel done = new WrapLabel(child != null
+                    ? LanguageModLoader.format("family_schooling_answer", child.fullName(),
+                            LanguageModLoader.getValue(FamilyLife.schoolingButtonKey(child.getSchooling())))
+                    : LanguageModLoader.getValue("family_marriage_answer_closed"));
+            done.setName(DONE_NAME);
+            done.setWrap(true);
+            done.setColor(UiTheme.color("text.secondary"));
+            t.add(done).left().growX();
+            return t;
+        }
+        VisTable buttons = new VisTable(true);
+        for (String path : Heirs.PATHS) {
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(FamilyLife.schoolingButtonKey(path)));
+            b.setName(BUTTON_NAME + path);
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    FamilyLife.chooseSchooling(game, letter, path);
+                    if (refresh != null) {
+                        refresh.run();
+                    }
+                }
+            });
+            buttons.add(b);
         }
         t.add(buttons).left();
         return t;

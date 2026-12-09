@@ -161,8 +161,12 @@ public final class ClubFrontPage {
         t.add(new WrapLabel(value)).left().row();
     }
 
+    /** POL-23b: portraits to a row of the squad strip */
+    private static final int STRIP_PER_ROW = 6;
+
     private static VisTable strip(ClubDetailData data, Club club, MainMenuManager menu, LocalDate today) {
         VisTable strip = new VisTable(true);
+        int inRow = 0;
         for (Player p : data.strip) {
             Person person = p.getPerson();
             VisTable cell = new VisTable();
@@ -180,6 +184,10 @@ public final class ClubFrontPage {
                 }
             });
             strip.add(cell).top();
+            if (++inRow == STRIP_PER_ROW) { // POL-23b: a full strip of twelve was wider than the page at 1280x720
+                strip.row();
+                inRow = 0;
+            }
         }
         return strip;
     }

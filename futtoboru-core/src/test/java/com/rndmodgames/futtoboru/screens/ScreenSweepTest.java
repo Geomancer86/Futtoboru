@@ -95,7 +95,9 @@ class ScreenSweepTest {
 
     /** Scroll panes meant to scroll sideways inside a screen (the screen itself never does), by content class. */
     static final Map<String, String> SIDEWAYS_BY_DESIGN = Map.of(
-            "PlayersListTable", "U-21: the squad's wide attribute table scrolls sideways inside itself");
+            "PlayersListTable", "U-21: the squad's wide attribute table scrolls sideways inside itself",
+            "CupPlayoffsTable", "POL-23b: a knockout bracket is one column per round (an FA Cup has eight): the bracket "
+                    + "scrolls sideways inside its own pane, the screen never does");
 
     private static final Pattern KEY_LIKE = Pattern.compile("[a-z][a-z0-9]*(_[a-z0-9]+)+");
     private static final Pattern NULL_WORD = Pattern.compile("(^|\\W)null(\\W|$)");
@@ -266,7 +268,7 @@ class ScreenSweepTest {
             covered.add(entry.screen());
         }
         for (GameScreenId id : GameScreenId.values()) {
-            if (covered.contains(id) || SKIPPED.containsKey(id)) {
+            if (covered.contains(id) || SKIPPED.containsKey(id) || skipReason(id, game) != null) {
                 continue;
             }
             targets.add(new Target(id.name(), m -> {
@@ -296,6 +298,16 @@ class ScreenSweepTest {
             }, GameScreenId.INBOX));
         }
         return targets;
+    }
+
+    /** POL-23b: why a screen has nothing to open on this start (null: it can be swept), e.g. a cup screen with no cup */
+    static String skipReason(GameScreenId id, SaveGame game) {
+        boolean cupScreen = id == GameScreenId.CUP_DETAIL || id == GameScreenId.CUP_PLAYOFFS
+                || id == GameScreenId.CUP_DRAW;
+        if (cupScreen && game.getAllCups().isEmpty()) {
+            return "no cup in this start: nothing to show on " + id;
+        }
+        return null;
     }
 
     /** the club's next match with both sides known, not played (null: none) */
@@ -554,7 +566,8 @@ class ScreenSweepTest {
     }
 
     private static boolean sidewaysByDesign(ScrollPane pane) {
-        return pane.getActor() != null && SIDEWAYS_BY_DESIGN.containsKey(pane.getActor().getClass().getSimpleName());
+        return (pane.getActor() != null && SIDEWAYS_BY_DESIGN.containsKey(pane.getActor().getClass().getSimpleName()))
+                || (pane.getParent() != null && SIDEWAYS_BY_DESIGN.containsKey(pane.getParent().getClass().getSimpleName()));
     }
 
     private static void add(List<String> findings, Set<String> seen, String finding) {

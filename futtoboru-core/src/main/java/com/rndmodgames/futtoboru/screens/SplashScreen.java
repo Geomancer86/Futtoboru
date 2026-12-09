@@ -62,7 +62,7 @@ public class SplashScreen implements Screen {
                 UiTheme.size("menu.wordmark.gap"))).row();
         mark.add(skin.rule()).width(UiTheme.size("menu.column.w")).height(UiTheme.size("menu.rule.h"))
                 .padTop(UiTheme.space("xs")).row();
-        mark.add(new WrapLabel(LanguageModLoader.getValue("menu_subtitle"), skin.headingDimStyle))
+        mark.add(new WrapLabel(LanguageModLoader.getValue(MenuEra.forSave(com.rndmodgames.futtoboru.system.save.SaveSlots.latest()).caption()), skin.headingDimStyle))
                 .padTop(UiTheme.space("sm")).row();
         // FIX-LOADING: the database and the engine load behind the wordmark, a bar and the step now running
         load = game instanceof Futtoboru ? ((Futtoboru) game).takeStartupLoad() : null;

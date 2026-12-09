@@ -101,7 +101,7 @@
       "confidence": "three-pages-agree"
     },
     "ground": "boca-juniors-ground",
-    "capacity": 61500,
+    "capacity": 81500,
     "floodlights": true,
     "balance": 11646000,
     "wageBill": 33967000,
@@ -254,7 +254,7 @@
       "confidence": "single-source"
     },
     "ground": "club-atletico-independiente-ground",
-    "capacity": 63000,
+    "capacity": 90500,
     "floodlights": true,
     "balance": 11635000,
     "wageBill": 33935000,
@@ -519,7 +519,7 @@
       "confidence": "single-source"
     },
     "ground": "racing-club-avellaneda-ground",
-    "capacity": 48000,
+    "capacity": 105500,
     "floodlights": true,
     "balance": 12417000,
     "wageBill": 36216000,
@@ -555,17 +555,18 @@
       ]
     },
     "ground": "river-plate-buenos-aires-ground",
-    "capacity": 60500,
+    "capacity": 107500,
     "floodlights": true,
     "balance": 12938000,
     "wageBill": 37737000,
-    "socios": 64700,
+    "socios": 60000,
     "confidence": "placeholder",
     "generated": true,
     "sources": [
-      "https://www.rsssf.org/tablesa/arg65.html"
+      "https://www.rsssf.org/tablesa/arg65.html",
+      "https://www.magicasruinas.com.ar/revistero/argentinas/futbol-y-politica.htm"
     ],
-    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week)."
+    "notes": "ARG65-03 generated placeholder (D30): m$n band values, tools/data/fill_arg65_people.py ARG65-WAGE: band-1 wageBill x35/45 so the wage band x club scale stays inside the 1965 stars' pay (74,000 m$n a week). RP-ARG65MONEY: socios 60,000 is sourced (Panorama, Oct 1965, 'los dirigentes de River Plate, que cuentan con 60.000 socios'; read twice; replaces the generated 64,700); the other money figures stay placeholders."
   },
   {
     "club": "rosario-central",
@@ -977,7 +978,7 @@
       ]
     },
     "ground": "club-deportivo-moron-ground",
-    "capacity": 50500,
+    "capacity": 10000,
     "floodlights": true,
     "balance": 13102000,
     "wageBill": 38214000,
@@ -1045,7 +1046,7 @@
       ]
     },
     "ground": "club-el-porvenir-ground",
-    "capacity": 14000,
+    "capacity": 10000,
     "floodlights": false,
     "balance": 2335000,
     "wageBill": 8407000,
@@ -1249,7 +1250,7 @@
       ]
     },
     "ground": "club-atletico-san-telmo-ground",
-    "capacity": 35500,
+    "capacity": 15000,
     "floodlights": true,
     "balance": 6024000,
     "wageBill": 24097000,

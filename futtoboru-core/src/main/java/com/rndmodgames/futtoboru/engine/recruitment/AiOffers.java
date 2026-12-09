@@ -92,8 +92,9 @@ public final class AiOffers {
      */
     static Approach bid(SaveGame game, Club rival, LocalDateTime now, RandomSource rng, RandomSource root) {
         LocalDate day = now.toLocalDate();
-        if (rival == null || rival.getId() == null || !TransferFees.retainAndTransfer(game, rival, day)) {
-            return null;
+        if (rival == null || rival.getId() == null || !TransferFees.retainAndTransfer(game, rival, day)
+                || TransferWindow.closed(game, rival, day)) {
+            return null; // ARGD-07: no bid while its window is closed
         }
         ClubJudges judges = ClubJudges.of(game, rival, root);
         List<Target> targets = targets(game, rival, judges, day);
@@ -203,8 +204,8 @@ public final class AiOffers {
         Club own = t.own();
         AskingPrice.Ask ask = AskingPrice.of(game, own, p, day);
         PlayerContract c = own.getContractForPlayer(p.getId());
-        if (ask.pence() == null || c == null) {
-            return null;
+        if (ask.pence() == null || c == null || TransferWindow.closed(game, own, day)) {
+            return null; // ARGD-07: nor from a club whose window is closed
         }
         int wage = ContractBand.shillings(c.getWeeklyWage());
         int offered = TransferMoney.shillings(own, rival, (int) Math.ceil(Math.max(1, wage) * Poaching.RAISE_MIN));

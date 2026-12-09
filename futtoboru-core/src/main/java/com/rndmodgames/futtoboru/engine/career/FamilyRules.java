@@ -21,6 +21,26 @@ public final class FamilyRules {
         return num("marry-age-min", country, year, 25);
     }
 
+    /**
+     * FAM-AGES (D83): the age this person first marries at, centred on the sourced mean age of first marriage for the
+     * country and date (men or women) with a seeded spread ({@code first-marriage-age-spread}, placeholder, D30). The draw
+     * depends only on {@code key}, so it is the same on every call.
+     *
+     * @return the age, or -1 when no sourced row covers the country and date (callers fall back to the placeholders)
+     */
+    public static int firstMarriageAge(String country, int year, boolean male, String key) {
+        String k = male ? "first-marriage-age-men" : "first-marriage-age-women";
+        if (!TABLE.has("family", k, country, year)) {
+            return -1;
+        }
+        double mean = TABLE.value("family", k, country, year, 0);
+        double spread = TABLE.value("family", "first-marriage-age-spread", country, year, 3);
+        com.rndmodgames.futtoboru.engine.random.RandomSource rng =
+                com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(key.hashCode()).fork("family:firstmarriage");
+        double u = rng.nextDouble() + rng.nextDouble() - 1.0; // triangular, mean 0
+        return Math.max(16, (int) Math.round(mean + u * spread));
+    }
+
     public static int marryAgeMax(String country, int year) {
         return num("marry-age-max", country, year, 30);
     }
@@ -83,6 +103,34 @@ public final class FamilyRules {
     /** SUCC-05: days to answer a marriage letter */
     public static int marriageReplyDays(String country, int year) {
         return num("marriage-reply-days", country, year, 30);
+    }
+
+    /** SUCC-06 (Q-6): the youngest child offered as an heir card; under {@link #heirMinAge} he carries the penalty */
+    public static int heirYoungestAge(String country, int year) {
+        return num("heir-youngest-age", country, year, 16);
+    }
+
+    /**
+     * SUCC-06 (3.1): a schooling seed of a path ({@code ground-staff}, {@code grammar}, {@code trade}): {@code skill} is
+     * a craft skill id, {@code dressing-room}, {@code committee} or {@code fan-tiers}
+     */
+    public static int schoolingSeed(String path, String skill, String country, int year) {
+        return (int) TABLE.value("schooling", path + "." + skill, country, year, 0);
+    }
+
+    /** SUCC-14: the weight of a path a child takes at the leaving age: school, trade, football or leave */
+    public static int pathWeight(String path, String country, int year) {
+        return num("path-weight-" + path, country, year, 1);
+    }
+
+    /** SUCC-14: the age a child marries from (a seeded chance each month after) */
+    public static int childMarryAge(String country, int year) {
+        return num("child-marry-age", country, year, 24);
+    }
+
+    /** SUCC-14: the age a football child plays a first match */
+    public static int firstMatchAge(String country, int year) {
+        return num("first-match-age", country, year, 16);
     }
 
     public static boolean isPlaceholder(String key, String country, int year) {

@@ -66,7 +66,7 @@ class RegionalLeaguesTests {
                 editions++;
             }
         }
-        assertEquals(6, editions, "Santa Fe, Rosario and Mar del Plata name no club that is not already an AFA club");
+        assertEquals(5, editions, "Santa Fe, Rosario, Mar del Plata and Mendoza name no club without a squad");
         assertEquals(List.of("club-atletico-tucuman"), shipped.get("club", "club-atletico-san-martin-tucuman").refs("rivals"));
     }
 

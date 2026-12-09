@@ -47,6 +47,8 @@ public final class FamilyLife {
 
     public static final String MSG_MARRIAGE = "FAMILY_MARRIAGE";
     public static final String MSG_BIRTH = "FAMILY_BIRTH";
+    /** SUCC-06: the schooling letter of a child at the leaving age (ground staff / grammar / a trade) */
+    public static final String MSG_SCHOOLING = "FAMILY_SCHOOLING";
 
     public static final String PENDING = "pending";
     public static final String NOT_YET = "not-yet";
@@ -101,6 +103,27 @@ public final class FamilyLife {
         return f.getSiblings();
     }
 
+    /**
+     * SUCC-15 (D83): an AI man's family, drawn lazily the first time it is wanted (his club's succession), by the same
+     * data and code as the owner's save-14 backfill: brothers and sisters, then a marriage at his country's age and
+     * children by its spacing up to {@code today}. Named forks of the game's seed keyed by his id, so the draw is the
+     * same whenever it is asked; a family already drawn is kept. No letters: nobody reads an AI family.
+     *
+     * @return his family
+     */
+    public static Family ensureAi(SaveGame game, Person man, String country, LocalDate today) {
+        if (game == null || man == null || today == null || man.getBirthDate() == null) {
+            return man != null ? man.getFamily() : null;
+        }
+        if (man.getFamily() != null && man.getFamily().isSiblingsDrawn()) {
+            return man.getFamily();
+        }
+        RandomSource root = root(game);
+        drawSiblings(man, country, today, root);
+        backfillMarriage(man, country, today, root.fork("family:backfill:" + key(man)));
+        return man.getFamily();
+    }
+
     // -------------------------------------------------------------------------------------------- the day
 
     /**
@@ -130,7 +153,135 @@ public final class FamilyLife {
             deliver(game, birth(owner, country, today, root(game)), messages);
             written++;
         }
+        written += schoolingDaily(game, owner, country, now, messages);
+        if (today.getDayOfMonth() == 1) {
+            written += FamilyKids.monthly(game, now, messages);
+        }
         return written;
+    }
+
+    // -------------------------------------------------------------------------------------------- schooling (SUCC-06)
+
+    /**
+     * SUCC-06 (3.1): a child who reaches the country's school leaving age gets one letter offering the paths of
+     * {@link Heirs#PATHS}; an unanswered letter lapses to the club's ground staff at its reply-by day.
+     *
+     * @return the letters written today
+     */
+    static int schoolingDaily(SaveGame game, Person man, String country, LocalDateTime now, MessageManager messages) {
+        Family f = man.getFamily();
+        if (f == null || f.getChildren().isEmpty()) {
+            return 0;
+        }
+        LocalDate today = now.toLocalDate();
+        int written = 0;
+        for (Kin child : f.getChildren()) {
+            if (!child.isAlive() || child.getBirthDate() == null || child.getSchooling() != null) {
+                continue;
+            }
+            if (child.getSchoolingLetterId() != null) {
+                if (child.getSchoolingReplyBy() != null && today.isAfter(child.getSchoolingReplyBy())) {
+                    child.setSchooling(Heirs.GROUND_STAFF); // the default: the boy goes to the club's ground staff
+                }
+                continue;
+            }
+            if (child.ageOn(today) >= FamilyRules.leaveSchoolAge(country, today.getYear())) {
+                deliver(game, writeSchooling(game, man, child, country, now), messages);
+                written++;
+            }
+        }
+        return written;
+    }
+
+    /** Writes the schooling letter of a child (why line and what each path seeds) and marks him asked. */
+    static Message writeSchooling(SaveGame game, Person man, Kin child, String country, LocalDateTime now) {
+        LocalDate today = now.toLocalDate();
+        int year = today.getYear();
+        LocalDate replyBy = today.plusDays(Math.max(1, FamilyRules.marriageReplyDays(country, year)));
+        String word = LanguageModLoader.getValue(child.getSex() == NameSex.FEMALE ? "family_daughter" : "family_son");
+        StringBuilder paths = new StringBuilder();
+        for (String path : Heirs.PATHS) {
+            paths.append("\n").append(LanguageModLoader.getValue(schoolingButtonKey(path))).append(": ")
+                    .append(seedLine(path, country, year));
+        }
+        Message m = new Message();
+        m.setId(game.nextLetterId());
+        m.setCategory(MessageCategory.SYSTEM);
+        m.setMessageType(MSG_SCHOOLING);
+        m.setPriority(MessagePriority.NORMAL);
+        m.setMessageTime(now);
+        m.setActionData(man.getId());
+        m.setTitle(LanguageModLoader.format("family_schooling_title", child.fullName()));
+        m.setPlainTextMessage(LanguageModLoader.format("family_schooling_body", child.fullName(), word,
+                child.ageOn(today), GameFormat.mediumDate(replyBy), paths.toString())
+                + "\n\n" + LanguageModLoader.format("family_schooling_why", countryName(country, today),
+                        FamilyRules.leaveSchoolAge(country, year)));
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        ReplyMarks.mark(m, replyBy);
+        child.setSchoolingLetterId(m.getId());
+        child.setSchoolingReplyBy(replyBy);
+        Log.info(Log.ENGINE_JOBS, "FamilyLife", "schooling letter: " + child.fullName());
+        return m;
+    }
+
+    /** @return what a path seeds, in words (from the data), for the letter and the family screen */
+    public static String seedLine(String path, String country, int year) {
+        String key = switch (path) {
+        case Heirs.GRAMMAR -> "family_schooling_seed_grammar";
+        case Heirs.TRADE -> "family_schooling_seed_trade";
+        default -> "family_schooling_seed_ground_staff";
+        };
+        return LanguageModLoader.format(key,
+                FamilyRules.schoolingSeed(path, "judging", country, year),
+                FamilyRules.schoolingSeed(path, "dressing-room", country, year),
+                FamilyRules.schoolingSeed(path, "committee", country, year),
+                FamilyRules.schoolingSeed(path, "fan-tiers", country, year),
+                FamilyRules.schoolingSeed(path, "press", country, year),
+                FamilyRules.schoolingSeed(path, "administration", country, year),
+                FamilyRules.schoolingSeed(path, "negotiating", country, year));
+    }
+
+    /** @return the bundle key of a schooling path's button */
+    public static String schoolingButtonKey(String path) {
+        return "family_schooling_" + path.replace('-', '_');
+    }
+
+    /** @return the child a schooling letter asks about, or null */
+    public static Kin schoolingChild(SaveGame game, Message letter) {
+        Person owner = game != null ? game.getOwner() : null;
+        if (owner == null || owner.getFamily() == null || letter == null || letter.getId() == null
+                || !MSG_SCHOOLING.equals(letter.getMessageType())) {
+            return null;
+        }
+        for (Kin k : owner.getFamily().getChildren()) {
+            if (letter.getId().equals(k.getSchoolingLetterId())) {
+                return k;
+            }
+        }
+        return null;
+    }
+
+    /** @return true once the child's path is chosen (or the letter lapsed), or the child is not on the list */
+    public static boolean schoolingAnswered(SaveGame game, Message letter) {
+        Kin k = schoolingChild(game, letter);
+        return k == null || k.getSchooling() != null;
+    }
+
+    /**
+     * The player chooses a child's schooling path. The choice seeds the child's skills when he becomes an heir.
+     *
+     * @return true when the choice was taken (the letter was waiting and the path is one of {@link Heirs#PATHS})
+     */
+    public static boolean chooseSchooling(SaveGame game, Message letter, String path) {
+        Kin k = schoolingChild(game, letter);
+        if (k == null || k.getSchooling() != null || !Heirs.PATHS.contains(path)) {
+            return false;
+        }
+        k.setSchooling(path);
+        letter.setIsRead(true);
+        letter.setAnsweredChoice(LanguageModLoader.getValue(schoolingButtonKey(path)));
+        return true;
     }
 
     /** @return true when the man is owed this year's marriage letter today */
@@ -149,10 +300,16 @@ public final class FamilyLife {
         LocalDate born = man.getBirthDate().toLocalDate();
         int age = Period.between(born, today).getYears();
         int year = today.getYear();
-        if (age < FamilyRules.marryAgeMin(country, year) || age > FamilyRules.marryOfferAgeLast(country, year)) {
+        if (age < marryAgeOf(man, country, year) || age > FamilyRules.marryOfferAgeLast(country, year)) {
             return false;
         }
         return !MonthDay.from(today).isBefore(MonthDay.from(born)); // after his birthday this year
+    }
+
+    /** @return the age his first marriage letter is due: the sourced mean with a seeded spread, else the placeholder minimum */
+    public static int marryAgeOf(Person man, String country, int year) {
+        int a = FamilyRules.firstMarriageAge(country, year, true, key(man));
+        return a >= 0 ? a : FamilyRules.marryAgeMin(country, year);
     }
 
     /** Writes the marriage letter (the proposed bride is drawn now) and marks the family pending. */
@@ -375,14 +532,20 @@ public final class FamilyLife {
         }
         LocalDate born = man.getBirthDate().toLocalDate();
         int age = Period.between(born, today).getYears();
-        int minAge = FamilyRules.marryAgeMin(country, born.getYear() + age);
+        int sourced = FamilyRules.firstMarriageAge(country, born.getYear() + age, true, key(man));
+        int minAge = sourced >= 0 ? sourced : FamilyRules.marryAgeMin(country, born.getYear() + age);
         if (age < minAge) {
             return;
         }
-        int wedYear = born.plusYears(minAge).getYear();
-        int lo = FamilyRules.marryAgeMin(country, wedYear);
-        int hi = Math.max(lo, FamilyRules.marryAgeMax(country, wedYear));
-        int at = Math.min(age, lo + rng.nextInt(hi - lo + 1));
+        int at;
+        if (sourced >= 0) {
+            at = sourced;
+        } else {
+            int wedYear = born.plusYears(minAge).getYear();
+            int lo = FamilyRules.marryAgeMin(country, wedYear);
+            int hi = Math.max(lo, FamilyRules.marryAgeMax(country, wedYear));
+            at = Math.min(age, lo + rng.nextInt(hi - lo + 1));
+        }
         LocalDate wed = born.plusYears(at).plusDays(rng.nextInt(365));
         if (wed.isAfter(today)) {
             wed = today;
@@ -414,7 +577,7 @@ public final class FamilyLife {
         return CountryContext.home(game);
     }
 
-    private static RandomSource root(SaveGame game) {
+    static RandomSource root(SaveGame game) {
         return RandomSource.seeded(game.getSeed() != null ? game.getSeed() : 0L);
     }
 
@@ -422,7 +585,7 @@ public final class FamilyLife {
         return man.getId() != null ? String.valueOf(man.getId()) : (man.getName() + "_" + man.getLastname());
     }
 
-    private static void deliver(SaveGame game, Message m, MessageManager messages) {
+    static void deliver(SaveGame game, Message m, MessageManager messages) {
         if (m.getId() == null) {
             m.setId(game.nextLetterId());
         }
@@ -433,7 +596,7 @@ public final class FamilyLife {
         }
     }
 
-    private static String countryName(String country, LocalDate day) {
+    static String countryName(String country, LocalDate day) {
         Country c = CountryContext.country(country);
         String name = c != null ? c.getNameOn(day) : null;
         return name != null ? name : country;

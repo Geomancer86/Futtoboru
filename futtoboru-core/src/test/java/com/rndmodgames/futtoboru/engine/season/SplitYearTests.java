@@ -54,6 +54,7 @@ class SplitYearTests {
 
     static final String METRO = "argentine-metropolitano";
     static final String NACIONAL = "argentine-nacional";
+    static final String REGIONAL = "argentine-torneo-regional";
 
     /** ARG67-01b: the shipped Nacional entry rows (season-1965/qualification.json), by year */
     static Map<Integer, Qualification.Rule> shippedNacionalRows() {
@@ -289,30 +290,74 @@ class SplitYearTests {
         CupSection zb = new CupSection(2, bIds, 2, 2);
         zb.setRows(b);
         metro.setSections(List.of(za, zb));
-        for (int year = 1967; year <= 1972; year++) {
+        for (int year = 1967; year <= 1969; year++) {
             List<String> old = OLD_INTERIOR.get(year);
             Qualification.Rule row = rows.get(year);
             assertTrue(row != null, "a row for " + year);
-            assertEquals(old, row.edges(Qualification.INVITATION).get(0).clubs(), year + " interior clubs");
-            // ARG67-NAC-DATA: 1969 13, 1970 12 + the Petit's two, 1971 17, 1972 18 (placeholder stand-ins until ARG67-14)
-            int metroPlaces = Map.of(1969, 13, 1970, 14, 1971, 17, 1972, 18).getOrDefault(year, 12);
+            // ARG67-05a/05b: the interim invitation is gone, the Regional's group winners enter
+            assertTrue(row.edges(Qualification.INVITATION).isEmpty(), year + " has no invitation edge");
+            assertEquals(REGIONAL, row.edges(Qualification.STAGE).get(0).competition());
+            // 1969: four group winners, then the fifth place (Desamparados) by the play-off edge
+            int[] order = year == 1969 ? new int[] { 1, 2, 3, 4, 0 } : new int[] { 0, 1, 2, 3 };
+            int metroPlaces = year == 1969 ? 13 : 12;
             // every interior club in the world, then one missing (its place to the Metropolitano's next best)
             for (int missing = -1; missing < old.size(); missing += old.size()) {
                 Map<String, Long> world = new HashMap<>();
                 List<Long> interior = new ArrayList<>();
-                for (int i = 0; i < old.size(); i++) {
+                for (int i : order) {
                     if (i != missing) {
                         world.put(old.get(i), 900L + i);
                         interior.add(900L + i);
                     }
                 }
                 List<Long> want = oldNacionalClubs(metro, metroPlaces, interior, metroPlaces + old.size());
-                assertEquals(want, SplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get),
+                // 1969: the first four are the Regional's group winners, the fifth comes by the play-off edge
+                List<Long> groupWinners = year == 1969 && missing != 0 ? interior.subList(0, 4) : interior;
+                Map<String, List<Long>> winners = Map.of(REGIONAL, groupWinners);
+                assertEquals(want, SplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get, winners),
                         year + " (missing " + missing + ")");
             }
         }
         assertEquals(18, SplitYear.nacionalClubs(metro, METRO, rows.get(1969), 1969, 16, d -> 1L + d.length())
                 .size(), "1969: 13 of the Metropolitano and 5 of the interior");
+    }
+
+    /** ARG67-14: 1970-72 read one Metropolitano table: places 1-12 / 17 / 18, 1970 the Petit's two (PT), then the interior */
+    @Test
+    void the1970To1972RowsReadOneTableAndThePetitStage() {
+        Map<Integer, Qualification.Rule> rows = shippedNacionalRows();
+        CompetitionEdition metro = new CompetitionEdition();
+        List<Long> ids = new ArrayList<>();
+        List<LeagueStandingRow> table = new ArrayList<>();
+        for (int i = 0; i < 21; i++) {
+            ids.add(100L + i);
+            table.add(LeagueStandingRow.of(i + 1, 100L + i, 20, 0, 0, 0, 20 - i, 20, 40 - i));
+        }
+        CupSection one = new CupSection(1, ids, 1, 2);
+        one.setRows(table);
+        metro.setSections(List.of(one));
+        Map<String, Long> world = new HashMap<>();
+        for (int year = 1970; year <= 1972; year++) {
+            List<String> old = OLD_INTERIOR.get(year);
+            List<Long> interior = new ArrayList<>();
+            for (int i = 0; i < old.size(); i++) {
+                world.put(old.get(i), 900L + i);
+                interior.add(900L + i);
+            }
+            List<Long> petit = year == 1970 ? List.of(113L, 112L) : List.of();
+            List<Long> want = new ArrayList<>(ids.subList(0, year == 1970 ? 12 : year == 1971 ? 17 : 18));
+            want.addAll(petit);
+            want.addAll(interior);
+            // ARG67-05b: the plazas fijas by FIXED edges, then the Regional's winners (1972: the repechaje place after them)
+            int winnersEnd = year == 1970 ? 6 : year == 1971 ? 11 : 7;
+            Map<String, List<Long>> winners = Map.of(REGIONAL, interior.subList(4, winnersEnd));
+            Qualification.Rule row = rows.get(year);
+            assertEquals(4, row.edges(Qualification.FIXED).get(0).clubs().size(), year + " plazas fijas");
+            assertTrue(row.edges(Qualification.INVITATION).isEmpty(), year + " has no invitation edge");
+            assertEquals(year == 1972 ? 1 : 0, row.edges(Qualification.PLAYOFF).size(), year + " repechaje edge");
+            List<Long> got = SplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get, petit, winners);
+            assertEquals(want, got.subList(0, want.size()), year + " order: table places, the Petit's two, the interior");
+        }
     }
 
     /** ARG67-NAC-DATA: an odd Nacional (23 clubs in 1971-style, 7 small) is a full single round robin with byes */
@@ -373,5 +418,71 @@ class SplitYearTests {
         LocalDate last = split.secondRoundDay(1971, 14, 15);
         assertTrue(last.isBefore(LocalDate.of(1971, 12, 23)), last.toString());
         assertEquals(split.secondOpening(1971).plusDays(3), split.secondRoundDay(1971, 1, 15), "the Wednesday after");
+    }
+
+    // ------------------------------------------------------------------------------------------------ ARG67-05a
+
+    private static Qualification.Rule regionalRow() {
+        try (InputStream in = SplitYearTests.class.getResourceAsStream("/gamedata/season-1965/qualification.json")) {
+            for (JsonValue v = new JsonReader().parse(in).child; v != null; v = v.next) {
+                Qualification.Rule r = Qualification.parse(v);
+                if (REGIONAL.equals(r.to())) {
+                    return r;
+                }
+            }
+        } catch (java.io.IOException e) {
+            throw new IllegalStateException(e);
+        }
+        return null;
+    }
+
+    /** ARG67-05a/05b: the 1967-72 Nacional rows name the Regional by their rule (no id in Java) */
+    @Test
+    void theNacionalsOf1967To1972ReadTheRegionalsGroupWinners() {
+        assertEquals(REGIONAL, SplitYear.regionalId(NACIONAL, 1967));
+        for (int year = 1968; year <= 1972; year++) {
+            assertEquals(REGIONAL, SplitYear.regionalId(NACIONAL, year), year + ": ARG67-05b, the Regional feeds it too");
+        }
+    }
+
+    /** ARG67-05a: the Regional's entry rows give the sourced groups: A and C are played, B and D have one club here */
+    @Test
+    void theRegionalRowPutsTheSourcedClubsInTheirGroups() {
+        Qualification.Rule row = regionalRow();
+        assertTrue(row != null && row.closed() && row.from() == 1967 && row.until() == 1967);
+        Map<String, List<String>> groups = new java.util.TreeMap<>();
+        for (Qualification.Edge e : row.edges(Qualification.INVITATION)) {
+            groups.put(e.stage(), e.clubs());
+        }
+        assertEquals(List.of("GA", "GB", "GC", "GD"), new ArrayList<>(groups.keySet()));
+        assertEquals(List.of("club-atletico-central-cordoba-santiago-del-estero", "gimnasia-y-esgrima-de-jujuy"),
+                groups.get("GA"));
+        assertEquals(List.of("club-atletico-san-martin-mendoza"), groups.get("GB"));
+        assertEquals(List.of("chaco-for-ever", "guarani-antonio-franco-posadas"), groups.get("GC"));
+        assertEquals(List.of("san-lorenzo-mar-del-plata-1965"), groups.get("GD"));
+    }
+
+    /**
+     * ARG67-05a: the Regional's winners are whoever won their groups: the Nacional takes them in group order, and a
+     * club that lost its group (history's winner or not) is out; a group with no winner gives its place to the
+     * Metropolitano's next best.
+     */
+    @Test
+    void theNacionalTakesTheGroupWinnersWhoeverTheyAre() {
+        CompetitionEdition metro = new CompetitionEdition();
+        metro.setSections(List.of(zone(1, 100, 11), zone(2, 200, 11)));
+        Qualification.Rule row = shippedNacionalRows().get(1967);
+        // group A won by the club history did not send (a Jujuy club here), B and D by their only club, C by Chaco
+        List<Long> winners = List.of(951L, 952L, 953L, 954L);
+        List<Long> clubs = SplitYear.nacionalClubs(metro, METRO, row, 1967, 16, d -> null, Map.of(REGIONAL, winners));
+        assertEquals(16, clubs.size());
+        assertEquals(winners, clubs.subList(12, 16), "the four group winners after the twelve of the Metropolitano");
+        assertFalse(clubs.contains(950L), "a club that lost its group is not in the Nacional");
+        // three groups played out: the fourth place goes to the Metropolitano's next best, not to a losing finalist
+        List<Long> three = SplitYear.nacionalClubs(metro, METRO, row, 1967, 16, d -> null,
+                Map.of(REGIONAL, winners.subList(0, 3)));
+        assertEquals(16, three.size());
+        assertEquals(winners.subList(0, 3), three.subList(12, 15));
+        assertTrue(three.get(15) >= 100L && three.get(15) < 300L, "the next best of the Metropolitano");
     }
 }

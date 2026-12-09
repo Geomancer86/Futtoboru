@@ -98,7 +98,9 @@ class HandoverTests extends JobGameTestBase {
         Succession.handOver(game);
         Succession.setFate(game, SuccessionOffer.FATE_COMMITTEE);
         Person man = Succession.choose(game, root, 0);
-        assertEquals(Succession.legacyTrust(6) + Succession.COMMITTEE_SEAT_TRUST, man.getLegacyTrust());
+        // SUCC-11's backing replaced SUCC-07's flat seat bonus: the seat adds whatever his name earns (none at a middling name)
+        assertTrue(man.getLegacyTrust() >= Succession.legacyTrust(6), "a seat never costs a man of good standing");
+        assertTrue(man.getBackingUntil() != null || man.getLegacyTrust() == Succession.legacyTrust(6));
         assertTrue(owner.isRetired());
     }
 

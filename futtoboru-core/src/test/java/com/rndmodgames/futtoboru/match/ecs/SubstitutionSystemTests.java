@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDate;
@@ -16,6 +17,8 @@ import com.badlogic.ashley.core.Entity;
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.Substitution;
 import com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteReason;
+import com.rndmodgames.futtoboru.engine.era.PostwarRules.SubstituteWindow;
+import com.rndmodgames.futtoboru.match.ecs.body.SubstitutionSystem;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes;
 import com.rndmodgames.futtoboru.match.ecs.ai.TeamStyle;
@@ -285,5 +288,52 @@ class SubstitutionSystemTests {
         assertTrue(InstantSubstitutes.replaceable(false, true, 69));
         assertFalse(InstantSubstitutes.replaceable(false, true, 70));
         assertFalse(InstantSubstitutes.replaceable(false, false, 10));
+    }
+
+    /** ERA-SUBWIN: {@code r} with the substitute window of {@code window}. */
+    private static RulesProfile withWindow(RulesProfile r, SubstituteWindow window) {
+        return new RulesProfile(r.seasonStartYear(), r.offsideOpponents(), r.offsideOwnHalfExempt(),
+                r.refereeOnField(), r.penalties(), r.keeperChargeProtected(), r.keeperHandling(), r.restartLaws(),
+                r.refereeFullControl(), r.restartDistanceYd(), r.refereeFreeKickWithoutAppeal(),
+                r.refereeActsWithoutAppeal(), r.penaltyKickerSecondTouch(), r.dangerousPlay(), r.penaltyForPushing(),
+                r.addedTime(), r.advantage(), r.handballIntentOnly(), r.maxSubstitutes(), r.substitutesNamed(),
+                r.substituteReason(), window);
+    }
+
+    /** Substitutes that came on when home's {@code HURT_SLOT} man is carried off in the second half. */
+    private static long secondHalfSubs(RulesProfile rules) {
+        EcsMatchEngine.Live live = engine(rules).start(input(bench(Position.HALF_BACK), 3), rng());
+        MatchWorld world = live.world();
+        PlayStateComponent play = play(world);
+        boolean hurt = false;
+        while (!live.finished()) {
+            if (!hurt && play.half == 2 && world.tickCount() > play.secondHalfFrom() + 20 && play.inPlay()) {
+                body(world, Team.HOME, HURT_SLOT).getComponent(InjuryComponent.class).injure(InjuryComponent.OFF, 0, 1);
+                hurt = true;
+            }
+            live.tick();
+        }
+        assertTrue(hurt, "the second half was played");
+        return benchOf(world).stream().filter(b -> b.active).count();
+    }
+
+    @Test
+    void underIntervalNoManComesOnInTheSecondHalfAndAnOrderIsRefused() {
+        RulesProfile any = league(LocalDate.of(1965, 9, 4));
+        assertEquals(SubstituteWindow.ANY, any.substituteWindow());
+        assertEquals(1, secondHalfSubs(any), "ANY: the second half's injury is replaced");
+        RulesProfile interval = withWindow(any, SubstituteWindow.INTERVAL);
+        assertEquals(0, secondHalfSubs(interval), "INTERVAL: no change after the interval");
+        assertEquals(SubstitutionSystem.Refusal.AFTER_INTERVAL,
+                SubstitutionSystem.check(interval, true, true, 0, true, false, false));
+        assertNull(SubstitutionSystem.check(interval, true, true, 0, true, false, true));
+        assertNull(SubstitutionSystem.check(any, true, true, 0, true, false));
+    }
+
+    @Test
+    void underIntervalAFirstHalfInjuryIsStillReplaced() {
+        RulesProfile interval = withWindow(league(LocalDate.of(1965, 9, 4)), SubstituteWindow.INTERVAL);
+        Run run = play(interval, bench(Position.HALF_BACK), InjuryComponent.OFF, HURT_SLOT);
+        assertEquals(1, run.onTicks().size());
     }
 }

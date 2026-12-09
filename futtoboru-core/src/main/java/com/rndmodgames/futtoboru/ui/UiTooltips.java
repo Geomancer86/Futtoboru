@@ -2,9 +2,12 @@ package com.rndmodgames.futtoboru.ui;
 
 import java.util.List;
 
+import com.badlogic.gdx.graphics.g2d.BitmapFont;
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.Tooltip;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -63,7 +66,7 @@ public final class UiTooltips {
     /** Attaches the tooltip text of {@code tipKey} to {@code target}; a null key leaves it without one. */
     public static <T extends Actor> T tip(T target, String tipKey) {
         if (target != null && tipKey != null) {
-            new Tooltip.Builder(LanguageModLoader.getValue(tipKey)).target(target).build();
+            build(target, LanguageModLoader.getValue(tipKey));
         }
         return target;
     }
@@ -71,9 +74,55 @@ public final class UiTooltips {
     /** Attaches {@code text} as it is (a data value such as a ground name, not a label). */
     public static <T extends Actor> T tipText(T target, String text) {
         if (target != null && text != null && !text.isBlank()) {
-            new Tooltip.Builder(text).target(target).build();
+            build(target, text);
         }
         return target;
+    }
+
+    /** POL-27c (D31): builds the tooltip on safe text; one that cannot be laid out is left off, never thrown. */
+    private static void build(Actor target, String text) {
+        try {
+            new Tooltip.Builder(safeText(text)).target(target).build();
+        } catch (RuntimeException e) {
+            Log.warn(Log.UI_MENU, "tooltip left off: " + e);
+        }
+    }
+
+    /**
+     * POL-27c (D31): {@code text} with typographic characters in plain forms and any character the skin's font has no
+     * glyph for replaced by '?', so no glyph lookup comes back empty (a bitmap font without a missing glyph).
+     */
+    public static String safeText(String text) {
+        if (text == null) {
+            return "";
+        }
+        BitmapFont.BitmapFontData data = null;
+        try {
+            if (VisUI.isLoaded()) {
+                data = VisUI.getSkin().getFont("default-font").getData();
+            }
+        } catch (RuntimeException e) {
+            data = null;
+        }
+        StringBuilder out = new StringBuilder(text.length());
+        for (int i = 0; i < text.length(); i++) {
+            char c = text.charAt(i);
+            if (c == '‘' || c == '’') {
+                c = '\'';
+            } else if (c == '“' || c == '”') {
+                c = '"';
+            } else if (c == '–' || c == '—') {
+                c = '-';
+            }
+            if (c == '…' && (data == null || !data.hasGlyph(c))) {
+                out.append("...");
+            } else if (c == '\n' || data == null || data.hasGlyph(c)) {
+                out.append(c);
+            } else {
+                out.append('?');
+            }
+        }
+        return out.toString();
     }
 
     /** A header label from {@code labelKey} with the tooltip {@code tipKey} (may be null). */

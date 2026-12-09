@@ -2572,8 +2572,9 @@
       },
       {
         "decade": 1900,
-        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
-        "confidence": "placeholder",
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1904",
         "firstNames": {
           "Mary": 12,
           "Florence": 11,
@@ -2591,8 +2592,9 @@
       },
       {
         "decade": 1910,
-        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
-        "confidence": "placeholder",
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1914",
         "firstNames": {
           "Mary": 12,
           "Margaret": 11,
@@ -2610,8 +2612,9 @@
       },
       {
         "decade": 1920,
-        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
-        "confidence": "placeholder",
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1924",
         "firstNames": {
           "Margaret": 12,
           "Joan": 11,
@@ -2629,8 +2632,9 @@
       },
       {
         "decade": 1930,
-        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
-        "confidence": "placeholder",
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1934",
         "firstNames": {
           "Margaret": 12,
           "Joan": 11,
@@ -2648,8 +2652,9 @@
       },
       {
         "decade": 1940,
-        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
-        "confidence": "placeholder",
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1944",
         "firstNames": {
           "Margaret": 12,
           "Patricia": 11,
@@ -2667,8 +2672,9 @@
       },
       {
         "decade": 1950,
-        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
-        "confidence": "placeholder",
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1954",
         "firstNames": {
           "Susan": 12,
           "Linda": 11,
@@ -2686,20 +2692,30 @@
       },
       {
         "decade": 1960,
-        "source": "compiled from general knowledge, not read from a list; verify (SUCC-12 research)",
-        "confidence": "placeholder",
+        "source": "ONS, Top 100 baby names in England and Wales 1904 to 2024 (historicalnames2024.xlsx, Table_1 girls)",
+        "confidence": "verified",
+        "notes": "ONS single-year sample: 1964",
         "firstNames": {
-          "Susan": 11,
-          "Julie": 10,
-          "Karen": 9,
-          "Jacqueline": 8,
-          "Deborah": 7,
-          "Tracey": 6,
-          "Jane": 5,
-          "Helen": 4,
-          "Diane": 3,
-          "Sharon": 2,
-          "Alison": 1
+          "Susan": 20,
+          "Julie": 19,
+          "Karen": 18,
+          "Jacqueline": 17,
+          "Deborah": 16,
+          "Tracey": 15,
+          "Jane": 14,
+          "Helen": 13,
+          "Diane": 12,
+          "Sharon": 11,
+          "Alison": 10,
+          "Tracy": 9,
+          "Angela": 8,
+          "Sarah": 7,
+          "Caroline": 6,
+          "Amanda": 5,
+          "Sandra": 4,
+          "Linda": 3,
+          "Catherine": 2,
+          "Elizabeth": 1
         }
       }
     ]

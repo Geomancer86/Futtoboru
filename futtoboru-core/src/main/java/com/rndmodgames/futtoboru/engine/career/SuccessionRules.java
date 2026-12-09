@@ -58,6 +58,16 @@ public final class SuccessionRules {
         return TABLE.value("legacy-flat", kind + "." + part, country, year, 0);
     }
 
+    /** SUCC-11 (4.5): the old man's backing: {@code start}, {@code weekly}, {@code seasons}, {@code good-fame}, {@code bad-fame} */
+    public static double backing(String key, String country, int year) {
+        return TABLE.value("committee-backing", key, country, year, 0);
+    }
+
+    /** SUCC-11 (Q-10): the doctor's letter: {@code min-age} (the age the risk counts as high), {@code lead-months} */
+    public static double doctor(String key, String country, int year) {
+        return TABLE.value("doctor", key, country, year, 0);
+    }
+
     /** SUCC-08 (4.4): a fan-standing number: {@code honour}, {@code derby-win}, {@code derby-loss}, {@code year}, {@code band}, {@code ex-player-carry} */
     public static double fanStanding(String key, String country, int year) {
         return TABLE.value("fan-standing", key, country, year, 0);

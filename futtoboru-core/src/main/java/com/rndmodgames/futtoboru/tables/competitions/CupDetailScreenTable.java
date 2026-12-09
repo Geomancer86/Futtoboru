@@ -283,6 +283,7 @@ public class CupDetailScreenTable extends VisTable {
         if (selectedCup.getEditions() != null && !selectedCup.getEditions().isEmpty()) {
             contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("competitions_past_champions"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
             int completedCount = 0;
+            int abandonedCount = 0;
             for (CompetitionEdition edition : selectedCup.getEditions()) {
                 if (edition.getChampionsId() != null) {
                     completedCount++;
@@ -291,7 +292,9 @@ public class CupDetailScreenTable extends VisTable {
                     String seasonInfo = edition.getName() != null ? edition.getName() : LanguageModLoader.format("competitions_edition_n", completedCount);
                     String championName = champion != null ? champion.getName() : LanguageModLoader.getValue("unknown");
                     VisTable historyRow = new VisTable();
-                    historyRow.add(CompetitionUi.dim(seasonInfo)).width(UiTheme.size("col.label")).left();
+                    VisLabel seasonLabel = CompetitionUi.dim(seasonInfo);
+                    seasonLabel.setWrap(true); // POL-23b: "East of Scotland Charity Cup 1964-65" wraps in its column
+                    historyRow.add(seasonLabel).width(UiTheme.size("col.label")).left();
                     VisLabel champ = new WrapLabel(LanguageModLoader.format("competitions_champion", championName));
                     champ.setColor(UiTheme.color("state.winner"));
                     historyRow.add(champ).width(UiTheme.size("col.club")).left();
@@ -299,9 +302,15 @@ public class CupDetailScreenTable extends VisTable {
                         historyRow.add(new WrapLabel(LanguageModLoader.format("competitions_runner_up", runnerUp.getName()))).left();
                     }
                     contentTable.add(historyRow).padLeft(pad).padTop(tight).fill(false, false).row();
+                } else if (edition.isAbandoned()) { // ARG67-19: never finished, no champion
+                    abandonedCount++;
+                    VisTable historyRow = new VisTable();
+                    historyRow.add(CompetitionUi.dim(edition.getName() != null ? edition.getName() : "")).width(UiTheme.size("col.label")).left();
+                    historyRow.add(new WrapLabel(LanguageModLoader.format("cup_edition_not_completed", edition.getAbandonedNote()))).width(UiTheme.size("col.club")).left();
+                    contentTable.add(historyRow).padLeft(pad).padTop(tight).fill(false, false).row();
                 }
             }
-            if (completedCount == 0) {
+            if (completedCount == 0 && abandonedCount == 0) {
                 contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("cup_no_completed"))).padLeft(pad).row();
             }
         }

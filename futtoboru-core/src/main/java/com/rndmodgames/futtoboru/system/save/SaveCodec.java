@@ -94,9 +94,14 @@ public final class SaveCodec {
      * 13: every league, club and domestic competition carries its country ({@code country}, {@code countryId}); an
      * older save's objects without one get England's ({@link SaveMigrations#addCountries}), DC-02;
      * 14: persons have an optional {@code family} (spouse, children, siblings, the marriage letters' state); an older
-     * save's owner gets a seeded family backfilled on load ({@link #FAMILY_BACKFILL_BEFORE}), SUCC-05).
+     * save's owner gets a seeded family backfilled on load ({@link #FAMILY_BACKFILL_BEFORE}), SUCC-05;
+     * 15: the game holds the international tournament editions it plays ({@code game.tournaments}); an older save's
+     * edition under way on its day keeps the seeded model to its end ({@link #TOURNAMENT_STATE_BEFORE}), NAT-08).
      */
-    public static final int SAVE_VERSION = 14;
+    public static final int SAVE_VERSION = 15;
+
+    /** NAT-08: a save older than this version has no tournament state; an edition under way on its day stays seeded */
+    public static final int TOURNAMENT_STATE_BEFORE = 15;
 
     /** SUCC-05: a save older than this version gets its owner's family drawn on load (siblings; marriage, children) */
     public static final int FAMILY_BACKFILL_BEFORE = 14;
@@ -195,6 +200,27 @@ public final class SaveCodec {
      * @param saveName the name the player gave the save (shown in the load list)
      */
     public static void encodeTo(SaveGame game, String saveName, LocalDateTime savedAt, Writer out) {
+        prepare(game);
+        encodePreparedTo(game, saveName, savedAt, out, key -> { });
+    }
+
+    /** FIX-SAVE-HANG-a: the step keys {@link #encodePreparedTo} reports, in order (the progress bar's steps) */
+    public static List<String> encodeStepKeys() {
+        List<String> keys = new ArrayList<>();
+        keys.add("save_step_gathering");
+        keys.add("save_step_game");
+        for (Kind<?> kind : KINDS) {
+            keys.add("save_step_" + kind.table);
+        }
+        return keys;
+    }
+
+    /**
+     * FIX-SAVE-HANG-a: the first part of {@link #encodeTo}, the only one that changes the live game (the fill-ups and
+     * the pruning that make save -> load -> save identical). Run on the thread that owns the game (the render thread)
+     * before {@link #encodePreparedTo} goes to a worker, so a screen drawn meanwhile never sees a list change.
+     */
+    public static void prepare(SaveGame game) {
         // FIX-06: the same current-country fill-up the load does (PT-E01), so save -> load -> save is identical
         SaveDefaults.fillCurrentCountry(game.getAllPersons());
         // SAVE-02: old report letters, old replays and thinned attribute snapshots go, on the live game too
@@ -203,6 +229,15 @@ public final class SaveCodec {
         com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(game.getAllClubs(), game.getGameDate());
         // MGR-03b: the same latch and titles the load gives, so save -> load -> save is identical
         com.rndmodgames.futtoboru.engine.club.TopPost.ensure(game);
+    }
+
+    /**
+     * FIX-SAVE-HANG-a: the second part of {@link #encodeTo}, after {@link #prepare}: it reads the game, so it may run on
+     * a save worker while the world is frozen. {@code step} hears each of {@link #encodeStepKeys()} as it begins.
+     */
+    public static void encodePreparedTo(SaveGame game, String saveName, LocalDateTime savedAt, Writer out,
+            java.util.function.Consumer<String> step) {
+        step.accept("save_step_gathering");
         Writing w = collect(game);
         Json json = w.json;
 
@@ -226,10 +261,12 @@ public final class SaveCodec {
         json.writeArrayEnd();
         json.writeValue("savedAt", savedAt.withNano(0).toString());
         writeSummary(json, game, saveName);
+        step.accept("save_step_game");
         json.writeObjectStart("game");
         json.writeFields(game);
         json.writeObjectEnd();
         for (Kind<?> kind : KINDS) {
+            step.accept("save_step_" + kind.table);
             json.writeArrayStart(kind.table);
             for (Object o : w.tables.get(kind).values()) {
                 json.writeObjectStart();
@@ -632,6 +669,12 @@ public final class SaveCodec {
                 // save has its own (or none drawn yet), so the load stays idempotent
                 if (parsed.fileVersion < FAMILY_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.career.FamilyLife.backfill(loaded);
+                }
+                // NAT-08 (Q-8): a save from before saved tournaments (v14 or older) keeps the seeded model for an
+                // edition under way on its day; the next editions are played from their fixtures
+                if (parsed.fileVersion < TOURNAMENT_STATE_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.internationals.TournamentState.legacy(loaded,
+                            DatabaseLoader.getInstance().getGameData());
                 }
             }
             return result;

@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.screens;
 import static org.junit.jupiter.api.Assertions.fail;
 
 import java.lang.reflect.Field;
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.Comparator;
@@ -25,14 +26,20 @@ import com.badlogic.gdx.scenes.scene2d.ui.Label;
 import com.badlogic.gdx.utils.GdxNativesLoader;
 import com.kotcrab.vis.ui.VisUI;
 import com.rndmodgames.futtoboru.BaseTest;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.Season;
+import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
@@ -79,14 +86,30 @@ class World1965SweepTest {
     void englandAndArgentina1965Fit() throws Exception {
         ScreenSweepTest.loadBundle();
         List<String> findings = new ArrayList<>();
-        sweepCareer("1965-66", "england", "liverpool", List.of("england", "scotland"), findings);
-        sweepCareer("1965", "argentina", "boca-juniors", List.of("argentina"), findings);
+        sweepCareer("1965-66", "england", "liverpool", List.of("england", "scotland"), false, findings);
+        sweepCareer("1965", "argentina", "boca-juniors", List.of("argentina"), false, findings);
         if (!findings.isEmpty()) {
             fail(findings.size() + " finding(s):\n  " + String.join("\n  ", findings));
         }
     }
 
-    private void sweepCareer(String seasonId, String country, String club, List<String> countries,
+    /**
+     * POL-23b: the same careers a few weeks in (England past a cup round, Argentina a few rounds): the full-time panel
+     * of the latest, a cup and a substitutes match, the cup pages and draw, the table, the fixtures, the inbox and the
+     * player pages with a season's stats.
+     */
+    @Test
+    void englandAndArgentinaMidSeasonFit() throws Exception {
+        ScreenSweepTest.loadBundle();
+        List<String> findings = new ArrayList<>();
+        sweepCareer("1965-66", "england", "liverpool", List.of("england", "scotland"), true, findings);
+        sweepCareer("1965", "argentina", "boca-juniors", List.of("argentina"), true, findings);
+        if (!findings.isEmpty()) {
+            fail(findings.size() + " finding(s):\n  " + String.join("\n  ", findings));
+        }
+    }
+
+    private void sweepCareer(String seasonId, String country, String club, List<String> countries, boolean midSeason,
             List<String> findings) throws Exception {
         DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
@@ -129,10 +152,117 @@ class World1965SweepTest {
                 .profession(db.getProfessionByDataId(Profession.MANAGER)).club(db.getClubByDataId(club))
                 .ecsEngine(false).seed(SEED));
         app.getSession().navigation().reset();
+        if (midSeason) {
+            playForward(app, game);
+        }
         addLongLetter(game);
         for (float[] size : SIZES) {
-            sweep(app, game, seasonId, size, findings);
+            sweep(app, game, seasonId + (midSeason ? " mid-season" : ""), size, midSeason, findings);
         }
+    }
+
+    /** the Continue button day by day (letters read, the club's match played from its preview) until a few weeks in */
+    private static void playForward(Futtoboru app, SaveGame game) {
+        FuttoboruGameEngine engine = app.getGameEngine();
+        LocalDate stop = game.getGameDate().toLocalDate().plusMonths(8);
+        int days = 0;
+        while (days < 400 && game.getCurrentClub() != null && game.getGameDate().toLocalDate().isBefore(stop)
+                && !(days > 20 && played(game, Match.LEAGUE_MATCH) >= 6
+                        && (game.getAllCups().isEmpty() || played(game, Match.CUP_MATCH) >= 1))) {
+            LocalDateTime before = game.getGameDate();
+            for (int press = 0; press < 8; press++) {
+                for (Message m : game.getAllMessages()) {
+                    if (m != null && Boolean.TRUE.equals(m.getIsMandatory()) && !Boolean.TRUE.equals(m.getIsRead())) {
+                        m.setIsRead(true);
+                        m.setIsMandatory(false);
+                    }
+                }
+                if (engine.getNextGameAction() == FuttoboruGameEngine.MATCH_PREVIEW_ACTION) {
+                    engine.playMatchAndContinue();
+                } else {
+                    engine.continueGame();
+                }
+                if (game.getGameDate().isAfter(before)) {
+                    break;
+                }
+            }
+            days++;
+        }
+    }
+
+    private static int played(SaveGame game, int type) {
+        int n = 0;
+        for (Match m : game.getCurrentClub().getPlayedMatches()) {
+            if (m.getMatchType() != null && m.getMatchType() == type) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /** the full-time panels, cup pages and player pages of a game some weeks in */
+    private static List<ScreenSweepTest.Target> midTargets(SaveGame game) {
+        List<ScreenSweepTest.Target> out = new ArrayList<>();
+        Club club = game.getCurrentClub();
+        out.add(new ScreenSweepTest.Target("mid result latest", MainMenuManager::showLatestMatchResult,
+                GameScreenId.MATCH_RESULT));
+        Match latestLeague = null;
+        Match latestCup = null;
+        for (Match m : club.getPlayedMatches()) {
+            if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH) {
+                latestLeague = m;
+            } else if (m.getMatchType() != null && m.getMatchType() == Match.CUP_MATCH) {
+                latestCup = m;
+            }
+        }
+        Match subs = null;
+        for (Club c : game.getAllClubs()) {
+            for (Match m : c.getPlayedMatches()) {
+                if (m.getSubstitutions() != null && !m.getSubstitutions().isEmpty() && (subs == null || c == club)) {
+                    subs = m;
+                }
+            }
+        }
+        for (Object[] pair : new Object[][] { { "league", latestLeague }, { "cup", latestCup }, { "subs", subs } }) {
+            Match m = (Match) pair[1];
+            if (m != null) {
+                out.add(new ScreenSweepTest.Target("mid result " + pair[0] + " match", mm -> mm.showMatchResult(m),
+                        GameScreenId.MATCH_RESULT));
+            }
+        }
+        for (Competition cup : game.getAllCups()) {
+            out.add(new ScreenSweepTest.Target("mid cup " + cup.getName(), m -> {
+                m.setSelectedCup(cup);
+                m.setActiveMainScreen(GameScreenId.CUP_DETAIL);
+            }, GameScreenId.CUP_DETAIL));
+            out.add(new ScreenSweepTest.Target("mid cup playoffs " + cup.getName(), m -> {
+                m.setSelectedCup(cup);
+                m.setActiveMainScreen(GameScreenId.CUP_PLAYOFFS);
+            }, GameScreenId.CUP_PLAYOFFS));
+        }
+        // the players who scored (a season's stats on the page), else the first three
+        Set<Long> scorers = new LinkedHashSet<>();
+        for (Match m : club.getPlayedMatches()) {
+            scorers.addAll(club.getId().equals(m.getHomeClubId()) ? m.getHomeScorerIds() : m.getAwayScorerIds());
+        }
+        List<Player> pick = new ArrayList<>();
+        for (Player p : club.getPlayers()) {
+            if (pick.size() < 3 && p.getPerson() != null && scorers.contains(p.getPerson().getId())) {
+                pick.add(p);
+            }
+        }
+        for (Player p : club.getPlayers()) {
+            if (pick.size() < 3 && !pick.contains(p)) {
+                pick.add(p);
+            }
+        }
+        for (Player p : pick) {
+            out.add(new ScreenSweepTest.Target("mid player " + p.getPerson().getLastname(), m -> {
+                m.setSelectedPlayer(p);
+                m.setActiveMainScreen(GameScreenId.PLAYER_DETAIL);
+            }, GameScreenId.PLAYER_DETAIL));
+        }
+        return out;
     }
 
     private static void addLongLetter(SaveGame game) {
@@ -151,7 +281,8 @@ class World1965SweepTest {
         game.getAllMessages().add(m);
     }
 
-    private void sweep(Futtoboru app, SaveGame game, String seasonId, float[] size, List<String> findings) {
+    private void sweep(Futtoboru app, SaveGame game, String seasonId, float[] size, boolean mid,
+            List<String> findings) {
         int width = (int) size[2];
         int height = (int) size[3];
         String config = seasonId + " " + width + "x" + height;
@@ -168,8 +299,16 @@ class World1965SweepTest {
             }
             screen.render(1 / 60f);
             List<ScreenSweepTest.Target> targets = new ArrayList<>(ScreenSweepTest.targets(game));
-            if (game.getAllCups().isEmpty()) { // a start with no cup yet (Argentina 1965) has no draw to open
-                targets.removeIf(t -> t.name().equals("CUP_DRAW"));
+            if (mid) {
+                targets.addAll(midTargets(game));
+            }
+            if (game.getAllCups().isEmpty()) { // POL-23b: the cup screens opened with no cup show an empty state
+                for (GameScreenId id : List.of(GameScreenId.CUP_DETAIL, GameScreenId.CUP_PLAYOFFS, GameScreenId.CUP_DRAW)) {
+                    targets.add(new ScreenSweepTest.Target("no cup " + id, m -> {
+                        m.setSelectedCup(null);
+                        m.setActiveMainScreen(id);
+                    }, id));
+                }
             }
             for (League league : leaguesBySize(game)) {
                 targets.add(new ScreenSweepTest.Target("league " + league.getName(), m -> {

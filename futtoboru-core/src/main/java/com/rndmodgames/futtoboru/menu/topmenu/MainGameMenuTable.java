@@ -78,6 +78,7 @@ public class MainGameMenuTable extends VisTable {
     /** DESK-01d: match day in one press: the match is played, the day goes on and the result is told by the ticker */
     VisTextButton playAndContinueButton = new VisTextButton(LanguageModLoader.getValue("play_match_and_continue"));
     VisTextButton drawButton = new VisTextButton(LanguageModLoader.getValue("mandatory_draw"));  // Mandatory draw button
+    private boolean drawButtonWired;
     /** FIX-SUCCESSION-CHOICE: opens the full-screen succession choice (or the career summary) */
     VisTextButton successionButton = new VisTextButton(LanguageModLoader.getValue("succession_topbar_button"));
     /** UX-01: returns to the page Back left (Alt+Right, the mouse's forward button) */
@@ -518,7 +519,7 @@ public class MainGameMenuTable extends VisTable {
 
     /** U-20h: true while a day is processed (the screen is not rebuilt meanwhile) */
     public boolean isBusy() {
-        return busy.busy() || autoAdvancing;
+        return busy.busy() || autoAdvancing || com.rndmodgames.futtoboru.system.save.SaveJob.worldFrozen();
     }
     
     /** Options select box entries, in the order they are listed (U-04d). */
@@ -722,23 +723,18 @@ public class MainGameMenuTable extends VisTable {
             // Button text: "INBOX -> DRAW"
             drawButton.setDisabled(false);  // Enable button
             
-            // Set up draw button listener if not already set
-            // Q-01: the capture listeners (a Button always has its ClickListener in getListeners(), so the old
-            // getListeners().size == 0 check never added this one and the button did nothing)
-            if (drawButton.getCaptureListeners().size == 0) {
-                drawButton.addCaptureListener(new InputListener() {
+            // Q-01: one ChangeListener (the screen harness's assertButtonsListen sees it; the old capture listener
+            // worked but looked unwired); added once
+            if (!drawButtonWired) {
+                drawButtonWired = true;
+                drawButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                     @Override
-                    public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                        return true;
-                    }
-                    
-                    @Override
-                    public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
+                    public void changed(ChangeEvent event, Actor actor) {
                         openMandatoryDraw();
                     }
                 });
             }
-            
+
             setActions(drawButton, drawButton);
             
             break;
@@ -1150,7 +1146,7 @@ public class MainGameMenuTable extends VisTable {
      * @return true when an action was started
      */
     public boolean pressPrimary() {
-        if (busy.busy() || autoAdvancing) {
+        if (isBusy()) {
             return false;
         }
         if (contains(continueGameButton)) {
@@ -1380,6 +1376,12 @@ public class MainGameMenuTable extends VisTable {
         Timer.schedule(new Timer.Task() {
             @Override
             public void run() {
+                if (com.rndmodgames.futtoboru.system.save.SaveJob.worldFrozen()) {
+                    // FIX-SAVE-HANG-a: an autosave of the day before is still being written; the day waits for it
+                    // while the window draws the save's progress (the engine would block the render thread)
+                    continueGame(player, afterDay);
+                    return;
+                }
                 FuttoboruGameEngine engine = ((Futtoboru) game).getGameEngine();
                 FuttoboruGameEngine.DayAdvance day;
                 try {
@@ -1433,6 +1435,9 @@ public class MainGameMenuTable extends VisTable {
 
     /** PT1-13: accepts the press and raises the input shield; false while a press is already being processed. */
     private boolean beginBusy() {
+        if (com.rndmodgames.futtoboru.system.save.SaveJob.worldFrozen()) {
+            return false; // FIX-SAVE-HANG-a: nothing changes the game while a save is written
+        }
         if (!busy.begin(com.badlogic.gdx.utils.TimeUtils.millis())) {
             return false;
         }
@@ -1451,6 +1456,8 @@ public class MainGameMenuTable extends VisTable {
     public void act(float delta) {
         super.act(delta);
         busy.poll();
+        // FIX-SAVE-HANG-a: an autosave the day started shows its progress while the world waits for it
+        com.rndmodgames.futtoboru.ui.SaveProgressOverlay.showRunning(getStage());
         boolean show = busy.indicatorShown(com.badlogic.gdx.utils.TimeUtils.millis());
         if (processingBusyBar.isVisible() != show) {
             processingBusyBar.setVisible(show);
@@ -1608,6 +1615,8 @@ public class MainGameMenuTable extends VisTable {
             openLetter(stop.letter());
         } else if (stop.kind() == AutoAdvanceStop.Kind.MATCH_DAY) {
             matchPreview();
+        } else if (stop.kind() == AutoAdvanceStop.Kind.SHEET_UNPICKED) {
+            mainMenuManager.openTeamSheet(); // POL-26b
         } else if (stop.kind() == AutoAdvanceStop.Kind.DRAW || stop.kind() == AutoAdvanceStop.Kind.SUCCESSION) {
             pressPrimary();
         }
@@ -1632,6 +1641,7 @@ public class MainGameMenuTable extends VisTable {
             int next = ((Futtoboru) game).getGameEngine().getNextGameAction();
             over = shownStop.kind() == AutoAdvanceStop.Kind.DRAW ? next != FuttoboruGameEngine.DRAW_ACTION
                     : shownStop.kind() == AutoAdvanceStop.Kind.SUCCESSION ? next != FuttoboruGameEngine.SUCCESSION_ACTION
+                    : shownStop.kind() == AutoAdvanceStop.Kind.SHEET_UNPICKED ? next != FuttoboruGameEngine.CONTINUE_GAME_ACTION
                     : shownStop.kind() == AutoAdvanceStop.Kind.MATCH_DAY && next == FuttoboruGameEngine.CONTINUE_GAME_ACTION;
         }
         if (over) {
@@ -1650,8 +1660,9 @@ public class MainGameMenuTable extends VisTable {
         failsafeTask = new Timer.Task() {
             @Override
             public void run() {
-                if (busy.working()) {
-                    startFailsafeTimer(); // PT1-13: the worker is still playing the matches; the window is alive
+                if (busy.working() || com.rndmodgames.futtoboru.system.save.SaveJob.worldFrozen()) {
+                    // PT1-13: the worker is still playing the matches (or writing a save); the window is alive
+                    startFailsafeTimer();
                 } else if (busy.busy()) {
                     Log.error(Log.UI_MENU, "MainGameMenuTable", "FAIL-SAFE TRIGGERED: Processing took too long (" + PROCESSING_FAILSAFE_TIMEOUT_MS + "ms). Resetting state.");
                     Gdx.app.postRunnable(() -> resetProcessingState("Fail-safe timeout"));

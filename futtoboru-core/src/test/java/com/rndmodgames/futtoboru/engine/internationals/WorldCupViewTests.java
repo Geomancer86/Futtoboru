@@ -16,8 +16,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
 /** H-14c: the World Cup screen's data never shows the future: fixtures before, played games mid-way, a bracket after. */
 class WorldCupViewTests extends BaseTest {
 
-    private static WorldCup1966.Result cup() {
-        return WorldCup1966.play(GameData.loadDefault(), 1966L);
+    private static Tournament.Result cup() {
+        return Tournament.play(GameData.loadDefault(), 1966L);
     }
 
     @Test
@@ -43,7 +43,7 @@ class WorldCupViewTests extends BaseTest {
         assertTrue(v.started());
         int played = 0;
         for (WorldCupView.Group g : v.groups()) {
-            int rows = g.table().stream().mapToInt(WorldCup1966.Row::played).sum();
+            int rows = g.table().stream().mapToInt(Tournament.Row::played).sum();
             long lines = g.lines().stream().filter(WorldCupView.Line::played).count();
             assertEquals(lines * 2, rows);
             for (WorldCupView.Line l : g.lines()) {
@@ -57,7 +57,7 @@ class WorldCupViewTests extends BaseTest {
 
     @Test
     void afterTheFinalTheBracketIsComplete() {
-        WorldCup1966.Result r = cup();
+        Tournament.Result r = cup();
         WorldCupView v = WorldCupView.of(r, LocalDate.of(1966, 8, 15));
         assertEquals(r.winner(), v.winner());
         assertEquals(r.runnerUp(), v.runnerUp());
@@ -73,7 +73,7 @@ class WorldCupViewTests extends BaseTest {
 
     @Test
     void offeredOnlyNearTheTournamentYear() {
-        WorldCup1966.Result r = cup();
+        Tournament.Result r = cup();
         assertTrue(WorldCupView.offered(r, LocalDate.of(1965, 8, 14)));
         assertFalse(WorldCupView.offered(r, LocalDate.of(1888, 9, 1)));
     }

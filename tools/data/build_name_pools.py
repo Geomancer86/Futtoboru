@@ -135,9 +135,14 @@ def female_rows(table: dict) -> list:
         a = min(listed, key=lambda k: (abs(k - d), k))
         names = listed[a]
         # nobody read a published list: the table's `source` is only the list to verify against (SUCC-12 research)
+        weights_ = {n: len(names) - i for i, n in enumerate(names)}
+        got = table.get("sourced", {}).get(str(d))
+        if got and a == d:  # NAMESF-DATA: checked against a published list; the row's note says which sample
+            rows.append({"decade": d, "source": got["source"], "confidence": "verified", "notes": got["note"],
+                         "firstNames": weights_})
+            continue
         rows.append({"decade": d, "source": FEMALE_SOURCE if a == d else f"{FEMALE_SOURCE}; the {a}s list stands in",
-                     "confidence": "placeholder",
-                     "firstNames": {n: len(names) - i for i, n in enumerate(names)}})
+                     "confidence": "placeholder", "firstNames": weights_})
     return rows
 
 

@@ -1,0 +1,18 @@
+{
+  "id": "throw_in_long",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TAC66-12 (TACTICS_MODERN.md 1): the throw-ins routine `long`: near goal (35 m) the side's best thrower within 30 m throws it long into the goalmouth, where the best header and jumper stand; elsewhere as throw_in. How far it carries is his throwIns.",
+  "when": {"restart": "THROW_IN", "side": "for", "routine": "long"},
+  "taker": {"rating": "throwIns", "pool": ["BACK", "HALF", "FORWARD"], "nearM": 30},
+  "positions": {"near-post": [6.0, 6.0], "far-post": [8.0, -2.0]},
+  "assign": {"near-post": "best:heading", "far-post": "best:jumping"},
+  "taker_tree": {"sel": [
+    {"seq": [{"cond": "zone:near"}, {"act": "throwTo:near-post"}]},
+    {"act": "take:throwIn"}
+  ]},
+  "others_tree": {"sel": [
+    {"seq": [{"cond": "zone:near"}, {"act": "holdPosition"}]},
+    {"act": "holdShape"}
+  ]}
+}
