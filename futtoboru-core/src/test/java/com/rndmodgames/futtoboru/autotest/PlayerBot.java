@@ -358,6 +358,10 @@ public final class PlayerBot {
             // LP-02: what a "Continue to next event" run started now would not run past
             stopBaseline = engine().attentionSnapshot();
             engine().continueGame();
+            // FIX-SAVE-RACE (D31): an autosave started by the day reads the game on the save worker; the player sees
+            // the save overlay (every press taken) until it is written, so the bot does nothing meanwhile either
+            com.rndmodgames.futtoboru.system.save.SaveJob.awaitIdle(
+                    com.rndmodgames.futtoboru.system.save.SaveJob.DAY_WAIT_MILLIS);
             if (!game().getGameDate().equals(before)) {
                 return fitBefore;
             }

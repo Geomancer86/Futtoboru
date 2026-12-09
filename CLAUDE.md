@@ -45,6 +45,11 @@ Game data lives in `futtoboru-core/src/main/resources/gamedata/` (JSON packs, se
    international calendar as data for every country (qualifiers, continental championships, cups, friendlies, tours, by their
    period names: the Jules Rimet Cup, the Campeonato Sudamericano), call-ups from all clubs, and a national-team job (squad,
    scouting, staff, the authority's budget, matches on ECS). No tournament or year in Java (D80).
+13. **D89 (producer 2026-12-09): authority politics** for every authority from dated data (design in
+   `futtoboru-private/argentina/timeline.html` §7, then AUTHORITY_POLITICS.md): elections, blocs and lobbying, a chosen
+   vision with measurable aims, advisors with an alignment, corruption as risky fiction with a clean path that also wins.
+   Modern office-holders are generated; no living person is named or tied to corruption. Argentine research runs
+   chronologically from 1967 (1978 and 1986 starts next).
 If an item is not in the plan, it waits. A lane that finds a bug in its area fixes it in the same branch (D31).
 
 ## Tests: the whole rule (D40; one statement, BUILD.md "The gate" says the same)

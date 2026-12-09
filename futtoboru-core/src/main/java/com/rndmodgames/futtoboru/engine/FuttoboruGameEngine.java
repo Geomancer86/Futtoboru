@@ -1635,10 +1635,6 @@ public class FuttoboruGameEngine {
             }
         });
 
-        // U-06 / D18: autosave on the 1st of a month and on a season rollover day (never blocks; errors logged)
-        step("autosave", () -> autosave.afterDay(gameInstance.getCurrentGame(),
-                authorityManager != null ? authorityManager.getSeasonRollovers() : 0));
-
         /**
          * Update UI
          * NOTE: this will be null on Unit Tests
@@ -1649,6 +1645,12 @@ public class FuttoboruGameEngine {
         } else {
             Log.warn(Log.ENGINE_GAME, "FuttoboruGameEngine", "WARNING: mainMenuManager is null, UI not updated");
         }
+
+        // U-06 / D18: autosave on the 1st of a month and on a season rollover day (never blocks; errors logged).
+        // FIX-SAVE-RACE (D31): the day's last step, after the screens' refresh: the save worker reads the game from
+        // here on, so nothing of the day may change it after this (the next press waits, SaveJob.awaitIdle)
+        step("autosave", () -> autosave.afterDay(gameInstance.getCurrentGame(),
+                authorityManager != null ? authorityManager.getSeasonRollovers() : 0));
         
         Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "continueGame() completed. New date: " + gameInstance.getCurrentGame().getGameDate());
     }
