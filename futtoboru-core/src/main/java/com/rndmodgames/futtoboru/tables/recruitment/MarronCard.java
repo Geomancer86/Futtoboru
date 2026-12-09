@@ -37,6 +37,8 @@ import com.rndmodgames.localization.LanguageModLoader;
 public final class MarronCard {
 
     static final int SHOWN_CASES = 3;
+    /** the columns of the grid: name, word, stars (the buttons sit under in their own row) */
+    private static final int COLS = 3;
     /** the last answer of a button (shown on the card; not saved) */
     private static String lastResult;
 
@@ -58,16 +60,17 @@ public final class MarronCard {
         t.setName("marron-card");
         VisLabel title = new WrapLabel(titleOf(club));
         title.setColor(UiTheme.color("text.heading"));
-        t.add(title).left().colspan(5).row();
+        title.setWrap(true);
+        t.add(title).left().colspan(COLS).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         String body = Amateurism.bodyName(save, club);
         if (open) {
             VisLabel why = muted(LanguageModLoader.format("marron_card_why", body != null ? body : "",
                     money(AmateurismoMarron.MONEY_PENCE), money(AmateurismoMarron.JOB_PENCE)));
             why.setName("marron-why");
-            t.add(why).left().colspan(5).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+            t.add(why).left().colspan(COLS).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             List<AmateurismoMarron.Target> targets = AmateurismoMarron.targets(save, club, day);
             if (targets.isEmpty()) {
-                t.add(muted(text("marron_card_none"))).left().colspan(5).row();
+                t.add(muted(text("marron_card_none"))).left().colspan(COLS).row();
             }
             for (int i = 0; i < Math.min(AmateurismoMarron.LISTED, targets.size()); i++) {
                 row(t, save, club, targets.get(i), today, root, refresh);
@@ -78,12 +81,12 @@ public final class MarronCard {
             VisLabel r = new WrapLabel(lastResult);
             r.setColor(UiTheme.color("accent"));
             r.setName("marron-result");
-            t.add(r).left().colspan(5).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+            t.add(r).left().colspan(COLS).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         for (int i = 0; i < Math.min(SHOWN_CASES, mine.size()); i++) {
             String line = caseLine(save, club, mine.get(i));
             if (line != null) {
-                t.add(muted(line)).left().colspan(5).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+                t.add(muted(line)).left().colspan(COLS).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             }
         }
         return t;
@@ -101,8 +104,11 @@ public final class MarronCard {
         String word = LanguageModLoader.getValue(Perception.bandKey(r));
         t.add(new WrapLabel(word)).left().width(UiTheme.size("col.number"));
         t.add(PerceptionCard.starsWithWord(word, PerceptionStars.of(r))).left();
-        t.add(button(save, club, target, UnderTheTable.MONEY, today, root, refresh)).left();
-        t.add(button(save, club, target, UnderTheTable.JOB, today, root, refresh)).left().row();
+        t.row();
+        VisTable choices = new VisTable(true);
+        choices.add(button(save, club, target, UnderTheTable.MONEY, today, root, refresh)).left();
+        choices.add(button(save, club, target, UnderTheTable.JOB, today, root, refresh)).left();
+        t.add(choices).left().colspan(COLS).padBottom(UiTheme.space("xs")).row();
     }
 
     private static VisTextButton button(SaveGame save, Club club, AmateurismoMarron.Target target, String kind,
@@ -147,7 +153,7 @@ public final class MarronCard {
         line.setWrap(true);
         line.setName("marron-coach");
         line.setColor(UiTheme.color("text.muted"));
-        t.add(line).left().colspan(2).width(UiTheme.size("col.club"));
+        t.add(line).left().width(UiTheme.size("col.club"));
         t.add(new WrapLabel(riskWord)).left().width(UiTheme.size("col.number"));
         t.add(PerceptionCard.starsWithWord(riskWord, HiddenCoach.riskStars())).left();
         VisTextButton b = new VisTextButton(LanguageModLoader.format("mgr12_coach_engage", money(HiddenCoach.COST_PENCE)));
@@ -167,7 +173,8 @@ public final class MarronCard {
                 refresh.run();
             }
         });
-        t.add(b).left().row();
+        t.row();
+        t.add(b).left().colspan(COLS).row();
     }
 
     /** @return the line of one case of the club: a lure under way or settled, a keep paid, an inquiry's verdict */
