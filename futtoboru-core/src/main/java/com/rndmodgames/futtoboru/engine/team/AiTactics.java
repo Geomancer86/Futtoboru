@@ -17,6 +17,7 @@ import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.report.TacticLedger;
 import com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager;
+import com.rndmodgames.futtoboru.engine.tactics.AiLeanings;
 import com.rndmodgames.futtoboru.engine.tactics.ClubIdentities;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCompiler;
@@ -249,6 +250,12 @@ public final class AiTactics {
         boolean shortSide = fit.size() < TeamShape.SLOTS;
         double margin = shortSide ? TeamSelector.USUAL_SHAPE_MARGIN : RESHAPE_MARGIN;
         String country = countryOf(club);
+        // TAC66-16: a sourced side's printed shape (dated, modern sheet only) is its base shape while the era plays it
+        AiLeanings.Identity modernIdentity = AiModern.identity(club, when, season, country);
+        if (modernIdentity != null && modernIdentity.shape() != null
+                && reshapeCandidate(modernIdentity.shape(), season, country)) {
+            base.setShape(modernIdentity.shape());
+        }
         // TAC65-04: the identity's shape is kept only while the era plays it (a 2-3-5 identity on a 1965 sheet
         // reshapes into the era's shapes; a W-M identity is a holdover and stays)
         boolean keepBase = baseKept(base.getShape(), season, country);
@@ -285,6 +292,8 @@ public final class AiTactics {
         Tactic played = base.copy();
         played.setShape(bestShape);
         played.setId(variantId(bestShape, identity));
+        // TAC66-16: the sourced identity's steps first, then the manager trait's leanings (modern sheet only)
+        modernIdentity = AiModern.settings(club, played, when, season, country);
         if (shortSide && played.getStep("backs") == null) {
             played.setStep("backs", "stayHome");
         }
@@ -299,8 +308,10 @@ public final class AiTactics {
         if (best == null) {
             best = new TeamSheet(club.getId(), bestShape, played.legacyStyle());
         }
+        AiModern.roles(played, best, squad, season, country); // TAC66-16: a role only where a man's skills fit
         best.applyTactic(played);
         best.setClubId(club.getId());
+        AiModern.marker(game, club, opponent, modernIdentity, best, squad, season, country); // TAC66-16
         return new Choice(best, played.getId(), newPassing, counter);
     }
 

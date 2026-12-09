@@ -2048,7 +2048,8 @@ public class GameData {
                 continue; // E-19d tick profiles (TickProfiles), B-06H brains (BrainProfiles) and trees (BtLibrary); validate.py
             }
             if (f.equals("tactics/options.json") || f.equals("tactics/presets.json")
-                    || f.equals("tactics/identities.json")) {
+                    || f.equals("tactics/identities.json") || f.equals("tactics/leanings.json")
+                    || f.equals("tactics/modern_identities.json")) {
                 continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities); validate.py
             }
             if (f.equals("youth/intake.json")) {

@@ -5035,6 +5035,111 @@ def check_tactics_identities(data, where: str, rep: Report, refs: list, options:
                 rep.error(w, f"`{sid}`: unknown step `{step}`")
 
 
+def _tactic_step_ids(pdir: Path):
+    """TAC66-16: setting id -> its step ids, from the pack's tactics/options.json (empty when not there)."""
+    f = pdir / "tactics" / "options.json"
+    steps = {}
+    if f.exists():
+        for s in json.loads(f.read_text(encoding="utf-8")).get("settings") or []:
+            if isinstance(s, dict) and isinstance(s.get("id"), str):
+                steps[s["id"]] = {p.get("id") for p in s.get("steps") or [] if isinstance(p, dict)}
+    return steps
+
+
+def check_tactics_leanings(data, where: str, rep: Report, pdir: Path):
+    """TAC66-16 (D84 Q-6): tactics/leanings.json, an AI club's lean per manager trait, role skills and the marker margin.
+    Same reading as engine/tactics/AiLeanings.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("version", "confidence", "notes", "traits", "roles", "marker"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    steps = _tactic_step_ids(pdir)
+    traits = data.get("traits")
+    if not isinstance(traits, dict) or not traits:
+        rep.error(where, "`traits` must be a non-empty object (trait -> leans)")
+        traits = {}
+    for trait, t in traits.items():
+        w = f"{where}.traits.{trait}"
+        if not isinstance(t, dict):
+            rep.error(w, "expected an object")
+            continue
+        md = t.get("markDanger", 0)
+        if not isinstance(md, (int, float)) or not 0 <= md <= 1:
+            rep.error(w, "`markDanger` must be a number 0-1")
+        for i, lean in enumerate(t.get("settings") or []):
+            lw = f"{w}.settings[{i}]"
+            if not isinstance(lean, dict):
+                rep.error(lw, "expected an object")
+                continue
+            sid, step = lean.get("setting"), lean.get("step")
+            if steps and (sid not in steps or step not in steps[sid]):
+                rep.error(lw, f"`{sid}:{step}` is not a step of tactics/options.json")
+            wt = lean.get("weight")
+            if not isinstance(wt, (int, float)) or not 0 <= wt <= 1:
+                rep.error(lw, "`weight` must be a number 0-1")
+    for i, r in enumerate(data.get("roles") or []):
+        rw = f"{where}.roles[{i}]"
+        if not isinstance(r, dict) or not isinstance(r.get("role"), str) or not r.get("skills")                 or not isinstance(r.get("min"), (int, float)):
+            rep.error(rw, "a role rule needs `role`, `skills` and a number `min`")
+    marker = data.get("marker")
+    if not isinstance(marker, dict) or not isinstance(marker.get("clearMargin"), (int, float)):
+        rep.error(where, "`marker.clearMargin` must be a number")
+
+
+def check_tactics_modern_identities(data, where: str, rep: Report, pdir: Path):
+    """TAC66-16 (D84 Q-6): tactics/modern_identities.json, dated sourced identities of famous sides (engine.team.AiModern)."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    for k in data:
+        if k not in ("version", "confidence", "notes", "rows"):
+            rep.error(where, f"unknown field `{k}`")
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    steps = _tactic_step_ids(pdir)
+    rows = data.get("rows")
+    if not isinstance(rows, list) or not rows:
+        rep.error(where, "`rows` must be a non-empty list")
+        return
+    for i, c in enumerate(rows):
+        w = f"{where}.rows[{i}]"
+        if not isinstance(c, dict) or not isinstance(c.get("club"), str):
+            rep.error(w, "a row needs a `club` id")
+            continue
+        for k in c:
+            if k not in ("club", "from", "until", "shape", "settings", "markDanger", "source"):
+                rep.error(w, f"unknown field `{k}`")
+        for k in ("from", "until"):
+            if not isinstance(c.get(k), str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c[k]):
+                rep.error(w, f"`{k}` must be a day YYYY-MM-DD")
+        if isinstance(c.get("from"), str) and isinstance(c.get("until"), str) and c["until"] < c["from"]:
+            rep.error(w, "`until` is before `from`")
+        if "shape" in c and c["shape"] not in TACTIC_SHAPES:
+            rep.error(w, f"`shape` must be one of {TACTIC_SHAPES}")
+        src = c.get("source")
+        if not isinstance(src, dict) or src.get("tag") not in TACTIC_SOURCE_TAGS                 or not isinstance(src.get("ref"), str) or not src["ref"].strip():
+            rep.error(w, "`source` must be {tag: H|M|L, ref: text}: a row without a source is not kept")
+        settings = c.get("settings")
+        if not isinstance(settings, dict):
+            rep.error(w, "`settings` must be an object (may be empty)")
+            continue
+        for sid, step in settings.items():
+            if sid == "shape":
+                rep.error(w, "the shape goes in `shape`, not in `settings`")
+            elif steps and (sid not in steps or step not in steps[sid]):
+                rep.error(w, f"`{sid}:{step}` is not a step of tactics/options.json")
+        if not settings and "shape" not in c and not c.get("markDanger"):
+            rep.error(w, "a row must set a shape, a step or markDanger")
+
+
 def tactic_era_seasons(root: Path | None):
     """TAC-13: era event id -> the season start year its `effective` date falls in (July onwards: that year), read from
     the core pack's era/events.json; None when the file is not there."""
@@ -6110,8 +6215,13 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                         except json.JSONDecodeError:
                             options = None
                     check_tactics_presets(data, where, rep, options, root)
+                elif f == "tactics/leanings.json":
+                    check_tactics_leanings(data, where, rep, pdir)
+                elif f == "tactics/modern_identities.json":
+                    check_tactics_modern_identities(data, where, rep, pdir)
                 else:
-                    rep.error(where, "unknown tactics file (options.json, presets.json, identities.json, roles.json)")
+                    rep.error(where, "unknown tactics file (options.json, presets.json, identities.json, roles.json, "
+                                     "leanings.json, modern_identities.json)")
                 continue
             if parts[0] == "youth":
                 if f == "youth/intake.json":

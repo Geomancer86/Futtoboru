@@ -1,0 +1,192 @@
+package com.rndmodgames.futtoboru.engine.team;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNull;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.time.LocalDateTime;
+import java.util.List;
+
+import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.futtoboru.data.BoardBook;
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.engine.tactics.AiLeanings;
+import com.rndmodgames.futtoboru.engine.tactics.ClubIdentities;
+
+/**
+ * TAC66-16 (D84 Q-6): the AI picks modern instructions by sourced identity first, then manager trait; roles only where
+ * skills fit; a named marker on the danger man; 1888-era sheets untouched.
+ */
+class AiModernTests {
+
+    private static final LocalDateTime D1968 = LocalDateTime.of(1968, 3, 10, 15, 0);
+    private static final LocalDateTime D1966 = LocalDateTime.of(1966, 3, 10, 15, 0);
+    private static final LocalDateTime D1971 = LocalDateTime.of(1971, 3, 10, 15, 0);
+    private static final LocalDateTime D1890 = LocalDateTime.of(1890, 10, 4, 15, 0);
+
+    private static Tactic played(Club club, Club opponent, LocalDateTime day) {
+        AiTactics.ensure(club, day, ClubIdentities.loadDefault());
+        AiTactics.Choice c = AiTactics.choose(null, club, opponent, day, TeamSheets.available(club), null, null);
+        assertNotNull(c);
+        return c.sheet().getTactic() != null ? c.sheet().getTactic() : Tactic.fromLegacy("x", c.sheet().getShape(),
+                c.sheet().getStyle(), day);
+    }
+
+    @Test
+    void aSourcedIdentityPicksItsInstructionsInItsYearsAndNotOutside() {
+        Club estudiantes = club(1, "estudiantes-la-plata", "argentina", null);
+        Tactic in = played(estudiantes, null, D1968);
+        assertEquals("offsideTrap", in.getStep("backs"));
+        assertEquals("freeKickSpecialist", in.getStep("setPieces"));
+        assertEquals("combined", in.getStep("defence"));
+
+        for (LocalDateTime out : List.of(D1966, D1971)) {
+            Tactic t = played(club(2, "estudiantes-la-plata", "argentina", null), null, out);
+            assertNull(t.getStep("backs"), out.toString());
+            assertNull(t.getStep("setPieces"), out.toString());
+        }
+        Tactic racing = played(club(3, "racing-club-avellaneda", "argentina", null), null, D1966);
+        assertEquals("pressHigh", racing.getStep("closing"));
+        assertEquals("overlap", racing.getStep("fullBacks"));
+        assertNull(played(club(4, "racing-club-avellaneda", "argentina", null), null, D1971).getStep("closing"));
+    }
+
+    @Test
+    void aSourcedShapeIsTheBaseShapeOnlyWhereTheEraPlaysIt() {
+        AiLeanings.Identity inter = AiLeanings.loadDefault().identity("internazionale-milano",
+                java.time.LocalDate.of(1965, 10, 3));
+        assertEquals(TeamShape.CATENACCIO, inter.shape());
+        assertEquals("counter", inter.settings().get("transition"));
+        assertNull(AiLeanings.loadDefault().identity("internazionale-milano", java.time.LocalDate.of(1969, 1, 1)));
+    }
+
+    @Test
+    void aManagerTraitLeaningMovesThePick() {
+        int attackingPress = 0, cautiousPress = 0, cautiousDeep = 0, dealerAny = 0;
+        for (int i = 0; i < 60; i++) {
+            Tactic a = played(club(100 + i, "unknown-" + i, "england", "attacking"), null, D1966);
+            Tactic c = played(club(200 + i, "unknown-" + i, "england", "cautious"), null, D1966);
+            Tactic w = played(club(300 + i, "unknown-" + i, "england", "wheeler-dealer"), null, D1966);
+            attackingPress += "pressHigh".equals(a.getStep("closing")) ? 1 : 0;
+            cautiousPress += "pressHigh".equals(c.getStep("closing")) ? 1 : 0;
+            cautiousDeep += "stayHome".equals(c.getStep("backs")) ? 1 : 0;
+            dealerAny += w.getStep("closing") != null || w.getStep("tempo") != null ? 1 : 0;
+        }
+        assertTrue(attackingPress > 15 && attackingPress < 55, "attacking presses often: " + attackingPress);
+        assertEquals(0, cautiousPress, "cautious never takes the press lean");
+        assertTrue(cautiousDeep > 15, "cautious sits deep: " + cautiousDeep);
+        assertEquals(0, dealerAny, "wheeler-dealer leans nowhere");
+        // the same club, season and trait always pick the same (preview and kick-off agree)
+        Club one = club(500, "same", "england", "attacking");
+        assertEquals(played(one, null, D1966), played(club(501, "same", "england", "attacking"), null, D1966));
+    }
+
+    @Test
+    void theIdentityBeatsTheTrait() {
+        // Racing's sourced press and overlap stand whatever the manager's trait; cautious does not undo them
+        Tactic t = played(club(600, "racing-club-avellaneda", "argentina", "cautious"), null, D1966);
+        assertEquals("pressHigh", t.getStep("closing"));
+        assertEquals("overlap", t.getStep("fullBacks"));
+    }
+
+    @Test
+    void aRoleIsGivenOnlyWhereTheSkillsFit() {
+        Club fit = club(700, "roles-fit", "england", null);
+        Player passer = man(fit, Position.WING_HALF, 20f);
+        passer.setFootballIq(20f);
+        man(fit, Position.STRIKER, 20f);
+        Tactic t = played(fit, null, D1966);
+        assertTrue(t.getRoles().containsValue("playmaker"), t.getRoles().toString());
+        assertTrue(t.getRoles().containsValue("target-man"), t.getRoles().toString());
+
+        Club plain = club(701, "roles-plain", "england", null); // nobody reaches a minimum
+        Tactic none = played(plain, null, D1966);
+        assertTrue(none.getRoles().isEmpty(), none.getRoles().toString());
+    }
+
+    @Test
+    void aNamedMarkerGoesOnACleanlyBetterDangerManOnlyWhereTheIdentityOrTraitSaysSo() {
+        Club opponent = club(800, "opp", "argentina", null);
+        Player star = man(opponent, Position.STRIKER);
+        for (Position p : new Position[] { Position.STRIKER }) {
+            star.setPassing(22f); star.setDribbling(22f); star.setSpeed(22f); star.setHeading(22f);
+            star.setStrength(22f); star.setKicking(22f); star.setAcceleration(22f); star.setTackling(22f);
+            star.setStamina(22f); star.setPositioning(22f); star.setTeamwork(22f); star.setDetermination(22f);
+        }
+        Club estudiantes = club(801, "estudiantes-la-plata", "argentina", null);
+        AiTactics.Choice c = choose(estudiantes, opponent, D1968);
+        assertNotNull(c.sheet().getSetPieceTakers());
+        assertEquals(star.getId(), c.sheet().getSetPieceTakers().getMarkTargetId());
+        assertNotNull(c.sheet().getSetPieceTakers().getMarkerId());
+
+        // outside the years, and with no clear star, nobody is named
+        assertNull(choose(club(802, "estudiantes-la-plata", "argentina", null), opponent, D1971).sheet()
+                .getSetPieceTakers());
+        Club flat = club(803, "flat", "argentina", null);
+        assertNull(choose(club(804, "estudiantes-la-plata", "argentina", null), flat, D1968).sheet()
+                .getSetPieceTakers());
+    }
+
+    @Test
+    void anOldSheetIsUnchangedByTraitsAndIdentities() {
+        Club plain = club(900, "unknown", "england", null);
+        Club leaning = club(900, "unknown", "england", "attacking");
+        Tactic a = played(plain, club(901, "o", "england", null), D1890);
+        Tactic b = played(leaning, club(901, "o", "england", null), D1890);
+        assertEquals(a, b);
+        assertTrue(b.getRoles().isEmpty());
+        assertNull(b.getStep("closing"));
+        assertNull(b.getStep("tempo"));
+        Club leeds = club(902, "leeds-united", "england", "cautious");
+        assertNull(played(leeds, null, D1890).getStep("leadPlay"), "no leadPlay before the modern sheet");
+        assertNull(choose(club(903, "x", "england", "cautious"), club(904, "y", "england", null), D1890).sheet()
+                .getSetPieceTakers());
+    }
+
+    // ---------------------------------------------------------------------------------------------- helpers
+
+    private static AiTactics.Choice choose(Club club, Club opponent, LocalDateTime day) {
+        AiTactics.ensure(club, day, ClubIdentities.loadDefault());
+        return AiTactics.choose(null, club, opponent, day, TeamSheets.available(club), null, null);
+    }
+
+    private static Player man(Club club, Position position) {
+        return man(club, position, 12f);
+    }
+
+    private static Player man(Club club, Position position, float rating) {
+        Player p = TeamSheetTests.player(club.getId() * 100 + club.getPlayers().size(), position, rating);
+        club.getPlayers().add(p);
+        return p;
+    }
+
+    /** A club with a full modern squad (rating 12 each, so nobody reaches a role minimum or stands out). */
+    private static Club club(long id, String dataId, String country, String trait) {
+        Club club = new Club("Club " + id);
+        club.setId(id);
+        club.setDataId(dataId);
+        Country c = new Country();
+        c.setDataId(country);
+        club.setCountry(c);
+        if (trait != null) {
+            BoardBook board = new BoardBook();
+            board.setManagerTrait(trait);
+            club.setBoard(board);
+        }
+        Position[] squad = { Position.GOALKEEPER, Position.FULL_BACK, Position.FULL_BACK, Position.CENTRE_HALF,
+                Position.CENTRE_HALF, Position.WING_HALF, Position.WING_HALF, Position.WING_HALF,
+                Position.RIGHT_WING, Position.LEFT_WING, Position.STRIKER, Position.STRIKER, Position.GOALKEEPER,
+                Position.FULL_BACK, Position.CENTRE_HALF, Position.WING_HALF };
+        for (Position p : squad) {
+            man(club, p);
+        }
+        return club;
+    }
+}
