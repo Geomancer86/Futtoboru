@@ -14,7 +14,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | FIX-ALLIANCE-AM (D31: amateur old-boys/university/gentlemen clubs - Old Brightonians, Oxford University, Corinthians - elected into the 1889 Football Alliance in the parity career) | BOOK3PRO | `b3/FIX-ALLIANCE-AM` | 2026-12-08 |
 | FIX-CAL-SIGHT (D31: MatchEngineCalibrationContractTest.ecsAdapterWithFamiliarityAndCohesionLandsInsideTheBands home wins 64.6% > band 59, after ENG-SIGHT-c/ORD-FOG) | BOOK3PRO | `b3/FIX-CAL-SIGHT` | 2026-12-08 |
-| POL-23b (1965 sweep, mid-season: ScreenSweepTest.prepare NPE on a start with no cup; sweep result panel, subs, cup pages and draw on a played-forward 1965 career) | BOOK3PRO | `b3/POL-23b` | 2026-12-08 |
+| FIX-POLREDS (D31: TieLinesLayoutTest expects the pre-POL-27 aggregate words; UxWalkerTest new-career step 0 season buttons 394 px > 328, likely HON-c) | BOOK3PRO | `b3/FIX-POLREDS` | 2026-12-08 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
