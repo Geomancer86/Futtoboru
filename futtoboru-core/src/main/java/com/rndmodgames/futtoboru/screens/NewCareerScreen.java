@@ -44,6 +44,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder.SeasonOption;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
 import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
 import com.rndmodgames.futtoboru.system.newgame.NewManagerForm;
+import com.rndmodgames.futtoboru.system.newgame.HonestyShare;
 import com.rndmodgames.futtoboru.system.newgame.ResearchDepth;
 import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
 import com.rndmodgames.futtoboru.system.newgame.Inflation;
@@ -601,6 +602,9 @@ public class NewCareerScreen implements Screen {
                 }
             }
         }
+        // HON-c: how much of this world is history, always shown (it informs the pick; the in-game estimate switch does not apply)
+        honestyCard(into, HonestyShare.of(game.getSession().database().getGameData(), option.season().getDataId()),
+                "honesty-card");
         // START-1892: what the League looks like when the career begins (divisions and clubs, from the data)
         int[] shape = builder.leagueShape(option.season());
         if (shape[0] > 0) {
@@ -626,6 +630,31 @@ public class NewCareerScreen implements Screen {
         into.add(new WrapLabel(line.toString(), skin.smallDimStyle)).growX().left().minWidth(WrapLabel.narrowest())
                 .padTop(UiTheme.space("sm")).row();
         carryOnChoice(into, option);
+    }
+
+    /** HON-c: a word + stars of how much is history, the shares of men as a second line, the rule as a tooltip */
+    private void honestyCard(Table into, HonestyShare.Counts honesty, String name) {
+        VisTable card = new VisTable();
+        card.setName(name);
+        card.defaults().left();
+        Label word = new WrapLabel(text(honesty.wordKey()), skin.smallTextStyle);
+        word.setName("honesty-word");
+        VisTable head = new VisTable();
+        head.add(word).left().padRight(UiTheme.space("sm"));
+        if (honesty.stars() > 0) {
+            head.add(new StarRating(honesty.rating())).left();
+        }
+        card.add(head).left().row();
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(card, "honesty_why");
+        if (honesty.men() > 0) {
+            int[] pct = honesty.percents();
+            Label line = new WrapLabel(LanguageModLoader.format("honesty_men", Integer.toString(pct[0]),
+                    Integer.toString(pct[1]), Integer.toString(pct[2])), skin.smallDimStyle);
+            line.setName("honesty-men");
+            line.setWrap(true);
+            card.add(line).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+        }
+        into.add(card).growX().left().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
     }
 
     /** FIX-SEASON-YEARS: the season step's details area (null on the other steps) */
@@ -813,7 +842,11 @@ public class NewCareerScreen implements Screen {
             words.add(new WrapLabel(nameOf(option.country()), skin.textStyle)).row();
             Label adds = new WrapLabel(countryLine(option), skin.smallDimStyle);
             adds.setWrap(true);
-            words.add(adds).growX();
+            words.add(adds).growX().row();
+            if (option.available() && choices.season() != null) {
+                honestyCard(words, HonestyShare.of(game.getSession().database().getGameData(),
+                        choices.season().getDataId(), option.country().getDataId()), "honesty-" + option.country().getDataId());
+            }
             card.add(words).growX().left();
             grid.addActor(card);
         }
