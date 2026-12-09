@@ -378,7 +378,8 @@ public final class PlayerBot {
         }
         com.rndmodgames.futtoboru.engine.AutoAdvanceStop stop = engine().autoAdvanceStopReason(stopBaseline);
         stopBaseline = null;
-        if (stop != null) {
+        // POL-26b: the bot never picks a sheet by hand: the unpicked-sheet stop is not one of its stops
+        if (stop != null && stop.kind() != com.rndmodgames.futtoboru.engine.AutoAdvanceStop.Kind.SHEET_UNPICKED) {
             loop.add(new LoopProbe.Event(today(), LoopProbe.Kind.STOP,
                     stop.kind().name().toLowerCase(java.util.Locale.ROOT)));
         }
