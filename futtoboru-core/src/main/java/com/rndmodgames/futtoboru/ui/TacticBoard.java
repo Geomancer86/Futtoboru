@@ -12,6 +12,8 @@ import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * TB-01 (D90): the graphical tactics board, one shared widget (the tactics screen now; the team sheet and the in-match
@@ -27,25 +29,75 @@ public class TacticBoard extends WidgetGroup {
 
     /** Actor names for the headless tests. */
     public static final String NAME = "tactic-board", DISC = "tactic-disc-", PLACE = "tactic-place-",
-            MAN = "tactic-man-", ROLE = "tactic-role-";
+            MAN = "tactic-man-", ROLE = "tactic-role-", FIT = "tactic-fit-";
 
     /** One place of the shape: where it stands and what to write on its disc (all text is read from the model). */
-    public record Slot(int index, double depth, double lateral, String place, String man, String role) {
+    public record Slot(int index, double depth, double lateral, String place, String man, String role, int fit) {
+        /** a slot nobody judges (no fit band, no glow) */
+        public Slot(int index, double depth, double lateral, String place, String man, String role) {
+            this(index, depth, lateral, place, man, role, 0);
+        }
     }
 
-    /** What the board draws: the shape's name and its eleven slots. */
-    public record Model(String shape, List<Slot> slots) {
+    /**
+     * TB-03: one man of the squad as the board knows him: the band he gets in each of the eleven places (1 unsuited ..
+     * 5 natural, from the model, never worked out here) and his stars there as his observer sees them.
+     */
+    public record Man(Long id, String name, int placedSlot, List<Integer> bands,
+            List<PerceptionStars.Rating> stars) {
+        public Man {
+            bands = List.copyOf(bands);
+            stars = List.copyOf(stars);
+        }
+
+        /** @return his band in a place (0 when the model has none) */
+        public int band(int slot) {
+            return slot >= 0 && slot < bands.size() ? bands.get(slot) : 0;
+        }
+
+        /** @return his stars in a place (none when unknown) */
+        public PerceptionStars.Rating rating(int slot) {
+            return slot >= 0 && slot < stars.size() ? stars.get(slot) : PerceptionStars.NONE;
+        }
+
+        /** @return the place he does best (the first of the best), or his own when placed */
+        public int bestSlot() {
+            if (placedSlot >= 0) {
+                return placedSlot;
+            }
+            int best = 0;
+            for (int i = 1; i < bands.size(); i++) {
+                if (bands.get(i) > bands.get(best)) {
+                    best = i;
+                }
+            }
+            return best;
+        }
+    }
+
+    /** What the board draws: the shape's name, its eleven slots and the squad's fit in each of them. */
+    public record Model(String shape, List<Slot> slots, List<Man> squad) {
         public Model {
             slots = List.copyOf(slots);
+            squad = List.copyOf(squad);
+        }
+
+        public Model(String shape, List<Slot> slots) {
+            this(shape, slots, List.of());
         }
     }
 
     /** margins as shares of the board: bottom, the front line's height, and how far a lateral of 1 reaches from the middle */
     private static final float MARGIN_BOTTOM = 0.05f, FRONT = 0.86f, LATERAL_SPAN = 0.46f;
 
+    /** labels on a disc: place, man, role, fit word */
+    private static final int LABELS = 4;
+
     private final Model model;
     private final List<VisTable> discs = new ArrayList<>();
     private final List<VisLabel> labels = new ArrayList<>();
+    private final List<VisLabel> fitWords = new ArrayList<>();
+    private Man focus;
 
     public TacticBoard(Model model) {
         this.model = model;
@@ -59,9 +111,33 @@ public class TacticBoard extends WidgetGroup {
             disc.add(label(PLACE + s.index(), s.place(), "text.muted")).row();
             disc.add(label(MAN + s.index(), s.man(), "text.primary")).row();
             disc.add(label(ROLE + s.index(), s.role(), "text.secondary")).row();
+            VisLabel fit = label(FIT + s.index(), "", "text.primary");
+            fitWords.add(fit);
+            disc.add(fit).row();
             discs.add(disc);
             addActor(disc);
         }
+        focus(null);
+    }
+
+    /** the band (0..5) place {@code i} shows: the focused man's there, else the man standing in it */
+    public int bandAt(int i) {
+        return focus != null ? focus.band(i) : model.slots().get(i).fit();
+    }
+
+    /**
+     * TB-03: glow every place by how this man would do there (a man dragged or picked in the squad list); null goes
+     * back to the men standing in the places.
+     */
+    public void focus(Man man) {
+        this.focus = man;
+        for (int i = 0; i < fitWords.size(); i++) {
+            int band = bandAt(i);
+            VisLabel w = fitWords.get(i);
+            w.setText(band >= 1 ? LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.team.SlotFit.wordKey(band)) : "");
+            w.setColor(band >= 1 ? UiTheme.color("fit." + band) : UiTheme.color("text.primary"));
+        }
+        invalidateHierarchy();
     }
 
     private VisLabel label(String name, String text, String color) {
@@ -126,8 +202,8 @@ public class TacticBoard extends WidgetGroup {
         for (int i = 0; i < discs.size(); i++) {
             VisTable d = discs.get(i);
             Slot s = model.slots().get(i);
-            for (int k = 0; k < 3; k++) {
-                d.getCell(labels.get(i * 3 + k)).width(dw - 2 * pad);
+            for (int k = 0; k < LABELS; k++) {
+                d.getCell(labels.get(i * LABELS + k)).width(dw - 2 * pad);
             }
             d.invalidate();
             d.setSize(dw, d.getPrefHeight());
@@ -160,6 +236,22 @@ public class TacticBoard extends WidgetGroup {
         white.draw(batch, getX() + (getWidth() - boxW) / 2f, getY() + 2, t, boxH); // penalty area
         white.draw(batch, getX() + (getWidth() + boxW) / 2f - t, getY() + 2, t, boxH);
         white.draw(batch, getX() + (getWidth() - boxW) / 2f, getY() + 2 + boxH, boxW, t);
+        for (int i = 0; i < discs.size(); i++) { // TB-03: the glow, three soft rings behind the disc
+            int band = bandAt(i);
+            if (band >= 1) {
+                VisTable d = discs.get(i);
+                Color c = UiTheme.color("fit." + band);
+                for (int ring = 3; ring >= 1; ring--) {
+                    float grow = ring * UiTheme.space("xxs");
+                    batch.setColor(c.r, c.g, c.b, a * (0.55f - 0.15f * ring));
+                    float x0 = Math.max(0, d.getX() - grow);
+                    float y0 = Math.max(0, d.getY() - grow);
+                    float x1 = Math.min(getWidth(), d.getRight() + grow);
+                    float y1 = Math.min(getHeight(), d.getTop() + grow);
+                    white.draw(batch, getX() + x0, getY() + y0, x1 - x0, y1 - y0); // inside the board only
+                }
+            }
+        }
         batch.setPackedColor(saved);
         super.draw(batch, parentAlpha);
     }

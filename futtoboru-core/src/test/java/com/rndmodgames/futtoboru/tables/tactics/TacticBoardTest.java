@@ -96,6 +96,9 @@ class TacticBoardTest extends ScreenHarness {
                         assertTrue(disc.getX() >= -EPS && disc.getY() >= -EPS
                                 && disc.getRight() <= board.getWidth() + EPS && disc.getTop() <= board.getHeight() + EPS,
                                 where + ": disc " + i + " outside the board");
+                        Label fitWord = board.findActor(TacticBoard.FIT + i);
+                        assertTrue(fitWord != null && fitWord.getWidth() > 10f && !fitWord.getText().isEmpty(),
+                                where + ": fit word of disc " + i + " unreadable");
                         Label man = board.findActor(TacticBoard.MAN + i);
                         assertTrue(man.getWidth() > 10f, where + ": name of disc " + i + " has no room");
                     }
@@ -130,5 +133,66 @@ class TacticBoardTest extends ScreenHarness {
         float w = Math.min(ra.x + ra.width, rb.x + rb.width) - Math.max(ra.x, rb.x);
         float h = Math.min(ra.y + ra.height, rb.y + rb.height) - Math.max(ra.y, rb.y);
         return w > 1 && h > 1;
+    }
+
+    @Test
+    void theModelBandsComeFromTheSharedFitCode() {
+        LocalDate day = LocalDate.of(1965, 9, 4);
+        Club club = game(day).getCurrentClub();
+        Tactic t = new Tactic("t", null, TeamShape.FOUR_TWO_FOUR, null);
+        com.rndmodgames.futtoboru.data.TeamSheet sheet = TeamSheets.standing(club);
+        TacticBoard.Model model = TacticBoardModel.of(t, sheet, club, day);
+        assertEquals(club.getPlayers().size(), model.squad().size());
+        for (TacticBoard.Man m : model.squad()) {
+            com.rndmodgames.futtoboru.data.Player p = club.getPlayers().stream().filter(x -> x.getId().equals(m.id()))
+                    .findFirst().orElseThrow();
+            for (int i = 0; i < TeamShape.SLOTS; i++) {
+                assertEquals(com.rndmodgames.futtoboru.engine.team.SlotFit.band(p.getPosition(),
+                        TeamShape.FOUR_TWO_FOUR.slots().get(i)), m.band(i), m.name() + " slot " + i);
+            }
+        }
+        for (TacticBoard.Slot s : model.slots()) {
+            assertTrue(s.fit() >= 0 && s.fit() <= 5);
+        }
+    }
+
+    @Test
+    void aPoorlyKnownManShowsAStarRangeAndTheBoardGlowsForAPickedMan(@TempDir Path dir) {
+        LocalDate day = LocalDate.of(1965, 9, 4);
+        SaveGame game = game(day);
+        Club club = game.getCurrentClub();
+        Tactic t = new Tactic("t", null, TeamShape.FOUR_TWO_FOUR, null);
+        TacticBoard.Model known = TacticBoardModel.of(t, TeamSheets.standing(club), club, day);
+        TacticBoard.Model doubtful = TacticBoardModel.of(t, TeamSheets.standing(club), club, day, p -> 6.0);
+        boolean sawRange = false;
+        for (int i = 0; i < known.squad().size(); i++) {
+            int slot = known.squad().get(i).bestSlot();
+            assertTrue(known.squad().get(i).rating(slot).exact());
+            sawRange |= !doubtful.squad().get(i).rating(slot).exact();
+        }
+        assertTrue(sawRange, "a poorly scouted man's stars carry a spread");
+        for (float[] size : BOARD_SIZES) {
+        Stage stage = stage();
+        try {
+            TacticBoard board = new TacticBoard(doubtful);
+            com.rndmodgames.futtoboru.ui.TacticSquadList list = new com.rndmodgames.futtoboru.ui.TacticSquadList(board);
+            VisTable screen = new VisTable();
+            screen.top().left();
+            screen.add(board).top().left();
+            screen.add(list).top().left();
+            place(stage, size, screen);
+            assertFits(stage, screen, where("board and squad list", size));
+            list.pick(0);
+            for (int i = 0; i < TeamShape.SLOTS; i++) {
+                assertEquals(doubtful.squad().get(0).band(i), board.bandAt(i));
+                Label w = board.findActor(TacticBoard.FIT + i);
+                assertTrue(!w.getText().isEmpty(), "band word shown with the glow");
+            }
+            list.pick(0);
+            assertEquals(doubtful.slots().get(0).fit(), board.bandAt(0));
+        } finally {
+            stage.dispose();
+        }
+        }
     }
 }
