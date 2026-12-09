@@ -76,3 +76,8 @@ No page prints a whole-ground capacity tied to a 1960-70 year. Every capacity in
 ## 4. Not done
 
 Club history sites, Clarín/La Nación archive articles and stadium sites were not fetched, so 1960-70 capacities are still unsearched there (the Wikipedia pages print none). Ground names "as of 1965" rest on infobox former-name ranges (Boca, River, Huracán, Estudiantes, Gimnasia, Newell's, Rosario Central, Argentinos Jrs, Atlanta, Banfield, Ferro, Lanús); the pages do not state a 1965 name in prose. Pages past 100,000 characters: tails unread.
+
+## Fold (RP-H03ARG, 2026-12-08)
+- `incoming/RP-H03ARG/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_1965_RP-H03ARG.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
