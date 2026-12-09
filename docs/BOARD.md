@@ -96,8 +96,9 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG77SQ | Primera squads 1977 (Metropolitano + Nacional clubs): players per club with positions, births where printed (same shapes as RB3-ARG73SQ / 71SQ) | merged (research 685bfedf4) | 35 clubs, 1,070 men (765 new, 305 reused, 254 unsure pairs) from the 1977 Cronicas PDF; births pending (RB3-ARG77BIRTH) |
 | RB3-ARG77BIRTH | births for the placeholder-born men of RB3-ARG77SQ (and RB3-ARG73SQ once landed): Wikidata one SPARQL query per club, honouring 429 Retry-After (same method as RB3-ARGBIRTH2) | running | `b3/R-RB3-ARG77BIRTH` |
 | RB3-ARG75SQ | Primera squads 1975 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups (same shapes as RB3-ARG73SQ / 77SQ) | merged (research b21703b1a) | 32 clubs, 989 men (721 reused, 268 new), 333 unsure pairs; validator errors all fold-order cross-references; births pending |
-| RB3-ARG74SQ | Primera squads 1974 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups (same shapes as RB3-ARG73SQ) | running | `b3/R-RB3-ARG74SQ` |
+| RB3-ARG74SQ | Primera squads 1974 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups (same shapes as RB3-ARG73SQ) | merged (research 8c57b90aa) | 36 clubs, 942 men (726 reused, 216 new), 217 unsure pairs (18 splits to check); validator errors all fold-order; births pending |
 | RB3-ARG76SQ | Primera squads 1976 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups (same shapes as RB3-ARG75SQ) | running | `b3/R-RB3-ARG76SQ` |
+| RB3-ARG78SQ | Primera squads 1978 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups (same shapes as RB3-ARG74SQ) | running | `b3/R-RB3-ARG78SQ` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
