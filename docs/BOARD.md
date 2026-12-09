@@ -163,7 +163,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | Card | What | Size |
 |---|---|---|
 | ENGREV-08/09/10/11 | History opens on 1925-26; Rules list shows 1874-91 laws; Laws screen prints raw sources; Competitions lists 1898 test matches, "Unknown"/"UEFA T1" | M · claimed B3 `b3/ENGREV-08-11` |
-| ENGREV-12 | 1888 committee/secretary words on 1965 screens (Home, Candidates, Personal Details, recruit tips, chairman/president, HYPE_STAFF, secretary's desk) | M · claimed B3 `b3/ENGREV-12` |
 | ENGREV-13/21 | Liverpool 1965 ground rented £100/yr, "Vast", stand £600 / floodlights £12,000, "Mr Duckworth" lease; £100 wage band and cup-tie aim are 1888 scale | M |
 | ARG67-08c | sourced Primera line-ups replace carried-forward 1967 squads (research HOLD 70 club-seasons) | M |
 | ASM-23/24, TAC66-27/29, CAL-66 | next politics/tactics cards once the parked WIP lands | - |
